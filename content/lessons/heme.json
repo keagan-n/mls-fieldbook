@@ -1,0 +1,1690 @@
+[
+  {
+    "id": "heme-indices",
+    "title": "CBC accuracy and red cell indices",
+    "area": "Hematology",
+    "cases": [
+      "H43",
+      "H44",
+      "H45",
+      "H46",
+      "H47",
+      "H48",
+      "H49"
+    ],
+    "objective": "Trace an implausible blood count back to the affected measurement and choose a way to verify it.",
+    "sections": [
+      {
+        "title": "Find the independent measurements",
+        "body": "Suppose the hemoglobin looks unchanged from yesterday, yet the red cell count has nearly halved. Before attributing this to blood loss, compare the hematocrit, mean cell volume and analyzer flags. A single disturbed measurement can produce several abnormal calculated values. Start with the measuring principle on the instrument in the question.\n\nHemoglobin is typically measured optically after red cells have been lysed. A particle counter estimates numbers and sizes of intact cells. Hematocrit can be calculated from the count and volume. A cloudy lysate may increase apparent hemoglobin while leaving the particle counts credible. An aggregate may register as one large particle while contributing its full hemoglobin after lysis."
+      },
+      {
+        "title": "Reconstruct the relationships",
+        "body": "For these formulas express Hb in g/dL, hematocrit as a percentage and the RBC count in millions per microliter. The numerical count is the same in trillions per liter. MCH measures the average mass of hemoglobin in a cell. MCHC describes its concentration within the red cell volume. Those units distinguish two commonly confused calculations.",
+        "table": [
+          [
+            "Index",
+            "Calculation",
+            "Result unit"
+          ],
+          [
+            "MCV",
+            "Hct × 10 ÷ RBC",
+            "fL"
+          ],
+          [
+            "MCH",
+            "Hb × 10 ÷ RBC",
+            "pg"
+          ],
+          [
+            "MCHC",
+            "Hb × 100 ÷ Hct",
+            "g/dL"
+          ]
+        ]
+      },
+      {
+        "title": "Follow the interference",
+        "body": "A high MCHC should trigger a check for discordance. Look for lipemic plasma, hemolysis and agglutination. Inspect a smear and compare previous results. A laboratory may use validated plasma replacement for optical interference or warm an agglutinated sample and repeat promptly. Confirm the change with a new smear. A severe glucose elevation can distort measured volume. A separately measured spun hematocrit can help reconstruct affected indices under a validated procedure.\n\nPlatelet aggregates near the smear edge can reduce platelet counts and sometimes enter the leukocyte gate. Verify that clumping resolves in an approved alternate specimen before applying its dilution correction. Multiplication cannot recover individual platelets still counted as aggregates. When several channels show unexpected increases and a precipitate dissolves on warming, consider cryoproteins."
+      },
+      {
+        "title": "Correct the count only once",
+        "body": "Some methods count nucleated red cells with leukocytes. For ASCP practice, know the adjustment when more than 10 nucleated red cells are present per 100 leukocytes and the original count includes both. Corrected WBC = measured count × 100 / (100 + nucleated red cells per 100 WBC).\n\nIf an analyzer already distinguishes the populations and reports a corrected WBC, using that equation again would falsely lower the result. Confirm the method and local rule before interpreting a flag."
+      }
+    ],
+    "example": {
+      "prompt": "Hb is 10.8 g/dL, spun Hct 32.4% and RBC 3.6 × 10¹²/L. Is each surviving cell unusually rich in hemoglobin?",
+      "solution": "MCV is 324 ÷ 3.6 = 90 fL. MCH is 108 ÷ 3.6 = 30 pg. MCHC is 1,080 ÷ 32.4 = 33.3 g/dL. These conventional adult values illustrate how anemia can coexist with ordinary indices. Apply the laboratory’s age-specific intervals."
+    },
+    "recall": {
+      "prompt": "Why might an implausibly high MCH and MCHC count as one clue?",
+      "solution": "Both calculations use Hb in the numerator. An optical artifact can raise both without changing the actual red cell hemoglobin content."
+    },
+    "sources": [
+      [
+        "Unreliable Automated Complete Blood Count Results: Causes, Recognition, and Resolution - PMC",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9057813/"
+      ],
+      [
+        "Red cell measurements and indices",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC8807587/"
+      ]
+    ]
+  },
+  {
+    "id": "heme-anemia",
+    "title": "Iron and vitamin deficiencies",
+    "area": "Hematology",
+    "cases": [
+      "H50",
+      "H51",
+      "H52",
+      "H53"
+    ],
+    "objective": "Distinguish depleted stores, restricted iron delivery and defective DNA synthesis using complementary tests.",
+    "sections": [
+      {
+        "title": "Separate storage from delivery",
+        "body": "Iron must move from stores through plasma to erythroid precursors. Ferritin provides information about storage. Serum iron samples circulating availability. Total iron binding capacity, or TIBC, largely reflects transferrin available to transport iron. Transferrin saturation estimates how much of that capacity is occupied. Use concentrations in matching units before dividing serum iron by TIBC and multiplying by 100.\n\nAbsolute deficiency reduces stored iron. Inflammation can instead restrict movement of iron into the circulating pool while stores remain available inside cells. Both can lower serum iron and saturation. A single low serum iron therefore leaves the central question unresolved."
+      },
+      {
+        "title": "Interpret the entire pattern",
+        "body": "Ferritin can rise during inflammation, concealing coexisting depletion. Soluble transferrin receptor can provide another clue when conventional findings conflict. An increased value can support iron deficiency, but a change in erythropoietic activity can also affect interpretation. Match the result to the marrow response and the clinical history.\n\nThe red cell distribution width describes variability in size. A widening distribution can signal emerging smaller cells even before the average volume falls markedly. Conversely, two populations with opposite size changes can average to an unremarkable MCV. Check the smear when the average seems inconsistent with the history.",
+        "table": [
+          [
+            "Finding",
+            "Absolute deficiency",
+            "Inflammatory restriction"
+          ],
+          [
+            "Serum iron",
+            "Low",
+            "Low"
+          ],
+          [
+            "TIBC",
+            "Often high",
+            "Low or normal"
+          ],
+          [
+            "Ferritin",
+            "Low",
+            "Normal or high"
+          ],
+          [
+            "Soluble transferrin receptor",
+            "Often high",
+            "Usually normal or low"
+          ]
+        ]
+      },
+      {
+        "title": "Investigate impaired maturation",
+        "body": "Macro-ovalocytes and hypersegmented neutrophils point toward a megaloblastic process. Impaired DNA synthesis delays nuclear maturation while cytoplasmic growth continues. Both folate and vitamin B12 deficiency can lead to this appearance. A borderline vitamin concentration is a reason to examine metabolic evidence.\n\nHomocysteine may rise with either deficiency. Methylmalonic acid adds evidence for B12 deficiency, although impaired renal clearance complicates interpretation. Once deficiency is established, a positive intrinsic factor blocking antibody supports pernicious anemia. A negative finding cannot exclude every case because affected patients do not invariably have detectable antibody."
+      }
+    ],
+    "example": {
+      "prompt": "Serum iron is 27 µg/dL, TIBC 180 µg/dL, ferritin elevated and inflammatory markers high. How much transferrin capacity is occupied, and what explains the pattern?",
+      "solution": "27 ÷ 180 × 100 = 15%. Low capacity with high ferritin and inflammation supports restricted delivery. A mixed deficiency remains possible. Compare prior indices and consider additional iron studies if the clinical picture warrants them."
+    },
+    "recall": {
+      "prompt": "Why could treating a low serum iron value as proof of depleted stores misclassify two patients?",
+      "solution": "Low circulating iron occurs with both depleted and sequestered stores. Binding capacity, ferritin, inflammation and marrow activity distinguish the mechanisms."
+    },
+    "sources": [
+      [
+        "Anemia of Chronic Disease - Anemia of Inflammation",
+        "https://arupconsult.com/content/anemia-chronic-disease-anemia-inflammation"
+      ],
+      [
+        "Iron Deficiency Anemia",
+        "https://arupconsult.com/content/iron-deficiency-anemia"
+      ],
+      [
+        "Megaloblastic Anemia",
+        "https://arupconsult.com/content/megaloblastic-anemia"
+      ],
+      [
+        "Office of Dietary Supplements - Vitamin B12",
+        "https://ods.od.nih.gov/factsheets/VitaminB12-HealthProfessional/"
+      ],
+      [
+        "Mayo Clinic Laboratories · Intrinsic factor blocking antibody",
+        "https://www.mayocliniclabs.com/test-catalog/overview/9335"
+      ]
+    ]
+  },
+  {
+    "id": "heme-globin",
+    "title": "Globin synthesis and variants",
+    "area": "Hematology",
+    "cases": [
+      "H01",
+      "H02",
+      "H03",
+      "H58",
+      "H59",
+      "H60"
+    ],
+    "objective": "Relate the number and type of affected globin genes to fractionation results and select confirmatory testing.",
+    "sections": [
+      {
+        "title": "Read microcytosis in context",
+        "body": "A mature red cell needs balanced production of globin chains. Reduced synthesis limits hemoglobin accumulation and often produces many small cells. In a person with marked microcytosis, a relatively preserved or elevated red cell count makes thalassemia worth considering. Establish iron status before drawing conclusions. Iron deficiency can coexist and can complicate HbA₂ interpretation.\n\nIn children the Mentzer index divides MCV in fL by the RBC count in millions per microliter. A value below 13 favors thalassemia over iron deficiency in this screening comparison. It neither identifies the affected chain nor establishes the genotype. A strikingly elevated HbA₂ is an additional clue to conventional β-thalassemia trait."
+      },
+      {
+        "title": "Count what each chromosome carries",
+        "body": "Most people have two functional α-globin genes on each chromosome 16. A two-gene deletion can occupy one chromosome or be divided across both. These arrangements can produce similar indices while creating different possible gametes. Write the two inherited chromosome segments separately before calculating recurrence probabilities.\n\nRoutine adult fractionation may look normal in α trait. A targeted deletion panel covers only the variants it interrogates. If suspicion persists, sequence analysis can detect nondeletion variants and broader deletion analysis may detect uncommon losses. Select the method to match the variant class.",
+        "table": [
+          [
+            "Functional α genes",
+            "Usual deletion pattern",
+            "Typical interpretation"
+          ],
+          [
+            "Three",
+            "−α/αα",
+            "Silent carrier"
+          ],
+          [
+            "Two",
+            "−−/αα or −α/−α",
+            "α-thalassemia trait"
+          ],
+          [
+            "One",
+            "−−/−α",
+            "HbH disease"
+          ],
+          [
+            "Zero",
+            "−−/−−",
+            "Hb Bart hydrops syndrome"
+          ]
+        ]
+      },
+      {
+        "title": "Recognize method boundaries",
+        "body": "A solubility screen detects the presence of HbS without distinguishing trait from disease. Fractionation measures the mixture of proteins actually present. Electrophoresis or chromatography may put distinct molecules in the same apparent position. Confirm uncertain findings using a complementary separation method or molecular characterization as appropriate.\n\nReview age and transfusion history. Infants have a different physiologic mixture from adults. Transfused donor cells can introduce an apparently normal HbA fraction even when the recipient cannot synthesize it. A technically reproducible result can still misrepresent inherited production."
+      }
+    ],
+    "example": {
+      "prompt": "One parent has −−/αα and the other −α/−α. How many children would be expected to inherit three α-gene deletions?",
+      "solution": "The second parent always contributes −α. The first contributes −− half the time. The probability of HbH disease is ½ × 1 = 50% per pregnancy. The other outcome is −α/αα. Neither outcome involves loss of all four genes."
+    },
+    "recall": {
+      "prompt": "How can two parents with similar degrees of microcytosis have very different reproductive implications?",
+      "solution": "Their missing genes may lie together or on opposite chromosomes. Only the former arrangement allows transmission of a chromosome with both α genes deleted."
+    },
+    "sources": [
+      [
+        "Thalassemias",
+        "https://arupconsult.com/content/thalassemias"
+      ],
+      [
+        "Hemoglobinopathies",
+        "https://arupconsult.com/content/hemoglobinopathies"
+      ]
+    ]
+  },
+  {
+    "id": "heme-hemolysis",
+    "title": "Red cell destruction",
+    "area": "Hematology",
+    "cases": [
+      "H04",
+      "H05",
+      "H06",
+      "H54",
+      "H55",
+      "H56",
+      "H57"
+    ],
+    "objective": "Establish hemolysis before using morphology, immune testing and flow cytometry to distinguish its causes.",
+    "sections": [
+      {
+        "title": "Establish destruction and compensation",
+        "body": "Premature red cell loss creates two measurable events. Breakdown releases cellular contents and increases the amount of heme processed to bilirubin. The marrow often accelerates production and releases more reticulocytes. Increased LDH and unconjugated bilirubin, reduced haptoglobin and reticulocytosis support hemolysis when interpreted together. No single marker establishes the cause.\n\nAn unexpectedly small reticulocyte response should prompt a second question. Does the marrow have enough substrate and capacity to respond? Iron deficiency or marrow suppression can coexist with destruction. Hemoglobin in urine with few intact erythrocytes supports intravascular release when the pigment is confirmed as hemoglobin. Distinguish this from urinary loss of intact cells."
+      },
+      {
+        "title": "Let morphology direct the next test",
+        "body": "A spherocyte has relatively little membrane for its volume. Similar forms occur with inherited membrane abnormalities and immune-mediated cell injury. The direct antiglobulin test detects immunoglobulin or complement already attached to erythrocytes. Interpret a positive result in the context of biochemical destruction, drug exposure and recent transfusion. Some immune cases escape routine detection.\n\nA fragment count above 1% in an adult raises suspicion for thrombotic microangiopathy under ICSH guidance. Report the proportion and context. Mechanical devices and other conditions can also produce fragments. Preterm infants require a different interpretive framework.",
+        "table": [
+          [
+            "Film or test clue",
+            "Mechanism to explore",
+            "Discriminating evidence"
+          ],
+          [
+            "Spherocytes",
+            "Immune coating or membrane defect",
+            "DAT, family history and membrane testing"
+          ],
+          [
+            "Elliptocytes",
+            "Cytoskeletal instability",
+            "Spectrin or protein 4.1 analysis"
+          ],
+          [
+            "Fragments",
+            "Mechanical or microvascular injury",
+            "Platelets, clotting studies and clinical setting"
+          ],
+          [
+            "C3-only DAT",
+            "Complement-mediated immune injury",
+            "Cold antibody studies or Donath–Landsteiner test as indicated"
+          ]
+        ]
+      },
+      {
+        "title": "Identify complement vulnerability",
+        "body": "In paroxysmal nocturnal hemoglobinuria, acquired loss of membrane anchors depletes protective surface proteins. Complement can then damage susceptible cells. Flow cytometry examines more than one blood cell lineage. Use markers independent of the missing anchor to identify granulocytes and monocytes before measuring deficient FLAER binding and GPI-linked proteins such as CD157.\n\nRecent transfusion introduces unaffected erythrocytes. A small red cell fraction may therefore underestimate clone size. Compare the affected leukocyte populations and retain separate lineage results."
+      }
+    ],
+    "example": {
+      "prompt": "A patient has falling Hb, high LDH, low haptoglobin, spherocytes and a positive IgG DAT. What does the film establish and what does the DAT add?",
+      "solution": "The film suggests membrane loss but cannot distinguish acquired from inherited causes. IgG coating alongside documented destruction supports an immune mechanism. Recent transfusion history would change the alloimmune versus autoimmune differential."
+    },
+    "recall": {
+      "prompt": "Why would gating exclusively on strong FLAER staining invalidate a search for an abnormal clone?",
+      "solution": "It removes deficient cells from the population before measurement. Identify the lineage first using markers preserved on the target cells."
+    },
+    "sources": [
+      [
+        "Hemolytic Anemias",
+        "https://arupconsult.com/content/hemolytic-anemias"
+      ],
+      [
+        "ICSH · 2021 schistocyte identification and quantitation update",
+        "https://www.icsh.org/2021-update-of-the-2012-icsh-recommendations-for-schistocytes"
+      ],
+      [
+        "Paroxysmal Nocturnal Hemoglobinuria - PNH",
+        "https://arupconsult.com/content/paroxysmal-nocturnal-hemoglobinuria"
+      ]
+    ]
+  },
+  {
+    "id": "heme-platelets",
+    "title": "Platelets and von Willebrand factor",
+    "area": "Hematology",
+    "cases": [
+      "H11",
+      "H12",
+      "H13",
+      "H14",
+      "H15",
+      "H16",
+      "H17",
+      "H18"
+    ],
+    "objective": "Localize a primary hemostatic defect to adhesion, aggregation, secretion or a von Willebrand factor function.",
+    "sections": [
+      {
+        "title": "Follow platelet recruitment",
+        "body": "Primary hemostasis begins with platelet capture at a site of injury. Von Willebrand factor, abbreviated VWF, connects exposed structures to platelet GPIb. Activated platelets release mediators that recruit neighboring cells. Activated GPIIb/IIIa supports platelet bridging through fibrinogen. A disruption at any step can cause mucosal bleeding, even when routine plasma clotting times are unremarkable.\n\nStart with the platelet count and a film. Platelet size and granularity can narrow the differential before expensive functional testing. Review medications that alter function and specimen suitability. A low platelet concentration itself can distort aggregation measurements."
+      },
+      {
+        "title": "Recognize agonist patterns",
+        "body": "Ristocetin tests the VWF–GPIb interaction. It can produce agglutination even when ordinary platelet aggregation pathways fail. Compare that response with several agonists rather than identifying a disorder from one tracing. Reduced receptor density by flow supports a quantitative defect. A receptor reaching the surface in normal numbers may still function poorly.\n\nLight transmission changes as platelets aggregate. ATP release reports secretion. Electron microscopy asks whether dense granules were present to release their contents in the first place. These methods answer different questions even when they use material from the same patient.\n\nConsider an apparent exception. A severe fibrinogen deficiency can resemble Glanzmann thrombasthenia because fibrinogen is the bridge between activated receptors. Severe VWF deficiency can resemble Bernard-Soulier syndrome because the binding partner is missing. Check the soluble ligand before concluding that a platelet receptor is defective.",
+        "table": [
+          [
+            "Pattern",
+            "Leading explanation",
+            "Useful follow-up"
+          ],
+          [
+            "Weak ristocetin with giant platelets",
+            "Bernard-Soulier syndrome",
+            "GPIb/IX/V expression and VWF studies"
+          ],
+          [
+            "Only ristocetin preserved",
+            "Glanzmann thrombasthenia",
+            "GPIIb/IIIa testing and fibrinogen"
+          ],
+          [
+            "Missing secondary waves",
+            "Dense granule or release problem",
+            "ATP release and electron microscopy"
+          ],
+          [
+            "Large pale platelets",
+            "Gray platelet syndrome",
+            "Granule assessment"
+          ]
+        ]
+      },
+      {
+        "title": "Separate VWF concentration from function",
+        "body": "Divide platelet-dependent activity by antigen measured in compatible units. A ratio below 0.7 supports disproportionate loss of function in several type 2 variants. Illness and physiological stress can raise circulating VWF. Repeat borderline studies at baseline when clinically appropriate.\n\nLarge multimer loss occurs in both types 2A and 2B. Enhanced low-dose ristocetin responses suggest type 2B or platelet-type disease. Type 2N affects another job entirely. VWF normally protects circulating factor VIII. Defective binding can produce low factor VIII with relatively preserved platelet interaction and resemble hemophilia A."
+      }
+    ],
+    "example": {
+      "prompt": "Baseline VWF antigen is 38 IU/dL and activity is 34 IU/dL. Are the two reduced proportionately?",
+      "solution": "34 ÷ 38 = 0.89. Activity largely tracks antigen, which favors a quantitative pattern. Bleeding history, repeat measurements and additional assays are needed to assign a diagnosis."
+    },
+    "recall": {
+      "prompt": "What does low ATP release with normal dense granule numbers suggest?",
+      "solution": "Stored structures are present. Investigate secretion, activation and medication effects before attributing the result to missing granules."
+    },
+    "sources": [
+      [
+        "Functional Platelet Disorders",
+        "https://arupconsult.com/content/functional-platelet-disorders"
+      ],
+      [
+        "Von Willebrand Disease - VWD",
+        "https://arupconsult.com/content/von-willebrand-disease"
+      ]
+    ]
+  },
+  {
+    "id": "heme-coagulation",
+    "title": "Clotting times and inhibitors",
+    "area": "Hematology",
+    "cases": [
+      "H07",
+      "H08",
+      "H24",
+      "H25"
+    ],
+    "objective": "Use the pattern of prolonged clotting times to decide whether a missing factor, inhibitor or drug merits investigation.",
+    "sections": [
+      {
+        "title": "Map the screening reactions",
+        "body": "The prothrombin time, or PT, uses tissue factor to initiate clotting. Activated partial thromboplastin time, or aPTT, starts through contact activation. The tests share the downstream reactions that produce thrombin and convert fibrinogen to fibrin. A defect affecting a shared component can prolong both results.\n\nUse this map as a laboratory model. It predicts how a plasma assay responds to a missing component more reliably than it predicts whether the patient bleeds. Factor XII deficiency can cause a strikingly prolonged aPTT despite normal surgical hemostasis. A person with a platelet disorder may bleed despite normal PT and aPTT.",
+        "table": [
+          [
+            "PT",
+            "aPTT",
+            "Consider first"
+          ],
+          [
+            "Prolonged",
+            "Normal",
+            "Factor VII, early vitamin K effects or drug interference"
+          ],
+          [
+            "Normal",
+            "Prolonged",
+            "VIII, IX, XI, contact factors, heparin or inhibitor"
+          ],
+          [
+            "Prolonged",
+            "Prolonged",
+            "Common pathway, multiple deficiencies or anticoagulants"
+          ],
+          [
+            "Normal",
+            "Normal",
+            "Platelets, VWF or factor XIII if bleeding persists"
+          ]
+        ]
+      },
+      {
+        "title": "Test the replacement hypothesis",
+        "body": "Confirm specimen quality and review anticoagulant exposure, recent transfusion and factor therapy. A mixing study combines patient plasma with normal pooled plasma. If a missing factor explains the abnormality, the normal plasma may supply enough to shorten the clotting time into the expected range. A sufficiently potent inhibitor can continue to interfere after mixing.\n\nInterpret immediate and incubated results using the laboratory’s validated criteria and controls. Some inhibitors become more apparent over time. Dilution can also mask weak inhibitors. Correction is evidence to guide follow-up factor assays rather than proof of a specific missing factor."
+      },
+      {
+        "title": "Understand the phospholipid paradox",
+        "body": "A lupus anticoagulant can interfere with phospholipid-dependent reactions in a tube while the clinical concern is thrombosis. Medication interference can produce either false positivity or false negativity. Coordinate timing and method selection with the testing service. Do not infer the absence of lupus anticoagulant from negative solid-phase antibody results.\n\nAnticardiolipin and anti-β₂ glycoprotein I assays complement functional testing. Document persistent relevant positivity using samples at least 12 weeks apart. Clinical findings remain essential when evaluating antiphospholipid syndrome."
+      }
+    ],
+    "example": {
+      "prompt": "A patient has postoperative bleeding, a normal PT and a prolonged aPTT that corrects on mixing. Which part of the factor list rises in priority?",
+      "solution": "Investigate VIII, IX and XI because deficiencies can explain both the screen and bleeding. A contact factor defect might explain the tracing without explaining the clinical event. Consider VWF if factor VIII is low."
+    },
+    "recall": {
+      "prompt": "Why could a clot form at the expected time despite deficient factor XIII?",
+      "solution": "The routine endpoint detects initial fibrin formation. Factor XIII stabilizes the resulting clot afterward, so its loss can escape routine screening."
+    },
+    "sources": [
+      [
+        "Prolonged Clotting Time Evaluation",
+        "https://arupconsult.com/content/prolonged-clotting-time-evaluation"
+      ],
+      [
+        "Antiphospholipid Syndrome - APS",
+        "https://arupconsult.com/content/antiphospholipid-syndrome"
+      ],
+      [
+        "Mayo Clinic Laboratories · aPTT and mixing studies",
+        "https://www.mayocliniclabs.com/test-catalog/overview/602172"
+      ],
+      [
+        "Factor XIII Deficiency Testing",
+        "https://arupconsult.com/ati/factor-xiii-deficiency-testing"
+      ]
+    ]
+  },
+  {
+    "id": "heme-consumption",
+    "title": "Thrombocytopenia and thrombosis",
+    "area": "Hematology",
+    "cases": [
+      "H10",
+      "H19",
+      "H20",
+      "H21",
+      "H22",
+      "H23"
+    ],
+    "objective": "Differentiate systemic coagulation activation, microvascular platelet consumption and antibody-mediated platelet activation.",
+    "sections": [
+      {
+        "title": "Start with the direction of change",
+        "body": "A falling platelet count can accompany pathological clotting. Compare the peak or baseline count with the nadir, establish when the decline began and inspect the film. Check for aggregates before reasoning from an apparent reduction. A relative fall can be important even when the absolute count still sits near a reference limit.\n\nIn disseminated intravascular coagulation, widespread thrombin generation uses platelets and coagulation proteins. Fibrin breakdown increases markers such as D-dimer. PT may lengthen as factors are consumed. Inflammation can maintain appreciable fibrinogen despite consumption, so follow the trend and interpret the full profile."
+      },
+      {
+        "title": "Apply the requested scoring framework",
+        "body": "The classic ISTH overt DIC score is used in an appropriate underlying clinical disorder. Assign each component separately and sum the points. A total of five or more supports overt DIC in that framework. Use the local interpretation of fibrin-marker elevation. A numerical D-dimer value alone cannot supply an assay-independent category. The table summarizes the classic scheme. The ISTH published an updated framework in 2025. Use the version specified in the case or local protocol, including its boundary rules for results exactly at a cutoff.",
+        "table": [
+          [
+            "Component",
+            "Lower score",
+            "Higher score"
+          ],
+          [
+            "Platelets × 10⁹/L",
+            "Above 100 earns 0",
+            "50–100 earns 1, below 50 earns 2"
+          ],
+          [
+            "Fibrin marker",
+            "No increase earns 0",
+            "Moderate earns 2, strong earns 3"
+          ],
+          [
+            "PT prolongation",
+            "Below 3 seconds earns 0",
+            "3–6 earns 1, above 6 earns 2"
+          ],
+          [
+            "Fibrinogen",
+            "Above 1 g/L earns 0",
+            "Below 1 g/L earns 1"
+          ]
+        ]
+      },
+      {
+        "title": "Distinguish microangiopathy from factor consumption",
+        "body": "Fragmentation with thrombocytopenia and relatively preserved clotting times raises concern for a thrombotic microangiopathy. ADAMTS13 normally processes large VWF multimers. Severe deficiency permits platelet-rich microvascular obstruction. Activity below 10% strongly supports TTP in the appropriate setting. An inhibitor or specific antibody supports an immune cause.\n\nCollect pretreatment plasma whenever possible because plasma exchange can supply enzyme and alter the result. Urgent care for suspected TTP should not wait for reference laboratory reporting. Renal injury and preceding diarrhea alone cannot reliably distinguish all microangiopathies."
+      },
+      {
+        "title": "Evaluate heparin exposure",
+        "body": "For suspected HIT, the 4Ts integrate magnitude of platelet decline, timing, thrombosis and competing explanations. Intermediate or high probability generally warrants laboratory evaluation. Antibodies that bind PF4–heparin complexes on an immunoassay may not activate platelets. A functional assay such as serotonin release tests that additional property."
+      }
+    ],
+    "example": {
+      "prompt": "Platelets fall from 360 to 162 × 10⁹/L after heparin exposure. Is the fall below 50% because the count remains above 150?",
+      "solution": "The decline is 198 ÷ 360 × 100 = 55%. The magnitude is substantial. Timing, thrombosis and alternative causes still determine the overall probability."
+    },
+    "recall": {
+      "prompt": "Which DIC result should be scored when PT is 18 seconds and the relevant control is 13 seconds?",
+      "solution": "Use prolongation above control. The difference is five seconds, worth one point under the classic scheme."
+    },
+    "sources": [
+      [
+        "Prolonged Clotting Time Evaluation",
+        "https://arupconsult.com/content/prolonged-clotting-time-evaluation"
+      ],
+      [
+        "Hemolytic Anemias",
+        "https://arupconsult.com/content/hemolytic-anemias"
+      ],
+      [
+        "Heparin-Induced Thrombocytopenia - HIT",
+        "https://arupconsult.com/content/heparin-induced-thrombocytopenia"
+      ],
+      [
+        "Disseminated Intravascular Coagulation - DIC",
+        "https://arupconsult.com/content/disseminated-intravascular-coagulation"
+      ],
+      [
+        "Thrombotic Microangiopathies - Thrombotic Thrombocytopenic Purpura and Hemolytic Uremic Syndrome",
+        "https://arupconsult.com/content/thrombotic-microangiopathies"
+      ],
+      [
+        "ISTH SSC · Updated DIC definition and scoring, 2025",
+        "https://pubmed.ncbi.nlm.nih.gov/40216223/"
+      ]
+    ]
+  },
+  {
+    "id": "heme-mpn",
+    "title": "Myeloproliferative neoplasms",
+    "area": "Hematology",
+    "cases": [
+      "H09",
+      "H26",
+      "H27",
+      "H28",
+      "H29"
+    ],
+    "objective": "Choose molecular and marrow studies that distinguish a proliferating clone from a reactive count change.",
+    "sections": [
+      {
+        "title": "Characterize the dominant lineage",
+        "body": "A persistently abnormal count is a starting observation. Establish whether the increase involves granulocytes, red cells, platelets or several lineages. Review earlier counts, the blood film and potential reactive explanations. A transient rise during inflammation and a sustained rise with splenomegaly carry different implications. Marrow morphology and genetic evidence let the laboratory test whether the expansion represents a clonal process.\n\nIn chronic myeloid leukemia, granulocytes can span a range of maturation stages in peripheral blood. A left shift accompanied by basophilia and splenomegaly raises suspicion. Demonstrating BCR::ABL1 addresses the defining molecular event. A conventional karyotype also surveys other chromosome abnormalities. A failed metaphase study is technically uninformative. Interphase FISH or an appropriate transcript assay can provide complementary evidence."
+      },
+      {
+        "title": "Direct the molecular workup",
+        "body": "After CML has been considered, the dominant phenotype guides testing for other classic myeloproliferative neoplasms. JAK2 V617F occurs across polycythemia vera, essential thrombocythemia and primary myelofibrosis. The same positive result therefore has several possible interpretations. Review marrow architecture and the pattern of blood production before assigning a subtype.\n\nA targeted negative assay excludes only the covered variant within the assay’s sensitivity. A broader myeloid panel can help identify clonal changes in selected cases negative for common drivers. Interpret each finding in the clinical and morphologic context.",
+        "table": [
+          [
+            "Presentation",
+            "Focused initial question",
+            "If unresolved"
+          ],
+          [
+            "Granulocytosis with basophilia",
+            "Is BCR::ABL1 present?",
+            "Check method coverage and alternative drivers"
+          ],
+          [
+            "Persistent erythrocytosis",
+            "Is JAK2 V617F present?",
+            "Evaluate JAK2 exon 12 if PV remains likely"
+          ],
+          [
+            "Persistent thrombocytosis",
+            "Is a common MPN driver present?",
+            "Consider CALR and MPL after negative V617F"
+          ],
+          [
+            "Suspected fibrotic progression",
+            "Has stromal fibrosis increased?",
+            "Review stained core biopsy and prior material"
+          ]
+        ]
+      },
+      {
+        "title": "Choose tissue for the question",
+        "body": "The aspirate supplies individual cells for cytologic examination and can show storage iron and ring sideroblasts with appropriate staining. A core preserves relationships among cells, supporting structures and marrow spaces. Reticulin and trichrome stains help assess fibrosis. A scant aspirate does not substitute for a defensible fibrosis grade.\n\nA useful distinction during follow-up is the difference between persistence of a molecular driver and progression of the tissue process. Finding the same driver on a later blood sample does not establish that the marrow has become more fibrotic. Compare architecture, fibrosis grade and clinical findings over time."
+      },
+      {
+        "title": "Read the response scale",
+        "body": "For a patient with a standard BCR::ABL1 transcript in chronic myeloid leukemia, serial values on the International Scale measure molecular response. The percentages in the table refer to disease burden on that scale. The second requirement is enough control material to support the claimed depth. These minima apply when ABL1 is the control gene. A different control uses different minima.\n\nFor example, a result of 0.006% with 40,000 ABL1 transcripts meets MR4. Its disease signal exceeds the MR4.5 cutoff even though the control count is adequate for that level. An undetectable signal alone cannot establish a specific depth.",
+        "table": [
+          [
+            "Response",
+            "BCR::ABL1 on the International Scale",
+            "Minimum ABL1 transcripts"
+          ],
+          [
+            "Major response (MR3)",
+            "≤0.1%",
+            "10,000"
+          ],
+          [
+            "MR4",
+            "≤0.01%",
+            "10,000"
+          ],
+          [
+            "MR4.5",
+            "≤0.0032%",
+            "32,000"
+          ],
+          [
+            "MR5",
+            "≤0.001%",
+            "100,000"
+          ]
+        ]
+      }
+    ],
+    "example": {
+      "prompt": "Two unrelated patients have negative JAK2 V617F assays. One has sustained erythrocytosis and low erythropoietin. The other has unexplained thrombocytosis and atypical megakaryocytes. Should the same single-gene reflex be used?",
+      "solution": "The erythrocytosis phenotype raises the relevance of JAK2 exon 12. The megakaryocytic presentation supports CALR and MPL evaluation. A validated panel may cover all three targets at once."
+    },
+    "recall": {
+      "prompt": "Why does a negative chromosome study with no analyzable metaphases fail to exclude CML?",
+      "solution": "No chromosome spreads were available for assessment. The defining fusion could still be demonstrated using a method that works on interphase nuclei or RNA."
+    },
+    "sources": [
+      [
+        "ARUP · Chronic myeloid leukemia",
+        "https://arupconsult.com/content/chronic-myelogenous-leukemia"
+      ],
+      [
+        "Myeloproliferative Neoplasms - MPNs",
+        "https://arupconsult.com/content/myeloproliferative-neoplasms"
+      ],
+      [
+        "European LeukemiaNet · 2025 CML recommendations",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC12310532/"
+      ]
+    ]
+  },
+  {
+    "id": "heme-acute",
+    "title": "Acute leukemia testing",
+    "area": "Hematology",
+    "cases": [
+      "H34",
+      "H35",
+      "H36",
+      "H37",
+      "H38",
+      "H39"
+    ],
+    "objective": "Connect blast morphology, lineage and chromosome findings to an appropriate molecular confirmation or monitoring method.",
+    "sections": [
+      {
+        "title": "Preserve informative material",
+        "body": "Acute leukemia testing must address several distinct questions early. How many abnormal precursors are present? Which lineage do they represent? Is there a defining genetic alteration? Which finding can be followed after treatment? No single result answers all four questions.\n\nAspirate morphology supports blast enumeration and evaluation of differentiation. Flow cytometry identifies abnormal combinations of antigens and helps establish lineage. Cytogenetic and molecular methods characterize the clone. Coordinate collection so viable material reaches the tests that need intact cells. When few abnormal cells circulate, a representative marrow sample may contain far more target material than blood."
+      },
+      {
+        "title": "Translate chromosome notation",
+        "body": "Read the chromosome numbers and breakpoints before choosing a gene-specific test. A rearrangement can put parts of different genes together, producing a recognizable transcript. The chromosome observation can suggest a target, while molecular confirmation demonstrates the particular fusion being measured.\n\nDo not assign lineage solely from a familiar gene pair. BCR::ABL1 can occur in distinct disease contexts. Current classification systems also treat some defining abnormalities differently when blast counts are low. Identify the framework used before applying a threshold.",
+        "table": [
+          [
+            "Chromosome clue",
+            "Expected target",
+            "Interpretive use"
+          ],
+          [
+            "t(8;21)",
+            "RUNX1::RUNX1T1",
+            "Myeloid leukemia classification"
+          ],
+          [
+            "inv(16) or t(16;16) at relevant bands",
+            "CBFB::MYH11",
+            "Myeloid leukemia classification"
+          ],
+          [
+            "t(15;17) at typical bands",
+            "PML::RARA",
+            "Acute promyelocytic leukemia evaluation"
+          ],
+          [
+            "t(9;22)",
+            "BCR::ABL1",
+            "Interpret with clinical history and lineage"
+          ]
+        ]
+      },
+      {
+        "title": "Understand what a negative test excludes",
+        "body": "Conventional chromosome analysis surveys the genome at the resolution of banding and depends on dividing cells. FISH examines selected targets and can reveal cryptic abnormalities such as ETV6::RUNX1. A copy-number array can identify focal gains or losses without metaphases. A balanced exchange may leave copy number intact.\n\nMeasurable residual disease assessment looks for a much smaller population after treatment. An informative diagnostic immunophenotype or validated quantitative molecular target provides a baseline. A normal-looking differential may coexist with detectable residual disease. Compare results obtained with compatible methods and sensitivity.\n\nBefore interpreting an undetectable follow-up transcript, compare the assay target with the fusion documented at diagnosis. A negative result on an assay aimed at a different transcript provides no evidence of response. Also confirm the tested specimen contained enough suitable material to achieve the stated detection limit."
+      }
+    ],
+    "example": {
+      "prompt": "A laboratory detects t(9;22) in a B-lineage blast population. Can a normal copy-number array overturn the finding? What could support subsequent monitoring?",
+      "solution": "A balanced exchange can escape copy-number testing. Confirm BCR::ABL1 with a suitable fusion assay and identify the transcript form. An appropriate quantitative assay may then monitor that target alongside the disease-specific protocol."
+    },
+    "recall": {
+      "prompt": "Why retain diagnostic flow findings after a fusion transcript is identified?",
+      "solution": "The abnormal antigen pattern can provide a complementary monitoring strategy and preserves evidence of the original lineage and phenotype."
+    },
+    "sources": [
+      [
+        "Acute Myeloid Leukemia - AML",
+        "https://arupconsult.com/content/acute-myeloid-leukemia"
+      ],
+      [
+        "Acute Lymphoblastic Leukemia - ALL",
+        "https://arupconsult.com/content/acute-lymphoblastic-leukemia"
+      ]
+    ]
+  },
+  {
+    "id": "heme-lymphoid",
+    "title": "B-cell and plasma cell disorders",
+    "area": "Hematology",
+    "cases": [
+      "H30",
+      "H31",
+      "H32",
+      "H33",
+      "H40",
+      "H41",
+      "H42"
+    ],
+    "objective": "Distinguish enumeration of a cellular clone from detection and characterization of its secreted protein.",
+    "sections": [
+      {
+        "title": "Count the population that matters",
+        "body": "A total lymphocyte count includes both clonal and nonclonal cells. Flow cytometry can identify a B-cell population by its antigen pattern and restricted light-chain expression. Converting a percentage into an absolute count requires knowing the denominator. A percentage of lymphocytes must be applied to the absolute lymphocyte count. A percentage of total leukocytes requires the total white count.\n\nFor an established CLL-type phenotype, a circulating clonal B-cell concentration of at least 5 × 10⁹/L sustained for at least three months is an important diagnostic boundary. Below that concentration, investigate lymphadenopathy, splenomegaly and disease-related cytopenias. An asymptomatic small clone without other disease findings may represent monoclonal B-cell lymphocytosis. In a patient with enlarged nodes, tissue examination can instead establish small lymphocytic lymphoma."
+      },
+      {
+        "title": "Separate identity from prognosis",
+        "body": "An unusual CD5-positive B-cell phenotype can require exclusion of mantle cell lymphoma. Testing for the IGH::CCND1 rearrangement addresses that differential. After CLL is established, IGHV sequence status, TP53 findings and chromosome abnormalities can inform prognosis and treatment planning. Each test answers a different question. Deletion testing at a locus does not exclude a sequence variant in a retained copy.\n\nFor example, a FISH probe can detect loss of 17p while sequencing can reveal a smaller alteration within TP53. A retained FISH signal says the probe target is present. It cannot establish that every nucleotide of the gene retains its usual sequence."
+      },
+      {
+        "title": "Examine the protein compartment",
+        "body": "A plasma cell clone can produce intact immunoglobulin, free light chains or relatively little circulating protein. Serum protein electrophoresis separates proteins and permits measurement of a discrete peak. Immunofixation applies specific antisera to characterize a band. The serum free light-chain assay measures unbound kappa and lambda chains. A normal ratio cannot exclude every clone secreting intact immunoglobulin.\n\nWhen light-chain amyloidosis is suspected, low protein abundance matters. Urine electrophoresis and immunofixation can complement serum studies. A discrete monoclonal protein alone cannot determine whether the underlying disorder is symptomatic myeloma.",
+        "table": [
+          [
+            "Question",
+            "Test",
+            "Important limitation"
+          ],
+          [
+            "Is a circulating B-cell population clonal?",
+            "Flow immunophenotyping",
+            "Requires representative cells"
+          ],
+          [
+            "How large is the serum peak?",
+            "Electrophoresis",
+            "Small components may escape detection"
+          ],
+          [
+            "Which heavy and light chains form the band?",
+            "Immunofixation",
+            "Primarily qualitative"
+          ],
+          [
+            "Are unbound chains increased disproportionately?",
+            "Serum free light chains",
+            "Does not type an intact band"
+          ]
+        ]
+      }
+    ],
+    "example": {
+      "prompt": "WBC is 18 × 10⁹/L. Lymphocytes constitute 50% of leukocytes, and 60% of lymphocytes belong to a CLL-like clone. What is its concentration?",
+      "solution": "18 × 0.50 × 0.60 = 5.4 × 10⁹/L. The count crosses the numerical boundary. Confirm persistence, phenotype and clinical context before assigning the diagnosis."
+    },
+    "recall": {
+      "prompt": "Why might total serum IgA be elevated without a monoclonal IgA band?",
+      "solution": "Quantitative measurement includes immunoglobulin produced by many different clones. Electrophoretic restriction and specific typing address whether a single protein predominates."
+    },
+    "sources": [
+      [
+        "Chronic Lymphocytic Leukemia - CLL",
+        "https://arupconsult.com/content/chronic-lymphocytic-leukemia"
+      ],
+      [
+        "Plasma Cell Dyscrasias",
+        "https://arupconsult.com/content/plasma-cell-dyscrasias"
+      ]
+    ]
+  },
+  {
+    "id": "blood-grouping",
+    "title": "ABO and D discrepancies",
+    "area": "Blood banking",
+    "cases": [
+      "B01",
+      "B11",
+      "B12",
+      "B13",
+      "B14",
+      "B41",
+      "B42"
+    ],
+    "objective": "Locate an unexpected reaction in the correct specimen fraction and distinguish donor labeling from recipient testing.",
+    "sections": [
+      {
+        "title": "Predict the reaction before naming the group",
+        "body": "Forward grouping uses known reagent antibodies to interrogate antigens on the patient’s red cells. Reverse grouping uses reagent cells of known type to interrogate antibodies in the plasma. Write the expected pair of results for each half. An unexplained missing reaction deserves the same attention as an unexpected positive.\n\nThe usual adult pattern depends on development of naturally occurring ABO antibodies. Reverse grouping has important limitations in young infants because circulating antibody can be maternal. Age, immune deficiency and hematopoietic transplantation can explain why an expected adult reaction is weak or missing.",
+        "table": [
+          [
+            "Adult group",
+            "Forward anti-A / anti-B",
+            "Reverse A₁ / B cells"
+          ],
+          [
+            "O",
+            "Negative / negative",
+            "Positive / positive"
+          ],
+          [
+            "A",
+            "Positive / negative",
+            "Negative / positive"
+          ],
+          [
+            "B",
+            "Negative / positive",
+            "Positive / negative"
+          ],
+          [
+            "AB",
+            "Positive / positive",
+            "Negative / negative"
+          ]
+        ]
+      },
+      {
+        "title": "Localize the discrepancy",
+        "body": "Check identity, reagents, controls and previous results before invoking rare biology. In weak reverse grouping, increasing the plasma-to-cell ratio under a validated procedure may improve detection. In a reverse group with additional reactions, consider a cold-reactive antibody. If its specificity is known, selected reverse cells lacking the interfering antigen can preserve ABO discrimination.\n\nA mixed-field reaction contains agglutinated cells alongside free cells. It differs from a uniformly weak reaction. Review recent transfusions and transplants for evidence of two cell populations. A positive reagent control undermines a simple positive typing interpretation. The DAT can help determine whether the patient’s cells are already coated with immunoglobulin."
+      },
+      {
+        "title": "Apply the right labeling question",
+        "body": "Under US 21 CFR 640.5, whole blood donor classification requires at least two ABO grouping tests. Tests using different methods or different lots of antisera must agree before issue. A discrepant result requires resolution even when one reaction appears stronger.\n\nWhen donor anti-D typing is initially negative, further testing must include weak D evaluation. A donor unit with a positive confirmatory D result is labeled Rh positive. This protects D-negative recipients against unrecognized antigen exposure. A separate question arises when a patient has weak or discrepant D reactions. In that setting RHD genotyping can clarify the variant."
+      }
+    ],
+    "example": {
+      "prompt": "An adult’s cells react only with anti-B. Plasma reacts strongly with A₁ cells and weakly with B and group O cells. Which part is unexpected?",
+      "solution": "The forward group predicts B and plasma anti-A explains the A₁ reaction. Reactivity with both B and O cells suggests another antibody. Investigate the shared target before finalizing the group."
+    },
+    "recall": {
+      "prompt": "Why might lowering the incubation temperature make one reverse discrepancy better and another worse?",
+      "solution": "It can enhance weak expected reactions but also strengthen interfering cold antibodies. Identify whether a reaction is missing or additional before changing the method."
+    },
+    "sources": [
+      [
+        "Pretransfusion specimen collection and compatibility testing",
+        "https://www.lifeblood.com.au/health-professionals/clinical-practice/transfusion-process/pretransfusion-specimen-collection-compatibility-testing"
+      ],
+      [
+        "JPAC · Red cell pretransfusion testing",
+        "https://www.jpac.org.uk/guidelines/red-book/chapters/13/13-3/"
+      ],
+      [
+        "21 CFR § 640.5 - Testing the blood.",
+        "https://www.law.cornell.edu/cfr/text/21/640.5"
+      ],
+      [
+        "Recognizing and resolving ABO discrepancies.",
+        "https://pubmed.ncbi.nlm.nih.gov/28657767/"
+      ]
+    ]
+  },
+  {
+    "id": "blood-compatibility",
+    "title": "Compatibility and emergency release",
+    "area": "Blood banking",
+    "cases": [
+      "B02",
+      "B03",
+      "B04",
+      "B35",
+      "B51",
+      "B57",
+      "B58",
+      "B59",
+      "B60"
+    ],
+    "objective": "Select a compatible component by mapping donor and recipient antigens and antibodies in the direction of exposure.",
+    "sections": [
+      {
+        "title": "Reverse the direction for plasma",
+        "body": "For a red cell transfusion, ask which antigens the donor cells carry and which antibodies can attack them in recipient plasma. For plasma transfusion, ask which donor antibodies could attack recipient cells. This change in direction explains why a group O red cell unit and a group AB plasma unit can each be broadly useful.\n\nThe table describes standard ABO compatibility. Some emergency protocols use qualified low-titer group A plasma before typing is complete. Follow the policy stated in the problem. Group O cells still carry many non-ABO antigens.",
+        "table": [
+          [
+            "Recipient",
+            "Routine ABO-compatible red cells",
+            "Routine ABO-compatible plasma"
+          ],
+          [
+            "O",
+            "O",
+            "O, A, B or AB"
+          ],
+          [
+            "A",
+            "A or O",
+            "A or AB"
+          ],
+          [
+            "B",
+            "B or O",
+            "B or AB"
+          ],
+          [
+            "AB",
+            "AB, A, B or O",
+            "AB"
+          ]
+        ]
+      },
+      {
+        "title": "Add antibody history",
+        "body": "The antibody screen samples reagent cells. A serologic crossmatch examines a particular donor’s cells against recipient plasma. An electronic crossmatch uses validated logic instead of mixing specimens and requires eligibility checks. A current negative screen alone is inadequate when a clinically significant antibody was previously documented.\n\nSelect cells lacking all relevant antigens. For planning, multiply independent antigen-negative proportions among otherwise suitable units. Linked antigens or selected inventory can invalidate independence. An expected yield is a planning estimate, never a promise that the next units will qualify."
+      },
+      {
+        "title": "Separate emergency status from compatibility",
+        "body": "When time prevents full testing, the release record must accurately describe what has been completed. Group-specific red cells can still be uncrossmatched. Group O D-negative supplies are commonly prioritized for patients at greatest risk from D sensitization. Exact allocation criteria differ by service. Obtain a suitable specimen as early as feasible and continue compatibility testing.\n\nDuring ABO-incompatible hematopoietic transplantation, consider both the recipient and emerging donor populations. In major mismatch the recipient has antibodies against donor red cells. In minor mismatch donor-derived antibodies can target recipient cells. Bidirectional mismatch creates both hazards. Use transplant-phase guidance for switching products."
+      }
+    ],
+    "example": {
+      "prompt": "A group B recipient receives a group A hematopoietic graft. During transition, which red cell and plasma groups avoid both A and B interactions?",
+      "solution": "Group O red cells lack both A and B. AB plasma supplies neither anti-A nor anti-B. This combination avoids the major ABO interaction in both directions during transition. Platelet selection and later transitions follow the transplant service’s protocol."
+    },
+    "recall": {
+      "prompt": "Why would an emergency group-specific issue still require follow-up after correct ABO assignment?",
+      "solution": "ABO assignment does not address every clinically important alloantibody or document completion of donor-specific compatibility testing."
+    },
+    "sources": [
+      [
+        "FDA · Computer crossmatch guidance",
+        "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/computer-crossmatch-computerized-analysis-compatibility-between-donors-cell-type-and-recipients"
+      ],
+      [
+        "FDA · Blood establishment inspection program",
+        "https://www.fda.gov/media/84887/download#page=59"
+      ],
+      [
+        "Pretransfusion specimen collection and compatibility testing",
+        "https://www.lifeblood.com.au/health-professionals/clinical-practice/transfusion-process/pretransfusion-specimen-collection-compatibility-testing"
+      ],
+      [
+        "Component compatibility",
+        "https://www.lifeblood.com.au/health-professionals/products/component-compatibility"
+      ],
+      [
+        "Emergency provision of red cells",
+        "https://www.lifeblood.com.au/health-professionals/inventory-management/emergency-provision-of-red-cells"
+      ],
+      [
+        "ABO-Mismatched Allogeneic Hematopoietic Stem Cell Transplantation",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4797460/"
+      ]
+    ]
+  },
+  {
+    "id": "blood-panels",
+    "title": "Antibody identification panels",
+    "area": "Blood banking",
+    "cases": [
+      "B15",
+      "B16",
+      "B17",
+      "B18",
+      "B19",
+      "B20"
+    ],
+    "objective": "Build a panel investigation that separates correlated antigens and tests competing antibody explanations.",
+    "sections": [
+      {
+        "title": "Read a panel as a set of comparisons",
+        "body": "Each row represents a red cell sample with a documented antigen profile. The observed reaction tells you that something on that cell may be recognized under the test conditions. A reactive cell carrying several antigens cannot by itself reveal which antigen matters. A nonreactive cell carrying a candidate antigen provides useful evidence only if expression and test sensitivity are adequate.\n\nReview the reaction phase, strength, autocontrol and previous antibodies. Determine which antigens the patient is likely to lack. Recent transfusion can mix native and donor phenotypes, and antibody coating can complicate some typing methods. Genotyping can help establish an inherited profile in these circumstances."
+      },
+      {
+        "title": "Design a discriminating comparison",
+        "body": "Suppose two candidate targets X and Y occur together on all reactive screening cells. Choose cells expressing one target at a time while controlling other plausible targets. Keep a cell lacking both as a check for additional reactivity. This exercise assumes reliable expression and independent antibody detection.\n\nA matching pattern suggests a hypothesis. Confirm by the required independent cells and controls under the laboratory procedure. Continue examining unexplained reactions even after identifying one clinically important antibody. An attractive initial answer can conceal a second specificity.",
+        "table": [
+          [
+            "Selected cell",
+            "Anti-X alone",
+            "Anti-Y alone",
+            "Both antibodies"
+          ],
+          [
+            "X positive, Y negative",
+            "Reactive",
+            "Nonreactive",
+            "Reactive"
+          ],
+          [
+            "X negative, Y positive",
+            "Nonreactive",
+            "Reactive",
+            "Reactive"
+          ],
+          [
+            "Both positive",
+            "Reactive",
+            "Reactive",
+            "Reactive"
+          ],
+          [
+            "Both negative",
+            "Nonreactive",
+            "Nonreactive",
+            "Nonreactive"
+          ]
+        ]
+      },
+      {
+        "title": "Recognize frequency clues",
+        "body": "Uniform reactivity with routine panel cells and a negative autocontrol can suggest an antibody against a high-frequency antigen. Test suitable rare cells lacking the suspected target and investigate the patient’s corresponding antigen status. A mixture of common antibodies can imitate broad reactivity.\n\nThe opposite pattern also matters. A routine screen can miss an antibody to a low-frequency antigen carried by a single incompatible donor. Investigate that donor and selected antigen-positive cells. Weak variable reactions through substantial dilution can suggest a high-titer low-avidity pattern. In specialized investigations, pooled AB plasma can neutralize anti-Chido or anti-Rodgers. A parallel dilution control helps distinguish inhibition from loss of weak reactivity through dilution alone."
+      }
+    ],
+    "example": {
+      "prompt": "Cells carrying X alone react. Cells carrying Y alone do not. A cell lacking both reacts unexpectedly. Can anti-X explain everything?",
+      "solution": "Anti-X accounts for the X-only reaction but leaves the double-negative cell unexplained. Recheck technical validity and examine other antigens shared by the unexplained reactive cells."
+    },
+    "recall": {
+      "prompt": "Why does testing ten more X-positive, Y-positive cells add little to the X-versus-Y question?",
+      "solution": "The competing hypotheses predict the same result on that combination. Cells that separate the two targets supply more information."
+    },
+    "sources": [
+      [
+        "JPAC · Red cell pretransfusion testing",
+        "https://www.jpac.org.uk/guidelines/red-book/chapters/13/13-3/"
+      ]
+    ]
+  },
+  {
+    "id": "blood-interference",
+    "title": "Adsorption and drug interference",
+    "area": "Blood banking",
+    "cases": [
+      "B21",
+      "B22",
+      "B23",
+      "B27",
+      "B28"
+    ],
+    "objective": "Explain what each serologic modification removes and which antibodies might become harder to detect.",
+    "sections": [
+      {
+        "title": "Define the interference",
+        "body": "Broad reactivity can arise from an autoantibody, a therapeutic antibody, an alloantibody to a common target or several antibodies together. Review transfusion history, medication dates, prior antibody records, autocontrol and DAT findings. The main analytical risk is that the dominant reaction hides another clinically important specificity.\n\nAdsorption brings plasma into contact with cells selected to bind unwanted antibody. Remove the cells and examine the remaining plasma. The most useful question is which target antigens were present on the adsorbing cells. Antibodies to those targets can be depleted together."
+      },
+      {
+        "title": "Choose the cell population",
+        "body": "Autoadsorption uses the patient’s own prepared cells. With an appropriate transfusion history and enough cells, this can remove self-reactivity while preserving antibodies against foreign antigens absent from those cells. Recent donor cells in the sample could inadvertently remove the very alloantibody being sought.\n\nAlloadsorption uses selected donor populations. Comparing several differently typed adsorbing cells can help resolve a mixture. If all carry the same high-frequency antigen, each can remove the corresponding antibody. A negative postadsorption screen requires interpretation in light of that shared blind spot.",
+        "table": [
+          [
+            "Modification",
+            "Intended effect",
+            "Potential limitation"
+          ],
+          [
+            "Autoadsorption",
+            "Remove self-reactivity",
+            "Circulating donor cells may bind alloantibody"
+          ],
+          [
+            "Selected donor adsorption",
+            "Separate overlapping reactions",
+            "Shared targets may disappear from every aliquot"
+          ],
+          [
+            "DTT on reagent cells",
+            "Reduce anti-CD38 interference",
+            "Kell antigens are destroyed"
+          ],
+          [
+            "Validated warm technique",
+            "Reduce cold reactivity",
+            "Requires suitable controls and method review"
+          ]
+        ]
+      },
+      {
+        "title": "Distinguish the treated material",
+        "body": "Anti-CD38 therapies can make reagent cells react broadly during indirect antiglobulin testing. Obtaining baseline testing and communicating treatment history can prevent delays. Dithiothreitol treatment of reagent cells reduces interference but also destroys susceptible antigens. A negative treated-cell screen does not exclude anti-K. AABB guidance specifies K-negative units unless the patient is known to be K positive.\n\nCold-reactive anti-M may be stronger by gel than saline tube testing. A validated tube IAT can help assess compatibility at 37°C. Canadian Blood Services specifically recommends M-negative red cells for patients with sickle cell disease and anti-M. Identify the patient context before applying a general rule."
+      }
+    ],
+    "example": {
+      "prompt": "Two plasma aliquots undergo adsorption. One donor expresses X, the other lacks X. Only the second aliquot remains reactive with X-positive indicator cells. What does that suggest?",
+      "solution": "The X-positive adsorber could have removed anti-X. Persistence after the X-negative adsorption supports that specificity. Confirm with additional controls and appropriately selected cells."
+    },
+    "recall": {
+      "prompt": "Why record whether a reagent treated plasma or test cells?",
+      "solution": "Plasma treatment can alter antibodies. Reagent cell treatment can alter antigen expression. A vanishing reaction has a different meaning in each case."
+    },
+    "sources": [
+      [
+        "JPAC · Red cell pretransfusion testing",
+        "https://www.jpac.org.uk/guidelines/red-book/chapters/13/13-3/"
+      ],
+      [
+        "AABB · Managing anti-CD38 interference",
+        "https://www.aabb.org/docs/default-source/default-document-library/resources/association-bulletins/ab16-02-revised.pdf#page=3"
+      ],
+      [
+        "Serological best practices",
+        "https://professionaleducation.blood.ca/en/transfusion/best-practices/serological-best-practices"
+      ]
+    ]
+  },
+  {
+    "id": "blood-antigens",
+    "title": "Kidd, Duffy and Kell systems",
+    "area": "Blood banking",
+    "cases": [
+      "B24",
+      "B25",
+      "B26"
+    ],
+    "objective": "Connect the molecular role of a membrane protein with unexpected blood group results.",
+    "sections": [
+      {
+        "title": "Distinguish a missing epitope from a missing protein",
+        "body": "An antibody recognizes a particular feature of a cell surface molecule. Two inherited versions of a protein may display different features, while both retain a third shared structure. Loss of the entire protein can remove several targets at once. Conversely, an intact coding sequence can remain silent in one cell lineage. These possibilities explain why apparently simple negative typings sometimes require molecular investigation.\n\nKidd illustrates the shared-target problem. Its protein transports urea in red cells and the kidney. Ordinary Jkᵃ-positive or Jkᵇ-positive cells also express Jk3. A person lacking the Kidd protein may form anti-Jk3 after exposure. Selecting only cells negative for Jkᵃ would leave the common target on cells expressing Jkᵇ.\n\nThe transport function provides another clue. Kidd-null erythrocytes resist rapid lysis in concentrated urea because urea enters them slowly. Functional observations can suggest a rare phenotype, but compatible transfusion planning requires appropriate confirmation. Historical Kidd antibodies remain important because weak or undetectable reactivity can precede delayed hemolysis after re-exposure."
+      },
+      {
+        "title": "Look beyond the coding sequence",
+        "body": "Duffy is a receptor expressed on erythrocytes and other cells. An erythroid promoter variant can prevent a functional FYB coding sequence from producing detectable Fyᵇ on red cells while expression persists elsewhere. A limited molecular assay reading only the coding region can therefore predict an antigen that serology fails to find.",
+        "table": [
+          [
+            "System",
+            "Biological clue",
+            "Interpretive trap"
+          ],
+          [
+            "Kidd",
+            "Urea transport",
+            "A cell missing Jkᵃ can retain Jk3"
+          ],
+          [
+            "Duffy",
+            "Lineage-specific expression",
+            "An intact coding allele may be silent in red cells"
+          ],
+          [
+            "Kell and Kx",
+            "Linked membrane proteins",
+            "Loss of one protein can affect the other"
+          ]
+        ]
+      },
+      {
+        "title": "Recognize linked proteins",
+        "body": "Kell is covalently linked to the XK protein carrying Kx. Absence of Kx can weaken Kell expression. In McLeod syndrome, an unusual blood group pattern can accompany acanthocytes and neurological findings. Distinguish this association from isolated absence of a particular Kell antigen such as K. A routine K-negative result is common and says little about the whole complex."
+      }
+    ],
+    "example": {
+      "prompt": "A panel suggests a shared high-frequency determinant. The patient lacks both common Kidd antigens, and plasma reacts with Jk(a+b−) and Jk(a−b+) cells. Which comparison adds information?",
+      "solution": "Include confirmed Jk(a−b−) cells. Loss of reactivity with these rare cells supports investigation of anti-Jk3. Exclude additional antibodies before assigning compatibility."
+    },
+    "recall": {
+      "prompt": "Why can DNA testing and red cell serology both be technically correct despite different predictions?",
+      "solution": "They may interrogate different levels of expression. A coding sequence can be present even when an erythroid regulatory variant prevents production of the antigen on circulating cells."
+    },
+    "sources": [
+      [
+        "The Kidd (JK) Blood Group System.",
+        "https://pubmed.ncbi.nlm.nih.gov/28065763/"
+      ],
+      [
+        "Erythroid urea transporter deficiency due to novel JKnull alleles.",
+        "https://pubmed.ncbi.nlm.nih.gov/18028269/"
+      ],
+      [
+        "Tournamille et al. · Erythroid Duffy gene regulation",
+        "https://pubmed.ncbi.nlm.nih.gov/7663520/"
+      ],
+      [
+        "The Kell blood group system: Kell and XK membrane proteins.",
+        "https://pubmed.ncbi.nlm.nih.gov/10791880/"
+      ],
+      [
+        "McLeod syndrome · XK phenotype and neurologic findings",
+        "https://pubmed.ncbi.nlm.nih.gov/11261514/"
+      ],
+      [
+        "Delayed haemolytic transfusion reactions (DHTR)",
+        "https://www.lifeblood.com.au/health-professionals/clinical-practice/adverse-events/DHTR"
+      ]
+    ]
+  },
+  {
+    "id": "blood-pregnancy",
+    "title": "Fetal risk and Rh immune globulin",
+    "area": "Blood banking",
+    "cases": [
+      "B52",
+      "B53",
+      "B54",
+      "B55",
+      "B56"
+    ],
+    "objective": "Identify pregnancies at risk of alloimmune anemia and distinguish antibody assessment from prophylaxis calculations.",
+    "sections": [
+      {
+        "title": "Trace the antigen across the placenta",
+        "body": "Maternal IgG can enter the fetal circulation. An antibody can affect fetal erythrocytes when the fetus expresses its corresponding target. Confirm the maternal specificity and consider inheritance before predicting disease. If a mother lacks a target encoded by a single allele and the other genetic parent carries one expressing and one nonexpressing allele, each pregnancy has a one-half probability of inheriting that target.\n\nAntigen inheritance establishes susceptibility, not severity. Appropriate fetal genotyping can clarify risk when parental status leaves the outcome uncertain. A prior affected pregnancy, the specificity and changes over time can influence assessment. Compare serial titers obtained by comparable methods. Anti-K deserves special care because suppression of erythroid production can contribute to anemia and the titer may correlate poorly with severity."
+      },
+      {
+        "title": "Separate sensitization from prevention",
+        "body": "Rh immune globulin, abbreviated RhIg, is passive anti-D used to prevent immune sensitization in an eligible unsensitized person after potential D-positive exposure. It does not reverse established immune anti-D. Recent prophylaxis can itself produce a detectable anti-D reaction. Review preinjection testing, dates and prior results.\n\nA serologic weak D reaction does not identify one molecular variant. RHD genotyping can distinguish weak D types 1, 2 and 3, generally managed as D positive in the cited guidance, from variants requiring different consideration. Follow the applicable prenatal testing algorithm."
+      },
+      {
+        "title": "Keep volume and units aligned",
+        "body": "A rosette screen can flag a larger fetomaternal hemorrhage in appropriate D-discordant settings. Quantitative methods include Kleihauer–Betke staining and flow cytometry. Determine whether the result represents fetal whole blood or packed red cell volume before converting it into a coverage estimate.\n\nProduct labeling and institutional rounding safeguards control actual dosing. In a calculation, state the requested convention and distinguish minimum nominal coverage from the amount ultimately issued.",
+        "table": [
+          [
+            "Quantity",
+            "Conventional equivalence for the cited product"
+          ],
+          [
+            "300 µg RhIg",
+            "1,500 IU"
+          ],
+          [
+            "D-positive red cell volume covered",
+            "15 mL"
+          ],
+          [
+            "Whole blood at 50% hematocrit",
+            "30 mL"
+          ]
+        ]
+      }
+    ],
+    "example": {
+      "prompt": "A teaching example estimates 48 mL of fetal whole blood at hematocrit 50%. What red cell volume does that represent, and how many 300 µg units provide nominal coverage?",
+      "solution": "48 × 0.50 = 24 mL red cells. Divide 24 by 15 to obtain 1.6 units of coverage. Two whole units cover that volume before any additional protocol-specific margin."
+    },
+    "recall": {
+      "prompt": "Why should a detectable anti-D following prophylaxis trigger history review before classification?",
+      "solution": "A screening reaction can detect passively transferred antibody as well as an immune response. Timing and earlier samples help distinguish the two."
+    },
+    "sources": [
+      [
+        "ARUP Consult · Fetal antigen genotyping",
+        "https://arupconsult.com/ati/alloimmune-hemolytic-disease-fetus-and-newborn-rhcc-rhee-rhd-or-kell-antigen-genotyping"
+      ],
+      [
+        "Hemolytic Disease of the Fetus and Newborn",
+        "https://arupconsult.com/content/hemolytic-disease-newborn"
+      ],
+      [
+        "Fetomaternal hemorrhage and Rh immune globulin · Scoping review",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC12436229/"
+      ],
+      [
+        "DailyMed · RhoGAM prescribing information",
+        "https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?name=MICRHOGAM+ULTRA-FILTERED+PLUS&setid=d87e4d0b-2442-4135-b3f9-5c4f74845b87#page=6"
+      ],
+      [
+        "Weak D phenotypes · RHD genotype guidance",
+        "https://pubmed.ncbi.nlm.nih.gov/28508413/"
+      ]
+    ]
+  },
+  {
+    "id": "blood-donation",
+    "title": "Donor eligibility and intervals",
+    "area": "Blood banking",
+    "cases": [
+      "B36",
+      "B37",
+      "B38",
+      "B39",
+      "B40"
+    ],
+    "objective": "Apply the appropriate US donor criteria to the collection type and verify all timing restrictions independently.",
+    "sections": [
+      {
+        "title": "Identify the regulatory setting",
+        "body": "Use US regulatory sources for ASCP questions. The MLS outline revised June 9, 2026 sets June 2026 as the reference date for donor eligibility. Keep that examination date separate from operational decisions, which require the applicable current regulations and approved collection procedures. The FDA issued individual risk-based HIV donor guidance in May 2023. Check which date and risk assessment framework apply before interpreting an eligibility question.\n\nStart with the donor category. Allogeneic collections make a product available to another person. Autologous collections are intended for the same patient. General screening protects both donor and recipient, while additional rules depend on the component being removed. An acceptable hemoglobin result alone cannot establish eligibility."
+      },
+      {
+        "title": "Interpret the screening measurement",
+        "body": "Under the cited US federal rule the usual allogeneic female minimum hemoglobin is 12.5 g/dL or hematocrit 38%. A lower alternative within the specified range requires additional safeguards under an FDA-acceptable procedure. Do not assume the exception applies. The male minimum is 13.0 g/dL or 39%. Autologous collection has a separate minimum of 11.0 g/dL or 33%.\n\nFor plasmapheresis under the cited rule, measure total plasma protein before each procedure. The specified range is 6.0–9.0 g/dL. This evaluates a different loss from red cell removal. The measured analyte and unit matter.",
+        "table": [
+          [
+            "Collection",
+            "Routine constraint to check"
+          ],
+          [
+            "Single whole blood or one apheresis red cell unit",
+            "Eight weeks between ordinary red cell donations"
+          ],
+          [
+            "Two apheresis red cell units",
+            "Sixteen weeks"
+          ],
+          [
+            "Plateletpheresis",
+            "Predonation count at least 150,000/µL and intended residual at least 100,000/µL"
+          ],
+          [
+            "Plateletpheresis history",
+            "At most 24 collections in a rolling 12 months"
+          ]
+        ]
+      },
+      {
+        "title": "Apply every relevant clock",
+        "body": "For a platelet collection below 6 × 10¹¹, the cited rule requires at least two calendar days before another plateletpheresis and limits collection attempts to two in seven calendar days. At or above 6 × 10¹¹ the interval becomes at least seven calendar days. A qualifying platelet count cannot shorten the time requirement. Review red cell losses and applicable exceptions separately."
+      }
+    ],
+    "example": {
+      "prompt": "A donor gave exactly 6 × 10¹¹ platelets five calendar days ago. Today’s count is 235,000/µL and the projected residual is 147,000/µL. Does the ordinary timing rule permit collection?",
+      "solution": "Both count checks are acceptable, but equality places the previous yield in the seven-day category. Five days is insufficient. The rolling history must also be checked when that interval has elapsed."
+    },
+    "recall": {
+      "prompt": "Why can a donor who has not donated since January still fail a February rolling annual count check?",
+      "solution": "A rolling 12-month window includes previous-year donations. The count does not reset on January 1."
+    },
+    "sources": [
+      [
+        "21 CFR § 630.10 - General donor eligibility requirements.",
+        "https://www.law.cornell.edu/cfr/text/21/630.10"
+      ],
+      [
+        "21 CFR § 630.15 · Collection-specific donor eligibility",
+        "https://www.law.cornell.edu/cfr/text/21/630.15"
+      ],
+      [
+        "21 CFR § 640.21 - Eligibility of donors.",
+        "https://www.law.cornell.edu/cfr/text/21/640.21"
+      ],
+      [
+        "ASCP BOC · MLS content outline, donor eligibility scope",
+        "https://www.ascp.org/boc/docs/default-source/explore-credentials/content-guidelines/ascp_ascpi_mls_content_guideline.pdf#page=2"
+      ],
+      [
+        "FDA · Individual risk-based donor assessment, May 2023",
+        "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/recommendations-evaluating-donor-eligibility-using-individual-risk-based-questions-reduce-risk-human"
+      ]
+    ]
+  },
+  {
+    "id": "blood-dating",
+    "title": "Storage and expiration",
+    "area": "Blood banking",
+    "cases": [
+      "B43",
+      "B44",
+      "B45",
+      "B46",
+      "B47"
+    ],
+    "objective": "Determine the limiting expiration from the original collection, processing history and specified storage conditions.",
+    "sections": [
+      {
+        "title": "Choose the correct clock",
+        "body": "A blood component’s expiration depends on what was collected, how it was processed and the conditions under which it remains acceptable. The US federal dating table in 21 CFR 610.53 supplies standard periods and permits different periods specified by instructions for an FDA-approved or cleared system. Identify the system in the problem before using a memorized number.\n\nStorage periods differ because the component must retain useful function and remain within a validated process. For refrigerated red cells, the preservative or additive helps sustain metabolism. Once a system is opened, microbial contamination risk changes even if most of the original storage interval remains.",
+        "table": [
+          [
+            "Component or process",
+            "Temperature",
+            "Default dating anchor"
+          ],
+          [
+            "Red cells in ACD, CPD or CP2D",
+            "1–6°C",
+            "21 days from collection"
+          ],
+          [
+            "Red cells in CPDA-1",
+            "1–6°C",
+            "35 days from collection"
+          ],
+          [
+            "Red cells in additive solution",
+            "1–6°C",
+            "42 days from collection"
+          ],
+          [
+            "Frozen red cells",
+            "−65°C or colder",
+            "10 years from collection"
+          ],
+          [
+            "Fresh frozen plasma",
+            "−18°C or colder",
+            "One year from collection"
+          ]
+        ]
+      },
+      {
+        "title": "Compare all applicable endpoints",
+        "body": "For irradiated red cells, calculate 28 days from irradiation and compare that date with the original expiration. The earlier date controls. Irradiating a unit close to its original expiry cannot extend its useful life. Recalculate whenever another modification imposes a shorter interval.\n\nFor the standard refrigerated open-system entry, including applicable washed or deglycerolized cells, use 24 hours from entry into the bag. Exact time now matters. Deglycerolization in a qualifying closed system with additive solution has a distinct 14-day period from entry into the bag. The word washed or frozen alone does not supply enough information.\n\nFor inventory rotation, order eligible units by the earliest effective expiration. A recently collected unit that has been processed in an open system can expire before an older intact unit. Compatibility and any required special characteristics still take precedence over an attempt to use older inventory."
+      },
+      {
+        "title": "Keep liquid and frozen plasma separate",
+        "body": "Liquid Plasma stored at 1–6°C has a specific endpoint five days after the end of the associated whole blood dating period. Find that original period first. This is a different product from fresh frozen plasma. Never apply the frozen red cell interval merely because a plasma component also resides in a freezer."
+      }
+    ],
+    "example": {
+      "prompt": "An additive red cell unit has 12 days left when irradiated. Three days later, a standard open-system wash starts at 09:30. Which endpoint now limits use?",
+      "solution": "The original 12 days already limit the irradiation interval. After three days, nine original days remain. The 24-hour open-system clock is earlier, giving 09:30 the following day if all specified conditions hold."
+    },
+    "recall": {
+      "prompt": "A label says a unit has been deglycerolized. Why ask about the processing system before calculating expiry?",
+      "solution": "A qualifying closed system with additive solution and a standard open system have different dating periods. Confirm the process, time and applicable instructions."
+    },
+    "sources": [
+      [
+        "21 CFR § 610.53 - Dating periods for Whole Blood and blood components.",
+        "https://www.law.cornell.edu/cfr/text/21/610.53"
+      ]
+    ]
+  },
+  {
+    "id": "blood-components",
+    "title": "Products and modifications",
+    "area": "Blood banking",
+    "cases": [
+      "B07",
+      "B48",
+      "B49",
+      "B50"
+    ],
+    "objective": "Match the missing physiologic function or specific transfusion hazard to the component or processing step that addresses it.",
+    "sections": [
+      {
+        "title": "Start with the missing function",
+        "body": "A patient who is bleeding may need replacement of several different functions. Separate oxygen transport, platelet plug formation and fibrin formation. A prolonged clotting time in isolation cannot tell you that plasma will improve clinical hemostasis. Identify the bleeding context, underlying disorder, available specific concentrates and the component’s actual contents.\n\nFresh frozen plasma supplies multiple soluble coagulation proteins. It can be appropriate for clinically significant bleeding with multiple deficiencies when the situation and local guidance support plasma use. A mildly abnormal screening result in a nonbleeding patient is a poor substitute for assessing risk. Plasma also delivers considerable volume, relevant to circulatory overload."
+      },
+      {
+        "title": "Distinguish fibrinogen replacement",
+        "body": "Cryoprecipitate concentrates a subset of plasma proteins, including fibrinogen, factor VIII, factor XIII and von Willebrand factor. In major hemorrhage with deficient fibrinogen, the ability to deliver fibrinogen in a smaller volume is useful. For an isolated inherited deficiency, a specific appropriate concentrate may be preferable where available.",
+        "table": [
+          [
+            "Clinical objective",
+            "Product or process",
+            "What it cannot establish"
+          ],
+          [
+            "Replace multiple depleted factors",
+            "Plasma",
+            "Whether an isolated abnormal INR predicts bleeding"
+          ],
+          [
+            "Concentrate fibrinogen replacement",
+            "Cryoprecipitate where indicated",
+            "Correction of every factor deficiency"
+          ],
+          [
+            "Reduce soluble plasma exposure",
+            "Washing cellular components",
+            "Inactivation of residual T cells"
+          ],
+          [
+            "Prevent donor T-cell proliferation",
+            "Irradiation of indicated cellular components",
+            "Removal of plasma proteins"
+          ]
+        ]
+      },
+      {
+        "title": "Target the relevant hazard",
+        "body": "Washing removes much of the supernatant around cells and can reduce exposure to plasma proteins. It may be indicated for selected patients with recurrent severe allergic reactions after appropriate investigation. Consider cell losses, preparation time and revised expiry. The wash does not make incompatible red cell antigens disappear.\n\nIrradiation damages the ability of viable donor lymphocytes to proliferate, reducing transfusion-associated graft-versus-host disease risk in susceptible recipients. It does not remove the soluble proteins responsible for some allergic reactions. A patient can have independent indications for both modifications. For red cells, irradiation also affects storage characteristics and may increase extracellular potassium over time.\n\nDistinguish leukoreduction from irradiation as well. Filtration reduces the white cell burden and can reduce the risk of alloimmunization to leukocyte antigens. Residual viable donor lymphocytes may still proliferate. Leukoreduced status alone does not establish that an irradiation requirement has been met."
+      }
+    ],
+    "example": {
+      "prompt": "A patient who requires irradiated cellular components develops recurrent severe allergic reactions. Would replacing irradiation with washing address both risks?",
+      "solution": "Washing targets residual plasma. Irradiation prevents lymphocyte proliferation. If both indications are confirmed, the transfusion service needs to account for both, including processing sequence and dating."
+    },
+    "recall": {
+      "prompt": "Why might a product containing factor VIII still be a poor first choice for an isolated inherited factor VIII deficiency?",
+      "solution": "Protein presence does not determine the preferred replacement. Specific concentrates can provide more targeted therapy under the applicable specialist guidance."
+    },
+    "sources": [
+      [
+        "Use of cryoprecipitate",
+        "https://www.lifeblood.com.au/health-professionals/clinical-practice/use-of-blood-components/use-of-cryoprecipitate"
+      ],
+      [
+        "Use of fresh frozen plasma (FFP)",
+        "https://www.lifeblood.com.au/health-professionals/clinical-practice/use-of-blood-components/use-of-fresh-frozen-plasma"
+      ],
+      [
+        "Irradiated components",
+        "https://www.lifeblood.com.au/health-professionals/products/blood-components/modifications/irradiated"
+      ],
+      [
+        "Modifications",
+        "https://www.lifeblood.com.au/health-professionals/products/blood-components/modifications"
+      ],
+      [
+        "Management of suspected reactions",
+        "https://www.lifeblood.com.au/health-professionals/clinical-practice/adverse-events/management-of-suspected-reactions"
+      ]
+    ]
+  },
+  {
+    "id": "blood-reactions",
+    "title": "Hemolytic and pulmonary reactions",
+    "area": "Blood banking",
+    "cases": [
+      "B05",
+      "B06",
+      "B31",
+      "B32",
+      "B33",
+      "B34"
+    ],
+    "objective": "Use timing, compatibility testing and cardiopulmonary findings to distinguish reactions with overlapping symptoms.",
+    "sections": [
+      {
+        "title": "Build a timeline before naming a reaction",
+        "body": "Fever, dyspnea and hypotension occur in several transfusion reactions. For a suspected serious reaction during transfusion, stop the transfusion immediately, assess the patient, obtain urgent clinical help and notify the transfusion service according to local procedure. Classification should not delay urgent assessment. Reconstruct the product, identifiers, start time, volume, baseline symptoms and time of deterioration.\n\nWhen hemolysis is plausible, compare pretransfusion and posttransfusion findings. Check identification, repeat relevant compatibility studies and assess evidence of red cell destruction. Newly incompatible donor cells and a new positive direct antiglobulin test support an immune explanation. Plasma hemoglobin, LDH, bilirubin and haptoglobin contribute evidence of hemolysis. Distinguish sample collection damage from a change occurring in circulation or the transfusion system."
+      },
+      {
+        "title": "Separate timing from mechanism",
+        "body": "Acute immune reactions can appear during administration. Delayed reactions often emerge days later as an earlier alloantibody rises following renewed antigen exposure. Compare the original patient phenotype, the antigen status of implicated donor cells and the specificity recovered from coated posttransfusion cells. Historical antibody records can be decisive.\n\nMechanical stress, inappropriate temperature or storage problems can damage cells without a new antibody. Clustering around one device or processing step is a reason to investigate a common exposure. A negative DAT alone does not identify which physical process occurred.",
+        "table": [
+          [
+            "Finding",
+            "Circulatory overload",
+            "Transfusion-related acute lung injury"
+          ],
+          [
+            "Pulmonary edema",
+            "Can occur",
+            "Can occur"
+          ],
+          [
+            "Fluid balance",
+            "Often positive",
+            "Overload need not be present"
+          ],
+          [
+            "Blood pressure",
+            "May increase",
+            "May decrease"
+          ],
+          [
+            "Response to diuresis",
+            "Often improves",
+            "Inconsistent"
+          ],
+          [
+            "Main question",
+            "Is hydrostatic pressure elevated?",
+            "Is acute inflammatory lung injury supported?"
+          ]
+        ]
+      },
+      {
+        "title": "Classify respiratory deterioration",
+        "body": "For TRALI, evaluate acute hypoxemia, bilateral pulmonary edema, onset within six hours and whether raised hydrostatic pressure is the main explanation. Type I lacks an ARDS risk factor. Type II can occur with an ARDS risk factor or mild existing ARDS when respiratory status was stable over the preceding 12 hours and deterioration is attributed to transfusion.\n\nA later combination of rash, diarrhea, liver injury and pancytopenia suggests a different pathway. Donor lymphocytes may engraft and attack recipient tissues. Chimerism analysis and tissue evaluation can support that investigation."
+      }
+    ],
+    "example": {
+      "prompt": "A patient’s oxygen requirement was steadily increasing for eight hours before transfusion and continues to rise afterward. Can timing alone establish type II TRALI?",
+      "solution": "No. The preceding deterioration undermines the stability requirement. Evaluate progression of the underlying pulmonary illness and assess competing transfusion-related explanations."
+    },
+    "recall": {
+      "prompt": "Why investigate an antigen-positive donor segment when a new red cell antibody is detected days later?",
+      "solution": "The segment documents exposure to the suspected target. Antibody detection alone does not show that this particular unit supplied it."
+    },
+    "sources": [
+      [
+        "Acute haemolytic reactions",
+        "https://www.lifeblood.com.au/health-professionals/clinical-practice/adverse-events/acute-haemolytic-reactions"
+      ],
+      [
+        "Delayed haemolytic transfusion reactions (DHTR)",
+        "https://www.lifeblood.com.au/health-professionals/clinical-practice/adverse-events/DHTR"
+      ],
+      [
+        "Management of suspected reactions",
+        "https://www.lifeblood.com.au/health-professionals/clinical-practice/adverse-events/management-of-suspected-reactions"
+      ],
+      [
+        "A consensus redefinition of transfusion-related acute lung injury.",
+        "https://pubmed.ncbi.nlm.nih.gov/30993745/"
+      ],
+      [
+        "Transfusion-associated graft-versus-host disease (TA-GVHD)",
+        "https://www.lifeblood.com.au/health-professionals/clinical-practice/adverse-events/TA-GVHD"
+      ]
+    ]
+  },
+  {
+    "id": "blood-platelets",
+    "title": "Platelet compatibility and recovery",
+    "area": "Blood banking",
+    "cases": [
+      "B08",
+      "B09",
+      "B10",
+      "B29",
+      "B30"
+    ],
+    "objective": "Interpret posttransfusion platelet counts while accounting for dose, timing and the direction of antigen incompatibility.",
+    "sections": [
+      {
+        "title": "Track both sides of the component",
+        "body": "A platelet component contains platelets and a surrounding fluid that can include donor plasma. ABO incompatibility can therefore act in two directions. Recipient antibodies directed against donor platelet ABO antigens can reduce survival and the count increment. Conversely, donor plasma antibodies can bind the recipient’s erythrocytes and occasionally cause hemolysis. These two outcomes require different investigations.\n\nPlatelets do not express RhD. Residual erythrocytes in the component can nevertheless expose a D-negative recipient to D. Consider the component and local prophylaxis policy when assessing risk. A positive DAT after transfusion is evidence about red cell coating. It does not directly measure platelet survival."
+      },
+      {
+        "title": "Normalize the increment",
+        "body": "Collect a baseline count and record the time of the posttransfusion specimen. The raw increment equals the posttransfusion count minus baseline. A larger recipient distributes a given dose through a larger volume, while a larger dose should deliver more platelets. The corrected count increment, or CCI, accounts for both differences.\n\nUse the platelet increment per microliter multiplied by body surface area in square meters and divided by the dose expressed in units of 10¹¹ platelets. A change of 1 × 10⁹/L equals 1,000/µL. Check whether the report uses absolute counts or thousands before comparing with an interpretive threshold.",
+        "table": [
+          [
+            "Observation",
+            "Question to resolve"
+          ],
+          [
+            "Low early increment",
+            "Were dose, timing and sampling correct?"
+          ],
+          [
+            "Repeated poor early increments",
+            "Are immune or nonimmune losses present?"
+          ],
+          [
+            "HLA class I antibodies",
+            "Would HLA-compatible products improve recovery?"
+          ],
+          [
+            "Abrupt profound decline below baseline",
+            "Could another destruction process be involved?"
+          ]
+        ]
+      },
+      {
+        "title": "Investigate the mechanism",
+        "body": "Assess more than one appropriately timed transfusion before labeling refractoriness. A count taken 10–60 minutes afterward answers a different question from the next morning’s count. Review bleeding, consumption, infection and other clinical factors. When alloimmunization is demonstrated, antibodies against HLA class I or human platelet antigens can guide product selection.\n\nPosttransfusion purpura can involve destruction of the recipient’s own platelets after transfusion. A marked fall below the previous baseline is different from simply losing the donor increment. Investigate the timeline, other cell lines and relevant platelet antibodies."
+      }
+    ],
+    "example": {
+      "prompt": "Platelets rise from 12 to 24 × 10⁹/L after 4 × 10¹¹ platelets. Body surface area is 2.0 m². What is the CCI?",
+      "solution": "The increment is 12 × 10⁹/L or 12,000/µL. The CCI is 12,000 × 2.0 ÷ 4 = 6,000. Interpret using timing, repeated observations and the specified protocol."
+    },
+    "recall": {
+      "prompt": "Why does a random single-donor apheresis unit fail to guarantee correction of HLA-mediated refractoriness?",
+      "solution": "Collection from one donor says nothing about whether that donor expresses antigens recognized by the recipient’s antibodies."
+    },
+    "sources": [
+      [
+        "Component compatibility",
+        "https://www.lifeblood.com.au/health-professionals/products/component-compatibility"
+      ],
+      [
+        "Platelet transfusion refractoriness: how do I diagnose and manage?",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7727584/"
+      ],
+      [
+        "Educational Case: Platelet refractoriness",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9115717/"
+      ],
+      [
+        "Post-transfusion purpura (PTP)",
+        "https://www.lifeblood.com.au/health-professionals/clinical-practice/adverse-events/PTP"
+      ]
+    ]
+  }
+]

@@ -1,0 +1,371 @@
+[
+  {
+    "id": "urine-polyuria",
+    "area": "Urinalysis",
+    "title": "Water and osmole excretion",
+    "objective": "Use urine volume, osmolality and paired plasma measurements to separate solute-driven flow from excess water excretion.",
+    "cases": [],
+    "sections": [
+      {
+        "title": "Start with a measured interval",
+        "body": "Frequent small voids can occur with an ordinary daily volume. Before investigating polyuria, establish how much urine accumulated over a known period. Review collection completeness and the timing of fluid intake, diuretics, glucose changes and nutritional support. A concentration from one void cannot establish daily water excretion.\n\nUrine osmolality describes the number of dissolved particles per kilogram of water. The collecting duct responds to vasopressin by increasing water permeability. Water can then leave the tubule along an osmotic gradient established in the medulla. Concentrating urine depends on the hormone signal, collecting duct responsiveness and the medullary gradient. A dilute result alone cannot identify which part is responsible."
+      },
+      {
+        "title": "Multiply concentration by flow",
+        "body": "For teaching calculations, approximate one liter of urine as one kilogram of water. Multiply the measured urine osmolality by liters collected to estimate osmoles excreted over the interval. Use a representative measurement. A dilute morning void cannot stand in for an entire day if the remainder was concentrated.\n\nIn established polyuria, urine osmolality below about 250 mOsm/kg suggests a predominantly water-driven process. A value above about 300 can reflect increased solute excretion or impaired medullary concentration. Calculate the rate and look for contributing particles such as glucose, urea or electrolytes. Boundaries overlap and mixed mechanisms occur.",
+        "table": [
+          [
+            "Pattern",
+            "Possible interpretation",
+            "What to verify"
+          ],
+          [
+            "High flow with dilute urine",
+            "Water diuresis",
+            "Plasma tonicity and intake"
+          ],
+          [
+            "High flow with large osmole output",
+            "Solute contribution",
+            "Glucose, urea and electrolytes"
+          ],
+          [
+            "Concentrated single specimen",
+            "Water conserved at that moment",
+            "Total interval and volume"
+          ],
+          [
+            "Intermediate osmolality",
+            "Mixed or incomplete response",
+            "Clinical setting and serial data"
+          ]
+        ]
+      },
+      {
+        "title": "Partition the flow",
+        "body": "Osmolar clearance is the theoretical plasma volume containing the particles excreted per unit time. Calculate urine osmolality × urine flow / plasma osmolality. Free water clearance equals actual urine flow minus osmolar clearance. Keep both rates in the same units. The difference is positive when urine is more dilute than plasma and negative when the kidney conserves water relative to isotonic excretion.\n\nThis calculation counts all measured osmoles, including urea. Electrolyte-free water clearance instead uses urinary sodium and potassium relative to plasma sodium. State which definition you used before drawing conclusions about sodium balance. Neither calculation alone identifies a specific endocrine disorder."
+      }
+    ],
+    "sources": [
+      [
+        "Kidney International Reports · Urine electrolytes and osmolality",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC8116912/"
+      ],
+      [
+        "The renal concentrating mechanism",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3531026/"
+      ],
+      [
+        "Free water clearance in hyponatremia",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6150768/"
+      ],
+      [
+        "Edelman revisited · Water and electrolyte balance",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC8784663/"
+      ]
+    ],
+    "example": {
+      "prompt": "Urine flow is 5 mL/min, urine osmolality 180 mOsm/kg and plasma osmolality 300 mOsm/kg. What portion represents free water?",
+      "solution": "Osmolar clearance is 180 × 5/300 = 3 mL/min. The difference is 5 − 3 = 2 mL/min of free water. Positive clearance fits dilute urine."
+    },
+    "recall": {
+      "prompt": "Why can high urine flow coexist with negative free water clearance?",
+      "solution": "A heavy solute load can obligate a large urine volume that still contains more particles per kilogram than plasma. Osmolar clearance then exceeds measured flow."
+    }
+  },
+  {
+    "id": "urine-tubules",
+    "area": "Urinalysis",
+    "title": "Proximal transport and phosphate wasting",
+    "objective": "Calculate fractional phosphate excretion and use associated urinary losses to distinguish selective wasting from generalized proximal dysfunction.",
+    "cases": [],
+    "sections": [
+      {
+        "title": "Follow the filtered load",
+        "body": "The amount of a substance filtered per unit time equals the filtration rate multiplied by its filterable plasma concentration. The excreted amount equals urine concentration multiplied by flow. If secretion is negligible, the difference represents net reabsorption. Convert concentrations per deciliter before multiplying by milliliters per minute.\n\nThe proximal tubule reclaims much of the filtered phosphate, glucose, bicarbonate and amino acids. It also takes up filtered small proteins. Failure at several of these tasks can produce a recognizable pattern even before a dramatic change in serum creatinine. Glomerular filtration and tubular transport describe separate functions."
+      },
+      {
+        "title": "Use paired urine and blood",
+        "body": "Fractional excretion estimates the share of the filtered load appearing in urine. Using creatinine clearance as a filtration approximation allows the common urine flow term to cancel. For phosphate, multiply urine phosphate by plasma creatinine, divide by plasma phosphate times urine creatinine, then multiply by 100. Match concentration units within each analyte pair.\n\nTubular phosphate reabsorption expressed as a percentage is 100 minus fractional phosphate excretion in percent. If the fractional result is still a decimal, subtract it from one before converting to percent. Low serum phosphate should stimulate conservation. Interpret excretion relative to serum concentration, timing, recent intake, renal function and supplementation. More detailed evaluation may use the renal phosphate threshold normalized to filtration.",
+        "table": [
+          [
+            "Observation",
+            "Question",
+            "Useful comparison"
+          ],
+          [
+            "Low plasma phosphate",
+            "Is renal conservation appropriate?",
+            "Paired phosphate and creatinine"
+          ],
+          [
+            "Glucose in urine",
+            "Is the filtered load excessive?",
+            "Blood glucose and medications"
+          ],
+          [
+            "Small urinary proteins",
+            "Is proximal uptake impaired?",
+            "Albumin fraction and other losses"
+          ],
+          [
+            "Low serum bicarbonate",
+            "Is base being lost?",
+            "Acid-base status and proximal markers"
+          ]
+        ]
+      },
+      {
+        "title": "Recognize a shared transport problem",
+        "body": "Isolated phosphate wasting can reflect hormonal regulation of phosphate transport. A broader pattern of phosphaturia, glycosuria with ordinary blood glucose, aminoaciduria and low molecular weight proteinuria suggests generalized proximal tubule dysfunction, often called Fanconi syndrome. Bicarbonate loss may add a normal anion gap metabolic acidosis.\n\nAvoid assigning a syndrome from one result. A glucose transport inhibitor can cause glycosuria by design. Low phosphate can result from redistribution without urinary wasting. Look for measurements that make one explanation account for several independent findings."
+      }
+    ],
+    "sources": [
+      [
+        "Clinical Journal of the ASN · Proximal tubule dysfunction",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6730515/"
+      ],
+      [
+        "Brazilian Society of Nephrology · Stone evaluation",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11913452/"
+      ],
+      [
+        "Phosphate handling in hypophosphatemia",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6047245/"
+      ],
+      [
+        "Pediatric Nephrology · Proteinuria patterns",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7056687/"
+      ],
+      [
+        "SGLT2 inhibition and proximal solute transport",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6031905/"
+      ]
+    ],
+    "example": {
+      "prompt": "Urine phosphate is 30 mg/dL and urine creatinine 75 mg/dL. Plasma phosphate is 2 mg/dL and creatinine 0.8 mg/dL. Calculate both fractions.",
+      "solution": "Fractional excretion = 30 × 0.8 / (2 × 75) × 100 = 16%. Estimated tubular reabsorption is 100 − 16 = 84%. In hypophosphatemia, assess whether the kidney is conserving enough phosphate."
+    },
+    "recall": {
+      "prompt": "Why can a very low urine phosphate concentration coexist with substantial phosphate loss?",
+      "solution": "A large urine volume dilutes the concentration. Assess the timed amount or use paired fractional excretion to account for flow."
+    }
+  },
+  {
+    "id": "urine-stones",
+    "area": "Urinalysis",
+    "title": "Stone risk and timed urine profiles",
+    "objective": "Reconcile daily solute output, urine volume, pH and inhibitors when interpreting recurrent stone risk.",
+    "cases": [],
+    "sections": [
+      {
+        "title": "From solute to crystal",
+        "body": "Supersaturation describes the driving force for a particular salt to crystallize. The relevant ions, their chemical activity, urine pH and complex formation all matter. A supersaturation ratio above one indicates thermodynamic potential for that phase to form. Formation of a retained stone depends on additional events including nucleation, crystal growth and inhibition.\n\nA crystal from one void supplies a clue about that specimen. It cannot reconstruct a day of excretion or establish the composition of a retained stone. Integrate any reliable stone analysis with the history and a representative metabolic profile."
+      },
+      {
+        "title": "Separate amount from concentration",
+        "body": "A timed report can give both milligrams per liter and milligrams per day. Multiply the concentration by liters collected over the day. For a result in mg/dL, first convert liters to deciliters. If two containers cover separate intervals with different concentrations, calculate the amount in each and add the amounts. Averaging concentrations without weighting by volume can bias the total.\n\nCheck timing, missed voids and creatinine excretion for plausibility before interpreting simultaneous low amounts of many solutes. Creatinine output varies with muscle mass, so it supports a collection assessment without proving completeness. Repeat collections can reveal day-to-day changes in diet and hydration.",
+        "table": [
+          [
+            "Profile",
+            "Mechanism",
+            "Interpretive caution"
+          ],
+          [
+            "Low volume",
+            "Higher concentrations for the same output",
+            "Daily amount may be unchanged"
+          ],
+          [
+            "Persistently low pH",
+            "More poorly soluble undissociated uric acid",
+            "Uric acid output may be ordinary"
+          ],
+          [
+            "Higher pH",
+            "Greater calcium phosphate propensity",
+            "Check calcium and net supersaturation"
+          ],
+          [
+            "Low citrate",
+            "Less calcium binding and crystal inhibition",
+            "Review other risk factors too"
+          ]
+        ]
+      },
+      {
+        "title": "Interpret interacting changes",
+        "body": "Citrate binds calcium and inhibits calcium crystal formation. An increase in citrate can lower risk while an accompanying rise in urine pH can favor calcium phosphate crystallization. Compare the relevant supersaturation estimates before declaring improvement from one value. For a uric acid stone former, low pH favors the less soluble protonated form.\n\nUrinary sodium can reflect dietary sodium exposure in a representative collection. Higher sodium intake can promote calcium excretion. In the intestine, calcium present with meals can bind oxalate and reduce its absorption. These links explain why a profile should be read as a set of related measurements."
+      }
+    ],
+    "sources": [
+      [
+        "Brazilian Society of Nephrology · Stone evaluation",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11913452/"
+      ],
+      [
+        "American Journal of Kidney Diseases · Stone disease",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11370273/"
+      ],
+      [
+        "AUA · Medical management of kidney stones",
+        "https://www.auanet.org/documents/Guidelines/PDF/clinical-guidance/Medical-Management-of-Kidney-Stones.pdf#page=1"
+      ],
+      [
+        "Canadian Urological Association · Stone evaluation",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9245965/"
+      ]
+    ],
+    "example": {
+      "prompt": "Urine calcium falls from 180 to 120 mg/L as daily volume rises from 1.2 to 2.0 L. Did the daily amount fall?",
+      "solution": "The first collection contains 180 × 1.2 = 216 mg. The second contains 120 × 2 = 240 mg. Concentration fell, but the amount increased by 24 mg/day."
+    },
+    "recall": {
+      "prompt": "A patient has ordinary uric acid output but repeated urine pH near 5. Why might uric acid stones still occur?",
+      "solution": "Acidity shifts urate toward poorly soluble undissociated uric acid. A typical daily amount can exceed solubility in that environment."
+    }
+  },
+  {
+    "id": "urine-protein",
+    "area": "Urinalysis",
+    "title": "Protein origin and postural variation",
+    "objective": "Use protein composition, sediment and paired sampling to distinguish glomerular leakage, impaired uptake, overflow and postural proteinuria.",
+    "cases": [],
+    "sections": [
+      {
+        "title": "Locate the abnormal flux",
+        "body": "The glomerular filtration barrier normally restricts large circulating proteins. A portion of smaller plasma proteins reaches the filtrate and is reclaimed by proximal tubular cells. Urinary protein can therefore increase because permeability rises, uptake fails or the delivered amount exceeds the tubule’s capacity. Bleeding and inflammation downstream can add proteins after filtration as well.\n\nDetermine which proteins predominate. Marked albumin loss suggests glomerular permeability. Increased alpha-1 microglobulin or retinol-binding protein with relatively little albumin supports reduced proximal uptake. A large monoclonal free light chain load can overwhelm reabsorption even when uptake initially functions. A small albumin fraction alone cannot identify the remaining material.",
+        "table": [
+          [
+            "Pattern",
+            "Candidate process",
+            "Supporting evidence"
+          ],
+          [
+            "Predominantly albumin",
+            "Glomerular leakage",
+            "Dysmorphic RBCs or RBC casts in inflammatory disease"
+          ],
+          [
+            "Several small proteins",
+            "Reduced proximal uptake",
+            "Additional solute wasting"
+          ],
+          [
+            "Dominant monoclonal light chain",
+            "Overflow",
+            "Concordant immunochemical identification"
+          ],
+          [
+            "Upright increase only",
+            "Postural effect",
+            "Repeated normal first morning results"
+          ]
+        ]
+      },
+      {
+        "title": "Compare compatible measurements",
+        "body": "If albumin and total protein are both expressed per gram of creatinine on the same specimen, divide the two ratios after aligning mass units. Creatinine cancels, revealing an estimated albumin share. A result far above 100% should prompt a review of units, specimen identity and method agreement. This share is different from an absolute daily loss.\n\nSome markers have special limitations. Urinary beta-2 microglobulin can degrade below pH 6. A low value in an unsuitable acidic specimen can falsely reassure. Review specimen acceptability and consider another marker when the clinical pattern still suggests tubular injury."
+      },
+      {
+        "title": "Separate posture from persistence",
+        "body": "An adolescent may have increased protein excretion while upright and ordinary excretion overnight. A first morning specimen after recumbency can be compared with a daytime collection. Use ratios or timed rates to limit the influence of changing water intake. If intervals differ, divide each amount by its own duration before comparing rates.\n\nPersistent first morning abnormalities, hypertension, declining filtration or an active sediment warrant evaluation beyond a postural explanation. A postural pattern is most convincing when it recurs in an otherwise reassuring assessment. Record recent exertion, fever and clinical symptoms before interpreting borderline results."
+      }
+    ],
+    "sources": [
+      [
+        "Pediatric Nephrology · Proteinuria patterns",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7056687/"
+      ],
+      [
+        "Urinalysis in children and adolescents",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4187024/"
+      ],
+      [
+        "Mayo Clinic Laboratories · Urine beta-2 microglobulin",
+        "https://www.mayocliniclabs.com/test-catalog/overview/602026"
+      ],
+      [
+        "CMAJ · Evaluation of proteinuria and hematuria",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC99317/"
+      ],
+      [
+        "Albumin-to-protein ratio and renal histopathology",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC12558413/"
+      ]
+    ],
+    "example": {
+      "prompt": "One specimen gives albumin/creatinine 120 mg/g and protein/creatinine 0.80 g/g. What proportion is measured albumin?",
+      "solution": "Convert 0.80 g/g to 800 mg/g. Divide 120 by 800 to obtain 0.15, or 15%. The other 85% merits characterization before assigning a mechanism."
+    },
+    "recall": {
+      "prompt": "If daytime and overnight samples contain the same protein mass, have they demonstrated the same excretion rate?",
+      "solution": "Only if collection durations match. A shorter interval with the same mass has the larger hourly rate."
+    }
+  },
+  {
+    "id": "urine-barrier",
+    "area": "Urinalysis",
+    "title": "CSF immunoglobulins and barrier function",
+    "objective": "Integrate paired CSF and serum albumin, IgG and oligoclonal bands to distinguish systemic transfer from local synthesis.",
+    "cases": [],
+    "sections": [
+      {
+        "title": "Why serum matters",
+        "body": "Most cerebrospinal fluid proteins arrive from blood. Albumin is synthesized outside the central nervous system. Its CSF-to-serum quotient provides a reference for transfer across the blood–CSF interface and for CSF flow. A high quotient can accompany impaired barrier function or altered turnover. The applicable reference depends partly on age and reporting convention.\n\nIgG can also be produced within the central nervous system. A high CSF concentration alone leaves several possibilities, including high serum IgG and increased transfer. Obtain comparable serum values from the same clinical interval. If a collection introduces blood, consider its impact on protein measurements before attributing changes to disease."
+      },
+      {
+        "title": "Build the IgG index",
+        "body": "Calculate the IgG quotient by dividing CSF IgG by serum IgG in matching units. Calculate the albumin quotient the same way. Divide the IgG quotient by the albumin quotient. Equivalently, divide the CSF IgG-to-albumin ratio by the serum IgG-to-albumin ratio with consistent units. The final index is dimensionless.\n\nSome reports display the albumin quotient multiplied by 1,000. Remove that display factor before combining it with a raw IgG quotient. Compare the result with the performing laboratory’s interval. An increased index supports disproportionate IgG accumulation, though marked barrier dysfunction can complicate a simple linear correction. A normal index cannot exclude a restricted local response.",
+        "table": [
+          [
+            "Paired band pattern",
+            "Interpretation"
+          ],
+          [
+            "No discrete bands",
+            "No detectable restricted pattern"
+          ],
+          [
+            "Bands restricted to CSF",
+            "Supports intrathecal synthesis"
+          ],
+          [
+            "Matched bands plus extra CSF bands",
+            "Systemic and local contributions possible"
+          ],
+          [
+            "Identical bands only",
+            "Systemic pattern reflected in CSF"
+          ]
+        ]
+      },
+      {
+        "title": "Read locations as well as counts",
+        "body": "Isoelectric focusing followed by IgG detection resolves discrete bands. Compare positions on paired serum and CSF lanes. A band occupying the same position in both samples is shared. Count distinct CSF-restricted bands according to the method’s positivity rule. Simply subtracting total band counts can fail if serum also contains unique bands.\n\nRestricted bands can accompany multiple inflammatory neurological disorders. They support a compartmental immune response without naming its cause. Integrate the pattern with symptoms, other fluid findings and imaging. Quantitative index and banding ask related but distinct questions about total protein and the distribution of antibody populations."
+      }
+    ],
+    "sources": [
+      [
+        "Mayo Clinic Laboratories · CSF IgG index",
+        "https://www.mayocliniclabs.com/test-catalog/Overview/2762"
+      ],
+      [
+        "Oligoclonal bands in neuroimmunological diseases",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10116428/"
+      ],
+      [
+        "Mayo Clinic Laboratories · Oligoclonal banding",
+        "https://www.mayocliniclabs.com/test-catalog/Overview/3484"
+      ]
+    ],
+    "example": {
+      "prompt": "CSF IgG is 6 mg/dL and serum IgG 1,000 mg/dL. CSF albumin is 30 mg/dL and serum albumin 4,000 mg/dL. Calculate the index.",
+      "solution": "The quotients are 6/1,000 = 0.006 and 30/4,000 = 0.0075. Their ratio is 0.80. Apply the local interpretive interval."
+    },
+    "recall": {
+      "prompt": "Why might matched bands occur in both lanes even without local production?",
+      "solution": "A systemic IgG population can enter CSF from blood. Matching positions support this explanation when there are no additional CSF-restricted bands."
+    }
+  }
+]

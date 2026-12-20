@@ -1,0 +1,620 @@
+[
+  {
+    "id": "I01",
+    "area": "Immunology",
+    "topic": "Complement pathways",
+    "stem": "Two properly handled specimens collected independently yield the same findings. The patient takes no complement inhibitor. Which components should be investigated first?",
+    "options": [
+      "C1, C2 and C4",
+      "C5 through C9",
+      "Factor B, factor D and properdin",
+      "C3 and the terminal components"
+    ],
+    "why": [
+      "CH50 depends on the early classical pathway, which AH50 bypasses. Assess C1, C2 and C4 and consider consumption before concluding a deficiency is inherited.",
+      "A complete terminal component deficiency impairs both functional assays. Normal AH50 argues against that pattern.",
+      "These are alternative pathway components. Isolated dysfunction there would more typically reduce AH50 with preserved CH50.",
+      "C3 and the terminal components serve both pathways. Profound dysfunction there would be expected to impair AH50 as well."
+    ],
+    "sources": [
+      [
+        "ARUP Consult, complement deficiency testing algorithm",
+        "https://arupconsult.com/sites/default/files/Complement%20Deficiency%20Testing%20Algorithm.pdf"
+      ],
+      [
+        "Mayo Clinic Laboratories · AH50",
+        "https://www.mayocliniclabs.com/test-catalog/overview/88676"
+      ]
+    ],
+    "level": "Foundation",
+    "table": [
+      [
+        "Functional assay",
+        "Activity"
+      ],
+      [
+        "CH50",
+        "Absent"
+      ],
+      [
+        "AH50",
+        "Normal"
+      ]
+    ]
+  },
+  {
+    "id": "I02",
+    "area": "Immunology",
+    "topic": "Hepatitis B serology",
+    "stem": "A vaccinated adult is evaluated before immunosuppression. Results are confirmed on repeat and there has been no recent immune globulin exposure. Which comment best fits?",
+    "options": [
+      "Resolved natural infection with potential for reactivation",
+      "Immunity from vaccination alone without prior exposure",
+      "An isolated core antibody pattern of uncertain significance",
+      "A typical acute window period before surface antibody develops"
+    ],
+    "why": [
+      "Surface antibody together with core antibody and absent surface antigen supports resolved infection. Prior infection remains relevant to reactivation risk during immunosuppression.",
+      "Vaccination alone can explain anti-HBs but does not elicit anti-HBc. The confirmed core result changes the interpretation.",
+      "Isolated core antibody requires both surface antigen and surface antibody to be negative. Anti-HBs is present here.",
+      "Anti-HBs has already appeared and IgM anti-HBc is absent. Those findings argue against the proposed early window."
+    ],
+    "sources": [
+      [
+        "CDC, interpretation of hepatitis B test results",
+        "https://www.cdc.gov/hepatitis-b/hcp/diagnosis-testing/"
+      ]
+    ],
+    "level": "Application",
+    "table": [
+      [
+        "Test",
+        "Result"
+      ],
+      [
+        "HBsAg",
+        "Negative"
+      ],
+      [
+        "Anti-HBs",
+        "Positive"
+      ],
+      [
+        "Total anti-HBc",
+        "Positive"
+      ],
+      [
+        "IgM anti-HBc",
+        "Negative"
+      ]
+    ]
+  },
+  {
+    "id": "I03",
+    "area": "Immunology",
+    "topic": "EBV antibody patterns",
+    "stem": "An adult with five days of fatigue has strongly positive EBV VCA IgG, negative VCA IgM, positive EBNA antibody by standard immunofluorescence and positive EA IgG. Which conclusion is best supported by this single specimen?",
+    "options": [
+      "Past EBV infection with uncertain relation to the current illness",
+      "Primary EBV infection established by strong VCA IgG",
+      "Symptomatic reactivation established by EA IgG",
+      "Very early primary infection before VCA IgM develops"
+    ],
+    "why": [
+      "Antibodies to both VCA and EBNA favor past infection. The pattern alone cannot attribute the current symptoms to EBV.",
+      "VCA IgG can remain high for years. The strength of a single result cannot establish recent infection.",
+      "EA IgG can persist in healthy individuals for years. Its presence alone cannot prove symptomatic reactivation.",
+      "EBNA by standard immunofluorescence generally appears months after onset. Its presence argues against the proposed early phase."
+    ],
+    "sources": [
+      [
+        "CDC, EBV laboratory testing and interpretation",
+        "https://www.cdc.gov/epstein-barr/php/laboratories/"
+      ]
+    ],
+    "level": "Application"
+  },
+  {
+    "id": "I04",
+    "area": "Immunology",
+    "topic": "Lupus serology",
+    "stem": "A patient with photosensitive rash, inflammatory joint symptoms and proteinuria has a positive ANA. Which antibody pair would most specifically strengthen the working diagnosis of systemic lupus erythematosus?",
+    "options": [
+      "Anti-dsDNA and anti-Smith",
+      "Anti-SSA and anti-SSB",
+      "Anticentromere and anti-Scl-70",
+      "Rheumatoid factor and anti-CCP"
+    ],
+    "why": [
+      "In a compatible multisystem presentation, anti-Smith and anti-dsDNA measured by a sufficiently specific assay provide strong support for SLE. Renal involvement requires separate evaluation.",
+      "These can occur in lupus but overlap substantially with Sjögren disease.",
+      "These specificities point more toward systemic sclerosis phenotypes.",
+      "This pair better addresses suspected rheumatoid arthritis than the proposed multisystem disorder."
+    ],
+    "sources": [
+      [
+        "Systemic Lupus Erythematosus - SLE",
+        "https://arupconsult.com/content/systemic-lupus-erythematosus"
+      ]
+    ],
+    "level": "Foundation"
+  },
+  {
+    "id": "I05",
+    "area": "Immunology",
+    "topic": "Celiac serology",
+    "stem": "A patient eating gluten has iron deficiency and chronic diarrhea. Tissue transglutaminase IgA is negative, total IgA is undetectable and total IgG is normal. Which serologic approach best addresses the limitation?",
+    "options": [
+      "Measure IgG to tissue transglutaminase or deamidated gliadin peptides",
+      "Repeat the same IgA assay with another manufacturer",
+      "Order IgA endomysial antibody as the sole confirmation",
+      "Interpret a positive HLA-DQ2 result as proof of disease"
+    ],
+    "why": [
+      "Severe IgA deficiency undermines IgA-based tests. Disease-specific IgG testing uses an available isotype.",
+      "Changing platforms does not restore the patient's ability to produce IgA.",
+      "IgA endomysial testing also relies on production of IgA. Switching assay format cannot correct profound IgA deficiency.",
+      "A susceptibility allele alone does not establish active disease and is not serology."
+    ],
+    "sources": [
+      [
+        "Celiac Disease",
+        "https://arupconsult.com/content/celiac-disease"
+      ]
+    ],
+    "level": "Challenge"
+  },
+  {
+    "id": "I06",
+    "area": "Immunology",
+    "topic": "Antibody persistence",
+    "stem": "A patient with documented thrombosis has positive lupus anticoagulant tests at weeks 0 and 8. No interfering medication is present. Which additional result would establish persistence of that same marker using week 0 as the first observation and requiring positive results at least 12 weeks apart?",
+    "options": [
+      "A positive lupus anticoagulant at week 13",
+      "A positive lupus anticoagulant at week 10",
+      "An isolated positive anticardiolipin IgG at week 13",
+      "An isolated positive anti-β2 glycoprotein I at week 16"
+    ],
+    "why": [
+      "Weeks 0 and 13 document the same marker 13 weeks apart. The shorter interval after the extra week-8 sample does not negate this pair. Persistence alone does not diagnose the syndrome.",
+      "A third positive adds observations but spans only 10 weeks from baseline.",
+      "A different antibody does not establish continued lupus anticoagulant positivity.",
+      "The interval is sufficient but the measured marker changed."
+    ],
+    "sources": [
+      [
+        "Lupus Anticoagulant Reflex Panel",
+        "https://arupconsult.com/ati/lupus-anticoagulant-reflex-panel"
+      ]
+    ],
+    "level": "Application"
+  },
+  {
+    "id": "I07",
+    "area": "Immunology",
+    "topic": "Functional antibody deficiency",
+    "stem": "An adult with recurrent respiratory infections has normal total IgG, IgA, IgM and IgG subclasses. Protein antigen responses are preserved but a properly assessed polysaccharide antibody response is severely impaired. Which pattern fits best?",
+    "options": [
+      "Specific antibody deficiency",
+      "Selective IgA deficiency",
+      "IgG subclass deficiency",
+      "Generalized hypogammaglobulinemia"
+    ],
+    "why": [
+      "A selective functional deficit can occur despite normal immunoglobulin concentrations.",
+      "Total IgA is normal, contradicting the defining quantitative deficit.",
+      "No subclass concentration is reduced. The abnormality is functional.",
+      "A broad reduction in circulating immunoglobulins is absent."
+    ],
+    "sources": [
+      [
+        "Primary Immunodeficiency Diseases - Immunoglobulin Disorders",
+        "https://arupconsult.com/content/immunoglobulin-disorders"
+      ],
+      [
+        "Specific antibody deficiency",
+        "https://primaryimmune.org/understanding-primary-immunodeficiency/types-of-pi/specific-antibody-deficiency"
+      ]
+    ],
+    "level": "Challenge"
+  },
+  {
+    "id": "I08",
+    "area": "Immunology",
+    "topic": "Food sensitization",
+    "stem": "A broad food panel shows measurable peanut-specific IgE in a patient who repeatedly eats full servings of peanut without symptoms. The skin prick test is also positive. What is the most defensible laboratory interpretation?",
+    "options": [
+      "Both tests support sensitization despite current clinical tolerance",
+      "Two positive methods establish symptomatic allergy",
+      "Tolerance proves both analytical tests failed",
+      "The serum result predicts the severity of a future reaction"
+    ],
+    "why": [
+      "Specific IgE and skin reactivity can occur without symptoms on exposure.",
+      "The two methods both assess sensitization and cannot substitute for the exposure history.",
+      "A biologically genuine antibody response can coexist with tolerance.",
+      "Specific IgE concentrations can inform the probability of clinical reactivity in selected settings. They cannot reliably grade the severity of a future reaction."
+    ],
+    "sources": [
+      [
+        "Food Allergies",
+        "https://arupconsult.com/content/food-allergies"
+      ]
+    ],
+    "level": "Application"
+  },
+  {
+    "id": "I09",
+    "area": "Immunology",
+    "topic": "Neuromuscular autoimmunity",
+    "stem": "A patient has fluctuating generalized weakness with bulbar symptoms and electrophysiology suggesting impaired neuromuscular transmission. AChR antibody testing is negative. Which reflex target most directly evaluates an established alternative form of myasthenia gravis?",
+    "options": [
+      "Muscle-specific kinase (MuSK) antibodies",
+      "Another AChR binding assay as the only remaining target",
+      "Striated muscle antibodies as definitive proof",
+      "Total serum IgG"
+    ],
+    "why": [
+      "MuSK antibodies define a recognized subset of AChR-negative myasthenia gravis.",
+      "Repeating one target leaves MuSK-associated disease unexplored.",
+      "These may provide adjunct information but do not independently identify this major alternative subtype.",
+      "The total concentration does not reveal neuromuscular junction antigen specificity."
+    ],
+    "sources": [
+      [
+        "Myasthenia Gravis - MG",
+        "https://arupconsult.com/content/myasthenia-gravis"
+      ]
+    ],
+    "level": "Foundation"
+  },
+  {
+    "id": "I10",
+    "area": "Immunology",
+    "topic": "Autoimmune liver disease",
+    "stem": "A child has elevated aminotransferases and IgG. Viral causes have been evaluated. Which interpretation best guides the differential?",
+    "options": [
+      "The profile favors type 2 autoimmune hepatitis",
+      "The profile favors classic type 1 autoimmune hepatitis",
+      "The negative ANA excludes autoimmune hepatitis",
+      "The two antibodies establish the degree of fibrosis"
+    ],
+    "why": [
+      "Anti-LKM1 and anti-LC1 are associated with type 2 disease. Clinical and histologic correlation remains necessary.",
+      "ANA and smooth muscle antibodies are more characteristic of the type 1 pattern.",
+      "Type 2 cases can have a different autoantibody profile.",
+      "Disease-associated antibodies do not measure fibrosis stage."
+    ],
+    "sources": [
+      [
+        "Autoimmune Hepatitis",
+        "https://arupconsult.com/content/autoimmune-hepatitis"
+      ]
+    ],
+    "level": "Challenge",
+    "table": [
+      [
+        "Antibody",
+        "Result"
+      ],
+      [
+        "ANA",
+        "Negative"
+      ],
+      [
+        "Smooth muscle",
+        "Negative"
+      ],
+      [
+        "Anti-LKM1",
+        "Positive"
+      ],
+      [
+        "Anti-LC1",
+        "Positive"
+      ]
+    ]
+  },
+  {
+    "id": "I11",
+    "area": "Immunology",
+    "topic": "Inflammatory arthritis",
+    "stem": "A patient with persistent symmetric small-joint synovitis has negative rheumatoid factor but strongly positive anti-CCP. Which comment best accounts for the discordance?",
+    "options": [
+      "Anti-CCP independently supports rheumatoid arthritis and is more specific than RF",
+      "The negative RF invalidates the anti-CCP result",
+      "Both assays measure antibodies to the Fc region of IgG",
+      "Anti-CCP positivity alone establishes erosions"
+    ],
+    "why": [
+      "Anti-CCP and RF recognize different targets. Anti-CCP generally has greater specificity for rheumatoid arthritis, so the negative RF does not cancel its evidence.",
+      "Anti-CCP detection does not depend on detectable RF.",
+      "RF recognizes IgG Fc. Anti-CCP assays measure antibodies to citrullinated peptides.",
+      "An association with erosive disease does not prove existing structural damage."
+    ],
+    "sources": [
+      [
+        "Rheumatoid Arthritis - RA",
+        "https://arupconsult.com/content/rheumatoid-arthritis"
+      ]
+    ],
+    "level": "Application"
+  },
+  {
+    "id": "I12",
+    "area": "Immunology",
+    "topic": "Systemic sclerosis",
+    "stem": "A patient has Raynaud phenomenon, distal skin thickening, telangiectasias and esophageal dysmotility. Which serologic finding best matches this limited cutaneous pattern?",
+    "options": [
+      "Anticentromere antibodies",
+      "Anti-topoisomerase I antibodies",
+      "Anti-RNA polymerase III antibodies",
+      "ANA with no antigen specificity identified"
+    ],
+    "why": [
+      "The clinical cluster fits a limited cutaneous phenotype often associated with centromere reactivity.",
+      "Anti-Scl-70 is more common in diffuse disease, though associations are not absolute.",
+      "This specificity also has a stronger association with diffuse disease.",
+      "ANA supports further investigation but provides less phenotype discrimination."
+    ],
+    "sources": [
+      [
+        "Systemic Sclerosis - Scleroderma",
+        "https://arupconsult.com/content/systemic-sclerosis"
+      ]
+    ],
+    "level": "Foundation"
+  },
+  {
+    "id": "I13",
+    "area": "Immunology",
+    "topic": "Sjögren classification",
+    "stem": "An eligible patient with persistent dry eyes has no exclusions. Anti-SSA is positive, anti-SSB is positive and Schirmer testing is 4 mm in 5 minutes in one eye. Other scoring features are absent. Under the 2016 ACR/EULAR primary Sjögren criteria, what is the score?",
+    "options": [
+      "4, meeting the classification threshold",
+      "3, below the threshold",
+      "5, exceeding the threshold",
+      "7, exceeding the threshold"
+    ],
+    "why": [
+      "Anti-SSA contributes 3 and Schirmer ≤5 mm in 5 minutes contributes 1. The threshold is 4.",
+      "This omits the objective Schirmer finding, which can qualify in one eye.",
+      "Adding 1 for anti-SSB is incorrect. It does not score separately.",
+      "Assigning 3 each to SSA and SSB double counts the serology. A qualifying biopsy could supply another 3."
+    ],
+    "sources": [
+      [
+        "Sjögren Syndrome",
+        "https://arupconsult.com/content/sjogren-syndrome"
+      ],
+      [
+        "2016 ACR/EULAR · Primary Sjögren classification criteria",
+        "https://pubmed.ncbi.nlm.nih.gov/27789466/"
+      ]
+    ],
+    "level": "Challenge"
+  },
+  {
+    "id": "I14",
+    "area": "Immunology",
+    "topic": "Mast cell activation",
+    "stem": "A patient’s baseline tryptase 48 hours after all symptoms have resolved is 14 ng/mL. A sample collected 75 minutes into a symptomatic episode measures 19 ng/mL. Using the consensus threshold of 20% above baseline plus 2 ng/mL, what does the pair show?",
+    "options": [
+      "It exceeds the event threshold of 18.8 ng/mL",
+      "It falls below a threshold of 19.2 ng/mL",
+      "It must exceed twice baseline, or 28 ng/mL",
+      "The increased baseline prevents use of a paired comparison"
+    ],
+    "why": [
+      "14 × 1.2 + 2 = 18.8 ng/mL. The rise meets the biochemical criterion but does not identify its cause.",
+      "Adding 2 before multiplying by 1.2 incorrectly applies the percentage to the constant.",
+      "The criterion requires a relative rise plus a fixed increment, not doubling.",
+      "A baseline above a population reference interval does not prevent comparison. The individualized threshold accounts for that baseline."
+    ],
+    "sources": [
+      [
+        "Mast Cell Disorders",
+        "https://arupconsult.com/content/mast-cell-disorders"
+      ]
+    ],
+    "level": "Challenge"
+  },
+  {
+    "id": "I15",
+    "area": "Immunology",
+    "topic": "Virtual crossmatch",
+    "stem": "Which observation belongs in the virtual crossmatch review for this kidney transplant candidate?",
+    "options": [
+      "A2 is a potential donor-specific target",
+      "B44 is donor-specific because the patient has anti-B44",
+      "B7 and B35 are donor-specific antibodies",
+      "The profile proves a positive physical crossmatch"
+    ],
+    "why": [
+      "Only A2 overlaps the two lists. Review the specificity, typing resolution and clinical context before judging compatibility.",
+      "B44 is absent from the donor typing supplied.",
+      "These are donor antigens. No corresponding recipient antibodies are listed.",
+      "An inferred antigen match is not a measured cell-based result."
+    ],
+    "sources": [
+      [
+        "OPTN · Histocompatibility laboratory guidance",
+        "https://www.hrsa.gov/sites/default/files/hrsa/optn/histo_labguidancedoc_202505.pdf#page=6"
+      ],
+      [
+        "Principles of Virtual Crossmatch Testing for Kidney Transplantation.",
+        "https://pubmed.ncbi.nlm.nih.gov/35685330/"
+      ]
+    ],
+    "level": "Foundation",
+    "table": [
+      [
+        "Record",
+        "Finding"
+      ],
+      [
+        "Recipient antibody targets",
+        "HLA-A2, HLA-B44"
+      ],
+      [
+        "Donor HLA-A",
+        "A2, A24"
+      ],
+      [
+        "Donor HLA-B",
+        "B7, B35"
+      ]
+    ]
+  },
+  {
+    "id": "I16",
+    "area": "Immunology",
+    "topic": "C1 inhibitor function",
+    "stem": "A patient with recurrent nonurticarial swelling has repeatedly normal C1 inhibitor antigen but markedly reduced C1 inhibitor function in adequately handled specimens. Which mechanism best reconciles the results?",
+    "options": [
+      "Immunoreactive inhibitor with impaired biological activity",
+      "Complete absence of inhibitor protein",
+      "Normal inhibitory capacity established by antigen testing",
+      "A purely quantitative deficiency with preserved activity per molecule"
+    ],
+    "why": [
+      "An antigen assay can detect protein that lacks normal function. The result supports qualitative dysfunction.",
+      "True absence would also lower the immunoreactive concentration.",
+      "An antigen measurement answers how much is detected, not how well it functions.",
+      "A deficit in amount alone would be expected to reduce antigen as well."
+    ],
+    "sources": [
+      [
+        "C1ES - Overview: C1 Esterase Inhibitor Antigen, Serum",
+        "https://www.mayocliniclabs.com/test-catalog/overview/8198"
+      ],
+      [
+        "Mayo Clinic Laboratories · Functional C1 inhibitor",
+        "https://www.mayocliniclabs.com/test-catalog/Overview/616906"
+      ]
+    ],
+    "level": "Foundation"
+  },
+  {
+    "id": "I17",
+    "area": "Immunology",
+    "topic": "High-dose interference",
+    "stem": "Imaging raises suspicion for trophoblastic disease, but an undiluted serum hCG immunoassay reports very little analyte. With validated serial dilution of that same serum, the corrected result increases dramatically and then stabilizes across further dilutions. What best explains the discrepancy?",
+    "options": [
+      "Extreme antigen excess causing a high-dose hook effect",
+      "A genuinely low concentration with ideal dilution recovery",
+      "A constant positive calibration offset alone",
+      "A physiologic rise between collections"
+    ],
+    "why": [
+      "In a susceptible sandwich assay, extreme hCG can impair sandwich formation. Dilution can restore measurable signal.",
+      "With proportional recovery the dilution-corrected values would remain similar.",
+      "A fixed positive offset does not explain a suppressed neat signal followed by a stable high recovery plateau.",
+      "All measurements came from the same specimen."
+    ],
+    "sources": [
+      [
+        "Gestational Trophoblastic Disease",
+        "https://arupconsult.com/content/gestational-trophoblastic-disease"
+      ]
+    ],
+    "level": "Application"
+  },
+  {
+    "id": "I18",
+    "area": "Immunology",
+    "topic": "Heterophile interference",
+    "stem": "A patient without a change in clinical status has persistent serum hCG on one platform. What best unifies the paired findings?",
+    "options": [
+      "Platform-dependent antibody interference",
+      "A consistent circulating hCG concentration of 85 IU/L",
+      "Urine dilution alone",
+      "A negative blocking result that rules out interference"
+    ],
+    "why": [
+      "An interfering serum antibody can bridge assay reagents and generate a false signal. Loss of the signal with blocking and on another platform supports this mechanism.",
+      "That interpretation fails to explain the alternate result and marked fall after blocking.",
+      "Dilution cannot explain why the same serum changes with platform and blocking.",
+      "The signal decreased markedly. Even an ineffective blocker would not exclude every interfering antibody."
+    ],
+    "sources": [
+      [
+        "Mayo Clinic Laboratories · hCG interference",
+        "https://www.mayocliniclabs.com/test-catalog/Overview/606587"
+      ]
+    ],
+    "level": "Challenge",
+    "table": [
+      [
+        "Measurement",
+        "Result"
+      ],
+      [
+        "Initial serum assay",
+        "85 IU/L"
+      ],
+      [
+        "Adequately concentrated urine",
+        "Negative"
+      ],
+      [
+        "Serum on comparably sensitive alternative assay",
+        "Negative"
+      ],
+      [
+        "Original assay after heterophile blocking",
+        "Signal markedly reduced"
+      ]
+    ]
+  },
+  {
+    "id": "I19",
+    "area": "Immunology",
+    "topic": "Donor pool assessment",
+    "stem": "A transplant candidate’s calculated panel reactive antibody value is 96%. In a hypothetical group of 500 donors representative of the calculator population, approximately how many would be expected to avoid the listed incompatibilities?",
+    "options": [
+      "20",
+      "480",
+      "4",
+      "96"
+    ],
+    "why": [
+      "The estimated fraction avoiding the listed unacceptable antigens is 1 − 0.96 = 0.04. Multiplying by 500 yields about 20 donors before any other compatibility checks.",
+      "500 × 0.96 estimates incompatible donors.",
+      "Four is the percentage remaining, not the number in a pool of 500.",
+      "The value is a population percentage, not a donor count or a measured crossmatch."
+    ],
+    "sources": [
+      [
+        "CPRA Calculator",
+        "https://www.hrsa.gov/optn/data-calculators/allocation-calculators/cpra-calculator"
+      ]
+    ],
+    "level": "Application"
+  },
+  {
+    "id": "I20",
+    "area": "Immunology",
+    "topic": "Age and immunoglobulins",
+    "stem": "A 26-month-old with recurrent infections has persistently very low IgA and age-appropriate IgG and IgM. Secondary causes have been investigated. What limitation is most important before labeling this selective IgA deficiency?",
+    "options": [
+      "The child is too young for a definitive selective IgA deficiency label",
+      "Normal IgG and IgM rule out an isolated IgA defect",
+      "Two low measurements remove the age requirement",
+      "The pattern alone establishes generalized antibody failure"
+    ],
+    "why": [
+      "Delayed IgA maturation can mimic deficiency. Conventional criteria defer this label until after age four.",
+      "Preservation of other major isotypes fits an isolated deficit.",
+      "Replication confirms the finding but does not establish that maturation is complete.",
+      "IgG and IgM are preserved, and specific antibody function is not described."
+    ],
+    "sources": [
+      [
+        "Primary Immunodeficiency Diseases - Immunoglobulin Disorders",
+        "https://arupconsult.com/content/immunoglobulin-disorders"
+      ]
+    ],
+    "level": "Application"
+  }
+]

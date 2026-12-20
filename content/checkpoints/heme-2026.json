@@ -1,0 +1,334 @@
+[
+  {
+    "id": "XH101",
+    "area": "Hematology",
+    "topic": "Time versus strength",
+    "lessonId": "heme-viscoelastic",
+    "level": "Challenge",
+    "stem": "Using the supplied TEG intervals, which sample has an isolated peak firmness deficit with initial clotting and propagation within range?",
+    "options": [
+      "Sample B",
+      "Sample A",
+      "Sample C",
+      "Sample D"
+    ],
+    "why": [
+      "Only B has normal R and K with low MA.",
+      "Only initiation is delayed.",
+      "K is prolonged but peak firmness is preserved.",
+      "Both initiation and peak firmness are abnormal."
+    ],
+    "sources": [
+      [
+        "Thromboelastography applications and interpretation",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10725099/"
+      ],
+      [
+        "Thromboelastography and clot kinetics",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9428586/"
+      ]
+    ],
+    "table": [
+      [
+        "Sample",
+        "R (5–10 min)",
+        "K (1–3 min)",
+        "MA (50–70 mm)"
+      ],
+      [
+        "A",
+        "13",
+        "2",
+        "60"
+      ],
+      [
+        "B",
+        "7",
+        "2",
+        "38"
+      ],
+      [
+        "C",
+        "8",
+        "5",
+        "55"
+      ],
+      [
+        "D",
+        "14",
+        "2",
+        "40"
+      ]
+    ]
+  },
+  {
+    "id": "XH102",
+    "area": "Hematology",
+    "topic": "Opposite conventions",
+    "lessonId": "heme-viscoelastic",
+    "level": "Challenge",
+    "stem": "A teaching device reports 88% of peak firmness remaining 30 minutes after peak. A second display reports percent lost at the same time on the same trace. Peak was 50 mm. Which pair reconciles both?",
+    "options": [
+      "44 mm remaining and 12% lost",
+      "44 mm remaining and 88% lost",
+      "6 mm remaining and 12% lost",
+      "38 mm remaining and 12% lost"
+    ],
+    "why": [
+      "50 × 0.88 = 44 mm. Loss is 100 − 88 = 12%.",
+      "Remaining and lost percentages are complementary.",
+      "Six millimeters is the amount lost.",
+      "Subtracting percentage points directly from millimeters mixes units."
+    ],
+    "sources": [
+      [
+        "Thromboelastography and clot kinetics",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9428586/"
+      ],
+      [
+        "Thromboelastography applications and interpretation",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10725099/"
+      ]
+    ]
+  },
+  {
+    "id": "XH103",
+    "area": "Hematology",
+    "topic": "Site of inhibition",
+    "lessonId": "heme-fibrinolysis",
+    "level": "Challenge",
+    "stem": "A specialty report finds preserved suppression of plasminogen activator activity but markedly reduced neutralization of plasmin added directly. Which deficiency best fits these observations?",
+    "options": [
+      "Alpha-2 antiplasmin",
+      "PAI-1",
+      "Plasminogen",
+      "Tissue plasminogen activator"
+    ],
+    "why": [
+      "The defect appears after plasmin has formed, localizing it to direct inhibition.",
+      "This would impair suppression of activator activity.",
+      "The direct neutralization comparison bypasses precursor conversion.",
+      "Directly supplied plasmin bypasses activation."
+    ],
+    "sources": [
+      [
+        "ISTH SSC · Strengths and limits of fibrinolysis assays",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10109242/"
+      ],
+      [
+        "ARUP · Fibrinolytic disorders",
+        "https://arupconsult.com/content/fibrinolytic-disorders"
+      ]
+    ]
+  },
+  {
+    "id": "XH104",
+    "area": "Hematology",
+    "topic": "Concurrent processes",
+    "lessonId": "heme-fibrinolysis",
+    "level": "Challenge",
+    "stem": "After major tissue injury a patient has high FDP, markedly elevated D-dimer, falling platelets and prolonged PT. Why does isolated fibrinogen digestion fail to explain the whole pattern?",
+    "options": [
+      "Linked D regions require previous fibrin stabilization",
+      "Any FDP increase requires an established venous thrombus",
+      "Platelet consumption directly generates D-dimer",
+      "A prolonged PT identifies the exact fibrinolytic defect"
+    ],
+    "why": [
+      "Cross-linked fibrin was also degraded. The other findings warrant evaluation of systemic coagulation activation.",
+      "Broad fragments do not localize disease or establish venous thrombosis.",
+      "The linked structure comes from fibrin rather than platelets.",
+      "PT does not localize impaired control of plasmin."
+    ],
+    "sources": [
+      [
+        "ISTH SSC · Strengths and limits of fibrinolysis assays",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10109242/"
+      ],
+      [
+        "Mayo Clinic Laboratories · D-dimer",
+        "https://www.mayocliniclabs.com/test-catalog/overview/602174"
+      ],
+      [
+        "ARUP · Disseminated Intravascular Coagulation",
+        "https://arupconsult.com/content/disseminated-intravascular-coagulation"
+      ]
+    ]
+  },
+  {
+    "id": "XH105",
+    "area": "Hematology",
+    "topic": "Exposure timeline",
+    "lessonId": "heme-itp",
+    "level": "Challenge",
+    "stem": "A patient with remote ITP in remission develops a platelet decline from 255 to 92 × 10⁹/L on day seven of heparin exposure and a new venous thrombosis. What deserves immediate evaluation?",
+    "options": [
+      "Heparin-induced thrombocytopenia",
+      "Automatic classification as recurrent ITP",
+      "Stable inherited thrombocytopenia",
+      "A normal platelet trend during treatment"
+    ],
+    "why": [
+      "The decline exceeds half the peak, timing is characteristic and new thrombosis adds concern.",
+      "Prior ITP cannot explain away the new exposure pattern.",
+      "The documented abrupt fall argues against a fixed baseline.",
+      "The decline is substantial even though the nadir is above 50."
+    ],
+    "sources": [
+      [
+        "International consensus · Primary immune thrombocytopenia",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6880896/"
+      ],
+      [
+        "ARUP · Heparin-Induced Thrombocytopenia",
+        "https://arupconsult.com/content/heparin-induced-thrombocytopenia"
+      ]
+    ]
+  },
+  {
+    "id": "XH106",
+    "area": "Hematology",
+    "topic": "Changing differential",
+    "lessonId": "heme-itp",
+    "level": "Challenge",
+    "stem": "A suspected ITP patient initially had isolated thrombocytopenia. Which new finding most urgently changes the evaluation toward a thrombotic microangiopathy?",
+    "options": [
+      "Anemia with fragments and rising LDH",
+      "A larger fraction of immature platelets",
+      "A negative platelet antibody screen",
+      "Persistently normal PT and aPTT alone"
+    ],
+    "why": [
+      "Red cell fragmentation and hemolysis now accompany thrombocytopenia and demand urgent assessment.",
+      "Increased turnover occurs in multiple causes of thrombocytopenia.",
+      "Limited sensitivity leaves ITP possible without implying microangiopathy.",
+      "Both conditions can have ordinary screening times."
+    ],
+    "sources": [
+      [
+        "International consensus · Primary immune thrombocytopenia",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6880896/"
+      ],
+      [
+        "ARUP · Thrombotic Microangiopathies",
+        "https://arupconsult.com/content/thrombotic-microangiopathies"
+      ]
+    ]
+  },
+  {
+    "id": "XH107",
+    "area": "Hematology",
+    "topic": "Denominator reconciliation",
+    "lessonId": "heme-subsets",
+    "level": "Challenge",
+    "stem": "Two laboratories analyze the same 2,500 lymphocytes/µL. Laboratory A gives CD4 T cells as 30% of lymphocytes. Laboratory B gives 50% of T cells, which are 60% of lymphocytes. How do absolute counts compare?",
+    "options": [
+      "Both yield 750/µL",
+      "B exceeds A by 500/µL",
+      "A exceeds B by 300/µL",
+      "Both yield 1,250/µL"
+    ],
+    "why": [
+      "A uses 2,500 × 0.30. B uses 2,500 × 0.60 × 0.50.",
+      "This applies the 50% T-cell fraction to all lymphocytes.",
+      "Applying B’s T-cell gate again to a lymphocyte-based percentage double-counts the restriction.",
+      "Half of all lymphocytes is not the specified parent gate."
+    ],
+    "sources": [
+      [
+        "CDC · Single-platform lymphocyte counts",
+        "https://www.cdc.gov/mmwr/preview/mmwrhtml/rr5202a1.htm"
+      ],
+      [
+        "Mayo Clinic Laboratories · Quantitative T, B and NK subsets",
+        "https://www.mayocliniclabs.com/test-catalog/Overview/800295"
+      ]
+    ]
+  },
+  {
+    "id": "XH108",
+    "area": "Hematology",
+    "topic": "Parallel methods",
+    "lessonId": "heme-subsets",
+    "level": "Challenge",
+    "stem": "A CBC result used for dual-platform enumeration is revised upward by 25% because of a dilution-factor error. Differential and subset fractions were correct. A separate bead-based result used no CBC input. What changes?",
+    "options": [
+      "Only the dual-platform count rises 25%",
+      "Both rise 25%",
+      "Only the bead count rises 25%",
+      "Neither changes because percentages are stable"
+    ],
+    "why": [
+      "It scales directly with WBC. Independent bead enumeration uses its own reference.",
+      "The bead calculation does not use the corrected WBC.",
+      "This reverses which method depends on the CBC.",
+      "A corrected absolute denominator affects counts derived from percentages."
+    ],
+    "sources": [
+      [
+        "CDC · Single-platform lymphocyte counts",
+        "https://www.cdc.gov/mmwr/preview/mmwrhtml/rr5202a1.htm"
+      ]
+    ]
+  },
+  {
+    "id": "XH109",
+    "area": "Hematology",
+    "topic": "Verification gap",
+    "lessonId": "heme-analyzer",
+    "level": "Challenge",
+    "stem": "An unmodified FDA-cleared nonwaived CBC system has verified precision, accuracy near the middle of the range and appropriate population intervals. No evidence supports measurements near the claimed low and high limits. Which gap remains?",
+    "options": [
+      "Verification of reportable range",
+      "A new reference interval for every reagent lot",
+      "The absence of a second patient identity check",
+      "A comparison of two normal controls only"
+    ],
+    "why": [
+      "Evidence near one concentration cannot support every claimed reportable value.",
+      "Population suitability was addressed and is a different question.",
+      "The missing evidence concerns measurement performance.",
+      "Two ordinary values would leave the extremes unexamined."
+    ],
+    "sources": [
+      [
+        "42 CFR 493.1253 · Performance specifications",
+        "https://www.law.cornell.edu/cfr/text/42/493.1253"
+      ],
+      [
+        "Sysmex XQ-320 hematology analyzer evaluation",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10943257/"
+      ]
+    ]
+  },
+  {
+    "id": "XH110",
+    "area": "Hematology",
+    "topic": "Order-dependent error",
+    "lessonId": "heme-analyzer",
+    "level": "Challenge",
+    "stem": "A markedly thrombocytotic specimen precedes a severely thrombocytopenic sample. The latter’s first count is high relative to its repeats, but controls pass and no clumps are seen. What comparison best investigates the order effect?",
+    "options": [
+      "A defined high-to-low carryover series",
+      "A single series of low controls alone",
+      "Recalculation of red cell indices",
+      "An isolated platelet estimate on the high sample"
+    ],
+    "why": [
+      "A systematic excess in the first low result after a high challenge supports residual signal.",
+      "This cannot test dependence on the preceding high count.",
+      "Red cell formulas cannot resolve residual platelet signal.",
+      "The preceding count alone cannot measure contamination of the next result."
+    ],
+    "sources": [
+      [
+        "Sysmex XQ-320 hematology analyzer evaluation",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10943257/"
+      ],
+      [
+        "Gulati et al. · Unreliable automated CBC results",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9057813/"
+      ]
+    ]
+  }
+]

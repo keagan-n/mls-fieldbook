@@ -1,0 +1,380 @@
+[
+  {
+    "id": "XB101",
+    "area": "Blood banking",
+    "topic": "Comparing interventions",
+    "lessonId": "blood-rouleaux",
+    "stem": "A plasma sample with protein excess appears reactive initially. A separate diluted plasma aliquot becomes nonreactive. Why is this result alone insufficient to prove rouleaux?",
+    "options": [
+      "Dilution may weaken a genuine antibody",
+      "Dilution raises the original protein concentration",
+      "True antibodies become stronger with every dilution",
+      "A negative result establishes a donor typing error"
+    ],
+    "why": [
+      "Diluting plasma can reduce antibody activity. This differs from assessing whether existing aggregates persist after validated saline replacement.",
+      "Dilution lowers the concentration of plasma constituents.",
+      "Real antibodies can become undetectable.",
+      "This comparison does not establish a typing error."
+    ],
+    "sources": [
+      [
+        "Immunohematology · Rouleaux and saline replacement",
+        "https://pubmed.ncbi.nlm.nih.gov/30295502/"
+      ],
+      [
+        "UK JPAC · Pretransfusion testing guidance",
+        "https://www.jpac.org.uk/guidelines/red-book/chapters/13/13-3/"
+      ]
+    ],
+    "level": "Application"
+  },
+  {
+    "id": "XB102",
+    "area": "Blood banking",
+    "topic": "Two processes",
+    "lessonId": "blood-rouleaux",
+    "stem": "Forward grouping supports O. Initial reverse testing shows 3+ reactions with A₁ and B cells and a 2+ O-cell reaction. Which finding after validated saline replacement supports expected ABO antibodies with superimposed stacking?",
+    "options": [
+      "A₁ and B still react, O clears",
+      "All three reactions disappear",
+      "Only the O reaction remains",
+      "Only the A₁ reaction remains"
+    ],
+    "why": [
+      "Both expected ABO reactions persist while the unexplained O-cell effect resolves.",
+      "Loss of both expected antibodies leaves an unresolved reverse discrepancy.",
+      "An isolated O reaction cannot supply the expected anti-A and anti-B.",
+      "The expected anti-B reaction would be missing."
+    ],
+    "sources": [
+      [
+        "Immunohematology · Rouleaux and saline replacement",
+        "https://pubmed.ncbi.nlm.nih.gov/30295502/"
+      ],
+      [
+        "Lifeblood · ABO system",
+        "https://www.lifeblood.com.au/health-professionals/testing/blood-groups/ABO"
+      ]
+    ],
+    "level": "Challenge"
+  },
+  {
+    "id": "XB103",
+    "area": "Blood banking",
+    "topic": "Complement link",
+    "lessonId": "blood-rare",
+    "stem": "A reference report identifies a plasma-inhibitable antibody to an antigenic determinant on C4. Which pair belongs in the differential?",
+    "options": [
+      "Chido and Rodgers",
+      "Kidd and Duffy",
+      "Lutheran and Kell",
+      "Lewis and P1PK"
+    ],
+    "why": [
+      "Chido and Rodgers are determinants associated with complement C4.",
+      "The Kidd and Duffy systems are distinct from these C4 determinants.",
+      "Lutheran and Kell names do not specify C4 epitopes.",
+      "These glycan systems do not define the C4 targets."
+    ],
+    "sources": [
+      [
+        "Chido and Rodgers antibodies · Serologic findings and C4",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6910026/"
+      ],
+      [
+        "UK JPAC · Pretransfusion testing guidance",
+        "https://www.jpac.org.uk/guidelines/red-book/chapters/13/13-3/"
+      ]
+    ],
+    "level": "Application"
+  },
+  {
+    "id": "XB104",
+    "area": "Blood banking",
+    "topic": "Upstream defect",
+    "lessonId": "blood-rare",
+    "stem": "A patient with recurrent pregnancy loss has red cells lacking P1, Pᵏ and P. A report suggests loss of an enzyme shared by two synthesis pathways. Which explanation is most coherent?",
+    "options": [
+      "A4GALT loss also deprives GLOB of its precursor",
+      "B3GALNT1 loss prevents production of Pᵏ itself",
+      "Ordinary P2 expression removes all three antigens",
+      "Loss of secretor activity prevents P1PK synthesis"
+    ],
+    "why": [
+      "A4GALT supports P1 and Pᵏ synthesis. Absence of Pᵏ also prevents formation of P.",
+      "This enzyme consumes Pᵏ as substrate.",
+      "P2 retains Pᵏ and P.",
+      "Secretor status refers to a separate glycan pathway."
+    ],
+    "sources": [
+      [
+        "Immunohematology · P1PK antigens and antibodies",
+        "https://pubmed.ncbi.nlm.nih.gov/24046920/"
+      ],
+      [
+        "ABO and Lewis glycan expression · P1PK and globoside, table 4",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9860303/"
+      ]
+    ],
+    "level": "Challenge"
+  },
+  {
+    "id": "XB105",
+    "area": "Blood banking",
+    "topic": "Separate exceptions",
+    "lessonId": "blood-deferrals",
+    "stem": "A US donor received a tattoo and a piercing one month ago. The tattoo meets every FDA exception requirement. The piercing used reusable equipment. Which conclusion follows from June 2026 guidance?",
+    "options": [
+      "Piercing still warrants deferral",
+      "Tattoo still warrants deferral",
+      "Both exceptions apply together",
+      "Both events require six months"
+    ],
+    "why": [
+      "The piercing does not meet the single-use criterion. Apply its three-month interval independently.",
+      "The tattoo qualifies for its own exception.",
+      "The tattoo evidence cannot establish how the piercing was done.",
+      "The stated interval for these events is three months."
+    ],
+    "sources": [
+      [
+        "FDA · Individual risk assessment, deferrals 8–15",
+        "https://www.fda.gov/media/164829/download#page=11"
+      ]
+    ],
+    "level": "Application"
+  },
+  {
+    "id": "XB106",
+    "area": "Blood banking",
+    "topic": "Latest qualifying event",
+    "lessonId": "blood-deferrals",
+    "stem": "A candidate presents June 20, 2026 after a January allogeneic transfusion and a February needlestick. The last oral preventive HIV medication dose was April 4. Under FDA guidance, which date controls reconsideration on these grounds?",
+    "options": [
+      "July 4, 2026",
+      "April 4, 2026",
+      "May 31, 2026",
+      "April 4, 2028"
+    ],
+    "why": [
+      "April 4 plus three months is July 4. Both earlier events have already cleared their own intervals.",
+      "This starts the medication interval.",
+      "By then the exposure interval has elapsed but the medication interval remains.",
+      "Two years applies to injected prevention medication."
+    ],
+    "sources": [
+      [
+        "FDA · Individual risk assessment, deferrals 1–7",
+        "https://www.fda.gov/media/164829/download#page=10"
+      ],
+      [
+        "FDA · Individual risk assessment, deferrals 8–15",
+        "https://www.fda.gov/media/164829/download#page=11"
+      ]
+    ],
+    "level": "Challenge"
+  },
+  {
+    "id": "XB107",
+    "area": "Blood banking",
+    "topic": "Exposure audit",
+    "lessonId": "blood-neonatal",
+    "stem": "The same infant receives the following compatible aliquots. How many distinct donors and how much total suspension are represented?",
+    "table": [
+      [
+        "Donor",
+        "Parent",
+        "Aliquot",
+        "Volume"
+      ],
+      [
+        "P",
+        "11",
+        "A",
+        "12 mL"
+      ],
+      [
+        "P",
+        "11",
+        "B",
+        "14 mL"
+      ],
+      [
+        "Q",
+        "24",
+        "A",
+        "12 mL"
+      ],
+      [
+        "P",
+        "47",
+        "A",
+        "14 mL"
+      ]
+    ],
+    "options": [
+      "Two donors, 52 mL",
+      "Three donors, 52 mL",
+      "Two donors, 38 mL",
+      "Four donors, 38 mL"
+    ],
+    "why": [
+      "Donors P and Q are represented. 12 + 14 + 12 + 14 = 52 mL.",
+      "Three distinct parent units come from two donors.",
+      "This misses a 14 mL portion.",
+      "This confuses four portions with donors and omits one volume."
+    ],
+    "sources": [
+      [
+        "Neonatal transfusion models · Donor exposure and aliquots",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4624535/"
+      ]
+    ],
+    "level": "Application"
+  },
+  {
+    "id": "XB108",
+    "area": "Blood banking",
+    "topic": "Written requirements",
+    "lessonId": "blood-neonatal",
+    "stem": "Maternal anti-E is documented for an infant requiring an exchange. Local policy explicitly requires both leukoreduction and CMV-seronegative donor selection. All listed RBCs are otherwise suitable. Which is eligible for final crossmatch?",
+    "table": [
+      [
+        "Unit",
+        "E",
+        "Leukoreduced",
+        "Donor CMV antibody"
+      ],
+      [
+        "A",
+        "−",
+        "Yes",
+        "Unknown"
+      ],
+      [
+        "B",
+        "−",
+        "Yes",
+        "Negative"
+      ],
+      [
+        "C",
+        "+",
+        "Yes",
+        "Negative"
+      ],
+      [
+        "D",
+        "−",
+        "No",
+        "Negative"
+      ]
+    ],
+    "options": [
+      "Candidate B",
+      "Candidate A",
+      "Candidate C",
+      "Candidate D"
+    ],
+    "why": [
+      "B lacks E and documents both CMV risk measures.",
+      "Donor serology is unverified even though leukoreduction reduces risk.",
+      "Maternal anti-E can react with C.",
+      "D lacks required leukoreduction despite negative donor serology."
+    ],
+    "sources": [
+      [
+        "Versiti · Fetal and neonatal red cell selection, p. 6",
+        "https://versiti.org/getmedia/1652ccec-5aa2-475f-adfc-ba87f6619f86/pediatric-blood-utilization-guidelines-red-blood-cells-children-under-4-months-V3.pdf#page=6"
+      ],
+      [
+        "US Circular of Information · CMV risk reduction",
+        "https://www.aabb.org/docs/default-source/default-document-library/resources/circular-of-information-watermark.pdf#page=12"
+      ],
+      [
+        "CMV donor selection and leukoreduction · Systematic review",
+        "https://pubmed.ncbi.nlm.nih.gov/41702698/"
+      ]
+    ],
+    "level": "Challenge"
+  },
+  {
+    "id": "XB109",
+    "area": "Blood banking",
+    "topic": "Condition-specific waiver",
+    "lessonId": "blood-phlebotomy",
+    "stem": "A US service provides free phlebotomy for all patients with a condition other than hereditary hemochromatosis. Donor eligibility, medical prescription and safety are documented. What further criterion applies to omitting the disease label under 21 CFR 630.15?",
+    "options": [
+      "A procedure found acceptable by FDA",
+      "A donor request for anonymity",
+      "A second ferritin measurement",
+      "An agreement from the recipient"
+    ],
+    "why": [
+      "The alternative disease pathway requires an FDA-acceptable procedure for that purpose.",
+      "Confidentiality preferences cannot establish this exception.",
+      "Ferritin is not the regulatory condition.",
+      "Recipient consent cannot create the labeling exception."
+    ],
+    "sources": [
+      [
+        "21 CFR § 630.15 · Therapeutic phlebotomy provisions",
+        "https://www.law.cornell.edu/cfr/text/21/630.15"
+      ]
+    ],
+    "level": "Application"
+  },
+  {
+    "id": "XB110",
+    "area": "Blood banking",
+    "topic": "Cumulative treatment record",
+    "lessonId": "blood-phlebotomy",
+    "stem": "At the stated iron content, which visit contributed the least iron removal and what was the total across all three visits?",
+    "table": [
+      [
+        "Visit",
+        "Volume",
+        "Iron per mL"
+      ],
+      [
+        "1",
+        "500 mL",
+        "0.50 mg"
+      ],
+      [
+        "2",
+        "375 mL",
+        "0.40 mg"
+      ],
+      [
+        "3",
+        "350 mL",
+        "0.50 mg"
+      ]
+    ],
+    "options": [
+      "Visit 2, total 575 mg",
+      "Visit 3, total 575 mg",
+      "Visit 2, total 625 mg",
+      "Visit 1, total 550 mg"
+    ],
+    "why": [
+      "The visits removed 250, 150 and 175 mg, totaling 575 mg.",
+      "Although visit 3 had the smallest volume, its higher iron concentration increased removal.",
+      "The visit is right but the sum exceeds actual removal by 50 mg.",
+      "Visit 1 contributed the most iron."
+    ],
+    "sources": [
+      [
+        "Clinical Liver Disease · Iron removed by phlebotomy",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6448745/"
+      ],
+      [
+        "HFE hemochromatosis · Therapeutic recommendations",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5904234/"
+      ]
+    ],
+    "level": "Challenge"
+  }
+]

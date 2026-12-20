@@ -1,0 +1,652 @@
+[
+  {
+    "id": "blood-rh",
+    "area": "Blood banking",
+    "title": "Rh haplotypes and inheritance",
+    "objective": "Infer possible Rh haplotypes from serology and use family information to distinguish arrangements with the same phenotype.",
+    "cases": [],
+    "sections": [
+      {
+        "title": "Read five reactions as a set",
+        "body": "A result of D positive answers one question about the Rh system. It leaves the C, c, E and e pattern unresolved. In the conventional model, RHD determines D expression and RHCE contributes C or c together with E or e. These genes lie close together. For inheritance exercises, follow the combination carried on each chromosome as one haplotype. Set aside rare variants and recombination unless the case introduces them.\n\nLowercase c and e represent actual antigens. Lowercase d has a different role. In this notation it records absence of D rather than a separate antigen for an anti-d reagent to detect. Write down the letters contributed by both parents before predicting the child’s reactions.",
+        "table": [
+          [
+            "Shorthand",
+            "CDE order",
+            "Expressed targets from this chromosome"
+          ],
+          [
+            "R₁",
+            "CDe",
+            "C, D, e"
+          ],
+          [
+            "R₂",
+            "cDE",
+            "c, D, E"
+          ],
+          [
+            "R₀",
+            "cDe",
+            "c, D, e"
+          ],
+          [
+            "r",
+            "cde",
+            "c, e"
+          ],
+          [
+            "r′",
+            "Cde",
+            "C, e"
+          ],
+          [
+            "r″",
+            "cdE",
+            "c, E"
+          ]
+        ]
+      },
+      {
+        "title": "Phenotype leaves more than one possibility",
+        "body": "R₁r and R₁R₀ both produce cells reactive with anti-D, anti-C, anti-c and anti-e but nonreactive with anti-E. In the first combination only R₁ supplies D. In the second both chromosomes supply D. There is no fifth reaction that reveals this difference by simply counting positive signs.\n\nPopulation frequencies can suggest a likely arrangement. They cannot establish phase for an individual. Family testing can sometimes remove an ambiguity. In a conventional cross with rr, a confirmed D-negative child requires a D-negative contribution from the other parent."
+      },
+      {
+        "title": "When a predicted result and a measured result disagree",
+        "body": "A weak or reagent-dependent D reaction calls for a separate investigation. A mixed population after transfusion can also make a single inherited phenotype misleading. Check controls, prior results and the source of the tested cells. Molecular work can help resolve a variant or determine whether the biological parent has one or two copies of a relevant gene.\n\nKeep the laboratory question explicit. Serology measures the targets detected on circulating cells. Genotyping predicts expression within the limits of the assay. Neither establishes that a corresponding antibody is present in the patient’s plasma."
+      }
+    ],
+    "example": {
+      "prompt": "An R₁R₂ parent and an rr parent have a child. Which antigen distinguishes the two possible offspring if D is positive in both?",
+      "solution": "The child receives r plus either R₁ or R₂. R₁r is C positive and E negative. R₂r is C negative and E positive. Testing C or E distinguishes these possibilities. Both express c and e from r."
+    },
+    "recall": {
+      "prompt": "Why does C positivity in a D-positive person fail to establish that C and D travel together?",
+      "solution": "C could come from a Cde chromosome while a different chromosome supplies D. The combined cell reactions do not by themselves establish phase."
+    },
+    "sources": [
+      [
+        "Lifeblood · Rh genotype and phenotype table",
+        "https://www.lifeblood.com.au/health-professionals/testing/blood-groups/phenotypes"
+      ],
+      [
+        "ARUP · Rh and Kell genotyping",
+        "https://arupconsult.com/ati/alloimmune-hemolytic-disease-fetus-and-newborn-rhcc-rhee-rhd-or-kell-antigen-genotyping"
+      ],
+      [
+        "UK JPAC · Pretransfusion testing guidance",
+        "https://www.jpac.org.uk/guidelines/red-book/chapters/13/13-3/"
+      ]
+    ]
+  },
+  {
+    "id": "blood-carbohydrates",
+    "area": "Blood banking",
+    "title": "H substance and Lewis phenotypes",
+    "objective": "Trace carbohydrate precursor use to explain apparent group O results and the relation between Lewis antigens and secretor status.",
+    "cases": [],
+    "sections": [
+      {
+        "title": "Follow the precursor on red cells",
+        "body": "An ABO transferase needs a suitable starting structure. On red cells, FUT1 ordinarily generates H substance on type 2 chains. A and B transferases modify this substrate with different terminal sugars. Ordinary group O cells retain abundant unmodified H because they lack effective A and B transferase activity.\n\nAn apparent group O pattern can therefore arise for two very different reasons. The cells may have H but lack an active A or B transferase, or they may lack H itself. In the classic Bombay phenotype the precursor is missing. A genetically functional A transferase would still have no ordinary red cell H substrate on which to act."
+      },
+      {
+        "title": "Investigate unexpected O-cell reactivity",
+        "body": "An adult whose cells lack A and B usually has plasma that reacts with A and B cells. A reverse test using only those two cells can miss an additional antibody against H. Unexpected reactivity with ordinary O cells is a reason to investigate another specificity. Cold autoantibodies and other alloantibodies also enter the differential.\n\nConfirmed anti-H in a person lacking H has major consequences. Ordinary O donor red cells carry the target. Escalate the unresolved discrepancy and rare blood search through the transfusion service. An apparent O result does not independently establish compatibility."
+      },
+      {
+        "title": "Separate secretions from red cell synthesis",
+        "body": "FUT2 forms H in secretions, principally on type 1 chains. FUT3 contributes Lewis activity. Lewis substances formed outside the red cell circulate in plasma and can adsorb to its membrane. In the conventional adult model, active FUT3 with inactive FUT2 favors Le(a+b−). Active FUT2 and FUT3 favor Le(a−b+). The table assumes usual enzyme activity and excludes weak secretor variants.",
+        "table": [
+          [
+            "FUT3",
+            "FUT2",
+            "Typical adult phenotype",
+            "Inference"
+          ],
+          [
+            "Functional",
+            "Inactive",
+            "Le(a+b−)",
+            "Nonsecretor"
+          ],
+          [
+            "Functional",
+            "Functional",
+            "Le(a−b+)",
+            "Secretor"
+          ],
+          [
+            "Inactive",
+            "Functional",
+            "Le(a−b−)",
+            "Secretor possible"
+          ],
+          [
+            "Inactive",
+            "Inactive",
+            "Le(a−b−)",
+            "Nonsecretor possible"
+          ]
+        ]
+      },
+      {
+        "title": "Know what remains unresolved",
+        "body": "A Lewis-negative phenotype cannot distinguish the two bottom rows. In particular, absent Lewis antigens do not prove absence of ABH substances in saliva. Avoid using one red cell result as a surrogate for a separate tissue’s enzyme activity."
+      }
+    ],
+    "example": {
+      "prompt": "Two adults have Le(a−b−) cells. One has detectable soluble ABH substance in saliva and the other does not. Can both results fit the usual model?",
+      "solution": "Yes. Absent FUT3 activity can prevent both Lewis targets in both adults. Different FUT2 activity explains different secretion results despite matching red cell Lewis reactions."
+    },
+    "recall": {
+      "prompt": "Why might ordinary group O cells be particularly informative when a putative group O patient has unexplained incompatible crossmatches?",
+      "solution": "Those cells supply H without A or B. Reactivity can uncover a specificity overlooked by reverse typing with A and B cells alone. Additional tests must identify the actual target."
+    },
+    "sources": [
+      [
+        "ABO and Lewis glycan expression · Review",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9860303/"
+      ],
+      [
+        "Molecular mechanisms of Lewis antigen expression.",
+        "https://pubmed.ncbi.nlm.nih.gov/15946883/"
+      ],
+      [
+        "Bombay phenotype · Clinical case report",
+        "https://pubmed.ncbi.nlm.nih.gov/35776424/"
+      ],
+      [
+        "Lifeblood · ABO system",
+        "https://www.lifeblood.com.au/health-professionals/testing/blood-groups/ABO"
+      ]
+    ]
+  },
+  {
+    "id": "blood-enzymes",
+    "area": "Blood banking",
+    "title": "Enzyme panels and dosage",
+    "objective": "Use paired reaction phases and antigen density to separate candidate antibodies without overinterpreting an enzyme panel.",
+    "cases": [],
+    "sections": [
+      {
+        "title": "Change one feature at a time",
+        "body": "Each panel row describes one donor cell. A column describes one antigen. If every E-positive donor also expresses Jkᵃ, a positive reaction on those donors cannot distinguish the two targets. Find a cell expressing E without Jkᵃ and a second expressing Jkᵃ without E. Check the expression of other candidate targets before deciding what a reaction means.\n\nAn informative negative reaction requires the target to be present in a form the assay can detect. Antibody concentration, expression strength and method all matter. When an antibody shows dosage, cells carrying two copies of the relevant allele may react more strongly than heterozygous cells. A weak antibody can therefore escape detection on a heterozygote."
+      },
+      {
+        "title": "Compare treated and untreated cells",
+        "body": "Papain alters the red cell surface. The cited reagent instructions describe typical enhancement of Rh and Kidd reactivity and weakening or destruction of several targets, including Duffy and MNS antigens. This creates an opportunity to separate overlapping signals. It also makes an enzyme-only negative result inadequate for excluding an antibody against a sensitive target.\n\nRead the example as paired tests on the same donors. Assume the remaining antigen columns have been controlled. The labels describe observed grades in this exercise. They are not universal response strengths.",
+        "table": [
+          [
+            "Cell",
+            "E",
+            "Fyᵃ",
+            "Untreated IAT",
+            "Papain"
+          ],
+          [
+            "1",
+            "+",
+            "−",
+            "1+",
+            "3+"
+          ],
+          [
+            "2",
+            "−",
+            "+",
+            "2+",
+            "0"
+          ],
+          [
+            "3",
+            "+",
+            "+",
+            "2+",
+            "3+"
+          ],
+          [
+            "4",
+            "−",
+            "−",
+            "0",
+            "0"
+          ]
+        ]
+      },
+      {
+        "title": "Explain both the losses and the gains",
+        "body": "Cell 1 supports an E-related reaction that strengthens after treatment. Cell 2 shows a separate reaction that disappears. Cell 3 combines both targets, so its persistent enzyme reaction cannot exclude anti-Fyᵃ. Cell 4 supplies a useful negative comparison. Additional selected cells, patient antigen status and validated confirmation criteria are still required.\n\nDo not add reaction grades as if they were concentrations. A 2+ reaction in a double-positive row does not quantify the number of antibodies present. Grade depends on the method and the cell as well as the antibody."
+      }
+    ],
+    "example": {
+      "prompt": "A candidate anti-Jkᵃ has only been tested against Jk(a+b+) cells, all nonreactive. A Jk(a+b−) cell then reacts. How does the new result change the analysis?",
+      "solution": "It reopens a dosage-sensitive possibility. Test further independently selected cells with appropriate target strength and control the other antigens. A single positive does not establish specificity."
+    },
+    "recall": {
+      "prompt": "Can a treated panel alone exclude anti-Fyᵇ when all its formerly Fy(b+) cells are negative?",
+      "solution": "No. Treatment may have weakened the target. Evaluate appropriate untreated cells at a validated phase before excluding that antibody."
+    },
+    "sources": [
+      [
+        "FDA · IH-Panel reagent insert, enzyme effects",
+        "https://www.fda.gov/media/151054/download?attachment=#page=2"
+      ],
+      [
+        "FDA · IH-Panel reagent insert, dosage limitations",
+        "https://www.fda.gov/files/vaccines%2C%20blood%20%26%20biologics/published/Reagent-Red-Blood-Cells-IH-Panel-11---IH-Panel-11-Papain---IH-Panel-Plus-6-%28Bio-Rad-Medical-Diagnostics-GmbH%29.pdf#page=4"
+      ],
+      [
+        "UK JPAC · Pretransfusion testing guidance",
+        "https://www.jpac.org.uk/guidelines/red-book/chapters/13/13-3/"
+      ]
+    ]
+  },
+  {
+    "id": "blood-ahg",
+    "area": "Blood banking",
+    "title": "Antiglobulin test controls",
+    "objective": "Identify which material carries antibody at each stage and decide whether a negative antiglobulin result is valid.",
+    "cases": [],
+    "sections": [
+      {
+        "title": "Start with the cells in the tube",
+        "body": "For a direct antiglobulin test, the question is whether the patient’s circulating red cells already carry detectable immunoglobulin or complement. The cells are the sample of interest. A polyspecific reagent may detect IgG, complement or both. Separate monospecific tests help determine which coating is present.\n\nIn an indirect antiglobulin test, the laboratory creates an opportunity for binding outside the body. Patient plasma meets red cells with selected antigens. An antibody screen uses reagent cells. An antiglobulin crossmatch uses donor cells. An antigen typing test may instead expose a patient’s cells to a known antibody. The final readout can look similar while the biological question changes."
+      },
+      {
+        "title": "Understand why the method removes unbound protein",
+        "body": "In conventional tube testing, soluble IgG left behind can bind the anti-IgG reagent before it can reveal IgG on the cells. The result may look negative despite sensitization. Inadequate removal of wash fluid can dilute reagents. Verify the instructions for the exact platform because tube, column and solid-phase methods use different separation and control systems.\n\nFor a tube procedure requiring IgG-sensitized check cells, these cells supply a known positive target after a negative reading. Agglutination demonstrates active anti-IgG in that tube at that point. Lack of agglutination makes the negative reading invalid. Investigate and repeat under the method’s instructions.",
+        "table": [
+          [
+            "Initial observation",
+            "Check cells",
+            "Meaning in this tube method"
+          ],
+          [
+            "No agglutination",
+            "Agglutinate",
+            "Anti-IgG activity demonstrated"
+          ],
+          [
+            "No agglutination",
+            "No agglutination",
+            "Negative result invalid"
+          ],
+          [
+            "Agglutination",
+            "Not the negative-test check",
+            "Interpret with required method controls"
+          ]
+        ]
+      },
+      {
+        "title": "Know the limits of the control",
+        "body": "Check cells cannot certify that an earlier reagent was correctly selected, that the intended sample was added or that the screening panel expressed every relevant antigen. They challenge a particular failure mode. A passing result cannot rescue a misidentified sample.\n\nAn IgG-coated patient cell can also complicate antigen typing that uses an antiglobulin phase. The reagent detecting preexisting IgG may react even without newly bound typing antibody. Examine the matched control and consider an alternative validated method or genotype where appropriate."
+      }
+    ],
+    "example": {
+      "prompt": "Three screen tubes appear negative. Check cells react in the first and third but fail in the second. Is the overall screen interpretable?",
+      "solution": "The second result is invalid. Its reagent cell may be the only one expressing a relevant target. Resolve that failure before interpreting the screen as negative."
+    },
+    "recall": {
+      "prompt": "Can passing IgG-coated check cells verify the anti-C3 activity of a polyspecific reagent?",
+      "solution": "They challenge the anti-IgG component. Independent complement-specific control material is needed to demonstrate the complement reactivity."
+    },
+    "sources": [
+      [
+        "FDA · Anti-Fyᵃ reagent insert and negative test controls",
+        "https://www.fda.gov/media/103700/download#page=3"
+      ],
+      [
+        "FDA · Solid-phase antiglobulin assay limitations",
+        "https://www.fda.gov/media/124013/download#page=2"
+      ],
+      [
+        "ASH Education Program · Serologic evaluation of autoimmune hemolysis",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9820620/"
+      ],
+      [
+        "UK JPAC · Pretransfusion testing guidance",
+        "https://www.jpac.org.uk/guidelines/red-book/chapters/13/13-3/"
+      ]
+    ]
+  },
+  {
+    "id": "blood-aiha",
+    "area": "Blood banking",
+    "title": "Warm and cold immune hemolysis",
+    "objective": "Integrate hemolysis markers, DAT specificity, eluate findings and temperature dependence before attributing red cell loss to an autoantibody.",
+    "cases": [],
+    "sections": [
+      {
+        "title": "Establish red cell destruction independently",
+        "body": "A positive DAT establishes detectable coating under the conditions of that assay. To decide whether the coating accompanies active injury, review the hemoglobin trend, reticulocytes, bilirubin, LDH and haptoglobin. A recent transfusion introduces donor cells that can carry a target absent from the patient. Medication exposure can also change interpretation.\n\nWarm-reactive autoantibodies are commonly IgG. When IgG-coated cells pass through the spleen, macrophages can remove membrane or clear whole erythrocytes. Loss of membrane favors a rounded cell with reduced central pallor. A spherocyte supports this mechanism but can also arise from an inherited membrane abnormality."
+      },
+      {
+        "title": "Interpret what remains attached",
+        "body": "In cold antibody disease, IgM can bind in cooler parts of the circulation and activate complement. Warming can permit IgM to detach while complement fragments remain. A complement-positive DAT can therefore coexist with a negative anti-IgG reaction. Thermal amplitude describes the temperature range over which antibody binding occurs. A high titer measured only in the cold cannot answer how close to body temperature binding persists.",
+        "table": [
+          [
+            "Observation",
+            "Working explanation",
+            "Important qualification"
+          ],
+          [
+            "IgG with or without C3",
+            "Warm antibody possible",
+            "Review recent transfusion and drugs"
+          ],
+          [
+            "C3 alone",
+            "Cold mechanism possible",
+            "Other complement-associated causes exist"
+          ],
+          [
+            "Broad IgG eluate",
+            "Warm autoantibody supported",
+            "Underlying plasma alloantibody may remain"
+          ],
+          [
+            "Negative eluate with positive IgG DAT",
+            "Consider drug dependence",
+            "Review technique and history before assigning cause"
+          ]
+        ]
+      },
+      {
+        "title": "Ask two separate antibody questions",
+        "body": "Elution recovers antibody from sensitized cells and asks what that bound antibody recognizes. Adsorption removes selected reactivity from plasma and asks what else remains. A broadly reactive eluate and a discrete alloantibody in adsorbed plasma can coexist. The two tests examine different materials.\n\nRecent transfusion makes self-adsorption problematic because circulating donor cells can remove the very alloantibody the investigation seeks to detect. A reference laboratory may use carefully selected donor cells for differential adsorption. A negative final result still depends on which antigens those cells carried."
+      }
+    ],
+    "example": {
+      "prompt": "A patient has active hemolysis, IgG-coated cells and a broadly reactive eluate. After adsorption, plasma reacts only with E-positive cells. How can both observations be true?",
+      "solution": "The eluate supports broad self-reactivity. The residual plasma pattern suggests an additional anti-E that requires confirmation and compatible unit selection. A warm autoantibody does not exclude alloimmunization."
+    },
+    "recall": {
+      "prompt": "What measurement distinguishes strong cold reactivity at 4 °C from persistence of binding closer to physiologic temperature?",
+      "solution": "Thermal amplitude examines the range over which reactivity remains demonstrable. Interpret it alongside clinical hemolysis and the DAT."
+    },
+    "sources": [
+      [
+        "ASH Education Program · Serologic evaluation of autoimmune hemolysis",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9820620/"
+      ],
+      [
+        "UK JPAC · Pretransfusion testing guidance",
+        "https://www.jpac.org.uk/guidelines/red-book/chapters/13/13-3/"
+      ]
+    ]
+  },
+  {
+    "id": "blood-qc",
+    "area": "Blood banking",
+    "title": "Component quality control",
+    "objective": "Apply US component-specific quality rules by identifying the product, measured quantity, sampling interval and statistic.",
+    "cases": [],
+    "sections": [
+      {
+        "title": "Decide what is being judged",
+        "body": "The same four observations can tell different stories depending on whether the rule concerns a mean, an individual limit or the percentage of units meeting a threshold. Read the product name and the statistic before calculating. These examples use the ordinary US provisions cited below. A licensed manufacturing system or a different component may carry additional requirements.\n\nFor the whole-blood-derived platelet processing criterion in 21 CFR 640.24, the specified yield is at least 5.5 × 10¹⁰ platelets per unit in at least 75% of units tested. Count qualifying units first. The highest value cannot compensate for several units below threshold. The process must also yield an unclumped product without visible hemolysis."
+      },
+      {
+        "title": "Convert concentration into total yield",
+        "body": "A concentration from the analyzer and a total platelet count per bag have different denominators. Multiply by the actual volume in compatible units. For example, 1,100 × 10⁹/L in 55 mL gives 1,100 × 0.055 × 10⁹ = 60.5 × 10⁹ platelets, or 6.05 × 10¹⁰. Converting volume incorrectly can change the apparent pass decision by a factor of a thousand.",
+        "table": [
+          [
+            "Question",
+            "Measurement",
+            "Decision"
+          ],
+          [
+            "Platelet yield",
+            "Total platelets per unit",
+            "Count qualifying units"
+          ],
+          [
+            "Platelet pH",
+            "Measured at storage temperature",
+            "Check against 6.2 minimum"
+          ],
+          [
+            "Platelet volume",
+            "Actual plasma volume",
+            "Record as a separate QC measure"
+          ],
+          [
+            "Cryoprecipitated AHF potency",
+            "Factor VIII units per container",
+            "Compare sample mean with 80 units"
+          ]
+        ]
+      },
+      {
+        "title": "Separate monthly checks from yield calculations",
+        "body": "Under 21 CFR 640.25, the monthly platelet QC sample comprises four units from different donors tested at the end of storage. The checks include platelet count, pH at storage temperature and actual plasma volume. A normal count does not excuse a low pH.\n\nUnder 21 CFR 640.56, potency testing of cryoprecipitated AHF uses at least four representative containers each month. A mean below 80 units per container requires immediate corrective action and documentation. Results must reach the licensed establishment within 30 days of preparation. These are manufacturing criteria, not a calculation of clinical dose."
+      }
+    ],
+    "example": {
+      "prompt": "Platelet yields in units of 10¹⁰ are 5.4, 5.4, 7.1 and 7.3. What does the processing criterion show?",
+      "solution": "Only two of four units meet 5.5, a 50% pass fraction. The mean of 6.3 is irrelevant to this percentage requirement."
+    },
+    "recall": {
+      "prompt": "Would the same percentage approach work for cryoprecipitated AHF potency?",
+      "solution": "No. Add the measured factor VIII units and divide by the number of representative containers. Compare that mean with the potency criterion."
+    },
+    "sources": [
+      [
+        "21 CFR § 640.25 · Platelet QC",
+        "https://www.law.cornell.edu/cfr/text/21/640.25"
+      ],
+      [
+        "21 CFR § 640.24 · Platelet processing",
+        "https://www.law.cornell.edu/cfr/text/21/640.24"
+      ],
+      [
+        "21 CFR § 640.56 · Cryoprecipitate potency",
+        "https://www.law.cornell.edu/cfr/text/21/640.56"
+      ]
+    ]
+  },
+  {
+    "id": "blood-shipping",
+    "area": "Blood banking",
+    "title": "Transport and traceability",
+    "objective": "Distinguish shipping from storage and verify that a component’s label supports its identity, timing and intended use.",
+    "cases": [],
+    "sections": [
+      {
+        "title": "Identify the interval being evaluated",
+        "body": "A temperature record has meaning only when linked to a product and a stage of handling. A red cell unit may leave a monitored refrigerator, travel in a validated shipping system and enter a second refrigerator. The criteria for these intervals differ. Place the start and end times of transport on the trace before judging an excursion.\n\nUnder ordinary US federal provisions, liquid red cells are stored at 1–6 °C and shipped at 1–10 °C. A reading of 8 °C during a qualifying shipment is within the shipping interval. That same reading in routine storage warrants investigation. A suitable receiving temperature alone cannot establish that the whole journey complied.",
+        "table": [
+          [
+            "Component",
+            "US shipment provision",
+            "Question to verify"
+          ],
+          [
+            "Liquid red cells",
+            "1–10 °C",
+            "Was this shipment or storage?"
+          ],
+          [
+            "Frozen red cells",
+            "−65 °C or colder",
+            "Did the record show warming above the limit?"
+          ],
+          [
+            "Fresh frozen plasma",
+            "−18 °C or colder",
+            "Did the component retain its frozen conditions?"
+          ],
+          [
+            "Platelets labeled for 20–24 °C",
+            "Use reasonable measures to remain close to 20–24 °C",
+            "What conditions does this product specify?"
+          ]
+        ]
+      },
+      {
+        "title": "Follow the product label",
+        "body": "Platelet handling depends on the labeled product. Under 21 CFR 600.15, a platelet component labeled for storage at 1–6 °C has a different shipping provision from a conventional room-temperature product. The fact that both bags contain platelets is insufficient to choose a transport system.\n\nWhen handling a discrepancy, separate the physical observations from the release decision. Preserve the temperature record, identify affected units and follow the service’s validated disposition process. A laboratory should not invent a new expiration period by subtracting the length of an excursion."
+      },
+      {
+        "title": "Track time and recipient restrictions",
+        "body": "Check the component description, identifying numbers, required storage temperature and expiration. Under 21 CFR 606.121, products with dating periods of 72 hours or less need the expiration hour in addition to the date. A short-dated product can expire partway through a calendar day.\n\nAutologous labeling identifies an intended patient. An autologous collection from someone who fails ordinary donor eligibility criteria can require a permanent restriction to that recipient. ABO compatibility with another person does not cancel such a restriction."
+      }
+    ],
+    "example": {
+      "prompt": "A receiving laboratory records 7 °C in an ordinary liquid red cell shipper. The unit then remains at 7 °C in routine storage. Are the two observations equivalent?",
+      "solution": "The shipment reading lies in the 1–10 °C interval. The storage reading exceeds 6 °C. Document the distinction, preserve the trace and refer the storage deviation for assessment before use."
+    },
+    "recall": {
+      "prompt": "Why is a date without an hour inadequate for a product dated for exactly 72 hours?",
+      "solution": "The federal wording includes the boundary. An hour is required for dating periods of 72 hours or less."
+    },
+    "sources": [
+      [
+        "21 CFR § 600.15 · Shipping temperatures",
+        "https://www.law.cornell.edu/cfr/text/21/600.15"
+      ],
+      [
+        "21 CFR § 606.121 · Container labels",
+        "https://www.law.cornell.edu/cfr/text/21/606.121"
+      ],
+      [
+        "21 CFR § 610.53 · Component dating and storage",
+        "https://www.law.cornell.edu/cfr/text/21/610.53"
+      ]
+    ]
+  },
+  {
+    "id": "blood-pbm",
+    "area": "Blood banking",
+    "title": "Red cell response and transfusion thresholds",
+    "objective": "Use the specified guideline population, units and observed response to distinguish a transfusion consideration from a mandatory order.",
+    "cases": [],
+    "sections": [
+      {
+        "title": "Translate the concentration before interpreting it",
+        "body": "Hemoglobin is often reported in grams per deciliter in US laboratories and grams per liter elsewhere. A liter contains ten deciliters, so 76 g/L is 7.6 g/dL. A tenfold unit error can turn a familiar result into a biologically implausible one. Read the unit in the report and the unit in the guideline before comparing the numbers.\n\nHemoglobin concentration reflects both circulating hemoglobin and the volume in which it is distributed. A large fluid infusion can lower the measured concentration even when no red cells have left the body. Active hemorrhage can change both the mass and volume rapidly. A threshold developed in stable patients may be inappropriate under those conditions."
+      },
+      {
+        "title": "Identify the population in the question",
+        "body": "The 2023 AABB international guidance recommends considering red cell transfusion below 7 g/dL for most hemodynamically stable hospitalized adults. It also describes thresholds clinicians may choose in selected populations based on the trials. The table summarizes those options. The patient’s symptoms, comorbidities and alternatives still matter.",
+        "table": [
+          [
+            "Population in the 2023 guidance",
+            "Threshold discussed",
+            "Equivalent in g/L"
+          ],
+          [
+            "Most stable hospitalized adults",
+            "7 g/dL",
+            "70"
+          ],
+          [
+            "Cardiac surgery",
+            "7.5 g/dL",
+            "75"
+          ],
+          [
+            "Orthopedic surgery",
+            "8 g/dL",
+            "80"
+          ],
+          [
+            "Preexisting cardiovascular disease",
+            "8 g/dL",
+            "80"
+          ]
+        ]
+      },
+      {
+        "title": "Estimate the response, then reassess",
+        "body": "In a nonbleeding adult of approximately 70 kg, one standard red cell unit commonly raises hemoglobin by about 10 g/L, equivalent to 1 g/dL. This estimate can help identify a surprising response. It is not a dose guarantee or a reason to order enough units to reach a predetermined normal range.\n\nA smaller increase prompts review of sample timing, fluid balance, bleeding, hemolysis and whether the intended product was administered. Check specimen identity and comparability before assigning a biological cause. In a stable nonbleeding adult, a single-unit approach followed by clinical reassessment can reduce unnecessary exposure."
+      }
+    ],
+    "example": {
+      "prompt": "A stable 70 kg adult has a pretransfusion result of 68 g/L and a comparable posttransfusion sample of 7.9 g/dL after one unit. How closely does the change match the usual estimate?",
+      "solution": "Convert the first value to 6.8 g/dL. The rise is 1.1 g/dL or 11 g/L. That is close to the expected approximate increment. Further need depends on reassessment."
+    },
+    "recall": {
+      "prompt": "Why should a patient with uncontrolled bleeding be separated from this arithmetic exercise?",
+      "solution": "Blood loss and rapid fluid shifts violate the assumptions behind the stable-patient threshold and the expected single-unit response."
+    },
+    "sources": [
+      [
+        "AABB · 2023 international red cell guideline",
+        "https://pubmed.ncbi.nlm.nih.gov/37824153/"
+      ],
+      [
+        "Lifeblood · Use of red cells",
+        "https://www.lifeblood.com.au/health-professionals/clinical-practice/use-of-blood-components/use-of-red-cells"
+      ]
+    ]
+  },
+  {
+    "id": "blood-exchange",
+    "area": "Blood banking",
+    "title": "Red cell exchange calculations",
+    "objective": "Calculate the fraction of patient cells remaining and net red cell volume change while keeping these outcomes distinct.",
+    "cases": [],
+    "sections": [
+      {
+        "title": "Two outcomes can move independently",
+        "body": "Simple transfusion adds red cells. Automated red cell exchange removes a portion of the circulating red cells while replacing them with donor cells. In sickle cell disease, exchange can reduce the proportion of sickling hemoglobin without producing a large increase in total red cell volume. Two patients may finish with similar hematocrits yet have very different HbS percentages.\n\nThe laboratory provides preprocedure and postprocedure measurements. An exchange service also considers patient size, vascular access, replacement unit characteristics, compatible supply and the clinical indication. The arithmetic below interprets simplified cases. It does not set equipment parameters or prescribe an individual treatment target."
+      },
+      {
+        "title": "Estimate the fraction remaining",
+        "body": "In an idealized exchange with replacement cells contributing negligible HbS and comparable cellular hemoglobin content, divide postexchange HbS percentage by preexchange HbS percentage. Multiply by 100 to express the estimated fraction of cells remaining as a percent. Use paired results from the same procedure.\n\nA fall from 80% to 24% leaves 24/80 = 0.30, or 30% of the starting HbS proportion. The relative reduction is 70%. The absolute difference between the percentages is 56 percentage points. These three numbers answer different questions.",
+        "table": [
+          [
+            "Quantity",
+            "Formula",
+            "Unit"
+          ],
+          [
+            "Fraction remaining",
+            "Post HbS divided by pre HbS",
+            "Fraction"
+          ],
+          [
+            "Relative reduction",
+            "One minus fraction remaining",
+            "Fraction"
+          ],
+          [
+            "Absolute HbS change",
+            "Post percent minus pre percent",
+            "Percentage points"
+          ],
+          [
+            "Net red cell gain",
+            "Blood volume × change in fractional hematocrit",
+            "Volume"
+          ]
+        ]
+      },
+      {
+        "title": "Check the red cell balance separately",
+        "body": "For an approximately unchanged total blood volume, multiply blood volume by the difference between final and initial hematocrit expressed as decimals. A positive result indicates net red cell gain. At equal hematocrits the net volume change is approximately zero even when a substantial number of donor cells have entered the circulation.\n\nRepeated positive red cell balance contributes to iron loading. The ASH guidance discusses targeting a final hematocrit at or below the starting value when seeking neutral or negative iron balance without chelation. The appropriate endpoint depends on the patient and treatment plan."
+      }
+    ],
+    "example": {
+      "prompt": "Blood volume is 4.8 L. Hematocrit changes from 26% to 29% and HbS falls from 60% to 18%. Calculate both outcomes.",
+      "solution": "The estimated fraction remaining is 18/60 = 30%. The red cell gain is 4.8 × (0.29 − 0.26) = 0.144 L, or 144 mL. The HbS reduction coexists with a positive volume balance."
+    },
+    "recall": {
+      "prompt": "Does an unchanged hematocrit prove that no exchange occurred?",
+      "solution": "No. A large volume can be removed and replaced while total red cell volume remains similar. The paired HbS measurements assess the change in composition."
+    },
+    "sources": [
+      [
+        "ASH · Sickle cell transfusion support guideline",
+        "https://ashpublications.org/bloodadvances/article/4/2/327/440607/American-Society-of-Hematology-2020-guidelines-for"
+      ],
+      [
+        "Red cell exchange · Predicted and observed parameters",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10429712/"
+      ]
+    ]
+  }
+]

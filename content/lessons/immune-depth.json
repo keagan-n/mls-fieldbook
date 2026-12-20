@@ -1,0 +1,380 @@
+[
+  {
+    "id": "immune-presentation",
+    "area": "Immunology",
+    "title": "Antigen presentation and T cells",
+    "objective": "Trace a protein from its cellular location to a peptide display pathway and its responding T cell.",
+    "cases": [],
+    "sections": [
+      {
+        "title": "Who sees the antigen?",
+        "body": "A B cell and a T cell can contribute to the same antibody response while seeing different parts of the original protein. A surface immunoglobulin on the B cell can bind a folded structure. In contrast, a conventional helper T cell recognizes a peptide in the groove of a major histocompatibility complex molecule. In humans these display molecules are called human leukocyte antigens, or HLA.\n\nThat difference matters when a case describes a preserved ability to bind a protein but an impaired response from helper T cells. Recognition at the B-cell surface may be intact. Work forward from that finding and ask whether the cell can process material and display a suitable peptide. Finding a normal number of helper cells would not answer that second question."
+      },
+      {
+        "title": "Trace the usual route",
+        "body": "Most nucleated cells display class I molecules. Peptides generated from proteins in the cytosol can enter the endoplasmic reticulum through the TAP transporter. There they associate with a class I heavy chain and beta-2 microglobulin. A stable peptide complex travels to the cell surface, where a matching CD8 T cell can recognize it.\n\nProfessional antigen-presenting cells include dendritic cells, macrophages and B cells. In the conventional class II route, material taken into the cell is broken down in endosomal compartments. The class II molecule has alpha and beta chains. An invariant chain protects the binding groove early in assembly. A short fragment called CLIP remains until HLA-DM facilitates replacement with a suitable peptide. A matching CD4 T cell can then recognize the displayed complex.",
+        "table": [
+          [
+            "Clue",
+            "Usual class I route",
+            "Usual class II route"
+          ],
+          [
+            "Peptide source",
+            "Cytosolic protein",
+            "Endocytosed protein"
+          ],
+          [
+            "Display structure",
+            "Heavy chain and beta-2 microglobulin",
+            "Alpha and beta chains"
+          ],
+          [
+            "Key step",
+            "TAP transports peptide",
+            "HLA-DM assists peptide exchange"
+          ],
+          [
+            "T-cell partner",
+            "CD8",
+            "CD4"
+          ]
+        ]
+      },
+      {
+        "title": "Use the evidence that localizes the problem",
+        "body": "A macrophage can carry both classes. Naming the presenting cell therefore narrows the options less than identifying the transport step, the groove component or the responding lymphocyte. If a vignette provides the actual peptide complex, give that direct observation priority over assumptions about where a protein originated.\n\nIn a T-dependent antibody response, antigen-specific B cells can receive help from CD4 cells after presenting peptides. Some activated B cells produce an early wave of antibody. Others enter germinal centers where mutation and selection can favor improved binding. A defect in communication can therefore affect antibody quality even when the B cells themselves are present."
+      }
+    ],
+    "example": {
+      "prompt": "A B cell binds a protein normally and breaks it into fragments. Its class II grooves retain CLIP. Which interaction is most directly affected?",
+      "solution": "Replacement of CLIP with processed peptide is impaired. Fewer relevant class II complexes are available for the matching CD4 T cell. Early binding by surface immunoglobulin remains possible."
+    },
+    "recall": {
+      "prompt": "Which two observations would point toward class I presentation in a cell that expresses both classes?",
+      "solution": "Peptide transport into the endoplasmic reticulum by TAP and recognition by a CD8 T cell both point to the class I route."
+    },
+    "sources": [
+      [
+        "British Society for Immunology · Antigen processing and presentation",
+        "https://www.immunology.org/public-information/bitesized-immunology/systems-processes/antigen-processing-and-presentation"
+      ],
+      [
+        "British Society for Immunology · B cells",
+        "https://www.immunology.org/public-information/bitesized-immunology/cells/b-cells"
+      ],
+      [
+        "British Society for Immunology · CD8 T cells",
+        "https://www.immunology.org/public-information/bitesized-immunology/cells/cells-t-cd8"
+      ],
+      [
+        "B-cell receptor capture and class II antigen presentation",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4646406/"
+      ]
+    ]
+  },
+  {
+    "id": "immune-antibodies",
+    "area": "Immunology",
+    "title": "Antibody structure and immune memory",
+    "objective": "Distinguish antigen recognition, class switching and affinity maturation in primary and recall responses.",
+    "cases": [],
+    "sections": [
+      {
+        "title": "Read the molecule from the tips inward",
+        "body": "An ordinary IgG molecule has two matching heavy chains and two matching light chains. At each tip a variable region from a heavy chain pairs with a variable region from a light chain to form an antigen-binding site. An isolated Fab fragment retains one of those sites. The Fc region comes from the constant portions of the heavy chains and contributes to interactions with immune effector systems.\n\nThe heavy-chain constant region identifies the immunoglobulin class. This leads to two separate questions when comparing antibodies. Do they recognize the same target? Can they recruit the same effector mechanisms? An experiment can preserve one property while changing the other."
+      },
+      {
+        "title": "Consider the compartment",
+        "body": "A serum sample and a mucosal secretion contain different mixtures of antibodies. Secretory IgA commonly travels as a dimer with a joining chain and an epithelial secretory component. The secretory component reflects transport across an epithelial barrier. Its presence is informative even before the antigen target is identified.\n\nA secreted IgM pentamer contains five antibody subunits with ten potential binding sites. It can engage many copies of a repeating target and efficiently initiate classical complement activation when appropriately bound. The number of potential contacts is a structural property. The strength of any one contact requires separate evidence.",
+        "table": [
+          [
+            "Observation",
+            "Most useful interpretation"
+          ],
+          [
+            "One isolated IgG Fab",
+            "One antigen-binding site remains"
+          ],
+          [
+            "IgG Fc fragment",
+            "Heavy-chain constant region with effector interactions"
+          ],
+          [
+            "IgM pentamer",
+            "Ten potential antigen-binding sites"
+          ],
+          [
+            "Secretory IgA dimer",
+            "Mucosal transport with secretory component"
+          ]
+        ]
+      },
+      {
+        "title": "Follow a clone over time",
+        "body": "Early after a first encounter, activated B cells may become short-lived antibody-secreting cells producing IgM. In a germinal center, variable-region mutations create related cells with differing binding properties. Selection can enrich those that bind antigen more tightly. This process is affinity maturation.\n\nClass switch recombination changes the heavy-chain constant region used with the rearranged variable region. The switch itself can preserve recognition while changing what happens after antigen binds. The same lineage can also acquire variable-region mutations, so an observed change in both class and affinity may reflect two processes."
+      },
+      {
+        "title": "Interpret a later sample",
+        "body": "Long-lived plasma cells can maintain circulating antibody between encounters. Memory B cells can contribute to a faster, often higher-affinity response after reexposure. Recall responses can include IgM. A single isotype result cannot reliably distinguish a first exposure from a repeat encounter. Paired measurements, the prior exposure record and the properties of the measured antibody provide stronger evidence together."
+      }
+    ],
+    "example": {
+      "prompt": "Two antibodies from one lineage have identical variable sequences. One carries a mu heavy-chain constant region and the other carries gamma. What changed?",
+      "solution": "The class changed from IgM to IgG. This supports switching. The constant-region change alone supplies no evidence that the binding site gained affinity."
+    },
+    "recall": {
+      "prompt": "A mucosal sample contains two linked IgA molecules with an additional epithelial component. What explains the extra component?",
+      "solution": "The epithelial transport receptor contributes secretory component during transfer of polymeric IgA into secretions."
+    },
+    "sources": [
+      [
+        "Structure and function of immunoglobulins",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3670108/"
+      ],
+      [
+        "British Society for Immunology · B cells",
+        "https://www.immunology.org/public-information/bitesized-immunology/cells/b-cells"
+      ],
+      [
+        "British Society for Immunology · Immunoglobulin A",
+        "https://www.immunology.org/public-information/bitesized-immunology/receptors-molecules/immunoglobulin-iga"
+      ],
+      [
+        "B-cell development · Primary and secondary responses",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3653433/"
+      ],
+      [
+        "Structure and function of IgM antibodies",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7709107/"
+      ],
+      [
+        "Class switch recombination and antibody specificity",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC109137/"
+      ]
+    ]
+  },
+  {
+    "id": "immune-binding",
+    "area": "Immunology",
+    "title": "Affinity, avidity and occupancy",
+    "objective": "Use the number of possible contacts and a simple equilibrium model to explain apparent differences in antibody binding.",
+    "cases": [],
+    "sections": [
+      {
+        "title": "Separate one contact from the whole interaction",
+        "body": "Suppose two antibodies recognize the same repeating surface structure. The first binds more tightly when only one contact is allowed. The second stays associated longer with an intact surface. Both findings can be valid because the experiments ask different questions.\n\nAffinity describes one binding site interacting with its corresponding target. Avidity describes the combined strength of an interaction that can involve several sites. A second contact can keep an antibody near the target even if the first contact breaks. A freed arm may then find a nearby site again. The arrangement of the target matters alongside the structure of the antibody."
+      },
+      {
+        "title": "Interpret a dissociation constant",
+        "body": "For a simple reversible one-to-one interaction, the equilibrium dissociation constant Kd equals the concentration of free binding sites multiplied by the concentration of free ligand, divided by the concentration of bound complexes. Kd has concentration units. A smaller Kd indicates higher affinity when the comparison uses the same model and conditions.\n\nAt equilibrium, let L stand for free ligand concentration. The fraction of occupied sites is L divided by (L + Kd). If L equals Kd, half the sites are occupied. At nine times Kd the fraction is 9 divided by 10, or 90%. Occupancy approaches a ceiling even as free ligand continues increasing. A doubling of ligand therefore does not generally double the number of occupied sites.",
+        "table": [
+          [
+            "Free ligand",
+            "Fraction occupied",
+            "Percent occupied"
+          ],
+          [
+            "One third of Kd",
+            "1/4",
+            "25%"
+          ],
+          [
+            "Equal to Kd",
+            "1/2",
+            "50%"
+          ],
+          [
+            "Three times Kd",
+            "3/4",
+            "75%"
+          ],
+          [
+            "Nine times Kd",
+            "9/10",
+            "90%"
+          ]
+        ]
+      },
+      {
+        "title": "Ask whether the model applies",
+        "body": "An IgG has two binding sites. A pentameric IgM has ten potential sites. The geometry of the target can prevent some of those contacts. A surface bearing many nearby copies may favor multivalent binding, while widely spaced copies may prevent a second contact. Even an antibody with modest single-site affinity can remain attached when many contacts are available.\n\nAn apparent binding constant measured against a dense array may therefore include avidity. To draw a conclusion about individual-site affinity, look for comparable single-site measurements and consistent units. To explain an observed signal in a patient sample, also consider how much antibody is present and whether the sample contains many different clones. A single reported intensity cannot isolate those contributions."
+      }
+    ],
+    "example": {
+      "prompt": "For a single-site equilibrium model, Kd is 4 nM and free ligand is 12 nM. What happens to occupancy if free ligand falls to 4 nM?",
+      "solution": "Initially 12 ÷ (12 + 4) = 0.75. At the lower concentration, 4 ÷ (4 + 4) = 0.50. Occupancy falls by 25 percentage points."
+    },
+    "recall": {
+      "prompt": "An intact antibody binds a dense array better than a sparse array, while its isolated binding site shows unchanged affinity. What could account for the difference?",
+      "solution": "Closer spacing may permit multiple simultaneous contacts. That increases effective retention without changing the affinity of one site."
+    },
+    "sources": [
+      [
+        "Biophysical and biochemical principles of immunoassays",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11193098/"
+      ],
+      [
+        "Quantifying antibody binding · Avidity and antigen density",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11834528/"
+      ],
+      [
+        "Ligand binding at equilibrium · Quantitative models",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7060363/"
+      ],
+      [
+        "Structure and function of IgM antibodies",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7709107/"
+      ]
+    ]
+  },
+  {
+    "id": "immune-hypersensitivity",
+    "area": "Immunology",
+    "title": "Four mechanisms of hypersensitivity",
+    "objective": "Classify an immune injury by the location of its target and the cells or molecules responsible for damage.",
+    "cases": [],
+    "sections": [
+      {
+        "title": "Start with the observed injury",
+        "body": "Hives immediately after a medication and a blistering rash several days later can both be labeled allergy in a chart. The label alone tells you little about the effector pathway. Reconstruct the sequence of exposure, symptoms and diagnostic findings. Then identify what actually caused the injury.\n\nThe traditional Gell and Coombs scheme describes four mechanisms. Clinical syndromes can involve more than one. Use the scheme to explain the strongest mechanistic evidence in the case. Time of onset helps, but the clock alone cannot demonstrate the presence of any particular antibody."
+      },
+      {
+        "title": "Separate three antibody-associated patterns",
+        "body": "In classic type I hypersensitivity, antigen engages IgE already bound to mast cells or basophils. Release of mediators such as histamine can rapidly produce urticaria, swelling or more widespread symptoms. A similar clinical appearance can occur by other pathways. An immediate reaction without mechanistic evidence should therefore be described carefully.\n\nFor type II, look for antibody directed at a target associated with a particular cell. In an immune hemolytic reaction, antibody bound to the red cell can promote its destruction through complement or effector cells. A positive direct antiglobulin test supports coating of cells. The clinical record must also show whether destruction occurred.\n\nIn type III, antibody and soluble antigen form complexes. Deposition and complement activation can injure vessels and other tissues. Serum sickness is a classic example. This distinction explains why a note saying that complement is involved cannot by itself separate type II from type III.",
+        "table": [
+          [
+            "Type",
+            "Key evidence",
+            "Example pattern"
+          ],
+          [
+            "I",
+            "IgE and mast-cell activation",
+            "Immediate allergic urticaria"
+          ],
+          [
+            "II",
+            "Antibody directed at cell-associated target",
+            "Immune cytopenia"
+          ],
+          [
+            "III",
+            "Soluble complexes with tissue deposition",
+            "Serum sickness"
+          ],
+          [
+            "IV",
+            "Antigen-specific T-cell injury",
+            "Allergic contact dermatitis"
+          ]
+        ]
+      },
+      {
+        "title": "Recognize delayed cellular injury",
+        "body": "Type IV reactions depend on antigen-specific T cells. Activated helper cells can release signals that recruit inflammatory cells. Cytotoxic cells can also injure target cells directly. Allergic contact dermatitis illustrates a delayed T-cell response. Some medication eruptions involve cytotoxic lymphocytes, while others feature recruitment of eosinophils or monocytes.\n\nA delayed rash alone leaves room for several explanations. Evidence of localized T-cell activation favors a cellular mechanism. Demonstrated circulating complexes with tissue deposition favor an immune-complex mechanism. Absence of a specific IgE result does not rule out either of these pathways."
+      }
+    ],
+    "example": {
+      "prompt": "Two patients have complement activation after a drug exposure. One has antibody-mediated destruction of coated erythrocytes. The other has injury from deposited soluble complexes. How do the mechanisms differ?",
+      "solution": "The first localizes antibody action to the erythrocyte and fits type II. The second fits type III because the circulating complexes deposit in tissue."
+    },
+    "recall": {
+      "prompt": "Why can an antibody panel be unrevealing in a convincing case of allergic contact dermatitis?",
+      "solution": "The responsible antigen-specific T cells can drive tissue inflammation without a diagnostic circulating antibody."
+    },
+    "sources": [
+      [
+        "Drug hypersensitivity · Mechanisms and diagnosis",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11199923/"
+      ],
+      [
+        "Drug hypersensitivity · Classification and delayed reactions",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9156465/"
+      ],
+      [
+        "ASH Education Program · Serologic evaluation of autoimmune hemolysis",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9820620/"
+      ]
+    ]
+  },
+  {
+    "id": "immune-scid",
+    "area": "Immunology",
+    "title": "Combined immunodeficiency patterns",
+    "objective": "Use a newborn screen, lymphocyte subsets and inheritance to prioritize explanations for severe T-cell deficiency.",
+    "cases": [],
+    "sections": [
+      {
+        "title": "Read a newborn screen at the correct level",
+        "body": "T-cell receptor excision circles, abbreviated TRECs, are small pieces of circular DNA produced during rearrangement of T-cell receptor genes. Their presence in newborn blood provides evidence of newly produced T cells. A very low result raises concern that too few new T cells are entering circulation.\n\nAn abnormal screen demands prompt follow-up under the relevant newborn screening program. It does not identify one particular gene. Severe combined immunodeficiency, or SCID, includes several genetic disorders with marked impairment of T-cell development or function. Other causes of T-cell lymphopenia can also produce abnormal screens."
+      },
+      {
+        "title": "Look inside the total lymphocyte count",
+        "body": "The absolute lymphocyte count combines several populations. Very low T-cell numbers may be partly concealed by preserved B cells. Interpret absolute counts for T cells, B cells and natural killer cells against age-appropriate references. A percentage can be misleading when another population has changed substantially.\n\nThe presence of circulating B cells also does not establish effective antibody responses. Many B-cell responses depend on T-cell help. A child with preserved B cells and profoundly low T cells can have serious combined immune dysfunction. This is a key distinction between counting a population and measuring the response it can produce."
+      },
+      {
+        "title": "Use a pattern to prioritize genes",
+        "body": "A T-cell deficit with preserved B cells and low natural killer cells can occur with either an IL2RG defect or a JAK3 defect. IL2RG is X-linked and JAK3-associated SCID is autosomal recessive. A pedigree may change which explanation is favored. The cell counts alone cannot separate this pair.\n\nIf T and B cells are both very low but natural killer cells are preserved, consider genes such as RAG1 and RAG2. If all three populations are low, adenosine deaminase deficiency becomes a consideration. The patterns below describe common presentations and do not exhaust the possible causes.",
+        "table": [
+          [
+            "Gene examples",
+            "T cells",
+            "B cells",
+            "NK cells"
+          ],
+          [
+            "IL2RG or JAK3",
+            "Very low",
+            "Normal to high",
+            "Low"
+          ],
+          [
+            "IL7R",
+            "Very low",
+            "Normal to high",
+            "Normal"
+          ],
+          [
+            "RAG1 or RAG2",
+            "Very low",
+            "Very low",
+            "Normal"
+          ],
+          [
+            "ADA",
+            "Very low",
+            "Low or declining",
+            "Low"
+          ]
+        ]
+      },
+      {
+        "title": "Explain exceptions before closing the case",
+        "body": "Some T cells detected in an infant may have crossed the placenta from the mother. Their presence can make a count appear more reassuring than the infant’s own T-cell production warrants. Evaluation can include the proportion of naïve T cells, investigation of maternal cells and genetic testing. An abnormal screen and a seemingly discordant count deserve reconciliation."
+      }
+    ],
+    "example": {
+      "prompt": "An infant has very low TRECs, very low T cells and normal numbers of B and NK cells. Which comparison separates an IL7R pattern from an IL2RG pattern?",
+      "solution": "The preserved NK count favors the usual IL7R pattern over IL2RG deficiency. Other conditions can produce that combination, so genetic confirmation is needed."
+    },
+    "recall": {
+      "prompt": "Why might a normal total lymphocyte count fail to reassure after an abnormal screen?",
+      "solution": "A preserved population such as B cells can mask a profoundly reduced T-cell component in the total."
+    },
+    "sources": [
+      [
+        "ARUP Consult · Severe combined immunodeficiency",
+        "https://arupconsult.com/content/severe-combined-immunodeficiency-scid"
+      ],
+      [
+        "Universal newborn screening for SCID",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6759820/"
+      ],
+      [
+        "British Society for Immunology · B cells",
+        "https://www.immunology.org/public-information/bitesized-immunology/cells/b-cells"
+      ]
+    ]
+  }
+]

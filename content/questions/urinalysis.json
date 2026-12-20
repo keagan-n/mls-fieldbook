@@ -1,0 +1,592 @@
+[
+  {
+    "id": "U01",
+    "area": "Urinalysis",
+    "topic": "Urine albumin",
+    "stem": "How did the urine albumin-to-creatinine ratio change between these two spot specimens?",
+    "options": [
+      "Fell from 60 to 45 mg/g",
+      "Rose from 36 to 54 mg/g",
+      "Fell from 0.60 to 0.45 mg/g",
+      "Fell from 600 to 450 mg/g"
+    ],
+    "why": [
+      "Creatinine converts to 0.60 and 1.20 g/L. Divide 36/0.60 = 60 and 54/1.20 = 45 mg/g.",
+      "Those values are albumin concentrations in mg/L. They do not account for the concurrent increase in creatinine.",
+      "Dividing without reconciling mg/dL with g/L gives this hundredfold error.",
+      "Converting creatinine from mg to g alone overlooks the factor of 10 from dL to L."
+    ],
+    "sources": [
+      [
+        "NIDDK · Assess urine albumin",
+        "https://www.niddk.nih.gov/health-information/professionals/clinical-tools-patient-management/kidney-disease/identify-manage-patients/evaluate-ckd/assess-urine-albumin"
+      ]
+    ],
+    "level": "Challenge",
+    "table": [
+      [
+        "Collection",
+        "Albumin (mg/L)",
+        "Creatinine"
+      ],
+      [
+        "Monday",
+        "36",
+        "60 mg/dL (5.3 mmol/L)"
+      ],
+      [
+        "Friday",
+        "54",
+        "120 mg/dL (10.6 mmol/L)"
+      ]
+    ]
+  },
+  {
+    "id": "U02",
+    "area": "Urinalysis",
+    "topic": "Urine microscopy",
+    "stem": "After vigorous exercise, a fresh urine specimen has 2+ blood by reagent strip and 0–1 RBC per high-power field on formal microscopy. What is the strongest conclusion from these two observations under AUA/SUFU guidance?",
+    "options": [
+      "The strip reacted, but microhematuria is unconfirmed.",
+      "The strip grade confirms microhematuria despite the count.",
+      "The discrepancy specifically establishes myoglobinuria.",
+      "The microscopy proves that the strip reagent failed."
+    ],
+    "why": [
+      "The strip detects heme-associated activity. The microscopic cell count is below the diagnostic threshold, and other pigments can produce a reaction.",
+      "A positive strip prompts microscopic evaluation. The grade does not replace the red-cell count.",
+      "Myoglobin can explain this pattern, but the strip cannot establish the identity of the pigment by itself.",
+      "The methods detect different targets. Pigment activity can occur even when few intact cells are observed."
+    ],
+    "sources": [
+      [
+        "AUA/SUFU · Microhematuria, statement 2",
+        "https://www.auanet.org/documents/Guidelines/PDF/2025%20Guidelines/MH%20Unabridged%2002.2025FINAL4.pdf#page=12"
+      ]
+    ],
+    "level": "Application"
+  },
+  {
+    "id": "U03",
+    "area": "Urinalysis",
+    "topic": "Synovial crystals",
+    "stem": "A weakly birefringent rhomboid crystal in synovial fluid appears blue when its long axis is parallel to the red compensator’s slow axis. What is expected after a 90° stage rotation, and what is the most likely crystal?",
+    "options": [
+      "Yellow, calcium pyrophosphate",
+      "Blue, calcium pyrophosphate",
+      "Yellow, monosodium urate",
+      "Blue, monosodium urate"
+    ],
+    "why": [
+      "Weak positive birefringence gives blue in parallel and yellow perpendicular. The rhomboid shape also favors calcium pyrophosphate.",
+      "The likely identity fits the shape, but the quarter turn changes the orientation and compensator color.",
+      "Urate usually shows strong negative birefringence and appears yellow in parallel, then blue perpendicular.",
+      "Blue perpendicular fits urate, but its starting color would have been yellow and its usual morphology is needle-like."
+    ],
+    "sources": [
+      [
+        "NEJM · Calcium pyrophosphate deposition disease",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6240444/"
+      ],
+      [
+        "Compensated microscopy · Urate and calcium pyrophosphate in one joint",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6459035/"
+      ]
+    ],
+    "level": "Challenge"
+  },
+  {
+    "id": "U04",
+    "area": "Urinalysis",
+    "topic": "Pleural effusion",
+    "stem": "The serum LDH upper limit is 270 U/L. Which interpretation of the paired results follows from Light’s criteria?",
+    "options": [
+      "Exudate by LDH ratio alone",
+      "Transudate because two criteria are negative",
+      "Exudate by both LDH criteria",
+      "Transudate because the LDH ratio is 0.56"
+    ],
+    "why": [
+      "Protein ratio = 3.0/7.5 = 0.40. LDH ratio = 150/200 = 0.75, above 0.60. Fluid LDH is below ⅔ × 270 = 180 U/L. One positive criterion suffices.",
+      "This classification does not require a majority. The elevated LDH ratio qualifies the fluid as exudative.",
+      "The absolute comparison uses the serum upper limit of 270 U/L. Two thirds of the measured serum LDH is the wrong threshold.",
+      "150/270 uses the reference limit as the ratio denominator. The ratio uses measured serum LDH, giving 150/200 = 0.75."
+    ],
+    "sources": [
+      [
+        "British Thoracic Society · Pleural disease guideline, Light’s criteria",
+        "https://thorax.bmj.com/content/thoraxjnl/78/Suppl_3/s1.full.pdf#page=35"
+      ]
+    ],
+    "level": "Challenge",
+    "table": [
+      [
+        "Analyte",
+        "Pleural fluid",
+        "Serum"
+      ],
+      [
+        "Protein",
+        "3.0 g/dL (30 g/L)",
+        "7.5 g/dL (75 g/L)"
+      ],
+      [
+        "LDH (U/L)",
+        "150",
+        "200"
+      ]
+    ]
+  },
+  {
+    "id": "U05",
+    "area": "Urinalysis",
+    "topic": "Urine protein discordance",
+    "stem": "A fresh, neutral-pH urine sample has specific gravity 1.018, a negative conventional protein pad, markedly elevated quantitative total protein and little measurable albumin. What best reconciles the findings?",
+    "options": [
+      "Predominantly nonalbumin proteinuria",
+      "Small amounts of albumin produce a falsely high total protein regardless of method",
+      "An intensely alkaline specimen caused a negative protein reaction",
+      "Marked dilution accounts for all results"
+    ],
+    "why": [
+      "The conventional pad preferentially detects albumin. Other proteins can substantially increase total protein with little pad response.",
+      "An albumin-selective strip can miss proteins other than albumin. A large total protein concentration with little albumin instead points to those other proteins.",
+      "The sample is neutral. Alkaline urine is more often associated with false-positive protein reactions.",
+      "The measured specific gravity and large quantitative protein concentration do not support extreme dilution."
+    ],
+    "sources": [
+      [
+        "Office-Based Urinalysis: A Comprehensive Review",
+        "https://www.aafp.org/afp/2022/0700/office-based-urinalysis"
+      ]
+    ],
+    "level": "Application"
+  },
+  {
+    "id": "U06",
+    "area": "Urinalysis",
+    "topic": "Reagent strip interference",
+    "stem": "A fresh sample contains abundant erythrocytes microscopically and glucose by an independent method. Both routine blood and glucose pads are unexpectedly negative. Specific gravity and pH are ordinary. Which documented exposure could suppress both susceptible reactions?",
+    "options": [
+      "High urinary ascorbic acid",
+      "Strong oxidizing cleaning residue",
+      "Free myoglobin alone",
+      "An isolated increase in nonalbumin proteins"
+    ],
+    "why": [
+      "Vitamin C can reduce the color response on susceptible blood and glucose pads, giving paired false negatives.",
+      "Oxidants can generate a false-positive glucose reaction, the opposite of this finding.",
+      "Myoglobin can activate a blood pad and cannot explain the suppressed glucose reaction.",
+      "Protein-pad selectivity does not explain failure of both the blood and glucose reactions."
+    ],
+    "sources": [
+      [
+        "Office-Based Urinalysis: A Comprehensive Review",
+        "https://www.aafp.org/afp/2022/0700/office-based-urinalysis"
+      ]
+    ],
+    "level": "Foundation"
+  },
+  {
+    "id": "U07",
+    "area": "Urinalysis",
+    "topic": "Urine collection timing",
+    "stem": "A patient with urinary frequency submits a specimen 35 minutes after the previous void. Leukocyte esterase is positive, microscopy shows numerous leukocytes and nitrite is negative. What limits interpretation of the nitrite result?",
+    "options": [
+      "Short bladder dwell time may prevent detectable nitrite accumulation",
+      "A positive leukocyte esterase result confirms nitrate-reducing organisms",
+      "A negative nitrite reaction excludes inflammation",
+      "The short interval makes nitrite falsely positive"
+    ],
+    "why": [
+      "Even with nitrate reduction, brief exposure can leave nitrite below the pad threshold.",
+      "Esterase reports leukocyte activity. It cannot establish the organism or its metabolic properties.",
+      "The leukocyte findings independently support inflammation despite the negative nitrite result.",
+      "Limited time for conversion tends to reduce detectable product, not generate excess nitrite."
+    ],
+    "sources": [
+      [
+        "Office-Based Urinalysis: A Comprehensive Review",
+        "https://www.aafp.org/afp/2022/0700/office-based-urinalysis"
+      ]
+    ],
+    "level": "Foundation"
+  },
+  {
+    "id": "U08",
+    "area": "Urinalysis",
+    "topic": "Strip storage",
+    "stem": "After a humid weekend, a bench finds positive nitrite reactions in negative control material using an uncapped strip vial. Freshly opened strips from the same lot pass on the same controls. Which explanation best fits?",
+    "options": [
+      "Storage-related exposure of the open vial to air",
+      "A new interfering component in the negative control material",
+      "A lot-wide formulation defect established by both vials",
+      "An intrinsically positive patient sample carried into every control aliquot"
+    ],
+    "why": [
+      "Air exposure can cause false-positive nitrite reactions. The same-lot comparison localizes the issue to the open vial.",
+      "Both vials were checked against the same controls. A strip-independent interference should affect both.",
+      "The newly opened vial passed. The contrast favors a vial-specific storage issue.",
+      "A control contaminated enough to give that signal should also raise concern with the newly opened vial."
+    ],
+    "sources": [
+      [
+        "Office-Based Urinalysis: A Comprehensive Review",
+        "https://www.aafp.org/afp/2022/0700/office-based-urinalysis"
+      ]
+    ],
+    "level": "Foundation"
+  },
+  {
+    "id": "U09",
+    "area": "Urinalysis",
+    "topic": "Sediment localization",
+    "stem": "A patient with dark urine and proteinuria has dysmorphic erythrocytes and intact red cells embedded within cylindrical protein matrices, confirmed in several fields. What localization does this finding most strongly support?",
+    "options": [
+      "Glomerular bleeding with cast formation in renal tubules",
+      "Bladder bleeding after catheterization",
+      "Menstrual contamination during collection",
+      "Isolated pigmenturia without intact erythrocytes"
+    ],
+    "why": [
+      "Red cells entering the nephron can become incorporated into a tubular cast, strongly supporting glomerular disease.",
+      "Bleeding downstream from the nephron can add free cells but cannot form intratubular casts.",
+      "External contamination can add erythrocytes without embedding them in a cast formed upstream.",
+      "The observed structures contain recognizable cells, which isolated free pigment cannot supply."
+    ],
+    "sources": [
+      [
+        "Indian Journal of Nephrology · Urine microscopy in kidney disease",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11303840/"
+      ]
+    ],
+    "level": "Foundation"
+  },
+  {
+    "id": "U10",
+    "area": "Urinalysis",
+    "topic": "Tubular injury",
+    "stem": "After prolonged hypotension, creatinine rises and urine output falls. Which sediment finding most strongly supports acute tubular injury over uncomplicated low flow?",
+    "options": [
+      "Numerous muddy brown granular casts",
+      "Occasional transparent hyaline casts",
+      "Numerous waxy casts in an established chronically reduced kidney",
+      "Erythrocyte casts with dysmorphic cells"
+    ],
+    "why": [
+      "Coarse cellular debris in a cast matrix fits tubular injury in this ischemic setting.",
+      "Low urine flow alone can yield hyaline casts, limiting their specificity for structural injury.",
+      "Waxy casts are more characteristic of advanced chronic disease and atrophic tubules.",
+      "These point toward a glomerular source of bleeding rather than isolated ischemic tubular injury."
+    ],
+    "sources": [
+      [
+        "Indian Journal of Nephrology · Urine microscopy in kidney disease",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11303840/"
+      ]
+    ],
+    "level": "Foundation"
+  },
+  {
+    "id": "U11",
+    "area": "Urinalysis",
+    "topic": "Crystal identification",
+    "stem": "A young adult with recurrent stones has fresh acidic urine containing stacks of colorless flat plates. The individual plates are regular hexagons. Which pairing is most consistent?",
+    "options": [
+      "Cystine and an inherited amino acid transport disorder",
+      "Calcium oxalate dihydrate and envelope-shaped crystals",
+      "Magnesium ammonium phosphate and coffin-lid prisms",
+      "Uric acid and variable rhomboids or rosettes"
+    ],
+    "why": [
+      "Regular, often overlapping hexagons are characteristic of cystinuria, an inherited cause of stones.",
+      "The envelope morphology has intersecting diagonals, unlike these flat hexagonal plates.",
+      "The expected prism shape and alkaline association do not match the description.",
+      "Acidic urine fits uric acid, but uniform stacked hexagons favor cystine."
+    ],
+    "sources": [
+      [
+        "Journal of Clinical Laboratory Analysis · Urine crystal morphology",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9701861/"
+      ],
+      [
+        "American Journal of Kidney Diseases · Kidney stone pathophysiology",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11370273/"
+      ]
+    ],
+    "level": "Foundation"
+  },
+  {
+    "id": "U12",
+    "area": "Urinalysis",
+    "topic": "Specimen aging",
+    "stem": "An aliquot examined immediately shows no crystals. After refrigeration overnight, a second aliquot of the same void is cloudy with abundant crystals. Which report interpretation is best supported?",
+    "options": [
+      "Cooling may have induced precipitation after collection",
+      "The crystals establish heavy crystalluria at the time of voiding",
+      "The chilled aliquot gives the best estimate because crystals remain stable during cooling",
+      "The delayed turbidity establishes significant bacteriuria"
+    ],
+    "why": [
+      "Crystal formation can occur during cooling. Fresh sediment better represents crystalluria at the time of voiding.",
+      "The fresh aliquot did not contain visible crystals. Postcollection precipitation weakens that inference.",
+      "Refrigeration can change solubility, so a higher count after storage may be entirely ex vivo.",
+      "Turbidity can arise from precipitated crystals. It cannot establish a bacterial count."
+    ],
+    "sources": [
+      [
+        "Office-Based Urinalysis: A Comprehensive Review",
+        "https://www.aafp.org/afp/2022/0700/office-based-urinalysis"
+      ]
+    ],
+    "level": "Application"
+  },
+  {
+    "id": "U13",
+    "area": "Urinalysis",
+    "topic": "Urinary pigments",
+    "stem": "A patient with a high serum direct bilirubin fraction submits urine in a clear container left in direct sunlight for several hours. The bilirubin pad is negative. What best resolves the unexpected result?",
+    "options": [
+      "Test a fresh, light-protected specimen",
+      "Attribute the result to the inability of a urine pad to detect conjugated pigment",
+      "Use the old negative strip to reclassify the serum fraction as indirect",
+      "Repeat the reaction with a different strip lot on the same stored urine"
+    ],
+    "why": [
+      "Prolonged light exposure can diminish detectable bilirubin. Recollection addresses the preanalytical problem.",
+      "Water-soluble conjugated bilirubin can enter urine and react on the pad. Light damage is a separate problem.",
+      "A compromised urine sample cannot overturn independent serum fractionation.",
+      "New reagent cannot restore pigment that degraded before analysis."
+    ],
+    "sources": [
+      [
+        "Office-Based Urinalysis: A Comprehensive Review",
+        "https://www.aafp.org/afp/2022/0700/office-based-urinalysis"
+      ],
+      [
+        "How to approach elevated liver enzymes?",
+        "https://www.aasld.org/liver-fellow-network/core-series/back-basics/how-approach-elevated-liver-enzymes"
+      ]
+    ],
+    "level": "Application"
+  },
+  {
+    "id": "U14",
+    "area": "Urinalysis",
+    "topic": "CSF glucose",
+    "stem": "An adult’s CSF glucose is 54 mg/dL (3.0 mmol/L). Serum glucose has been stable for several hours at 180 mg/dL (10.0 mmol/L), including at collection. The laboratory uses a CSF-to-serum interval of 0.44–0.90. What should be flagged?",
+    "options": [
+      "A low ratio of 0.30 despite an ordinary absolute CSF result",
+      "A normal ratio of 0.54",
+      "A high ratio of 3.33",
+      "A low ratio that establishes a specific diagnosis on its own"
+    ],
+    "why": [
+      "54/180 = 0.30. The paired glucose concentration reveals relative depression that the absolute value could obscure.",
+      "This implicitly divides by 100 mg/dL instead of using the measured serum concentration.",
+      "180/54 reverses the defined ratio. CSF belongs in the numerator.",
+      "The ratio is abnormal but must be integrated with other CSF findings and clinical data."
+    ],
+    "sources": [
+      [
+        "Cerebrospinal Fluid Analysis",
+        "https://www.aafp.org/afp/2021/0401/p422"
+      ]
+    ],
+    "level": "Application"
+  },
+  {
+    "id": "U15",
+    "area": "Urinalysis",
+    "topic": "Traumatic CSF collection",
+    "stem": "An adult’s blood-contaminated CSF specimen contains 9,000 RBC/µL (9,000 × 10⁶/L) and 36 WBC/µL (36 × 10⁶/L). For a sensitivity analysis only, estimate one introduced WBC per 500–1,000 RBC. Which residual WBC range follows from those assumptions?",
+    "options": [
+      "18–27 WBC/µL",
+      "9–18 WBC/µL",
+      "45–54 WBC/µL",
+      "0–9 WBC/µL"
+    ],
+    "why": [
+      "9,000/500 = 18 and 9,000/1,000 = 9. Subtracting 18 to 9 from 36 leaves 18–27. This estimate cannot exclude disease.",
+      "This is the estimated contaminating component before subtraction from the observed count.",
+      "Adding the introduced cells counts contamination twice.",
+      "This would require attributing at least 27 WBC/µL to blood, beyond the specified range."
+    ],
+    "sources": [
+      [
+        "Neurology Clinical Practice · CSF correction factors in adults",
+        "https://pubmed.ncbi.nlm.nih.gov/39185100/"
+      ]
+    ],
+    "level": "Challenge"
+  },
+  {
+    "id": "U16",
+    "area": "Urinalysis",
+    "topic": "Ascitic fluid gradients",
+    "stem": "Which interpretation best fits these same-day results?",
+    "options": [
+      "High gradient and high protein, supporting a cardiac contribution",
+      "Low gradient of 0.4 g/dL suggesting a nonportal cause",
+      "High gradient and low protein typical of uncomplicated cirrhotic ascites",
+      "Negative gradient of −1.7 g/dL from protein leakage"
+    ],
+    "why": [
+      "3.6 − 1.9 = 1.7 g/dL, above 1.1. Ascitic protein above 2.5 g/dL supports cardiac congestion in this pattern.",
+      "3.6 − 3.2 substitutes fluid total protein for fluid albumin.",
+      "The gradient is high, but fluid protein 3.2 g/dL is above the low-protein range.",
+      "Subtract ascitic albumin from serum albumin. Reversing the order changes the sign."
+    ],
+    "sources": [
+      [
+        "Why Timing Matters: Paracentesis on Admission for Cirrhosis with Ascites",
+        "https://www.aasld.org/liver-fellow-network/core-series/why-series/why-timing-matters-paracentesis-admission-cirrhosis"
+      ]
+    ],
+    "level": "Challenge",
+    "table": [
+      [
+        "Specimen",
+        "Analyte",
+        "Result"
+      ],
+      [
+        "Serum",
+        "Albumin",
+        "3.6 g/dL (36 g/L)"
+      ],
+      [
+        "Ascitic fluid",
+        "Albumin",
+        "1.9 g/dL (19 g/L)"
+      ],
+      [
+        "Ascitic fluid",
+        "Total protein",
+        "3.2 g/dL (32 g/L)"
+      ]
+    ]
+  },
+  {
+    "id": "U17",
+    "area": "Urinalysis",
+    "topic": "Ascitic cell differential",
+    "stem": "An atraumatic ascites specimen from a patient with cirrhosis contains 760 nucleated cells/µL (760 × 10⁶/L). Which interpretation follows using a threshold of 250 neutrophils/µL (250 × 10⁶/L)?",
+    "options": [
+      "About 289 neutrophils/µL, above threshold",
+      "38 neutrophils/µL, below threshold",
+      "About 365 neutrophils/µL, above threshold",
+      "Below threshold because neutrophils are fewer than half the cells"
+    ],
+    "why": [
+      "760 × 0.38 = 288.8 neutrophils/µL. The absolute count crosses the threshold even though lymphocytes predominate.",
+      "The value 38 represents a percentage, not the absolute concentration.",
+      "760 × 0.48 uses the lymphocyte fraction instead of neutrophils.",
+      "The criterion uses an absolute count. A percentage below 50 can still exceed 250 cells/µL."
+    ],
+    "sources": [
+      [
+        "Why Timing Matters: Paracentesis on Admission for Cirrhosis with Ascites",
+        "https://www.aasld.org/liver-fellow-network/core-series/why-series/why-timing-matters-paracentesis-admission-cirrhosis"
+      ],
+      [
+        "AASLD · Ascitic neutrophil threshold",
+        "https://www.aasld.org/liver-fellow-network/core-series/why-series/why-do-we-use-antibiotics-sbp-prophylaxis"
+      ]
+    ],
+    "level": "Challenge",
+    "table": [
+      [
+        "Differential",
+        "Percentage"
+      ],
+      [
+        "Neutrophils",
+        "38%"
+      ],
+      [
+        "Lymphocytes",
+        "48%"
+      ],
+      [
+        "Monocytes",
+        "14%"
+      ]
+    ]
+  },
+  {
+    "id": "U18",
+    "area": "Urinalysis",
+    "topic": "Semen quality control",
+    "stem": "A laboratory requires 2–7 days of abstinence. A patient abstains for four days but reports losing the first portion of the ejaculate during collection. The submitted 1.2 mL measures 25 million sperm/mL. What can the laboratory defend?",
+    "options": [
+      "The submitted portion contains approximately 30 million sperm, with full ejaculate total unknown",
+      "The entire ejaculate contained exactly 30 million sperm",
+      "The entire ejaculate contained 25 million sperm",
+      "The sample violates the stated 2–7 day abstinence window"
+    ],
+    "why": [
+      "1.2 × 25 = 30 million in the submitted portion. The missing fraction prevents a reliable whole-ejaculate total.",
+      "The arithmetic applies only to the recovered material. The collection was incomplete.",
+      "The measured value is a concentration per mL, and the whole volume was not captured.",
+      "Four days is within the window. The documented deficiency is collection completeness."
+    ],
+    "sources": [
+      [
+        "SEMB · Semen Analysis with Strict Morphology, Semen",
+        "https://www.mayocliniclabs.com/test-catalog/Overview/60556"
+      ]
+    ],
+    "level": "Application"
+  },
+  {
+    "id": "U19",
+    "area": "Urinalysis",
+    "topic": "Amniotic fluid testing",
+    "stem": "Amniotic fluid AFP is 2.6 multiples of the gestational median. The laboratory’s screening cutoff is 2.0. Reflex acetylcholinesterase is positive, but the specimen is visibly bloody. What limitation should accompany interpretation?",
+    "options": [
+      "Blood contamination can contribute a false-positive acetylcholinesterase result",
+      "AFP is negative because its value is below three multiples of the median",
+      "Positive acetylcholinesterase proves an open defect regardless of specimen quality",
+      "The AFP result should be divided by the cutoff and reclassified as 1.3 MoM"
+    ],
+    "why": [
+      "2.6 MoM exceeds 2.0 MoM. Blood introduced during collection can increase AFP and produce a false-positive acetylcholinesterase result, compromising both lines of evidence.",
+      "The specified cutoff is 2.0. A value of 2.6 is screen positive under that protocol.",
+      "The known blood interference prevents an unconditional conclusion from this specimen.",
+      "MoM already normalizes against a gestational median. Dividing by the decision threshold does not create a new MoM result."
+    ],
+    "sources": [
+      [
+        "AFPA · Alpha-Fetoprotein, Amniotic Fluid",
+        "https://www.mayocliniclabs.com/test-catalog/overview/9950"
+      ]
+    ],
+    "level": "Application"
+  },
+  {
+    "id": "U20",
+    "area": "Urinalysis",
+    "topic": "Fecal elastase",
+    "stem": "Fecal elastase is 72 µg/g in watery stool. A repeat on formed stool is 148 µg/g. Under AGA advice, what interpretation is best supported?",
+    "options": [
+      "The formed result is indeterminate and the watery specimen is unsuitable",
+      "The first value establishes pancreatic insufficiency regardless of consistency",
+      "The repeat excludes insufficiency because it exceeds 100 µg/g",
+      "Average the two values to report 110 µg/g"
+    ],
+    "why": [
+      "Testing requires semisolid or solid stool. The valid value falls within 100–200 µg/g, where interpretation remains uncertain.",
+      "A value below 100 µg/g is supportive only when specimen requirements are met.",
+      "Crossing 100 enters the indeterminate interval. It does not supply a reassuring result by itself.",
+      "Averaging retains the unsuitable specimen and obscures the limitation instead of resolving it."
+    ],
+    "sources": [
+      [
+        "AGA Clinical Practice Update on the Epidemiology, Evaluation, and Management of…",
+        "https://pubmed.ncbi.nlm.nih.gov/37737818/"
+      ]
+    ],
+    "level": "Application"
+  }
+]

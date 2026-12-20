@@ -1,0 +1,735 @@
+[
+  {
+    "id": "PL01",
+    "area": "Lab operations",
+    "lessonId": "ops-qc",
+    "topic": "Within-run level shifts",
+    "stem": "The lab evaluates each pair of control materials within a run using 1₃s, 2₂s and R₄s. The prior run was centered. Which finding requires rejection?",
+    "table": [
+      [
+        "Control",
+        "Mean",
+        "SD",
+        "Current"
+      ],
+      [
+        "Low",
+        "40",
+        "2",
+        "44.4"
+      ],
+      [
+        "High",
+        "220",
+        "5",
+        "232"
+      ]
+    ],
+    "options": [
+      "2₂s, consistent with a shared positive shift",
+      "R₄s, consistent with random dispersion",
+      "1₃s, based on the high control alone",
+      "Accept because neither material exceeds 3 SD"
+    ],
+    "why": [
+      "The standardized results are (44.4 − 40)/2 = +2.2 and (232 − 220)/5 = +2.4. Both exceed +2 SD.",
+      "The values are only 0.2 standardized units apart. They fall on the same side of their respective means.",
+      "The high result is 12 concentration units above its mean. That is 2.4 SD, below 3.",
+      "This checks one rule but overlooks the joint evidence from the two levels."
+    ],
+    "sources": [
+      [
+        "Westgard QC, multirule definitions",
+        "https://www.westgard.com/westgard-rules.html"
+      ]
+    ]
+  },
+  {
+    "id": "PL02",
+    "area": "Lab operations",
+    "lessonId": "ops-qc",
+    "topic": "Sequential control rules",
+    "stem": "A laboratory independently applies 1₃s, 2₂s, 4₁s and 10x to one control level. Earlier results alternate around the mean within 0.5 SD. Which rule first triggers rejection in the displayed sequence?",
+    "table": [
+      [
+        "Run",
+        "Deviation in SD"
+      ],
+      [
+        "1",
+        "+0.8"
+      ],
+      [
+        "2",
+        "+1.2"
+      ],
+      [
+        "3",
+        "+1.5"
+      ],
+      [
+        "4",
+        "+1.1"
+      ],
+      [
+        "5",
+        "+1.4"
+      ]
+    ],
+    "options": [
+      "4₁s at run 5",
+      "4₁s at run 4",
+      "2₂s at run 3",
+      "No rejection before a 1₂s warning"
+    ],
+    "why": [
+      "Runs 2 through 5 give four consecutive values more than 1 SD above the mean. The stated procedure needs no warning trigger.",
+      "Run 1 is above the mean but below +1 SD. Only three qualifying results have accumulated by run 4.",
+      "Two results above +1 SD do not satisfy the +2 SD limit.",
+      "The laboratory evaluates every stated rule independently. A warning gate would describe another implementation."
+    ],
+    "sources": [
+      [
+        "Westgard QC, multirule definitions",
+        "https://www.westgard.com/westgard-rules.html"
+      ]
+    ]
+  },
+  {
+    "id": "PL03",
+    "area": "Lab operations",
+    "lessonId": "ops-qc",
+    "topic": "Control material independence",
+    "stem": "A nonwaived US laboratory needs a quantitative control material at a second concentration. Under the default CLIA rule, which proposed material can fill the gap if all other specifications are met?",
+    "table": [
+      [
+        "Material",
+        "Lot",
+        "Use"
+      ],
+      [
+        "Calibrator",
+        "K17",
+        "Sets instrument response"
+      ],
+      [
+        "Existing control",
+        "J08",
+        "Low concentration"
+      ],
+      [
+        "Available calibrators",
+        "K17 and K18",
+        "Both at the intended high concentration"
+      ]
+    ],
+    "options": [
+      "K18 with locally verified acceptance criteria",
+      "An unopened K17 vial on the next shift",
+      "A K17 aliquot assigned a new internal stock number",
+      "Two aliquots of J08 with separate control charts"
+    ],
+    "why": [
+      "When calibration material serves as a control, its lot must differ from the lot used to calibrate. K18 meets that condition.",
+      "Changing vials or operators does not change the lot used for calibration.",
+      "An inventory label does not establish a different manufacturing lot.",
+      "Duplicating the low concentration leaves the high level unchallenged."
+    ],
+    "sources": [
+      [
+        "42 CFR § 493.1256 · US Government Publishing Office",
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title42-vol5/pdf/CFR-2025-title42-vol5-sec493-1256.pdf"
+      ]
+    ]
+  },
+  {
+    "id": "PL04",
+    "area": "Lab operations",
+    "lessonId": "ops-qc",
+    "topic": "Thin-layer chromatography controls",
+    "stem": "A US laboratory reports three drug groups by thin-layer chromatography under default CLIA controls. Both plates have an extracted control, but plate B has calibrators for only two groups. Which change closes the stated gap?",
+    "options": [
+      "Spot calibrators covering all three reported groups on each plate",
+      "Spot the missing calibrator on plate A twice",
+      "Use another extracted control on B without the third calibrator",
+      "Average migration distances from earlier plates for the missing group"
+    ],
+    "why": [
+      "The default provision requires coverage of all identified and reported groups on each plate, together with a control processed through the patient workflow.",
+      "Extra spots on A leave group identification on B unsupported.",
+      "The process control and the identification calibrator address distinct requirements.",
+      "Historical measurements cannot demonstrate migration of the missing group on this plate."
+    ],
+    "sources": [
+      [
+        "42 CFR § 493.1256 · US Government Publishing Office",
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title42-vol5/pdf/CFR-2025-title42-vol5-sec493-1256.pdf"
+      ]
+    ]
+  },
+  {
+    "id": "PL05",
+    "area": "Lab operations",
+    "lessonId": "ops-methods",
+    "topic": "Calibration verification range",
+    "stem": "A nonwaived quantitative method has a reportable range of 10–510 U/L. The laboratory requires a low point within 10 units of the lower boundary, a midpoint within 10 units of center and a high point within 10 units of the upper boundary. Which set satisfies this CLIA-based plan?",
+    "options": [
+      "15, 260 and 505 U/L",
+      "15, 160 and 505 U/L",
+      "25, 260 and 505 U/L",
+      "15, 260 and 490 U/L"
+    ],
+    "why": [
+      "The midpoint is (10 + 510)/2 = 260. Both extremes are five units from their respective boundaries.",
+      "The central result is 100 units below the required midpoint.",
+      "The low point misses the lower boundary by 15 U/L.",
+      "The proposed high point is 20 U/L below the upper boundary."
+    ],
+    "sources": [
+      [
+        "42 CFR § 493.1255 · US Government Publishing Office",
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title42-vol5/pdf/CFR-2025-title42-vol5-sec493-1255.pdf"
+      ]
+    ]
+  },
+  {
+    "id": "PL06",
+    "area": "Lab operations",
+    "lessonId": "ops-methods",
+    "topic": "Verification failure",
+    "stem": "Calibration verification on a US nonwaived analyzer uses a ±5% acceptance limit at each level. Material identity and preparation are confirmed. Which response addresses the failed verification under CLIA?",
+    "table": [
+      [
+        "Assigned U/L",
+        "Observed U/L"
+      ],
+      [
+        "20",
+        "20"
+      ],
+      [
+        "100",
+        "104"
+      ],
+      [
+        "400",
+        "432"
+      ]
+    ],
+    "options": [
+      "Perform and document calibration before further release",
+      "Accept using the average signed percent difference",
+      "Accept because the two lower points are within limits",
+      "Replace the assigned high value with the observed mean"
+    ],
+    "why": [
+      "The high point differs by 32/400 × 100 = 8%. Failed verification triggers calibration under § 493.1255(a)(3).",
+      "The average of 0%, 4% and 8% is 4%, but the plan requires all three points to pass.",
+      "The high end independently challenges response across the reportable range.",
+      "Changing the target after failure removes the independent comparison instead of resolving it."
+    ],
+    "sources": [
+      [
+        "42 CFR § 493.1255 · US Government Publishing Office",
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title42-vol5/pdf/CFR-2025-title42-vol5-sec493-1255.pdf"
+      ]
+    ]
+  },
+  {
+    "id": "PL07",
+    "area": "Lab operations",
+    "lessonId": "ops-methods",
+    "topic": "Decision-point crossover",
+    "stem": "A comparison produces y = 1.08x − 4 mmol/L. A protocol flags a predicted difference greater than 2 mmol/L in magnitude over the studied range 10–90. Within which inclusive interval is predicted bias acceptable?",
+    "options": [
+      "25–75 mmol/L",
+      "10–25 mmol/L",
+      "50–75 mmol/L",
+      "25–90 mmol/L"
+    ],
+    "why": [
+      "Bias is 0.08x − 4. Solving −2 ≤ 0.08x − 4 ≤ 2 gives 2 ≤ 0.08x ≤ 6, or 25–75.",
+      "At 10 the difference is −3.2 mmol/L, which exceeds the tolerance in magnitude.",
+      "The methods cross at 50, but negative differences down to −2 are also acceptable.",
+      "At 90 the difference is +3.2 mmol/L. The upper portion fails."
+    ],
+    "sources": [
+      [
+        "Westgard QC · Bias at a decision level",
+        "https://www.westgard.com/questions/quest3.html"
+      ]
+    ]
+  },
+  {
+    "id": "PL08",
+    "area": "Lab operations",
+    "lessonId": "ops-methods",
+    "topic": "Relative precision across units",
+    "stem": "Two sites measure the same stable pool using different units. Which comparison remains valid after expressing both results in mg/dL?",
+    "table": [
+      [
+        "Site",
+        "Mean",
+        "SD"
+      ],
+      [
+        "A",
+        "2.4 g/L",
+        "0.048 g/L"
+      ],
+      [
+        "B",
+        "240 mg/dL",
+        "6 mg/dL"
+      ]
+    ],
+    "options": [
+      "A has lower relative imprecision by 0.5 percentage points",
+      "B has lower relative imprecision by 0.5 percentage points",
+      "The two CVs are identical because the means match",
+      "A has 125-fold lower relative imprecision"
+    ],
+    "why": [
+      "A converts to 240 ± 4.8 mg/dL. CVs are 4.8/240 × 100 = 2% and 6/240 × 100 = 2.5%.",
+      "Site B has the larger SD after conversion to common units.",
+      "Matching means remove one difference, but the converted SDs still differ.",
+      "6/0.048 divides SDs expressed in different units. The scale factor must apply to both mean and SD."
+    ],
+    "sources": [
+      [
+        "NIST · Coefficient of variation",
+        "https://itl.nist.gov/div898/software/dataplot/refman2/auxillar/coefvari.htm"
+      ]
+    ]
+  },
+  {
+    "id": "PL09",
+    "area": "Lab operations",
+    "lessonId": "ops-statistics",
+    "topic": "Negative likelihood ratio",
+    "stem": "A test has 90% sensitivity and 80% specificity. Pretest probability is 20%. Using odds and the negative likelihood ratio, estimate the probability of disease after one negative result.",
+    "options": [
+      "3.0%",
+      "2.5%",
+      "10.0%",
+      "12.5%"
+    ],
+    "why": [
+      "LR− = (1 − 0.90)/0.80 = 0.125. Prior odds = 0.20/0.80 = 0.25. Posterior odds = 0.03125, giving 0.03125/1.03125 ≈ 3.0%.",
+      "Multiplying the likelihood ratio by probability instead of odds yields 0.125 × 0.20.",
+      "This is the false-negative fraction among people with disease. The question conditions on a negative test.",
+      "The negative likelihood ratio is 0.125. It is a multiplier for odds, not the resulting probability."
+    ],
+    "sources": [
+      [
+        "FDA · Statistical guidance for diagnostic studies",
+        "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/statistical-guidance-reporting-results-studies-evaluating-diagnostic-tests-guidance-industry-and-fda"
+      ],
+      [
+        "Updating probability with likelihood ratios",
+        "https://pubmed.ncbi.nlm.nih.gov/29133377/"
+      ]
+    ]
+  },
+  {
+    "id": "PL10",
+    "area": "Lab operations",
+    "lessonId": "ops-statistics",
+    "topic": "Decision thresholds",
+    "stem": "A validation set has 100 affected and 900 unaffected individuals. Each missed case carries five times the assigned penalty of a false alarm. Which decision threshold minimizes total penalty?",
+    "table": [
+      [
+        "Threshold",
+        "Missed cases",
+        "False alarms"
+      ],
+      [
+        "A",
+        "2",
+        "82"
+      ],
+      [
+        "B",
+        "6",
+        "49"
+      ],
+      [
+        "C",
+        "10",
+        "34"
+      ],
+      [
+        "D",
+        "17",
+        "8"
+      ]
+    ],
+    "options": [
+      "B",
+      "A",
+      "C",
+      "D"
+    ],
+    "why": [
+      "In false-alarm units B costs 5 × 6 + 49 = 79. This is the smallest weighted sum.",
+      "The fewest misses still cost 5 × 2 + 82 = 92 because of the false alarms.",
+      "The total is 5 × 10 + 34 = 84, five units above B.",
+      "D minimizes unweighted errors but costs 5 × 17 + 8 = 93 with the stated weights."
+    ],
+    "sources": [
+      [
+        "FDA · Statistical guidance for diagnostic studies",
+        "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/statistical-guidance-reporting-results-studies-evaluating-diagnostic-tests-guidance-industry-and-fda"
+      ]
+    ]
+  },
+  {
+    "id": "PL11",
+    "area": "Lab operations",
+    "lessonId": "ops-statistics",
+    "topic": "Spectrum effects",
+    "stem": "An initial evaluation enrolled predominantly advanced disease. The intended population has 80% mild and 20% advanced cases among those affected. Assuming stable within-stage sensitivity, what overall sensitivity should the laboratory project?",
+    "table": [
+      [
+        "Stage",
+        "Reference positive",
+        "Test positive among affected"
+      ],
+      [
+        "Mild",
+        "40",
+        "24"
+      ],
+      [
+        "Advanced",
+        "160",
+        "152"
+      ]
+    ],
+    "options": [
+      "67%",
+      "88%",
+      "77.5%",
+      "95%"
+    ],
+    "why": [
+      "Stage sensitivities are 24/40 = 60% and 152/160 = 95%. Weighting by the target mix gives 0.8 × 60 + 0.2 × 95 = 67%.",
+      "176/200 reflects the original study mix, which overrepresents advanced cases.",
+      "An equal average would apply to a target with equally frequent stages.",
+      "This is the advanced subgroup alone. Most affected people in the proposed population have mild disease."
+    ],
+    "sources": [
+      [
+        "FDA · Statistical guidance for diagnostic studies",
+        "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/statistical-guidance-reporting-results-studies-evaluating-diagnostic-tests-guidance-industry-and-fda"
+      ]
+    ]
+  },
+  {
+    "id": "PL12",
+    "area": "Lab operations",
+    "lessonId": "ops-statistics",
+    "topic": "Paired comparison bias",
+    "stem": "A committee classifies disease by a majority vote of assays A, B and C. It then evaluates a new version of A against that vote. The new version uses the identical signal and cutoff as A. Which revision most directly addresses incorporation bias?",
+    "options": [
+      "Establish status independently of the A signal",
+      "Double enrollment using the same voting rule",
+      "Blind the statistician to kit manufacturer",
+      "Report separate accuracy estimates for each manufacturing lot"
+    ],
+    "why": [
+      "The vote includes the measurement under evaluation. Removing that dependence prevents A from helping define its own correctness.",
+      "Greater precision cannot eliminate systematic dependence between the test and assigned status.",
+      "Blinding to manufacturer cannot change the inclusion of A in the outcome definition.",
+      "Lot analysis may identify manufacturing differences but leaves the same circular disease definition."
+    ],
+    "sources": [
+      [
+        "FDA · Statistical guidance for diagnostic studies",
+        "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/statistical-guidance-reporting-results-studies-evaluating-diagnostic-tests-guidance-industry-and-fda"
+      ]
+    ]
+  },
+  {
+    "id": "PL13",
+    "area": "Lab operations",
+    "lessonId": "ops-quality",
+    "topic": "Delayed reporting",
+    "stem": "An analyzer outage prevents a US laboratory from meeting established reporting times. No result has yet been produced. What determines the notification decision under the CLIA test report standard?",
+    "table": [
+      [
+        "Order",
+        "Expected time",
+        "Earliest available"
+      ],
+      [
+        "Urgent",
+        "15 min",
+        "60 min"
+      ],
+      [
+        "Routine",
+        "6 h",
+        "8 h"
+      ]
+    ],
+    "options": [
+      "Assess notification based on each order’s urgency",
+      "Notify only for the largest absolute delay",
+      "Apply the panic-value limits to the requested tests",
+      "Wait until both reports are final to assess timeliness"
+    ],
+    "why": [
+      "Section 493.1291(h) bases delayed-testing notification on urgency. These requests have different clinical contexts.",
+      "Ranking by minutes alone would prioritize the routine two-hour delay over the time-sensitive order.",
+      "A delay can matter before any concentration is available for comparison with an alert threshold.",
+      "When the laboratory knows it cannot meet its time frames, it must determine whether advance notification is needed."
+    ],
+    "sources": [
+      [
+        "42 CFR § 493.1291 · US Government Publishing Office",
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title42-vol5/pdf/CFR-2025-title42-vol5-sec493-1291.pdf"
+      ]
+    ]
+  },
+  {
+    "id": "PL14",
+    "area": "Lab operations",
+    "lessonId": "ops-quality",
+    "topic": "Referral report integrity",
+    "stem": "A referring US laboratory receives a specialized report with a method-specific interpretation. The ordering clinician asks the referring lab to change that interpretation to match its own method. Which handling meets CLIA?",
+    "options": [
+      "Keep the issued interpretation and exact report available",
+      "Replace the interpretation while retaining the numerical result",
+      "Send the changed wording if a local supervisor approves it",
+      "Discard the original after recording its result and laboratory name"
+    ],
+    "why": [
+      "Section 493.1291(i) protects the result and directly related interpretation. The referring laboratory must be able to produce the testing laboratory’s report.",
+      "Preserving the number alone does not protect information directly related to its interpretation.",
+      "Local approval does not authorize the referring lab to revise the performing laboratory’s interpretation.",
+      "The two fields cannot reconstruct an exact duplicate of the original report."
+    ],
+    "sources": [
+      [
+        "42 CFR § 493.1291 · US Government Publishing Office",
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title42-vol5/pdf/CFR-2025-title42-vol5-sec493-1291.pdf"
+      ]
+    ]
+  },
+  {
+    "id": "PL15",
+    "area": "Lab operations",
+    "lessonId": "ops-quality",
+    "topic": "Exposure determination",
+    "stem": "A US laboratory’s exposure plan lists job titles for which every worker faces occupational exposure. One additional job class includes both office-only staff and staff performing direct specimen handling. Which documentation completes the exposure determination for this mixed class?",
+    "options": [
+      "List the class and its tasks involving occupational exposure",
+      "List the class only after every member handles specimens",
+      "Record only names of employees who sustained injuries",
+      "Omit specimen handling if protective equipment is routinely worn"
+    ],
+    "why": [
+      "For a class with only some exposed employees, OSHA calls for both the classification and relevant tasks or groups of related procedures.",
+      "Partial exposure within a classification already triggers documentation.",
+      "The determination addresses tasks with exposure potential, including those without a recorded injury.",
+      "The exposure determination is made without regard to personal protective equipment."
+    ],
+    "sources": [
+      [
+        "OSHA · Bloodborne pathogens standard",
+        "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.1030"
+      ]
+    ]
+  },
+  {
+    "id": "PL16",
+    "area": "Lab operations",
+    "lessonId": "ops-quality",
+    "topic": "Proficiency communication",
+    "stem": "Two sites of a US laboratory participate in the same proficiency event. Both have submitted results. The shared due date is Friday. On Thursday a supervisor requests a cross-site result comparison. What is the earliest defensible timing under CLIA?",
+    "options": [
+      "After the event reporting date has passed",
+      "Immediately after both submissions are acknowledged",
+      "Thursday if only categorical interpretations are shared",
+      "Thursday if both sites report to the same director"
+    ],
+    "why": [
+      "The rule covers discussions across locations through the reporting date. Individual submission status does not shorten that period.",
+      "An early acknowledgment confirms receipt but does not change the event deadline.",
+      "Positive or negative interpretations are still proficiency results.",
+      "The prohibition explicitly includes discussions across testing sites or locations."
+    ],
+    "sources": [
+      [
+        "42 CFR § 493.801 · US Government Publishing Office",
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title42-vol5/pdf/CFR-2025-title42-vol5-sec493-801.pdf"
+      ]
+    ]
+  },
+  {
+    "id": "PL17",
+    "area": "Lab operations",
+    "lessonId": "ops-management",
+    "topic": "Partial batch economics",
+    "stem": "A laboratory must process 83 reports today. Staffing is already covered. Up to four batches may run, and remaining reports can be referred. Which plan minimizes incremental cost?",
+    "table": [
+      [
+        "Cost or capacity",
+        "Value"
+      ],
+      [
+        "Patient reaction",
+        "$6 per report"
+      ],
+      [
+        "Control set",
+        "$135 per opened batch"
+      ],
+      [
+        "Batch capacity",
+        "25 reports"
+      ],
+      [
+        "Referral",
+        "$16 per report"
+      ]
+    ],
+    "options": [
+      "Run 75 and refer 8",
+      "Run all 83",
+      "Run 50 and refer 33",
+      "Refer all 83"
+    ],
+    "why": [
+      "Three full batches cost 75 × $6 + 3 × $135 = $855. Eight referrals add $128 for a total of $983.",
+      "A fourth control set brings cost to 83 × $6 + 4 × $135 = $1,038. The last eight reports save only $80 before controls.",
+      "Two batches and 33 referrals cost $300 + $270 + $528 = $1,098.",
+      "83 × $16 = $1,328. Each full in-house batch offers positive savings even after control costs."
+    ],
+    "sources": [
+      [
+        "US Small Business Administration · Break-even calculation",
+        "https://legacy.sba.gov/business-guide/plan-your-business/calculate-your-startup-costs/break-even-point/calculate"
+      ]
+    ]
+  },
+  {
+    "id": "PL18",
+    "area": "Lab operations",
+    "lessonId": "ops-management",
+    "topic": "Constrained capacity",
+    "stem": "Two assays share one analyzer with 120 available minutes. Each assay has demand exceeding capacity. Fixed costs are unchanged, runs cannot be split, and the aim is to maximize savings compared with referral. What allocation is optimal?",
+    "table": [
+      [
+        "Assay",
+        "Savings per run after all variable costs",
+        "Minutes per run"
+      ],
+      [
+        "A",
+        "$90",
+        "30"
+      ],
+      [
+        "B",
+        "$140",
+        "60"
+      ]
+    ],
+    "options": [
+      "Four runs of A",
+      "Two runs of B",
+      "Two runs of A and one of B",
+      "One run of A and two of B"
+    ],
+    "why": [
+      "A saves $3 per minute versus $140/60 ≈ $2.33 for B. Four runs of A fill the available time and save $360.",
+      "The larger saving per run gives only $280 over 120 minutes.",
+      "This fills 120 minutes but saves $180 + $140 = $320.",
+      "The proposed $370 saving requires 150 minutes, above capacity."
+    ],
+    "sources": [
+      [
+        "US Small Business Administration · Break-even calculation",
+        "https://legacy.sba.gov/business-guide/plan-your-business/calculate-your-startup-costs/break-even-point/calculate"
+      ]
+    ]
+  },
+  {
+    "id": "PL19",
+    "area": "Lab operations",
+    "lessonId": "ops-management",
+    "topic": "Competency evidence",
+    "stem": "A US moderate-complexity laboratory documents all the evidence below for an operator. Which additional observation addresses the missing CLIA competency element?",
+    "table": [
+      [
+        "Evidence",
+        "Completed"
+      ],
+      [
+        "Routine specimen handling and testing observed",
+        "Yes"
+      ],
+      [
+        "Result recording and reporting monitored",
+        "Yes"
+      ],
+      [
+        "Worksheets, QC, proficiency and maintenance records reviewed",
+        "Yes"
+      ],
+      [
+        "Blind specimens assessed",
+        "Yes"
+      ],
+      [
+        "Problem-solving assessed",
+        "Yes"
+      ]
+    ],
+    "options": [
+      "Observe maintenance and instrument function checks",
+      "Assign another previously analyzed specimen",
+      "Extend the retrospective maintenance log review",
+      "Repeat the problem-solving interview"
+    ],
+    "why": [
+      "Reviewing maintenance records and directly observing maintenance are distinct assessment elements under § 493.1413.",
+      "Blind specimen assessment already provides evidence of test performance. It does not demonstrate maintenance technique.",
+      "More documents cannot establish whether the operator performs the actual checks correctly.",
+      "The troubleshooting element is already represented and cannot replace observation of instrument checks."
+    ],
+    "sources": [
+      [
+        "42 CFR § 493.1413 · Moderate complexity competency",
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title42-vol5/xhtml/CFR-2025-title42-vol5-sec493-1413.html"
+      ]
+    ]
+  },
+  {
+    "id": "PL20",
+    "area": "Lab operations",
+    "lessonId": "ops-management",
+    "topic": "Assessment scheduling",
+    "stem": "A new employee begins moderate-complexity patient testing on January 1 in a US laboratory. No method or instrument changes occur. Which schedule meets the minimum routine CLIA performance evaluation frequency through the second year?",
+    "options": [
+      "At months 6, 12 and 24",
+      "At months 12 and 24",
+      "At months 6 and 18",
+      "At months 3, 6 and 24"
+    ],
+    "why": [
+      "Evaluate at least semiannually during the first year of patient testing and at least annually thereafter.",
+      "This omits the first semiannual evaluation during the initial year.",
+      "The 12-month interval after month 6 skips the second evaluation required during the first year.",
+      "The 18-month interval after month 6 leaves the second half of year one and a subsequent annual interval uncovered."
+    ],
+    "sources": [
+      [
+        "42 CFR § 493.1413 · Moderate complexity competency",
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title42-vol5/xhtml/CFR-2025-title42-vol5-sec493-1413.html"
+      ]
+    ]
+  }
+]

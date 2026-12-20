@@ -1,0 +1,1060 @@
+[
+  {
+    "id": "FL001",
+    "area": "Lab operations",
+    "lessonId": "ops-units",
+    "topic": "Prefix cancellation",
+    "level": "Foundation",
+    "stem": "The analyzer displays a drug concentration of 4.6 µg/mL. The chart uses mg/L. What should appear?",
+    "options": [
+      "4.6 mg/L",
+      "0.0046 mg/L",
+      "46 mg/L",
+      "4,600 mg/L"
+    ],
+    "why": [
+      "Multiplying the denominator volume by 1,000 and converting µg to mg cancel.",
+      "This converts only the mass prefix.",
+      "A tenfold change applies to dL versus L, not this pair.",
+      "This converts volume without changing µg to mg."
+    ],
+    "sources": [
+      [
+        "Metric (SI) Prefixes | NIST",
+        "https://www.nist.gov/pml/owm/metric-si-prefixes"
+      ],
+      [
+        "IUPAC - mass concentration (M03713)",
+        "https://goldbook.iupac.org/terms/view/M03713"
+      ]
+    ]
+  },
+  {
+    "id": "FL002",
+    "area": "Lab operations",
+    "lessonId": "ops-units",
+    "topic": "Amount versus concentration",
+    "level": "Foundation",
+    "stem": "A virtual sample contains 6 mmol of solute distributed uniformly in 0.75 L. What concentration does a small representative portion have?",
+    "options": [
+      "8 mmol/L",
+      "4.5 mmol/L",
+      "6 mmol/L",
+      "0.125 mmol/L"
+    ],
+    "why": [
+      "6 mmol divided by 0.75 L gives 8 mmol/L in every uniform portion.",
+      "Multiplication by volume cannot produce amount per volume.",
+      "This assumes a full litre.",
+      "This is the reciprocal in L/mmol."
+    ],
+    "sources": [
+      [
+        "IUPAC - amount concentration (A00295)",
+        "https://goldbook.iupac.org/terms/view/A00295"
+      ]
+    ]
+  },
+  {
+    "id": "FL003",
+    "area": "Lab operations",
+    "lessonId": "ops-units",
+    "topic": "Conventional to SI units",
+    "level": "Application",
+    "stem": "A glucose control reads 135 mg/dL. Use 180 mg/mmol. What is its amount concentration?",
+    "options": [
+      "7.5 mmol/L",
+      "0.75 mmol/L",
+      "75 mmol/L",
+      "24.3 mmol/L"
+    ],
+    "why": [
+      "135 × 10 = 1,350 mg/L. Divide by 180 to obtain 7.5 mmol/L.",
+      "This leaves the denominator in decilitres.",
+      "This applies the volume factor twice.",
+      "Multiplying by molar mass reverses the conversion."
+    ],
+    "sources": [
+      [
+        "IUPAC - molar mass (12214)",
+        "https://goldbook.iupac.org/terms/view/12214"
+      ],
+      [
+        "Metric (SI) Prefixes | NIST",
+        "https://www.nist.gov/pml/owm/metric-si-prefixes"
+      ]
+    ]
+  },
+  {
+    "id": "FL004",
+    "area": "Lab operations",
+    "lessonId": "ops-units",
+    "topic": "Fixed mass comparison",
+    "level": "Application",
+    "stem": "Two compounds each measure 12 mg/L. What is the ratio of molar concentration A to B?",
+    "table": [
+      [
+        "Compound",
+        "Molar mass"
+      ],
+      [
+        "A",
+        "120 g/mol"
+      ],
+      [
+        "B",
+        "360 g/mol"
+      ]
+    ],
+    "options": [
+      "3 to 1",
+      "1 to 3",
+      "1 to 1",
+      "9 to 1"
+    ],
+    "why": [
+      "A is 12/120 = 0.10 mmol/L and B is 12/360 ≈ 0.0333 mmol/L.",
+      "This uses the mass ratio without inverting it.",
+      "Equal mass concentrations can contain different molecular counts.",
+      "Molar mass enters once, without squaring."
+    ],
+    "sources": [
+      [
+        "IUPAC - molar mass (12214)",
+        "https://goldbook.iupac.org/terms/view/12214"
+      ],
+      [
+        "IUPAC - mass concentration (M03713)",
+        "https://goldbook.iupac.org/terms/view/M03713"
+      ]
+    ]
+  },
+  {
+    "id": "FL005",
+    "area": "Lab operations",
+    "lessonId": "ops-units",
+    "topic": "Elemental reporting",
+    "level": "Challenge",
+    "stem": "A salt contains two identical metal atoms per formula unit. The reported salt concentration is 90 mg/L. Find the metal mass concentration.",
+    "table": [
+      [
+        "Quantity",
+        "Value"
+      ],
+      [
+        "Salt molar mass",
+        "300 g/mol"
+      ],
+      [
+        "Metal atomic molar mass",
+        "40 g/mol"
+      ]
+    ],
+    "options": [
+      "24 mg/L",
+      "12 mg/L",
+      "48 mg/L",
+      "66 mg/L"
+    ],
+    "why": [
+      "90/300 = 0.30 mmol/L salt. Twice that amount times 40 gives 24 mg/L metal.",
+      "This counts one metal atom per formula unit.",
+      "This applies the two-atom multiplier twice.",
+      "This is the mass contribution of other constituents."
+    ],
+    "sources": [
+      [
+        "IUPAC - molar mass (12214)",
+        "https://goldbook.iupac.org/terms/view/12214"
+      ],
+      [
+        "IUPAC - amount concentration (A00295)",
+        "https://goldbook.iupac.org/terms/view/A00295"
+      ]
+    ]
+  },
+  {
+    "id": "FL006",
+    "area": "Lab operations",
+    "lessonId": "ops-units",
+    "topic": "Integrated excretion",
+    "level": "Challenge",
+    "stem": "Two nonoverlapping urine intervals together cover 24 hours. A compound has molar mass 150 g/mol. What total mass was excreted?",
+    "table": [
+      [
+        "Interval",
+        "Volume",
+        "Concentration"
+      ],
+      [
+        "First",
+        "600 mL",
+        "200 µmol/L"
+      ],
+      [
+        "Second",
+        "900 mL",
+        "100 µmol/L"
+      ]
+    ],
+    "options": [
+      "31.5 mg",
+      "33.75 mg",
+      "45 mg",
+      "21 mg"
+    ],
+    "why": [
+      "0.6 × 200 + 0.9 × 100 = 210 µmol. Multiply 0.210 mmol by 150 mg/mmol.",
+      "This weights concentrations equally despite different volumes.",
+      "This adds concentrations before converting mass and ignores volumes.",
+      "210 µmol would give 21 mg only at 100 mg/mmol."
+    ],
+    "sources": [
+      [
+        "IUPAC - amount concentration (A00295)",
+        "https://goldbook.iupac.org/terms/view/A00295"
+      ],
+      [
+        "IUPAC - molar mass (12214)",
+        "https://goldbook.iupac.org/terms/view/12214"
+      ],
+      [
+        "Metric (SI) Prefixes | NIST",
+        "https://www.nist.gov/pml/owm/metric-si-prefixes"
+      ]
+    ]
+  },
+  {
+    "id": "FL007",
+    "area": "Lab operations",
+    "lessonId": "ops-curves",
+    "topic": "Dilution notation",
+    "level": "Foundation",
+    "stem": "A report specifies one volume of original material plus seven equal volumes of diluent. What fraction of the original concentration remains?",
+    "options": [
+      "1/8",
+      "1/7",
+      "7/8",
+      "1/6"
+    ],
+    "why": [
+      "Total volume is eight parts with one original part.",
+      "Seven counts diluent alone.",
+      "This is the diluent fraction.",
+      "Subtracting the original portion from diluent understates total volume."
+    ],
+    "sources": [
+      [
+        "Sigma-Aldrich · Solution dilution calculator",
+        "https://www.sigmaaldrich.com/US/en/support/calculators-and-apps/solution-dilution-calculator"
+      ]
+    ]
+  },
+  {
+    "id": "FL008",
+    "area": "Lab operations",
+    "lessonId": "ops-curves",
+    "topic": "Response sensitivity",
+    "level": "Foundation",
+    "stem": "A linear model has signal y = 5 + 0.8x, where x is in mg/L. What changes when concentration increases by 10 mg/L?",
+    "options": [
+      "Signal rises by 8",
+      "Signal rises by 13",
+      "Signal rises by 12.5",
+      "Signal rises by 5"
+    ],
+    "why": [
+      "The intercept cancels. Change = 0.8 × 10.",
+      "13 is the absolute response at x = 10.",
+      "Dividing by slope converts signal changes back to concentration.",
+      "The intercept sets the baseline."
+    ],
+    "sources": [
+      [
+        "Calibration and correlation in chemical analysis",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10774644/"
+      ]
+    ]
+  },
+  {
+    "id": "FL009",
+    "area": "Lab operations",
+    "lessonId": "ops-curves",
+    "topic": "Serial correction",
+    "level": "Application",
+    "stem": "An analyzer already corrects the second dilution in the record. Its displayed result is 36 mg/L. What original concentration should be inferred?",
+    "table": [
+      [
+        "Stage",
+        "Volume fraction"
+      ],
+      [
+        "First",
+        "One in five total"
+      ],
+      [
+        "Second",
+        "One in three total"
+      ]
+    ],
+    "options": [
+      "180 mg/L",
+      "540 mg/L",
+      "108 mg/L",
+      "36 mg/L"
+    ],
+    "why": [
+      "Only the first factor remains. Multiply 36 by 5.",
+      "This repeats the factor of three.",
+      "This repeats the second factor while omitting the first.",
+      "The original fivefold change is still outstanding."
+    ],
+    "sources": [
+      [
+        "Sigma-Aldrich · Solution dilution calculator",
+        "https://www.sigmaaldrich.com/US/en/support/calculators-and-apps/solution-dilution-calculator"
+      ]
+    ]
+  },
+  {
+    "id": "FL010",
+    "area": "Lab operations",
+    "lessonId": "ops-curves",
+    "topic": "Inverse calibration",
+    "level": "Application",
+    "stem": "In a validated linear interval, signal declines as concentration rises. What concentration corresponds to signal 46?",
+    "table": [
+      [
+        "Concentration, mg/L",
+        "Signal"
+      ],
+      [
+        "10",
+        "70"
+      ],
+      [
+        "30",
+        "30"
+      ]
+    ],
+    "options": [
+      "22 mg/L",
+      "18 mg/L",
+      "12 mg/L",
+      "26 mg/L"
+    ],
+    "why": [
+      "Signal fell 24 of 40 units. Add 24/40 × 20 = 12 to the starting 10.",
+      "This applies the remaining fraction to the lower endpoint.",
+      "This is the increase from the lower endpoint.",
+      "This would give signal 38."
+    ],
+    "sources": [
+      [
+        "Calibration and correlation in chemical analysis",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10774644/"
+      ]
+    ]
+  },
+  {
+    "id": "FL011",
+    "area": "Lab operations",
+    "lessonId": "ops-curves",
+    "topic": "Measurement boundary",
+    "level": "Challenge",
+    "stem": "An instrument validates 5–80 mg/L on the measured portion. Which record supports its reported original result without extrapolation?",
+    "table": [
+      [
+        "Record",
+        "Dilution factor",
+        "Measured mg/L",
+        "Reported mg/L"
+      ],
+      [
+        "J",
+        "4",
+        "3",
+        "12"
+      ],
+      [
+        "K",
+        "5",
+        "60",
+        "300"
+      ],
+      [
+        "L",
+        "2",
+        "88",
+        "176"
+      ]
+    ],
+    "options": [
+      "K only",
+      "J only",
+      "K and L",
+      "All records"
+    ],
+    "why": [
+      "60 is inside the measured interval and 60 × 5 = 300.",
+      "3 is below the measured lower limit despite a plausible original value.",
+      "88 exceeds the measured upper limit for L.",
+      "Multiplication is correct in all three but two measurements require extrapolation."
+    ],
+    "sources": [
+      [
+        "Sigma-Aldrich · Solution dilution calculator",
+        "https://www.sigmaaldrich.com/US/en/support/calculators-and-apps/solution-dilution-calculator"
+      ],
+      [
+        "Calibration and correlation in chemical analysis",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10774644/"
+      ]
+    ]
+  },
+  {
+    "id": "FL012",
+    "area": "Lab operations",
+    "lessonId": "ops-curves",
+    "topic": "Intercept bias",
+    "level": "Challenge",
+    "stem": "A fourfold diluted portion gives raw y = 0.50. The validated relation is y = 0.02x + 0.10. Software multiplies raw signal by four before subtracting the intercept. What error results?",
+    "options": [
+      "15 units high",
+      "5 units high",
+      "20 units high",
+      "15 units low"
+    ],
+    "why": [
+      "Correct = 4 × 0.40/0.02 = 80. Software gives (2.00 − 0.10)/0.02 = 95.",
+      "One intercept represents five units, but the error adds three intercepts.",
+      "This would apply if the intercept were ignored entirely.",
+      "Scaling the positive intercept first increases the answer."
+    ],
+    "sources": [
+      [
+        "Calibration and correlation in chemical analysis",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10774644/"
+      ],
+      [
+        "Sigma-Aldrich · Solution dilution calculator",
+        "https://www.sigmaaldrich.com/US/en/support/calculators-and-apps/solution-dilution-calculator"
+      ]
+    ]
+  },
+  {
+    "id": "FL013",
+    "area": "Lab operations",
+    "lessonId": "ops-optics",
+    "topic": "Optical geometry",
+    "level": "Foundation",
+    "stem": "An optical detector records light redirected through 90° at the same wavelength as the incident beam. What principle best fits?",
+    "options": [
+      "Nephelometry",
+      "Turbidimetry",
+      "Absorption photometry",
+      "Fluorometry with a Stokes shift"
+    ],
+    "why": [
+      "The detector collects scattered light away from the direct beam.",
+      "Conventional turbidimetry monitors loss from the direct beam.",
+      "A transmission comparison would follow the direct beam.",
+      "That would detect emission at a displaced wavelength."
+    ],
+    "sources": [
+      [
+        "Particle detection · Nephelometry and turbidimetry",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7699340/"
+      ]
+    ]
+  },
+  {
+    "id": "FL014",
+    "area": "Lab operations",
+    "lessonId": "ops-optics",
+    "topic": "Transmission scale",
+    "level": "Foundation",
+    "stem": "A display changes from absorbance to percent transmittance. Which display corresponds to absorbance 2.00?",
+    "options": [
+      "1%",
+      "0.01%",
+      "2%",
+      "10%"
+    ],
+    "why": [
+      "T = 10⁻² = 0.01 as a fraction, equivalent to 1%.",
+      "The fractional value still needs conversion to percent.",
+      "Absorbance and percent transmission are not numerically equal.",
+      "This would correspond to absorbance 1."
+    ],
+    "sources": [
+      [
+        "IUPAC - Beer–Lambert law (B00626)",
+        "https://goldbook.iupac.org/terms/view/B00626"
+      ]
+    ]
+  },
+  {
+    "id": "FL015",
+    "area": "Lab operations",
+    "lessonId": "ops-optics",
+    "topic": "Spectral displacement",
+    "level": "Application",
+    "stem": "A fluorescent compound absorbs maximally at 485 nm and emits maximally at 525 nm. Which statement describes the shift in wavelength units?",
+    "options": [
+      "Emission is 40 nm longer",
+      "Emission is 40 nm shorter",
+      "Emission is 20 nm longer",
+      "The displacement is zero"
+    ],
+    "why": [
+      "525 − 485 = 40 nm toward longer wavelength.",
+      "Emission has the larger wavelength.",
+      "Half the gap describes the midpoint displacement.",
+      "Elastic scattering would preserve wavelength."
+    ],
+    "sources": [
+      [
+        "What is the Stokes Shift? | Spectral School",
+        "https://www.edinst.com/resource/what-is-the-stokes-shift/"
+      ]
+    ]
+  },
+  {
+    "id": "FL016",
+    "area": "Lab operations",
+    "lessonId": "ops-optics",
+    "topic": "Molar absorption coefficient",
+    "level": "Application",
+    "stem": "An optical path is 5 mm. A compound with absorption coefficient 12,000 L/(mol·cm) yields absorbance 0.30. What is its concentration?",
+    "options": [
+      "50 µmol/L",
+      "25 µmol/L",
+      "5 µmol/L",
+      "100 µmol/L"
+    ],
+    "why": [
+      "5 mm = 0.5 cm. 0.30/(12,000 × 0.5) = 0.000050 mol/L.",
+      "This assumes a 1 cm path.",
+      "This treats 5 mm as 5 cm.",
+      "This assumes a path of only 0.25 cm."
+    ],
+    "sources": [
+      [
+        "IUPAC - Beer–Lambert law (B00626)",
+        "https://goldbook.iupac.org/terms/view/B00626"
+      ]
+    ]
+  },
+  {
+    "id": "FL017",
+    "area": "Lab operations",
+    "lessonId": "ops-optics",
+    "topic": "High-end curvature",
+    "level": "Challenge",
+    "stem": "A method shows this pattern. If stray light is responsible, why does the discrepancy grow with concentration?",
+    "table": [
+      [
+        "Expected absorbance",
+        "Observed"
+      ],
+      [
+        "0.20",
+        "0.20"
+      ],
+      [
+        "1.00",
+        "0.98"
+      ],
+      [
+        "2.00",
+        "1.70"
+      ]
+    ],
+    "options": [
+      "The intended transmitted beam becomes weaker",
+      "The intended beam becomes more intense",
+      "Stray light lowers detector counts",
+      "Stray light raises true chemical concentration"
+    ],
+    "why": [
+      "A fixed light leak becomes a larger fraction of detector signal, lowering apparent absorbance.",
+      "High absorbance corresponds to low transmission.",
+      "Extra light adds counts, leading to underestimated absorbance.",
+      "This is an optical error independent of analyte amount."
+    ],
+    "sources": [
+      [
+        "How does stray light influence high absorbance measurements? : Shimadzu Scientific Instruments",
+        "https://www.ssi.shimadzu.com/service-support/faq/uv-vis/resolution-and-stray-light/4/index.html"
+      ],
+      [
+        "IUPAC - Beer–Lambert law (B00626)",
+        "https://goldbook.iupac.org/terms/view/B00626"
+      ]
+    ]
+  },
+  {
+    "id": "FL018",
+    "area": "Lab operations",
+    "lessonId": "ops-optics",
+    "topic": "Overlapping absorbance",
+    "level": "Challenge",
+    "stem": "Two independent absorbers obey additive Beer–Lambert behavior with zero blank. Only interferent B absorbs at 600 nm. Find the analyte A contribution at 450 nm.",
+    "table": [
+      [
+        "Measure",
+        "Value"
+      ],
+      [
+        "Total absorbance at 450 nm",
+        "0.840"
+      ],
+      [
+        "Absorbance at 600 nm",
+        "0.240"
+      ],
+      [
+        "B ratio A450/A600",
+        "1.5"
+      ]
+    ],
+    "options": [
+      "0.480",
+      "0.600",
+      "0.680",
+      "0.360"
+    ],
+    "why": [
+      "B contributes 0.240 × 1.5 = 0.360 at 450 nm. Subtract from 0.840.",
+      "Direct subtraction assumes equal absorption at both wavelengths.",
+      "This divides by the specified ratio rather than multiplying.",
+      "This is the interference contribution alone."
+    ],
+    "sources": [
+      [
+        "IUPAC - Beer–Lambert law (B00626)",
+        "https://goldbook.iupac.org/terms/view/B00626"
+      ]
+    ]
+  },
+  {
+    "id": "FL019",
+    "area": "Lab operations",
+    "lessonId": "ops-electrochemistry",
+    "topic": "Colligative response",
+    "level": "Foundation",
+    "stem": "Equal masses of water receive different ideal solutes in a theoretical comparison. Which addition yields the greatest freezing point depression?",
+    "options": [
+      "4 mmol of a three-particle salt",
+      "9 mmol of a neutral solute",
+      "5 mmol of a two-particle salt",
+      "3 mmol of a three-particle salt"
+    ],
+    "why": [
+      "4 × 3 = 12 mmol particles.",
+      "Nine mmol particles contribute less than twelve.",
+      "5 × 2 = 10 mmol particles.",
+      "3 × 3 = 9 mmol particles."
+    ],
+    "sources": [
+      [
+        "KNAUER · Freezing point osmometry",
+        "https://store.knauer.net/blog/knauer-blog-7/everything-to-know-about-osmolality-22"
+      ]
+    ]
+  },
+  {
+    "id": "FL020",
+    "area": "Lab operations",
+    "lessonId": "ops-electrochemistry",
+    "topic": "Electrode measurand",
+    "level": "Foundation",
+    "stem": "Which quantity enters the logarithmic term of an ideal ion-selective electrode response?",
+    "options": [
+      "Target ion activity",
+      "Total dissolved particle number",
+      "Total ionic mass per tube",
+      "Membrane thickness alone"
+    ],
+    "why": [
+      "The Nernst relationship depends on effective activity.",
+      "This relates to colligative measurements.",
+      "Potential is independent of total sample mass under ideal conditions.",
+      "Thickness is not the logarithmic concentration variable."
+    ],
+    "sources": [
+      [
+        "Ion-selective membrane electrodes · Nernst sensitivity",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9415162/"
+      ]
+    ]
+  },
+  {
+    "id": "FL021",
+    "area": "Lab operations",
+    "lessonId": "ops-electrochemistry",
+    "topic": "Freezing point conversion",
+    "level": "Application",
+    "stem": "A sample freezes 0.558 °C below pure water. Use 1.86 °C depression per Osm/kg. Find the osmolality.",
+    "options": [
+      "300 mOsm/kg",
+      "1,038 mOsm/kg",
+      "558 mOsm/kg",
+      "30 mOsm/kg"
+    ],
+    "why": [
+      "0.558/1.86 = 0.300 Osm/kg = 300 mOsm/kg.",
+      "This multiplies instead of dividing by the constant.",
+      "This omits the cryoscopic factor.",
+      "A thousand milliosmoles correspond to one osmole."
+    ],
+    "sources": [
+      [
+        "KNAUER · Freezing point osmometry",
+        "https://store.knauer.net/blog/knauer-blog-7/everything-to-know-about-osmolality-22"
+      ]
+    ]
+  },
+  {
+    "id": "FL022",
+    "area": "Lab operations",
+    "lessonId": "ops-electrochemistry",
+    "topic": "Electrode sign",
+    "level": "Application",
+    "stem": "Use E = constant + (59.16/z) log₁₀a at 25 °C. Chloride activity rises a hundredfold. What is the potential change?",
+    "options": [
+      "−118.32 mV",
+      "+118.32 mV",
+      "−59.16 mV",
+      "−29.58 mV"
+    ],
+    "why": [
+      "Chloride has z = −1. Two decades give 2 × −59.16 mV.",
+      "This reverses the charge sign.",
+      "This covers only one decade.",
+      "This would fit a single decade for a divalent anion."
+    ],
+    "sources": [
+      [
+        "Ion-selective membrane electrodes · Nernst sensitivity",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9415162/"
+      ]
+    ]
+  },
+  {
+    "id": "FL023",
+    "area": "Lab operations",
+    "lessonId": "ops-electrochemistry",
+    "topic": "Activity coefficients",
+    "level": "Challenge",
+    "stem": "Activity equals concentration times coefficient. What change should an ideal sodium electrode show between these model solutions at 25 °C?",
+    "table": [
+      [
+        "Solution",
+        "Relative concentration",
+        "Coefficient"
+      ],
+      [
+        "J",
+        "100",
+        "0.90"
+      ],
+      [
+        "K",
+        "120",
+        "0.75"
+      ]
+    ],
+    "options": [
+      "0 mV",
+      "+4.68 mV",
+      "−4.68 mV",
+      "+59.16 mV"
+    ],
+    "why": [
+      "100 × 0.90 and 120 × 0.75 both give activity 90. The log ratio is zero.",
+      "This uses concentration ratio 1.2 without coefficients.",
+      "This uses the coefficient ratio without concentrations.",
+      "A full decade of activity increase is absent."
+    ],
+    "sources": [
+      [
+        "Ion-selective membrane electrodes · Nernst sensitivity",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9415162/"
+      ]
+    ]
+  },
+  {
+    "id": "FL024",
+    "area": "Lab operations",
+    "lessonId": "ops-electrochemistry",
+    "topic": "Selective versus collective response",
+    "level": "Challenge",
+    "stem": "Two ideal solutions have equal sodium activity coefficients and identical solvent masses. Assume complete dissociation and effectively equal volumes. Which comparison follows?",
+    "table": [
+      [
+        "Solute per kg water",
+        "A",
+        "B"
+      ],
+      [
+        "Sodium chloride",
+        "120 mmol",
+        "100 mmol"
+      ],
+      [
+        "Neutral glucose",
+        "20 mmol",
+        "60 mmol"
+      ]
+    ],
+    "options": [
+      "Equal osmolality, higher sodium activity in A",
+      "Equal sodium activity, higher osmolality in B",
+      "Higher osmolality and sodium activity in A",
+      "Higher osmolality and sodium activity in B"
+    ],
+    "why": [
+      "A gives 240 + 20 = 260 and B gives 200 + 60 = 260 mOsm/kg. Sodium is higher in A.",
+      "A contains more sodium and both particle totals match.",
+      "The additional glucose in B offsets the salt deficit.",
+      "Glucose increases particle count without contributing sodium."
+    ],
+    "sources": [
+      [
+        "KNAUER · Freezing point osmometry",
+        "https://store.knauer.net/blog/knauer-blog-7/everything-to-know-about-osmolality-22"
+      ],
+      [
+        "Ion-selective membrane electrodes · Nernst sensitivity",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9415162/"
+      ]
+    ]
+  },
+  {
+    "id": "FL025",
+    "area": "Lab operations",
+    "lessonId": "ops-separation",
+    "topic": "Adjusted retention",
+    "level": "Foundation",
+    "stem": "An unretained marker appears at 0.7 min and a drug peak at 3.5 min. What is the adjusted retention time of the drug?",
+    "options": [
+      "2.8 min",
+      "3.5 min",
+      "4.2 min",
+      "5.0 min"
+    ],
+    "why": [
+      "Subtract the hold-up time. 3.5 − 0.7 = 2.8 min.",
+      "This is total retention time.",
+      "The marker time is already included in total time.",
+      "The ratio 3.5/0.7 is dimensionless."
+    ],
+    "sources": [
+      [
+        "IUPAC - hold-up time (10038)",
+        "https://goldbook.iupac.org/terms/view/10038"
+      ],
+      [
+        "IUPAC - resolution (R05317)",
+        "https://goldbook.iupac.org/terms/view/R05317"
+      ]
+    ]
+  },
+  {
+    "id": "FL026",
+    "area": "Lab operations",
+    "lessonId": "ops-separation",
+    "topic": "Spectral position",
+    "level": "Foundation",
+    "stem": "An already formed ion has mass 804 Da and charge +3. Which m/z corresponds to it?",
+    "options": [
+      "268",
+      "269",
+      "804",
+      "2,412"
+    ],
+    "why": [
+      "Use the given ion mass and divide by charge number. 804/3 = 268.",
+      "Adding three proton masses again double counts them for a preformed ion.",
+      "This ignores multiple charge.",
+      "Multiplication by charge reverses the relationship."
+    ],
+    "sources": [
+      [
+        "IUPAC - mass-to-charge ratio (M03752)",
+        "https://goldbook.iupac.org/terms/view/M03752"
+      ]
+    ]
+  },
+  {
+    "id": "FL027",
+    "area": "Lab operations",
+    "lessonId": "ops-separation",
+    "topic": "Resolution comparison",
+    "level": "Application",
+    "stem": "Two chromatograms show identical peak spacing. Use twice the spacing divided by summed baseline widths. Which has greater resolution?",
+    "table": [
+      [
+        "Run",
+        "Spacing, s",
+        "Widths, s"
+      ],
+      [
+        "A",
+        "9",
+        "5 and 7"
+      ],
+      [
+        "B",
+        "9",
+        "8 and 10"
+      ]
+    ],
+    "options": [
+      "A at 1.5",
+      "B at 1.5",
+      "Both at 1.0",
+      "A at 0.75"
+    ],
+    "why": [
+      "A gives 18/12 = 1.5 and B gives 18/18 = 1.0.",
+      "B has broader peaks at the same spacing.",
+      "Only B has summed width equal to twice the spacing.",
+      "This omits the factor of two."
+    ],
+    "sources": [
+      [
+        "IUPAC - resolution (R05317)",
+        "https://goldbook.iupac.org/terms/view/R05317"
+      ]
+    ]
+  },
+  {
+    "id": "FL028",
+    "area": "Lab operations",
+    "lessonId": "ops-separation",
+    "topic": "Shared signal loss",
+    "level": "Application",
+    "stem": "An analyte and its labelled internal standard both lose 40% of peak area. Both still meet minimum signal requirements. How does the area ratio change?",
+    "options": [
+      "Unchanged",
+      "Falls by 40%",
+      "Rises by 67%",
+      "Falls by 64%"
+    ],
+    "why": [
+      "Multiplying numerator and denominator by 0.60 cancels.",
+      "That would occur if only the analyte lost area.",
+      "That would occur if only the denominator fell to 60%.",
+      "This multiplies two response fractions instead of dividing."
+    ],
+    "sources": [
+      [
+        "Liquid chromatography–tandem mass spectrometry for clinical diagnostics",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9735147/"
+      ]
+    ]
+  },
+  {
+    "id": "FL029",
+    "area": "Lab operations",
+    "lessonId": "ops-separation",
+    "topic": "Transition consistency",
+    "level": "Challenge",
+    "stem": "A policy accepts qualifier/quantifier area ratios within 20% relative of 0.50 inclusive. Retention times all match. Which record fails?",
+    "table": [
+      [
+        "Record",
+        "Qualifier",
+        "Quantifier"
+      ],
+      [
+        "J",
+        "400",
+        "1,000"
+      ],
+      [
+        "K",
+        "480",
+        "800"
+      ],
+      [
+        "L",
+        "260",
+        "700"
+      ]
+    ],
+    "options": [
+      "L only",
+      "J only",
+      "K only",
+      "J and K"
+    ],
+    "why": [
+      "The accepted range is 0.40–0.60. L gives 260/700 ≈ 0.371.",
+      "400/1,000 = 0.40 meets the inclusive lower limit.",
+      "480/800 = 0.60 meets the inclusive upper limit.",
+      "Both are exactly on accepted boundaries."
+    ],
+    "sources": [
+      [
+        "Liquid chromatography–tandem mass spectrometry for clinical diagnostics",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9735147/"
+      ]
+    ]
+  },
+  {
+    "id": "FL030",
+    "area": "Lab operations",
+    "lessonId": "ops-separation",
+    "topic": "Signal acceptance",
+    "level": "Challenge",
+    "stem": "A ratio calibration gives concentration = 40 × analyte area/internal standard area. Internal standard area must be at least 500. Which record supports a valid 20 mg/L result?",
+    "table": [
+      [
+        "Record",
+        "Analyte",
+        "Standard"
+      ],
+      [
+        "P",
+        "200",
+        "400"
+      ],
+      [
+        "Q",
+        "350",
+        "700"
+      ],
+      [
+        "R",
+        "700",
+        "350"
+      ]
+    ],
+    "options": [
+      "Q only",
+      "P and Q",
+      "R only",
+      "All three"
+    ],
+    "why": [
+      "40 × 350/700 = 20 mg/L and the standard area exceeds 500.",
+      "P has the same ratio but fails standard acceptance.",
+      "40 × 700/350 = 80 mg/L and standard area is inadequate.",
+      "Neither a shared numerical ratio nor acceptable signal holds across all records."
+    ],
+    "sources": [
+      [
+        "Liquid chromatography–tandem mass spectrometry for clinical diagnostics",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9735147/"
+      ],
+      [
+        "Calibration and correlation in chemical analysis",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10774644/"
+      ]
+    ]
+  }
+]

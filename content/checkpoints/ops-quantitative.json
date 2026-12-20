@@ -1,0 +1,213 @@
+[
+  {
+    "id": "XL001",
+    "area": "Lab operations",
+    "lessonId": "ops-units",
+    "topic": "Reporting audit",
+    "level": "Challenge",
+    "stem": "A software update converts drug concentrations to µmol/L. Given the molecular masses, which report differs by a factor of ten from the correct conversion?",
+    "table": [
+      [
+        "Drug",
+        "Mass concentration",
+        "Molar mass",
+        "Reported"
+      ],
+      [
+        "A",
+        "2 mg/L",
+        "200 g/mol",
+        "10 µmol/L"
+      ],
+      [
+        "B",
+        "3 mg/dL",
+        "300 g/mol",
+        "10 µmol/L"
+      ],
+      [
+        "C",
+        "8 µg/mL",
+        "400 g/mol",
+        "20 µmol/L"
+      ]
+    ],
+    "options": [
+      "B only",
+      "A only",
+      "C only",
+      "B and C"
+    ],
+    "why": [
+      "3 mg/dL = 30 mg/L. Divide by 300 and multiply by 1,000 to get 100 µmol/L.",
+      "2/200 × 1,000 = 10 µmol/L as reported.",
+      "8 µg/mL = 8 mg/L. 8/400 × 1,000 = 20 µmol/L.",
+      "B is tenfold low but both prefixes in C cancel."
+    ],
+    "sources": [
+      [
+        "IUPAC - molar mass (12214)",
+        "https://goldbook.iupac.org/terms/view/12214"
+      ],
+      [
+        "Metric (SI) Prefixes | NIST",
+        "https://www.nist.gov/pml/owm/metric-si-prefixes"
+      ]
+    ]
+  },
+  {
+    "id": "XL002",
+    "area": "Lab operations",
+    "lessonId": "ops-curves",
+    "topic": "Concordance across dilutions",
+    "level": "Challenge",
+    "stem": "Two independently reported portions share the linear model y = 3x + 6. A policy allows an absolute difference up to 5 mg/L after correction. Which conclusion follows?",
+    "table": [
+      [
+        "Portion",
+        "Raw signal",
+        "Dilution factor"
+      ],
+      [
+        "A",
+        "66",
+        "4"
+      ],
+      [
+        "B",
+        "39",
+        "8"
+      ]
+    ],
+    "options": [
+      "Outside tolerance by 3 mg/L",
+      "Within tolerance by 2 mg/L",
+      "Outside tolerance by 22 mg/L",
+      "Exactly at tolerance"
+    ],
+    "why": [
+      "A gives 60/3 × 4 = 80 and B gives 33/3 × 8 = 88. Difference 8 exceeds 5 by 3.",
+      "The corrected difference is 8, not 3.",
+      "The raw signal difference of 27 ignores both calibration and dilution.",
+      "The corrected results differ by more than 5 mg/L."
+    ],
+    "sources": [
+      [
+        "Calibration and correlation in chemical analysis",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10774644/"
+      ],
+      [
+        "Sigma-Aldrich · Solution dilution calculator",
+        "https://www.sigmaaldrich.com/US/en/support/calculators-and-apps/solution-dilution-calculator"
+      ]
+    ]
+  },
+  {
+    "id": "XL003",
+    "area": "Lab operations",
+    "lessonId": "ops-optics",
+    "topic": "Transmission after path change",
+    "level": "Challenge",
+    "stem": "A quality review compares two perfect optical cells. At the same concentration, the shorter cell transmits 40% of reference light. The second cell has twice the path. What is its transmission?",
+    "options": [
+      "16%",
+      "20%",
+      "80%",
+      "6.4%"
+    ],
+    "why": [
+      "Doubling path doubles absorbance. Fractional transmission becomes 0.40² = 0.16.",
+      "Halving transmission does not generally double absorbance.",
+      "A longer path increases loss of transmitted light.",
+      "0.40³ = 0.064 would fit a tripled path."
+    ],
+    "sources": [
+      [
+        "IUPAC - Beer–Lambert law (B00626)",
+        "https://goldbook.iupac.org/terms/view/B00626"
+      ]
+    ]
+  },
+  {
+    "id": "XL004",
+    "area": "Lab operations",
+    "lessonId": "ops-electrochemistry",
+    "topic": "Independent sensor comparison",
+    "level": "Challenge",
+    "stem": "An ideal monovalent cation electrode rises by 17.8 mV at 25 °C while measured osmolality remains unchanged. Use a slope of 59.16 mV per decade. Which conclusion fits?",
+    "options": [
+      "Target activity doubled at similar osmolality",
+      "Target activity rose 30% with fixed particle effect",
+      "Target activity stayed constant because osmolality did",
+      "Every dissolved solute roughly doubled"
+    ],
+    "why": [
+      "10^(17.8/59.16) ≈ 2. Other solute contributions can offset the change.",
+      "0.30 is the log ratio, not the fractional activity change.",
+      "A selective sensor and a collective measurement can diverge.",
+      "That would generally raise the measured osmolality."
+    ],
+    "sources": [
+      [
+        "Ion-selective membrane electrodes · Nernst sensitivity",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9415162/"
+      ],
+      [
+        "KNAUER · Freezing point osmometry",
+        "https://store.knauer.net/blog/knauer-blog-7/everything-to-know-about-osmolality-22"
+      ]
+    ]
+  },
+  {
+    "id": "XL005",
+    "area": "Lab operations",
+    "lessonId": "ops-separation",
+    "topic": "Concordant identification criteria",
+    "level": "Challenge",
+    "stem": "A candidate must be within 0.05 min of a 5.00 min target and have product-ion ratio within 10% relative of 0.80. Which candidate satisfies both?",
+    "table": [
+      [
+        "Peak",
+        "Time, min",
+        "Product-ion areas, numerator/denominator"
+      ],
+      [
+        "A",
+        "4.96",
+        "210/250"
+      ],
+      [
+        "B",
+        "5.02",
+        "195/200"
+      ],
+      [
+        "C",
+        "5.08",
+        "160/200"
+      ]
+    ],
+    "options": [
+      "A only",
+      "B only",
+      "C only",
+      "A and C"
+    ],
+    "why": [
+      "A differs by 0.04 min and gives 0.84, within the 0.72–0.88 ratio interval.",
+      "B matches time but 195/200 = 0.975 exceeds the ratio limit.",
+      "C gives 0.80 but misses time by 0.08 min.",
+      "Both have acceptable ratios, but C fails the retention requirement."
+    ],
+    "sources": [
+      [
+        "IUPAC - resolution (R05317)",
+        "https://goldbook.iupac.org/terms/view/R05317"
+      ],
+      [
+        "Liquid chromatography–tandem mass spectrometry for clinical diagnostics",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9735147/"
+      ]
+    ]
+  }
+]

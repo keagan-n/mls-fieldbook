@@ -1,0 +1,697 @@
+[
+  {
+    "id": "chem-enzymes",
+    "area": "Chemistry",
+    "title": "Enzyme activity and optical signals",
+    "objective": "Translate a changing optical signal into catalytic activity and distinguish analytical failure from genuine tissue injury.",
+    "cases": [],
+    "sections": [
+      {
+        "title": "Read the units first",
+        "body": "A result in U/L describes the capacity of enzymes in a litre of specimen to catalyse a reaction under defined conditions. One unit represents one micromole converted per minute. Protein mass and catalytic activity can move independently. An inhibitor can lower activity even when the amount of protein is unchanged. Angiotensin-converting enzyme activity during ACE inhibitor therapy illustrates this distinction.\n\nConsider temperature, pH, substrate concentration and the reaction chosen before comparing methods. Even for assays labelled in U/L, use the reference interval for the specific procedure. A sudden change after a platform switch deserves scrutiny before a clinical trend is assigned."
+      },
+      {
+        "title": "Follow the absorbing molecule",
+        "body": "At a fixed wavelength and path length, absorbance is proportional to concentration in the linear range. Absorbance equals the negative base-ten logarithm of fractional transmittance. A fall in transmitted light therefore signals an increase in absorbance. The logarithm means that doubling absorbance does not simply halve transmitted light.\n\nSome enzymes produce a substance that a second enzyme consumes. The second reaction supplies a convenient optical signal. Follow the reduced cofactor to predict the direction. NADH and NADPH absorb strongly near 340 nm compared with their oxidized counterparts.",
+        "table": [
+          [
+            "Activity",
+            "Reaction chain in a common method",
+            "Signal"
+          ],
+          [
+            "AST",
+            "Oxaloacetate is reduced to malate as NADH is oxidized",
+            "Absorbance falls"
+          ],
+          [
+            "CK",
+            "ATP formation drives glucose phosphorylation and subsequent NADP reduction",
+            "Absorbance rises"
+          ],
+          [
+            "LD",
+            "Lactate is oxidized and NAD is reduced in the lactate-to-pyruvate direction",
+            "Absorbance rises"
+          ]
+        ]
+      },
+      {
+        "title": "Choose a defensible slope",
+        "body": "A kinetic result depends on the rate of change after mixing and equilibration. Examine several equally spaced readings. A steady change supports the use of a slope. An initial lag may reflect the coupled indicator reaction coming up to speed. A rapid change that flattens early may reflect exhaustion of a required reagent. A nearly flat final interval can then underestimate very high activity.\n\nSubtract any specified blank rate with its sign intact. Apply the method factor to the corrected rate in the stated time unit. Use an absolute rate only when the method specifies it and the direction makes sense. A reversed slope is a warning."
+      },
+      {
+        "title": "Ask where the enzyme came from",
+        "body": "LD is abundant in red cells. Hemolysis can add genuine activity to the tube even if optical interference is minimal. Blank correction cannot remove that activity. Skeletal muscle can contribute CK and AST after strenuous exercise. Concordance with other markers, the specimen index and the history gives an isolated elevation meaning."
+      }
+    ],
+    "example": {
+      "prompt": "An AST assay falls from 0.800 to 0.710 over 90 seconds in its linear interval. The blank falls by 0.004 per minute. The factor is 1,600 U/L per absorbance unit per minute. What activity follows?",
+      "solution": "The observed slope is −0.090/1.5 = −0.060 per minute. Subtract −0.004 to obtain −0.056. The direction fits NADH loss. The activity is 0.056 × 1,600 = 89.6 U/L."
+    },
+    "recall": {
+      "prompt": "Why might normal ACE activity provide little reassurance in a patient taking lisinopril?",
+      "solution": "Drug inhibition reduces the measured catalytic rate. The activity can be low despite ongoing disease."
+    },
+    "sources": [
+      [
+        "IUPAC - Beer–Lambert law (B00626)",
+        "https://goldbook.iupac.org/terms/view/B00626"
+      ],
+      [
+        "Mayo Clinic Laboratories · Aspartate Aminotransferase (AST) (GOT), Serum",
+        "https://www.mayocliniclabs.com/test-catalog/Overview/8360"
+      ],
+      [
+        "Mayo Clinic Laboratories · Creatine Kinase (CK), Serum",
+        "https://www.mayocliniclabs.com/test-catalog/overview/8336"
+      ],
+      [
+        "Mayo Clinic Laboratories · Lactate Dehydrogenase (LDH), Serum",
+        "https://www.mayocliniclabs.com/test-catalog/Overview/8344"
+      ],
+      [
+        "Mayo Clinic Laboratories · Angiotensin Converting Enzyme, Serum",
+        "https://www.mayocliniclabs.com/test-catalog/Overview/603622"
+      ],
+      [
+        "IUPAC - international unit (I03114)",
+        "https://goldbook.iupac.org/terms/view/I03114"
+      ],
+      [
+        "Importance of Observing the Progress Curve During Enzyme Assay in an Automated Clinical Chemistry Analyzer: A Case Study",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9092719/"
+      ]
+    ]
+  },
+  {
+    "id": "chem-nitrogen",
+    "area": "Chemistry",
+    "title": "Urea, urate and clearance",
+    "objective": "Distinguish production, filtration and tubular handling when nitrogenous waste products change together or diverge.",
+    "cases": [],
+    "sections": [
+      {
+        "title": "Distinguish the molecules",
+        "body": "When amino acids are broken down, the liver converts much of the nitrogen load to urea. The kidneys filter urea and reabsorb a variable fraction. Creatinine production reflects the muscle creatine pool and renal elimination includes some tubular secretion. Uric acid arises from purine breakdown. Each result represents a balance between entry into blood and removal.\n\nBlood urea nitrogen (BUN) reports only the nitrogen mass within urea. A mole of urea weighs about 60 g and contains 28 g of nitrogen. Thus 28 mg/dL BUN corresponds to about 60 mg/dL whole urea, or 10 mmol/L urea. A BUN-to-creatinine ratio learned with both values in mg/dL cannot be applied directly to whole urea and creatinine in SI units.",
+        "table": [
+          [
+            "Finding",
+            "Possible driver",
+            "Useful context"
+          ],
+          [
+            "BUN rises more than creatinine",
+            "Slow tubular flow increases urea reabsorption",
+            "Volume loss or reduced perfusion"
+          ],
+          [
+            "BUN rises with stable filtration",
+            "Greater nitrogen delivery to liver",
+            "Protein intake, catabolism or digested blood"
+          ],
+          [
+            "Low BUN despite illness",
+            "Low substrate supply or impaired synthesis",
+            "Diet and liver function"
+          ],
+          [
+            "High serum urate",
+            "High purine turnover or limited elimination",
+            "Kidney function and medication history"
+          ]
+        ]
+      },
+      {
+        "title": "Separate concentration from clearance",
+        "body": "A timed urine concentration alone says little about the amount removed. Multiply it by urine volume in matching units for total excretion. Divide by elapsed minutes to obtain excretion per minute. Divide that rate by the corresponding plasma concentration to obtain the virtual volume cleared each minute.\n\nFor creatinine, the compact equation is U × V / P, with V in mL/min and matching urine and plasma concentration units. Missed urine lowers the measured excretion and generally biases clearance downward. Secretion can make a complete collection overestimate filtration. These errors can oppose one another. A plausible result offers no guarantee of a valid collection."
+      },
+      {
+        "title": "Interpret paired measurements",
+        "body": "Increased cell breakdown delivers purines and can increase both circulating urate and urinary output. Reduced filtration may leave serum urate high while urinary output is modest. Check collection completeness, diet, medications and the interval before attributing a high serum concentration to overproduction. Hyperuricemia alone does not establish gout.\n\nIn nutrition assessments distinguish total urine nitrogen from urine urea nitrogen. The former includes other nitrogenous compounds. A nitrogen balance also needs an allowance for losses outside urine. Subtract losses from intake over the same period. A negative balance indicates net nitrogen loss even if BUN lies within the local interval."
+      }
+    ],
+    "example": {
+      "prompt": "A patient produces 900 mL urine in 12 hours. Urine creatinine is 80 mg/dL and plasma creatinine is 1.25 mg/dL. Find unindexed clearance.",
+      "solution": "Flow is 900/720 = 1.25 mL/min. The concentration ratio is 80/1.25 = 64. Clearance is 64 × 1.25 = 80 mL/min before body size adjustment."
+    },
+    "recall": {
+      "prompt": "Why can an upper gastrointestinal bleed raise BUN without a corresponding rise in creatinine?",
+      "solution": "Digested blood delivers protein nitrogen for urea synthesis. Volume loss may also increase renal urea reabsorption."
+    },
+    "sources": [
+      [
+        "Mayo Clinic Laboratories · Blood Urea Nitrogen (BUN), Serum",
+        "https://www.mayocliniclabs.com/test-catalog/Overview/81793"
+      ],
+      [
+        "Mayo Clinic Laboratories · Uric Acid, Serum",
+        "https://www.mayocliniclabs.com/test-catalog/overview/8440"
+      ],
+      [
+        "Mayo Clinic Laboratories · Uric Acid, 24 Hour, Urine",
+        "https://www.mayocliniclabs.com/test-catalog/overview/614044"
+      ],
+      [
+        "Mayo Clinic Laboratories · Creatinine Clearance, Serum and 24-Hour Urine",
+        "https://www.mayocliniclabs.com/test-catalog/overview/615813"
+      ],
+      [
+        "Mayo Clinic Laboratories · Nitrogen, Total, 24 Hour, Urine",
+        "https://www.mayocliniclabs.com/test-catalog/overview/607705"
+      ]
+    ]
+  },
+  {
+    "id": "chem-water",
+    "area": "Chemistry",
+    "title": "Tonicity and sodium disorders",
+    "objective": "Classify low sodium by tonicity and use simultaneous blood and urine findings to evaluate the water response.",
+    "cases": [],
+    "sections": [
+      {
+        "title": "Concentration and content",
+        "body": "Sodium is a concentration. A patient with edema can have increased total body sodium yet a low serum concentration when water increases even more. Conversely water deficit can raise the concentration without sodium gain. First determine whether the value reflects a change in plasma water, a change in water distribution or a measurement artifact.\n\nAn indirect ion-selective electrode measures a diluted sample and assumes a typical plasma water fraction. Marked lipid or protein excess can invalidate that assumption. A direct electrode can clarify a low indirect value. Check measured osmolality too, because a second process may coexist."
+      },
+      {
+        "title": "Decide which particles move water",
+        "body": "Osmolality counts dissolved particles per kilogram of water. Tonicity concerns particles that sustain a water gradient across cell membranes. Urea contributes to measured osmolality but usually equilibrates across membranes. In sustained hyperglycemia extracellular glucose draws water out of cells, lowering measured sodium even while effective osmolality rises.\n\nFor a common estimate in conventional units, calculate 2 × sodium in mmol/L plus glucose in mg/dL divided by 18. This estimates effective osmolality in mOsm/kg. Add BUN in mg/dL divided by 2.8 for a common total estimate. Use the equation specified for a particular laboratory or problem. A sodium corrected for glucose answers a different question and substituting it here counts the glucose effect twice.",
+        "table": [
+          [
+            "Low sodium with",
+            "Potential explanation",
+            "Discriminating observation"
+          ],
+          [
+            "High effective osmolality",
+            "Glucose-driven water movement",
+            "High plasma glucose"
+          ],
+          [
+            "Normal measured osmolality",
+            "Reduced plasma water fraction",
+            "Direct sodium exceeds indirect sodium"
+          ],
+          [
+            "Low effective osmolality",
+            "Relative water excess",
+            "Urine dilution and sodium conservation"
+          ]
+        ]
+      },
+      {
+        "title": "Read the urine response",
+        "body": "For confirmed hypotonic hyponatremia, the European guideline begins with spot urine osmolality. At or below 100 mOsm/kg, the kidney is producing very dilute urine. Consider water intake relative to available dietary solute. Even maximal dilution requires some osmoles to carry water out.\n\nAbove 100 mOsm/kg, assess urine sodium in a sample obtained close to the blood draw. A urine sodium at or below 30 mmol/L suggests low effective arterial blood volume. Both fluid loss and advanced heart failure can produce that signal. Above 30 mmol/L consider medications, renal function and adrenal status along with extracellular fluid findings. Diuretics can raise urine sodium despite volume depletion."
+      },
+      {
+        "title": "Keep conclusions proportional",
+        "body": "Inappropriate antidiuresis requires compatible findings and exclusion of alternatives. Cortisol deficiency can impair water excretion. Advanced kidney disease limits dilution and sodium conservation. Neither a concentrated urine nor a high urine sodium alone establishes the diagnosis."
+      }
+    ],
+    "example": {
+      "prompt": "Sodium is 124 mmol/L, glucose 90 mg/dL and BUN 84 mg/dL. Why might measured osmolality of 284 mOsm/kg mislead?",
+      "solution": "Effective osmolality is about 248 + 5 = 253. BUN adds 30 to total estimated osmolality, giving 283 mOsm/kg. Urea masks substantial hypotonicity."
+    },
+    "recall": {
+      "prompt": "How can edema coexist with urine sodium of 12 mmol/L in heart failure?",
+      "solution": "Ineffective arterial filling stimulates renal sodium retention even when total extracellular fluid is increased."
+    },
+    "sources": [
+      [
+        "European guideline on hyponatraemia",
+        "https://academic.oup.com/ejendo/article/170/3/G1/6668028"
+      ],
+      [
+        "JBDS · Hyperosmolar hyperglycaemic state",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10107355/"
+      ],
+      [
+        "PSEUDOHYPONATREMIA IN THE SETTING OF HYPERCHOLESTEROLEMIA",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6873867/"
+      ],
+      [
+        "Diabetes Care · Hyperglycemic crises in adults",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11343900/"
+      ]
+    ]
+  },
+  {
+    "id": "chem-minerals",
+    "area": "Chemistry",
+    "title": "Potassium, magnesium and phosphate",
+    "objective": "Distinguish shifts between compartments, true mineral loss, cellular release and changes introduced after collection.",
+    "cases": [],
+    "sections": [
+      {
+        "title": "Follow the compartment",
+        "body": "Most potassium is intracellular. A small transfer across cell membranes can produce a substantial change in the circulating concentration. Insulin and beta-2 adrenergic stimulation move potassium into cells. Insulin deficiency and hypertonicity can favor movement in the opposite direction. Kidney function determines how readily the body can remove a potassium load.\n\nIn diabetic ketoacidosis, glucose-driven diuresis carries water and electrolytes into urine. Vomiting adds losses. At presentation serum potassium can be elevated despite a deficit in body stores. As insulin action returns, potassium moves into cells and the deficit becomes more apparent. Phosphate can also fall during recovery. Interpret the trajectory with the time of treatment and urine losses.",
+        "table": [
+          [
+            "Pattern",
+            "Mechanism to consider",
+            "Supporting clue"
+          ],
+          [
+            "Low potassium with low urinary loss",
+            "Extrarenal loss or cellular uptake",
+            "Diarrhea or recent insulin"
+          ],
+          [
+            "Low potassium with ongoing urinary loss",
+            "Inappropriate renal wasting",
+            "Diuretics or magnesium depletion"
+          ],
+          [
+            "High potassium, phosphate and urate",
+            "Release of intracellular material",
+            "Rapid tumour breakdown and rising creatinine"
+          ],
+          [
+            "High serum potassium alone",
+            "Release during clotting",
+            "Thrombocytosis with lower paired plasma potassium"
+          ]
+        ]
+      },
+      {
+        "title": "Connect magnesium to potassium",
+        "body": "Magnesium helps restrain potassium secretion through renal outer medullary potassium channels. With intracellular magnesium depletion this inhibition weakens. Increased distal sodium delivery or aldosterone can amplify the loss. A patient with persistent hypokalemia despite replacement deserves a review of magnesium and ongoing losses.\n\nSerum contains a small fraction of body magnesium. A low value supports depletion in the appropriate setting. A value inside the interval cannot reliably exclude intracellular depletion. Renal impairment can instead limit magnesium elimination, especially with magnesium-containing products."
+      },
+      {
+        "title": "Recognize coordinated release",
+        "body": "Rapid destruction of tumour cells releases potassium and phosphate. Nucleic acid degradation adds uric acid. Excess phosphate can bind calcium, and deposition of poorly soluble material can damage the kidneys. Falling filtration then compounds retention of potassium, phosphate and urate. Read a coordinated change over time as a potential emergency even when one component has not yet crossed a diagnostic boundary."
+      },
+      {
+        "title": "Separate specimen effects",
+        "body": "Red cell rupture can release potassium and LD. Platelet release during clotting can elevate serum potassium in marked thrombocytosis without a high hemolysis index. Potassium EDTA carryover can add potassium while chelating divalent cations. Unexpected severe results still require urgent attention under local policy. A possible specimen effect never proves a patient is safe."
+      }
+    ],
+    "example": {
+      "prompt": "A patient with diarrhea has potassium 2.8 mmol/L and magnesium 0.45 mmol/L, both low. Potassium remains low after diarrhea resolves and urinary loss continues. What connects the findings?",
+      "solution": "Magnesium depletion can permit ongoing renal potassium secretion. Recovery of gastrointestinal function alone does not address that mechanism."
+    },
+    "recall": {
+      "prompt": "Why might phosphorus rise as calcium falls after treatment of a bulky malignancy?",
+      "solution": "Cells release phosphate, which complexes with calcium. Concurrent potassium and urate increases strengthen concern for tumour lysis."
+    },
+    "sources": [
+      [
+        "Potassium Disorders: Hypokalemia and Hyperkalemia",
+        "https://www.aafp.org/afp/2023/0100/potassium-disorders-hypokalemia-hyperkalemia"
+      ],
+      [
+        "Spurious elevation of serum potassium concentration measured in samples with thrombocytosis.",
+        "https://pubmed.ncbi.nlm.nih.gov/29536889/"
+      ],
+      [
+        "Mayo Clinic Laboratories · Magnesium, Serum",
+        "https://www.mayocliniclabs.com/test-catalog/overview/8448"
+      ],
+      [
+        "Mechanism of hypokalemia in magnesium deficiency.",
+        "https://pubmed.ncbi.nlm.nih.gov/17804670/"
+      ],
+      [
+        "eviQ · Tumour lysis syndrome",
+        "https://education.eviq.org.au/getmedia/78c5995e-2a97-40db-9025-6e1f3a9020d9/TLSv2-summary-sheet.pdf.aspx#page=1"
+      ],
+      [
+        "Diabetes Care · Hyperglycemic crises in adults",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11343900/"
+      ],
+      [
+        "kEDTA Sample Contamination: A Reappraisal.",
+        "https://pubmed.ncbi.nlm.nih.gov/31639684/"
+      ]
+    ]
+  },
+  {
+    "id": "chem-vitamins",
+    "area": "Chemistry",
+    "title": "Vitamin status and functional markers",
+    "objective": "Select a vitamin marker that reflects the relevant compartment and connect biochemical effects to deficiency patterns.",
+    "cases": [],
+    "sections": [
+      {
+        "title": "Define what the measurement represents",
+        "body": "A vitamin result may describe recent intake, circulating stores, an active hormone or the performance of a vitamin-dependent pathway. These are different questions. Ask about supplements, the interval since the last dose, malabsorption and organ function. A recent dose may raise a circulating concentration before a metabolic or hematologic abnormality resolves.\n\nFat-soluble vitamins A, D, E and K rely on effective fat absorption. Cholestasis or intestinal disease can compromise several together. Water-soluble vitamins vary considerably in storage. Thiamin reserves are limited, whereas cobalamin stores can delay the appearance of deficiency for years.",
+        "table": [
+          [
+            "Clinical question",
+            "Useful marker",
+            "Important qualification"
+          ],
+          [
+            "Vitamin D supply",
+            "25-hydroxyvitamin D",
+            "The active dihydroxy form is hormonally regulated"
+          ],
+          [
+            "Thiamin status",
+            "Whole-blood thiamin diphosphate",
+            "Plasma is sensitive to recent intake"
+          ],
+          [
+            "Borderline cobalamin",
+            "Methylmalonic acid with renal context",
+            "Poor filtration can raise this marker"
+          ],
+          [
+            "Folate-dependent metabolism",
+            "Folate with homocysteine and B12",
+            "Homocysteine also rises in B12 deficiency"
+          ]
+        ]
+      },
+      {
+        "title": "Trace the two branches",
+        "body": "Cobalamin participates in conversion of methylmalonyl-CoA to succinyl-CoA. Impairment can raise methylmalonic acid. It also supports conversion of homocysteine to methionine using a folate-derived methyl group. Either folate or cobalamin deficiency can impair this second pathway. An isolated rise in homocysteine has limited specificity.\n\nInefficient DNA synthesis can cause macrocytosis and hypersegmented neutrophils. Neurologic manifestations of B12 deficiency can occur without striking changes in the blood count. A normal mean cell volume is particularly weak reassurance when concurrent iron deficiency could lower the average cell size."
+      },
+      {
+        "title": "Distinguish substrate from response",
+        "body": "The liver produces 25-hydroxyvitamin D. The kidney contributes to regulated production of 1,25-dihydroxyvitamin D. A compensatory PTH increase can sustain the active product when supply is marginal. Conversely kidney dysfunction can reduce active hormone production despite adequate substrate. Pair calcium, phosphate, PTH and renal function with the question about vitamin status."
+      },
+      {
+        "title": "Choose a meaningful compartment",
+        "body": "Thiamin diphosphate supports carbohydrate oxidation. Deficiency can compromise energy production, particularly in patients with prolonged poor intake or vomiting. Much of the blood pool resides in cells, so an assay intended for whole blood and a plasma measurement answer different questions. A suspected acute neurologic deficiency needs urgent clinical assessment even if a specialized test remains pending."
+      }
+    ],
+    "example": {
+      "prompt": "A patient with sensory symptoms has borderline B12, high homocysteine, high methylmalonic acid and preserved filtration. What unifies the pattern?",
+      "solution": "Cobalamin deficiency can impair both pathways. Isolated folate deficiency explains the homocysteine increase but leaves the methylmalonic acid elevation unexplained."
+    },
+    "recall": {
+      "prompt": "Why can a normal active vitamin D result coexist with poor supply?",
+      "solution": "PTH can stimulate activation of the remaining substrate. The 25-hydroxy form better reflects vitamin D supply."
+    },
+    "sources": [
+      [
+        "Vitamins - Deficiency and Toxicity | Choose the Right Test",
+        "https://arupconsult.com/content/vitamins-deficiency-and-toxicity"
+      ],
+      [
+        "Office of Dietary Supplements - Thiamin",
+        "https://ods.od.nih.gov/factsheets/thiamin-HealthProfessional/"
+      ],
+      [
+        "Megaloblastic Anemia Testing Algorithm",
+        "https://arupconsult.com/sites/default/files/Megaloblastic%20Anemia%20Testing%20Algorithm.pdf#page=1"
+      ],
+      [
+        "Hypercalcemia and Hypocalcemia - Vitamin D Testing | Choose the Right Test",
+        "https://arupconsult.com/content/hypercalcemia-hypocalcemia"
+      ],
+      [
+        "Office of Dietary Supplements - Vitamin B12",
+        "https://ods.od.nih.gov/factsheets/VitaminB12-HealthProfessional/"
+      ],
+      [
+        "Office of Dietary Supplements - Vitamin D",
+        "https://ods.od.nih.gov/factsheets/vitaminD-healthProfessional/"
+      ],
+      [
+        "Office of Dietary Supplements - Vitamin K",
+        "https://ods.od.nih.gov/factsheets/VitaminK-HealthProfessional/"
+      ]
+    ]
+  },
+  {
+    "id": "chem-trace",
+    "area": "Chemistry",
+    "title": "Trace elements and metal exposure",
+    "objective": "Match the chemical form, specimen and time window to a nutritional or environmental exposure question.",
+    "cases": [],
+    "sections": [
+      {
+        "title": "Begin with the exposure story",
+        "body": "A trace element can be essential at one concentration and harmful at another. A high result may also reflect sample contamination or a relatively harmless chemical form. Before interpreting an isolated number, identify the substance, route, likely timing and specimen matrix. Ask whether the report represents a total concentration, a particular chemical species or excretion over an interval.\n\nFor small concentrations, units matter. A decilitre is one tenth of a litre. A result of 6 µg/dL is 60 µg/L. A concentration in µg/L cannot be compared directly with excretion in µg/day. Multiply concentration by litres collected per day to calculate daily excretion.",
+        "table": [
+          [
+            "Concern",
+            "Evidence to prioritize",
+            "Frequent trap"
+          ],
+          [
+            "Childhood lead exposure",
+            "Blood lead with venous confirmation when indicated",
+            "Treating the reference value as a safety boundary"
+          ],
+          [
+            "Recent arsenic exposure",
+            "Speciated urinary arsenic",
+            "Seafood can increase total arsenic"
+          ],
+          [
+            "Inorganic mercury exposure",
+            "Urinary mercury in the proper time window",
+            "Assuming all mercury forms behave alike"
+          ],
+          [
+            "Long-term zinc excess",
+            "Copper status and blood count",
+            "Attributing persistent anemia to iron alone"
+          ]
+        ]
+      },
+      {
+        "title": "Read a reference value correctly",
+        "body": "CDC uses a blood lead reference value of 3.5 µg/dL to identify young children whose blood lead concentrations exceed those of most peers in the reference population. This is a population comparison used to prioritize follow-up. No safe childhood blood lead concentration has been identified. A value below that reference does not rule out exposure.\n\nSurface lead can contaminate a capillary sample. An elevated capillary screening result warrants venous confirmation according to current guidance. Establish the matrix and specimen type before comparing a screen with a subsequent result."
+      },
+      {
+        "title": "Separate chemical species",
+        "body": "A seafood meal can contribute substantial organic arsenic, especially arsenobetaine. Total urinary arsenic may rise even when the inorganic fraction is low. Speciation separates relevant forms and allows a more defensible assessment than an undifferentiated total. A result from a recent interval cannot reconstruct all remote exposures.\n\nInorganic mercury is excreted through urine. Methylmercury from dietary sources is better represented in blood. A low urinary concentration can therefore provide little reassurance about a suspected organic exposure."
+      },
+      {
+        "title": "Look for nutritional interactions",
+        "body": "Sustained high zinc intake reduces intestinal copper absorption. Copper deficiency can produce anemia, neutropenia and neurologic symptoms. Review supplements and zinc-containing products when these findings cluster. Interpret copper and its carrier ceruloplasmin in the clinical setting. Inflammation can raise the carrier and obscure the apparent deficit."
+      }
+    ],
+    "example": {
+      "prompt": "A urine collection contains 42 µg/L total arsenic in 1.8 L over 24 hours. Shellfish was eaten the previous day. What can be concluded?",
+      "solution": "Excretion is 42 × 1.8 = 75.6 µg/day total. The inorganic burden cannot be derived from the total. Speciation addresses the dietary contribution."
+    },
+    "recall": {
+      "prompt": "Why might zinc be relevant to neutropenia in a patient using supplements?",
+      "solution": "Chronic excess zinc can impair copper absorption. Copper deficiency can affect neutrophil as well as red cell production."
+    },
+    "sources": [
+      [
+        "Trace Element Toxicity | Choose the Right Test",
+        "https://arupconsult.com/content/trace-minerals"
+      ],
+      [
+        "Office of Dietary Supplements - Zinc",
+        "https://ods.od.nih.gov/factsheets/Zinc-HealthProfessional/"
+      ],
+      [
+        "CDC Updates Blood Lead Reference Value | Childhood Lead Poisoning Prevention | CDC",
+        "https://www.cdc.gov/lead-prevention/php/news-features/updates-blood-lead-reference-value.html"
+      ],
+      [
+        "Clinician Brief: Arsenic | Environmental Health and Medicine Education | ATSDR",
+        "https://www.atsdr.cdc.gov/environmental-medicine/hcp/clinician-briefs/arsenic.html"
+      ],
+      [
+        "Mayo Clinic Laboratories · Mercury, 24 Hour, Urine",
+        "https://www.mayocliniclabs.com/test-catalog/Overview/8592"
+      ],
+      [
+        "Copper deficiency",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC12040334/"
+      ],
+      [
+        "Office of Dietary Supplements - Copper",
+        "https://ods.od.nih.gov/factsheets/Copper-HealthProfessional/"
+      ],
+      [
+        "Testing for Lead Poisoning in Children | Childhood Lead Poisoning Prevention | CDC",
+        "https://www.cdc.gov/lead-prevention/testing/index.html"
+      ],
+      [
+        "ATSDR · Mercury exposure biomarkers",
+        "https://www.atsdr.cdc.gov/toxprofiles/tp46-c3.pdf#page=62"
+      ]
+    ]
+  },
+  {
+    "id": "chem-markers",
+    "area": "Chemistry",
+    "title": "Tumour markers and serial change",
+    "objective": "Determine when a circulating marker can support classification or longitudinal assessment and when biology or assay design limits the inference.",
+    "cases": [],
+    "sections": [
+      {
+        "title": "Define the decision",
+        "body": "Screening an asymptomatic population, characterizing a known mass and monitoring a treated malignancy involve different prior probabilities. Benign disease can increase many circulating markers. Some cancers produce little measurable marker. A positive result rarely establishes a tumour diagnosis by itself, and a low result may reflect a tumour that never secreted the marker.\n\nFor a surveillance problem, look for pretreatment elevation, a treatment date, an expected clearance interval and comparable methods. A marker that rose with documented disease and declined after treatment is often more informative in that individual than one that has always remained undetectable.",
+        "table": [
+          [
+            "Marker",
+            "Clinical context",
+            "Interpretive constraint"
+          ],
+          [
+            "AFP",
+            "Germ cell tumour assessment",
+            "Pure seminoma does not produce AFP"
+          ],
+          [
+            "CEA",
+            "Monitoring selected colorectal cancers",
+            "Smoking may increase baseline"
+          ],
+          [
+            "CA 19-9",
+            "Pancreatic or biliary disease follow-up",
+            "Cholestasis elevates it and Lewis-negative patients may produce little"
+          ],
+          [
+            "PSA",
+            "Assessment of prostate tissue",
+            "Benign enlargement and inflammation can elevate it"
+          ],
+          [
+            "Thyroglobulin",
+            "Differentiated thyroid cancer follow-up",
+            "Residual normal tissue and antibodies complicate interpretation"
+          ]
+        ]
+      },
+      {
+        "title": "Explain an unexpected result",
+        "body": "AFP production reflects particular tumour components. In a patient whose mass was classified as pure seminoma, a persistent AFP elevation warrants review for an unrecognized nonseminomatous component and consideration of hepatic causes. Distinguish discordance with a proposed histology from proof of another diagnosis.\n\nCA 19-9 illustrates two opposite problems. Biliary obstruction can increase a result independently of tumour growth. Conversely, expression of the carbohydrate antigen depends on Lewis antigen biology. A patient who produces little marker can have substantial disease despite a low measurement."
+      },
+      {
+        "title": "Check comparability before calculating a trend",
+        "body": "Measurements from different platforms can differ because antibodies recognize different molecular forms or calibrations differ. A method transition warrants review before assigning a change to disease. Keep units and the reporting limit visible. A result reported below a limit cannot be treated as exactly zero for a percentage calculation.\n\nThyroglobulin requires particular care after thyroid surgery. Residual thyroid tissue and TSH stimulation influence release. Anti-thyroglobulin antibodies can lower results obtained by immunometric assays. Interpret the antibody result and TSH alongside the marker and check how the laboratory handles interference."
+      },
+      {
+        "title": "Use a clearance model cautiously",
+        "body": "With first-order elimination and no further production, each half-life leaves half of the preceding concentration. A slower decline than predicted prompts investigation of ongoing production, altered clearance, collection timing or assay change. A calculated model alone cannot establish recurrence."
+      }
+    ],
+    "example": {
+      "prompt": "An illustrative marker falls from 480 to 120 units over six days after surgery. Its stated half-life is two days. Does it track the model?",
+      "solution": "Three half-lives predict 480/8 = 60 units. The observed value is twice that expectation. Check timing, comparability and persistent production before drawing a clinical conclusion."
+    },
+    "recall": {
+      "prompt": "Why can CEA decline after a change in smoking habits without a change in tumour size?",
+      "solution": "Smoking can contribute to the baseline CEA concentration, so a change in exposure may alter a serial result."
+    },
+    "sources": [
+      [
+        "Tumor Markers - NCI",
+        "https://www.cancer.gov/about-cancer/diagnosis-staging/diagnosis/tumor-markers-fact-sheet"
+      ],
+      [
+        "Mayo Clinic Laboratories · Alpha-Fetoprotein (AFP) Tumor Marker, Serum",
+        "https://www.mayocliniclabs.com/test-catalog/Overview/800002"
+      ],
+      [
+        "Prostate-Specific Antigen (PSA) Test - NCI",
+        "https://www.cancer.gov/types/prostate/psa-fact-sheet"
+      ],
+      [
+        "Mayo Clinic Laboratories · Carcinoembryonic Antigen (CEA), Serum",
+        "https://www.mayocliniclabs.com/test-catalog/Overview/800012"
+      ],
+      [
+        "Mayo Clinic Laboratories · Carbohydrate Antigen 19-9 (CA 19-9), Serum",
+        "https://www.mayocliniclabs.com/test-catalog/Overview/800100"
+      ],
+      [
+        "Mayo Clinic Laboratories · Thyroglobulin, Interference Interpretation (Non-Orderable)",
+        "https://www.mayocliniclabs.com/test-catalog/overview/610072"
+      ]
+    ]
+  },
+  {
+    "id": "chem-dynamic",
+    "area": "Chemistry",
+    "title": "Endocrine stimulation and suppression",
+    "objective": "Use the direction of a physiologic challenge and paired hormone results to localize a suspected endocrine disorder.",
+    "cases": [],
+    "sections": [
+      {
+        "title": "Draw the axis first",
+        "body": "Write the pituitary hormone above its target gland product. ACTH stimulates adrenal cortisol production. Gonadotropins stimulate gonadal function. The end product usually feeds back to restrain the upstream signal. When the end product is low, a healthy pituitary should respond by increasing drive. An upstream concentration inside its population interval may therefore be inappropriately low.\n\nTime of day, menstrual phase, age and medications can change the expected pairing. Distinguish a baseline specimen from a postchallenge specimen before comparing either with a decision limit. Reference intervals for resting samples cannot automatically classify stimulated results.",
+        "table": [
+          [
+            "Question",
+            "Expected response",
+            "Concern if response is absent"
+          ],
+          [
+            "Adrenal reserve after synthetic ACTH",
+            "Cortisol increases to a method-appropriate peak",
+            "Limited adrenal reserve"
+          ],
+          [
+            "Cortisol feedback after dexamethasone",
+            "Endogenous cortisol falls",
+            "Possible autonomous or excessive cortisol production"
+          ],
+          [
+            "GH suppression after oral glucose",
+            "GH reaches a low nadir with documented hyperglycemia",
+            "Possible GH excess"
+          ],
+          [
+            "Gonadal feedback during sustained estrogen deficiency",
+            "FSH increases when ovarian function fails",
+            "Central suppression if FSH remains low or inappropriately normal"
+          ]
+        ]
+      },
+      {
+        "title": "Test reserve with stimulation",
+        "body": "A synthetic ACTH challenge directly stimulates the adrenal cortex. Compare the appropriate timed cortisol peak with the laboratory’s validated decision limit. The magnitude of the increment alone can mislead when the starting concentration is unusually low or high. Cortisol-binding proteins also affect total cortisol measurements.\n\nAfter cortisol deficiency is established, a markedly high baseline ACTH supports primary adrenal failure. Low or inappropriately normal ACTH points upstream. In primary disease, low aldosterone with increased renin supports additional mineralocorticoid deficiency. Record the baseline ACTH separately from postchallenge samples."
+      },
+      {
+        "title": "Test feedback with suppression",
+        "body": "Dexamethasone supplies a glucocorticoid feedback signal. Persistent cortisol after an appropriate challenge raises concern for hypercortisolism, but inadequate drug exposure or altered binding can mimic an abnormal result. A screening abnormality still requires evaluation before attempting to localize a source.\n\nGrowth hormone secretion occurs in pulses. A single random result is difficult to classify. Age-adjusted IGF-1 reflects more sustained GH action. With elevated or equivocal IGF-1, failure of GH to suppress during documented hyperglycemia can support acromegaly in a suitable clinical setting. Use the specified assay and protocol because decision limits vary."
+      },
+      {
+        "title": "Recognize a natural feedback test",
+        "body": "In amenorrhea, exclude pregnancy and consider thyroid and prolactin findings. Sustained low estradiol with high FSH suggests ovarian dysfunction. Low estradiol with low gonadotropins instead prompts consideration of hypothalamic or pituitary suppression, including reduced energy availability."
+      }
+    ],
+    "example": {
+      "prompt": "Cortisol rises from 2 to 11 µg/dL after synthetic ACTH. The stated minimum peak is 15 µg/dL. Baseline ACTH exceeds four times its upper limit. Which site is implicated?",
+      "solution": "The rise is substantial but the peak remains inadequate. Strong endogenous drive with deficient output favors primary adrenal dysfunction."
+    },
+    "recall": {
+      "prompt": "Why document a glucose rise during a GH suppression study?",
+      "solution": "Without the expected metabolic stimulus, persistent GH cannot be confidently attributed to impaired suppression."
+    },
+    "sources": [
+      [
+        "Primary Adrenal Insufficiency Guideline Resources",
+        "https://www.endocrine.org/clinical-practice-guidelines/primary-adrenal-insufficiency"
+      ],
+      [
+        "Endocrine Society · Acromegaly",
+        "https://academic.oup.com/jcem/article/99/11/3933/2836347"
+      ],
+      [
+        "Secondary Amenorrhea Testing Algorithm",
+        "https://arupconsult.com/sites/default/files/Amenorrhea%20Testing%20Algorithm.pdf#page=1"
+      ],
+      [
+        "Male Hypogonadism | Choose the Right Test",
+        "https://arupconsult.com/content/hypogonadism-male"
+      ],
+      [
+        "Diagnosis of Cushing’s Syndrome Guideline Resources",
+        "https://www.endocrine.org/clinical-practice-guidelines/diagnosis-of-cushing-syndrome"
+      ],
+      [
+        "Diagnosis and Treatment of Primary Adrenal Insufficiency: An Endocrine Society Clinical Practice Guideline",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4880116/"
+      ],
+      [
+        "Hypothalamic Amenorrhea Guideline Resources",
+        "https://www.endocrine.org/clinical-practice-guidelines/hypothalamic-amenorrhea"
+      ]
+    ]
+  }
+]

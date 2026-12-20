@@ -1,0 +1,195 @@
+[
+  {
+    "id": "XI001",
+    "area": "Immunology",
+    "topic": "Mixed pathways",
+    "lessonId": "immune-presentation",
+    "stem": "A macrophage displays a peptide from protein P on class I and a different peptide from the same protein on class II. Which conclusion is supported by the display results alone?",
+    "options": [
+      "Different T-cell subsets can recognize the two peptide complexes",
+      "Both complexes are restricted to CD4 T cells of one clone",
+      "Only a CD8 T cell can respond to either displayed peptide",
+      "Common protein origin establishes identical receptor specificity"
+    ],
+    "why": [
+      "The displayed class determines conventional CD8 versus CD4 recognition. A suitable receptor is still required.",
+      "The class I complex usually engages CD8 cells.",
+      "The class II complex usually engages CD4 cells.",
+      "Distinct peptide and HLA combinations present distinct recognition surfaces."
+    ],
+    "sources": [
+      [
+        "British Society for Immunology · Antigen processing and presentation",
+        "https://www.immunology.org/public-information/bitesized-immunology/systems-processes/antigen-processing-and-presentation"
+      ],
+      [
+        "British Society for Immunology · CD8 T cells",
+        "https://www.immunology.org/public-information/bitesized-immunology/cells/cells-t-cd8"
+      ],
+      [
+        "B-cell receptor capture and class II antigen presentation",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4646406/"
+      ]
+    ],
+    "level": "Challenge"
+  },
+  {
+    "id": "XI002",
+    "area": "Immunology",
+    "topic": "Class change without a new target",
+    "lessonId": "immune-antibodies",
+    "stem": "A laboratory compares two antibodies from related cells. They bind the same epitope with identical monovalent affinity. One has a gamma constant region and the other alpha. What can still differ?",
+    "options": [
+      "Effector interactions and tissue transport",
+      "The measured strength of one binding site",
+      "The identity of the demonstrated epitope",
+      "The presence of a heavy chain in only one"
+    ],
+    "why": [
+      "Switching alters constant-region functions while permitting preserved recognition. IgA can participate in epithelial transport.",
+      "Monovalent affinity was specified as identical.",
+      "Both antibodies already recognize the same site.",
+      "Both gamma and alpha are heavy-chain classes."
+    ],
+    "sources": [
+      [
+        "Class switch recombination and antibody specificity",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC109137/"
+      ],
+      [
+        "British Society for Immunology · Immunoglobulin A",
+        "https://www.immunology.org/public-information/bitesized-immunology/receptors-molecules/immunoglobulin-iga"
+      ],
+      [
+        "Structure and function of immunoglobulins",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3670108/"
+      ]
+    ],
+    "level": "Challenge"
+  },
+  {
+    "id": "XI003",
+    "area": "Immunology",
+    "topic": "Binding capacity",
+    "lessonId": "immune-binding",
+    "stem": "Two independent single-site systems each see 6 nM free ligand and follow occupancy = L ÷ (L + Kd). Which system has the greater concentration of occupied sites?",
+    "table": [
+      [
+        "System",
+        "Site concentration",
+        "Kd"
+      ],
+      [
+        "A",
+        "4 nM",
+        "2 nM"
+      ],
+      [
+        "B",
+        "12 nM",
+        "6 nM"
+      ]
+    ],
+    "options": [
+      "B with 6 nM bound",
+      "A with 75 nM bound",
+      "A with 3 nM bound",
+      "B with 12 nM bound"
+    ],
+    "why": [
+      "B has 6 ÷ 12 = 50% occupancy across 12 nM sites, yielding 6 nM. A has 75% of 4 nM, or 3 nM.",
+      "75% is a fraction, not the bound concentration.",
+      "A does bind 3 nM, but B binds more.",
+      "B has 12 nM total sites with half occupied."
+    ],
+    "sources": [
+      [
+        "Ligand binding at equilibrium · Quantitative models",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7060363/"
+      ],
+      [
+        "Biophysical and biochemical principles of immunoassays",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11193098/"
+      ]
+    ],
+    "level": "Challenge"
+  },
+  {
+    "id": "XI004",
+    "area": "Immunology",
+    "topic": "Evidence limits",
+    "lessonId": "immune-hypersensitivity",
+    "stem": "An adverse event registry lists immediate swelling in A and a rash seven days after medication exposure in B. Neither has mechanistic testing. Which coding advice is justified?",
+    "options": [
+      "Use timing to prioritize mechanisms while seeking evidence of cause",
+      "Assign IgE dependence to A and cellular injury to B definitively",
+      "Assign both to immune complexes based on shared medication history",
+      "Infer antibody-directed cytotoxicity in B from the delay alone"
+    ],
+    "why": [
+      "Timing can suggest pathways but cannot establish antibody class or the responsible effector cells.",
+      "Other immediate mechanisms and delayed immune-complex disease are possible.",
+      "A shared exposure does not identify deposited complexes.",
+      "Cell-directed antibodies require evidence beyond the time interval."
+    ],
+    "sources": [
+      [
+        "Drug hypersensitivity · Mechanisms and diagnosis",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11199923/"
+      ],
+      [
+        "Drug hypersensitivity · Classification and delayed reactions",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9156465/"
+      ]
+    ],
+    "level": "Challenge"
+  },
+  {
+    "id": "XI005",
+    "area": "Immunology",
+    "topic": "Differential localization",
+    "lessonId": "immune-scid",
+    "stem": "Three infants have very low T cells. The service is considering ADA, RAG1 and JAK3 among other possibilities. Which assignment best fits the usual patterns in the table?",
+    "table": [
+      [
+        "Infant",
+        "B cells",
+        "NK cells"
+      ],
+      [
+        "A",
+        "Low and declining",
+        "Low"
+      ],
+      [
+        "B",
+        "Very low",
+        "Normal"
+      ],
+      [
+        "C",
+        "High normal",
+        "Low"
+      ]
+    ],
+    "options": [
+      "A ADA, B RAG1, C JAK3",
+      "A JAK3, B ADA, C RAG1",
+      "A RAG1, B JAK3, C ADA",
+      "A ADA, B JAK3, C RAG1"
+    ],
+    "why": [
+      "ADA deficiency can reduce all three populations. RAG1 usually preserves NK cells. JAK3 usually preserves B cells.",
+      "JAK3 would usually preserve B cells in A and RAG1 would usually preserve NK cells in C.",
+      "The expected NK and B patterns conflict across the assignments.",
+      "B and C are reversed. Confirmation requires evaluation beyond cell counts."
+    ],
+    "sources": [
+      [
+        "ARUP Consult · Severe combined immunodeficiency",
+        "https://arupconsult.com/content/severe-combined-immunodeficiency-scid"
+      ]
+    ],
+    "level": "Challenge"
+  }
+]

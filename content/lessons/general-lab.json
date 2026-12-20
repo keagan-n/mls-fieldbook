@@ -1,0 +1,468 @@
+[
+  {
+    "id": "ops-privacy",
+    "area": "Lab operations",
+    "title": "Privacy and access to results",
+    "objective": "Distinguish a treatment request from an audit, a patient access request and an unauthorized disclosure.",
+    "cases": [],
+    "sections": [
+      {
+        "title": "Identify the purpose of the request",
+        "body": "A laboratory can handle the same report differently for a treating clinician, an analyst and the person whose blood was tested. Start with the purpose of the request and the role of the recipient. The examples in this lesson assume a U.S. laboratory subject to HIPAA and no stricter rule in the case. Identify any more restrictive law or local policy before making an operational decision.\n\nA login tells the system who is using a workstation. It does not supply a work-related purpose. Accessing a relative’s or colleague’s chart out of curiosity remains inappropriate even if nothing is printed or sent."
+      },
+      {
+        "title": "Limit the information to the job",
+        "body": "The minimum necessary standard generally calls for reasonable efforts to limit protected information used or disclosed. For internal work, the organization specifies which roles need which categories of information. A routine billing review can often be answered without disclosing the chart history.\n\nDisclosures to a health care provider for treatment and disclosures to the individual are important exceptions to that standard. The exception covers the specified purpose. Verification of an unfamiliar requester, secure transmission and appropriate access controls still matter.",
+        "table": [
+          [
+            "Request",
+            "First distinction"
+          ],
+          [
+            "Treating specialist",
+            "Confirm the treatment purpose and recipient"
+          ],
+          [
+            "Revenue cycle audit",
+            "Determine the fields needed for this audit"
+          ],
+          [
+            "Patient seeking a final result",
+            "Use the established individual access process"
+          ],
+          [
+            "Unknown outside caller",
+            "Establish identity and authority before disclosure"
+          ]
+        ]
+      },
+      {
+        "title": "Recognize identifying information",
+        "body": "A patient generally has a right to a copy of a completed report maintained in a designated record set. If offering a summary in place of access to the underlying information, obtain the individual’s advance agreement to both that substitute and any fee charged for it. An unfamiliar caller who knows a patient’s full name may still lack authority to obtain that report. A family relationship by itself does not establish the scope of a personal representative’s authority.\n\nRemoving a name from a case does not automatically make it de-identified. HIPAA provides a Safe Harbor method and an Expert Determination method. Safe Harbor includes removing specified identifiers wherever they appear, including in free text, and requires no actual knowledge that the remaining information can identify the person. Dates more specific than the year and medical record numbers are common traps. Group all ages over 89 into a single category of 90 or older under that method. Use fully fictional cases for practice."
+      }
+    ],
+    "example": {
+      "prompt": "A billing analyst investigating duplicate charges asks for the full blood bank history of every patient in a month. What is the first question to resolve?",
+      "solution": "Determine the fields required to identify duplicate charges and whether the analyst’s role permits access to them. The analyst’s job does not automatically justify access to the entire transfusion record."
+    },
+    "recall": {
+      "prompt": "Why can a verified treatment request and a request from a coworker with chart access lead to different decisions?",
+      "solution": "The purpose and authority differ. A provider requesting the result for treatment has a defined care purpose. A coworker needs an authorized role and a work-related reason for access."
+    },
+    "sources": [
+      [
+        "HHS · Minimum necessary requirements",
+        "https://www.hhs.gov/hipaa/for-professionals/privacy/guidance/minimum-necessary-requirement/index.html"
+      ],
+      [
+        "HHS · Patient access to completed lab reports",
+        "https://www.hhs.gov/hipaa/for-professionals/special-topics/clia/index.html"
+      ],
+      [
+        "45 CFR § 164.514 · Verification and disclosure requirements",
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title45-vol2/pdf/CFR-2025-title45-vol2-sec164-514.pdf"
+      ],
+      [
+        "45 CFR § 164.524 · Access by individuals",
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title45-vol2/pdf/CFR-2025-title45-vol2-sec164-524.pdf"
+      ],
+      [
+        "HHS · De-identifying personal health information",
+        "https://www.hhs.gov/hipaa/for-professionals/special-topics/de-identification/index.html"
+      ]
+    ]
+  },
+  {
+    "id": "ops-identity",
+    "area": "Lab operations",
+    "title": "Patient and specimen identification",
+    "objective": "Trace a result to its patient and explain how a mismatch changes the decision to report.",
+    "cases": [],
+    "sections": [
+      {
+        "title": "Connect two patient-specific facts",
+        "body": "A label, a wristband and a requisition are places where information appears. They are not themselves identifiers. Reading the same name from two places still checks only one fact. A full name and an assigned medical record number give two facts, provided each belongs to the person receiving care. A room or bed describes a location that can change.\n\nIn a two-identifier hospital process, match the patient with the intended order and label the container in the patient’s presence. A scanner can catch some mismatches, but scanning a label left on a cart does not establish whose sample is in the tube."
+      },
+      {
+        "title": "Keep the link through every handoff",
+        "body": "A primary tube can give rise to several secondary containers and several reports. An accession links the work to an order. Each derived container must remain traceable to the correct source. In U.S. nonwaived testing, CLIA requires systems that maintain specimen identification and integrity through completion of testing and reporting. Distinguish local identification procedures and accreditation standards from the wording of a particular federal requirement.\n\nSeparate the time of collection from the time of receipt. The collection time can determine the meaning of a timed test. U.S. nonwaived laboratories document both the date and time of receipt. When such a laboratory accepts an authorized oral request, the federal rule requires soliciting written or electronic authorization within 30 days and keeping the authorization or evidence of the effort to obtain it.",
+        "table": [
+          [
+            "Observation",
+            "What remains uncertain"
+          ],
+          [
+            "Same name, different record numbers",
+            "Which individual the order belongs to"
+          ],
+          [
+            "Printed label on the correct cart",
+            "Whether the contents came from that patient"
+          ],
+          [
+            "Correct patient, wrong source recorded",
+            "Whether the result can be interpreted as ordered"
+          ],
+          [
+            "Two infants with the same birth date",
+            "Which newborn is associated with this order"
+          ]
+        ]
+      },
+      {
+        "title": "Handle exceptions deliberately",
+        "body": "Newborns cannot state their identity, and siblings can share a surname and birth date. Hospitals need a reliable, distinct newborn identification process. A unique assigned number and a distinct naming convention help separate records. Visual resemblance, room placement and family name alone cannot resolve uncertainty.\n\nWhen identity conflicts, avoid assigning the result to whichever chart appears more plausible. Hold routine release and follow written acceptance and escalation procedures. A recollectable specimen and an irreplaceable specimen can require different reviews. An exception process preserves the evidence, involves authorized decision makers and records what remains uncertain. Urgency changes how fast the issue is escalated. It does not prove identity.\n\nA referred clinical test must go to a CLIA-certified laboratory or one meeting equivalent requirements as determined by CMS. A service agreement alone cannot establish that status."
+      }
+    ],
+    "example": {
+      "prompt": "Two correctly identified patients have their secondary tubes prepared on the same rack. A printed copy of one barcode appears on both. The analyzer passes all controls. Which link failed?",
+      "solution": "The error lies in specimen traceability. Acceptable controls support the analytical process but cannot connect either secondary tube to its patient. Keep the affected results out of routine release until the discrepancy is resolved under policy."
+    },
+    "recall": {
+      "prompt": "A patient states the name printed on the tube, requisition and wristband. How many different patient-specific facts have been checked?",
+      "solution": "Only the name. Verify another approved identifier and match both to the person and the order."
+    },
+    "sources": [
+      [
+        "Joint Commission · Using two patient identifiers",
+        "https://www.jointcommission.org/en-us/knowledge-library/support-center/standards-interpretation/standards-faqs/000001463"
+      ],
+      [
+        "Joint Commission · Distinct newborn identification",
+        "https://www.jointcommission.org/en/knowledge-library/support-center/standards-interpretation/standards-faqs/000001460"
+      ],
+      [
+        "42 CFR § 493.1241 · Test requests",
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title42-vol5/pdf/CFR-2025-title42-vol5-sec493-1241.pdf"
+      ],
+      [
+        "42 CFR § 493.1242 · Specimen handling and acceptance",
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title42-vol5/pdf/CFR-2025-title42-vol5-sec493-1242.pdf"
+      ],
+      [
+        "42 CFR § 493.1232 · Specimen identification and integrity",
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title42-vol5/pdf/CFR-2025-title42-vol5-sec493-1232.pdf"
+      ],
+      [
+        "42 CFR § 493.1291 · Test report",
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title42-vol5/pdf/CFR-2025-title42-vol5-sec493-1291.pdf"
+      ]
+    ]
+  },
+  {
+    "id": "ops-collection",
+    "area": "Lab operations",
+    "title": "Tube additives and specimen suitability",
+    "objective": "Use the required specimen type and collection record to distinguish a matrix error from a true change in results.",
+    "cases": [],
+    "sections": [
+      {
+        "title": "Start with what the method measures",
+        "body": "Whole blood retains cells and the surrounding fluid. Testing the cells themselves usually requires an appropriate anticoagulated whole-blood sample. The fluid separated from anticoagulated blood is plasma. Serum is obtained after clotting and separation. Serum and plasma can look alike, but the clotting process changes the composition of the fluid.\n\nThe intended method defines which specimens are acceptable. A lithium-heparin plasma method cannot be assumed to accept serum, and a whole-blood CBC cannot be reconstructed from separated plasma. Read the additive and the specimen type. A cap color alone is an unreliable substitute for the actual product label.\n\nThe particular salt can matter. A sodium-containing anticoagulant can introduce sodium into a measurement of that ion. Potassium-containing additives can create the analogous problem for potassium."
+      },
+      {
+        "title": "Interpret the collection record",
+        "body": "Review the route of collection, additive and fill against the validated method. A citrate tube supplied with a fixed volume of anticoagulant needs the intended blood volume. With a short draw, too much citrate is present relative to the collected blood. Even a well-labeled tube can therefore fail acceptance for clotting tests.\n\nOrder of draw questions often test the potential for additive carryover. For the four standard evacuated venous tubes below, the usual relative sequence runs from top to bottom. The list is a comparison of these four types only. It does not describe a complete collection or a capillary sequence.",
+        "table": [
+          [
+            "Tube type",
+            "Key distinction"
+          ],
+          [
+            "Sodium citrate",
+            "Fill affects the blood-to-additive ratio"
+          ],
+          [
+            "Serum with clot activator",
+            "Clotting is intended"
+          ],
+          [
+            "Heparin",
+            "Plasma retains anticoagulant"
+          ],
+          [
+            "Potassium EDTA",
+            "An additive intended to bind calcium"
+          ]
+        ]
+      },
+      {
+        "title": "Test a suspected artifact against the pattern",
+        "body": "Potassium EDTA carried into a chemistry specimen can increase measured potassium while calcium falls because it is bound by EDTA. Magnesium may also appear low. This combination is a clue to investigate. It does not prove contamination or justify a numerical correction. Compare the specimen history and other findings under the laboratory’s review process.\n\nA separator gel can be present in a serum or plasma tube. It forms a physical barrier and does not determine whether the blood clotted. Some monitored drugs can be lost to certain gels. Check the assay’s permitted tube and contact conditions before interpreting an unexpectedly low drug concentration.\n\nConsider other mechanisms too. In vitro red cell rupture can release both potassium and LDH. If plasma remains in contact with cells, continued glycolysis can lower glucose even during the early period in a conventional fluoride tube. The direction of the apparent change follows the mechanism."
+      }
+    ],
+    "example": {
+      "prompt": "A laboratory receives a correctly identified citrate specimen for clotting times. It is below the minimum fill accepted by the laboratory. The chemistry and CBC tubes from the same patient are acceptable. Does one acceptable tube validate all three?",
+      "solution": "No. Each request has its own requirements. Hold the citrate specimen under the laboratory’s underfill policy. The other tubes cannot establish the required blood-to-citrate ratio."
+    },
+    "recall": {
+      "prompt": "Why can an appropriate hematology additive create two apparently unrelated errors in a chemistry result?",
+      "solution": "Potassium EDTA adds potassium and binds calcium. Carryover can therefore cause opposing changes in the two results. Check for evidence of contamination before drawing a clinical conclusion."
+    },
+    "sources": [
+      [
+        "ADLM · Phlebotomy and tube selection",
+        "https://myadlm.org/science-and-research/clinical-chemistry/clinical-chemistry-trainee-council/pearls-of-laboratory-medicine-in-english/2015/phlebotomy-and-tube-type-selection"
+      ],
+      [
+        "University of Florida · Blood collection tube order",
+        "https://pathlabs.ufl.edu/client-services/specimen-shipping/blood-collection-process-venipuncture/"
+      ],
+      [
+        "Michigan Medicine · Specimen collection and tube additives",
+        "https://mlabs.umich.edu/sites/default/files/2025-08/file/gl-specimen-collection_guidelines_20250724-3.pdf"
+      ],
+      [
+        "Sharratt et al. · EDTA contamination",
+        "https://pubmed.ncbi.nlm.nih.gov/19624792/"
+      ],
+      [
+        "42 CFR § 493.1242 · Specimen handling and acceptance",
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title42-vol5/pdf/CFR-2025-title42-vol5-sec493-1242.pdf"
+      ]
+    ]
+  },
+  {
+    "id": "ops-microscope",
+    "area": "Lab operations",
+    "title": "Microscope optics and field size",
+    "objective": "Predict how changing a lens affects field diameter, visible detail and the number of objects seen.",
+    "cases": [],
+    "sections": [
+      {
+        "title": "Separate image size from detail",
+        "body": "An objective forms the initial magnified image. The eyepiece enlarges that image for the observer. In a conventional compound microscope, multiply the objective power, ocular power and any intermediate magnification factor to obtain total magnification. Two eyepieces on a binocular instrument allow viewing with both eyes. Their powers are not multiplied together.\n\nResolution is the ability to distinguish adjacent points. The numerical aperture describes the angular range of light collected in a particular optical medium. With other factors controlled, a higher effective numerical aperture or shorter wavelength can improve lateral resolution. Simply enlarging an already blurred image cannot recover the lost detail. When assessing resolution, compare the ratio of wavelength to effective numerical aperture. A smaller ratio predicts a smaller resolvable separation under comparable conditions."
+      },
+      {
+        "title": "Relate the field number to specimen area",
+        "body": "The eyepiece field number describes a diameter in millimeters at the intermediate image plane. With no auxiliary lens, divide that field number by the objective magnification to find the field diameter at the specimen. Two microscope setups can provide the same total magnification and still show different areas.\n\nField area changes with the square of the diameter. If the diameter halves, a uniform distribution gives about one quarter as many objects per field. This prediction assumes similar preparation depth and a flat, uniformly populated field.",
+        "table": [
+          [
+            "Field number",
+            "Objective",
+            "Specimen field diameter"
+          ],
+          [
+            "20 mm",
+            "10×",
+            "2.0 mm"
+          ],
+          [
+            "20 mm",
+            "20×",
+            "1.0 mm"
+          ],
+          [
+            "20 mm",
+            "40×",
+            "0.50 mm"
+          ]
+        ]
+      },
+      {
+        "title": "Choose the optical explanation",
+        "body": "The condenser illuminates the specimen. It is distinct from the objective that collects the emerging light. The adjustment of the illumination cone can affect contrast and effective resolution. A camera display can enlarge a captured image but cannot restore spatial frequencies absent from the optical image.\n\nFor transparent structures that produce little difference in absorption, phase contrast makes phase differences visible as intensity changes. A higher numerical aperture often reduces depth of field, leaving a thinner layer of the specimen acceptably sharp at once. A narrow focus range and an improved ability to distinguish neighboring points can occur together."
+      }
+    ],
+    "example": {
+      "prompt": "A 10× eyepiece has a field number of 22 mm. The objective changes from 10× to 40×. There is no intermediate magnifier. What happens to field diameter and area?",
+      "solution": "Diameter falls from 2.2 mm to 0.55 mm, a fourfold decrease. The area falls to one sixteenth of the original. With a uniform distribution, an initial average of 160 objects per field would become about 10."
+    },
+    "recall": {
+      "prompt": "Why might a stronger eyepiece make an image larger without revealing two adjacent structures?",
+      "solution": "The same objective may already have blurred the two points into a single image. Increasing the apparent image size does not add the missing spatial detail."
+    },
+    "sources": [
+      [
+        "Nikon MicroscopyU · Total magnification",
+        "https://www.microscopyu.com/glossary/total-magnification"
+      ],
+      [
+        "Useful Magnification Range | Nikon’s MicroscopyU",
+        "https://www.microscopyu.com/microscopy-basics/useful-magnification-range"
+      ],
+      [
+        "The Microscope Optical Train | Nikon’s MicroscopyU",
+        "https://www.microscopyu.com/microscopy-basics/components"
+      ],
+      [
+        "Nikon MicroscopyU · Resolution",
+        "https://www.microscopyu.com/microscopy-basics/resolution"
+      ],
+      [
+        "Nikon MicroscopyU · Depth of field",
+        "https://www.microscopyu.com/microscopy-basics/depth-of-field-and-depth-of-focus"
+      ],
+      [
+        "Nikon MicroscopyU · Field of view",
+        "https://www.microscopyu.com/microscopy-basics/field-of-view"
+      ],
+      [
+        "Nikon MicroscopyU · Phase contrast",
+        "https://www.microscopyu.com/techniques/phase-contrast/introduction-to-phase-contrast-microscopy"
+      ]
+    ]
+  },
+  {
+    "id": "ops-safety",
+    "area": "Lab operations",
+    "title": "Chemical safety and hazard information",
+    "objective": "Match a chemical safety question to the correct document, exposure control or training requirement.",
+    "cases": [],
+    "sections": [
+      {
+        "title": "Find the document that answers the question",
+        "body": "A product label alerts the reader to hazards. A safety data sheet (SDS) gives the manufacturer’s fuller description of the product, including its hazards, handling precautions and emergency information. Match the product identifier on the container to the sheet. A sheet for a similarly named product may describe a different formulation.\n\nThe workplace’s Chemical Hygiene Plan answers a different question. In a laboratory covered by the OSHA laboratory standard, this written plan describes how the employer protects workers during hazardous chemical work. It specifies practices, equipment, controls and responsibilities. Keeping a collection of safety data sheets does not by itself establish that plan. The employer designates a Chemical Hygiene Officer to provide qualified technical guidance on the plan."
+      },
+      {
+        "title": "Use the section number as a retrieval cue",
+        "body": "Identify the purpose before searching for a section. A person needing first aid and a team evaluating an accidental release may be involved in the same incident, yet they need different parts of the document. Follow local emergency procedures without delaying urgent help to complete a paperwork search.",
+        "table": [
+          [
+            "SDS section",
+            "Question it addresses"
+          ],
+          [
+            "2",
+            "Which hazards does the product present?"
+          ],
+          [
+            "4",
+            "What first aid is described for an exposure?"
+          ],
+          [
+            "6",
+            "What information applies to an accidental release?"
+          ],
+          [
+            "7",
+            "What conditions are recommended for handling and storage?"
+          ],
+          [
+            "8",
+            "What exposure controls and personal protection are specified?"
+          ],
+          [
+            "10",
+            "Which incompatibilities or stability issues are described?"
+          ]
+        ]
+      },
+      {
+        "title": "Separate training from review of the plan",
+        "body": "Under the OSHA laboratory standard, employees need information and training on initial assignment where hazardous chemicals are present and before work involving a new exposure situation. The employer determines refresher frequency. The separate requirement to evaluate the Chemical Hygiene Plan at least annually concerns the program’s effectiveness. It is not a substitute for informing a worker before a new exposure.\n\nApplicable controls should match the hazard and the work. An engineering control changes the work environment. Personal protection is worn by the worker. A written rule sets expectations but cannot establish that an engineering control is working properly. A laboratory must ensure protective equipment functions as required.\n\nIf a worker develops signs or symptoms associated with a hazardous chemical to which they may have been exposed, the covered employer must provide an opportunity for an appropriate medical examination. This trigger does not require a measured violation of an exposure limit."
+      }
+    ],
+    "example": {
+      "prompt": "A laboratory reviewed its Chemical Hygiene Plan last month. An employee is now assigned to a task with an unfamiliar chemical exposure. Can information about that task wait for next year’s review?",
+      "solution": "No. Information and training must address the new exposure before assignment. The periodic review of the written plan is a separate responsibility."
+    },
+    "recall": {
+      "prompt": "Why would an SDS and a Chemical Hygiene Plan both matter for the same product?",
+      "solution": "The SDS describes the product and its hazards. The plan explains how that workplace controls risks, assigns responsibility and evaluates protections."
+    },
+    "sources": [
+      [
+        "OSHA · Laboratory standard 1910.1450",
+        "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.1450"
+      ],
+      [
+        "OSHA · Mandatory sections of a safety data sheet",
+        "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.1200AppD"
+      ],
+      [
+        "OSHA · Safety data sheet quick guide",
+        "https://www.osha.gov/sites/default/files/publications/OSHA3493QUICKCARDSAFETYDATASHEET.pdf"
+      ],
+      [
+        "OSHA · Hazard communication standard",
+        "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.1200"
+      ]
+    ]
+  },
+  {
+    "id": "ops-waiver",
+    "area": "Lab operations",
+    "title": "Waived testing and instrument checks",
+    "objective": "Recognize the boundary of a waived method and decide whether an instrument record supports release of results.",
+    "cases": [],
+    "sections": [
+      {
+        "title": "Check what was actually authorized",
+        "body": "A U.S. CLIA waiver applies to a particular test system used as authorized. The location of an instrument does not determine test complexity. A handheld device can be used at the bedside for a waived test or for a test that requires a different certificate and qualifications. Check the system, specimen and intended use.\n\nA site holding only a Certificate of Waiver must follow the manufacturer’s current instructions. Substituting an unlisted specimen or deliberately changing an authorized method can take it outside waived use. Under CLIA, a laboratory modification of an approved method defaults to high complexity. An operator cannot confer waived status by obtaining one acceptable control result."
+      },
+      {
+        "title": "Read the whole device record",
+        "body": "Review the version of the instructions, material lot, expiration, environmental limits, quality controls and any required maintenance. A valid internal indicator may check part of the device without testing the entire analytical process. If the instructions require an external control at a new lot, an internal check alone does not meet that requirement.\n\nIf a required control fails, hold patient reporting, document the issue and follow the troubleshooting and repeat-control instructions. A result that looks plausible or agrees with an older result cannot validate a failed run. Assess affected work under the site’s process.",
+        "table": [
+          [
+            "Record",
+            "What it helps establish"
+          ],
+          [
+            "Operator and date",
+            "Who performed the work and when"
+          ],
+          [
+            "Test material lot",
+            "Which results share a supply source"
+          ],
+          [
+            "Maintenance record",
+            "Whether required service occurred"
+          ],
+          [
+            "Function check",
+            "Whether a specified instrument feature operates within limits"
+          ],
+          [
+            "External control",
+            "Whether a material of known response gives an acceptable result"
+          ]
+        ]
+      },
+      {
+        "title": "Distinguish instrument evidence",
+        "body": "Preventive maintenance is scheduled care of the instrument. A function check evaluates a defined operating characteristic, such as a temperature against permitted limits. Calibration relates signal to known quantities. Calibration verification checks whether that relationship continues to meet criteria across the reportable range. A patient comparison can be useful but does not automatically replace any required check.\n\nFor U.S. nonwaived testing, the applicable CLIA requirements for maintenance, function checks, calibration and controls are distinct. For waived testing, begin with the authorized instructions. Avoid assuming that every platform has the same control frequency or maintenance schedule."
+      }
+    ],
+    "example": {
+      "prompt": "A new shipment has arrived. The instructions explicitly require two levels of external control before use. The electronic self-check passes and the low control is acceptable. May reporting begin?",
+      "solution": "No. The second required level remains untested. The electronic check and first control answer narrower questions than the full requirement for this shipment."
+    },
+    "recall": {
+      "prompt": "A waived device works well with its approved sample. Does a local study showing comparable results on another sample type automatically extend the waiver?",
+      "solution": "No. The waived designation follows the authorized use. Local comparison data do not expand that designation."
+    },
+    "sources": [
+      [
+        "42 CFR § 493.15 · Waived tests",
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title42-vol5/pdf/CFR-2025-title42-vol5-sec493-15.pdf"
+      ],
+      [
+        "CDC · Ready? Set? Test!",
+        "https://www.cdc.gov/lab-quality/docs/waived-tests/readysettest_2024_final.pdf"
+      ],
+      [
+        "CDC · CLIA test complexity",
+        "https://www.cdc.gov/clia/php/test-complexities/"
+      ],
+      [
+        "CDC · Waived testing",
+        "https://www.cdc.gov/lab-quality/php/waived-tests/"
+      ],
+      [
+        "42 CFR § 493.1254 · Maintenance and function checks",
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title42-vol5/pdf/CFR-2025-title42-vol5-sec493-1254.pdf"
+      ],
+      [
+        "42 CFR § 493.1255 · Calibration and verification",
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title42-vol5/pdf/CFR-2025-title42-vol5-sec493-1255.pdf"
+      ],
+      [
+        "42 CFR § 493.1256 · Control procedures",
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title42-vol5/pdf/CFR-2025-title42-vol5-sec493-1256.pdf"
+      ]
+    ]
+  }
+]

@@ -1,0 +1,201 @@
+[
+  {
+    "id": "micro-susceptibility",
+    "title": "Reading a susceptibility report",
+    "area": "Microbiology",
+    "objective": "Separate the meaning of a reported category from evidence of infection, treatment choice and clinical outcome.",
+    "cases": [],
+    "sections": [
+      {
+        "title": "Ask what the label describes",
+        "body": "A resistance label describes a microorganism in relation to a specific antimicrobial. It does not describe the patient becoming resistant. A clinical report answers one question about a drug–organism pair. It cannot by itself establish that the organism is responsible for the patient’s illness.\n\nFor example, an incidental finding in urine can occur without urinary symptoms. The laboratory category can be accurate while the presence of a symptomatic urinary infection remains uncertain. The history, specimen context and applicable guidelines determine whether that finding warrants attention."
+      },
+      {
+        "title": "Preserve the exact category",
+        "body": "US FDA terminology distinguishes susceptible, susceptible-dose dependent, intermediate and resistant. Interpret the actual wording and the recognized system named on the report. A qualifier can carry a clinical assumption that is lost if an interface shortens it.",
+        "table": [
+          [
+            "Report wording",
+            "Interpretive boundary"
+          ],
+          [
+            "Susceptible",
+            "Expected activity under the relevant conditions, without a guarantee of cure"
+          ],
+          [
+            "Susceptible-dose dependent",
+            "A statement conditional on a defined exposure"
+          ],
+          [
+            "Intermediate",
+            "A distinct category. Consult the specified criteria and report comments"
+          ],
+          [
+            "Resistant",
+            "The reported agent is unlikely to be effective under the conditions represented"
+          ]
+        ]
+      },
+      {
+        "title": "Separate questions about evidence",
+        "body": "A missing interpretation can reflect limitations on what can be reported. It must not be entered into an audit as a susceptible result. Categories can also change when interpretive standards change. A time trend in the proportion reported resistant can therefore combine biological differences, reporting changes and changes in the patients represented.\n\nWhen comparing services, check their patient populations, period of observation and handling of repeat patient results. These distinctions prevent a report from becoming an unsupported claim about clinical outcomes."
+      }
+    ],
+    "example": {
+      "prompt": "A dashboard translates both “susceptible” and “susceptible-dose dependent” to a green S. What has been lost?",
+      "solution": "The second category depends on a specified exposure. Both the qualifier and its explanatory comment matter. A color that merges them hides a distinction even if the original laboratory result is correct."
+    },
+    "recall": {
+      "prompt": "Why can a susceptible report coexist with clinical nonresponse?",
+      "solution": "A category is conditional. Whether the organism actually caused the illness, patient factors and the clinical context can all affect the outcome. The label alone cannot prove either cure or an analytical error."
+    },
+    "sources": [
+      [
+        "FDA · Interpretive categories",
+        "https://www.fda.gov/drugs/development-resources/fda-recognized-antimicrobial-susceptibility-test-interpretive-criteria"
+      ],
+      [
+        "CDC · Antimicrobial resistance",
+        "https://www.cdc.gov/antimicrobial-resistance/about/index.html"
+      ],
+      [
+        "IDSA · Asymptomatic bacteriuria",
+        "https://www.idsociety.org/practice-guideline/asymptomatic-bacteriuria"
+      ]
+    ]
+  },
+  {
+    "id": "micro-postinfectious",
+    "title": "Delayed consequences of streptococcal disease",
+    "area": "Microbiology",
+    "objective": "Relate the timing of a new renal or inflammatory syndrome to evidence of an earlier infection.",
+    "cases": [],
+    "sections": [
+      {
+        "title": "Place the two illnesses on a timeline",
+        "body": "In a postinfectious syndrome, the event motivating a laboratory evaluation may follow the original illness by days or weeks. Distinguish the question “Was there a preceding infection?” from “What explains the current organ injury?” A rising antibody response can support the first question without identifying the mechanism of the second.\n\nA history of sore throat alone is nonspecific. A current negative throat result cannot reconstruct the entire preceding interval. Current detection can also reflect carriage. Combine the clinical timeline with evidence appropriate to that time frame."
+      },
+      {
+        "title": "Localize the organ injury",
+        "body": "After a streptococcal illness, a patient with edema, blood in urine and hypertension may have a glomerular complication. Urine sediment can show red cell casts. Complement C3 may be reduced during the acute illness. Use the renal pattern and the evidence of a preceding infection together.",
+        "table": [
+          [
+            "Observation",
+            "Reasoning task"
+          ],
+          [
+            "Red cell casts and hematuria",
+            "Recognize a renal source of bleeding"
+          ],
+          [
+            "Edema and elevated blood pressure",
+            "Consider disturbed renal fluid handling"
+          ],
+          [
+            "Reduced C3",
+            "Consider complement consumption in context"
+          ],
+          [
+            "Rising streptococcal antibodies",
+            "Support a preceding immune stimulus"
+          ]
+        ]
+      },
+      {
+        "title": "Distinguish a multisystem presentation",
+        "body": "Acute rheumatic fever can involve the heart, joints, skin and nervous system. Migratory large-joint arthritis and evidence of carditis make a different pattern from hematuria with red cell casts. Inflammatory markers alone are nonspecific. Diagnostic assessment integrates clinical findings and established criteria with evidence of preceding streptococcal infection where applicable.\n\nNeither syndrome is established by a solitary positive streptococcal antibody. A learner should be able to identify which finding is organ-specific and which only supports the time course."
+      }
+    ],
+    "example": {
+      "prompt": "A child has red-brown urine and facial swelling two weeks after a sore throat. C3 is low and the urine contains red cell casts. What is added by a rising antistreptococcal antibody titer?",
+      "solution": "The casts and clinical findings already suggest a glomerular disorder. The rising antibody response supports a preceding streptococcal exposure. It contributes a possible cause but does not by itself prove the renal diagnosis."
+    },
+    "recall": {
+      "prompt": "Which features would shift your concern toward rheumatic fever rather than a nephritic syndrome?",
+      "solution": "Migratory arthritis and findings of carditis point to a multisystem process. Hematuria with red cell casts points to glomerular injury. Both presentations can follow infection, so an antibody result alone cannot separate them."
+    },
+    "sources": [
+      [
+        "CDC · Poststreptococcal glomerulonephritis",
+        "https://www.cdc.gov/group-a-strep/hcp/clinical-guidance/post-streptococcal-glomerulonephritis.html"
+      ],
+      [
+        "CDC · Acute rheumatic fever",
+        "https://www.cdc.gov/group-a-strep/hcp/clinical-guidance/acute-rheumatic-fever.html"
+      ],
+      [
+        "CDC · Strep throat and carriage",
+        "https://www.cdc.gov/group-a-strep/testing/"
+      ]
+    ]
+  },
+  {
+    "id": "micro-course",
+    "title": "Latency, reactivation and carriage",
+    "area": "Microbiology",
+    "objective": "Explain why a newly recognized illness can follow a remote exposure, and why a positive result can outlast symptoms.",
+    "cases": [],
+    "sections": [
+      {
+        "title": "Name the state before interpreting the test",
+        "body": "An infection can be followed by clinical recovery, persistent immunity, ongoing asymptomatic carriage or a period of latency. Those states carry different implications. A positive result becomes easier to interpret once you know whether the test measures a host antibody, an organism-associated signal or evidence of tissue injury.\n\nAn antibody can persist long after the illness resolves. Detection of an organism at a body site where carriage is common can be incidental. Neither finding alone establishes current tissue damage."
+      },
+      {
+        "title": "Recall how latency differs from a new exposure",
+        "body": "After primary varicella, varicella-zoster virus can remain latent in sensory ganglia. A later painful eruption in a localized dermatomal distribution can reflect reactivation. The prior infection and the new clinical event are separated in time, yet they have a common origin.\n\nAn example from another disease is the distinction between immune evidence of tuberculosis infection and active disease. An immune test may support infection but cannot on its own distinguish clinically inactive infection from disease. Do not assume all persistent markers imply identical biology.",
+        "table": [
+          [
+            "Question",
+            "Evidence to look for"
+          ],
+          [
+            "Is there immune memory?",
+            "Persistent specific antibody or another host response"
+          ],
+          [
+            "Could this be reactivation?",
+            "History and a compatible new clinical syndrome"
+          ],
+          [
+            "Is this carriage or disease?",
+            "Anatomic site, symptoms and evidence of injury"
+          ]
+        ]
+      },
+      {
+        "title": "Treat the reported site as information",
+        "body": "Candida commonly lives on skin and mucosal surfaces. Its presence at such a site can occur without symptoms. A superficial clinical syndrome and an invasive infection are distinct questions. Evidence that might be unremarkable at one site may have very different implications elsewhere.\n\nIn an exam item, separate the biological state from the reported signal. When the case lacks symptoms or timing, a conclusion that acknowledges the missing evidence is often more defensible than a definitive assignment of disease."
+      }
+    ],
+    "example": {
+      "prompt": "A patient has a documented childhood history of chickenpox. Decades later, painful vesicles appear along one dermatome. How can the two events be related?",
+      "solution": "After the primary illness, the virus can remain latent in sensory ganglia and reactivate later. The time interval does not require a new primary infection."
+    },
+    "recall": {
+      "prompt": "How does persistent antibody differ from carriage?",
+      "solution": "Antibody is a host product and can remain after an organism is gone. Carriage refers to the presence of an organism without an associated symptomatic illness."
+    },
+    "sources": [
+      [
+        "CDC · Shingles",
+        "https://www.cdc.gov/shingles/hcp/clinical-overview/"
+      ],
+      [
+        "CDC · EBV timing",
+        "https://www.cdc.gov/epstein-barr/php/laboratories/"
+      ],
+      [
+        "CDC · C. difficile assay limitations",
+        "https://www.cdc.gov/c-diff/hcp/diagnosis-testing/"
+      ],
+      [
+        "CDC · Candidiasis",
+        "https://www.cdc.gov/candidiasis/about/index.html"
+      ],
+      [
+        "CDC · IGRA results",
+        "https://www.cdc.gov/tb/hcp/testing-diagnosis/interferon-gamma-release-assay.html"
+      ]
+    ]
+  }
+]

@@ -1,0 +1,2018 @@
+[
+  {
+    "id": "XC001",
+    "area": "Chemistry",
+    "lessonId": "chem-glucose",
+    "topic": "HbA1c method comparison",
+    "level": "Application",
+    "stem": "A patient with HbC trait has stable red cell turnover. The same sample gives discordant HbA1c values by two methods. Both pass their ordinary controls. Which explanation best fits the findings?",
+    "options": [
+      "The variant affects the first assay selectively.",
+      "Short red cell survival lowers the second assay only.",
+      "Rapid glycemic change separates the two methods.",
+      "Ordinary controls exclude a variant effect."
+    ],
+    "why": [
+      "The documented interference has the correct direction. Follow the validated method without significant interference and check agreement with the glucose history.",
+      "Both tests used the same red cell population. Altered cell survival alone would not explain why only one method is affected.",
+      "Both aliquots represent the same exposure history. Neither method sampled a different time period.",
+      "Control material can lack the variant present in this specimen. Passing controls cannot exclude such interference."
+    ],
+    "sources": [
+      [
+        "NGSP · Hemoglobin variant effects",
+        "https://ngsp.org/interf.asp"
+      ]
+    ],
+    "table": [
+      [
+        "Result",
+        "Method A",
+        "Method B"
+      ],
+      [
+        "HbA1c",
+        "8.9%",
+        "6.7%"
+      ],
+      [
+        "Documented HbC trait effect",
+        "Positive bias",
+        "No significant bias"
+      ]
+    ]
+  },
+  {
+    "id": "XC002",
+    "area": "Chemistry",
+    "lessonId": "chem-glucose",
+    "topic": "Fasting study",
+    "level": "Challenge",
+    "stem": "During documented hypoglycemia, insulin and C-peptide are inappropriately high. A paired drug panel detects glipizide. What best explains the combination?",
+    "options": [
+      "Stimulated pancreatic insulin release",
+      "Injected insulin as the sole cause",
+      "Autonomous secretion proven by C-peptide",
+      "Failure of pancreatic beta cells"
+    ],
+    "why": [
+      "Glipizide promotes secretion of insulin and C-peptide together.",
+      "Exogenous insulin alone ordinarily suppresses endogenous C-peptide.",
+      "The secretagogue explains endogenous secretion without a tumour.",
+      "Both elevated peptides indicate active secretion."
+    ],
+    "sources": [
+      [
+        "Mayo Clinic Laboratories · Hypoglycemic Agent Screen, Serum",
+        "https://www.mayocliniclabs.com/test-catalog/Overview/82439"
+      ],
+      [
+        "Determination of Insulin for the Diagnosis of Hyperinsulinemic Hypoglycemia",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4141553/"
+      ]
+    ]
+  },
+  {
+    "id": "XC003",
+    "area": "Chemistry",
+    "lessonId": "chem-glucose",
+    "topic": "Challenge preparation",
+    "level": "Challenge",
+    "stem": "A patient with fasting glucose 94 mg/dL consumed fewer than 30 g carbohydrate daily for a week before an unexpectedly high two-hour OGTT. What deserves review?",
+    "options": [
+      "Carbohydrate restriction before testing",
+      "The normal fasting result as an exclusion",
+      "The need to subtract fasting glucose",
+      "The need for a fasting value above 100"
+    ],
+    "why": [
+      "ADA advises adequate carbohydrate intake, at least 150 g/day for three days before testing.",
+      "Isolated postchallenge hyperglycemia can occur.",
+      "Criteria use the measured two-hour concentration directly.",
+      "An abnormal fasting result is no prerequisite for testing."
+    ],
+    "sources": [
+      [
+        "2. Diagnosis and Classification of Diabetes: Standards of Care in Diabetes—2026",
+        "https://diabetesjournals.org/care/article/49/Supplement_1/S27/163926/2-Diagnosis-and-Classification-of-Diabetes"
+      ]
+    ]
+  },
+  {
+    "id": "XC004",
+    "area": "Chemistry",
+    "lessonId": "chem-acid",
+    "topic": "Altitude adaptation",
+    "level": "Application",
+    "stem": "After prolonged altitude exposure, PCO₂ is 30 mmHg and bicarbonate is 19 mmol/L, with pH 7.42. What explains the bicarbonate?",
+    "options": [
+      "Renal adaptation to hypocapnia",
+      "Acute buffering alone",
+      "Compensation for CO₂ retention",
+      "Primary bicarbonate gain"
+    ],
+    "why": [
+      "A sustained 10 mmHg fall can reduce bicarbonate by roughly 4–5 mmol/L.",
+      "An acute fall predicts about 22 mmol/L.",
+      "Retention would increase bicarbonate.",
+      "The observed bicarbonate is reduced."
+    ],
+    "sources": [
+      [
+        "Fundamentals of Arterial Blood Gas Interpretation",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9416819/"
+      ]
+    ]
+  },
+  {
+    "id": "XC005",
+    "area": "Chemistry",
+    "lessonId": "chem-acid",
+    "topic": "Dual acid load",
+    "level": "Challenge",
+    "stem": "After sedative exposure, pH is 7.08, PCO₂ 60 mmHg and bicarbonate 17 mmol/L. What is present?",
+    "options": [
+      "Combined metabolic and respiratory acidosis",
+      "Isolated acute respiratory acidosis",
+      "Metabolic acidosis with compensation",
+      "Chronic hypercapnia with adaptation"
+    ],
+    "why": [
+      "Expected PCO₂ is 1.5 × 17 + 8 ≈ 34 mmHg. A value of 60 adds respiratory acid.",
+      "Acute CO₂ retention should raise bicarbonate slightly.",
+      "Compensation lowers PCO₂ below 40.",
+      "Chronic retention would elevate bicarbonate substantially."
+    ],
+    "sources": [
+      [
+        "Fundamentals of Arterial Blood Gas Interpretation",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9416819/"
+      ]
+    ]
+  },
+  {
+    "id": "XC006",
+    "area": "Chemistry",
+    "lessonId": "chem-acid",
+    "topic": "Restored ventilation",
+    "level": "Challenge",
+    "stem": "A chronic CO₂ retainer has bicarbonate 36 mmol/L when PCO₂ rapidly returns to 40 mmHg. Use pH = 6.1 + log₁₀[HCO₃/(0.03 × PCO₂)]. Which outcome follows before renal adjustment?",
+    "options": [
+      "pH 7.58, alkalemia",
+      "pH 7.40, neutral balance",
+      "pH 7.28, acidemia",
+      "pH 7.10, acidemia"
+    ],
+    "why": [
+      "36/1.2 = 30. Adding log₁₀(30) ≈ 1.48 gives 7.58.",
+      "Normal PCO₂ alone cannot normalize an elevated numerator.",
+      "This would require a substantially smaller ratio.",
+      "A ratio of 10 would give 7.10, whereas this ratio is 30."
+    ],
+    "sources": [
+      [
+        "Fundamentals of Arterial Blood Gas Interpretation",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9416819/"
+      ]
+    ]
+  },
+  {
+    "id": "XC007",
+    "area": "Chemistry",
+    "lessonId": "chem-kidney",
+    "topic": "Changing hydration",
+    "level": "Application",
+    "stem": "Spot urine albumin falls from 70 to 35 mg/L while creatinine falls from 1.4 to 0.5 g/L. How does ACR change?",
+    "options": [
+      "Rises by 40%",
+      "Falls by 50%",
+      "Falls by 29%",
+      "Remains unchanged"
+    ],
+    "why": [
+      "ACR rises from 70/1.4 = 50 to 35/0.5 = 70 mg/g. The increase is 20/50.",
+      "Only albumin concentration halves.",
+      "This reverses the visits and uses the later denominator.",
+      "Creatinine falls proportionally more than albumin."
+    ],
+    "sources": [
+      [
+        "Assess Urine Albumin - NIDDK",
+        "https://www.niddk.nih.gov/health-information/professionals/clinical-tools-patient-management/kidney-disease/identify-manage-patients/evaluate-ckd/assess-urine-albumin"
+      ]
+    ]
+  },
+  {
+    "id": "XC008",
+    "area": "Chemistry",
+    "lessonId": "chem-kidney",
+    "topic": "Patchy kidney data",
+    "level": "Challenge",
+    "stem": "A patient has eGFR 71 and 74 mL/min/1.73 m² six months apart, normal imaging, ACR 9 mg/g and no other damage markers. Which conclusion fits?",
+    "options": [
+      "G2 alone does not establish CKD",
+      "Chronic G3a disease is confirmed",
+      "A2 confirms persistent kidney injury",
+      "Normal albumin excludes any kidney disease"
+    ],
+    "why": [
+      "G2 requires additional evidence of kidney damage for CKD classification.",
+      "G3a spans 45–59 mL/min/1.73 m².",
+      "9 mg/g lies in A1.",
+      "Other damage markers or lower GFR can establish disease independently."
+    ],
+    "sources": [
+      [
+        "How to Classify CKD | National Kidney Foundation",
+        "https://www.kidney.org/how-to-classify-ckd"
+      ]
+    ]
+  },
+  {
+    "id": "XC009",
+    "area": "Chemistry",
+    "lessonId": "chem-kidney",
+    "topic": "Nonlinear GFR estimation",
+    "level": "Challenge",
+    "stem": "Two serial creatinine values in an adult man are both above 0.9 mg/dL. Holding age constant, the 2021 CKD-EPI equation in this range scales as creatinine raised to −1.2. Creatinine doubles. What fraction of baseline eGFR remains?",
+    "options": [
+      "About 44%",
+      "Exactly 50%",
+      "About 57%",
+      "About 230%"
+    ],
+    "why": [
+      "The ratio is 2 raised to −1.2, approximately 0.435.",
+      "That assumes an exponent of −1 rather than −1.2.",
+      "This is the proportion lost rather than remaining.",
+      "A positive exponent would reverse the relationship."
+    ],
+    "sources": [
+      [
+        "eGFR Equations for Adults - NIDDK",
+        "https://www.niddk.nih.gov/research-funding/research-programs/kidney-clinical-research-epidemiology/laboratory/glomerular-filtration-rate-equations/adults"
+      ]
+    ]
+  },
+  {
+    "id": "XC010",
+    "area": "Chemistry",
+    "lessonId": "chem-cardiac",
+    "topic": "Residual lipoprotein cholesterol",
+    "level": "Application",
+    "stem": "Direct LDL-C is 90, total cholesterol 232 and HDL-C 42 mg/dL. What estimated cholesterol remains outside HDL and LDL?",
+    "options": [
+      "100 mg/dL",
+      "190 mg/dL",
+      "142 mg/dL",
+      "48 mg/dL"
+    ],
+    "why": [
+      "232 − 42 − 90 = 100 mg/dL residual cholesterol.",
+      "This retains LDL within non-HDL cholesterol.",
+      "This retains HDL cholesterol.",
+      "Subtracting HDL from LDL ignores total cholesterol."
+    ],
+    "sources": [
+      [
+        "ESC/EAS · Dyslipidaemias",
+        "https://academic.oup.com/eurheartj/article/41/1/111/5556353"
+      ]
+    ]
+  },
+  {
+    "id": "XC011",
+    "area": "Chemistry",
+    "lessonId": "chem-cardiac",
+    "topic": "Serial change conventions",
+    "level": "Challenge",
+    "stem": "A protocol flags an absolute rise ≥8 ng/L and requires a value above 15 ng/L. Which series meets both criteria?",
+    "table": [
+      [
+        "Series",
+        "Start",
+        "End"
+      ],
+      [
+        "A",
+        "3",
+        "13"
+      ],
+      [
+        "B",
+        "14",
+        "22"
+      ],
+      [
+        "C",
+        "82",
+        "88"
+      ],
+      [
+        "D",
+        "31",
+        "20"
+      ]
+    ],
+    "options": [
+      "B",
+      "A",
+      "C",
+      "D"
+    ],
+    "why": [
+      "22 − 14 = 8 ng/L and 22 exceeds 15.",
+      "The rise is 10, but the peak is only 13.",
+      "Both values are high but the rise is 6.",
+      "This is a fall of 11 rather than a rise."
+    ],
+    "sources": [
+      [
+        "ACC · High-sensitivity troponin",
+        "https://www.acc.org/latest-in-cardiology/ten-points-to-remember/2022/07/14/18/12/high-sensitivity-ctn-and-2021-chest-pain"
+      ]
+    ]
+  },
+  {
+    "id": "XC012",
+    "area": "Chemistry",
+    "lessonId": "chem-cardiac",
+    "topic": "Unit reconciliation",
+    "level": "Challenge",
+    "stem": "The same troponin I assay now reports ng/L. A protocol flags rises of at least 5 ng/L. Compare a previous 0.038 ng/mL with a current 40 ng/L. Which conclusion follows?",
+    "options": [
+      "Rise of 2 ng/L, below the flag",
+      "Rise of 39.962 ng/L, above the flag",
+      "Rise of 38 ng/L, above the flag",
+      "Fall of 2 ng/L, below the flag"
+    ],
+    "why": [
+      "0.038 ng/mL × 1,000 = 38 ng/L. The rise is 40 − 38 = 2 ng/L.",
+      "Direct subtraction mixes millilitres with litres.",
+      "This is the converted initial concentration.",
+      "The earlier value is 38 ng/L, so the later value is higher."
+    ],
+    "sources": [
+      [
+        "ACC · High-sensitivity troponin",
+        "https://www.acc.org/latest-in-cardiology/ten-points-to-remember/2022/07/14/18/12/high-sensitivity-ctn-and-2021-chest-pain"
+      ]
+    ]
+  },
+  {
+    "id": "XC013",
+    "area": "Chemistry",
+    "lessonId": "chem-calcium",
+    "topic": "Protein binding and ventilation",
+    "level": "Application",
+    "stem": "During an acute panic episode, pH rises from 7.39 to 7.56. Total calcium stays normal while tingling develops. Which paired change is expected?",
+    "options": [
+      "More albumin binding, less free calcium",
+      "Less albumin binding, more free calcium",
+      "More albumin binding, higher total calcium",
+      "Less albumin binding, lower free calcium"
+    ],
+    "why": [
+      "Alkalemia exposes additional binding sites, lowering ionized calcium.",
+      "This direction favors acidemia.",
+      "Redistribution alone leaves total calcium unchanged.",
+      "Reduced binding would release calcium."
+    ],
+    "sources": [
+      [
+        "Mayo Clinic Laboratories · Calcium, Ionized, Serum",
+        "https://www.mayocliniclabs.com/test-catalog/Overview/8378"
+      ]
+    ]
+  },
+  {
+    "id": "XC014",
+    "area": "Chemistry",
+    "lessonId": "chem-calcium",
+    "topic": "Mineralocorticoid differential",
+    "level": "Challenge",
+    "stem": "Two untreated patients have sustained high aldosterone. Which profile more strongly supports renin-independent secretion?",
+    "table": [
+      [
+        "Finding",
+        "A",
+        "B"
+      ],
+      [
+        "Renin",
+        "High",
+        "Suppressed"
+      ],
+      [
+        "Blood pressure",
+        "Low",
+        "High"
+      ],
+      [
+        "Potassium",
+        "Normal",
+        "Low"
+      ]
+    ],
+    "options": [
+      "B, because renin is suppressed",
+      "A, because renin is elevated",
+      "A, because pressure is low",
+      "Both equally, given high aldosterone"
+    ],
+    "why": [
+      "High aldosterone despite suppressed renin suggests autonomous production.",
+      "High renin can appropriately drive aldosterone.",
+      "Hypotension provides a stimulus to the renin pathway.",
+      "The upstream signal distinguishes their physiology."
+    ],
+    "sources": [
+      [
+        "Primary Aldosteronism",
+        "https://www.endocrine.org/clinical-practice-guidelines/primary-aldosteronism-2"
+      ],
+      [
+        "Primary Adrenal Insufficiency Guideline Resources",
+        "https://www.endocrine.org/clinical-practice-guidelines/primary-adrenal-insufficiency"
+      ]
+    ]
+  },
+  {
+    "id": "XC015",
+    "area": "Chemistry",
+    "lessonId": "chem-calcium",
+    "topic": "Suppression of endogenous PTH",
+    "level": "Challenge",
+    "stem": "An adult has hypercalcemia with suppressed PTH and low PTHrP. Imaging raises concern for bone metastases. Which conclusion is justified?",
+    "options": [
+      "Malignancy remains possible",
+      "The negative peptide excludes malignancy",
+      "Primary hyperparathyroidism is confirmed",
+      "PTHrP excess is proven by the calcium"
+    ],
+    "why": [
+      "A low PTHrP weakens one humoral mechanism but cannot exclude local tumour-related bone destruction.",
+      "PTHrP is unsuitable as a general cancer exclusion test.",
+      "Suppressed PTH argues against autonomous parathyroid secretion.",
+      "High calcium does not identify the mechanism by itself."
+    ],
+    "sources": [
+      [
+        "PTHRP - Overview: Parathyroid Hormone-Related Peptide, Plasma",
+        "https://www.mayocliniclabs.com/test-catalog/Overview/81774"
+      ],
+      [
+        "Hypercalcemia and Hypocalcemia - Vitamin D Testing | Choose the Right Test",
+        "https://arupconsult.com/content/hypercalcemia-hypocalcemia"
+      ]
+    ]
+  },
+  {
+    "id": "XC016",
+    "area": "Chemistry",
+    "lessonId": "chem-pituitary",
+    "topic": "Thyroid assay comparison",
+    "level": "Application",
+    "stem": "An asymptomatic patient has these paired results. A reference separation method confirms normal free T4. Which inference fits?",
+    "table": [
+      [
+        "Measurement",
+        "Platform A",
+        "Platform B"
+      ],
+      [
+        "Free T4",
+        "High",
+        "Normal"
+      ],
+      [
+        "TSH",
+        "Normal",
+        "Normal"
+      ]
+    ],
+    "options": [
+      "Method-specific free T4 interference",
+      "Sustained primary thyrotoxicosis",
+      "Global pituitary failure",
+      "Identical calibration bias on both methods"
+    ],
+    "why": [
+      "An independent method supports platform B despite platform A's elevation.",
+      "TSH is unsuppressed and reference free T4 is normal.",
+      "There is no confirmed target hormone deficiency.",
+      "The discrepant results argue against shared bias."
+    ],
+    "sources": [
+      [
+        "Analytical Considerations in the Evaluation of Thyroid Function | Choose the Right Test",
+        "https://arupconsult.com/content/analytical-considerations-evaluation-thyroid-function"
+      ]
+    ]
+  },
+  {
+    "id": "XC017",
+    "area": "Chemistry",
+    "lessonId": "chem-pituitary",
+    "topic": "Dilution recovery",
+    "level": "Challenge",
+    "stem": "A large pituitary lesion prompts a prolactin dilution study. Neat prolactin is 42 ng/mL. A 1-in-100 dilution reads 39 ng/mL before correction. What follows?",
+    "options": [
+      "Marked underestimation in neat serum",
+      "Acceptable linearity around 40 ng/mL",
+      "True value near 0.39 ng/mL",
+      "Proof of isolated stalk compression"
+    ],
+    "why": [
+      "39 × 100 = 3,900 ng/mL. The discordance supports antigen excess.",
+      "A proportional diluted reading should be 0.42 ng/mL.",
+      "Correct by multiplication rather than division.",
+      "Marked corrected elevation challenges a modest stalk effect."
+    ],
+    "sources": [
+      [
+        "Endocrine Society · Hyperprolactinemia",
+        "https://academic.oup.com/jcem/article/96/2/273/2709487"
+      ]
+    ]
+  },
+  {
+    "id": "XC018",
+    "area": "Chemistry",
+    "lessonId": "chem-pituitary",
+    "topic": "Thyroid monitoring after pituitary injury",
+    "level": "Challenge",
+    "stem": "A patient with established central hypothyroidism receives replacement. TSH is suppressed but free T4 remains low. Which interpretation is strongest?",
+    "options": [
+      "TSH alone cannot identify excess replacement",
+      "Suppressed TSH proves thyrotoxicosis",
+      "Free T4 is irrelevant during replacement",
+      "Primary thyroid autonomy explains both findings"
+    ],
+    "why": [
+      "Central TSH output is unreliable and free T4 remains low.",
+      "The damaged axis cannot provide normal feedback.",
+      "It provides direct information when TSH is unreliable.",
+      "Autonomy would tend to increase circulating hormone."
+    ],
+    "sources": [
+      [
+        "Hypothyroidism | Choose the Right Test",
+        "https://arupconsult.com/content/hypothyroidism"
+      ]
+    ]
+  },
+  {
+    "id": "XC019",
+    "area": "Chemistry",
+    "lessonId": "chem-hepatic",
+    "topic": "Persistent direct fraction",
+    "level": "Application",
+    "stem": "Weeks after relief of prolonged biliary obstruction, direct bilirubin declines slowly despite restored flow. Which species can persist with albumin?",
+    "options": [
+      "Delta bilirubin",
+      "Unconjugated bilirubin alone",
+      "Urinary urobilinogen",
+      "Free biliverdin"
+    ],
+    "why": [
+      "Conjugated bilirubin covalently linked to albumin clears with the protein.",
+      "Reversible binding does not explain persistent direct reactivity.",
+      "This downstream metabolite differs from direct bilirubin.",
+      "This heme intermediate does not account for albumin-linked direct bilirubin."
+    ],
+    "sources": [
+      [
+        "BILID - Overview: Bilirubin, Direct, Serum",
+        "https://www.mayocliniclabs.com/test-catalog/overview/81787"
+      ]
+    ]
+  },
+  {
+    "id": "XC020",
+    "area": "Chemistry",
+    "lessonId": "chem-hepatic",
+    "topic": "Different upper limits",
+    "level": "Challenge",
+    "stem": "An adult with typical pain has no imaging. Does the enzyme criterion count once, twice or neither?",
+    "table": [
+      [
+        "Test",
+        "Value",
+        "Upper limit"
+      ],
+      [
+        "Amylase",
+        "320",
+        "120"
+      ],
+      [
+        "Lipase",
+        "210",
+        "60"
+      ]
+    ],
+    "options": [
+      "Once, from lipase",
+      "Twice, from both enzymes",
+      "Neither, because results disagree",
+      "Once, from amylase"
+    ],
+    "why": [
+      "210/60 = 3.5 and 320/120 ≈ 2.67. Either qualifying enzyme contributes one criterion.",
+      "The enzyme criterion is shared and amylase is subthreshold.",
+      "Both enzymes need not exceed the threshold.",
+      "A larger raw value does not imply a larger fold elevation."
+    ],
+    "sources": [
+      [
+        "Acute Pancreatitis | Choose the Right Test",
+        "https://arupconsult.com/content/pancreatitis-acute"
+      ]
+    ]
+  },
+  {
+    "id": "XC021",
+    "area": "Chemistry",
+    "lessonId": "chem-hepatic",
+    "topic": "Disproportionate AST",
+    "level": "Challenge",
+    "stem": "After a seizure, AST is 420, ALT 75 and CK 24,000 U/L with normal bilirubin and ALP. What weakens attribution to alcohol based on AST/ALT alone?",
+    "options": [
+      "Substantial skeletal muscle injury",
+      "Low CK relative to AST",
+      "Normal bilirubin excludes liver injury",
+      "An AST/ALT ratio below one"
+    ],
+    "why": [
+      "The seizure and marked CK elevation provide a nonhepatic AST source.",
+      "CK is markedly increased.",
+      "Hepatocyte injury can occur without elevated bilirubin.",
+      "420/75 = 5.6, clearly above one."
+    ],
+    "sources": [
+      [
+        "How to approach elevated liver enzymes? | AASLD",
+        "https://www.aasld.org/liver-fellow-network/core-series/back-basics/how-approach-elevated-liver-enzymes"
+      ],
+      [
+        "Mayo Clinic Laboratories · Creatine Kinase (CK), Serum",
+        "https://www.mayocliniclabs.com/test-catalog/overview/8336"
+      ]
+    ]
+  },
+  {
+    "id": "XC022",
+    "area": "Chemistry",
+    "lessonId": "chem-protein",
+    "topic": "Interpreting ratios with renal failure",
+    "level": "Application",
+    "stem": "In advanced renal impairment both free chains rise markedly and proportionally. The ratio remains within the laboratory’s renal interval. What is the most conservative inference?",
+    "options": [
+      "Reduced clearance could explain both",
+      "Two separate clones are confirmed",
+      "A normal ratio excludes plasma cell disease",
+      "Preferential lambda secretion is proven"
+    ],
+    "why": [
+      "Renal retention can increase both chains without strong restriction.",
+      "Dual elevation alone does not establish biclonality.",
+      "Other tests and clinical findings still matter.",
+      "The ratio shows no disproportionate lambda increase."
+    ],
+    "sources": [
+      [
+        "Kappa/Lambda Quantitative Free Light Chain With Ratio, Serum | Test Fact Sheet",
+        "https://arupconsult.com/ati/kappalambda-quantitative-free-light-chain-ratio-serum"
+      ]
+    ]
+  },
+  {
+    "id": "XC023",
+    "area": "Chemistry",
+    "lessonId": "chem-protein",
+    "topic": "Binding reserve",
+    "level": "Challenge",
+    "stem": "Serum iron is 45 µg/dL and unsaturated iron binding capacity is 255 µg/dL. Find transferrin saturation.",
+    "options": [
+      "15%",
+      "18%",
+      "85%",
+      "21%"
+    ],
+    "why": [
+      "Total capacity = 45 + 255 = 300 µg/dL. Saturation = 45/300 × 100.",
+      "This divides by unoccupied capacity alone.",
+      "This is the unoccupied fraction.",
+      "Subtracting occupied from unoccupied capacity gives the wrong denominator."
+    ],
+    "sources": [
+      [
+        "Iron Deficiency Anemia | Choose the Right Test",
+        "https://arupconsult.com/content/iron-deficiency-anemia"
+      ],
+      [
+        "Mayo Clinic Laboratories · Serum iron and total iron-binding capacity",
+        "https://www.mayocliniclabs.com/test-catalog/overview/621385"
+      ]
+    ]
+  },
+  {
+    "id": "XC024",
+    "area": "Chemistry",
+    "lessonId": "chem-protein",
+    "topic": "Serial dilution effect",
+    "level": "Challenge",
+    "stem": "After substantial IV fluid, albumin and a known monoclonal peak fall together. Which ratio best tests whether the peak fell disproportionately to albumin?",
+    "table": [
+      [
+        "g/dL",
+        "Before",
+        "After"
+      ],
+      [
+        "Albumin",
+        "4.0",
+        "3.2"
+      ],
+      [
+        "Peak",
+        "2.0",
+        "1.6"
+      ]
+    ],
+    "options": [
+      "Peak/albumin stays 0.50",
+      "Peak/albumin falls to 0.40",
+      "Peak/albumin rises to 0.625",
+      "Peak/albumin doubles to 1.0"
+    ],
+    "why": [
+      "2/4 = 1.6/3.2 = 0.50. Both fall 20%, compatible with dilution.",
+      "That mixes follow-up peak with baseline albumin.",
+      "That mixes baseline peak with follow-up albumin.",
+      "The peak remains half of albumin."
+    ],
+    "sources": [
+      [
+        "Plasma Cell Dyscrasias | Choose the Right Test",
+        "https://arupconsult.com/content/plasma-cell-dyscrasias"
+      ]
+    ]
+  },
+  {
+    "id": "XC025",
+    "area": "Chemistry",
+    "lessonId": "chem-toxicology",
+    "topic": "Co-oximetry fractions",
+    "level": "Application",
+    "stem": "A report lists oxyhemoglobin 73%, deoxyhemoglobin 2%, COHb 24% and methemoglobin 1%. Functional saturation uses oxy/(oxy + deoxy). Why can this look reassuring?",
+    "options": [
+      "It gives 97% by excluding dyshemoglobins",
+      "It gives 73% by including COHb",
+      "It gives 75% by adding deoxyhemoglobin",
+      "It gives 98% by counting COHb as oxygen"
+    ],
+    "why": [
+      "73/75 × 100 ≈ 97%, although only 73% of all hemoglobin carries oxygen.",
+      "73% is fractional oxyhemoglobin.",
+      "75% is the functional denominator.",
+      "COHb is excluded from this formula."
+    ],
+    "sources": [
+      [
+        "Clinical Guidance for Carbon Monoxide Poisoning Following Disasters and Severe Weather | Carbon Monoxide Poisoning | CDC",
+        "https://www.cdc.gov/carbon-monoxide/hcp/clinical-guidance/index.html"
+      ],
+      [
+        "Radiometer · Co-oximetry and oxygen fractions",
+        "https://acutecaretesting.org/-/media/acutecaretesting/files/pdf/to-coox-or-not-to-coox.pdf#page=4"
+      ]
+    ]
+  },
+  {
+    "id": "XC026",
+    "area": "Chemistry",
+    "lessonId": "chem-toxicology",
+    "topic": "Urine dilution",
+    "level": "Challenge",
+    "stem": "Two urine samples contain the same confirmed metabolite. Which shows greater metabolite per unit creatinine?",
+    "table": [
+      [
+        "Measurement",
+        "First",
+        "Second"
+      ],
+      [
+        "Metabolite, ng/mL",
+        "180",
+        "120"
+      ],
+      [
+        "Creatinine, mg/dL",
+        "120",
+        "40"
+      ]
+    ],
+    "options": [
+      "Second, twofold higher",
+      "First, 1.5-fold higher",
+      "Second, threefold higher",
+      "Both equivalent"
+    ],
+    "why": [
+      "120/40 = 3 versus 180/120 = 1.5 in common scaled units.",
+      "This compares concentrations without dilution adjustment.",
+      "Threefold describes the creatinine change alone.",
+      "Metabolite fell less than creatinine."
+    ],
+    "sources": [
+      [
+        "Drug Testing | Choose the Right Test",
+        "https://arupconsult.com/content/drug-testing"
+      ],
+      [
+        "Mayo Clinic Laboratories · Urinary creatinine",
+        "https://www.mayocliniclabs.com/test-catalog/overview/614427"
+      ]
+    ]
+  },
+  {
+    "id": "XC027",
+    "area": "Chemistry",
+    "lessonId": "chem-toxicology",
+    "topic": "Alcohol biomarkers and timing",
+    "level": "Challenge",
+    "stem": "A monitoring program needs evidence of substantial alcohol exposure during the preceding several weeks. Blood ethanol is undetectable, urine EtG is negative and GGT is high. Which additional result best addresses the requested window?",
+    "options": [
+      "Whole-blood phosphatidylethanol",
+      "Repeat serum ethanol immediately",
+      "Urine ethyl sulfate alone",
+      "Concurrent alanine aminotransferase"
+    ],
+    "why": [
+      "PEth is directly linked to ethanol exposure and can persist beyond the usual urine EtG window.",
+      "Parent ethanol has a much shorter detection window.",
+      "This metabolite also targets a relatively recent exposure interval.",
+      "Liver injury markers lack specificity for alcohol exposure."
+    ],
+    "sources": [
+      [
+        "Alcohol Use Biomarkers | Choose the Right Test",
+        "https://arupconsult.com/content/alcohol-abuse"
+      ]
+    ]
+  },
+  {
+    "id": "XC028",
+    "area": "Chemistry",
+    "lessonId": "chem-tdm",
+    "topic": "Apparent accumulation",
+    "level": "Application",
+    "stem": "Lithium monitoring specifies 12 hours after dosing. The dose is unchanged. Which pair permits the cleanest trend comparison?",
+    "table": [
+      [
+        "Visit",
+        "Hours after dose",
+        "mmol/L"
+      ],
+      [
+        "A",
+        "12",
+        "0.7"
+      ],
+      [
+        "B",
+        "3",
+        "1.2"
+      ],
+      [
+        "C",
+        "12",
+        "0.8"
+      ]
+    ],
+    "options": [
+      "A and C",
+      "A and B",
+      "B and C",
+      "All visits equally"
+    ],
+    "why": [
+      "Both meet the timing convention and differ by 0.1 mmol/L.",
+      "B is early and may look higher from timing.",
+      "Unequal sampling phases confound the apparent fall.",
+      "An unchanged dose does not eliminate phase differences."
+    ],
+    "sources": [
+      [
+        "Mayo Clinic Laboratories · Lithium, Serum",
+        "https://www.mayocliniclabs.com/test-catalog/overview/37046"
+      ]
+    ]
+  },
+  {
+    "id": "XC029",
+    "area": "Chemistry",
+    "lessonId": "chem-tdm",
+    "topic": "Valproate binding capacity",
+    "level": "Challenge",
+    "stem": "An adult with severe hypoalbuminemia develops sedation. The laboratory provides these paired trough results. Which inference best integrates concentration and binding?",
+    "options": [
+      "Free fraction near 36% with elevated free drug",
+      "Free fraction near 28% within range",
+      "Bound fraction near 36% with deficient exposure",
+      "Total exposure above the supplied interval"
+    ],
+    "why": [
+      "28/78 × 100 ≈ 36%. Reduced binding can conceal excess active exposure behind an ordinary total.",
+      "Free mass concentration is not itself a percentage, and 28 exceeds 25.",
+      "Bound drug is 78 − 28 = 50 mg/L, approximately 64% of total.",
+      "78 lies inside the stated total interval."
+    ],
+    "sources": [
+      [
+        "VALPG - Overview: Valproic Acid, Free and Total, Serum",
+        "https://www.mayocliniclabs.com/test-catalog/Overview/37067"
+      ]
+    ],
+    "table": [
+      [
+        "Valproate",
+        "Measured",
+        "Local interval"
+      ],
+      [
+        "Total, mg/L",
+        "78",
+        "50–100"
+      ],
+      [
+        "Free, mg/L",
+        "28",
+        "5–25"
+      ]
+    ]
+  },
+  {
+    "id": "XC030",
+    "area": "Chemistry",
+    "lessonId": "chem-tdm",
+    "topic": "Loss of clearance",
+    "level": "Challenge",
+    "stem": "A model assumes constant first-order clearance and fixed daily systemic input. Clearance falls from 6 to 4 L/h. How should mean steady-state concentration change?",
+    "options": [
+      "Increase by 50%",
+      "Decrease by 33%",
+      "Increase by 33%",
+      "Remain unchanged"
+    ],
+    "why": [
+      "Concentration varies inversely with clearance. The ratio is 6/4 = 1.5.",
+      "This is the clearance change itself.",
+      "Use new clearance in the denominator of the exposure ratio.",
+      "Fixed input cannot offset slower removal."
+    ],
+    "sources": [
+      [
+        "Emergency Toxicology | Choose the Right Test",
+        "https://arupconsult.com/content/emergency-toxicology"
+      ],
+      [
+        "Pharmacodynamic principles and target concentration intervention",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6989251/"
+      ]
+    ]
+  },
+  {
+    "id": "XC031",
+    "area": "Chemistry",
+    "lessonId": "chem-pathways",
+    "topic": "Porphyrin fractions",
+    "level": "Application",
+    "stem": "A patient with painful immediate sunlight sensitivity has markedly increased erythrocyte protoporphyrin, predominantly metal-free, with little urinary porphyrin elevation. Which disorder fits?",
+    "options": [
+      "Erythropoietic protoporphyria",
+      "Porphyria cutanea tarda",
+      "Acute intermittent porphyria",
+      "Simple iron-restricted erythropoiesis"
+    ],
+    "why": [
+      "Metal-free protoporphyrin accumulates in red cells and is poorly water soluble.",
+      "Urinary highly carboxylated porphyrins typically increase.",
+      "The characteristic presentation is neurovisceral without cutaneous photosensitivity.",
+      "Iron restriction more often increases zinc-bound protoporphyrin."
+    ],
+    "sources": [
+      [
+        "Porphyrias | Choose the Right Test",
+        "https://arupconsult.com/content/porphyrias"
+      ],
+      [
+        "Mayo Clinic Laboratories · Porphyrins Evaluation, Washed Erythrocytes",
+        "https://www.mayocliniclabs.com/test-catalog/Overview/31893"
+      ]
+    ]
+  },
+  {
+    "id": "XC032",
+    "area": "Chemistry",
+    "lessonId": "chem-pathways",
+    "topic": "Urinary normalization",
+    "level": "Challenge",
+    "stem": "Paired PBG results are available during equally symptomatic episodes. Which has the higher PBG per gram creatinine?",
+    "table": [
+      [
+        "Analyte",
+        "Episode A",
+        "Episode B"
+      ],
+      [
+        "PBG, mg/L",
+        "12",
+        "8"
+      ],
+      [
+        "Creatinine, g/L",
+        "2",
+        "0.5"
+      ]
+    ],
+    "options": [
+      "B at 16 mg/g",
+      "A at 24 mg/g",
+      "A at 12 mg/g",
+      "B at 4 mg/g"
+    ],
+    "why": [
+      "8/0.5 = 16 versus 12/2 = 6 mg/g.",
+      "This multiplies rather than divides.",
+      "A has 2 g creatinine per litre.",
+      "A dilute denominator increases the normalized result."
+    ],
+    "sources": [
+      [
+        "Mayo Clinic Laboratories · PBGU",
+        "https://www.mayocliniclabs.com/test-catalog/Overview/82068"
+      ]
+    ]
+  },
+  {
+    "id": "XC033",
+    "area": "Chemistry",
+    "lessonId": "chem-pathways",
+    "topic": "Sulfur pathway localization",
+    "level": "Challenge",
+    "stem": "A child has lens displacement, marked hyperhomocysteinemia, high methionine and normal methylmalonic acid. Which defect best fits?",
+    "options": [
+      "Cystathionine beta-synthase deficiency",
+      "A remethylation defect",
+      "Combined cobalamin processing defect",
+      "Branched-chain ketoacid dehydrogenase deficiency"
+    ],
+    "why": [
+      "Impaired transsulfuration permits both homocysteine and methionine accumulation.",
+      "That tends to lower methionine.",
+      "Methylmalonic acid would often rise and methionine fall.",
+      "The expected amino acid pattern involves branched chains."
+    ],
+    "sources": [
+      [
+        "CMMPS - Overview: Cobalamin, Methionine, and Methylmalonic Acid Pathways, Serum",
+        "https://www.mayocliniclabs.com/test-catalog/Overview/606111"
+      ]
+    ]
+  },
+  {
+    "id": "XC034",
+    "area": "Chemistry",
+    "lessonId": "chem-integrity",
+    "topic": "Sample identity and gas equilibrium",
+    "level": "Application",
+    "stem": "Two contemporaneous records have become separated. The chemistry total CO₂ is 13 mmol/L. Which arterial record more closely fits it using total CO₂ ≈ bicarbonate + 0.03 × PCO₂, allowing 2 mmol/L difference?",
+    "options": [
+      "J, predicted total about 12.8",
+      "K, predicted total about 23.1",
+      "Both, since PCO₂ is below 40",
+      "Neither, because arterial bicarbonate must equal total CO₂"
+    ],
+    "why": [
+      "12 + 0.03 × 26 = 12.78 mmol/L, within tolerance. Numerical consistency alone cannot establish identity.",
+      "22 + 1.11 = 23.11 mmol/L, well above the chemistry result.",
+      "The bicarbonate difference precludes both matching.",
+      "Dissolved gas and specimen differences permit a modest discrepancy."
+    ],
+    "sources": [
+      [
+        "Fundamentals of Arterial Blood Gas Interpretation",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9416819/"
+      ]
+    ],
+    "table": [
+      [
+        "Record",
+        "Bicarbonate, mmol/L",
+        "PCO₂, mmHg"
+      ],
+      [
+        "J",
+        "12",
+        "26"
+      ],
+      [
+        "K",
+        "22",
+        "37"
+      ]
+    ]
+  },
+  {
+    "id": "XC035",
+    "area": "Chemistry",
+    "lessonId": "chem-integrity",
+    "topic": "Pressure and hemoglobin",
+    "level": "Challenge",
+    "stem": "Arterial PO₂ is 96 mmHg in two samples. Hemoglobin is 15 versus 7.5 g/dL at identical oxyhemoglobin fractions. How does the second sample’s hemoglobin-bound oxygen compare?",
+    "options": [
+      "About half as much",
+      "About twice as much",
+      "The same amount",
+      "Essentially zero"
+    ],
+    "why": [
+      "At equal saturation, bound oxygen scales with hemoglobin. 7.5/15 = 0.5.",
+      "Lower hemoglobin reduces carrying capacity.",
+      "Equal PO₂ describes dissolved oxygen.",
+      "Substantial hemoglobin remains available."
+    ],
+    "sources": [
+      [
+        "Preanalytical considerations in blood gas analysis",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3900096/"
+      ],
+      [
+        "Clinical Guidance for Carbon Monoxide Poisoning Following Disasters and Severe Weather | Carbon Monoxide Poisoning | CDC",
+        "https://www.cdc.gov/carbon-monoxide/hcp/clinical-guidance/index.html"
+      ],
+      [
+        "Radiometer · Co-oximetry and oxygen fractions",
+        "https://acutecaretesting.org/-/media/acutecaretesting/files/pdf/to-coox-or-not-to-coox.pdf#page=4"
+      ]
+    ]
+  },
+  {
+    "id": "XC036",
+    "area": "Chemistry",
+    "lessonId": "chem-integrity",
+    "topic": "Arterial oxygen content",
+    "level": "Challenge",
+    "stem": "An anemic adult has the results below. Use 1.34 mL O₂ per gram of fully saturated hemoglobin and a dissolved coefficient of 0.003 mL O₂/dL per mm Hg. Estimate arterial oxygen content.",
+    "options": [
+      "13.03 mL O₂/dL",
+      "12.73 mL O₂/dL",
+      "13.70 mL O₂/dL",
+      "0.30 mL O₂/dL"
+    ],
+    "why": [
+      "Add bound and dissolved oxygen. The bound contribution is 1.34 × 10 × 0.95 = 12.73. The dissolved contribution is 0.003 × 100 = 0.30. Together they give 13.03 mL/dL.",
+      "This counts only oxygen carried by hemoglobin and omits the dissolved contribution.",
+      "This assumes all binding sites carry oxygen. Use the measured saturation as a fraction.",
+      "This is the dissolved component alone. Even in this anemic sample most oxygen is carried by hemoglobin."
+    ],
+    "sources": [
+      [
+        "Monitoring of tissue oxygenation",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5775968/"
+      ]
+    ],
+    "table": [
+      [
+        "Measurement",
+        "Result"
+      ],
+      [
+        "Hemoglobin",
+        "10.0 g/dL"
+      ],
+      [
+        "Oxygen saturation",
+        "95%"
+      ],
+      [
+        "PaO₂",
+        "100 mm Hg"
+      ]
+    ]
+  },
+  {
+    "id": "XC037",
+    "area": "Chemistry",
+    "lessonId": "chem-enzymes",
+    "topic": "Transmittance calibration",
+    "level": "Application",
+    "stem": "Light transmission falls from 50% to 25% at constant path length with negligible blank. Using A = −log₁₀T, what happened to concentration?",
+    "options": [
+      "Doubled",
+      "Halved",
+      "Quadrupled",
+      "Rose by 25%"
+    ],
+    "why": [
+      "Absorbance rises from 0.301 to 0.602. Concentration follows absorbance.",
+      "Transmission halves while absorption increases.",
+      "The absorbance ratio is 2, not 4.",
+      "Percentage point change in transmission is nonlinear with concentration."
+    ],
+    "sources": [
+      [
+        "IUPAC - Beer–Lambert law (B00626)",
+        "https://goldbook.iupac.org/terms/view/B00626"
+      ]
+    ]
+  },
+  {
+    "id": "XC038",
+    "area": "Chemistry",
+    "lessonId": "chem-enzymes",
+    "topic": "Activity versus mass",
+    "level": "Challenge",
+    "stem": "ACE activity falls substantially after starting an ACE inhibitor, with stable clinical findings. What does this change establish?",
+    "options": [
+      "Lower measured catalytic capacity",
+      "A matching decrease in ACE protein",
+      "Resolution of granulomatous disease",
+      "Higher ACE synthesis is proven"
+    ],
+    "why": [
+      "An inhibitor can reduce conversion without reducing enzyme mass.",
+      "Activity cannot establish a proportional protein change.",
+      "Medication effects complicate that inference.",
+      "Neither synthesis nor degradation was measured."
+    ],
+    "sources": [
+      [
+        "Mayo Clinic Laboratories · Angiotensin Converting Enzyme, Serum",
+        "https://www.mayocliniclabs.com/test-catalog/Overview/603622"
+      ]
+    ]
+  },
+  {
+    "id": "XC039",
+    "area": "Chemistry",
+    "lessonId": "chem-enzymes",
+    "topic": "Reaction-volume scaling",
+    "level": "Challenge",
+    "stem": "An assay converts 0.018 µmol in 90 seconds using 40 µL serum. What serum activity follows with constant rate and zero blank?",
+    "options": [
+      "300 U/L",
+      "450 U/L",
+      "200 U/L",
+      "30 U/L"
+    ],
+    "why": [
+      "0.018/1.5 = 0.012 U. Divide by 0.000040 L to obtain 300 U/L.",
+      "This treats 90 seconds as one minute.",
+      "This divides by 1.5 twice.",
+      "This assumes a tenfold larger specimen volume."
+    ],
+    "sources": [
+      [
+        "IUPAC - international unit (I03114)",
+        "https://goldbook.iupac.org/terms/view/I03114"
+      ]
+    ]
+  },
+  {
+    "id": "XC040",
+    "area": "Chemistry",
+    "lessonId": "chem-nitrogen",
+    "topic": "Urate clearance",
+    "level": "Application",
+    "stem": "With plasma urate stable at 8 mg/dL, which interval shows greater urate clearance?",
+    "table": [
+      [
+        "Interval",
+        "Urine urate",
+        "Urine flow"
+      ],
+      [
+        "A",
+        "40 mg/dL",
+        "1 mL/min"
+      ],
+      [
+        "B",
+        "24 mg/dL",
+        "2 mL/min"
+      ]
+    ],
+    "options": [
+      "B at 6 mL/min",
+      "A at 5 mL/min",
+      "A at 40 mL/min",
+      "B at 3 mL/min"
+    ],
+    "why": [
+      "24 × 2/8 = 6 compared with 40 × 1/8 = 5 mL/min.",
+      "This value is accurate but lower than B.",
+      "Divide the product by plasma concentration.",
+      "The concentration ratio must be multiplied by urine flow."
+    ],
+    "sources": [
+      [
+        "Mayo Clinic Laboratories · Uric Acid, Serum",
+        "https://www.mayocliniclabs.com/test-catalog/overview/8440"
+      ],
+      [
+        "Mayo Clinic Laboratories · Uric Acid, 24 Hour, Urine",
+        "https://www.mayocliniclabs.com/test-catalog/overview/614044"
+      ],
+      [
+        "Mayo Clinic Laboratories · Creatinine Clearance, Serum and 24-Hour Urine",
+        "https://www.mayocliniclabs.com/test-catalog/overview/615813"
+      ]
+    ]
+  },
+  {
+    "id": "XC041",
+    "area": "Chemistry",
+    "lessonId": "chem-nitrogen",
+    "topic": "Comparing urea reports",
+    "level": "Challenge",
+    "stem": "A referral note lists urea 10 mmol/L and creatinine 1.4 mg/dL. Using 28 mg nitrogen per mmol urea, calculate the conventional BUN/creatinine ratio.",
+    "options": [
+      "20",
+      "7.1",
+      "42.9",
+      "200"
+    ],
+    "why": [
+      "10 × 28 = 280 mg/L = 28 mg/dL BUN. Divide by 1.4.",
+      "This divides values in incompatible units.",
+      "This uses total urea mass instead of nitrogen mass.",
+      "This retains BUN in mg/L."
+    ],
+    "sources": [
+      [
+        "Mayo Clinic Laboratories · Blood Urea Nitrogen (BUN), Serum",
+        "https://www.mayocliniclabs.com/test-catalog/Overview/81793"
+      ]
+    ]
+  },
+  {
+    "id": "XC042",
+    "area": "Chemistry",
+    "lessonId": "chem-nitrogen",
+    "topic": "Opposing clearance biases",
+    "level": "Challenge",
+    "stem": "A complete creatinine clearance would exceed measured GFR by 20% due to secretion. A missed void removes 25% of urinary creatinine from the calculation. How does reported clearance compare with measured GFR?",
+    "options": [
+      "10% below",
+      "5% below",
+      "20% above",
+      "25% below"
+    ],
+    "why": [
+      "1.20 × 0.75 = 0.90 times GFR.",
+      "The effects multiply because the loss applies to the larger amount.",
+      "This ignores the missed void.",
+      "This ignores the secreted contribution."
+    ],
+    "sources": [
+      [
+        "Mayo Clinic Laboratories · Creatinine Clearance, Serum and 24-Hour Urine",
+        "https://www.mayocliniclabs.com/test-catalog/overview/615813"
+      ]
+    ]
+  },
+  {
+    "id": "XC043",
+    "area": "Chemistry",
+    "lessonId": "chem-water",
+    "topic": "Serial treatment data",
+    "level": "Application",
+    "stem": "During hyperglycemia recovery, sodium rises from 130 to 136 mmol/L while glucose falls from 810 to 450 mg/dL. How does 2Na + glucose/18 change?",
+    "options": [
+      "Falls by 8 mOsm/kg",
+      "Rises by 12 mOsm/kg",
+      "Falls by 20 mOsm/kg",
+      "Falls by 14 mOsm/kg"
+    ],
+    "why": [
+      "305 becomes 297 because glucose contribution falls 20 while sodium contribution rises 12.",
+      "This counts sodium alone.",
+      "This counts glucose alone.",
+      "Sodium requires a factor of two."
+    ],
+    "sources": [
+      [
+        "JBDS · Hyperosmolar hyperglycaemic state",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10107355/"
+      ]
+    ]
+  },
+  {
+    "id": "XC044",
+    "area": "Chemistry",
+    "lessonId": "chem-water",
+    "topic": "Endocrine mimic",
+    "level": "Challenge",
+    "stem": "Hypotonic hyponatremia accompanies urine osmolality 490 mOsm/kg and urine sodium 68 mmol/L. Cortisol is very low and ACTH markedly high. Which conclusion fits?",
+    "options": [
+      "Adrenal deficiency can mimic inappropriate antidiuresis",
+      "Urine sodium confirms isolated SIAD",
+      "Water intake alone explains the pattern",
+      "Suppressed ACTH explains the cortisol"
+    ],
+    "why": [
+      "The cortisol and ACTH pairing supports primary adrenal dysfunction, an important alternative.",
+      "Adrenal dysfunction must first be addressed.",
+      "Urine remains concentrated despite hypotonicity.",
+      "ACTH is elevated."
+    ],
+    "sources": [
+      [
+        "European guideline on hyponatraemia",
+        "https://academic.oup.com/ejendo/article/170/3/G1/6668028"
+      ],
+      [
+        "Primary Adrenal Insufficiency Guideline Resources",
+        "https://www.endocrine.org/clinical-practice-guidelines/primary-adrenal-insufficiency"
+      ]
+    ]
+  },
+  {
+    "id": "XC045",
+    "area": "Chemistry",
+    "lessonId": "chem-water",
+    "topic": "Electrolyte-free water clearance",
+    "level": "Challenge",
+    "stem": "Use electrolyte-free water clearance = urine flow × [1 − (urine sodium + urine potassium)/plasma sodium]. Which interpretation follows?",
+    "options": [
+      "Net electrolyte-free water loss of 0.6 L/day",
+      "Net electrolyte-free water loss of 1.8 L/day",
+      "Net electrolyte-free water retention of 0.8 L/day",
+      "Net electrolyte-free water loss of 1.1 L/day"
+    ],
+    "why": [
+      "2.4 × [1 − 90/120] = +0.6 L/day. Positive clearance indicates renal loss of electrolyte-free water.",
+      "This multiplies flow by 90/120 without subtracting that fraction from one.",
+      "This reverses the urine and plasma terms, creating a negative value.",
+      "This omits urinary potassium and underestimates urinary electrolytes."
+    ],
+    "sources": [
+      [
+        "The diagnosis and management of inpatient hyponatraemia and SIADH",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4744950/"
+      ]
+    ],
+    "table": [
+      [
+        "Measurement",
+        "Result"
+      ],
+      [
+        "Urine flow",
+        "2.4 L/day"
+      ],
+      [
+        "Urine sodium",
+        "65 mmol/L"
+      ],
+      [
+        "Urine potassium",
+        "25 mmol/L"
+      ],
+      [
+        "Plasma sodium",
+        "120 mmol/L"
+      ]
+    ]
+  },
+  {
+    "id": "XC046",
+    "area": "Chemistry",
+    "lessonId": "chem-minerals",
+    "topic": "Persistent urinary potassium",
+    "level": "Application",
+    "stem": "A patient has low magnesium, high distal sodium delivery and urinary potassium loss despite hypokalemia. What channel effect contributes?",
+    "options": [
+      "Reduced inhibition of renal potassium secretion",
+      "Complete closure of secretory potassium channels",
+      "Enhanced magnesium blockade of ROMK",
+      "Suppression of all distal sodium uptake"
+    ],
+    "why": [
+      "Intracellular magnesium normally restrains ROMK-mediated potassium exit.",
+      "Closure would reduce urinary losses.",
+      "Depletion weakens this blockade.",
+      "Distal sodium uptake can help drive potassium secretion."
+    ],
+    "sources": [
+      [
+        "Mechanism of hypokalemia in magnesium deficiency.",
+        "https://pubmed.ncbi.nlm.nih.gov/17804670/"
+      ]
+    ]
+  },
+  {
+    "id": "XC047",
+    "area": "Chemistry",
+    "lessonId": "chem-minerals",
+    "topic": "Parallel phosphate and potassium decline",
+    "level": "Challenge",
+    "stem": "An adult recovering from ketoacidosis develops simultaneous phosphate and potassium drops without new diarrhea. Which mechanism explains both?",
+    "options": [
+      "Cellular uptake during metabolic recovery",
+      "Massive cellular breakdown",
+      "Abrupt loss of renal clearance",
+      "Selective phosphate binding alone"
+    ],
+    "why": [
+      "Restored insulin action moves both ions inward against a background of prior losses.",
+      "This would release intracellular electrolytes.",
+      "Retention generally increases both concentrations.",
+      "This leaves the potassium change unexplained."
+    ],
+    "sources": [
+      [
+        "Diabetes Care · Hyperglycemic crises in adults",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11343900/"
+      ]
+    ]
+  },
+  {
+    "id": "XC048",
+    "area": "Chemistry",
+    "lessonId": "chem-minerals",
+    "topic": "Competing specimen mechanisms",
+    "level": "Challenge",
+    "stem": "A high serum potassium prompts review. Which finding weakens thrombocytosis as the sole explanation?",
+    "table": [
+      [
+        "Measure",
+        "Result"
+      ],
+      [
+        "Platelets",
+        "900 × 10⁹/L"
+      ],
+      [
+        "Plasma potassium",
+        "7.6 mmol/L"
+      ],
+      [
+        "Plasma calcium",
+        "0.9 mmol/L"
+      ],
+      [
+        "Plasma hemolysis index",
+        "Low"
+      ]
+    ],
+    "options": [
+      "High plasma potassium with profound hypocalcemia",
+      "High platelet concentration",
+      "Low hemolysis index",
+      "Availability of serum testing"
+    ],
+    "why": [
+      "Platelet clotting cannot explain the plasma pair. Investigate EDTA contamination alongside urgent clinical assessment.",
+      "This supports the possibility of a serum effect.",
+      "Platelet release can occur without red cell rupture.",
+      "A specimen label alone cannot distinguish mechanisms."
+    ],
+    "sources": [
+      [
+        "kEDTA Sample Contamination: A Reappraisal.",
+        "https://pubmed.ncbi.nlm.nih.gov/31639684/"
+      ],
+      [
+        "Spurious elevation of serum potassium concentration measured in samples with thrombocytosis.",
+        "https://pubmed.ncbi.nlm.nih.gov/29536889/"
+      ],
+      [
+        "Educational Case: Hemolysis and Lipemia Interference With Laboratory Testing",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6876161/"
+      ]
+    ]
+  },
+  {
+    "id": "XC049",
+    "area": "Chemistry",
+    "lessonId": "chem-vitamins",
+    "topic": "Competing hematologic patterns",
+    "level": "Application",
+    "stem": "A patient has paresthesias, MCV 89 fL, low ferritin, low B12 and elevated MMA with normal kidney function. What explains the normal MCV?",
+    "options": [
+      "Mixed red cell size effects",
+      "Normal MCV excludes B12 deficiency",
+      "Iron depletion directly raises MMA",
+      "B12 deficiency always causes microcytosis"
+    ],
+    "why": [
+      "Iron deficiency favors small cells and B12 deficiency favors large cells. Their mean can look normal.",
+      "Neurologic deficiency may occur without macrocytosis.",
+      "MMA is linked to a cobalamin-dependent reaction.",
+      "It more often impairs DNA synthesis and enlarges cells."
+    ],
+    "sources": [
+      [
+        "Office of Dietary Supplements - Vitamin B12",
+        "https://ods.od.nih.gov/factsheets/VitaminB12-HealthProfessional/"
+      ],
+      [
+        "Iron Deficiency Anemia | Choose the Right Test",
+        "https://arupconsult.com/content/iron-deficiency-anemia"
+      ]
+    ]
+  },
+  {
+    "id": "XC050",
+    "area": "Chemistry",
+    "lessonId": "chem-vitamins",
+    "topic": "Substrate versus activation",
+    "level": "Challenge",
+    "stem": "Two patients have equally low calcitriol. Which finding favors impaired renal activation despite adequate substrate?",
+    "table": [
+      [
+        "Result",
+        "A",
+        "B"
+      ],
+      [
+        "25-hydroxyvitamin D",
+        "Very low",
+        "Adequate"
+      ],
+      [
+        "Estimated filtration",
+        "Preserved",
+        "Severely reduced"
+      ]
+    ],
+    "options": [
+      "B, given reduced kidney function",
+      "A, given low substrate",
+      "Both, given the same calcitriol",
+      "Neither, because calcitriol is hepatic"
+    ],
+    "why": [
+      "Substrate is present but renal conversion can be impaired.",
+      "Low substrate itself can limit product formation.",
+      "The same output can reflect different limiting steps.",
+      "Final activation occurs substantially in the kidney."
+    ],
+    "sources": [
+      [
+        "Hypercalcemia and Hypocalcemia - Vitamin D Testing | Choose the Right Test",
+        "https://arupconsult.com/content/hypercalcemia-hypocalcemia"
+      ],
+      [
+        "Office of Dietary Supplements - Vitamin D",
+        "https://ods.od.nih.gov/factsheets/vitaminD-healthProfessional/"
+      ]
+    ]
+  },
+  {
+    "id": "XC051",
+    "area": "Chemistry",
+    "lessonId": "chem-vitamins",
+    "topic": "Energy metabolism",
+    "level": "Challenge",
+    "stem": "After persistent vomiting and severe dietary restriction, a patient develops confusion and ataxia. What biochemical consequence fits thiamin depletion?",
+    "options": [
+      "Impaired oxidative use of pyruvate",
+      "Failure of vitamin K-dependent carboxylation",
+      "Reduced methylmalonyl-CoA mutase activity",
+      "Loss of retinal chromophore supply"
+    ],
+    "why": [
+      "Thiamin diphosphate supports pyruvate dehydrogenase activity.",
+      "This mechanism principally alters coagulation.",
+      "That enzyme requires cobalamin.",
+      "That pathway depends on vitamin A."
+    ],
+    "sources": [
+      [
+        "Office of Dietary Supplements - Thiamin",
+        "https://ods.od.nih.gov/factsheets/thiamin-HealthProfessional/"
+      ]
+    ]
+  },
+  {
+    "id": "XC052",
+    "area": "Chemistry",
+    "lessonId": "chem-trace",
+    "topic": "Matrix conversion",
+    "level": "Application",
+    "stem": "A venous lead report lists 42 µg/L. An earlier capillary screen was 5.5 µg/dL. Which comparison is accurate for a young child?",
+    "options": [
+      "Venous result is lower but above 3.5 µg/dL",
+      "Venous result is nearly eightfold higher",
+      "Venous result is below 1 µg/dL",
+      "Results differ by exactly 0.3 µg/dL"
+    ],
+    "why": [
+      "42 µg/L = 4.2 µg/dL, below 5.5 but above the CDC reference.",
+      "This compares different volume units.",
+      "Divide by ten to convert litres to decilitres.",
+      "5.5 − 4.2 = 1.3 µg/dL."
+    ],
+    "sources": [
+      [
+        "CDC Updates Blood Lead Reference Value | Childhood Lead Poisoning Prevention | CDC",
+        "https://www.cdc.gov/lead-prevention/php/news-features/updates-blood-lead-reference-value.html"
+      ],
+      [
+        "Testing for Lead Poisoning in Children | Childhood Lead Poisoning Prevention | CDC",
+        "https://www.cdc.gov/lead-prevention/testing/index.html"
+      ]
+    ]
+  },
+  {
+    "id": "XC053",
+    "area": "Chemistry",
+    "lessonId": "chem-trace",
+    "topic": "Arsenic fractions after dietary change",
+    "level": "Challenge",
+    "stem": "A laboratory reports inorganic plus methylated arsenic as a combined exposure marker. After seafood avoidance, what happened to this marker?",
+    "table": [
+      [
+        "µg/day",
+        "First",
+        "Later"
+      ],
+      [
+        "Inorganic",
+        "8",
+        "5"
+      ],
+      [
+        "Methylated",
+        "12",
+        "20"
+      ],
+      [
+        "Arsenobetaine",
+        "180",
+        "5"
+      ]
+    ],
+    "options": [
+      "Rose by 25%",
+      "Fell by 85%",
+      "Fell by 37.5%",
+      "Rose by 67%"
+    ],
+    "why": [
+      "8 + 12 = 20 and 5 + 20 = 25 µg/day. The change is 5/20 × 100 = 25%. The results alone do not establish the exposure source.",
+      "Total arsenic fell from 200 to 30 µg/day, driven by the arsenobetaine change.",
+      "Only the inorganic fraction fell from 8 to 5 µg/day.",
+      "This compares the methylated component alone."
+    ],
+    "sources": [
+      [
+        "Mayo Clinic Laboratories · Arsenic speciation, 24-hour urine",
+        "https://www.mayocliniclabs.com/test-catalog/overview/48537"
+      ],
+      [
+        "Clinician Brief: Arsenic | Environmental Health and Medicine Education | ATSDR",
+        "https://www.atsdr.cdc.gov/environmental-medicine/hcp/clinician-briefs/arsenic.html"
+      ]
+    ]
+  },
+  {
+    "id": "XC054",
+    "area": "Chemistry",
+    "lessonId": "chem-trace",
+    "topic": "Acute phase confounding",
+    "level": "Challenge",
+    "stem": "A chronically malnourished adult develops acute inflammation. Both serum copper and ceruloplasmin rise despite unchanged intake. What limits inference about improved nutrition?",
+    "options": [
+      "A rising carrier can raise circulating copper",
+      "Inflammation eliminates carrier synthesis",
+      "Copper synthesis increases during illness",
+      "Total plasma copper measures tissue stores exactly"
+    ],
+    "why": [
+      "Inflammation changes ceruloplasmin and therefore total plasma copper.",
+      "The observed carrier increased.",
+      "The body cannot synthesize the element.",
+      "Carrier effects can dissociate circulating levels from status."
+    ],
+    "sources": [
+      [
+        "Office of Dietary Supplements - Copper",
+        "https://ods.od.nih.gov/factsheets/Copper-HealthProfessional/?redirect=false"
+      ]
+    ]
+  },
+  {
+    "id": "XC055",
+    "area": "Chemistry",
+    "lessonId": "chem-markers",
+    "topic": "Marker clearance estimate",
+    "level": "Application",
+    "stem": "After tumour removal AFP falls from 800 to 100 ng/mL over 18 days. Assuming exponential clearance without new production, what apparent half-life follows?",
+    "options": [
+      "6 days",
+      "9 days",
+      "2.25 days",
+      "12 days"
+    ],
+    "why": [
+      "800 to 400 to 200 to 100 gives three halvings. 18/3 = 6 days.",
+      "Two halvings would leave 200 ng/mL.",
+      "An eightfold decrease represents three halvings.",
+      "One and a half halvings cannot explain this decrease."
+    ],
+    "sources": [
+      [
+        "Mayo Clinic Laboratories · Alpha-Fetoprotein (AFP) Tumor Marker, Serum",
+        "https://www.mayocliniclabs.com/test-catalog/Overview/800002"
+      ]
+    ]
+  },
+  {
+    "id": "XC056",
+    "area": "Chemistry",
+    "lessonId": "chem-markers",
+    "topic": "Comparing platforms",
+    "level": "Challenge",
+    "stem": "A surveillance patient changes laboratories. A stored stable aliquot is evaluated by both methods. Which conclusion best fits?",
+    "table": [
+      [
+        "CEA, ng/mL",
+        "Old method",
+        "New method"
+      ],
+      [
+        "Stored baseline",
+        "4.0",
+        "6.0"
+      ],
+      [
+        "Current",
+        "Unavailable",
+        "6.1"
+      ]
+    ],
+    "options": [
+      "Little change on the new method",
+      "A confirmed 52.5% biological rise",
+      "The old baseline must be erroneous",
+      "A confirmed fall of 2 ng/mL"
+    ],
+    "why": [
+      "The appropriate comparison is 6.0 to 6.1. The paired baseline shows a method difference.",
+      "Comparing 4.0 to 6.1 mixes methods.",
+      "Methods may differ even with valid performance.",
+      "The paired difference is analytical and runs upward."
+    ],
+    "sources": [
+      [
+        "Mayo Clinic Laboratories · Carcinoembryonic Antigen (CEA), Serum",
+        "https://www.mayocliniclabs.com/test-catalog/Overview/800012"
+      ]
+    ]
+  },
+  {
+    "id": "XC057",
+    "area": "Chemistry",
+    "lessonId": "chem-markers",
+    "topic": "Low baseline utility",
+    "level": "Challenge",
+    "stem": "A patient had normal CEA throughout biopsy-proven extensive colorectal disease. CEA remains normal when later imaging suggests recurrence. How should the marker be weighted?",
+    "options": [
+      "Weak negative evidence in this patient",
+      "Strong evidence against recurrence",
+      "Proof that imaging is falsely positive",
+      "Confirmation of a second primary cancer"
+    ],
+    "why": [
+      "CEA failed to track known disease, limiting its value for exclusion.",
+      "The pretreatment pattern demonstrates poor sensitivity here.",
+      "The two findings require clinical reconciliation.",
+      "A normal marker cannot identify tissue origin."
+    ],
+    "sources": [
+      [
+        "Tumor Markers - NCI",
+        "https://www.cancer.gov/about-cancer/diagnosis-staging/diagnosis/tumor-markers-fact-sheet"
+      ],
+      [
+        "Mayo Clinic Laboratories · Carcinoembryonic Antigen (CEA), Serum",
+        "https://www.mayocliniclabs.com/test-catalog/Overview/800012"
+      ]
+    ]
+  },
+  {
+    "id": "XC058",
+    "area": "Chemistry",
+    "lessonId": "chem-dynamic",
+    "topic": "Differing adrenal axes",
+    "level": "Application",
+    "stem": "Two adults have confirmed cortisol deficiency. Which pair most strongly indicates primary adrenal disease with additional mineralocorticoid loss?",
+    "table": [
+      [
+        "Finding",
+        "J",
+        "K"
+      ],
+      [
+        "ACTH",
+        "Low",
+        "Five times upper limit"
+      ],
+      [
+        "Renin",
+        "Normal",
+        "High"
+      ],
+      [
+        "Aldosterone",
+        "Normal",
+        "Low"
+      ]
+    ],
+    "options": [
+      "K, from failed output despite strong drive",
+      "J, from low ACTH",
+      "J, from preserved aldosterone",
+      "Both, from low cortisol alone"
+    ],
+    "why": [
+      "Both cortisol and aldosterone remain low despite elevated upstream signals.",
+      "Low drive points toward central dysfunction.",
+      "Preserved aldosterone offers no evidence of mineralocorticoid loss.",
+      "Low cortisol cannot localize the defect."
+    ],
+    "sources": [
+      [
+        "Primary Adrenal Insufficiency Guideline Resources",
+        "https://www.endocrine.org/clinical-practice-guidelines/primary-adrenal-insufficiency"
+      ],
+      [
+        "Diagnosis and Treatment of Primary Adrenal Insufficiency: An Endocrine Society Clinical Practice Guideline",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4880116/"
+      ]
+    ]
+  },
+  {
+    "id": "XC059",
+    "area": "Chemistry",
+    "lessonId": "chem-dynamic",
+    "topic": "Cortisol binding",
+    "level": "Challenge",
+    "stem": "A patient taking oral estrogen has elevated cortisol-binding globulin, high total cortisol after dexamethasone and normal repeated urinary free cortisol. What can explain the discordance?",
+    "options": [
+      "Increased bound cortisol elevates the serum total",
+      "Estrogen eliminates cortisol binding",
+      "Urine directly measures carrier-bound hormone",
+      "The discrepancy proves cyclic secretion"
+    ],
+    "why": [
+      "Estrogen raises binding protein and can confound total cortisol suppression testing.",
+      "The measured carrier is high.",
+      "Free cortisol is the urinary target.",
+      "A binding effect remains a plausible explanation."
+    ],
+    "sources": [
+      [
+        "Endocrine Society · Diagnosis of Cushing’s syndrome",
+        "https://academic.oup.com/jcem/article/93/5/1526/2598096"
+      ]
+    ]
+  },
+  {
+    "id": "XC060",
+    "area": "Chemistry",
+    "lessonId": "chem-dynamic",
+    "topic": "Central reproductive suppression",
+    "level": "Challenge",
+    "stem": "A runner develops amenorrhea after severe caloric restriction. Pregnancy testing is negative. Estradiol, LH and FSH are low with normal thyroid tests and prolactin. Which inference fits?",
+    "options": [
+      "Reduced hypothalamic-pituitary stimulation",
+      "Primary ovarian insufficiency",
+      "Estrogen-producing ovarian tumour",
+      "Prolactin-driven gonadal suppression"
+    ],
+    "why": [
+      "Low gonadotropins despite low estrogen support a central pattern compatible with energy deficiency.",
+      "Loss of ovarian feedback should raise FSH.",
+      "Measured estradiol is low.",
+      "Prolactin is within its interval."
+    ],
+    "sources": [
+      [
+        "Secondary Amenorrhea Testing Algorithm",
+        "https://arupconsult.com/sites/default/files/Amenorrhea%20Testing%20Algorithm.pdf#page=1"
+      ],
+      [
+        "Hypothalamic Amenorrhea Guideline Resources",
+        "https://www.endocrine.org/clinical-practice-guidelines/hypothalamic-amenorrhea"
+      ]
+    ]
+  }
+]

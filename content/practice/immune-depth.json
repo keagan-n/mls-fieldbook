@@ -1,0 +1,1002 @@
+[
+  {
+    "id": "FI001",
+    "area": "Immunology",
+    "topic": "T-cell partner",
+    "lessonId": "immune-presentation",
+    "stem": "A conventional T cell recognizes peptide displayed by a class I HLA molecule on a nucleated cell. Which coreceptor normally assists this interaction?",
+    "options": [
+      "CD8",
+      "CD4",
+      "Surface IgM",
+      "Secretory IgA"
+    ],
+    "why": [
+      "CD8 engages class I during peptide recognition.",
+      "CD4 usually pairs with class II.",
+      "Surface IgM functions in B-cell recognition.",
+      "Secretory IgA is a soluble antibody."
+    ],
+    "sources": [
+      [
+        "British Society for Immunology · Antigen processing and presentation",
+        "https://www.immunology.org/public-information/bitesized-immunology/systems-processes/antigen-processing-and-presentation"
+      ],
+      [
+        "British Society for Immunology · CD8 T cells",
+        "https://www.immunology.org/public-information/bitesized-immunology/cells/cells-t-cd8"
+      ],
+      [
+        "British Society for Immunology · B cells",
+        "https://www.immunology.org/public-information/bitesized-immunology/cells/b-cells"
+      ],
+      [
+        "British Society for Immunology · Immunoglobulin A",
+        "https://www.immunology.org/public-information/bitesized-immunology/receptors-molecules/immunoglobulin-iga"
+      ]
+    ],
+    "level": "Foundation"
+  },
+  {
+    "id": "FI002",
+    "area": "Immunology",
+    "topic": "Class II structure",
+    "lessonId": "immune-presentation",
+    "stem": "Which components form the two principal chains of a mature class II HLA molecule?",
+    "options": [
+      "One alpha chain paired with one beta chain",
+      "Heavy chain and beta-2 microglobulin",
+      "Heavy and light immunoglobulin chains",
+      "Invariant chain and CLIP"
+    ],
+    "why": [
+      "Class II uses one alpha and one beta chain.",
+      "This is the class I arrangement.",
+      "This pair forms part of an antibody.",
+      "CLIP derives from the invariant chain and is normally displaced during loading."
+    ],
+    "sources": [
+      [
+        "British Society for Immunology · Antigen processing and presentation",
+        "https://www.immunology.org/public-information/bitesized-immunology/systems-processes/antigen-processing-and-presentation"
+      ],
+      [
+        "Structure and function of immunoglobulins",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3670108/"
+      ]
+    ],
+    "level": "Foundation"
+  },
+  {
+    "id": "FI003",
+    "area": "Immunology",
+    "topic": "Cell identification",
+    "lessonId": "immune-presentation",
+    "stem": "A report describes a cell that captures an intact protein through a clonally specific surface immunoglobulin and displays a peptide from it to a helper T cell. Which cell best fits both actions?",
+    "options": [
+      "B lymphocyte",
+      "Macrophage",
+      "CD8 T lymphocyte",
+      "Dendritic cell"
+    ],
+    "why": [
+      "B cells combine antigen-specific surface immunoglobulin with class II presentation.",
+      "Macrophages present class II peptides but lack this clonally specific B-cell receptor.",
+      "CD8 cells use a T-cell receptor.",
+      "Dendritic cells present antigen but lack the described surface immunoglobulin receptor."
+    ],
+    "sources": [
+      [
+        "B-cell receptor capture and class II antigen presentation",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4646406/"
+      ],
+      [
+        "British Society for Immunology · Antigen processing and presentation",
+        "https://www.immunology.org/public-information/bitesized-immunology/systems-processes/antigen-processing-and-presentation"
+      ],
+      [
+        "British Society for Immunology · B cells",
+        "https://www.immunology.org/public-information/bitesized-immunology/cells/b-cells"
+      ]
+    ],
+    "level": "Application"
+  },
+  {
+    "id": "FI004",
+    "area": "Immunology",
+    "topic": "Transport localization",
+    "lessonId": "immune-presentation",
+    "stem": "A genetic defect selectively impairs peptide delivery into the endoplasmic reticulum by TAP. Which interaction should be most directly reduced?",
+    "options": [
+      "Class I peptide display to CD8 cells",
+      "Class II display to CD4 cells",
+      "Intact antigen binding by B cells",
+      "IgA transport through epithelium"
+    ],
+    "why": [
+      "The typical class I pathway loads cytosolic peptides delivered by TAP.",
+      "Class II usually loads endosomal peptides.",
+      "B-cell surface binding precedes processing.",
+      "Epithelial antibody transport is a separate pathway."
+    ],
+    "sources": [
+      [
+        "British Society for Immunology · Antigen processing and presentation",
+        "https://www.immunology.org/public-information/bitesized-immunology/systems-processes/antigen-processing-and-presentation"
+      ],
+      [
+        "British Society for Immunology · Immunoglobulin A",
+        "https://www.immunology.org/public-information/bitesized-immunology/receptors-molecules/immunoglobulin-iga"
+      ],
+      [
+        "B-cell receptor capture and class II antigen presentation",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4646406/"
+      ]
+    ],
+    "level": "Application"
+  },
+  {
+    "id": "FI005",
+    "area": "Immunology",
+    "topic": "Pathway discrimination",
+    "lessonId": "immune-presentation",
+    "stem": "A patient’s presenting cells show the pattern below. Which protein defect best localizes the abnormality?",
+    "table": [
+      [
+        "Observation",
+        "Result"
+      ],
+      [
+        "Peptide entry into endoplasmic reticulum",
+        "Normal"
+      ],
+      [
+        "Class I display",
+        "Preserved"
+      ],
+      [
+        "Invariant chain cleavage to CLIP",
+        "Preserved"
+      ],
+      [
+        "CLIP occupancy after processing",
+        "Persistently high"
+      ]
+    ],
+    "options": [
+      "HLA-DM",
+      "TAP",
+      "Beta-2 microglobulin",
+      "IgA joining chain"
+    ],
+    "why": [
+      "The retained class II fragment points to failed CLIP exchange, assisted by HLA-DM.",
+      "TAP transport is normal and belongs to the class I route.",
+      "A beta-2 microglobulin defect would primarily affect class I.",
+      "The joining chain contributes to polymeric IgA."
+    ],
+    "sources": [
+      [
+        "British Society for Immunology · Antigen processing and presentation",
+        "https://www.immunology.org/public-information/bitesized-immunology/systems-processes/antigen-processing-and-presentation"
+      ],
+      [
+        "British Society for Immunology · Immunoglobulin A",
+        "https://www.immunology.org/public-information/bitesized-immunology/receptors-molecules/immunoglobulin-iga"
+      ]
+    ],
+    "level": "Challenge"
+  },
+  {
+    "id": "FI006",
+    "area": "Immunology",
+    "topic": "Functional consequence",
+    "lessonId": "immune-presentation",
+    "stem": "A B cell population has a normal receptor repertoire and binds a protein normally, but cannot display derived peptides on class II. Which later event in a T-dependent response is most directly jeopardized?",
+    "options": [
+      "Cognate CD4 help for responding B cells",
+      "Initial surface capture of the protein",
+      "Peptide loading onto class I in neighboring cells",
+      "Recognition by an existing soluble antibody"
+    ],
+    "why": [
+      "B-cell presentation to a matching helper cell supports germinal center responses and switching.",
+      "Surface binding is documented as intact.",
+      "The defect is in class II on the B cells.",
+      "A circulating antibody can bind directly without peptide display."
+    ],
+    "sources": [
+      [
+        "B-cell receptor capture and class II antigen presentation",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4646406/"
+      ],
+      [
+        "British Society for Immunology · B cells",
+        "https://www.immunology.org/public-information/bitesized-immunology/cells/b-cells"
+      ],
+      [
+        "British Society for Immunology · Antigen processing and presentation",
+        "https://www.immunology.org/public-information/bitesized-immunology/systems-processes/antigen-processing-and-presentation"
+      ]
+    ],
+    "level": "Challenge"
+  },
+  {
+    "id": "FI007",
+    "area": "Immunology",
+    "topic": "Binding site architecture",
+    "lessonId": "immune-antibodies",
+    "stem": "An IgG clone loses antigen recognition after a change confined to the variable region of its light chain. Why can this happen with the heavy chain intact?",
+    "options": [
+      "Both variable regions form the binding site",
+      "The light chain determines the IgG subclass",
+      "Light chains form the entire Fc receptor site",
+      "A light chain alone supplies both binding arms"
+    ],
+    "why": [
+      "Each site includes paired heavy and light variable regions.",
+      "The heavy-chain constant region defines subclass.",
+      "Fc derives from heavy-chain constant regions.",
+      "Each arm requires a heavy and a light chain contribution."
+    ],
+    "sources": [
+      [
+        "Structure and function of immunoglobulins",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3670108/"
+      ]
+    ],
+    "level": "Foundation"
+  },
+  {
+    "id": "FI008",
+    "area": "Immunology",
+    "topic": "Secreted antibody form",
+    "lessonId": "immune-antibodies",
+    "stem": "Which secreted structure can provide ten potential antigen-binding sites in a single complex?",
+    "options": [
+      "Pentameric IgM",
+      "Dimeric secretory IgA",
+      "Monomeric IgG",
+      "An isolated IgG Fab"
+    ],
+    "why": [
+      "Five subunits with two sites each give ten potential contacts.",
+      "Two IgA units provide four potential sites.",
+      "A conventional IgG has two sites.",
+      "A Fab retains one site."
+    ],
+    "sources": [
+      [
+        "Structure and function of IgM antibodies",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7709107/"
+      ],
+      [
+        "British Society for Immunology · Immunoglobulin A",
+        "https://www.immunology.org/public-information/bitesized-immunology/receptors-molecules/immunoglobulin-iga"
+      ],
+      [
+        "Structure and function of immunoglobulins",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3670108/"
+      ]
+    ],
+    "level": "Foundation"
+  },
+  {
+    "id": "FI009",
+    "area": "Immunology",
+    "topic": "Fragment recognition",
+    "lessonId": "immune-antibodies",
+    "stem": "An antibody fragment retains binding to its antigen but lacks the Fc domain and has one binding site. Which structure fits?",
+    "options": [
+      "A single Fab fragment",
+      "Intact IgG",
+      "Isolated Fc",
+      "IgM pentamer"
+    ],
+    "why": [
+      "A single Fab retains one site without Fc.",
+      "An intact IgG includes Fc and two sites.",
+      "Fc lacks the paired variable regions.",
+      "An IgM pentamer has multiple sites and constant domains."
+    ],
+    "sources": [
+      [
+        "Structure and function of immunoglobulins",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3670108/"
+      ],
+      [
+        "Structure and function of IgM antibodies",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7709107/"
+      ]
+    ],
+    "level": "Application"
+  },
+  {
+    "id": "FI010",
+    "area": "Immunology",
+    "topic": "Response timing",
+    "lessonId": "immune-antibodies",
+    "stem": "A patient has measurable antigen-specific IgG years after an exposure, before a new booster. Which population most directly accounts for ongoing secretion at baseline?",
+    "options": [
+      "Long-lived plasma cells",
+      "Resting memory B cells",
+      "Naïve follicular B cells",
+      "Cytotoxic T lymphocytes"
+    ],
+    "why": [
+      "Plasma cells can maintain antibody levels between encounters.",
+      "Memory B cells can generate new secretors upon recall.",
+      "Naïve cells have not undergone the relevant activation.",
+      "T lymphocytes do not secrete immunoglobulin."
+    ],
+    "sources": [
+      [
+        "B-cell development · Primary and secondary responses",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3653433/"
+      ],
+      [
+        "British Society for Immunology · B cells",
+        "https://www.immunology.org/public-information/bitesized-immunology/cells/b-cells"
+      ],
+      [
+        "British Society for Immunology · CD8 T cells",
+        "https://www.immunology.org/public-information/bitesized-immunology/cells/cells-t-cd8"
+      ]
+    ],
+    "level": "Application"
+  },
+  {
+    "id": "FI011",
+    "area": "Immunology",
+    "topic": "Sequence and class",
+    "lessonId": "immune-antibodies",
+    "stem": "Two related antibodies recognize the same antigen. Which combined events best explain the findings shown?",
+    "table": [
+      [
+        "Measurement",
+        "Earlier",
+        "Later"
+      ],
+      [
+        "Heavy constant region",
+        "Mu",
+        "Gamma"
+      ],
+      [
+        "Variable sequence",
+        "Ancestral",
+        "Several mutations"
+      ],
+      [
+        "Single-site Kd",
+        "40 nM",
+        "2 nM"
+      ]
+    ],
+    "options": [
+      "Class switching with concurrent affinity maturation",
+      "Class switching with unchanged binding sites",
+      "Affinity maturation without a class switch",
+      "Expansion of an unchanged antibody clone"
+    ],
+    "why": [
+      "The heavy-chain class changed and altered variable regions bind more tightly, supporting both processes.",
+      "The variable regions changed and the single-site binding improved.",
+      "This fails to explain the mu-to-gamma transition.",
+      "Simple expansion cannot account for altered sequence and class."
+    ],
+    "sources": [
+      [
+        "British Society for Immunology · B cells",
+        "https://www.immunology.org/public-information/bitesized-immunology/cells/b-cells"
+      ],
+      [
+        "Class switch recombination and antibody specificity",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC109137/"
+      ],
+      [
+        "Biophysical and biochemical principles of immunoassays",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11193098/"
+      ]
+    ],
+    "level": "Challenge"
+  },
+  {
+    "id": "FI012",
+    "area": "Immunology",
+    "topic": "Recall evidence",
+    "lessonId": "immune-antibodies",
+    "stem": "Which paired observation best supports an immune memory response despite detectable IgM after both documented exposures to the same protein?",
+    "options": [
+      "Earlier rise and higher single-site affinity on reexposure",
+      "Identical response timing with only a larger sample volume",
+      "Equal antibody amounts with only a different reporting unit",
+      "An isolated second positive IgM without an earlier baseline"
+    ],
+    "why": [
+      "Recall responses can include IgM and often show faster kinetics and greater affinity.",
+      "A different specimen volume does not demonstrate memory.",
+      "Unit conversion is not biological change.",
+      "IgM by itself cannot establish whether a response is primary."
+    ],
+    "sources": [
+      [
+        "B-cell development · Primary and secondary responses",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3653433/"
+      ],
+      [
+        "British Society for Immunology · B cells",
+        "https://www.immunology.org/public-information/bitesized-immunology/cells/b-cells"
+      ]
+    ],
+    "level": "Challenge"
+  },
+  {
+    "id": "FI013",
+    "area": "Immunology",
+    "topic": "Single-site terminology",
+    "lessonId": "immune-binding",
+    "stem": "A report describes binding of one antibody site to one antigenic determinant. Which term refers to the strength of this isolated contact?",
+    "options": [
+      "Affinity",
+      "Avidity",
+      "Valency",
+      "Occupancy"
+    ],
+    "why": [
+      "Affinity describes one interaction.",
+      "Avidity accounts for combined binding contacts.",
+      "Valency counts potential contacts.",
+      "Occupancy indicates how many sites are bound at a given concentration."
+    ],
+    "sources": [
+      [
+        "Biophysical and biochemical principles of immunoassays",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11193098/"
+      ],
+      [
+        "Structure and function of IgM antibodies",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7709107/"
+      ],
+      [
+        "Ligand binding at equilibrium · Quantitative models",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7060363/"
+      ]
+    ],
+    "level": "Foundation"
+  },
+  {
+    "id": "FI014",
+    "area": "Immunology",
+    "topic": "Dissociation units",
+    "lessonId": "immune-binding",
+    "stem": "Which monovalent interaction has the highest affinity under comparable equilibrium conditions?",
+    "options": [
+      "Kd of 70 pM",
+      "Kd of 1 nM",
+      "Kd of 0.3 nM",
+      "Kd of 400 pM"
+    ],
+    "why": [
+      "70 pM is the smallest Kd and indicates the highest affinity.",
+      "1 nM equals 1,000 pM.",
+      "0.3 nM equals 300 pM.",
+      "400 pM exceeds 70 pM."
+    ],
+    "sources": [
+      [
+        "Biophysical and biochemical principles of immunoassays",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11193098/"
+      ],
+      [
+        "Ligand binding at equilibrium · Quantitative models",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7060363/"
+      ]
+    ],
+    "level": "Foundation"
+  },
+  {
+    "id": "FI015",
+    "area": "Immunology",
+    "topic": "Occupancy ordering",
+    "lessonId": "immune-binding",
+    "stem": "Two independent single-site systems each have 5 nM free ligand at equilibrium. For A the Kd is 5 nM and for B it is 15 nM. Which occupancy pair follows from L ÷ (L + Kd)?",
+    "options": [
+      "A 50%, B 25%",
+      "A 50%, B 75%",
+      "A 25%, B 50%",
+      "A 100%, B 33%"
+    ],
+    "why": [
+      "A gives 5 ÷ 10 and B gives 5 ÷ 20.",
+      "B has 75% unoccupied sites.",
+      "The lower Kd produces higher occupancy at equal free ligand.",
+      "Dividing L by Kd alone omits L from the denominator."
+    ],
+    "sources": [
+      [
+        "Biophysical and biochemical principles of immunoassays",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11193098/"
+      ],
+      [
+        "Ligand binding at equilibrium · Quantitative models",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7060363/"
+      ]
+    ],
+    "level": "Application"
+  },
+  {
+    "id": "FI016",
+    "area": "Immunology",
+    "topic": "Geometry of binding",
+    "lessonId": "immune-binding",
+    "stem": "An IgG and its isolated Fab show similar retention on widely spaced targets. On a dense surface the intact IgG remains associated longer. Which property most directly explains this difference?",
+    "options": [
+      "Simultaneous binding by both IgG arms",
+      "A new heavy-chain class in the Fab",
+      "A greater number of Fab variable domains",
+      "A change in the original epitope sequence"
+    ],
+    "why": [
+      "Closely spaced targets can engage both arms and favor rebinding.",
+      "Isolation of a fragment does not switch its class.",
+      "A single Fab has fewer binding sites than intact IgG.",
+      "Changing spacing does not require changing the target sequence."
+    ],
+    "sources": [
+      [
+        "Quantifying antibody binding · Avidity and antigen density",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11834528/"
+      ],
+      [
+        "Structure and function of immunoglobulins",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3670108/"
+      ],
+      [
+        "Biophysical and biochemical principles of immunoassays",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11193098/"
+      ]
+    ],
+    "level": "Application"
+  },
+  {
+    "id": "FI017",
+    "area": "Immunology",
+    "topic": "Unknown constant",
+    "lessonId": "immune-binding",
+    "stem": "A reversible single-site model follows fractional occupancy = L ÷ (L + Kd). At a free ligand concentration of 8 nM, 80% of sites are occupied. Which Kd fits?",
+    "options": [
+      "2 nM",
+      "6.4 nM",
+      "10 nM",
+      "32 nM"
+    ],
+    "why": [
+      "0.80 = 8 ÷ (8 + Kd), so 8 + Kd = 10 and Kd = 2 nM.",
+      "Multiplying 8 by 0.8 does not isolate Kd.",
+      "Ten is the sum of L and Kd.",
+      "This would give 8 ÷ 40 = 20% occupancy."
+    ],
+    "sources": [
+      [
+        "Ligand binding at equilibrium · Quantitative models",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7060363/"
+      ],
+      [
+        "Biophysical and biochemical principles of immunoassays",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11193098/"
+      ]
+    ],
+    "level": "Challenge"
+  },
+  {
+    "id": "FI018",
+    "area": "Immunology",
+    "topic": "Apparent affinity",
+    "lessonId": "immune-binding",
+    "stem": "Which interpretation reconciles these results when both clones recognize the same determinant?",
+    "table": [
+      [
+        "Measurement",
+        "A",
+        "B"
+      ],
+      [
+        "Single-site Kd",
+        "1 nM",
+        "20 nM"
+      ],
+      [
+        "Antibody form",
+        "IgG monomer",
+        "IgM pentamer"
+      ],
+      [
+        "Retention on repeating target",
+        "Moderate",
+        "Strong"
+      ]
+    ],
+    "options": [
+      "A has higher site affinity, B gains more from multivalent binding",
+      "B has higher site affinity, A gains more from multivalent binding",
+      "A must have greater combined retention in both measurement formats",
+      "B must have fewer accessible contacts whenever the antigen repeats"
+    ],
+    "why": [
+      "A has the smaller single-site Kd. B shows the larger advantage when many contacts become available.",
+      "The Kd comparison is reversed.",
+      "Measured retention on the array favors B.",
+      "The array result is consistent with more effective multivalent contacts for B."
+    ],
+    "sources": [
+      [
+        "Biophysical and biochemical principles of immunoassays",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11193098/"
+      ],
+      [
+        "Quantifying antibody binding · Avidity and antigen density",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11834528/"
+      ],
+      [
+        "Structure and function of IgM antibodies",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7709107/"
+      ]
+    ],
+    "level": "Challenge"
+  },
+  {
+    "id": "FI019",
+    "area": "Immunology",
+    "topic": "Immediate mediator",
+    "lessonId": "immune-hypersensitivity",
+    "stem": "A medication reaction is traced to antigen-specific IgE on mast cells with rapid histamine release. Which classical hypersensitivity class applies?",
+    "options": [
+      "Type I",
+      "Type II",
+      "Type III",
+      "Type IV"
+    ],
+    "why": [
+      "The IgE and mast-cell pathway defines classic type I.",
+      "Type II involves antibody directed at a cell-associated target in this scheme.",
+      "Type III involves immune-complex deposition.",
+      "Type IV involves antigen-specific T cells."
+    ],
+    "sources": [
+      [
+        "Drug hypersensitivity · Mechanisms and diagnosis",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11199923/"
+      ],
+      [
+        "Drug hypersensitivity · Classification and delayed reactions",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9156465/"
+      ]
+    ],
+    "level": "Foundation"
+  },
+  {
+    "id": "FI020",
+    "area": "Immunology",
+    "topic": "Target location",
+    "lessonId": "immune-hypersensitivity",
+    "stem": "Which evidence most directly supports type III hypersensitivity?",
+    "options": [
+      "Deposited soluble immune complexes",
+      "Antibody coating an intact red cell",
+      "Allergen engaging mast-cell IgE",
+      "Activated cytotoxic T lymphocytes"
+    ],
+    "why": [
+      "Complexes formed with soluble antigen can deposit in tissue and activate complement.",
+      "Cell-directed antibody suggests type II.",
+      "IgE on mast cells points to type I.",
+      "Cytotoxic T-cell injury can produce type IV disease."
+    ],
+    "sources": [
+      [
+        "Drug hypersensitivity · Mechanisms and diagnosis",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11199923/"
+      ],
+      [
+        "Drug hypersensitivity · Classification and delayed reactions",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9156465/"
+      ]
+    ],
+    "level": "Foundation"
+  },
+  {
+    "id": "FI021",
+    "area": "Immunology",
+    "topic": "Cell-directed injury",
+    "lessonId": "immune-hypersensitivity",
+    "stem": "After medication exposure, hemoglobin falls and laboratory testing confirms hemolysis. The implicated antibody binds only to drug-associated red cells and recruits complement. Which mechanism fits?",
+    "options": [
+      "Type II antibody injury",
+      "Type III complex injury",
+      "Type I mast-cell injury",
+      "Type IV T-cell injury"
+    ],
+    "why": [
+      "The antibody acts on a target associated with the red cells being destroyed.",
+      "Complement activation alone does not establish deposition of soluble complexes.",
+      "No IgE-driven mast-cell pathway is described.",
+      "The demonstrated effector is an antibody."
+    ],
+    "sources": [
+      [
+        "Drug hypersensitivity · Mechanisms and diagnosis",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11199923/"
+      ],
+      [
+        "Drug hypersensitivity · Classification and delayed reactions",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9156465/"
+      ]
+    ],
+    "level": "Application"
+  },
+  {
+    "id": "FI022",
+    "area": "Immunology",
+    "topic": "Delayed skin findings",
+    "lessonId": "immune-hypersensitivity",
+    "stem": "A patient develops eczema at sites of repeated adhesive exposure. Specialist review demonstrates antigen-specific T-cell inflammation consistent with allergic contact dermatitis. What class fits?",
+    "options": [
+      "Type IV",
+      "Type I",
+      "Type II",
+      "Type III"
+    ],
+    "why": [
+      "Delayed antigen-specific T-cell inflammation defines a type IV pattern.",
+      "Classic type I requires an IgE-associated immediate mechanism.",
+      "There is no demonstrated antibody-directed cell injury.",
+      "Immune-complex deposition is not the finding."
+    ],
+    "sources": [
+      [
+        "Drug hypersensitivity · Classification and delayed reactions",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9156465/"
+      ]
+    ],
+    "level": "Application"
+  },
+  {
+    "id": "FI023",
+    "area": "Immunology",
+    "topic": "Similar timing",
+    "lessonId": "immune-hypersensitivity",
+    "stem": "Two drug reactions begin several days after exposure. Which assignment best uses the tissue evidence?",
+    "table": [
+      [
+        "Case",
+        "Dominant finding"
+      ],
+      [
+        "A",
+        "Deposits of circulating antigen-antibody complexes in vessels"
+      ],
+      [
+        "B",
+        "Drug-specific CD8 cells injuring tissue"
+      ]
+    ],
+    "options": [
+      "A type III, B type IV",
+      "A type IV, B type III",
+      "A type II, B type I",
+      "A type I, B type II"
+    ],
+    "why": [
+      "A has deposited complexes and B has cytotoxic T-cell injury. Timing alone would miss the distinction.",
+      "This reverses the effectors.",
+      "A lacks a direct antibody target on a defined cell and B lacks an IgE mechanism.",
+      "Neither case shows the assigned antibody mechanism."
+    ],
+    "sources": [
+      [
+        "Drug hypersensitivity · Mechanisms and diagnosis",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11199923/"
+      ],
+      [
+        "Drug hypersensitivity · Classification and delayed reactions",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9156465/"
+      ]
+    ],
+    "level": "Challenge"
+  },
+  {
+    "id": "FI024",
+    "area": "Immunology",
+    "topic": "Shared classification",
+    "lessonId": "immune-hypersensitivity",
+    "stem": "Biopsy A shows helper T cells recruiting monocytes through cytokines. Biopsy B shows direct cytotoxic T-cell damage. Both are delayed antigen-specific medication reactions. How do the mechanisms relate?",
+    "options": [
+      "Different effector pathways within type IV",
+      "Type III in A and type II in B",
+      "Type II in A and type III in B",
+      "A shared type I mast-cell pathway"
+    ],
+    "why": [
+      "Type IV includes helper-driven recruitment and direct cytotoxic T-cell mechanisms.",
+      "Recruitment does not establish complex deposition and cytotoxic lymphocytes need no target-bound antibody here.",
+      "Neither antibody-defined pattern is demonstrated.",
+      "T-cell effectors account for the findings without an IgE mechanism."
+    ],
+    "sources": [
+      [
+        "Drug hypersensitivity · Classification and delayed reactions",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9156465/"
+      ]
+    ],
+    "level": "Challenge"
+  },
+  {
+    "id": "FI025",
+    "area": "Immunology",
+    "topic": "Screen meaning",
+    "lessonId": "immune-scid",
+    "stem": "An infant has very low T-cell receptor excision circles. Which biological process most directly generates these circles?",
+    "options": [
+      "T-cell receptor gene rearrangement",
+      "Immunoglobulin heavy-chain switching",
+      "Antibody affinity maturation",
+      "Class II peptide exchange"
+    ],
+    "why": [
+      "T-cell receptor rearrangement produces circular DNA byproducts used as markers of new T-cell development.",
+      "This changes antibody class in B cells.",
+      "This selects altered binding regions in B cells.",
+      "Peptide exchange occurs on a display molecule."
+    ],
+    "sources": [
+      [
+        "Universal newborn screening for SCID",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6759820/"
+      ],
+      [
+        "British Society for Immunology · B cells",
+        "https://www.immunology.org/public-information/bitesized-immunology/cells/b-cells"
+      ],
+      [
+        "British Society for Immunology · Antigen processing and presentation",
+        "https://www.immunology.org/public-information/bitesized-immunology/systems-processes/antigen-processing-and-presentation"
+      ]
+    ],
+    "level": "Foundation"
+  },
+  {
+    "id": "FI026",
+    "area": "Immunology",
+    "topic": "Subset selection",
+    "lessonId": "immune-scid",
+    "stem": "Which cell populations should be separated to interpret the major SCID immunophenotypes after a low TREC screen?",
+    "options": [
+      "T cells, B cells and natural killer cells",
+      "Neutrophils, monocytes and B cells",
+      "Eosinophils, basophils and T cells",
+      "Plasma cells, platelets and monocytes"
+    ],
+    "why": [
+      "The pattern of T, B and NK cells narrows the genetic differential.",
+      "This omits T and NK cells.",
+      "This omits B and NK cells.",
+      "This does not define the required lymphocyte compartments."
+    ],
+    "sources": [
+      [
+        "ARUP Consult · Severe combined immunodeficiency",
+        "https://arupconsult.com/content/severe-combined-immunodeficiency-scid"
+      ]
+    ],
+    "level": "Foundation"
+  },
+  {
+    "id": "FI027",
+    "area": "Immunology",
+    "topic": "Masked deficit",
+    "lessonId": "immune-scid",
+    "stem": "An infant’s absolute lymphocyte count is 4,000/µL. T cells account for 2%, B cells for 92% and NK cells for 6%. Which calculation explains concern despite the total?",
+    "options": [
+      "80 T cells/µL with B-cell predominance",
+      "800 T cells/µL with B-cell predominance",
+      "240 T cells/µL with NK-cell predominance",
+      "3,680 T cells/µL with T-cell predominance"
+    ],
+    "why": [
+      "4,000 × 0.02 = 80 T cells/µL. B cells contribute 3,680/µL and can mask the deficit.",
+      "This uses 20% rather than 2%.",
+      "240/µL describes NK cells, a minority.",
+      "3,680/µL is the B-cell count."
+    ],
+    "sources": [
+      [
+        "ARUP Consult · Severe combined immunodeficiency",
+        "https://arupconsult.com/content/severe-combined-immunodeficiency-scid"
+      ]
+    ],
+    "level": "Application"
+  },
+  {
+    "id": "FI028",
+    "area": "Immunology",
+    "topic": "Phenotype grouping",
+    "lessonId": "immune-scid",
+    "stem": "Two infants have very low T and B cells with preserved NK cells. Which pair of genes can produce that common SCID pattern?",
+    "options": [
+      "RAG1 and RAG2",
+      "IL2RG and JAK3",
+      "IL7R and CD3D",
+      "ADA and IL2RG"
+    ],
+    "why": [
+      "Both RAG defects commonly preserve NK cells while impairing T and B cells.",
+      "These usually preserve B cells and reduce NK cells.",
+      "Both can preserve B and NK cells.",
+      "Both typically reduce NK cells."
+    ],
+    "sources": [
+      [
+        "ARUP Consult · Severe combined immunodeficiency",
+        "https://arupconsult.com/content/severe-combined-immunodeficiency-scid"
+      ]
+    ],
+    "level": "Application"
+  },
+  {
+    "id": "FI029",
+    "area": "Immunology",
+    "topic": "Pedigree discrimination",
+    "lessonId": "immune-scid",
+    "stem": "Two infants have very low T cells, preserved B cells and low NK cells. In one family a pathogenic variant follows X-linked inheritance. In the other, both parents carry an autosomal recessive variant. Which pairing fits?",
+    "options": [
+      "X-linked IL2RG, recessive JAK3",
+      "X-linked JAK3, recessive IL2RG",
+      "X-linked RAG1, recessive IL7R",
+      "X-linked ADA, recessive RAG2"
+    ],
+    "why": [
+      "The subset pattern overlaps. The inheritance modes separate these two genes.",
+      "The inheritance is reversed.",
+      "RAG1 is recessive and both listed disorders usually preserve NK cells.",
+      "ADA deficiency is recessive and RAG2 deficiency generally preserves NK cells."
+    ],
+    "sources": [
+      [
+        "ARUP Consult · Severe combined immunodeficiency",
+        "https://arupconsult.com/content/severe-combined-immunodeficiency-scid"
+      ]
+    ],
+    "level": "Challenge"
+  },
+  {
+    "id": "FI030",
+    "area": "Immunology",
+    "topic": "Discordant infant results",
+    "lessonId": "immune-scid",
+    "stem": "An infant has repeatedly very low TRECs, more circulating T cells than expected and few naïve T cells. Which finding could explain why a count overestimates the infant’s own T-cell production?",
+    "options": [
+      "Engraftment of transferred maternal T cells",
+      "An increased neonatal B-cell count",
+      "Preserved natural killer cells",
+      "Maternal circulating IgG alone"
+    ],
+    "why": [
+      "Transferred maternal cells can contribute to measured T cells without normal infant thymic output.",
+      "More B cells can mask a low total T-cell fraction but cannot explain counted T cells.",
+      "NK cells are distinct from T cells.",
+      "An antibody does not contribute cells to the T-cell count."
+    ],
+    "sources": [
+      [
+        "ARUP Consult · Severe combined immunodeficiency",
+        "https://arupconsult.com/content/severe-combined-immunodeficiency-scid"
+      ],
+      [
+        "Universal newborn screening for SCID",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6759820/"
+      ]
+    ],
+    "level": "Challenge"
+  }
+]

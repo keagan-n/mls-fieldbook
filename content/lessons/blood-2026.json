@@ -1,0 +1,428 @@
+[
+  {
+    "id": "blood-rouleaux",
+    "area": "Blood banking",
+    "title": "Rouleaux and reaction grading",
+    "objective": "Distinguish protein-mediated stacking, antibody agglutination and mixed populations using the specimen, reaction phase and control results.",
+    "cases": [],
+    "sections": [
+      {
+        "title": "Locate the unexpected signal",
+        "body": "A forward group tests the patient’s red cells with antibodies of known specificity. A reverse group tests the patient’s plasma with cells of known ABO group. When the two disagree, identify which result is unexpected before naming an explanation. In an ordinary group B adult, anti-B should react in the forward test and A₁ cells should react in the reverse test. Reactivity with B cells is extra information that needs investigation.\n\nPatient plasma contains more than antibodies. High concentrations of large circulating proteins can favor reversible red cell aggregation. With rouleaux, the cells lie against one another in long stacks. This can look like a positive direct agglutination result in reverse typing or a crossmatch. A high total protein makes the mechanism plausible, but the protein measurement alone cannot resolve the group."
+      },
+      {
+        "title": "Separate stacking from antibody binding",
+        "body": "In a validated tube investigation, a saline replacement result tells you what happened when the surrounding protein-rich plasma was replaced after the initial reaction. Rouleaux disperses when the responsible medium is removed. True agglutination can persist because antibody has already joined the cells. Treat this as an interpretation of a specified method. A simple change in plasma dilution can weaken antibodies and does not supply equivalent evidence.\n\nThe expected and unexpected reactions may coexist. If the extra B-cell reaction disappears while the expected A₁-cell reaction remains strong, the original apparent panreactivity need not represent a broad antibody. An autocontrol affected by the same plasma conditions can also appear reactive. A positive autocontrol by itself cannot establish autoimmune hemolysis."
+      },
+      {
+        "title": "Read column patterns in their own system",
+        "body": "A column agglutination card separates cells according to their passage through a matrix. In the cited IH-Card scale, a negative result forms a compact bottom button with no visible agglutinates. Larger aggregates remain higher in the gel. An upper band with a distinct population of unagglutinated cells below deserves attention as a possible mixed field.\n\nThe grade describes appearance. It does not name the antibody or quantify clinical severity. Compare only grades from appropriate methods and inspect the actual distribution when two cell populations are possible.",
+        "table": [
+          [
+            "Appearance on the cited card",
+            "Interpretation"
+          ],
+          [
+            "Compact bottom button alone",
+            "Negative"
+          ],
+          [
+            "Aggregates throughout the column",
+            "2+"
+          ],
+          [
+            "Most aggregates in upper gel",
+            "3+"
+          ],
+          [
+            "Single line of aggregates at top",
+            "4+"
+          ],
+          [
+            "Distinct agglutinated and free populations",
+            "Mixed field, investigate"
+          ]
+        ]
+      },
+      {
+        "title": "Reconcile the remaining findings",
+        "body": "A recent transfusion or a stem cell transplant can introduce a second red cell population. Cold antibodies can create a separate temperature-dependent discrepancy. Review identity, specimen history and validated control results together. A single plausible mechanism does not authorize ignoring an unresolved contradiction."
+      }
+    ],
+    "example": {
+      "prompt": "An adult types AB forward. Both reverse tubes initially appear reactive, with stacked cells. Following validated saline replacement both become negative. What does this support?",
+      "solution": "AB plasma ordinarily lacks anti-A and anti-B. Reversible stacking can explain both extra reactions. The resolved pattern fits AB assuming identity and controls are satisfactory."
+    },
+    "recall": {
+      "prompt": "Why is a uniform 2+ result different from a top band with a separate bottom pellet?",
+      "solution": "The first describes aggregates distributed through the gel. The second can reflect two populations with different behavior and requires separate investigation."
+    },
+    "sources": [
+      [
+        "Immunohematology · Rouleaux and saline replacement",
+        "https://pubmed.ncbi.nlm.nih.gov/30295502/"
+      ],
+      [
+        "Lifeblood · ABO system",
+        "https://www.lifeblood.com.au/health-professionals/testing/blood-groups/ABO"
+      ],
+      [
+        "UK JPAC · Pretransfusion testing guidance",
+        "https://www.jpac.org.uk/guidelines/red-book/chapters/13/13-3/"
+      ],
+      [
+        "FDA · IH-Card anti-IgG and C3d, grading scale",
+        "https://www.fda.gov/files/vaccines%2C%20blood%20%26%20biologics/published/Package-Insert-Anti-Human-Globulin-IH-Card-AHG-Anti-IgG%2C-C3d_0.pdf#page=3"
+      ],
+      [
+        "ASH Education Program · Serologic evaluation of autoimmune hemolysis",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9820620/"
+      ]
+    ]
+  },
+  {
+    "id": "blood-rare",
+    "area": "Blood banking",
+    "title": "HTLA, Lutheran and P1PK antibodies",
+    "objective": "Use the distribution of reactive cells, plasma inhibition and antigen pathways to distinguish common serologic patterns from rare incompatibility.",
+    "cases": [],
+    "sections": [
+      {
+        "title": "Decide what the pattern can establish",
+        "body": "An antibody against a common antigen can react with almost every donor in a panel. An antibody against an uncommon antigen can escape the screen and appear during compatibility testing with a single donor. Neither pattern grades the danger of transfusing incompatible cells. Reaction distribution depends on which targets the selected cells carry.\n\nThe historical term high titer, low avidity, abbreviated HTLA, describes antibodies that can yield weak, variable reactions with many cells while remaining detectable at considerable dilution. The titer records how far the sample can be diluted before the endpoint is lost. The grade describes one reaction. A high endpoint and a weak undiluted reaction can therefore coexist."
+      },
+      {
+        "title": "Recognize complement-associated antigens",
+        "body": "Chido and Rodgers determinants occur on complement component C4. A reference service may report that pooled normal plasma inhibited broad reactivity while a matched dilution control remained reactive. This supports an antibody to a soluble determinant such as Chido or Rodgers. The result does not distinguish those two specificities by itself.\n\nHTLA is a descriptive group. Some other members involve complement receptor 1 and require different evidence. Most importantly, a weak broad background can conceal an independent clinically significant alloantibody. Investigate any residual pattern against the donor antigen profiles before assigning every reaction to the background."
+      },
+      {
+        "title": "Think through Lutheran frequency",
+        "body": "Anti-Luᵃ may react with a selected donor despite a nonreactive routine screen because many screening cells lack Luᵃ. In contrast, Luᵇ is a high-prevalence antigen. Similar names can lead to opposite expectations for donor availability. Confirm the antigen distribution on the actual panel. A single incompatible crossmatch can also have other causes.\n\nRecommendations for selecting units depend on clinical context. A reference service may accept compatible units for an isolated specificity in one population while requiring closer matching in patients with sickle cell disease. Use the relevant transfusion service policy."
+      },
+      {
+        "title": "Reconstruct the glycan pathway",
+        "body": "P1 and Pᵏ belong to the P1PK system. A4GALT contributes to synthesis of both. Pᵏ is also a precursor of globoside, the P antigen in the separate GLOB system. B3GALNT1 converts Pᵏ to P. Absence of the upstream precursor can thus remove a downstream antigen even when the downstream enzyme is intact.",
+        "table": [
+          [
+            "Phenotype",
+            "P1",
+            "Pᵏ",
+            "P"
+          ],
+          [
+            "P1",
+            "Present",
+            "Present",
+            "Present"
+          ],
+          [
+            "P2",
+            "Absent",
+            "Present",
+            "Present"
+          ],
+          [
+            "P1ᵏ",
+            "Present",
+            "Present",
+            "Absent"
+          ],
+          [
+            "P2ᵏ",
+            "Absent",
+            "Present",
+            "Absent"
+          ],
+          [
+            "p",
+            "Absent",
+            "Absent",
+            "Absent"
+          ]
+        ]
+      },
+      {
+        "title": "An important difference in risk",
+        "body": "An ordinary P2 person may form predominantly cold-reactive anti-P1. The rare p phenotype lacks all three targets and can be associated with anti-PP1Pᵏ, serious compatibility problems and recurrent pregnancy loss. An ordinary P1-negative donor still expresses P and Pᵏ. Escalate suspected rare incompatibility to a reference service."
+      }
+    ],
+    "example": {
+      "prompt": "A panel reacts weakly throughout. After validated plasma inhibition, only two K-positive cells still react. What remains unresolved?",
+      "solution": "The disappearing component may represent a plasma-inhibitable antibody. The remaining reactions require independent evaluation for anti-K and other possible specificities using informative cells."
+    },
+    "recall": {
+      "prompt": "Which missing antigen separates P2ᵏ from ordinary P2 when both lack P1?",
+      "solution": "P2ᵏ lacks P despite retained Pᵏ. Ordinary P2 retains both P and Pᵏ."
+    },
+    "sources": [
+      [
+        "UK JPAC · Pretransfusion testing guidance",
+        "https://www.jpac.org.uk/guidelines/red-book/chapters/13/13-3/"
+      ],
+      [
+        "Chido and Rodgers antibodies · Serologic findings and C4",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6910026/"
+      ],
+      [
+        "Canadian Blood Services · Anti-Luᵃ and red cell selection",
+        "https://professionaleducation.blood.ca/en/transfusion/best-practices/serological-best-practices"
+      ],
+      [
+        "Immunohematology · P1PK antigens and antibodies",
+        "https://pubmed.ncbi.nlm.nih.gov/24046920/"
+      ],
+      [
+        "ABO and Lewis glycan expression · P1PK and globoside, table 4",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9860303/"
+      ]
+    ]
+  },
+  {
+    "id": "blood-deferrals",
+    "area": "Blood banking",
+    "title": "Donor deferrals and overlapping intervals",
+    "objective": "Identify the relevant US donor policy, select the event that starts the clock and reconcile simultaneous restrictions.",
+    "cases": [],
+    "sections": [
+      {
+        "title": "Define the policy being applied",
+        "body": "For US donor eligibility questions using the June 2026 reference date, distinguish federal requirements, FDA recommendations and the implementing blood center’s criteria. A donor history may be acceptable under one criterion while another issue remains unresolved. Qualifying for reassessment after a waiting interval does not by itself establish eligibility.\n\nFor each pertinent event, identify the product being collected, the exact event or last dose, the applicable interval and any documented exception. When two independent intervals apply, calculate each separately. The later endpoint controls the earliest reconsideration on those grounds. Adding the intervals together would count overlapping time twice."
+      },
+      {
+        "title": "Identify the event that matters",
+        "body": "Under the FDA individual risk guidance, a person who received an allogeneic transfusion of blood or a component has a three-month interval from the most recent transfusion. Platelets and plasma count as well as red cells. The discharge date is irrelevant unless it is also the transfusion date.\n\nExposure to another person’s blood through a needlestick, an open wound or mucous membranes is assessed from the most recent qualifying contact. Review the route as well as the date. Distinguish the exposure from any preventive medication taken afterward because the last medication dose may be a separate, later event.",
+        "table": [
+          [
+            "FDA recommendation",
+            "Interval",
+            "Starting point"
+          ],
+          [
+            "Allogeneic blood component received",
+            "3 months",
+            "Latest transfusion"
+          ],
+          [
+            "Qualifying blood contact",
+            "3 months",
+            "Latest exposure"
+          ],
+          [
+            "Oral HIV prevention medication",
+            "3 months",
+            "Latest dose"
+          ],
+          [
+            "Injected HIV prevention medication",
+            "2 years",
+            "Latest injection"
+          ]
+        ]
+      },
+      {
+        "title": "Read exceptions literally",
+        "body": "Under the same FDA guidance, a recent tattoo does not trigger the three-month tattoo deferral when it was applied by a state-regulated establishment using sterile needles and ink that was not reused. A newly opened needle alone does not establish the other conditions. For an ear or body piercing, the corresponding exception depends on single-use equipment. A tattoo and a piercing are separate events with different evidence requirements."
+      },
+      {
+        "title": "Distinguish medication purpose and product",
+        "body": "An oral drug taken for HIV prevention and a long-acting injection for the same purpose have different deferral intervals. Treatment of established infection is a different category. Never advise someone to interrupt prescribed prevention or treatment to donate.\n\nThe American Red Cross also distinguishes aspirin use before whole blood donation from use before plateletpheresis. Aspirin alone does not impose a whole blood waiting period under its published criteria. Donation of platelets by apheresis requires two full days after use. Other medications, the underlying condition and the rest of the history still require assessment."
+      }
+    ],
+    "example": {
+      "prompt": "Under FDA guidance, a needlestick occurred five months ago. A prescribed course of oral postexposure prevention ended two months ago. Which interval remains open?",
+      "solution": "The exposure interval has elapsed. The last oral preventive dose was only two months ago, so one month remains on that separate three-month interval."
+    },
+    "recall": {
+      "prompt": "One donor received plasma while hospitalized and another received platelets. Which event starts the FDA transfusion clock?",
+      "solution": "For either donor use the latest allogeneic component transfusion. The component type does not remove the waiting interval."
+    },
+    "sources": [
+      [
+        "FDA · Individual donor risk assessment guidance, May 2023",
+        "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/recommendations-evaluating-donor-eligibility-using-individual-risk-based-questions-reduce-risk-human"
+      ],
+      [
+        "FDA · Individual risk assessment, deferrals 1–7",
+        "https://www.fda.gov/media/164829/download#page=10"
+      ],
+      [
+        "FDA · Individual risk assessment, deferrals 8–15",
+        "https://www.fda.gov/media/164829/download#page=11"
+      ],
+      [
+        "American Red Cross · Donation eligibility by medication",
+        "https://www.redcrossblood.org/donate-blood/how-to-donate/eligibility-requirements/eligibility-criteria-alphabetical.html"
+      ],
+      [
+        "21 CFR § 630.10 - General donor eligibility requirements.",
+        "https://www.law.cornell.edu/cfr/text/21/630.10"
+      ]
+    ]
+  },
+  {
+    "id": "blood-neonatal",
+    "area": "Blood banking",
+    "title": "Neonatal aliquots and special components",
+    "objective": "Match the requested neonatal or fetal component features to the separate risks of volume, antibody incompatibility, CMV and viable donor lymphocytes.",
+    "cases": [],
+    "sections": [
+      {
+        "title": "Start with the recipient and procedure",
+        "body": "A request for a baby unit tells you that the recipient is small. It leaves important questions unanswered. A routine small-volume neonatal transfusion, a fetal intrauterine transfusion and a neonatal exchange differ in the volume given relative to the circulating blood volume and in the component specifications that may apply.\n\nRead the prescribed volume in mL or mL/kg. Multiply the weight in kilograms by the ordered mL/kg to obtain the planned volume. If the clinical question is the volume of actual red cells delivered, multiply the volume of the suspension by its fractional hematocrit. These two numbers answer different questions."
+      },
+      {
+        "title": "Count distinct donors",
+        "body": "An aliquot is a smaller portion of a parent component. When repeat transfusions are expected, a service may reserve compatible portions of one red cell donation for one infant. Several transfusions can then involve a single donor. A second parent unit from a different donor introduces an additional exposure.\n\nCheck the parent donation identifier, the individual aliquot identifier and applicable dating. Sharing a parent donation does not establish equal volume or identical expiry after subsequent processing. The small size of an aliquot also tells you nothing about irradiation or donor testing."
+      },
+      {
+        "title": "Separate CMV risk from lymphocyte proliferation",
+        "body": "Cytomegalovirus can be carried by donor leukocytes. Leukoreduction reduces the number of those cells. Donor CMV seronegative selection uses antibody testing to select donors. Both strategies can reduce transfusion-associated CMV risk. A leukoreduced component can come from a seropositive donor and a seronegative result alone does not document leukocyte reduction.\n\nIrradiation addresses a different threat. Viable donor T lymphocytes can proliferate and injure recipient tissues in transfusion-associated graft-versus-host disease. A requirement for irradiation of conventional red cells cannot be satisfied simply by choosing a CMV-seronegative donor. Check the product record against the actual prescription.",
+        "table": [
+          [
+            "Feature",
+            "Question it addresses"
+          ],
+          [
+            "Small aliquot",
+            "What volume is available?"
+          ],
+          [
+            "Shared parent donation",
+            "How many donors are represented?"
+          ],
+          [
+            "Leukoreduction",
+            "Was the leukocyte content reduced?"
+          ],
+          [
+            "CMV seronegative",
+            "Was the donor antibody screen nonreactive?"
+          ],
+          [
+            "Irradiation",
+            "Was donor lymphocyte proliferation inhibited?"
+          ]
+        ]
+      },
+      {
+        "title": "Include the maternal history",
+        "body": "Maternal IgG antibodies can circulate in a fetus or infant. Relevant maternal alloantibodies affect selection of antigen-negative red cells even if the newborn has never been transfused. An ABO-compatible unit may still carry the target of maternal anti-c or anti-K.\n\nFor fetal and exchange transfusions, verify the applicable policy for irradiation, component age, HbS status, compatibility and any additional processing. Requirements for these special procedures should not be generalized to every neonatal transfusion. Where an order explicitly requires both leukoreduction and documented donor seronegativity, verify both."
+      }
+    ],
+    "example": {
+      "prompt": "A 2 kg infant has an order for 12 mL/kg of a compatible red cell suspension with hematocrit 60%. How much actual red cell volume does this provide?",
+      "solution": "The suspension volume is 2 × 12 = 24 mL. The red cell content is 24 × 0.60 = 14.4 mL. Use the ordered suspension volume when checking the prescription."
+    },
+    "recall": {
+      "prompt": "Can three distinct aliquot identifiers prove exposure to three donors?",
+      "solution": "No. Several aliquots may come from one parent donation. Check the parent and donor records."
+    },
+    "sources": [
+      [
+        "Versiti · Fetal and neonatal red cell selection, p. 6",
+        "https://versiti.org/getmedia/1652ccec-5aa2-475f-adfc-ba87f6619f86/pediatric-blood-utilization-guidelines-red-blood-cells-children-under-4-months-V3.pdf#page=6"
+      ],
+      [
+        "Neonatal transfusion models · Donor exposure and aliquots",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4624535/"
+      ],
+      [
+        "US Circular of Information · CMV risk reduction",
+        "https://www.aabb.org/docs/default-source/default-document-library/resources/circular-of-information-watermark.pdf#page=12"
+      ],
+      [
+        "CMV donor selection and leukoreduction · Systematic review",
+        "https://pubmed.ncbi.nlm.nih.gov/41702698/"
+      ],
+      [
+        "Lifeblood · Transfusion-associated graft-versus-host disease",
+        "https://www.lifeblood.com.au/health-professionals/clinical-practice/adverse-events/TA-GVHD"
+      ],
+      [
+        "Hemolytic Disease of the Fetus and Newborn",
+        "https://arupconsult.com/content/hemolytic-disease-newborn"
+      ],
+      [
+        "21 CFR § 610.53 · Component dating and storage",
+        "https://www.law.cornell.edu/cfr/text/21/610.53"
+      ]
+    ]
+  },
+  {
+    "id": "blood-phlebotomy",
+    "area": "Blood banking",
+    "title": "Therapeutic phlebotomy and donation",
+    "objective": "Distinguish the treatment objective from donor eligibility and apply US rules for frequent collections and disease labeling.",
+    "cases": [],
+    "sections": [
+      {
+        "title": "Identify the treatment objective",
+        "body": "A patient referred for therapeutic phlebotomy may have iron overload, excessive red cell mass or another condition for which the prescriber expects benefit. The intended clinical outcome determines which trend matters. A blood center must separately decide whether a collected component qualifies for transfusion.\n\nIn hereditary hemochromatosis, removing red cells removes the iron contained in hemoglobin. Production of replacement cells mobilizes stored iron. Over successive treatments, tissue iron can decline. A falling ferritin trend is useful for following depletion of iron stores. Hemoglobin also matters because iron removal must be balanced against the patient’s capacity to replace red cells."
+      },
+      {
+        "title": "Use volume estimates with care",
+        "body": "A 500 mL whole blood removal commonly represents approximately 200–250 mg of iron, depending on hemoglobin concentration. If a teaching problem supplies a specific iron content per volume, use that value. Multiply by the actual volume removed. A shortened collection will remove less iron than a full collection at the same concentration.\n\nFor example, at 0.4 mg iron per mL, a recorded removal of 350 mL corresponds to approximately 140 mg. A record of three visits cannot establish the total iron removed without knowing the actual volumes and the assumed iron concentration. A calculated iron loss also does not predict a fixed fall in serum ferritin."
+      },
+      {
+        "title": "Recognize a different endpoint",
+        "body": "In polycythemia vera, controlling red cell mass is important for preventing vascular complications. Hematocrit measures the fraction of blood volume occupied by red cells. The CYTO-PV trial found fewer cardiovascular deaths or major thrombotic events with a hematocrit target below 45% than with a target of 45–50%. The trial included patients managed with phlebotomy, medication or both. The result is specific to that clinical context.",
+        "table": [
+          [
+            "Clinical question",
+            "Relevant measure"
+          ],
+          [
+            "Is stored iron declining?",
+            "Ferritin trend in context"
+          ],
+          [
+            "Can red cells be replaced adequately?",
+            "Clinical status and hemoglobin"
+          ],
+          [
+            "How much volume consists of red cells?",
+            "Hematocrit"
+          ],
+          [
+            "Is a component eligible for release?",
+            "Eligibility, testing, labeling and review"
+          ]
+        ]
+      },
+      {
+        "title": "Keep collection authority separate from release",
+        "body": "Under US 21 CFR 630.15, qualifying therapeutic collections prescribed for donor health can occur more frequently than ordinary red cell donation intervals. The general provision requires conspicuous labeling of the condition responsible for the phlebotomy. A specific exception can remove that disease-label requirement.\n\nFor hereditary hemochromatosis, check full donor eligibility, a prescription from the treating licensed provider and whether the establishment offers therapeutic phlebotomy without charge to all individuals with that condition. Waiving a fee for one person alone does not meet that last condition. Other diseases require additional safeguards, including an FDA-acceptable procedure for the labeling exception. Ordinary product testing and release review remain necessary."
+      }
+    ],
+    "example": {
+      "prompt": "A hemochromatosis patient's iron stores remain elevated while hemoglobin declines. Why does a single ferritin target give an incomplete picture?",
+      "solution": "Ferritin addresses iron burden. Hemoglobin helps assess the patient’s ability to tolerate further red cell removal. The prescribing team must consider both."
+    },
+    "recall": {
+      "prompt": "Does a therapeutic prescription establish that a unit may be released to another patient?",
+      "solution": "No. It documents the treatment indication. Donor eligibility, component requirements, applicable labeling and release review are separate decisions."
+    },
+    "sources": [
+      [
+        "21 CFR § 630.15 · Therapeutic phlebotomy provisions",
+        "https://www.law.cornell.edu/cfr/text/21/630.15"
+      ],
+      [
+        "HFE hemochromatosis · Therapeutic recommendations",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5904234/"
+      ],
+      [
+        "Clinical Liver Disease · Iron removed by phlebotomy",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6448745/"
+      ],
+      [
+        "CYTO-PV · Hematocrit and cardiovascular outcomes",
+        "https://pubmed.ncbi.nlm.nih.gov/23216616/"
+      ],
+      [
+        "21 CFR § 606.100 - Standard operating procedures.",
+        "https://www.law.cornell.edu/cfr/text/21/606.100"
+      ]
+    ]
+  }
+]

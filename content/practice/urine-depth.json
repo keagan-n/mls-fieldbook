@@ -1,0 +1,1059 @@
+[
+  {
+    "id": "FU001",
+    "area": "Urinalysis",
+    "topic": "Collecting duct function",
+    "lessonId": "urine-polyuria",
+    "level": "Foundation",
+    "stem": "An intact medullary gradient is present. What change most directly permits water conservation in response to vasopressin?",
+    "options": [
+      "Greater collecting duct water permeability",
+      "Less collecting duct water permeability",
+      "More unreabsorbed glucose in the lumen",
+      "Dissipation of the medullary gradient"
+    ],
+    "why": [
+      "Water can leave the lumen along the gradient.",
+      "Water would remain in the tubular fluid.",
+      "Additional solute favors retention of luminal water.",
+      "This reduces the driving force for water reabsorption."
+    ],
+    "sources": [
+      [
+        "The renal concentrating mechanism",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3531026/"
+      ]
+    ]
+  },
+  {
+    "id": "FU002",
+    "area": "Urinalysis",
+    "topic": "Frequency versus flow",
+    "lessonId": "urine-polyuria",
+    "level": "Foundation",
+    "stem": "A patient reports voiding every hour. What observation most directly establishes whether the problem is excessive total urine production?",
+    "options": [
+      "Measured complete 24-hour volume",
+      "Osmolality of an afternoon specimen",
+      "Highest recorded hourly void volume",
+      "Average nighttime specific gravity"
+    ],
+    "why": [
+      "This distinguishes many small voids from true large output.",
+      "A concentration cannot establish daily volume.",
+      "One unusually large void may be unrepresentative.",
+      "Density alone cannot quantify total water loss."
+    ],
+    "sources": [
+      [
+        "Kidney International Reports · Urine electrolytes and osmolality",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC8116912/"
+      ]
+    ]
+  },
+  {
+    "id": "FU003",
+    "area": "Urinalysis",
+    "topic": "Osmole excretion",
+    "lessonId": "urine-polyuria",
+    "level": "Application",
+    "stem": "Assume 1 L of urine represents 1 kg water. Which patient excretes the larger number of osmoles per day?",
+    "options": [
+      "B, with 1,200 mOsm/day",
+      "A, with 720 mOsm/day",
+      "B, with 400 mOsm/day",
+      "A, with 2,400 mOsm/day"
+    ],
+    "why": [
+      "3 × 400 = 1,200 compared with 6 × 120 = 720.",
+      "A has greater volume but less total solute.",
+      "This reports concentration without multiplying by volume.",
+      "This applies B’s concentration to A’s volume."
+    ],
+    "sources": [
+      [
+        "Kidney International Reports · Urine electrolytes and osmolality",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC8116912/"
+      ]
+    ],
+    "table": [
+      [
+        "Patient",
+        "Volume/day",
+        "Osmolality"
+      ],
+      [
+        "A",
+        "6 L",
+        "120 mOsm/kg"
+      ],
+      [
+        "B",
+        "3 L",
+        "400 mOsm/kg"
+      ]
+    ]
+  },
+  {
+    "id": "FU004",
+    "area": "Urinalysis",
+    "topic": "Solute-driven flow",
+    "lessonId": "urine-polyuria",
+    "level": "Application",
+    "stem": "Which finding in a patient producing 5 L/day most strongly supports excess urinary solute as an important driver?",
+    "options": [
+      "Osmolality 480 mOsm/kg with marked glycosuria",
+      "Osmolality 90 mOsm/kg with ordinary glucose",
+      "Osmolality 110 mOsm/kg after excessive water intake",
+      "Osmolality 100 mOsm/kg during impaired vasopressin action"
+    ],
+    "why": [
+      "Approximately 2,400 mOsm/day plus glucose loss supports osmotic diuresis.",
+      "This dilute urine contains about 450 mOsm/day.",
+      "The dilution and history favor a water load.",
+      "Reduced water conservation explains dilute high flow."
+    ],
+    "sources": [
+      [
+        "Kidney International Reports · Urine electrolytes and osmolality",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC8116912/"
+      ],
+      [
+        "The renal concentrating mechanism",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3531026/"
+      ]
+    ]
+  },
+  {
+    "id": "FU005",
+    "area": "Urinalysis",
+    "topic": "Signed clearance",
+    "lessonId": "urine-polyuria",
+    "level": "Challenge",
+    "stem": "Which clearance pair describes the kidney’s response during this collection?",
+    "options": [
+      "Osmolar 6 and free water −3 mL/min",
+      "Osmolar 6 and free water +3 mL/min",
+      "Osmolar 1.5 and free water +1.5 mL/min",
+      "Osmolar 3 and free water zero mL/min"
+    ],
+    "why": [
+      "Flow = 180/60 = 3. Osmolar clearance = 600 × 3/300 = 6. Free water = 3 − 6.",
+      "Concentrated urine gives a negative difference.",
+      "This inverts the osmolality ratio.",
+      "That requires urine and plasma osmolality to match."
+    ],
+    "sources": [
+      [
+        "Free water clearance in hyponatremia",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6150768/"
+      ],
+      [
+        "The renal concentrating mechanism",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3531026/"
+      ]
+    ],
+    "table": [
+      [
+        "Measurement",
+        "Result"
+      ],
+      [
+        "Urine in 1 hour",
+        "180 mL"
+      ],
+      [
+        "Urine osmolality",
+        "600 mOsm/kg"
+      ],
+      [
+        "Plasma osmolality",
+        "300 mOsm/kg"
+      ]
+    ]
+  },
+  {
+    "id": "FU006",
+    "area": "Urinalysis",
+    "topic": "Competing definitions",
+    "lessonId": "urine-polyuria",
+    "level": "Challenge",
+    "stem": "A patient excretes an unusually large urea load. Why might ordinary free water clearance and electrolyte-free water clearance differ substantially?",
+    "options": [
+      "Urea contributes to measured osmolality",
+      "Urea contributes directly to urine sodium",
+      "Ordinary clearance excludes all nonelectrolytes",
+      "Electrolyte clearance ignores urine flow"
+    ],
+    "why": [
+      "Conventional clearance includes urea. The electrolyte calculation uses sodium and potassium relative to plasma sodium.",
+      "A urea molecule contains no sodium.",
+      "Measured osmolality includes dissolved nonelectrolytes.",
+      "Both water clearance calculations require flow."
+    ],
+    "sources": [
+      [
+        "Kidney International Reports · Urine electrolytes and osmolality",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC8116912/"
+      ],
+      [
+        "Free water clearance in hyponatremia",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6150768/"
+      ],
+      [
+        "Edelman revisited · Water and electrolyte balance",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC8784663/"
+      ]
+    ]
+  },
+  {
+    "id": "FU007",
+    "area": "Urinalysis",
+    "topic": "Transport localization",
+    "lessonId": "urine-tubules",
+    "level": "Foundation",
+    "stem": "Concurrent urinary losses of amino acids, glucose and phosphate point most strongly to dysfunction in which nephron segment?",
+    "options": [
+      "Proximal tubule",
+      "Thin descending limb",
+      "Thick ascending limb",
+      "Collecting duct"
+    ],
+    "why": [
+      "This segment normally reclaims all three filtered solutes.",
+      "This limb is strongly associated with water movement.",
+      "Its characteristic active transport involves sodium, potassium and chloride.",
+      "This segment regulates final water and electrolyte handling."
+    ],
+    "sources": [
+      [
+        "Clinical Journal of the ASN · Proximal tubule dysfunction",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6730515/"
+      ]
+    ]
+  },
+  {
+    "id": "FU008",
+    "area": "Urinalysis",
+    "topic": "Fractional excretion",
+    "lessonId": "urine-tubules",
+    "level": "Foundation",
+    "stem": "What does a fractional phosphate excretion of 12% estimate under the creatinine clearance approximation?",
+    "options": [
+      "The share of filtered phosphate excreted",
+      "The share of dietary phosphate absorbed",
+      "The share of urinary solute that is phosphate",
+      "The share of filtered phosphate reclaimed"
+    ],
+    "why": [
+      "The calculation compares phosphate clearance with estimated filtration.",
+      "Intake and intestinal absorption are absent from the ratio.",
+      "The denominator represents the filtered phosphate load.",
+      "Estimated reabsorption would be 88%."
+    ],
+    "sources": [
+      [
+        "Brazilian Society of Nephrology · Stone evaluation",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11913452/"
+      ],
+      [
+        "Phosphate handling in hypophosphatemia",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6047245/"
+      ]
+    ]
+  },
+  {
+    "id": "FU009",
+    "area": "Urinalysis",
+    "topic": "Conservation response",
+    "lessonId": "urine-tubules",
+    "level": "Application",
+    "stem": "Two adults have comparable hypophosphatemia and preserved filtration. The service flags fractional phosphate excretion over 5% as inappropriate in this setting. Which profile suggests ongoing renal loss?",
+    "options": [
+      "A, with 86% reabsorbed",
+      "B, with 98% reabsorbed",
+      "Both, because both reabsorb less than 100%",
+      "Neither, because most phosphate is reabsorbed"
+    ],
+    "why": [
+      "Excretion is 100 − 86 = 14%, above the stated limit.",
+      "Excretion is only 2%, consistent with conservation.",
+      "The service criterion permits residual excretion.",
+      "Even a minority loss can be excessive during depletion."
+    ],
+    "sources": [
+      [
+        "Clinical Journal of the ASN · Proximal tubule dysfunction",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6730515/"
+      ],
+      [
+        "Phosphate handling in hypophosphatemia",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6047245/"
+      ]
+    ],
+    "table": [
+      [
+        "Patient",
+        "Estimated tubular reabsorption"
+      ],
+      [
+        "A",
+        "86%"
+      ],
+      [
+        "B",
+        "98%"
+      ]
+    ]
+  },
+  {
+    "id": "FU010",
+    "area": "Urinalysis",
+    "topic": "Generalized dysfunction",
+    "lessonId": "urine-tubules",
+    "level": "Application",
+    "stem": "A patient receiving a glucose transport inhibitor has glycosuria with ordinary blood glucose. What additional finding most strengthens concern for a broad proximal defect?",
+    "options": [
+      "Aminoaciduria with phosphate wasting",
+      "A higher urine glucose concentration alone",
+      "An isolated change in urine volume",
+      "A normal serum creatinine concentration"
+    ],
+    "why": [
+      "Independent transport failures extend beyond the drug’s intended glucose effect.",
+      "The same mechanism can increase glucose loss.",
+      "Water delivery changes with glucose excretion.",
+      "Filtration may be preserved despite impaired transport."
+    ],
+    "sources": [
+      [
+        "Clinical Journal of the ASN · Proximal tubule dysfunction",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6730515/"
+      ],
+      [
+        "Pediatric Nephrology · Proteinuria patterns",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7056687/"
+      ]
+    ]
+  },
+  {
+    "id": "FU011",
+    "area": "Urinalysis",
+    "topic": "Paired solute calculation",
+    "lessonId": "urine-tubules",
+    "level": "Challenge",
+    "stem": "Which estimate of phosphate excretion follows after aligning the units in this pair?",
+    "options": [
+      "10%",
+      "1%",
+      "90%",
+      "0.1%"
+    ],
+    "why": [
+      "Urine creatinine is 100 mg/dL. Compute 25 × 0.8 / (2 × 100) × 100 = 10%.",
+      "This treats mg/L as mg/dL for urine creatinine.",
+      "This is the reabsorbed share.",
+      "The decimal fraction was not converted to percent."
+    ],
+    "sources": [
+      [
+        "Brazilian Society of Nephrology · Stone evaluation",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11913452/"
+      ],
+      [
+        "Phosphate handling in hypophosphatemia",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6047245/"
+      ],
+      [
+        "SGLT2 inhibition and proximal solute transport",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6031905/"
+      ]
+    ],
+    "table": [
+      [
+        "Analyte",
+        "Urine",
+        "Plasma"
+      ],
+      [
+        "Phosphate",
+        "25 mg/dL",
+        "2 mg/dL"
+      ],
+      [
+        "Creatinine",
+        "1,000 mg/L",
+        "0.8 mg/dL"
+      ]
+    ]
+  },
+  {
+    "id": "FU012",
+    "area": "Urinalysis",
+    "topic": "Net reabsorption",
+    "lessonId": "urine-tubules",
+    "level": "Challenge",
+    "stem": "Assume negligible phosphate secretion. Filterable phosphate is 2 mg/dL and filtration is 100 mL/min. Urine phosphate is 20 mg/dL at 1.5 mL/min. How much is reabsorbed per minute?",
+    "options": [
+      "1.70 mg",
+      "0.30 mg",
+      "2.00 mg",
+      "2.30 mg"
+    ],
+    "why": [
+      "Filtered = 2 × 1 = 2 mg/min. Excreted = 20 × 0.015 = 0.30 mg/min. Difference = 1.70 mg/min.",
+      "This is excreted phosphate.",
+      "This is the full filtered load.",
+      "Adding the excreted amount reverses the mass balance."
+    ],
+    "sources": [
+      [
+        "Clinical Journal of the ASN · Proximal tubule dysfunction",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6730515/"
+      ],
+      [
+        "Brazilian Society of Nephrology · Stone evaluation",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11913452/"
+      ]
+    ]
+  },
+  {
+    "id": "FU013",
+    "area": "Urinalysis",
+    "topic": "Crystallization inhibitors",
+    "lessonId": "urine-stones",
+    "level": "Foundation",
+    "stem": "Which urinary constituent binds calcium and can inhibit calcium crystal growth?",
+    "options": [
+      "Citrate",
+      "Oxalate",
+      "Phosphate",
+      "Uric acid"
+    ],
+    "why": [
+      "Complex formation lowers available calcium and citrate also inhibits crystallization.",
+      "Oxalate can combine with calcium to form poorly soluble crystals.",
+      "Phosphate participates in calcium phosphate stones.",
+      "Uric acid itself can crystallize in acidic urine."
+    ],
+    "sources": [
+      [
+        "American Journal of Kidney Diseases · Stone disease",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11370273/"
+      ]
+    ]
+  },
+  {
+    "id": "FU014",
+    "area": "Urinalysis",
+    "topic": "Acidic stone risk",
+    "lessonId": "urine-stones",
+    "level": "Foundation",
+    "stem": "A patient repeatedly produces urine at pH 5.0 despite ordinary daily uric acid output. Which chemical species becomes less soluble in this environment?",
+    "options": [
+      "Undissociated uric acid",
+      "Calcium phosphate",
+      "Magnesium ammonium phosphate",
+      "Ionized urate"
+    ],
+    "why": [
+      "Low pH shifts ionized urate toward poorly soluble uric acid.",
+      "Higher pH favors calcium phosphate precipitation.",
+      "Struvite typically precipitates in alkaline urine.",
+      "Acidity reduces the fraction present as more soluble urate."
+    ],
+    "sources": [
+      [
+        "American Journal of Kidney Diseases · Stone disease",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11370273/"
+      ]
+    ]
+  },
+  {
+    "id": "FU015",
+    "area": "Urinalysis",
+    "topic": "Volume and daily output",
+    "lessonId": "urine-stones",
+    "level": "Application",
+    "stem": "Daily calcium excretion remains 240 mg while urine volume increases from 1.5 to 2.4 L/day. What happens to mean calcium concentration?",
+    "options": [
+      "Falls by 37.5%",
+      "Falls by 60%",
+      "Increases by 60%",
+      "Remains unchanged"
+    ],
+    "why": [
+      "240/1.5 = 160 and 240/2.4 = 100 mg/L. The decline is 60/160.",
+      "The 60 mg/L absolute decrease is not a percentage.",
+      "This describes the change in volume.",
+      "Daily mass and concentration have different denominators."
+    ],
+    "sources": [
+      [
+        "American Journal of Kidney Diseases · Stone disease",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11370273/"
+      ],
+      [
+        "AUA · Medical management of kidney stones",
+        "https://www.auanet.org/documents/Guidelines/PDF/clinical-guidance/Medical-Management-of-Kidney-Stones.pdf#page=1"
+      ]
+    ]
+  },
+  {
+    "id": "FU016",
+    "area": "Urinalysis",
+    "topic": "Intestinal oxalate",
+    "lessonId": "urine-stones",
+    "level": "Application",
+    "stem": "After a restrictive diet removes most calcium from meals, urinary oxalate rises despite similar oxalate intake. Which change can explain the observation?",
+    "options": [
+      "Less intestinal oxalate binding",
+      "More insoluble intestinal calcium oxalate",
+      "Greater urine volume alone",
+      "Reduced intestinal oxalate absorption"
+    ],
+    "why": [
+      "Less calcium is available to bind oxalate, allowing more absorption.",
+      "Precipitation in the gut can reduce absorption.",
+      "Volume changes concentration without directly raising absorbed oxalate mass.",
+      "This would tend to decrease urinary oxalate delivery."
+    ],
+    "sources": [
+      [
+        "Canadian Urological Association · Stone evaluation",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9245965/"
+      ],
+      [
+        "American Journal of Kidney Diseases · Stone disease",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11370273/"
+      ]
+    ]
+  },
+  {
+    "id": "FU017",
+    "area": "Urinalysis",
+    "topic": "Competing stone risks",
+    "lessonId": "urine-stones",
+    "level": "Challenge",
+    "stem": "A patient with calcium phosphate stones has the following paired profiles. Which statement best reconciles the results?",
+    "options": [
+      "Higher pH may offset the citrate benefit",
+      "Citrate elevation rules out increased risk",
+      "Stable calcium output guarantees stable risk",
+      "The higher pH primarily favors uric acid stones"
+    ],
+    "why": [
+      "Citrate rose, but higher pH favors calcium phosphate. The net supersaturation increased.",
+      "The combined chemical environment governs supersaturation.",
+      "pH and inhibitors changed despite stable calcium.",
+      "Uric acid is less soluble in acidic urine."
+    ],
+    "sources": [
+      [
+        "American Journal of Kidney Diseases · Stone disease",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11370273/"
+      ],
+      [
+        "Canadian Urological Association · Stone evaluation",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9245965/"
+      ]
+    ],
+    "table": [
+      [
+        "Measure",
+        "Initial",
+        "Repeat"
+      ],
+      [
+        "Citrate, mg/day",
+        "220",
+        "510"
+      ],
+      [
+        "Urine pH",
+        "6.0",
+        "7.2"
+      ],
+      [
+        "Calcium, mg/day",
+        "210",
+        "210"
+      ],
+      [
+        "Calcium phosphate supersaturation",
+        "0.8",
+        "1.7"
+      ]
+    ]
+  },
+  {
+    "id": "FU018",
+    "area": "Urinalysis",
+    "topic": "Collection plausibility",
+    "lessonId": "urine-stones",
+    "level": "Challenge",
+    "stem": "A recurrent stone former reports a missed evening void. Several daily outputs fall together. What should precede a claim of metabolic improvement?",
+    "options": [
+      "Verify completeness with another timed profile",
+      "Normalize all totals by multiplying them by two",
+      "Accept the decline as reduced intestinal absorption",
+      "Interpret the new creatinine as filtration loss"
+    ],
+    "why": [
+      "A missed interval and sharply reduced creatinine recovery make lower solute totals unreliable.",
+      "A missed void need not contain the same proportions of each analyte.",
+      "Undercollection offers a simpler explanation for several lower totals.",
+      "Daily urinary creatinine alone cannot establish a fall in filtration."
+    ],
+    "sources": [
+      [
+        "American Journal of Kidney Diseases · Stone disease",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11370273/"
+      ],
+      [
+        "AUA · Medical management of kidney stones",
+        "https://www.auanet.org/documents/Guidelines/PDF/clinical-guidance/Medical-Management-of-Kidney-Stones.pdf#page=1"
+      ]
+    ],
+    "table": [
+      [
+        "Daily output",
+        "Prior",
+        "Repeat"
+      ],
+      [
+        "Creatinine, g",
+        "1.6",
+        "0.8"
+      ],
+      [
+        "Calcium, mg",
+        "270",
+        "145"
+      ],
+      [
+        "Sodium, mmol",
+        "180",
+        "93"
+      ]
+    ]
+  },
+  {
+    "id": "FU019",
+    "area": "Urinalysis",
+    "topic": "Tubular proteins",
+    "lessonId": "urine-protein",
+    "level": "Foundation",
+    "stem": "A patient has reduced uptake of filtered small proteins with preserved glomerular selectivity. Which urinary marker most directly supports this defect?",
+    "options": [
+      "Alpha-1 microglobulin",
+      "Intact immunoglobulin G",
+      "Fibrinogen",
+      "Hemoglobin from intravascular lysis"
+    ],
+    "why": [
+      "This small protein normally undergoes proximal reclamation.",
+      "Loss of large plasma proteins favors a permeability problem.",
+      "A large coagulation protein is a poor marker of small-protein uptake.",
+      "An increased filtered pigment load can occur without primary uptake failure."
+    ],
+    "sources": [
+      [
+        "Pediatric Nephrology · Proteinuria patterns",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7056687/"
+      ],
+      [
+        "Clinical Journal of the ASN · Proximal tubule dysfunction",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6730515/"
+      ]
+    ]
+  },
+  {
+    "id": "FU020",
+    "area": "Urinalysis",
+    "topic": "Posture and sampling",
+    "lessonId": "urine-protein",
+    "level": "Foundation",
+    "stem": "An otherwise healthy adolescent repeatedly has protein in afternoon urine. Which comparison best evaluates a postural effect?",
+    "options": [
+      "First morning and daytime protein ratios",
+      "Before and after vigorous exercise",
+      "Two afternoon samples after similar activity",
+      "Serum albumin before and after lunch"
+    ],
+    "why": [
+      "The pair samples recumbent and upright periods with dilution adjustment.",
+      "Exertion itself can change excretion.",
+      "These reproduce posture without evaluating overnight recovery.",
+      "Serum values cannot localize protein loss to upright periods."
+    ],
+    "sources": [
+      [
+        "Urinalysis in children and adolescents",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4187024/"
+      ]
+    ]
+  },
+  {
+    "id": "FU021",
+    "area": "Urinalysis",
+    "topic": "Acid-sensitive proteins",
+    "lessonId": "urine-protein",
+    "level": "Application",
+    "stem": "Urine beta-2 microglobulin is unexpectedly low despite other evidence of proximal dysfunction. The specimen remained at pH 5.1. Which limitation applies?",
+    "options": [
+      "Acid degradation can lower recovery",
+      "Acidity proves complete tubular uptake",
+      "Low pH increases measured protein stability",
+      "Acidity selectively increases glomerular filtration"
+    ],
+    "why": [
+      "Below pH 6, this protein can degrade. Verify suitability before excluding tubular disease.",
+      "Sample pH cannot establish in-vivo recovery.",
+      "The marker is vulnerable in acidic urine.",
+      "The measured urine pH cannot determine filtered protein load."
+    ],
+    "sources": [
+      [
+        "Mayo Clinic Laboratories · Urine beta-2 microglobulin",
+        "https://www.mayocliniclabs.com/test-catalog/overview/602026"
+      ]
+    ]
+  },
+  {
+    "id": "FU022",
+    "area": "Urinalysis",
+    "topic": "Albumin proportion",
+    "lessonId": "urine-protein",
+    "level": "Application",
+    "stem": "Which specimen has the higher albumin fraction of urinary protein after unit conversion?",
+    "options": [
+      "B, with 75%",
+      "A, with 30%",
+      "A, with 67%",
+      "B, with 25%"
+    ],
+    "why": [
+      "B gives 300/400 = 75%. A gives 450/1,500 = 30%.",
+      "A has higher albumin per creatinine but a smaller share.",
+      "The albumin share uses total protein as denominator.",
+      "That represents the nonalbumin component."
+    ],
+    "sources": [
+      [
+        "Pediatric Nephrology · Proteinuria patterns",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7056687/"
+      ],
+      [
+        "Albumin-to-protein ratio and renal histopathology",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC12558413/"
+      ],
+      [
+        "Albumin-to-protein ratio and renal histopathology",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC12558413/"
+      ]
+    ],
+    "table": [
+      [
+        "Ratio",
+        "A",
+        "B"
+      ],
+      [
+        "Albumin, mg/g",
+        "450",
+        "300"
+      ],
+      [
+        "Total protein, g/g",
+        "1.50",
+        "0.40"
+      ]
+    ]
+  },
+  {
+    "id": "FU023",
+    "area": "Urinalysis",
+    "topic": "Postural rates",
+    "lessonId": "urine-protein",
+    "level": "Challenge",
+    "stem": "A split collection covers a complete day. What is the ratio of upright to overnight protein excretion rates in this adolescent?",
+    "options": [
+      "Fourfold",
+      "Eightfold",
+      "Twofold",
+      "Sixteenfold"
+    ],
+    "why": [
+      "Upright 240/16 = 15 mg/h. Overnight 30/8 = 3.75 mg/h. Divide 15 by 3.75.",
+      "240/30 ignores different durations.",
+      "This compares the collection durations alone.",
+      "The longer upright interval needs division by its duration, not further multiplication."
+    ],
+    "sources": [
+      [
+        "Urinalysis in children and adolescents",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4187024/"
+      ],
+      [
+        "CMAJ · Evaluation of proteinuria and hematuria",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC99317/"
+      ]
+    ],
+    "table": [
+      [
+        "Interval",
+        "Duration",
+        "Protein"
+      ],
+      [
+        "Upright",
+        "16 h",
+        "240 mg"
+      ],
+      [
+        "Recumbent",
+        "8 h",
+        "30 mg"
+      ]
+    ]
+  },
+  {
+    "id": "FU024",
+    "area": "Urinalysis",
+    "topic": "Mixed renal findings",
+    "lessonId": "urine-protein",
+    "level": "Challenge",
+    "stem": "A patient has heavy albumin loss, dysmorphic urinary RBCs and RBC casts. A small amount of low molecular weight protein is also elevated. What is the strongest localization?",
+    "options": [
+      "Glomerular injury with possible tubular involvement",
+      "Pure postural proteinuria without kidney disease",
+      "Isolated failure of proximal protein retrieval",
+      "Bleeding confined to the lower urinary tract"
+    ],
+    "why": [
+      "Albumin predominance and glomerular sediment remain important even if tubular uptake also suffers.",
+      "Active sediment argues against an isolated posture effect.",
+      "That explains small proteins but poorly accounts for the bleeding pattern.",
+      "Lower tract bleeding cannot generate renal RBC casts."
+    ],
+    "sources": [
+      [
+        "Pediatric Nephrology · Proteinuria patterns",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7056687/"
+      ],
+      [
+        "CMAJ · Evaluation of proteinuria and hematuria",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC99317/"
+      ]
+    ]
+  },
+  {
+    "id": "FU025",
+    "area": "Urinalysis",
+    "topic": "Barrier reference",
+    "lessonId": "urine-barrier",
+    "level": "Foundation",
+    "stem": "Why does the CSF IgG index incorporate an albumin quotient?",
+    "options": [
+      "Albumin estimates blood-derived protein transfer",
+      "Albumin is the major locally synthesized antibody",
+      "Albumin measures the number of IgG clones",
+      "Serum albumin equals serum IgG concentration"
+    ],
+    "why": [
+      "Albumin originates outside the CNS and helps contextualize entry of circulating IgG.",
+      "Albumin is not an immunoglobulin.",
+      "Distinct bands address restricted antibody populations.",
+      "The two concentrations vary independently."
+    ],
+    "sources": [
+      [
+        "Mayo Clinic Laboratories · CSF IgG index",
+        "https://www.mayocliniclabs.com/test-catalog/Overview/2762"
+      ],
+      [
+        "Oligoclonal bands in neuroimmunological diseases",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10116428/"
+      ]
+    ]
+  },
+  {
+    "id": "FU026",
+    "area": "Urinalysis",
+    "topic": "Band matching",
+    "lessonId": "urine-barrier",
+    "level": "Foundation",
+    "stem": "Paired serum and CSF have identical oligoclonal IgG bands with no extra CSF bands. Which interpretation fits this pattern?",
+    "options": [
+      "Systemic bands reflected in CSF",
+      "Exclusive local synthesis",
+      "Absence of any discrete IgG population",
+      "Confirmed central demyelination"
+    ],
+    "why": [
+      "There is no demonstrated CSF-restricted component.",
+      "That would require bands absent from serum.",
+      "Discrete bands are present in both compartments.",
+      "Matched bands lack disease specificity."
+    ],
+    "sources": [
+      [
+        "Oligoclonal bands in neuroimmunological diseases",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10116428/"
+      ],
+      [
+        "Mayo Clinic Laboratories · Oligoclonal banding",
+        "https://www.mayocliniclabs.com/test-catalog/Overview/3484"
+      ]
+    ]
+  },
+  {
+    "id": "FU027",
+    "area": "Urinalysis",
+    "topic": "Albumin quotient units",
+    "lessonId": "urine-barrier",
+    "level": "Application",
+    "stem": "Serum albumin is 4.0 g/dL and CSF albumin is 24 mg/dL. What is the unscaled CSF-to-serum quotient?",
+    "options": [
+      "0.006",
+      "6.0",
+      "0.060",
+      "0.0006"
+    ],
+    "why": [
+      "4.0 g/dL equals 4,000 mg/dL. Divide 24 by 4,000.",
+      "This is the quotient multiplied by 1,000.",
+      "This uses 400 mg/dL in the denominator.",
+      "This introduces an extra tenfold conversion."
+    ],
+    "sources": [
+      [
+        "Mayo Clinic Laboratories · CSF IgG index",
+        "https://www.mayocliniclabs.com/test-catalog/Overview/2762"
+      ],
+      [
+        "Oligoclonal bands in neuroimmunological diseases",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10116428/"
+      ]
+    ]
+  },
+  {
+    "id": "FU028",
+    "area": "Urinalysis",
+    "topic": "Unique band counts",
+    "lessonId": "urine-barrier",
+    "level": "Application",
+    "stem": "A method requires at least two CSF-restricted bands for positivity. Band letters denote matching positions. What interpretation follows?",
+    "options": [
+      "Positive, with two unique CSF bands",
+      "Negative, with one unique CSF band",
+      "Positive, with four unique CSF bands",
+      "Negative, with only shared bands"
+    ],
+    "why": [
+      "D and E occur only in CSF. Shared A and C are excluded.",
+      "Subtracting the total lane counts misses the serum-only B band.",
+      "Two of the four CSF bands also occur in serum.",
+      "D and E cannot be explained by the serum pattern."
+    ],
+    "sources": [
+      [
+        "Mayo Clinic Laboratories · Oligoclonal banding",
+        "https://www.mayocliniclabs.com/test-catalog/Overview/3484"
+      ],
+      [
+        "Oligoclonal bands in neuroimmunological diseases",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10116428/"
+      ]
+    ],
+    "table": [
+      [
+        "Lane",
+        "Positions"
+      ],
+      [
+        "Serum",
+        "A, B, C"
+      ],
+      [
+        "CSF",
+        "A, C, D, E"
+      ]
+    ]
+  },
+  {
+    "id": "FU029",
+    "area": "Urinalysis",
+    "topic": "Scaled quotient",
+    "lessonId": "urine-barrier",
+    "level": "Challenge",
+    "stem": "The laboratory displays QAlb multiplied by 1,000 and reports QIgG unscaled. Which interpretation follows using a local upper index limit of 0.70?",
+    "options": [
+      "Index 0.60, within limit",
+      "Index 0.0006, within limit",
+      "Index 1.67, above limit",
+      "Index 6.0, above limit"
+    ],
+    "why": [
+      "QAlb = 8/1,000 = 0.008. Divide 0.0048 by 0.008.",
+      "This ignores the multiplier in the albumin display.",
+      "This inverts the two quotients.",
+      "This moves the decimal one position too far."
+    ],
+    "sources": [
+      [
+        "Mayo Clinic Laboratories · CSF IgG index",
+        "https://www.mayocliniclabs.com/test-catalog/Overview/2762"
+      ],
+      [
+        "Oligoclonal bands in neuroimmunological diseases",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10116428/"
+      ]
+    ],
+    "table": [
+      [
+        "Field",
+        "Result"
+      ],
+      [
+        "QAlb × 1,000",
+        "8.0"
+      ],
+      [
+        "QIgG",
+        "0.0048"
+      ]
+    ]
+  },
+  {
+    "id": "FU030",
+    "area": "Urinalysis",
+    "topic": "Qualitative versus quantitative evidence",
+    "lessonId": "urine-barrier",
+    "level": "Challenge",
+    "stem": "A patient has a normal IgG index and four distinct CSF-restricted IgG bands in properly paired specimens. What is the best explanation?",
+    "options": [
+      "Restricted synthesis may spare the total index",
+      "A normal index invalidates all band positions",
+      "Four bands identify a specific disease",
+      "Serum transfer accounts for every unique band"
+    ],
+    "why": [
+      "Banding can identify a discrete local response without a large quantitative increase.",
+      "The methods examine different properties of IgG.",
+      "Restricted bands occur in more than one inflammatory condition.",
+      "Matching serum bands would support that explanation more directly."
+    ],
+    "sources": [
+      [
+        "Oligoclonal bands in neuroimmunological diseases",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10116428/"
+      ],
+      [
+        "Mayo Clinic Laboratories · Oligoclonal banding",
+        "https://www.mayocliniclabs.com/test-catalog/Overview/3484"
+      ]
+    ]
+  }
+]

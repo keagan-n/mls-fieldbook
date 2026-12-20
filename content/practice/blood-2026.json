@@ -1,0 +1,1182 @@
+[
+  {
+    "id": "GB001",
+    "area": "Blood banking",
+    "topic": "Microscopic clue",
+    "lessonId": "blood-rouleaux",
+    "stem": "An adult with markedly increased serum proteins shows orderly chains of red cells resembling stacks of coins during reverse typing. Which term best describes the appearance?",
+    "options": [
+      "Rouleaux",
+      "Spherocytosis",
+      "Mixed-field typing",
+      "Immune hemolysis"
+    ],
+    "why": [
+      "Protein-associated stacking has this characteristic appearance.",
+      "Spherocytosis describes individual cell shape.",
+      "A mixed field describes separate reacting and free populations.",
+      "Stacking alone supplies no evidence of red cell destruction."
+    ],
+    "sources": [
+      [
+        "Immunohematology · Rouleaux and saline replacement",
+        "https://pubmed.ncbi.nlm.nih.gov/30295502/"
+      ]
+    ],
+    "level": "Foundation"
+  },
+  {
+    "id": "GB002",
+    "area": "Blood banking",
+    "topic": "Relevant matrix",
+    "lessonId": "blood-rouleaux",
+    "stem": "Which material most directly accounts for rouleaux in a plasma crossmatch from a patient with a large paraprotein peak?",
+    "options": [
+      "Circulating macromolecules",
+      "Donor membrane antigens",
+      "Complement fixed to donor cells",
+      "Residual intracellular hemoglobin"
+    ],
+    "why": [
+      "Excess plasma proteins favor stacking of adjacent cells.",
+      "Antigens can support immune binding but do not explain this plasma effect.",
+      "Deposited complement is unnecessary for stacking.",
+      "Hemoglobin inside intact cells is outside the intervening plasma."
+    ],
+    "sources": [
+      [
+        "Immunohematology · Rouleaux and saline replacement",
+        "https://pubmed.ncbi.nlm.nih.gov/30295502/"
+      ],
+      [
+        "Lifeblood · ABO system",
+        "https://www.lifeblood.com.au/health-professionals/testing/blood-groups/ABO"
+      ]
+    ],
+    "level": "Foundation"
+  },
+  {
+    "id": "GB003",
+    "area": "Blood banking",
+    "topic": "Persistent reaction",
+    "lessonId": "blood-rouleaux",
+    "stem": "A specimen appears to react with all three reverse test cells. Which ABO group fits the resolved plasma pattern and forward results?",
+    "table": [
+      [
+        "Test",
+        "Initial",
+        "After validated saline replacement"
+      ],
+      [
+        "Anti-A forward",
+        "4+",
+        "Not applicable"
+      ],
+      [
+        "Anti-B forward",
+        "0",
+        "Not applicable"
+      ],
+      [
+        "A₁ cells",
+        "2+",
+        "0"
+      ],
+      [
+        "B cells",
+        "4+",
+        "4+"
+      ],
+      [
+        "O cells",
+        "2+",
+        "0"
+      ]
+    ],
+    "options": [
+      "A",
+      "B",
+      "O",
+      "AB"
+    ],
+    "why": [
+      "Only expected anti-B persists and the cells type A.",
+      "Group B would show the opposite pattern.",
+      "Group O would usually retain both anti-A and anti-B.",
+      "Group AB would typically lack both antibodies."
+    ],
+    "sources": [
+      [
+        "Immunohematology · Rouleaux and saline replacement",
+        "https://pubmed.ncbi.nlm.nih.gov/30295502/"
+      ],
+      [
+        "Lifeblood · ABO system",
+        "https://www.lifeblood.com.au/health-professionals/testing/blood-groups/ABO"
+      ]
+    ],
+    "level": "Application"
+  },
+  {
+    "id": "GB004",
+    "area": "Blood banking",
+    "topic": "Gel grading",
+    "lessonId": "blood-rouleaux",
+    "stem": "The specified IH-Card shows agglutinated cells distributed through the gel column without a separate bottom button. Which grade best matches this description?",
+    "options": [
+      "2+",
+      "0",
+      "3+",
+      "4+"
+    ],
+    "why": [
+      "Distribution throughout the column defines 2+ on this scale.",
+      "A compact bottom button alone would be negative.",
+      "A 3+ result concentrates aggregates in the upper portion.",
+      "A distinct line limited to the top is characteristic of 4+."
+    ],
+    "sources": [
+      [
+        "FDA · IH-Card anti-IgG and C3d, grading scale",
+        "https://www.fda.gov/files/vaccines%2C%20blood%20%26%20biologics/published/Package-Insert-Anti-Human-Globulin-IH-Card-AHG-Anti-IgG%2C-C3d_0.pdf#page=3"
+      ]
+    ],
+    "level": "Application"
+  },
+  {
+    "id": "GB005",
+    "area": "Blood banking",
+    "topic": "Unresolved reactivity",
+    "lessonId": "blood-rouleaux",
+    "stem": "A group B adult with high serum protein has the results below. Why should the technologist keep investigating after the protein effect is assessed?",
+    "table": [
+      [
+        "Reverse cell",
+        "Initial",
+        "Saline replacement"
+      ],
+      [
+        "A₁",
+        "4+",
+        "4+"
+      ],
+      [
+        "B",
+        "2+",
+        "1+"
+      ],
+      [
+        "O",
+        "1+",
+        "0"
+      ]
+    ],
+    "options": [
+      "Unexplained B-cell agglutination persists",
+      "The expected A₁ reaction remains positive",
+      "O-cell negativity establishes an O phenotype",
+      "Protein removal concealed the forward group"
+    ],
+    "why": [
+      "Anti-B is unexpected in an ordinary group B recipient. Recheck identity and examine additional specificities.",
+      "A₁-cell reactivity is expected with group B plasma.",
+      "O-cell testing does not assign the patient’s group.",
+      "The comparison shown involves plasma tests, not forward typing."
+    ],
+    "sources": [
+      [
+        "Immunohematology · Rouleaux and saline replacement",
+        "https://pubmed.ncbi.nlm.nih.gov/30295502/"
+      ],
+      [
+        "Lifeblood · ABO system",
+        "https://www.lifeblood.com.au/health-professionals/testing/blood-groups/ABO"
+      ],
+      [
+        "UK JPAC · Pretransfusion testing guidance",
+        "https://www.jpac.org.uk/guidelines/red-book/chapters/13/13-3/"
+      ]
+    ],
+    "level": "Challenge"
+  },
+  {
+    "id": "GB006",
+    "area": "Blood banking",
+    "topic": "Mixed populations",
+    "lessonId": "blood-rouleaux",
+    "stem": "A group A patient received group O red cells yesterday. An anti-A column now contains a distinct population of free cells below agglutinated cells. The reverse group is as expected. What best explains the forward result?",
+    "options": [
+      "Coexisting A-positive and A-negative cells",
+      "Newly produced anti-A in patient plasma",
+      "Rouleaux solely in the reverse group",
+      "Uniform loss of A from all patient cells"
+    ],
+    "why": [
+      "Recipient cells can react while transfused O cells remain free, producing a mixed field.",
+      "The forward test uses reagent anti-A. Patient plasma antibody production is not required.",
+      "The unexpected distribution is in forward testing.",
+      "Uniform loss alone would not explain the positive fraction."
+    ],
+    "sources": [
+      [
+        "UK JPAC · Pretransfusion testing guidance",
+        "https://www.jpac.org.uk/guidelines/red-book/chapters/13/13-3/"
+      ],
+      [
+        "FDA · IH-Card anti-IgG and C3d, grading scale",
+        "https://www.fda.gov/files/vaccines%2C%20blood%20%26%20biologics/published/Package-Insert-Anti-Human-Globulin-IH-Card-AHG-Anti-IgG%2C-C3d_0.pdf#page=3"
+      ],
+      [
+        "Lifeblood · ABO system",
+        "https://www.lifeblood.com.au/health-professionals/testing/blood-groups/ABO"
+      ]
+    ],
+    "level": "Challenge"
+  },
+  {
+    "id": "GB007",
+    "area": "Blood banking",
+    "topic": "Glycan systems",
+    "lessonId": "blood-rare",
+    "stem": "A report distinguishes P antigen from Pᵏ. Which system contains the P antigen also called globoside?",
+    "options": [
+      "GLOB",
+      "P1PK",
+      "Lutheran",
+      "Lewis"
+    ],
+    "why": [
+      "P is globoside in GLOB.",
+      "P1PK contains the precursor Pᵏ and the distinct P1 antigen.",
+      "Lutheran includes Luᵃ and Luᵇ.",
+      "Lewis includes Leᵃ and Leᵇ."
+    ],
+    "sources": [
+      [
+        "ABO and Lewis glycan expression · P1PK and globoside, table 4",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9860303/"
+      ],
+      [
+        "Canadian Blood Services · Anti-Luᵃ and red cell selection",
+        "https://professionaleducation.blood.ca/en/transfusion/best-practices/serological-best-practices"
+      ],
+      [
+        "ABO and Lewis glycan expression · Review",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9860303/"
+      ]
+    ],
+    "level": "Foundation"
+  },
+  {
+    "id": "GB008",
+    "area": "Blood banking",
+    "topic": "HTLA terminology",
+    "lessonId": "blood-rare",
+    "stem": "A weak red cell antibody remains detectable through many serial dilutions. Which observation describes its titer?",
+    "options": [
+      "Last reactive dilution",
+      "Reaction grade in neat plasma",
+      "Number of reactive panel donors",
+      "Frequency of the target antigen"
+    ],
+    "why": [
+      "The endpoint records the last dilution meeting the stated reaction criterion.",
+      "The grade reflects one reaction strength.",
+      "Donor count reflects the test panel and antigen distribution.",
+      "Prevalence describes the target population."
+    ],
+    "sources": [
+      [
+        "UK JPAC · Pretransfusion testing guidance",
+        "https://www.jpac.org.uk/guidelines/red-book/chapters/13/13-3/"
+      ],
+      [
+        "Chido and Rodgers antibodies · Serologic findings and C4",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6910026/"
+      ]
+    ],
+    "level": "Foundation"
+  },
+  {
+    "id": "GB009",
+    "area": "Blood banking",
+    "topic": "Antigen pathway",
+    "lessonId": "blood-rare",
+    "stem": "A phenotype study shows that Pᵏ is made but cannot be converted to P. Which gene’s product normally performs the missing conversion?",
+    "table": [
+      [
+        "Antigen",
+        "Expression"
+      ],
+      [
+        "P1",
+        "Present"
+      ],
+      [
+        "Pᵏ",
+        "Present"
+      ],
+      [
+        "P",
+        "Absent"
+      ]
+    ],
+    "options": [
+      "B3GALNT1",
+      "A4GALT",
+      "FUT2",
+      "FUT3"
+    ],
+    "why": [
+      "B3GALNT1 encodes the transferase that converts Pᵏ to globoside.",
+      "A4GALT is upstream and supplies Pᵏ.",
+      "FUT2 concerns secretor activity.",
+      "FUT3 contributes Lewis activity."
+    ],
+    "sources": [
+      [
+        "Immunohematology · P1PK antigens and antibodies",
+        "https://pubmed.ncbi.nlm.nih.gov/24046920/"
+      ],
+      [
+        "ABO and Lewis glycan expression · P1PK and globoside, table 4",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9860303/"
+      ]
+    ],
+    "level": "Application"
+  },
+  {
+    "id": "GB010",
+    "area": "Blood banking",
+    "topic": "Screen escape",
+    "lessonId": "blood-rare",
+    "stem": "A nonreactive screen is followed by a single incompatible donor unit. All screening cells lack Luᵃ. Which specificity best fits the selected-cell results shown?",
+    "table": [
+      [
+        "Cell",
+        "Luᵃ",
+        "Luᵇ",
+        "K",
+        "E",
+        "IAT"
+      ],
+      [
+        "A",
+        "+",
+        "+",
+        "−",
+        "+",
+        "1+"
+      ],
+      [
+        "B",
+        "−",
+        "+",
+        "+",
+        "−",
+        "0"
+      ],
+      [
+        "C",
+        "+",
+        "+",
+        "+",
+        "−",
+        "1+"
+      ],
+      [
+        "D",
+        "−",
+        "+",
+        "−",
+        "+",
+        "0"
+      ]
+    ],
+    "options": [
+      "Anti-Luᵃ",
+      "Anti-K",
+      "Anti-E",
+      "Anti-Luᵇ"
+    ],
+    "why": [
+      "Only Luᵃ tracks the reactive cells. Confirm with more evidence.",
+      "Cell B carries K but does not react.",
+      "Cell D carries E but does not react.",
+      "Every cell carries Luᵇ yet only two react."
+    ],
+    "sources": [
+      [
+        "Canadian Blood Services · Anti-Luᵃ and red cell selection",
+        "https://professionaleducation.blood.ca/en/transfusion/best-practices/serological-best-practices"
+      ],
+      [
+        "UK JPAC · Pretransfusion testing guidance",
+        "https://www.jpac.org.uk/guidelines/red-book/chapters/13/13-3/"
+      ]
+    ],
+    "level": "Application"
+  },
+  {
+    "id": "GB011",
+    "area": "Blood banking",
+    "topic": "Masked antibody",
+    "lessonId": "blood-rare",
+    "stem": "Weak reactivity persists in a matched dilution control but disappears on most cells after a reference laboratory inhibits a suspected anti-Ch. Which specificity requires investigation in the remaining pattern?",
+    "table": [
+      [
+        "Cell",
+        "Jkb",
+        "Fya",
+        "E",
+        "After inhibition"
+      ],
+      [
+        "A",
+        "+",
+        "+",
+        "−",
+        "2+"
+      ],
+      [
+        "B",
+        "−",
+        "+",
+        "−",
+        "0"
+      ],
+      [
+        "C",
+        "+",
+        "−",
+        "+",
+        "2+"
+      ],
+      [
+        "D",
+        "−",
+        "−",
+        "+",
+        "0"
+      ]
+    ],
+    "options": [
+      "Anti-Jkb",
+      "Anti-Fya",
+      "Anti-E",
+      "Anti-Ch alone"
+    ],
+    "why": [
+      "Both residual positives express Jkb and both negatives lack it.",
+      "B expresses Fya without residual reactivity and C lacks it despite reacting.",
+      "D expresses E but loses reactivity.",
+      "A selective residual pattern needs separate assessment."
+    ],
+    "sources": [
+      [
+        "UK JPAC · Pretransfusion testing guidance",
+        "https://www.jpac.org.uk/guidelines/red-book/chapters/13/13-3/"
+      ],
+      [
+        "Chido and Rodgers antibodies · Serologic findings and C4",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6910026/"
+      ],
+      [
+        "Kidd blood group system · Journal review",
+        "https://pubmed.ncbi.nlm.nih.gov/28065763/"
+      ]
+    ],
+    "level": "Challenge"
+  },
+  {
+    "id": "GB012",
+    "area": "Blood banking",
+    "topic": "Rare compatibility",
+    "lessonId": "blood-rare",
+    "stem": "A patient with confirmed anti-PP1Pᵏ has a rare donor search underway. Which phenotype lacks all implicated targets?",
+    "table": [
+      [
+        "Donor",
+        "P1",
+        "Pᵏ",
+        "P"
+      ],
+      [
+        "A",
+        "−",
+        "+",
+        "+"
+      ],
+      [
+        "B",
+        "+",
+        "+",
+        "−"
+      ],
+      [
+        "C",
+        "−",
+        "−",
+        "−"
+      ],
+      [
+        "D",
+        "−",
+        "+",
+        "−"
+      ]
+    ],
+    "options": [
+      "Donor C",
+      "Donor A",
+      "Donor B",
+      "Donor D"
+    ],
+    "why": [
+      "Donor C matches the p profile and merits complete compatibility testing.",
+      "A is P1 negative but retains P and Pᵏ.",
+      "B retains P1 and Pᵏ.",
+      "D lacks P1 and P but carries Pᵏ."
+    ],
+    "sources": [
+      [
+        "Immunohematology · P1PK antigens and antibodies",
+        "https://pubmed.ncbi.nlm.nih.gov/24046920/"
+      ],
+      [
+        "ABO and Lewis glycan expression · P1PK and globoside, table 4",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9860303/"
+      ]
+    ],
+    "level": "Challenge"
+  },
+  {
+    "id": "GB013",
+    "area": "Blood banking",
+    "topic": "Starting the clock",
+    "lessonId": "blood-deferrals",
+    "stem": "A US donor received allogeneic plasma during surgery and red cells three days later. Under the FDA guidance used in June 2026, where does the transfusion deferral begin?",
+    "options": [
+      "Latest component transfusion",
+      "Admission for surgery",
+      "First plasma transfusion",
+      "Discharge from hospital"
+    ],
+    "why": [
+      "The three-month interval begins with the most recent allogeneic transfusion.",
+      "Admission may precede all exposures.",
+      "The later red cells restart the interval.",
+      "Discharge need not coincide with exposure."
+    ],
+    "sources": [
+      [
+        "FDA · Individual risk assessment, deferrals 8–15",
+        "https://www.fda.gov/media/164829/download#page=11"
+      ]
+    ],
+    "level": "Foundation"
+  },
+  {
+    "id": "GB014",
+    "area": "Blood banking",
+    "topic": "Medication and product",
+    "lessonId": "blood-deferrals",
+    "stem": "Under published American Red Cross criteria, aspirin taken yesterday by an otherwise eligible donor affects which proposed collection specifically?",
+    "options": [
+      "Plateletpheresis",
+      "Whole blood only",
+      "Both for one month",
+      "Neither collection"
+    ],
+    "why": [
+      "Apheresis platelets require two full days after aspirin use.",
+      "Aspirin alone does not impose a whole blood interval.",
+      "There is no shared month-long restriction for aspirin.",
+      "The platelet interval is still open."
+    ],
+    "sources": [
+      [
+        "American Red Cross · Donation eligibility by medication",
+        "https://www.redcrossblood.org/donate-blood/how-to-donate/eligibility-requirements/eligibility-criteria-alphabetical.html"
+      ]
+    ],
+    "level": "Foundation"
+  },
+  {
+    "id": "GB015",
+    "area": "Blood banking",
+    "topic": "Body art assessment",
+    "lessonId": "blood-deferrals",
+    "stem": "Each candidate received a tattoo six weeks ago. Which history meets the FDA tattoo exception under June 2026 US guidance?",
+    "table": [
+      [
+        "Donor",
+        "State regulated",
+        "Sterile needles",
+        "Ink reused"
+      ],
+      [
+        "A",
+        "No",
+        "Yes",
+        "No"
+      ],
+      [
+        "B",
+        "Yes",
+        "Yes",
+        "Yes"
+      ],
+      [
+        "C",
+        "Yes",
+        "Unknown",
+        "No"
+      ],
+      [
+        "D",
+        "Yes",
+        "Yes",
+        "No"
+      ]
+    ],
+    "options": [
+      "Donor D",
+      "Donor A",
+      "Donor B",
+      "Donor C"
+    ],
+    "why": [
+      "D documents state regulation, sterile needles and no reuse of ink.",
+      "A lacks state regulation.",
+      "B involves reused ink.",
+      "C cannot verify sterile needles."
+    ],
+    "sources": [
+      [
+        "FDA · Individual risk assessment, deferrals 8–15",
+        "https://www.fda.gov/media/164829/download#page=11"
+      ]
+    ],
+    "level": "Application"
+  },
+  {
+    "id": "GB016",
+    "area": "Blood banking",
+    "topic": "Prevention medication",
+    "lessonId": "blood-deferrals",
+    "stem": "Two US donors last used HIV prevention medication nine months ago. A used oral medication and B received a long-acting injection. Under the June 2026 FDA recommendations, whose medication interval remains open?",
+    "options": [
+      "B alone",
+      "A alone",
+      "Both donors",
+      "Neither donor"
+    ],
+    "why": [
+      "Nine months exceeds the oral three-month interval but falls short of two years after injection.",
+      "This reverses the route-specific intervals.",
+      "The oral interval has elapsed.",
+      "The injection interval remains open."
+    ],
+    "sources": [
+      [
+        "FDA · Individual risk assessment, deferrals 1–7",
+        "https://www.fda.gov/media/164829/download#page=10"
+      ]
+    ],
+    "level": "Application"
+  },
+  {
+    "id": "GB017",
+    "area": "Blood banking",
+    "topic": "Overlapping histories",
+    "lessonId": "blood-deferrals",
+    "stem": "On June 15, 2026 a US donor reports the events below. Which event still independently warrants deferral under FDA individual risk guidance?",
+    "table": [
+      [
+        "Date in 2026",
+        "History"
+      ],
+      [
+        "February 1",
+        "Allogeneic RBC transfusion"
+      ],
+      [
+        "April 20",
+        "Another person’s blood entered an open wound"
+      ],
+      [
+        "May 10",
+        "Piercing with single-use equipment"
+      ],
+      [
+        "June 1",
+        "State-regulated tattoo, sterile needles and fresh unused ink"
+      ]
+    ],
+    "options": [
+      "The April blood exposure",
+      "The February transfusion",
+      "The May ear piercing",
+      "The June tattoo"
+    ],
+    "why": [
+      "A qualifying blood exposure through an open wound occurred less than three months ago.",
+      "More than three months have elapsed.",
+      "The documented single-use equipment satisfies the piercing exception.",
+      "All tattoo exception conditions are documented."
+    ],
+    "sources": [
+      [
+        "FDA · Individual risk assessment, deferrals 8–15",
+        "https://www.fda.gov/media/164829/download#page=11"
+      ]
+    ],
+    "level": "Challenge"
+  },
+  {
+    "id": "GB018",
+    "area": "Blood banking",
+    "topic": "Route history",
+    "lessonId": "blood-deferrals",
+    "stem": "A donor last received injected HIV prevention medication on August 1, 2024 and last used oral prevention medication on March 1, 2026. Under FDA guidance current in June 2026, when have both intervals elapsed?",
+    "options": [
+      "August 1, 2026",
+      "June 1, 2026",
+      "November 1, 2026",
+      "March 1, 2028"
+    ],
+    "why": [
+      "The injection interval ends August 1, 2026. The oral interval ends June 1, 2026. Use the later date.",
+      "Only the oral interval is complete then.",
+      "This adds three months to the injection endpoint despite overlap.",
+      "The oral course does not start a new two-year interval."
+    ],
+    "sources": [
+      [
+        "FDA · Individual risk assessment, deferrals 1–7",
+        "https://www.fda.gov/media/164829/download#page=10"
+      ]
+    ],
+    "level": "Challenge"
+  },
+  {
+    "id": "GB019",
+    "area": "Blood banking",
+    "topic": "Aliquot identity",
+    "lessonId": "blood-neonatal",
+    "stem": "Four small red cell portions have different aliquot numbers but share a single parent donation. How many donor exposures by distinct donor are represented?",
+    "options": [
+      "One",
+      "Two",
+      "Three",
+      "Four"
+    ],
+    "why": [
+      "A single parent red cell donation originates from one donor.",
+      "Two would require another donor.",
+      "Three does not follow from the identifiers.",
+      "Four administrations can share one donor."
+    ],
+    "sources": [
+      [
+        "Neonatal transfusion models · Donor exposure and aliquots",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4624535/"
+      ]
+    ],
+    "level": "Foundation"
+  },
+  {
+    "id": "GB020",
+    "area": "Blood banking",
+    "topic": "Risk reduction",
+    "lessonId": "blood-neonatal",
+    "stem": "A neonatal RBC label says leukocyte reduced. Which additional statement requires separate donor test documentation?",
+    "options": [
+      "Donor CMV seronegative",
+      "Residual leukocytes reduced",
+      "Cell-associated CMV risk reduced",
+      "Fewer donor leukocytes delivered"
+    ],
+    "why": [
+      "A processing designation cannot establish the donor’s antibody status.",
+      "Leukoreduction directly addresses cell content.",
+      "Reducing leukocytes can lower this risk.",
+      "This is the intended processing effect."
+    ],
+    "sources": [
+      [
+        "US Circular of Information · CMV risk reduction",
+        "https://www.aabb.org/docs/default-source/default-document-library/resources/circular-of-information-watermark.pdf#page=12"
+      ],
+      [
+        "CMV donor selection and leukoreduction · Systematic review",
+        "https://pubmed.ncbi.nlm.nih.gov/41702698/"
+      ]
+    ],
+    "level": "Foundation"
+  },
+  {
+    "id": "GB021",
+    "area": "Blood banking",
+    "topic": "Small-volume order",
+    "lessonId": "blood-neonatal",
+    "stem": "An infant weighs 1.8 kg. The prescribed red cell suspension is 15 mL/kg. Which labeled aliquot supplies the exact ordered volume?",
+    "options": [
+      "27 mL",
+      "15 mL",
+      "18 mL",
+      "30 mL"
+    ],
+    "why": [
+      "1.8 kg × 15 mL/kg = 27 mL.",
+      "This treats the infant as weighing 1 kg.",
+      "This applies 10 mL/kg.",
+      "Rounding weight to 2 kg increases the calculated volume."
+    ],
+    "sources": [
+      [
+        "Neonatal transfusion models · Donor exposure and aliquots",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4624535/"
+      ]
+    ],
+    "level": "Application"
+  },
+  {
+    "id": "GB022",
+    "area": "Blood banking",
+    "topic": "Different safeguards",
+    "lessonId": "blood-neonatal",
+    "stem": "A neonatal order specifies conventional irradiated RBCs from a CMV-seronegative donor. The assigned unit is leukoreduced and donor CMV testing is negative, but irradiation is undocumented. Which issue remains unresolved?",
+    "options": [
+      "Risk of donor T-cell proliferation",
+      "Donor CMV antibody status",
+      "Documentation of leukoreduction",
+      "Selection of a CMV-tested donor"
+    ],
+    "why": [
+      "Irradiation prevents proliferation of viable donor lymphocytes. Verify that requirement before routine release.",
+      "The donor test result addresses this.",
+      "The assigned unit is already documented as leukoreduced.",
+      "The test is documented."
+    ],
+    "sources": [
+      [
+        "US Circular of Information · CMV risk reduction",
+        "https://www.aabb.org/docs/default-source/default-document-library/resources/circular-of-information-watermark.pdf#page=12"
+      ],
+      [
+        "Lifeblood · Transfusion-associated graft-versus-host disease",
+        "https://www.lifeblood.com.au/health-professionals/clinical-practice/adverse-events/TA-GVHD"
+      ]
+    ],
+    "level": "Application"
+  },
+  {
+    "id": "GB023",
+    "area": "Blood banking",
+    "topic": "Maternal antibody selection",
+    "lessonId": "blood-neonatal",
+    "stem": "An intrauterine transfusion order requires D-negative group O RBCs lacking the maternal anti-c target, HbS-negative and irradiated. Which candidate satisfies every listed requirement before final compatibility checks?",
+    "table": [
+      [
+        "Unit",
+        "Group",
+        "c",
+        "HbS",
+        "Irradiated"
+      ],
+      [
+        "A",
+        "O D−",
+        "+",
+        "Negative",
+        "Yes"
+      ],
+      [
+        "B",
+        "O D−",
+        "−",
+        "Negative",
+        "No"
+      ],
+      [
+        "C",
+        "O D−",
+        "−",
+        "Negative",
+        "Yes"
+      ],
+      [
+        "D",
+        "O D−",
+        "−",
+        "Positive",
+        "Yes"
+      ]
+    ],
+    "options": [
+      "RBC unit C",
+      "RBC unit A",
+      "RBC unit B",
+      "RBC unit D"
+    ],
+    "why": [
+      "C has all specified attributes.",
+      "A expresses c despite D negativity.",
+      "B lacks the required irradiation.",
+      "D does not meet the HbS requirement."
+    ],
+    "sources": [
+      [
+        "Versiti · Fetal and neonatal red cell selection, p. 6",
+        "https://versiti.org/getmedia/1652ccec-5aa2-475f-adfc-ba87f6619f86/pediatric-blood-utilization-guidelines-red-blood-cells-children-under-4-months-V3.pdf#page=6"
+      ],
+      [
+        "Lifeblood · Rh genotype and phenotype table",
+        "https://www.lifeblood.com.au/health-professionals/testing/blood-groups/phenotypes"
+      ]
+    ],
+    "level": "Challenge"
+  },
+  {
+    "id": "GB024",
+    "area": "Blood banking",
+    "topic": "Cell volume",
+    "lessonId": "blood-neonatal",
+    "stem": "A neonatal service compares two prescribed suspensions. Using the measured hematocrits, which delivers more actual erythrocyte volume?",
+    "table": [
+      [
+        "Suspension",
+        "Volume",
+        "Hematocrit"
+      ],
+      [
+        "A",
+        "24 mL",
+        "50%"
+      ],
+      [
+        "B",
+        "20 mL",
+        "70%"
+      ]
+    ],
+    "options": [
+      "B by 2 mL",
+      "A by 4 mL",
+      "B by 8 mL",
+      "Equal volumes"
+    ],
+    "why": [
+      "A contains 24 × 0.50 = 12 mL red cells. B contains 20 × 0.70 = 14 mL.",
+      "The 4 mL difference is suspension volume only.",
+      "This treats the entire second suspension as cells.",
+      "The higher hematocrit more than offsets the smaller second volume."
+    ],
+    "sources": [
+      [
+        "Versiti · Fetal and neonatal red cell selection, p. 6",
+        "https://versiti.org/getmedia/1652ccec-5aa2-475f-adfc-ba87f6619f86/pediatric-blood-utilization-guidelines-red-blood-cells-children-under-4-months-V3.pdf#page=6"
+      ],
+      [
+        "US Circular of Information · CMV risk reduction",
+        "https://www.aabb.org/docs/default-source/default-document-library/resources/circular-of-information-watermark.pdf#page=12"
+      ],
+      [
+        "Neonatal transfusion models · Donor exposure and aliquots",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4624535/"
+      ]
+    ],
+    "level": "Challenge"
+  },
+  {
+    "id": "GB025",
+    "area": "Blood banking",
+    "topic": "Iron removal",
+    "lessonId": "blood-phlebotomy",
+    "stem": "Which blood constituent accounts for most of the iron removed during therapeutic whole blood phlebotomy?",
+    "options": [
+      "Erythrocyte hemoglobin",
+      "Plasma transferrin",
+      "Circulating ferritin",
+      "Platelet granules"
+    ],
+    "why": [
+      "Removing hemoglobin removes substantial heme iron and replacing red cells mobilizes stores.",
+      "Transported plasma iron is a much smaller pool.",
+      "Ferritin helps monitor stores but is not the main iron mass removed.",
+      "Platelets do not carry the major hemoglobin pool."
+    ],
+    "sources": [
+      [
+        "Clinical Liver Disease · Iron removed by phlebotomy",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6448745/"
+      ],
+      [
+        "HFE hemochromatosis · Therapeutic recommendations",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5904234/"
+      ]
+    ],
+    "level": "Foundation"
+  },
+  {
+    "id": "GB026",
+    "area": "Blood banking",
+    "topic": "Treatment endpoint",
+    "lessonId": "blood-phlebotomy",
+    "stem": "Which measure directly tracks the red cell volume fraction targeted during therapeutic phlebotomy for polycythemia vera?",
+    "options": [
+      "Hematocrit",
+      "Ferritin",
+      "Transferrin saturation",
+      "Mean cell volume"
+    ],
+    "why": [
+      "Hematocrit expresses the fraction of blood volume occupied by red cells.",
+      "Ferritin informs iron stores.",
+      "Saturation describes iron occupancy of transferrin.",
+      "Mean cell volume measures average individual cell size."
+    ],
+    "sources": [
+      [
+        "CYTO-PV · Hematocrit and cardiovascular outcomes",
+        "https://pubmed.ncbi.nlm.nih.gov/23216616/"
+      ],
+      [
+        "HFE hemochromatosis · Therapeutic recommendations",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5904234/"
+      ]
+    ],
+    "level": "Foundation"
+  },
+  {
+    "id": "GB027",
+    "area": "Blood banking",
+    "topic": "Short collection",
+    "lessonId": "blood-phlebotomy",
+    "stem": "A teaching model estimates 225 mg of iron per 500 mL whole blood removed. A procedure ends after 400 mL. Assuming unchanged hemoglobin concentration, what is the estimated iron removal?",
+    "options": [
+      "180 mg",
+      "225 mg",
+      "280 mg",
+      "45 mg"
+    ],
+    "why": [
+      "400 ÷ 500 × 225 = 180 mg.",
+      "This assumes a full collection.",
+      "This reverses the volume ratio.",
+      "This is the estimated shortfall from a full collection."
+    ],
+    "sources": [
+      [
+        "Clinical Liver Disease · Iron removed by phlebotomy",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6448745/"
+      ]
+    ],
+    "level": "Application"
+  },
+  {
+    "id": "GB028",
+    "area": "Blood banking",
+    "topic": "Separate decisions",
+    "lessonId": "blood-phlebotomy",
+    "stem": "A patient has a valid therapeutic phlebotomy order. A component intended for allogeneic use has an unresolved release-testing discrepancy. What is appropriate under US requirements?",
+    "options": [
+      "Hold pending investigation",
+      "Release under the prescription",
+      "Release with a ferritin result",
+      "Relabel as routine and release"
+    ],
+    "why": [
+      "A treatment order does not resolve a component discrepancy. Review and document the investigation.",
+      "The prescription addresses the patient’s indication.",
+      "Iron status cannot validate release testing.",
+      "Changing a label cannot establish suitability."
+    ],
+    "sources": [
+      [
+        "21 CFR § 630.15 · Therapeutic phlebotomy provisions",
+        "https://www.law.cornell.edu/cfr/text/21/630.15"
+      ],
+      [
+        "21 CFR § 606.100 - Standard operating procedures.",
+        "https://www.law.cornell.edu/cfr/text/21/606.100"
+      ]
+    ],
+    "level": "Application"
+  },
+  {
+    "id": "GB029",
+    "area": "Blood banking",
+    "topic": "Label exception",
+    "lessonId": "blood-phlebotomy",
+    "stem": "A US center reviews a program for frequent therapeutic collections in hereditary hemochromatosis. Which case meets the disease-label exception in 21 CFR 630.15? Assume a prescription from the treating provider unless stated otherwise.",
+    "options": [
+      "Eligible donor at a center offering free phlebotomy to all with this condition",
+      "Eligible donor whose charge alone is waived at a center billing others with this condition",
+      "A donor with an unresolved eligibility issue at a center providing free treatment",
+      "Eligible donor without a prescription at a center providing free treatment to all"
+    ],
+    "why": [
+      "The donor must qualify, have the appropriate prescription and be treated at a center offering free phlebotomy to all with that condition.",
+      "An individual waiver is insufficient.",
+      "General eligibility remains necessary.",
+      "The therapeutic provision requires a prescription."
+    ],
+    "sources": [
+      [
+        "21 CFR § 630.15 · Therapeutic phlebotomy provisions",
+        "https://www.law.cornell.edu/cfr/text/21/630.15"
+      ]
+    ],
+    "level": "Challenge"
+  },
+  {
+    "id": "GB030",
+    "area": "Blood banking",
+    "topic": "Endpoint comparison",
+    "lessonId": "blood-phlebotomy",
+    "stem": "Which interpretation best separates the two clinical objectives shown? The polycythemia vera service uses the lower hematocrit target from CYTO-PV.",
+    "table": [
+      [
+        "Patient",
+        "Indication",
+        "Follow-up"
+      ],
+      [
+        "A",
+        "Polycythemia vera",
+        "Hct 47%"
+      ],
+      [
+        "B",
+        "Iron overload",
+        "Ferritin falling, hemoglobin newly low"
+      ]
+    ],
+    "options": [
+      "A is above target and B needs hemoglobin review",
+      "A meets target and B needs ferritin alone",
+      "A meets target and B has proven iron repletion",
+      "A needs ferritin alone and B meets every goal"
+    ],
+    "why": [
+      "47% is above the less-than-45% trial target. Falling hemoglobin in B matters even as ferritin falls.",
+      "The higher trial range was the comparator. Ferritin alone misses anemia.",
+      "Neither the target nor proof of safe stores follows.",
+      "The conditions have different treatment objectives."
+    ],
+    "sources": [
+      [
+        "CYTO-PV · Hematocrit and cardiovascular outcomes",
+        "https://pubmed.ncbi.nlm.nih.gov/23216616/"
+      ],
+      [
+        "HFE hemochromatosis · Therapeutic recommendations",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5904234/"
+      ]
+    ],
+    "level": "Challenge"
+  }
+]

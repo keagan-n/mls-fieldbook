@@ -1,0 +1,2062 @@
+[
+  {
+    "id": "PM01",
+    "area": "Microbiology",
+    "lessonId": "micro-respiratory",
+    "topic": "Target versus attribution",
+    "stem": "A pediatric cohort has 160 positive respiratory target reports. Independent review finds a matching current illness in 88 children, incidental carriage in 56 and insufficient clinical records in 16. Among classifiable positive reports, what fraction was attributed to current illness?",
+    "options": [
+      "61.1%",
+      "55.0%",
+      "90.0%",
+      "38.9%"
+    ],
+    "why": [
+      "The denominator excludes 16 unresolved reports. Attribution is 88/(88 + 56) = 61.1%.",
+      "88/160 places the unresolved reports in the denominator, as if all had a settled interpretation.",
+      "144/160 describes completeness of classification, including the incidental carriers.",
+      "56/144 describes the incidental fraction among classifiable reports."
+    ],
+    "sources": [
+      [
+        "Testing for Strep Throat or Scarlet Fever",
+        "https://www.cdc.gov/group-a-strep/testing/"
+      ],
+      [
+        "FDA · Statistical guidance for diagnostic studies",
+        "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/statistical-guidance-reporting-results-studies-evaluating-diagnostic-tests-guidance-industry-and-fda"
+      ]
+    ]
+  },
+  {
+    "id": "PM02",
+    "area": "Microbiology",
+    "lessonId": "micro-respiratory",
+    "topic": "Seasonal referral mix",
+    "stem": "Referral patterns change while the probability of a positive report in each clinical group stays fixed. What positivity rate should the service expect in the second period?",
+    "table": [
+      [
+        "Clinical group",
+        "First period",
+        "Second period",
+        "Positive within group"
+      ],
+      [
+        "Higher probability",
+        "300",
+        "100",
+        "40%"
+      ],
+      [
+        "Lower probability",
+        "100",
+        "300",
+        "8%"
+      ]
+    ],
+    "options": [
+      "16%",
+      "24%",
+      "32%",
+      "8%"
+    ],
+    "why": [
+      "The second period contributes 100 × 0.40 + 300 × 0.08 = 64 positives among 400 encounters.",
+      "A simple mean gives the groups equal weight. Three quarters of the second period belongs to the lower-probability group.",
+      "120 + 8 = 128 positives among 400 describes the first period.",
+      "This uses only the larger group and ignores the 100 higher-probability encounters."
+    ],
+    "sources": [
+      [
+        "CDC · Predictive value and respiratory testing",
+        "https://www.cdc.gov/flu/php/laboratories/rapidlab.html"
+      ],
+      [
+        "FDA · Statistical guidance for diagnostic studies",
+        "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/statistical-guidance-reporting-results-studies-evaluating-diagnostic-tests-guidance-industry-and-fda"
+      ]
+    ]
+  },
+  {
+    "id": "PM03",
+    "area": "Microbiology",
+    "lessonId": "micro-respiratory",
+    "topic": "Positive likelihood ratio",
+    "stem": "A review assigns a symptomatic patient a pretest probability of 10% for a respiratory illness. The reported result has a positive likelihood ratio of 9 in comparable patients. What probability follows from that evidence?",
+    "options": [
+      "50%",
+      "90%",
+      "100%",
+      "11.1%"
+    ],
+    "why": [
+      "Prior odds are 0.10/0.90 = 1/9. Multiplication by 9 gives odds of 1, corresponding to probability 1/2.",
+      "Multiplying the initial probability directly by 9 misapplies the likelihood ratio.",
+      "Posterior odds of 1 imply equal chances, not certainty.",
+      "This is the numerical value of the prior odds expressed as a percentage, before incorporating the result."
+    ],
+    "sources": [
+      [
+        "Updating probability with likelihood ratios",
+        "https://pubmed.ncbi.nlm.nih.gov/29133377/"
+      ],
+      [
+        "CDC · Predictive value and respiratory testing",
+        "https://www.cdc.gov/flu/php/laboratories/rapidlab.html"
+      ]
+    ]
+  },
+  {
+    "id": "PM04",
+    "area": "Microbiology",
+    "lessonId": "micro-respiratory",
+    "topic": "Correlated evidence",
+    "stem": "Two apparently independent alerts each carry a published positive likelihood ratio of 6. Chart review shows both alerts are copies of one verified respiratory result. Starting from disease odds of 1:12, what odds should be assigned to the duplicated evidence?",
+    "options": [
+      "1:2",
+      "3:1",
+      "1:6",
+      "1:12"
+    ],
+    "why": [
+      "Only one independent finding exists. Multiplying 1/12 by 6 gives 1/2.",
+      "Using 6 twice gives 36/12. A copied result cannot supply another independent update.",
+      "Dividing the denominator by the number of notifications uses message frequency instead of diagnostic information.",
+      "The duplicate adds nothing, but the first verified result still changes the original odds."
+    ],
+    "sources": [
+      [
+        "FDA · Statistical guidance for diagnostic studies",
+        "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/statistical-guidance-reporting-results-studies-evaluating-diagnostic-tests-guidance-industry-and-fda"
+      ],
+      [
+        "Updating probability with likelihood ratios",
+        "https://pubmed.ncbi.nlm.nih.gov/29133377/"
+      ]
+    ]
+  },
+  {
+    "id": "PM05",
+    "area": "Microbiology",
+    "lessonId": "micro-respiratory",
+    "topic": "Incomplete reference evidence",
+    "stem": "A historical respiratory dashboard labels everyone without a completed clinical review as disease-free. What range of observed cohort sensitivity is compatible with these data if the reviewed classifications are accurate?",
+    "table": [
+      [
+        "Report",
+        "Disease confirmed",
+        "Disease excluded",
+        "Unreviewed"
+      ],
+      [
+        "Positive",
+        "72",
+        "8",
+        "0"
+      ],
+      [
+        "Negative",
+        "8",
+        "92",
+        "20"
+      ]
+    ],
+    "options": [
+      "72% to 90%",
+      "80% to 90%",
+      "90% to 100%",
+      "Exactly 90%"
+    ],
+    "why": [
+      "If all 20 unresolved negatives had disease, sensitivity is 72/100. If none did, sensitivity is 72/80.",
+      "The worst case adds all 20 unresolved people to the 80 already affected. Sensitivity can fall below 80%.",
+      "Eight known false negatives prevent sensitivity from reaching 100%.",
+      "The upper bound assumes no disease among the unreviewed negatives. The data cannot establish that assumption."
+    ],
+    "sources": [
+      [
+        "FDA · Statistical guidance for diagnostic studies",
+        "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/statistical-guidance-reporting-results-studies-evaluating-diagnostic-tests-guidance-industry-and-fda"
+      ]
+    ]
+  },
+  {
+    "id": "PM06",
+    "area": "Microbiology",
+    "lessonId": "micro-respiratory",
+    "topic": "False positives and positive reports",
+    "stem": "A respiratory summary lists 30 false positives, 120 true positives, 570 true negatives and 30 false negatives. Two analysts cite 5% and 20% when discussing false positives. Which interpretation reconciles them?",
+    "options": [
+      "5% among unaffected people and 20% among positive reports",
+      "20% among unaffected people and 5% among positive reports",
+      "5% among all patients and 20% among negative reports",
+      "5% sensitivity loss and 20% specificity loss"
+    ],
+    "why": [
+      "30/600 = 5% conditions on absence of illness. Dividing 30 by all 150 positive reports gives 20%.",
+      "The numerators match but the denominators are reversed.",
+      "There are 750 patients and 600 negative reports. False positives are not members of the negative-report group.",
+      "The false-negative fraction is 30/150 = 20%, whereas the false-positive fraction is 30/600 = 5%."
+    ],
+    "sources": [
+      [
+        "CDC · Predictive value and respiratory testing",
+        "https://www.cdc.gov/flu/php/laboratories/rapidlab.html"
+      ]
+    ]
+  },
+  {
+    "id": "PM07",
+    "area": "Microbiology",
+    "lessonId": "micro-infection",
+    "topic": "Case definition mismatch",
+    "stem": "A carriage study defines its endpoint as detection regardless of symptoms. A clinical review requires compatible illness attributed to that finding. Both teams analyze the same 500 encounters. Which difference follows solely from the endpoint definitions?",
+    "table": [
+      [
+        "Classification",
+        "Encounters"
+      ],
+      [
+        "Detected with attributed illness",
+        "35"
+      ],
+      [
+        "Detected without compatible illness",
+        "45"
+      ],
+      [
+        "Not detected",
+        "420"
+      ]
+    ],
+    "options": [
+      "Nine percentage points",
+      "Seven percentage points",
+      "Sixteen percentage points",
+      "Fifty-six percentage points"
+    ],
+    "why": [
+      "Detection prevalence is 80/500 = 16%. Attributed illness prevalence is 35/500 = 7%. The difference is 9 percentage points.",
+      "Seven percent is the attributed illness rate, not the separation between endpoints.",
+      "Sixteen percent includes all detections, including the 35 counted by both teams.",
+      "45/80 describes the composition of detections, while the two rates use all 500 encounters."
+    ],
+    "sources": [
+      [
+        "C. diff: Facts for Clinicians",
+        "https://www.cdc.gov/c-diff/hcp/clinical-overview/index.html"
+      ],
+      [
+        "Surveillance Case Definitions for Current and Historical Conditions",
+        "https://wonder.cdc.gov/wonder/outside/nndss-list.html"
+      ]
+    ]
+  },
+  {
+    "id": "PM08",
+    "area": "Microbiology",
+    "lessonId": "micro-infection",
+    "topic": "Unresolved immune results",
+    "stem": "A public report lists 64 reactive, 16 unresolved and 320 nonreactive immune assessments. What pair correctly describes result completeness and reactivity among interpretable assessments?",
+    "options": [
+      "96.0% complete and 16.7% reactive",
+      "100% complete and 16.0% reactive",
+      "96.0% complete and 20.0% reactive",
+      "80.0% complete and 16.7% reactive"
+    ],
+    "why": [
+      "384/400 = 96%. Of the interpretable results, 64/384 = 16.7%.",
+      "A recorded unresolved category does not supply an interpretable result. Dividing by 400 includes those unresolved records.",
+      "64/320 gives reactive-to-nonreactive odds rather than a proportion of interpretable records.",
+      "320/400 counts nonreactive records alone. Reactive results also contribute to completeness."
+    ],
+    "sources": [
+      [
+        "Clinical Overview of Latent Tuberculosis Infection",
+        "https://www.cdc.gov/tb/hcp/clinical-overview/latent-tuberculosis-infection.html"
+      ],
+      [
+        "FDA · Statistical guidance for diagnostic studies",
+        "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/statistical-guidance-reporting-results-studies-evaluating-diagnostic-tests-guidance-industry-and-fda"
+      ]
+    ]
+  },
+  {
+    "id": "PM09",
+    "area": "Microbiology",
+    "lessonId": "micro-infection",
+    "topic": "Active disease denominator",
+    "stem": "A historical register contains 260 people with evidence of TB infection. Twenty had documented active disease, 210 were clinically classified as inactive and 30 remain unclassified. What is the strongest numerical statement about contemporaneous active disease?",
+    "options": [
+      "At least 7.7% and at most 19.2% of the register",
+      "Exactly 8.7% of the register",
+      "Exactly 19.2% of the register",
+      "At most 7.7% of the register"
+    ],
+    "why": [
+      "The minimum is 20/260. The maximum is (20 + 30)/260. Immune evidence alone cannot classify the unresolved group.",
+      "20/230 excludes the unclassified people and describes only the resolved subset.",
+      "This assumes every missing assessment would demonstrate active disease.",
+      "That is the lower bound. Additional unresolved cases could raise it."
+    ],
+    "sources": [
+      [
+        "Clinical Overview of Latent Tuberculosis Infection",
+        "https://www.cdc.gov/tb/hcp/clinical-overview/latent-tuberculosis-infection.html"
+      ]
+    ]
+  },
+  {
+    "id": "PM10",
+    "area": "Microbiology",
+    "lessonId": "micro-infection",
+    "topic": "Selection and symptom history",
+    "stem": "A review of adults with documented bacteriuria initially includes only referrals for local urinary symptoms. A second dataset adds asymptomatic individuals. What inference about the first study is justified?",
+    "options": [
+      "Its symptomatic fraction overstates the fraction in the expanded population",
+      "It directly estimates the frequency of asymptomatic findings in all adults",
+      "Its symptom requirement establishes that bacteriuria caused every complaint",
+      "The added records change the analytical specificity of the original reports"
+    ],
+    "why": [
+      "Selection required symptoms. Adding people without symptoms lowers that fraction without changing any original observation.",
+      "The eligibility rule excluded that group, so the original records cannot estimate its frequency.",
+      "Symptoms help frame interpretation but their coexistence alone cannot settle the cause in every record.",
+      "Changing the clinical spectrum does not demonstrate a change in the underlying measurement process."
+    ],
+    "sources": [
+      [
+        "IDSA · Asymptomatic bacteriuria",
+        "https://www.idsociety.org/practice-guideline/asymptomatic-bacteriuria"
+      ],
+      [
+        "FDA · Statistical guidance for diagnostic studies",
+        "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/statistical-guidance-reporting-results-studies-evaluating-diagnostic-tests-guidance-industry-and-fda"
+      ]
+    ]
+  },
+  {
+    "id": "PM11",
+    "area": "Microbiology",
+    "lessonId": "micro-infection",
+    "topic": "Longitudinal carriage evidence",
+    "stem": "A clinic reviews 90 individuals with two complete historical visits. At the first visit 36 had a recorded carriage marker, at the second 30 did, and 18 had it at both. How many had it at exactly one visit?",
+    "options": [
+      "30",
+      "48",
+      "18",
+      "66"
+    ],
+    "why": [
+      "First-only is 36 − 18 = 18. Second-only is 30 − 18 = 12. Their sum is 30.",
+      "36 + 30 − 18 counts individuals with at least one positive visit, including those positive twice.",
+      "This is the overlap. The requested group excludes people with both visits positive.",
+      "Adding both totals counts each person with two positive visits twice."
+    ],
+    "sources": [
+      [
+        "Testing for Strep Throat or Scarlet Fever",
+        "https://www.cdc.gov/group-a-strep/testing/"
+      ]
+    ]
+  },
+  {
+    "id": "PM12",
+    "area": "Microbiology",
+    "lessonId": "micro-infection",
+    "topic": "Host response versus disease",
+    "stem": "A dashboard uses one field for prior immune recognition and another for current clinically attributed illness. An analyst assigns everyone with historical immune recognition to the current illness group. Which bias can this introduce?",
+    "options": [
+      "Overcounting current illness",
+      "Underestimating the number with historical immune recognition",
+      "Proving every previously recognized episode has recurred",
+      "Improving temporal specificity by using the oldest evidence"
+    ],
+    "why": [
+      "An immune response can outlast an episode or coexist with inactive infection. The two fields represent different outcomes.",
+      "The change reassigns current disease status without removing historical records.",
+      "Recurrence requires evidence of a new clinical event beyond an old immune marker.",
+      "Older recognition generally provides less information about the timing of present symptoms."
+    ],
+    "sources": [
+      [
+        "Clinical Overview of Latent Tuberculosis Infection",
+        "https://www.cdc.gov/tb/hcp/clinical-overview/latent-tuberculosis-infection.html"
+      ],
+      [
+        "C. diff: Facts for Clinicians",
+        "https://www.cdc.gov/c-diff/hcp/clinical-overview/index.html"
+      ]
+    ]
+  },
+  {
+    "id": "PM13",
+    "area": "Microbiology",
+    "lessonId": "micro-hepatitis",
+    "topic": "Immune memory",
+    "stem": "An immunocompetent adult completed hepatitis B vaccination and had documented anti-HBs of 86 mIU/mL one month later. Twelve years later anti-HBs is 5 mIU/mL. Which conclusion is best supported by the history?",
+    "options": [
+      "Circulating antibody has waned after a documented response",
+      "The original vaccine series never produced an antibody response",
+      "The magnitude of decline directly measures loss of immune memory",
+      "The later low result establishes intervening natural infection"
+    ],
+    "why": [
+      "The first result documents a response after a complete series. Circulating antibody can decline despite retained immune memory.",
+      "The documented postseries result contradicts primary nonresponse.",
+      "Circulating concentration and the capacity to mount a recall response are different biological properties.",
+      "A decline in surface antibody does not document exposure to viral core antigen or current infection."
+    ],
+    "sources": [
+      [
+        "Clinical Testing and Diagnosis for Hepatitis B",
+        "https://www.cdc.gov/hepatitis-b/hcp/diagnosis-testing/"
+      ],
+      [
+        "CDC · Hepatitis B markers and screening",
+        "https://www.cdc.gov/mmwr/volumes/72/rr/rr7201a1.htm"
+      ]
+    ]
+  },
+  {
+    "id": "PM14",
+    "area": "Microbiology",
+    "lessonId": "micro-hepatitis",
+    "topic": "Passively acquired antibody",
+    "stem": "Two previously susceptible adults each have anti-HBs of 42 mIU/mL. One completed vaccination a month ago. The other received hepatitis B immune globulin six weeks ago and has no documented vaccine response. Why are the findings not equivalent?",
+    "options": [
+      "The second value can include passively transferred antibody",
+      "A shared concentration implies identical duration of protection",
+      "Immune globulin selectively supplies surface antigen",
+      "A concentration above 10 mIU/mL always proves completed vaccination"
+    ],
+    "why": [
+      "Hepatitis B immune globulin can contribute detectable surface antibody for months. The number alone cannot establish endogenous production.",
+      "An endogenous immune response and administered antibody can yield the same concentration with different persistence.",
+      "The product supplies antibody. Antigen and antibody are distinct markers.",
+      "Interpretation of that threshold depends on a documented series and appropriate timing."
+    ],
+    "sources": [
+      [
+        "CDC · Hepatitis B markers and screening",
+        "https://www.cdc.gov/mmwr/volumes/72/rr/rr7201a1.htm"
+      ]
+    ]
+  },
+  {
+    "id": "PM15",
+    "area": "Microbiology",
+    "lessonId": "micro-hepatitis",
+    "topic": "Antibody-positive history",
+    "stem": "A person previously cleared hepatitis C. Anti-HCV remains reactive at every visit. Which change in the historical record supplies new evidence of current infection while leaving its precise cause unresolved?",
+    "options": [
+      "A change from undetectable to detectable HCV RNA",
+      "An unchanged reactive antibody interpretation",
+      "A shift in reported antibody strength within the reactive range",
+      "An isolated rise in a liver injury marker"
+    ],
+    "why": [
+      "Newly documented circulating viral RNA supports current infection. The result alone does not distinguish every cause of recurrent viremia.",
+      "Antibody can remain detectable through clearance and another episode, so repeated reactivity cannot date recurrence.",
+      "Signal magnitude is not a validated substitute for evidence of current viremia.",
+      "Liver injury has many causes and does not establish which cause is active."
+    ],
+    "sources": [
+      [
+        "Viral Hepatitis - STI Treatment Guidelines",
+        "https://www.cdc.gov/std/treatment-guidelines/hcv.htm"
+      ],
+      [
+        "Clinical Screening and Diagnosis for Hepatitis C",
+        "https://www.cdc.gov/hepatitis-c/hcp/diagnosis-testing/"
+      ]
+    ]
+  },
+  {
+    "id": "PM16",
+    "area": "Microbiology",
+    "lessonId": "micro-hepatitis",
+    "topic": "Viremia across subgroups",
+    "stem": "A retrospective report summarizes adults with reactive HCV antibody and known RNA status. What fraction of the entire antibody-reactive cohort has documented current viremia?",
+    "table": [
+      [
+        "Prior history",
+        "RNA detected",
+        "RNA not detected"
+      ],
+      [
+        "Documented prior clearance",
+        "12",
+        "188"
+      ],
+      [
+        "No prior record",
+        "108",
+        "92"
+      ]
+    ],
+    "options": [
+      "30%",
+      "54%",
+      "10%",
+      "60%"
+    ],
+    "why": [
+      "There are 120 detectable results among 400 total records. The estimate applies to this selected antibody-reactive cohort.",
+      "108/200 describes only people with no prior record.",
+      "12/120 measures the prior-clearance share among currently viremic people.",
+      "Adding 6% and 54% without weighting the two groups doubles the aggregate rate."
+    ],
+    "sources": [
+      [
+        "Clinical Screening and Diagnosis for Hepatitis C",
+        "https://www.cdc.gov/hepatitis-c/hcp/diagnosis-testing/"
+      ]
+    ]
+  },
+  {
+    "id": "PM17",
+    "area": "Microbiology",
+    "lessonId": "micro-hepatitis",
+    "topic": "Uncertain source of immunity",
+    "stem": "A community survey reports 760 of 1,000 participants with hepatitis A IgG. Exactly 460 of those 760 have documented vaccination. No one has a complete lifetime infection history. What follows about previous natural infection?",
+    "options": [
+      "IgG prevalence is 76%, but prior infection prevalence is unresolved",
+      "Exactly 30% previously had natural infection",
+      "Exactly 46% previously had natural infection",
+      "Exactly 76% previously had natural infection"
+    ],
+    "why": [
+      "Hepatitis A IgG can follow infection or vaccination. The two histories may overlap and vaccine documentation may be incomplete.",
+      "760 − 460 = 300 lacks documented vaccination. Missing documentation cannot identify the origin of every antibody.",
+      "460 is the count with recorded vaccination and IgG, not a count of infections.",
+      "This attributes every immune marker to infection despite the documented vaccine contribution."
+    ],
+    "sources": [
+      [
+        "Clinical Screening and Diagnosis for Hepatitis A",
+        "https://www.cdc.gov/hepatitis-a/hcp/diagnosis-testing/index.html"
+      ]
+    ]
+  },
+  {
+    "id": "PM18",
+    "area": "Microbiology",
+    "lessonId": "micro-hepatitis",
+    "topic": "Chronicity in longitudinal data",
+    "stem": "A registry requires documented HBsAg persistence at least six months apart. Each row lists the only positive observations for one individual, with no intervening negatives. Who meets the time criterion using calendar months?",
+    "table": [
+      [
+        "Record",
+        "First date",
+        "Second date"
+      ],
+      [
+        "A",
+        "January 10",
+        "June 30"
+      ],
+      [
+        "B",
+        "February 20",
+        "August 19"
+      ],
+      [
+        "C",
+        "March 12",
+        "September 12"
+      ],
+      [
+        "D",
+        "April 29",
+        "October 14"
+      ]
+    ],
+    "options": [
+      "Record C",
+      "Record A",
+      "Record B",
+      "Record D"
+    ],
+    "why": [
+      "March 12 to September 12 is exactly six calendar months. The criterion includes equality.",
+      "Six calendar months from January 10 ends on July 10. June 30 falls earlier.",
+      "The August result falls one day before the six-month anniversary.",
+      "The October result precedes October 29. Month names alone do not establish the interval."
+    ],
+    "sources": [
+      [
+        "CDC · Hepatitis B markers and screening",
+        "https://www.cdc.gov/mmwr/volumes/72/rr/rr7201a1.htm"
+      ]
+    ]
+  },
+  {
+    "id": "PM19",
+    "area": "Microbiology",
+    "lessonId": "micro-pregnancy",
+    "topic": "Transmission and baseline risk",
+    "stem": "A hypothetical cohort models congenital CMV transmission at 35% after primary maternal infection and 3% after nonprimary infection. What proportion of the expected transmissions comes from the nonprimary group?",
+    "table": [
+      [
+        "Maternal group",
+        "Pregnancies"
+      ],
+      [
+        "Primary",
+        "100"
+      ],
+      [
+        "Nonprimary",
+        "1,500"
+      ]
+    ],
+    "options": [
+      "56.25%",
+      "3%",
+      "43.75%",
+      "93.75%"
+    ],
+    "why": [
+      "Expected counts are 35 and 45. The larger group contributes 45/80 despite its lower individual risk.",
+      "This is the conditional risk within the nonprimary group, not its share of all expected transmissions.",
+      "35/80 gives the share attributed to the primary group.",
+      "1,500/1,600 is the proportion of pregnancies in the nonprimary group before accounting for risk."
+    ],
+    "sources": [
+      [
+        "Clinical Overview of CMV and Congenital CMV",
+        "https://www.cdc.gov/cytomegalovirus/hcp/clinical-overview/"
+      ]
+    ]
+  },
+  {
+    "id": "PM20",
+    "area": "Microbiology",
+    "lessonId": "micro-pregnancy",
+    "topic": "Preexisting maternal immunity",
+    "stem": "A historical cohort excludes all pregnancies with documented CMV IgG before conception. The investigators then describe the remaining congenital cases as the complete population burden. Which mechanism challenges that claim?",
+    "options": [
+      "Congenital transmission can follow nonprimary maternal infection",
+      "Every preconception antibody result proves congenital transmission",
+      "Preexisting IgG makes primary maternal infection more likely",
+      "The exclusion affects sample size alone"
+    ],
+    "why": [
+      "Preexisting antibodies reduce some risks but do not eliminate transmission after reinfection or reactivation. The selection removes a relevant group.",
+      "Maternal history and fetal outcome are different events. Most antibody-positive pregnancies cannot be labeled infected on that basis.",
+      "A documented prior immune response generally argues against first acquisition during the pregnancy.",
+      "Selection also changes the mix of maternal histories and which transmission pathways remain represented."
+    ],
+    "sources": [
+      [
+        "Clinical Overview of CMV and Congenital CMV",
+        "https://www.cdc.gov/cytomegalovirus/hcp/clinical-overview/"
+      ]
+    ]
+  },
+  {
+    "id": "PM21",
+    "area": "Microbiology",
+    "lessonId": "micro-pregnancy",
+    "topic": "Immune status and missing dates",
+    "stem": "Prenatal charts contain positive rubella IgG measurements. An audit asks which record most directly documents that antibody was already present before the pregnancy.",
+    "table": [
+      [
+        "Record",
+        "Earliest positive result relative to conception",
+        "Later IgG"
+      ],
+      [
+        "A",
+        "9 weeks before",
+        "Positive"
+      ],
+      [
+        "B",
+        "5 weeks after",
+        "Positive"
+      ],
+      [
+        "C",
+        "20 weeks after",
+        "Positive"
+      ],
+      [
+        "D",
+        "At delivery",
+        "Positive"
+      ]
+    ],
+    "options": [
+      "Record A",
+      "Record B",
+      "Record C",
+      "Record D"
+    ],
+    "why": [
+      "A dated positive result before conception establishes prior antibody presence. It does not determine whether immunity came from vaccination or infection.",
+      "The early prenatal measurement is compatible with earlier immunity but cannot document a preconception measurement.",
+      "A midpregnancy positive result gives no direct baseline for the preceding months.",
+      "A delivery result establishes antibody presence at delivery without resolving when it first developed."
+    ],
+    "sources": [
+      [
+        "Serology Testing for Rubella",
+        "https://www.cdc.gov/rubella/php/laboratories/serology-testing.html"
+      ]
+    ]
+  },
+  {
+    "id": "PM22",
+    "area": "Microbiology",
+    "lessonId": "micro-pregnancy",
+    "topic": "Maternal and neonatal titers",
+    "stem": "The review criterion is an infant nontreponemal titer at least fourfold higher than the maternal delivery titer, with comparable reported measurements. Which pair meets this criterion?",
+    "table": [
+      [
+        "Pair",
+        "Maternal",
+        "Infant"
+      ],
+      [
+        "A",
+        "1:8",
+        "1:16"
+      ],
+      [
+        "B",
+        "1:4",
+        "1:16"
+      ],
+      [
+        "C",
+        "1:32",
+        "1:8"
+      ],
+      [
+        "D",
+        "1:16",
+        "1:16"
+      ]
+    ],
+    "options": [
+      "Pair B",
+      "Pair A",
+      "Pair C",
+      "Pair D"
+    ],
+    "why": [
+      "16/4 = 4. This meets the stated relative criterion. A smaller ratio in another infant cannot independently exclude infection.",
+      "16/8 = 2. The infant value is higher but only twofold.",
+      "8/32 = 0.25. The fourfold difference runs in the opposite direction.",
+      "16/16 = 1. Matching titers do not satisfy the criterion."
+    ],
+    "sources": [
+      [
+        "Congenital Syphilis - STI Treatment Guidelines",
+        "https://www.cdc.gov/std/treatment-guidelines/congenital-syphilis.htm"
+      ]
+    ]
+  },
+  {
+    "id": "PM23",
+    "area": "Microbiology",
+    "lessonId": "micro-pregnancy",
+    "topic": "Infant outcome ascertainment",
+    "stem": "A maternal CMV cohort includes 250 pregnancies. Infant infection status is documented for 180, with 36 confirmed congenital cases. Which statement correctly distinguishes the observed proportion from the uncertainty in the full cohort?",
+    "options": [
+      "20% among documented outcomes, with a full-cohort minimum of 14.4%",
+      "14.4% among documented outcomes, with a 20% minimum overall",
+      "Exactly 20% of all pregnancies led to congenital infection",
+      "At most 28% of all pregnancies led to congenital infection"
+    ],
+    "why": [
+      "36/180 = 20%. Counting only confirmed cases among all pregnancies gives 36/250 = 14.4% as a lower bound.",
+      "This reverses the complete-record and total-cohort denominators.",
+      "That projection assumes undocumented infants have the same risk as those followed.",
+      "28% is the missing share alone. Adding 70 possible cases to 36 confirmed gives an upper bound of 42.4%."
+    ],
+    "sources": [
+      [
+        "Clinical Overview of CMV and Congenital CMV",
+        "https://www.cdc.gov/cytomegalovirus/hcp/clinical-overview/"
+      ],
+      [
+        "FDA · Statistical guidance for diagnostic studies",
+        "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/statistical-guidance-reporting-results-studies-evaluating-diagnostic-tests-guidance-industry-and-fda"
+      ]
+    ]
+  },
+  {
+    "id": "PM24",
+    "area": "Microbiology",
+    "lessonId": "micro-pregnancy",
+    "topic": "Timing from late serology",
+    "stem": "A late-pregnancy chart first documents Toxoplasma IgG with absent IgM. No preconception or early pregnancy antibody history is available. What timing claim is defensible?",
+    "options": [
+      "Exposure at an uncertain time before this record",
+      "The infection definitely predates pregnancy",
+      "The infection definitely occurred during the current trimester",
+      "The fetus acquired infection when maternal IgM disappeared"
+    ],
+    "why": [
+      "IgM from an early pregnancy infection may already have waned. Remote infection can produce the same late pattern.",
+      "Absent IgM late in pregnancy cannot exclude a much earlier event during the pregnancy.",
+      "IgG alone cannot date first acquisition to a particular trimester.",
+      "Maternal antibody kinetics do not document fetal transmission or its timing."
+    ],
+    "sources": [
+      [
+        "CDC - DPDx - Toxoplasmosis",
+        "https://www.cdc.gov/dpdx/toxoplasmosis/"
+      ]
+    ]
+  },
+  {
+    "id": "PM25",
+    "area": "Microbiology",
+    "lessonId": "micro-viruses",
+    "topic": "Background seroprevalence",
+    "stem": "A fatigue study finds prior EBV antibody patterns in 184 of 200 symptomatic adults and 368 of 400 adults without fatigue. Which interpretation best reflects the comparison?",
+    "options": [
+      "Prior antibody prevalence is equal in both groups",
+      "Prior exposure is twice as frequent without fatigue",
+      "EBV explains 92% of current fatigue episodes",
+      "Only 8% of symptomatic adults could have had prior EBV infection"
+    ],
+    "why": [
+      "Both groups have 92% prevalence. Frequent past exposure provides little discrimination for this symptom in the study.",
+      "There are twice as many positive records because the comparison group is twice as large.",
+      "A past antibody pattern does not demonstrate that EBV caused the current episode.",
+      "Eight percent lack the recorded pattern. That is its complement, not its prevalence."
+    ],
+    "sources": [
+      [
+        "Laboratory Testing for Epstein-Barr Virus (EBV)",
+        "https://www.cdc.gov/epstein-barr/php/laboratories/index.html"
+      ]
+    ]
+  },
+  {
+    "id": "PM26",
+    "area": "Microbiology",
+    "lessonId": "micro-viruses",
+    "topic": "Intervening exposure",
+    "stem": "A review uses a stated 90-day upper window for the historical antibody result. No antiretroviral exposure is recorded. Which exposure is outside that window on the date of the negative report?",
+    "table": [
+      [
+        "Event",
+        "Study day"
+      ],
+      [
+        "First possible exposure",
+        "0"
+      ],
+      [
+        "Second possible exposure",
+        "65"
+      ],
+      [
+        "Negative result",
+        "105"
+      ]
+    ],
+    "options": [
+      "Only the first exposure",
+      "Both exposures",
+      "Only the second exposure",
+      "Neither exposure"
+    ],
+    "why": [
+      "The intervals are 105 and 40 days. The later exposure prevents treating this result as covering the entire history.",
+      "Counting from the first event alone overlooks the shorter interval after the second.",
+      "The more recent event has had less time to generate a detectable response.",
+      "The later event does not erase the 105-day interval since the first exposure."
+    ],
+    "sources": [
+      [
+        "Getting Tested for HIV",
+        "https://www.cdc.gov/hiv/testing/index.html"
+      ]
+    ]
+  },
+  {
+    "id": "PM27",
+    "area": "Microbiology",
+    "lessonId": "micro-viruses",
+    "topic": "Seroconversion versus persistence",
+    "stem": "A study defines IgG seroconversion as a change from negative to positive between two dated observations. Which group supplies the numerator for the seroconversion proportion among initially negative participants?",
+    "table": [
+      [
+        "Early record",
+        "Later record",
+        "People"
+      ],
+      [
+        "Negative",
+        "Positive",
+        "18"
+      ],
+      [
+        "Negative",
+        "Negative",
+        "42"
+      ],
+      [
+        "Positive",
+        "Positive",
+        "30"
+      ],
+      [
+        "Positive",
+        "Negative",
+        "10"
+      ]
+    ],
+    "options": [
+      "18 of 60",
+      "48 of 100",
+      "18 of 100",
+      "28 of 60"
+    ],
+    "why": [
+      "Only initially negative participants are eligible. The 18 new positives among 60 eligible people give 30%.",
+      "This counts all later positives, including 30 already positive at baseline.",
+      "This uses the right transition count but includes 40 initially positive people in the denominator.",
+      "Adding ten people who lost positivity combines opposite transitions and different starting groups."
+    ],
+    "sources": [
+      [
+        "Serologic Tests for Dengue Virus",
+        "https://www.cdc.gov/dengue/hcp/diagnosis-testing/serologic-tests-for-dengue-virus.html"
+      ]
+    ]
+  },
+  {
+    "id": "PM28",
+    "area": "Microbiology",
+    "lessonId": "micro-viruses",
+    "topic": "IgM persistence",
+    "stem": "A patient had documented West Nile disease two months ago. A new illness is accompanied by persistent West Nile IgM. A chart algorithm labels the second encounter a new infection solely because IgM is detectable. Why is that inference weak?",
+    "options": [
+      "The original response can overlap the new illness",
+      "IgM invariably disappears within one week of symptom onset",
+      "An IgM result uniquely dates infection to the encounter when reported",
+      "A second illness cannot occur while any antibody remains"
+    ],
+    "why": [
+      "IgM may persist for 30–90 days or longer. Two months lies within that interval, so an old response remains plausible.",
+      "The initial appearance of IgM and its disappearance are separate events. Persistence for months is documented.",
+      "The reporting date does not reveal when the antibody was first produced.",
+      "A prior immune response does not determine the cause of every subsequent illness."
+    ],
+    "sources": [
+      [
+        "Clinical Testing and Diagnosis for West Nile Virus Disease",
+        "https://www.cdc.gov/west-nile-virus/hcp/diagnosis-testing/"
+      ]
+    ]
+  },
+  {
+    "id": "PM29",
+    "area": "Microbiology",
+    "lessonId": "micro-viruses",
+    "topic": "Bounds on first appearance",
+    "stem": "A longitudinal EBV study reports the following antibody histories. Assuming reliable classification, what is the narrowest supported interval for first observed transition to EBNA positivity?",
+    "table": [
+      [
+        "Day",
+        "VCA IgG",
+        "EBNA"
+      ],
+      [
+        "14",
+        "Present",
+        "Absent"
+      ],
+      [
+        "42",
+        "Present",
+        "Absent"
+      ],
+      [
+        "105",
+        "Present",
+        "Present"
+      ],
+      [
+        "154",
+        "Present",
+        "Present"
+      ]
+    ],
+    "options": [
+      "After day 42 through day 105",
+      "Exactly day 105",
+      "After day 14 through day 154",
+      "On or before day 14"
+    ],
+    "why": [
+      "The last negative and first positive bound the transition. The exact day of emergence was unobserved.",
+      "This is the first positive observation, which can occur after biological emergence.",
+      "This includes both bounding observations but ignores the narrower information from the intervening dates.",
+      "Capsid IgG and nuclear antigen antibody have different kinetics. The early capsid result does not date EBNA emergence."
+    ],
+    "sources": [
+      [
+        "Laboratory Testing for Epstein-Barr Virus (EBV)",
+        "https://www.cdc.gov/epstein-barr/php/laboratories/index.html"
+      ]
+    ]
+  },
+  {
+    "id": "PM30",
+    "area": "Microbiology",
+    "lessonId": "micro-viruses",
+    "topic": "Time-dependent apparent sensitivity",
+    "stem": "Two clinics review negative antibody reports among patients independently known to have acquired infection. Clinic X includes many encounters within the documented antibody window. Clinic Y includes only later encounters. Which interpretation is defensible if X reports lower sensitivity?",
+    "options": [
+      "The timing distribution can explain some of the difference",
+      "The site with more early encounters necessarily has lower specificity",
+      "Later encounters increase the measured prevalence of infection in this selected cohort",
+      "The observed difference establishes weaker analytical performance at X"
+    ],
+    "why": [
+      "A marker may still be absent during early infection. Comparing groups at similar times is more informative about a site effect.",
+      "Specificity concerns unaffected people, who are absent from this comparison.",
+      "Everyone already has independently documented infection, so disease prevalence is fixed.",
+      "Different times since acquisition confound that conclusion even with reliable report classification."
+    ],
+    "sources": [
+      [
+        "Getting Tested for HIV",
+        "https://www.cdc.gov/hiv/testing/index.html"
+      ],
+      [
+        "FDA · Statistical guidance for diagnostic studies",
+        "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/statistical-guidance-reporting-results-studies-evaluating-diagnostic-tests-guidance-industry-and-fda"
+      ]
+    ]
+  },
+  {
+    "id": "PM31",
+    "area": "Microbiology",
+    "lessonId": "micro-spirochetes",
+    "topic": "Direction of serial change",
+    "stem": "A retrospective review defines a response flag as a fourfold or greater increase in a comparable nontreponemal titer from the lowest documented post-treatment value. Which interpretation matches this history?",
+    "table": [
+      [
+        "Observation",
+        "Titer"
+      ],
+      [
+        "Before treatment",
+        "1:128"
+      ],
+      [
+        "Post-treatment minimum",
+        "1:4"
+      ],
+      [
+        "Later visit",
+        "1:16"
+      ]
+    ],
+    "options": [
+      "The flag is met despite a net decline from pretreatment",
+      "The flag is absent because the final value is below 1:128",
+      "The later value is only twofold above the minimum",
+      "The titer increased eightfold from the minimum"
+    ],
+    "why": [
+      "16/4 = 4 relative to the minimum. The later titer is also eightfold lower than 128. The flag alone cannot distinguish causes.",
+      "The review definition compares with the post-treatment minimum, not the original value.",
+      "The sequence 4 to 8 to 16 represents two doublings, giving a fourfold rise.",
+      "Eightfold describes the decrease from 128 to 16, an entirely different comparison."
+    ],
+    "sources": [
+      [
+        "Syphilis - STI Treatment Guidelines",
+        "https://www.cdc.gov/std/treatment-guidelines/syphilis.htm"
+      ]
+    ]
+  },
+  {
+    "id": "PM32",
+    "area": "Microbiology",
+    "lessonId": "micro-spirochetes",
+    "topic": "Censored historical results",
+    "stem": "A historical titer is recorded only as at least 1:128. A later comparable result is 1:32. Which change can be stated without inventing a precise starting value?",
+    "options": [
+      "At least a fourfold decrease",
+      "Exactly a fourfold decrease",
+      "At most a fourfold decrease",
+      "No directional information is available"
+    ],
+    "why": [
+      "The smallest possible initial denominator is 128. Dividing by 32 gives a minimum decline factor of four.",
+      "The actual starting value could have exceeded the recorded lower bound.",
+      "The bound limits the smallest possible starting value. It does not cap the size of the fall.",
+      "Even the minimum possible baseline exceeds the later denominator."
+    ],
+    "sources": [
+      [
+        "Syphilis - STI Treatment Guidelines",
+        "https://www.cdc.gov/std/treatment-guidelines/syphilis.htm"
+      ]
+    ]
+  },
+  {
+    "id": "PM33",
+    "area": "Microbiology",
+    "lessonId": "micro-spirochetes",
+    "topic": "Biological false reactivity",
+    "stem": "An autoimmune disease cohort has frequent reactive nontreponemal reports without concordant treponemal evidence or a supporting clinical history. What limitation most directly affects interpreting these reports as infection prevalence?",
+    "options": [
+      "Nontreponemal reactivity can accompany autoimmune disease",
+      "Every discordant report establishes previously treated infection",
+      "Autoimmune disease makes all positive records analytically invalid",
+      "The magnitude of the cohort alone guarantees an unbiased prevalence estimate"
+    ],
+    "why": [
+      "Unrelated conditions can produce biological false-positive reactions. Classifying every reactive result as infection may inflate the estimate.",
+      "Discordance alone cannot supply a missing treatment history.",
+      "A biological reaction can be measurable even when its clinical attribution is wrong.",
+      "A larger denominator reduces some random variation but cannot remove systematic misclassification."
+    ],
+    "sources": [
+      [
+        "Syphilis - STI Treatment Guidelines",
+        "https://www.cdc.gov/std/treatment-guidelines/syphilis.htm"
+      ]
+    ]
+  },
+  {
+    "id": "PM34",
+    "area": "Microbiology",
+    "lessonId": "micro-spirochetes",
+    "topic": "Immune response after early therapy",
+    "stem": "A historical Lyme disease study includes independently documented early cases but counts only those with later detectable antibodies. Early treatment was much more common at one site. What concern affects comparison of case capture?",
+    "options": [
+      "Early therapy can reduce subsequent seroconversion",
+      "Treatment history can change only the number of false positives",
+      "Later nonreactivity establishes that all earlier illnesses were unrelated",
+      "Any site difference necessarily reflects a different background prevalence"
+    ],
+    "why": [
+      "An antibody-only outcome may miss genuine early cases differentially across sites when treatment histories differ.",
+      "The concern here is loss of detectable responses among people already classified as affected.",
+      "Some affected patients treated early may never develop the expected measurable response.",
+      "The cohort begins with known cases. It measures later antibody detection among them."
+    ],
+    "sources": [
+      [
+        "Clinical Testing and Diagnosis for Lyme Disease",
+        "https://www.cdc.gov/lyme/hcp/diagnosis-testing/"
+      ]
+    ]
+  },
+  {
+    "id": "PM35",
+    "area": "Microbiology",
+    "lessonId": "micro-spirochetes",
+    "topic": "Sequential response denominators",
+    "stem": "In a study of 120 treated individuals, 90 have comparable follow-up titers. Of those, 54 have at least a fourfold decline, 21 have a twofold decline and 15 have no decline. How do the evaluable response proportion and confirmed fraction of the entire cohort differ?",
+    "options": [
+      "60% evaluable versus 45% overall",
+      "45% evaluable versus 60% overall",
+      "83.3% evaluable versus 62.5% overall",
+      "75% evaluable versus 45% overall"
+    ],
+    "why": [
+      "54/90 = 60% of comparable pairs. Only 54/120 = 45% of the original cohort have a documented qualifying decline.",
+      "The resolved subset is smaller, so the same numerator gives the larger proportion there.",
+      "Both figures count the 21 twofold declines even though they miss the defined endpoint.",
+      "90/120 measures availability of comparable records, independent of the direction of change."
+    ],
+    "sources": [
+      [
+        "Syphilis - STI Treatment Guidelines",
+        "https://www.cdc.gov/std/treatment-guidelines/syphilis.htm"
+      ]
+    ]
+  },
+  {
+    "id": "PM36",
+    "area": "Microbiology",
+    "lessonId": "micro-spirochetes",
+    "topic": "Cross-reactivity and attribution",
+    "stem": "A study classifies Lyme disease from a single reactive antibody report in people with recent EBV illness and no compatible exposure history. What is the most defensible critique?",
+    "options": [
+      "Cross-reactivity and low prior probability can inflate attribution",
+      "EBV and Lyme disease are mutually exclusive",
+      "Cross-reactive antibody proves previous Lyme disease",
+      "Low prior probability improves the fraction of reactive results that represent true disease"
+    ],
+    "why": [
+      "CDC notes possible EBV-associated cross-reactions. With little prior evidence of Lyme disease, a single reactive finding needs cautious interpretation.",
+      "A competing explanation does not establish that simultaneous illness is impossible.",
+      "Recognition of shared or nonspecific targets does not demonstrate prior infection by the proposed cause.",
+      "With stable sensitivity and specificity, low prevalence generally lowers positive predictive value."
+    ],
+    "sources": [
+      [
+        "Clinical Testing and Diagnosis for Lyme Disease",
+        "https://www.cdc.gov/lyme/hcp/diagnosis-testing/"
+      ]
+    ]
+  },
+  {
+    "id": "PM37",
+    "area": "Microbiology",
+    "lessonId": "micro-parasites",
+    "topic": "Population exposure versus burden",
+    "stem": "A community report ranks villages by the strength of schistosomiasis antibody responses and labels the highest-ranked village as having the greatest current worm burden. Which inference exceeds the evidence?",
+    "options": [
+      "Antibody magnitude can rank current parasite burden",
+      "A reactive finding can reflect exposure in the past",
+      "The ranking depends on who participated",
+      "Antibody and clinical outcomes describe different endpoints"
+    ],
+    "why": [
+      "Antibody can reflect prior infection. Its magnitude cannot be translated directly into present worm numbers or prognosis.",
+      "Past infection is compatible with persistent antibody. This statement preserves timing uncertainty.",
+      "Differences in participation can shift the apparent distribution of antibody results.",
+      "Host recognition and present clinical severity can differ. This distinction is appropriate."
+    ],
+    "sources": [
+      [
+        "CDC - DPDx - Schistosomiasis Infection",
+        "https://www.cdc.gov/dpdx/schistosomiasis/"
+      ]
+    ]
+  },
+  {
+    "id": "PM38",
+    "area": "Microbiology",
+    "lessonId": "micro-parasites",
+    "topic": "Site-dependent antibody evidence",
+    "stem": "A historical series includes patients with predominantly ocular toxocariasis. Several have low systemic antibody levels despite compatible clinical disease. What inference is most defensible when comparing with visceral presentations?",
+    "options": [
+      "The anatomical distribution can limit systemic antibody evidence",
+      "Clinical disease is impossible without high circulating antibody",
+      "The ocular group necessarily has the highest systemic parasite burden",
+      "High antibody in another participant proves ocular involvement"
+    ],
+    "why": [
+      "Serum antibody levels can be low or absent with ocular disease. Clinical phenotype matters when interpreting a negative record.",
+      "The documented ocular presentation is a counterexample to that assumption.",
+      "A localized clinical syndrome cannot establish a ranking of whole-body burden.",
+      "A circulating antibody result cannot independently localize the affected organ."
+    ],
+    "sources": [
+      [
+        "Clinical Overview of Toxocariasis",
+        "https://www.cdc.gov/toxocariasis/hcp/clinical-overview/index.html"
+      ]
+    ]
+  },
+  {
+    "id": "PM39",
+    "area": "Microbiology",
+    "lessonId": "micro-parasites",
+    "topic": "Residual antibodies and classification",
+    "stem": "A historical study defines a new episode by independent documentation. Of 200 participants with positive Babesia antibodies, 80 have a new episode, 90 have remote disease only and 30 lack enough records. What is the maximum fraction that could represent new episodes?",
+    "options": [
+      "55%",
+      "40%",
+      "47.1%",
+      "60%"
+    ],
+    "why": [
+      "Even assigning all 30 unresolved participants to new disease yields (80 + 30)/200 = 55%. Antibodies may persist after remote infection.",
+      "80/200 is the minimum confirmed proportion and leaves unresolved cases unassigned.",
+      "80/170 discards unresolved cases. This gives the fraction among adjudicated records rather than an upper bound.",
+      "120/200 is the share without a confirmed new episode, including 90 people established as remote only."
+    ],
+    "sources": [
+      [
+        "IDSA · Babesiosis guideline",
+        "https://www.idsociety.org/practice-guideline/babesiosis/"
+      ]
+    ]
+  },
+  {
+    "id": "PM40",
+    "area": "Microbiology",
+    "lessonId": "micro-parasites",
+    "topic": "Postinfectious symptom prevalence",
+    "stem": "A follow-up study of 250 people after giardiasis reports the data below. Which percentage describes persistent symptoms among responders, and what is the main limitation for extrapolation?",
+    "table": [
+      [
+        "Outcome",
+        "People"
+      ],
+      [
+        "Symptoms reported",
+        "48"
+      ],
+      [
+        "No symptoms reported",
+        "112"
+      ],
+      [
+        "No response",
+        "90"
+      ]
+    ],
+    "options": [
+      "30%, with possible nonresponse bias",
+      "19.2%, with complete outcome capture",
+      "36%, with no uncertainty about symptoms",
+      "70%, with proven recurrent infection"
+    ],
+    "why": [
+      "48/(48 + 112) = 30%. The 90 missing responses may differ from observed participants. Persistent symptoms alone cannot establish ongoing infection.",
+      "48/250 counts everyone lacking follow-up as symptom-free without evidence.",
+      "90/250 measures the fraction without follow-up information.",
+      "112/160 = 70% of respondents reported no symptoms. The survey does not independently establish recurrence."
+    ],
+    "sources": [
+      [
+        "Symptoms of Giardia Infection",
+        "https://www.cdc.gov/giardia/signs-symptoms/"
+      ]
+    ]
+  },
+  {
+    "id": "PM41",
+    "area": "Microbiology",
+    "lessonId": "micro-parasites",
+    "topic": "Host response as an exclusion rule",
+    "stem": "An archive of clinically documented severe strongyloidiasis contains cases with and without peripheral eosinophilia. An analyst proposes restricting the disease definition to those with eosinophilia. Which error is directly quantifiable?",
+    "table": [
+      [
+        "Eosinophil status",
+        "Documented cases"
+      ],
+      [
+        "Elevated",
+        "24"
+      ],
+      [
+        "Within interval",
+        "56"
+      ]
+    ],
+    "options": [
+      "70% of documented cases would be missed",
+      "Specificity would be 70%",
+      "30% of documented cases would be missed",
+      "Positive predictive value would be 30%"
+    ],
+    "why": [
+      "56/(24 + 56) = 70%. Peripheral eosinophilia can be absent in severe disease.",
+      "No unaffected individuals were included, so the proposed rule’s specificity is unknown.",
+      "24/80 = 30% would meet the proposed requirement. These represent retained cases.",
+      "The denominator needed for predictive value includes everyone meeting the rule, including unaffected people outside this series."
+    ],
+    "sources": [
+      [
+        "Clinical Overview of Strongyloides",
+        "https://www.cdc.gov/strongyloides/hcp/clinical-overview/"
+      ]
+    ]
+  },
+  {
+    "id": "PM42",
+    "area": "Microbiology",
+    "lessonId": "micro-parasites",
+    "topic": "Previous exposure and clinical signs",
+    "stem": "A community archive contains 110 people with Toxocara antibody. Of these, 24 have compatible symptoms, 15 have a documented relevant exposure and 9 have both. How many have neither recorded clinical clue?",
+    "options": [
+      "80",
+      "71",
+      "86",
+      "101"
+    ],
+    "why": [
+      "The union is 24 + 15 − 9 = 30. Subtracting from 110 leaves 80. Antibody may occur without symptomatic disease.",
+      "110 − 24 − 15 subtracts the nine overlapping people twice.",
+      "This excludes everyone with symptoms but retains those with exposure alone.",
+      "110 − 9 removes only those with both clues. People with a single clue also need exclusion from this count."
+    ],
+    "sources": [
+      [
+        "Clinical Overview of Toxocariasis",
+        "https://www.cdc.gov/toxocariasis/hcp/clinical-overview/index.html"
+      ]
+    ]
+  },
+  {
+    "id": "PM43",
+    "area": "Microbiology",
+    "lessonId": "micro-fungi",
+    "topic": "Risk-dependent interpretation",
+    "stem": "Two adults have identical reported fungal biomarker findings. One has a pretest probability of invasive disease of 5%, the other 40%. A teaching model assigns the same positive likelihood ratio of 4 to both. Which posterior probabilities follow?",
+    "options": [
+      "About 17% and 73%",
+      "20% and 100%",
+      "5% and 40%",
+      "About 21% and 267%"
+    ],
+    "why": [
+      "Prior odds are 1/19 and 2/3. After multiplication by 4, probabilities are 4/23 and 8/11. Clinical context changes the posterior probability.",
+      "Direct probability multiplication followed by truncation at 100% does not apply a likelihood ratio correctly.",
+      "The probabilities would remain unchanged only for evidence with a likelihood ratio of one.",
+      "These values mistake posterior odds of 4/19 and 8/3 for probabilities. Odds above one are possible."
+    ],
+    "sources": [
+      [
+        "IDSA · Aspergillosis guideline",
+        "https://www.idsociety.org/practice-guideline/aspergillosis"
+      ],
+      [
+        "Updating probability with likelihood ratios",
+        "https://pubmed.ncbi.nlm.nih.gov/29133377/"
+      ]
+    ]
+  },
+  {
+    "id": "PM44",
+    "area": "Microbiology",
+    "lessonId": "micro-fungi",
+    "topic": "Background reactivity",
+    "stem": "A retrospective analysis compares fungal biomarker specificity in two clinical populations independently assessed as free of invasive disease. Which group contributes more false positives in absolute numbers?",
+    "table": [
+      [
+        "Group",
+        "Unaffected people",
+        "Specificity"
+      ],
+      [
+        "A",
+        "200",
+        "85%"
+      ],
+      [
+        "B",
+        "1,200",
+        "95%"
+      ]
+    ],
+    "options": [
+      "Group B, by 30 reports",
+      "Group A, by 10 reports",
+      "Group A, by 30 reports",
+      "Group B, by 970 reports"
+    ],
+    "why": [
+      "Group A contributes 200 × 0.15 = 30. Group B contributes 1,200 × 0.05 = 60. The larger denominator outweighs the higher specificity.",
+      "The specificities differ by 10 percentage points, not ten people.",
+      "The lower specificity increases the false-positive proportion, but A has a much smaller population.",
+      "1,140 − 170 compares true negatives rather than false positives."
+    ],
+    "sources": [
+      [
+        "IDSA · Candidiasis guideline",
+        "https://www.idsociety.org/practice-guideline/candidiasis/"
+      ]
+    ]
+  },
+  {
+    "id": "PM45",
+    "area": "Microbiology",
+    "lessonId": "micro-fungi",
+    "topic": "Anatomical attribution",
+    "stem": "An archive describes pulmonary symptoms, a circulating fungal marker and no information about involvement outside the lungs. An analyst automatically labels all marker-positive cases disseminated. Which distinction is missing?",
+    "options": [
+      "Marker distribution cannot establish disease extent",
+      "A circulating marker proves every organ is affected",
+      "Pulmonary symptoms exclude all extrapulmonary involvement",
+      "More severe respiratory symptoms always prove dissemination"
+    ],
+    "why": [
+      "The distribution of measured material is different from documented tissue involvement. An assertion of dissemination needs evidence of disease extent.",
+      "Systemic detection does not identify injury in individual anatomical sites.",
+      "The absence of documented evidence is not equivalent to exclusion of disease elsewhere.",
+      "Severe illness can arise at one site. Clinical intensity and anatomical spread are separate dimensions."
+    ],
+    "sources": [
+      [
+        "Symptoms of Histoplasmosis",
+        "https://www.cdc.gov/histoplasmosis/signs-symptoms/index.html"
+      ],
+      [
+        "IDSA · Aspergillosis guideline",
+        "https://www.idsociety.org/practice-guideline/aspergillosis"
+      ]
+    ]
+  },
+  {
+    "id": "PM46",
+    "area": "Microbiology",
+    "lessonId": "micro-fungi",
+    "topic": "Dependence between markers",
+    "stem": "Two fungal antigen reports can react to related targets. Among 100 people independently classified as free of the target disease, 10 have report X positive, 8 have report Y positive and 7 have both positive. What is the observed joint false-positive fraction?",
+    "options": [
+      "7%",
+      "0.8%",
+      "11%",
+      "70%"
+    ],
+    "why": [
+      "Seven of the 100 unaffected people have both reports positive. The observed overlap takes precedence over an independence assumption.",
+      "0.10 × 0.08 assumes independent errors. Reactivity to related targets can produce a larger overlap.",
+      "10 + 8 − 7 counts people with at least one positive report.",
+      "7/10 is the conditional proportion positive on Y among X-positive people, not the fraction of the full unaffected group."
+    ],
+    "sources": [
+      [
+        "Testing Algorithm for Blastomycosis",
+        "https://www.cdc.gov/blastomycosis/hcp/testing-algorithm/"
+      ],
+      [
+        "FDA · Statistical guidance for diagnostic studies",
+        "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/statistical-guidance-reporting-results-studies-evaluating-diagnostic-tests-guidance-industry-and-fda"
+      ]
+    ]
+  },
+  {
+    "id": "PM47",
+    "area": "Microbiology",
+    "lessonId": "micro-fungi",
+    "topic": "Colonization and incident disease",
+    "stem": "A period review starts with 200 people carrying Candida auris and 20 others with existing clinical infection. During follow-up, 10 of the initially colonized group develop a first clinical infection. All 200 have complete follow-up. What is cumulative incidence among those initially colonized?",
+    "options": [
+      "5.0%",
+      "4.5%",
+      "13.6%",
+      "15.0%"
+    ],
+    "why": [
+      "Ten new events among 200 initially colonized people gives 10/200 = 5%. Existing infections do not belong in this risk set.",
+      "10/220 includes individuals already clinically infected at the start.",
+      "30/220 combines preexisting and new disease in a broader population.",
+      "30/200 adds 20 initial infections from outside the specified cohort to its numerator."
+    ],
+    "sources": [
+      [
+        "Clinical Overview of Candida auris",
+        "https://www.cdc.gov/candida-auris/hcp/clinical-overview/index.html"
+      ],
+      [
+        "Incidence - Health, United States",
+        "https://www.cdc.gov/nchs/hus/sources-definitions/incidence.htm"
+      ]
+    ]
+  },
+  {
+    "id": "PM48",
+    "area": "Microbiology",
+    "lessonId": "micro-fungi",
+    "topic": "Diagnostic delay summaries",
+    "stem": "A small review of coccidioidomycosis records examines days from first documented symptoms to diagnosis. Which summary correctly captures the effect of the longest interval?",
+    "table": [
+      [
+        "Record",
+        "Delay in days"
+      ],
+      [
+        "A",
+        "2"
+      ],
+      [
+        "B",
+        "3"
+      ],
+      [
+        "C",
+        "4"
+      ],
+      [
+        "D",
+        "5"
+      ],
+      [
+        "E",
+        "46"
+      ]
+    ],
+    "options": [
+      "Median 4 days, mean 12 days",
+      "Median 12 days, mean 4 days",
+      "Median 3.5 days, mean 3.5 days",
+      "Median 5 days, mean 15 days"
+    ],
+    "why": [
+      "The middle value is 4. The total is 60 days across five records. The long delay pulls the mean upward.",
+      "The median comes from rank and the mean from the total divided by count. These values are reversed.",
+      "This removes the longest valid observation without a stated exclusion criterion.",
+      "The third ordered record supplies the median. Dividing the full total by four omits one denominator contribution."
+    ],
+    "sources": [
+      [
+        "CDC Emerging Infectious Diseases · Diagnostic delay",
+        "https://wwwnc.cdc.gov/eid/article/32/5/25-1421_article"
+      ],
+      [
+        "CDC MMWR · Evaluating public health surveillance systems",
+        "https://www.cdc.gov/mmwr/preview/mmwrhtml/rr5013a1.htm"
+      ]
+    ]
+  },
+  {
+    "id": "PM49",
+    "area": "Microbiology",
+    "lessonId": "micro-reporting",
+    "topic": "Record linkage errors",
+    "stem": "A registry audit starts with 500 distinct patients. Fifteen are each represented by two profiles. Ten other patients are mistakenly merged into five pairs. Everyone else has one profile. How many profiles appear in the registry?",
+    "options": [
+      "510",
+      "505",
+      "520",
+      "495"
+    ],
+    "why": [
+      "Duplicating 15 patients adds 15 profiles. Five merged pairs remove five. The displayed count is 500 + 15 − 5 = 510.",
+      "This subtracts ten entire profiles for five pairs. Each pair retains one profile.",
+      "Duplicate creation and erroneous merging have opposite effects on profile counts.",
+      "This reflects the five mergers while ignoring the 15 extra profiles."
+    ],
+    "sources": [
+      [
+        "Electronic Laboratory Reporting (ELR)",
+        "https://www.cdc.gov/electronic-lab-reporting/php/about/"
+      ],
+      [
+        "CDC MMWR · Evaluating public health surveillance systems",
+        "https://www.cdc.gov/mmwr/preview/mmwrhtml/rr5013a1.htm"
+      ]
+    ]
+  },
+  {
+    "id": "PM50",
+    "area": "Microbiology",
+    "lessonId": "micro-reporting",
+    "topic": "Current versus historical records",
+    "stem": "A dashboard counts the latest valid report for each episode. There were initially 86 positive episodes. The subsequent amendments below affect distinct episodes and no new episodes were added. How many currently carry positive status?",
+    "table": [
+      [
+        "Amendment",
+        "Episodes"
+      ],
+      [
+        "Positive to negative",
+        "7"
+      ],
+      [
+        "Negative to positive",
+        "3"
+      ],
+      [
+        "Positive to positive, comment revised",
+        "5"
+      ]
+    ],
+    "options": [
+      "82",
+      "77",
+      "89",
+      "101"
+    ],
+    "why": [
+      "Start with 86, remove seven and add three. Comment-only amendments preserve the status of five already counted episodes.",
+      "This also removes five episodes whose positive status remained unchanged.",
+      "Adding three newly positive episodes without subtracting seven superseded positives overcounts the total.",
+      "Adding all 15 amendments treats revisions as new positive episodes."
+    ],
+    "sources": [
+      [
+        "42 CFR § 493.1291 · US Government Publishing Office",
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title42-vol5/pdf/CFR-2025-title42-vol5-sec493-1291.pdf"
+      ],
+      [
+        "Electronic Laboratory Reporting (ELR)",
+        "https://www.cdc.gov/electronic-lab-reporting/php/about/"
+      ]
+    ]
+  },
+  {
+    "id": "PM51",
+    "area": "Microbiology",
+    "lessonId": "micro-reporting",
+    "topic": "Date attribution",
+    "stem": "The first-quarter report counts clinical events by onset date, while a companion report counts them by initial notification date. Every event is unique. Which totals follow for January through March of the year following the displayed December?",
+    "table": [
+      [
+        "Onset",
+        "Notification",
+        "Events"
+      ],
+      [
+        "December",
+        "January",
+        "8"
+      ],
+      [
+        "January",
+        "February",
+        "20"
+      ],
+      [
+        "March",
+        "March",
+        "15"
+      ],
+      [
+        "March",
+        "April",
+        "12"
+      ]
+    ],
+    "options": [
+      "47 by onset and 43 by notification",
+      "43 by onset and 47 by notification",
+      "35 by both measures",
+      "55 by both measures"
+    ],
+    "why": [
+      "Onsets include 20 + 15 + 12. Notifications include 8 + 20 + 15. The quarter boundary affects the two series differently.",
+      "These sums use notification dates for the first measure and onset dates for the second.",
+      "This counts only the events with both dates inside the quarter and misses events crossing a boundary.",
+      "This includes every event that touched the quarter regardless of which date defines the measure."
+    ],
+    "sources": [
+      [
+        "CDC MMWR · Evaluating public health surveillance systems",
+        "https://www.cdc.gov/mmwr/preview/mmwrhtml/rr5013a1.htm"
+      ],
+      [
+        "Electronic Laboratory Reporting (ELR)",
+        "https://www.cdc.gov/electronic-lab-reporting/php/about/"
+      ]
+    ]
+  },
+  {
+    "id": "PM52",
+    "area": "Microbiology",
+    "lessonId": "micro-reporting",
+    "topic": "Record concordance",
+    "stem": "A linkage evaluation compares 600 proposed matches with independent identity review. Of the proposed matches, 570 are valid. Review also discovers 30 valid pairs that the linkage system missed. Which interpretation is correct?",
+    "options": [
+      "Both match precision and capture of true pairs are 95%",
+      "Precision is 90.5% and capture is 95%",
+      "Precision is 95% and capture is 100%",
+      "Both percentages must equal the specificity of the clinical result"
+    ],
+    "why": [
+      "Precision is 570/600. Capture is 570/(570 + 30). Both equal 95% because false matches and missed pairs are equal in number.",
+      "570/630 combines false matches and missed pairs in one denominator. Missed pairs were never proposed.",
+      "The 30 missed pairs prevent complete capture even though proposed matches were often correct.",
+      "The measurements assess patient linkage. Clinical classification accuracy uses different observations."
+    ],
+    "sources": [
+      [
+        "CDC MMWR · Evaluating public health surveillance systems",
+        "https://www.cdc.gov/mmwr/preview/mmwrhtml/rr5013a1.htm"
+      ],
+      [
+        "Electronic Laboratory Reporting (ELR)",
+        "https://www.cdc.gov/electronic-lab-reporting/php/about/"
+      ]
+    ]
+  },
+  {
+    "id": "PM53",
+    "area": "Microbiology",
+    "lessonId": "micro-reporting",
+    "topic": "Completeness versus correctness",
+    "stem": "A reporting program improves the proportion of records with a populated onset field. A separate audit checks those entries against independently confirmed dates. What happened to the number of correct dates?",
+    "table": [
+      [
+        "Period",
+        "All records",
+        "Populated",
+        "Correct among populated"
+      ],
+      [
+        "Before",
+        "1,000",
+        "800",
+        "95%"
+      ],
+      [
+        "After",
+        "1,000",
+        "950",
+        "80%"
+      ]
+    ],
+    "options": [
+      "It stayed at 760 in each period",
+      "It rose by 150",
+      "It fell by 150",
+      "It rose from 800 to 950"
+    ],
+    "why": [
+      "800 × 0.95 and 950 × 0.80 both equal 760. Greater completeness was offset by a lower fraction of valid entries.",
+      "The number of populated fields rose by 150, but some newly recorded values were incorrect.",
+      "The 15-point decline in conditional accuracy applies to different denominators.",
+      "Those are populated counts. The additional accuracy information is necessary to count correct dates."
+    ],
+    "sources": [
+      [
+        "CDC MMWR · Evaluating public health surveillance systems",
+        "https://www.cdc.gov/mmwr/preview/mmwrhtml/rr5013a1.htm"
+      ]
+    ]
+  },
+  {
+    "id": "PM54",
+    "area": "Microbiology",
+    "lessonId": "micro-reporting",
+    "topic": "Changing surveillance definitions",
+    "stem": "A region recorded 120 events last year under its original definition. This year it recorded 170 under a broader definition. Review shows that 130 of this year’s events meet the original definition. The population and coverage are stable. What increase remains under a common definition?",
+    "options": [
+      "8.3%",
+      "41.7%",
+      "23.5%",
+      "7.7%"
+    ],
+    "why": [
+      "The comparable count rose from 120 to 130. The relative increase is 10/120 × 100 = 8.3%.",
+      "50/120 includes 40 events eligible only after the definition changed.",
+      "40/170 describes the share of this year’s broader total outside the original definition.",
+      "10/130 uses the follow-up count as the denominator for change from baseline."
+    ],
+    "sources": [
+      [
+        "Surveillance Case Definitions for Current and Historical Conditions",
+        "https://wonder.cdc.gov/wonder/outside/nndss-list.html"
+      ],
+      [
+        "CDC MMWR · Evaluating public health surveillance systems",
+        "https://www.cdc.gov/mmwr/preview/mmwrhtml/rr5013a1.htm"
+      ]
+    ]
+  },
+  {
+    "id": "PM55",
+    "area": "Microbiology",
+    "lessonId": "micro-quality",
+    "topic": "Weighted audit rates",
+    "stem": "A regional dashboard combines two services. The quality measure is incomplete reports divided by all reports. Which result correctly describes the region?",
+    "table": [
+      [
+        "Service",
+        "Incomplete",
+        "Total"
+      ],
+      [
+        "A",
+        "12",
+        "100"
+      ],
+      [
+        "B",
+        "18",
+        "900"
+      ]
+    ],
+    "options": [
+      "3%",
+      "7%",
+      "2%",
+      "14%"
+    ],
+    "why": [
+      "Pool counts first. (12 + 18)/(100 + 900) = 30/1,000 = 3%.",
+      "Averaging 12% and 2% gives equal weight to services of very different sizes.",
+      "This is the rate for service B alone. The smaller service still contributes reports.",
+      "Adding two percentages with separate denominators cannot produce the combined report rate."
+    ],
+    "sources": [
+      [
+        "CDC MMWR · Evaluating public health surveillance systems",
+        "https://www.cdc.gov/mmwr/preview/mmwrhtml/rr5013a1.htm"
+      ]
+    ]
+  },
+  {
+    "id": "PM56",
+    "area": "Microbiology",
+    "lessonId": "micro-quality",
+    "topic": "Unequal follow-up",
+    "stem": "A cohort tracks first events during observation. The table gives time already restricted to periods at risk. Which incidence density should appear per 1,000 person-months?",
+    "table": [
+      [
+        "Group",
+        "First events",
+        "Person-months"
+      ],
+      [
+        "A",
+        "8",
+        "200"
+      ],
+      [
+        "B",
+        "12",
+        "800"
+      ]
+    ],
+    "options": [
+      "20 per 1,000 person-months",
+      "27.5 per 1,000 person-months",
+      "40 per 1,000 person-months",
+      "55 per 1,000 person-months"
+    ],
+    "why": [
+      "Combine 20 first events over 1,000 person-months and scale by 1,000.",
+      "The unweighted mean of 40 and 15 ignores the fourfold difference in observation time.",
+      "8/200 × 1,000 describes group A alone.",
+      "Adding the two group-specific rates fails to account for their separate denominators."
+    ],
+    "sources": [
+      [
+        "Incidence - Health, United States",
+        "https://www.cdc.gov/nchs/hus/sources-definitions/incidence.htm"
+      ]
+    ]
+  },
+  {
+    "id": "PM57",
+    "area": "Microbiology",
+    "lessonId": "micro-quality",
+    "topic": "Population standardization",
+    "stem": "A surveillance service has higher event rates among older adults. A standard population assigns 70% weight to younger adults and 30% to older adults. What standardized rate follows?",
+    "table": [
+      [
+        "Group",
+        "Observed rate per 1,000",
+        "Actual population share"
+      ],
+      [
+        "Younger",
+        "4",
+        "40%"
+      ],
+      [
+        "Older",
+        "24",
+        "60%"
+      ]
+    ],
+    "options": [
+      "10 per 1,000",
+      "16 per 1,000",
+      "14 per 1,000",
+      "18 per 1,000"
+    ],
+    "why": [
+      "Use the standard weights. 0.70 × 4 + 0.30 × 24 = 10 per 1,000.",
+      "0.40 × 4 + 0.60 × 24 gives the crude rate in the local population.",
+      "An arithmetic mean assigns each age group 50% weight.",
+      "0.30 × 4 + 0.70 × 24 reverses the specified standard weights."
+    ],
+    "sources": [
+      [
+        "CDC MMWR · Evaluating public health surveillance systems",
+        "https://www.cdc.gov/mmwr/preview/mmwrhtml/rr5013a1.htm"
+      ],
+      [
+        "Incidence - Health, United States",
+        "https://www.cdc.gov/nchs/hus/sources-definitions/incidence.htm"
+      ]
+    ]
+  },
+  {
+    "id": "PM58",
+    "area": "Microbiology",
+    "lessonId": "micro-quality",
+    "topic": "Timeliness with unknown dates",
+    "stem": "An annual service goal requires 90% of all reports to arrive within two days. Of 500 reports, 410 are known timely, 40 late and 50 lack usable timestamps. What conclusion follows without assumptions about the missing records?",
+    "options": [
+      "82–92% timely, leaving goal attainment unresolved",
+      "The goal is met because the observed timely fraction is 91.1%",
+      "The goal was missed because 82% is the exact timely fraction",
+      "The maximum is 90% because 10% of timestamps are missing"
+    ],
+    "why": [
+      "The minimum is 410/500. The maximum is 460/500. At least 40 missing records would need to be timely to reach 450.",
+      "410/450 excludes 50 unknown records. The target denominator is all reports.",
+      "82% is the documented minimum. Unknown records may include additional timely events.",
+      "Completeness is 90%. If all missing records were timely, the true timely fraction could reach 92%."
+    ],
+    "sources": [
+      [
+        "CDC MMWR · Evaluating public health surveillance systems",
+        "https://www.cdc.gov/mmwr/preview/mmwrhtml/rr5013a1.htm"
+      ]
+    ]
+  },
+  {
+    "id": "PM59",
+    "area": "Microbiology",
+    "lessonId": "micro-quality",
+    "topic": "Selection in a quality audit",
+    "stem": "An audit deliberately samples equal numbers of corrected and unchanged reports. A manager uses the sample to assess missing demographic information across the full service. What population estimate follows from the reported strata?",
+    "table": [
+      [
+        "Report stratum",
+        "Share of service",
+        "Missing within audit stratum"
+      ],
+      [
+        "Corrected",
+        "5%",
+        "30%"
+      ],
+      [
+        "Unchanged",
+        "95%",
+        "10%"
+      ]
+    ],
+    "options": [
+      "11%, assuming representative sampling within strata",
+      "20%, assuming equal audit counts",
+      "30%, because corrected reports carry the highest risk",
+      "29%, because 95% of reports are unchanged"
+    ],
+    "why": [
+      "0.05 × 0.30 + 0.95 × 0.10 = 0.11. The population weights restore the service mix.",
+      "The ordinary sample mean reflects deliberate oversampling of corrected reports.",
+      "Applying the higher rate to all records ignores the more common unchanged stratum.",
+      "29% results from applying 95% weight to the corrected group, reversing the population shares."
+    ],
+    "sources": [
+      [
+        "CDC MMWR · Evaluating public health surveillance systems",
+        "https://www.cdc.gov/mmwr/preview/mmwrhtml/rr5013a1.htm"
+      ]
+    ]
+  },
+  {
+    "id": "PM60",
+    "area": "Microbiology",
+    "lessonId": "micro-quality",
+    "topic": "Absolute versus relative improvement",
+    "stem": "A quality initiative reduced incomplete episode records from 48 of 600 to 36 of 900. Which paired measures accurately describe the change in rates?",
+    "options": [
+      "A 4 percentage-point fall and a 50% relative reduction",
+      "A 12 percentage-point fall and a 25% relative reduction",
+      "A 4 percentage-point fall and a 100% relative reduction",
+      "A 50 percentage-point fall and a 4% relative reduction"
+    ],
+    "why": [
+      "48/600 = 8% and 36/900 = 4%. The absolute difference is 4 points. Relative reduction is (8 − 4)/8 = 50%.",
+      "The raw count fell by 12 or 25%. The total number of reviewed records also changed.",
+      "Dividing by the final rate gives 100%. The relative reduction uses the original rate.",
+      "These labels interchange the relative change and the absolute difference."
+    ],
+    "sources": [
+      [
+        "CDC MMWR · Evaluating public health surveillance systems",
+        "https://www.cdc.gov/mmwr/preview/mmwrhtml/rr5013a1.htm"
+      ]
+    ]
+  }
+]

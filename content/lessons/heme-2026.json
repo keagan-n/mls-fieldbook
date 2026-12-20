@@ -1,0 +1,387 @@
+[
+  {
+    "id": "heme-viscoelastic",
+    "area": "Hematology",
+    "title": "Reading a thromboelastogram",
+    "objective": "Separate clot initiation, propagation, strength and breakdown on a whole-blood trace and compare paired channels.",
+    "cases": [],
+    "sections": [
+      {
+        "title": "Read the axes before the numbers",
+        "body": "A viscoelastic assay follows the mechanical behavior of clotting blood over time. On a conventional thromboelastography display, time runs horizontally. The tracing widens as the developing clot transmits more force. It narrows as firmness is lost. Read from left to right. Two traces with the same widest point can have quite different delays before clotting or very different behavior after the peak.\n\nPT and aPTT stop at an early clot endpoint in plasma. A whole-blood mechanical measurement also reflects platelets and their interactions with the fibrin network. The two approaches can disagree for understandable reasons. A prolonged plasma time cannot tell you how wide a trace will eventually become."
+      },
+      {
+        "title": "Identify the first divergence",
+        "body": "For a conventional TEG tracing, R measures the interval from the start to 2 mm amplitude. K measures the additional time from 2 to 20 mm. A prolonged K and shallow alpha angle suggest slow development of firmness. When the trace never reaches 20 mm, K may be unavailable. That missing milestone is itself informative.",
+        "table": [
+          [
+            "TEG output",
+            "Question",
+            "Potential contributor"
+          ],
+          [
+            "R",
+            "When does clotting become detectable?",
+            "Factor activity or an anticoagulant"
+          ],
+          [
+            "K and alpha angle",
+            "How quickly does firmness build?",
+            "Fibrin formation and platelet interaction"
+          ],
+          [
+            "MA",
+            "How strong is the peak clot?",
+            "Platelet number, function and fibrin"
+          ],
+          [
+            "LY30",
+            "How much is lost after the peak?",
+            "Clot breakdown"
+          ]
+        ]
+      },
+      {
+        "title": "Separate peak from persistence",
+        "body": "Maximum amplitude, or MA, represents the greatest measured firmness. A low MA can accompany insufficient platelet contribution, inadequate fibrin contribution or both. In a conventional amplitude-based LY30 calculation, subtract the amplitude 30 minutes after MA from MA, divide by MA and multiply by 100. A large loss suggests enhanced breakdown in the appropriate context. The clock for that measurement starts at the peak.\n\nUse the instrument’s reporting convention. Some platforms report the percentage remaining at a fixed interval rather than the percentage lost. Reagent, activation method and device affect intervals. Apply the supplied local limits."
+      },
+      {
+        "title": "Use channels to test competing explanations",
+        "body": "Compare like activation conditions with and without heparinase. A substantially shorter R with heparinase supports a heparin-sensitive contribution. An assay that suppresses platelet aggregation helps estimate fibrin contribution. Preserved fibrin-based strength alongside a weak overall clot directs attention toward platelets. These comparisons guide confirmatory testing and cannot identify every drug or platelet defect."
+      }
+    ],
+    "sources": [
+      [
+        "Thromboelastography applications and interpretation",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10725099/"
+      ],
+      [
+        "Thromboelastography and clot kinetics",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9428586/"
+      ],
+      [
+        "TEG 6s · Heparin neutralization channels",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11775113/"
+      ]
+    ],
+    "example": {
+      "prompt": "A conventional trace reaches 2 mm at minute 8, 20 mm at minute 12 and MA of 60 mm at minute 24. At minute 54 the amplitude is 51 mm. Derive R, K and LY30.",
+      "solution": "R is 8 minutes. K is 12 − 8 = 4 minutes. Minute 54 is 30 minutes after the peak, so LY30 is (60 − 51)/60 × 100 = 15%."
+    },
+    "recall": {
+      "prompt": "How could clotting start on schedule but the trace remain narrow?",
+      "solution": "The initiation threshold can be reached despite impaired platelet contribution or limited fibrin strength. Compare the platelet count and a platelet-inhibited channel."
+    }
+  },
+  {
+    "id": "heme-fibrinolysis",
+    "area": "Hematology",
+    "title": "Fibrin split products and clot breakdown",
+    "objective": "Distinguish degradation of fibrinogen from degradation of stabilized fibrin and localize defects in the control of plasmin.",
+    "cases": [],
+    "sections": [
+      {
+        "title": "Start with the substrate",
+        "body": "Plasmin can digest circulating fibrinogen as well as fibrin. Progressive digestion of fibrinogen produces larger intermediate fragments, conventionally called X and Y, and smaller D and E fragments. Broad fibrin or fibrinogen degradation product assays, often abbreviated FDP or FSP, recognize a range of degradation products that depends on antibody specificity.\n\nThrombin first changes fibrinogen into fibrin. Activated factor XIII then forms covalent bonds between adjacent fibrin molecules. When plasmin cuts this stabilized network, neighboring D regions can remain joined. D-dimer assays recognize structures generated from this cross-linked material, including larger breakdown products containing the linked regions. Cleaving soluble fibrinogen by itself cannot produce this signature.",
+        "table": [
+          [
+            "Observation",
+            "Supported inference",
+            "What remains uncertain"
+          ],
+          [
+            "High broad FDP",
+            "Proteolytic fragments are present",
+            "Which substrate contributed"
+          ],
+          [
+            "High D-dimer",
+            "Cross-linked fibrin was formed and degraded",
+            "Where and why"
+          ],
+          [
+            "Low functional fibrinogen",
+            "Limited effective substrate",
+            "Synthesis, consumption or dysfunction"
+          ],
+          [
+            "Delayed rebleeding",
+            "Clot persistence may be impaired",
+            "Stabilization versus excessive breakdown"
+          ]
+        ]
+      },
+      {
+        "title": "Read discordance carefully",
+        "body": "A high broad FDP result with little D-dimer is compatible with considerable fibrinogen breakdown and limited digestion of cross-linked fibrin. Check the assays, sample timing and decision limits. The pattern cannot prove a single disease. Both measurements can rise when widespread clot formation is followed by secondary fibrinolysis.\n\nAvoid subtracting the D-dimer number from the total FDP result to calculate an exact concentration of fibrinogen fragments. Different assays recognize different structures and use different calibrations. Even matching mass units do not establish that their numerical signals are interchangeable."
+      },
+      {
+        "title": "Find the missing brake",
+        "body": "Tissue plasminogen activator promotes conversion of plasminogen to plasmin. Plasminogen activator inhibitor 1 limits activation upstream. Alpha-2 antiplasmin neutralizes active plasmin downstream. Factor XIII also incorporates alpha-2 antiplasmin into the fibrin network, helping protect the clot from premature digestion.\n\nA patient may initially stop bleeding yet bleed again hours later. Routine PT and aPTT may be unremarkable because initial clot formation succeeded. Consider common causes, platelet and VWF disorders and impaired factor XIII stabilization before investigating uncommon fibrinolytic deficiencies. Specialist tests may compare activity with antigen. Some PAI-1 methods have limited discrimination near the low end, where normal and deficient results may overlap."
+      }
+    ],
+    "sources": [
+      [
+        "ISTH SSC · Strengths and limits of fibrinolysis assays",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10109242/"
+      ],
+      [
+        "Mayo Clinic Laboratories · D-dimer",
+        "https://www.mayocliniclabs.com/test-catalog/overview/602174"
+      ],
+      [
+        "ARUP · Fibrinolytic disorders",
+        "https://arupconsult.com/content/fibrinolytic-disorders"
+      ],
+      [
+        "Disorders of fibrinogen and fibrinolysis",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10125022/"
+      ],
+      [
+        "Haematologica · Interpreting high D-dimer",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10985443/"
+      ]
+    ],
+    "example": {
+      "prompt": "A teaching model contains plasmin and purified fibrinogen but no thrombin or activated XIII. A broad assay detects fragments. Would D-dimer be expected from this reaction?",
+      "solution": "No. Plasmin can digest fibrinogen, but formation and cross-linking of fibrin never occurred. Two separate D fragments do not constitute a D-dimer."
+    },
+    "recall": {
+      "prompt": "Why can a normal clot initiation time coexist with severe loss of alpha-2 antiplasmin activity?",
+      "solution": "The missing inhibition matters after plasmin is generated. A clot can form at the expected time and then be broken down too readily."
+    }
+  },
+  {
+    "id": "heme-itp",
+    "area": "Hematology",
+    "title": "Evaluating isolated thrombocytopenia",
+    "objective": "Distinguish a plausible immune platelet disorder from counting artifacts, inherited thrombocytopenia and urgent competing diagnoses.",
+    "cases": [],
+    "sections": [
+      {
+        "title": "Confirm the count first",
+        "body": "An automated platelet result can be low because individual platelets disappeared from the counting gate. Inspect for clots, aggregates, platelets attached to leukocytes and platelets too large for the method. Correlate the film with the numerical result and historical counts. A verified alternative count may prevent an erroneous diagnosis in a patient with anticoagulant-dependent clumping.\n\nOnce the decrease is real, determine whether it is isolated. Inspect hemoglobin, white cells, the differential and red cell shapes. Blood loss can itself produce anemia, so consider whether another abnormality has a plausible independent explanation."
+      },
+      {
+        "title": "What immune destruction looks like",
+        "body": "Immune thrombocytopenia, or ITP, is an acquired disorder involving enhanced platelet clearance and sometimes impaired platelet production. A platelet count below 100 × 10⁹/L is part of the conventional definition. Many people below that level have other causes. The diagnosis depends on history, examination and exclusion of competing explanations.\n\nIncreased turnover may release larger young platelets. An elevated immature platelet fraction can support active production but varies with the analyzer and occurs in other destructive or consumptive states. A lifelong history of very large platelets or similar counts in relatives changes the interpretation toward an inherited condition.",
+        "table": [
+          [
+            "Additional finding",
+            "Priority question"
+          ],
+          [
+            "Platelet clumps and few free particles",
+            "Is the numerical result reliable?"
+          ],
+          [
+            "Fragments, hemolysis and renal or neurologic changes",
+            "Could there be a thrombotic microangiopathy?"
+          ],
+          [
+            "New clot after recent heparin exposure",
+            "Does the timing and fall suggest HIT?"
+          ],
+          [
+            "Abnormal blasts or unexplained multilineage cytopenias",
+            "Is marrow disease present?"
+          ],
+          [
+            "Lifelong thrombocytopenia in relatives",
+            "Could the phenotype be inherited?"
+          ]
+        ]
+      },
+      {
+        "title": "Choose targeted investigations",
+        "body": "Review medications, recent illnesses, previous platelet measurements, immune conditions and examination findings such as splenic enlargement. Secondary immune thrombocytopenia can resemble primary ITP. The platelet count alone cannot identify the underlying association. Bleeding severity and clinical stability influence the urgency of assessment.\n\nA glycoprotein-specific antibody assay may support an immune mechanism in selected complex cases. Limited sensitivity means a negative result cannot rule out ITP. Nonspecific platelet-associated IgG is a weak discriminator. In a typical presentation with isolated thrombocytopenia and an otherwise unremarkable examination and smear, routine initial marrow examination is generally unnecessary. Atypical findings change that assessment."
+      }
+    ],
+    "sources": [
+      [
+        "International consensus · Primary immune thrombocytopenia",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6880896/"
+      ],
+      [
+        "Spanish ITP Working Group · Diagnostic approach",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10607106/"
+      ],
+      [
+        "Adult immune thrombocytopenia diagnostic guide",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10770234/"
+      ],
+      [
+        "Gulati et al. · Unreliable automated CBC results",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9057813/"
+      ],
+      [
+        "ARUP · Thrombotic Microangiopathies",
+        "https://arupconsult.com/content/thrombotic-microangiopathies"
+      ]
+    ],
+    "example": {
+      "prompt": "One patient with platelets of 32 × 10⁹/L has ordinary other cell lines and scattered large platelets. Another has the same count with falling hemoglobin, elevated LDH and numerous fragments. Which calls for urgent evaluation beyond isolated ITP?",
+      "solution": "The second pattern suggests microangiopathic destruction and requires urgent review. The first is compatible with ITP only after artifact, exposure and other causes have been assessed."
+    },
+    "recall": {
+      "prompt": "Why can an increased immature platelet fraction coexist with low platelets?",
+      "solution": "Young platelets can form a larger proportion of the remaining pool even when production cannot keep pace with peripheral loss."
+    }
+  },
+  {
+    "id": "heme-subsets",
+    "area": "Hematology",
+    "title": "Lymphocyte subsets and counting beads",
+    "objective": "Interpret T, B and natural killer cell gates and calculate absolute subset counts with dual-platform and bead-based methods.",
+    "cases": [],
+    "sections": [
+      {
+        "title": "Choose the parent population",
+        "body": "Flow cytometry measures scatter and antigen-associated fluorescence from individual events. A gate selects events meeting defined criteria. In a typical blood lymphocyte analysis, strong CD45 signal with low side scatter helps locate lymphocytes. Inspect the distribution and gate quality before interpreting percentages. Debris or monocyte contamination can change the denominator.\n\nConventional T cells express CD3. Within the CD3-positive population, CD4 and CD8 distinguish major subsets. CD4 expression alone is insufficient because monocytes can also express it. CD19 helps identify B cells. A conventional natural killer cell gate selects CD3-negative lymphocytes expressing CD16 or CD56 according to the panel. CD3-positive cells expressing an NK-associated marker do not belong in that conventional NK count.",
+        "table": [
+          [
+            "Population",
+            "Typical gate",
+            "Common error"
+          ],
+          [
+            "T cells",
+            "CD3-positive lymphocytes",
+            "Counting all CD4-positive events as T cells"
+          ],
+          [
+            "B cells",
+            "CD19-positive lymphocytes",
+            "Confusing B-cell abundance with clonality"
+          ],
+          [
+            "NK cells",
+            "CD3-negative and CD16 or CD56 positive",
+            "Including CD3-positive events"
+          ],
+          [
+            "CD4 T cells",
+            "CD3 and CD4 positive",
+            "Ignoring the denominator of the percentage"
+          ]
+        ]
+      },
+      {
+        "title": "Calculate from a CBC",
+        "body": "With dual-platform enumeration, multiply total leukocytes by the lymphocyte fraction, then multiply absolute lymphocytes by the subset fraction of all lymphocytes. If the subset percentage is expressed within T cells, include the T-cell fraction as an additional multiplier. Use representative, temporally comparable measurements. A biased CBC or differential can propagate into every reported subset.\n\nCD4-to-CD8 ratios require a common denominator. Divide the absolute CD4 T-cell count by the absolute CD8 T-cell count, or use their percentages if both refer to the same parent population. A ratio can stay constant even as both concentrations fall substantially."
+      },
+      {
+        "title": "Use a reference population in the tube",
+        "body": "In one single-platform design, a known number of counting beads accompanies a measured volume of blood. Divide observed target events by observed bead events and multiply by the assigned total beads divided by the original blood volume. The ratio accounts for the fraction of the suspension sampled, assuming representative recovery. Use the manufacturer’s exact model when bead concentration is supplied instead.\n\nCheck for adequate events, abnormal scatter and inconsistent gate totals. Use age-appropriate intervals. An abnormal distribution can direct further testing but cannot establish a clonal process or a specific immune diagnosis by itself."
+      }
+    ],
+    "sources": [
+      [
+        "Mayo Clinic Laboratories · Quantitative T, B and NK subsets",
+        "https://www.mayocliniclabs.com/test-catalog/Overview/800295"
+      ],
+      [
+        "CDC · Single-platform lymphocyte counts",
+        "https://www.cdc.gov/mmwr/preview/mmwrhtml/rr5202a1.htm"
+      ],
+      [
+        "European Journal of Immunology · Flow cytometry guidance",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11115438/"
+      ],
+      [
+        "Peripheral blood lymphocyte subset reference study",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4275386/"
+      ]
+    ],
+    "example": {
+      "prompt": "A sample contains 2,000 lymphocytes/µL. T cells are 70% of lymphocytes and CD4 cells are 50% of T cells. What should the absolute CD4 T-cell count be?",
+      "solution": "There are 2,000 × 0.70 = 1,400 T cells/µL. Half are CD4 positive, giving 700/µL. Applying 50% directly to lymphocytes would give an inflated estimate."
+    },
+    "recall": {
+      "prompt": "What happens to a bead-derived count if half the bead events are mistakenly excluded while all target events remain?",
+      "solution": "The observed denominator halves, so the estimated concentration doubles. Review bead gating before assigning a biological explanation."
+    }
+  },
+  {
+    "id": "heme-analyzer",
+    "area": "Hematology",
+    "title": "Hematology analyzer verification and QC",
+    "objective": "Distinguish carryover, bias and imprecision and identify evidence needed before reporting automated blood counts.",
+    "cases": [],
+    "sections": [
+      {
+        "title": "Ask which property is under review",
+        "body": "A new analyzer can return nearly identical replicate results that consistently miss a comparator. Replicates estimate precision. Comparison against assigned or suitable reference values evaluates agreement and bias. Assess the reportable range separately. A method can agree near ordinary concentrations yet perform poorly at the very low platelet counts that influence urgent decisions.\n\nUnder US CLIA requirements for an unmodified FDA-cleared nonwaived system, verify applicable performance specifications before reporting patient results. Evaluate accuracy, precision and reportable range and verify the suitability of the manufacturer’s reference intervals for the population. A modified method has additional requirements. Do not treat successful installation as evidence for every intended specimen type.",
+        "table": [
+          [
+            "Finding",
+            "Likely question",
+            "Useful evidence"
+          ],
+          [
+            "Wide replicate spread",
+            "Is precision adequate?",
+            "Standard deviation or coefficient of variation"
+          ],
+          [
+            "Tight results offset from target",
+            "Is there systematic bias?",
+            "Assigned controls and method comparison"
+          ],
+          [
+            "First low result high after a very high count",
+            "Is there carryover?",
+            "Ordered high and low sequence"
+          ],
+          [
+            "Routine controls acceptable, one flagged CBC",
+            "Is a sample-specific interference present?",
+            "Smear, histograms and alternate method"
+          ]
+        ]
+      },
+      {
+        "title": "Quantify residual signal",
+        "body": "In an illustrative carryover evaluation, a high specimen is measured three times and a low specimen three times. Call the final high result H3, the first low L1 and the final low L3. The estimate is 100 × (L1 − L3)/(H3 − L3). The numerator estimates residual elevation. The denominator represents the separation between high and low concentrations.\n\nInterpret each channel separately using a prespecified acceptance criterion. A small percentage of an extreme count can matter for a subsequent severely cytopenic specimen. Examine the sequence and method limitations before attributing a change to the patient."
+      },
+      {
+        "title": "Separate calibration, verification and controls",
+        "body": "Calibration establishes the measurement relationship. Calibration verification checks whether that relationship remains valid over the reportable range. Under the applicable US CLIA provision, calibration verification is required at least every six months and at specified events such as major maintenance or replacement of critical parts that may affect performance. Follow any more frequent applicable requirements.\n\nRoutine controls monitor ongoing performance. When a control fails acceptance, hold affected results, investigate, document corrective action and demonstrate acceptable performance before release. Conversely, acceptable controls cannot exclude a patient-specific artifact such as platelet aggregation. Evaluate flags against the patient’s own specimen."
+      }
+    ],
+    "sources": [
+      [
+        "Sysmex XQ-320 hematology analyzer evaluation",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10943257/"
+      ],
+      [
+        "42 CFR 493.1255 · Calibration and verification",
+        "https://www.law.cornell.edu/cfr/text/42/493.1255"
+      ],
+      [
+        "42 CFR 493.1256 · Control procedures",
+        "https://www.law.cornell.edu/cfr/text/42/493.1256"
+      ],
+      [
+        "42 CFR 493.1253 · Performance specifications",
+        "https://www.law.cornell.edu/cfr/text/42/493.1253"
+      ],
+      [
+        "Gulati et al. · Unreliable automated CBC results",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9057813/"
+      ],
+      [
+        "CMS · CLIA calibration verification",
+        "https://edit.cms.gov/files/document/clia-brochure-calibration-and-calibration-verification-april-2006.pdf#page=4"
+      ]
+    ],
+    "example": {
+      "prompt": "High measurements end at 1,010 × 10⁹/L platelets. Subsequent low results are 16, 11 and 10 in the same units. What carryover estimate follows?",
+      "solution": "100 × (16 − 10)/(1,010 − 10) = 0.6%. Compare with the validated limit. Six extra count units can be clinically important at this low concentration."
+    },
+    "recall": {
+      "prompt": "A normal-level control passes after replacement of a critical component. Why might verification still be required?",
+      "solution": "One concentration cannot establish acceptable performance across the measuring range. Assess whether the replacement triggers calibration verification under applicable requirements."
+    }
+  }
+]

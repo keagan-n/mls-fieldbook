@@ -1,0 +1,1257 @@
+[
+  {
+    "id": "AC001",
+    "area": "Chemistry",
+    "lessonId": "chem-enzymes",
+    "topic": "Wavelength selection",
+    "level": "Foundation",
+    "stem": "An enzyme assay follows NADH absorbance near 340 nm. A photometer with a broadband lamp passes its lamp intensity and detector checks, but its wavelength check shows the selected band is centered at 355 nm. Which component should be investigated first?",
+    "options": [
+      "Monochromator",
+      "Sample cuvette",
+      "Photodiode detector",
+      "Temperature controller"
+    ],
+    "why": [
+      "The monochromator selects the wavelength band. A displaced band changes how strongly the light is absorbed.",
+      "An abnormal path length changes the magnitude of absorbance at the selected wavelength.",
+      "The photodiode converts light into an electrical signal after wavelength selection in this instrument.",
+      "Temperature affects reaction rates without selecting which wavelengths reach the sample."
+    ],
+    "sources": [
+      [
+        "Harvey · Wavelength selectors",
+        "https://chem.libretexts.org/Bookshelves/Analytical_Chemistry/Instrumental_Analysis_%28LibreTexts%29/07%3A_Components_of_Optical_Instruments/7.03%3A_Wavelength_Selectors"
+      ],
+      [
+        "Mayo Clinic Laboratories · Aspartate Aminotransferase (AST) (GOT), Serum",
+        "https://www.mayocliniclabs.com/test-catalog/Overview/8360"
+      ]
+    ]
+  },
+  {
+    "id": "AC002",
+    "area": "Chemistry",
+    "lessonId": "chem-integrity",
+    "topic": "Sequence-dependent error",
+    "level": "Challenge",
+    "stem": "A random-access chemistry analyzer uses a separate reaction cup for every test. A control only reads low for assay B when assay A immediately precedes it, even when separate sample aliquots are used. Both assays share a reagent probe. What best explains this pattern?",
+    "options": [
+      "Reagent carryover",
+      "A shift in the control lot",
+      "An unstable lamp output",
+      "A biased calibration for B"
+    ],
+    "why": [
+      "Residual reagent from A can reach the next reaction through the shared probe despite separate cups. Check the wash system and maintenance records.",
+      "A changed control lot would affect B more consistently across testing orders.",
+      "Lamp instability could cause erratic readings across photometric tests without this specific sequence.",
+      "A fixed calibration error would also affect B when another assay precedes it."
+    ],
+    "sources": [
+      [
+        "Kyle · Carryover in modern chemistry analyzers",
+        "https://pubmed.ncbi.nlm.nih.gov/20148727/"
+      ],
+      [
+        "42 CFR § 493.1254 · Maintenance and function checks",
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title42-vol5/pdf/CFR-2025-title42-vol5-sec493-1254.pdf"
+      ]
+    ]
+  },
+  {
+    "id": "AC003",
+    "area": "Chemistry",
+    "lessonId": "chem-buffer",
+    "topic": "Blood gas electrodes",
+    "level": "Foundation",
+    "stem": "A conventional blood gas analyzer measures one gas through a membrane. The gas diffuses into a thin bicarbonate solution, and the instrument detects a change in the pH of that solution. Which result comes from this sensor?",
+    "options": [
+      "Carbon dioxide tension",
+      "Oxygen tension",
+      "Whole-blood pH",
+      "Plasma bicarbonate"
+    ],
+    "why": [
+      "The Severinghaus sensor uses an internal pH change to measure the partial pressure of carbon dioxide.",
+      "A Clark oxygen electrode measures current produced by reduction of oxygen.",
+      "Whole-blood pH uses a separate pH electrode in contact with the sample.",
+      "The gas analyzer typically calculates bicarbonate from sample pH and measured carbon dioxide tension."
+    ],
+    "sources": [
+      [
+        "Acute Care Testing · Blood gas sensor technology",
+        "https://acutecaretesting.org/en/articles/understanding-the-principles-behind-blood-gas-sensor-technology"
+      ],
+      [
+        "Fundamentals of arterial blood gas interpretation",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9416819/"
+      ]
+    ]
+  },
+  {
+    "id": "AC004",
+    "area": "Chemistry",
+    "lessonId": "chem-pituitary",
+    "topic": "Hormone assay signals",
+    "level": "Application",
+    "stem": "Free T4 is measured with a competitive assay that reads bound tracer. TSH is measured with a two-site sandwich assay. Both signals rise on a follow-up specimen within the valid measuring intervals. Which change does the calibration predict?",
+    "options": [
+      "Lower free T4 and higher TSH",
+      "Higher free T4 and lower TSH",
+      "Higher free T4 and higher TSH",
+      "Lower free T4 and lower TSH"
+    ],
+    "why": [
+      "Less free T4 leaves more tracer bound. More TSH produces more antibody sandwiches.",
+      "That combination would lower the signal in both of these assays.",
+      "This assumes that the competitive assay signal increases with free T4.",
+      "This treats the sandwich signal as inversely proportional to TSH."
+    ],
+    "sources": [
+      [
+        "ADLM · Biotin effects in sandwich and competitive assays",
+        "https://myadlm.org/cln/articles/2018/janfeb/meeting-the-biotin-challenge"
+      ]
+    ]
+  },
+  {
+    "id": "AC005",
+    "area": "Chemistry",
+    "lessonId": "chem-nitrogen",
+    "topic": "Factors affecting urea",
+    "level": "Application",
+    "stem": "A patient with stable measured filtration and no change in hydration starts a high-protein nutritional supplement. Blood urea nitrogen rises from 14 to 24 mg/dL while creatinine remains 0.9 mg/dL (80 µmol/L). Which mechanism best fits the change?",
+    "options": [
+      "Increased hepatic urea synthesis",
+      "Reduced delivery of blood to the kidney",
+      "Decreased breakdown of amino acids",
+      "Increased muscle creatine turnover"
+    ],
+    "why": [
+      "Deamination of dietary amino acids delivers nitrogen to the liver for conversion to urea.",
+      "Reduced renal perfusion can increase BUN, but the stable physiology and increased protein load favor increased production.",
+      "Less amino acid breakdown would provide less nitrogen for urea synthesis.",
+      "Muscle creatine turnover primarily contributes to creatinine formation, which appears unchanged here."
+    ],
+    "sources": [
+      [
+        "Mayo Clinic Laboratories · Blood Urea Nitrogen (BUN), Serum",
+        "https://www.mayocliniclabs.com/test-catalog/Overview/81793"
+      ],
+      [
+        "Clinical Measurements & eGFR Accuracy - NIDDK",
+        "https://www.niddk.nih.gov/research-funding/research-programs/kidney-clinical-research-epidemiology/laboratory/factors-affecting-egfr-accuracy/clinical-measurements"
+      ]
+    ]
+  },
+  {
+    "id": "AC006",
+    "area": "Chemistry",
+    "lessonId": "chem-kidney",
+    "topic": "Spot urine albumin",
+    "level": "Application",
+    "stem": "A patient with diabetes has two spot urine measurements. The laboratory flags albumin-to-creatinine ratios above 30 mg/g. Which interpretation accounts for the difference in urine concentration?",
+    "options": [
+      "Both ratios are elevated at 60 mg/g",
+      "Only the first ratio is elevated at 60 mg/g",
+      "Both ratios are below the cutoff at 15 mg/g",
+      "Only the second ratio is elevated at 120 mg/g"
+    ],
+    "why": [
+      "Divide albumin in mg/L by creatinine in g/L. Both 60 ÷ 1 and 30 ÷ 0.5 equal 60 mg/g.",
+      "The second urine contains half as much creatinine per liter as well as half as much albumin.",
+      "Multiplying albumin by creatinine gives 15 for the second specimen and uses the wrong units. Divide instead.",
+      "Dividing the first albumin concentration by the second creatinine concentration mixes specimens."
+    ],
+    "sources": [
+      [
+        "NIDDK · Assess urine albumin",
+        "https://www.niddk.nih.gov/health-information/professionals/clinical-tools-patient-management/kidney-disease/identify-manage-patients/evaluate-ckd/assess-urine-albumin"
+      ]
+    ],
+    "table": [
+      [
+        "Spot urine",
+        "Albumin",
+        "Creatinine"
+      ],
+      [
+        "First visit",
+        "60 mg/L",
+        "1.0 g/L"
+      ],
+      [
+        "Second visit",
+        "30 mg/L",
+        "0.5 g/L"
+      ]
+    ]
+  },
+  {
+    "id": "AC007",
+    "area": "Chemistry",
+    "lessonId": "chem-pathways",
+    "topic": "Renal amino acid transport",
+    "level": "Application",
+    "stem": "A teenager has recurrent urinary stones composed of cystine. Plasma amino acid concentrations are unremarkable, but urinary cystine is markedly increased. Which renal process is most directly impaired?",
+    "options": [
+      "Tubular reabsorption of cystine",
+      "Glomerular filtration of cystine",
+      "Tubular secretion of uric acid",
+      "Glomerular retention of albumin"
+    ],
+    "why": [
+      "Failure to reclaim filtered cystine raises its urine concentration and predisposes to cystine precipitation.",
+      "Reduced filtration would deliver less cystine to the tubular fluid.",
+      "Altered urate handling affects uric acid and would not account for cystine stones.",
+      "Loss of albumin selectivity would produce albuminuria rather than this selective amino acid loss."
+    ],
+    "sources": [
+      [
+        "MedlinePlus Genetics · Cystinuria",
+        "https://medlineplus.gov/genetics/condition/cystinuria/"
+      ]
+    ]
+  },
+  {
+    "id": "AC008",
+    "area": "Chemistry",
+    "lessonId": "chem-hepatic",
+    "topic": "Bile flow and bilirubin",
+    "level": "Application",
+    "stem": "A patient reports dark urine and pale stools. The laboratory results are shown. Which process best unifies the enzyme pattern and the predominant bilirubin fraction?",
+    "options": [
+      "Impaired biliary excretion",
+      "Accelerated red cell turnover",
+      "Reduced bilirubin conjugation",
+      "Increased bone remodeling"
+    ],
+    "why": [
+      "Conjugated bilirubin accumulates when biliary excretion is impaired. ALP and GGT rise together in cholestasis.",
+      "Excess heme breakdown typically raises the unconjugated fraction first.",
+      "A conjugation defect would favor unconjugated bilirubin.",
+      "Bone can release ALP, but this fails to explain the elevated GGT and direct bilirubin."
+    ],
+    "sources": [
+      [
+        "How to approach elevated liver enzymes?",
+        "https://www.aasld.org/liver-fellow-network/core-series/back-basics/how-approach-elevated-liver-enzymes"
+      ]
+    ],
+    "table": [
+      [
+        "Test",
+        "Result",
+        "Upper limit"
+      ],
+      [
+        "Total bilirubin",
+        "5.0 mg/dL",
+        "1.2 mg/dL"
+      ],
+      [
+        "Direct bilirubin",
+        "4.2 mg/dL",
+        "0.3 mg/dL"
+      ],
+      [
+        "ALP",
+        "610 U/L",
+        "120 U/L"
+      ],
+      [
+        "GGT",
+        "360 U/L",
+        "60 U/L"
+      ],
+      [
+        "ALT",
+        "64 U/L",
+        "40 U/L"
+      ]
+    ]
+  },
+  {
+    "id": "AC009",
+    "area": "Chemistry",
+    "lessonId": "chem-trace",
+    "topic": "Hepatic copper handling",
+    "level": "Application",
+    "stem": "An adolescent has unexplained aminotransferase elevations and a new tremor. Ceruloplasmin is 8 mg/dL (reference 20–40 mg/dL). Which additional result would most directly support Wilson disease before any copper-directed therapy?",
+    "options": [
+      "Increased 24-hour urine copper",
+      "Decreased 24-hour urine copper",
+      "Increased serum zinc",
+      "Decreased transferrin saturation"
+    ],
+    "why": [
+      "Increased urinary copper excretion adds supporting evidence. Low ceruloplasmin alone cannot establish the diagnosis.",
+      "Reduced urinary excretion is less consistent with symptomatic untreated Wilson disease.",
+      "Zinc excess can cause acquired copper deficiency, a competing explanation for low ceruloplasmin.",
+      "Transferrin saturation describes iron availability and does not assess copper handling."
+    ],
+    "sources": [
+      [
+        "ARUP Consult · Wilson disease",
+        "https://arupconsult.com/content/wilson-disease"
+      ],
+      [
+        "Office of Dietary Supplements - Zinc",
+        "https://ods.od.nih.gov/factsheets/Zinc-HealthProfessional/"
+      ]
+    ]
+  },
+  {
+    "id": "AC010",
+    "area": "Chemistry",
+    "lessonId": "chem-fuels",
+    "topic": "Fed-state carbon storage",
+    "level": "Application",
+    "stem": "After a carbohydrate-rich meal, a healthy adult has rising insulin and nearly full hepatic glycogen stores. Which change in the liver most directly explains how surplus glucose carbon can later appear in circulating triglycerides?",
+    "options": [
+      "Increased lipogenesis and VLDL export",
+      "Increased glycogenolysis and glucose export",
+      "Increased ketogenesis and ketone release",
+      "Increased lipolysis and fatty acid oxidation"
+    ],
+    "why": [
+      "The liver can convert surplus glucose to fatty acids, assemble triglycerides and export them in VLDL.",
+      "Glycogen breakdown releases stored carbohydrate and is normally suppressed by postprandial insulin.",
+      "Ketogenesis diverts fatty acid carbon toward ketone bodies under low-insulin conditions.",
+      "Fatty acid oxidation uses fatty acids for energy instead of storing new triglyceride."
+    ],
+    "sources": [
+      [
+        "StatPearls · Metabolic effects of insulin",
+        "https://www.ncbi.nlm.nih.gov/books/NBK525983/"
+      ],
+      [
+        "Endotext · Lipids and lipoproteins",
+        "https://www.ncbi.nlm.nih.gov/books/NBK305896/"
+      ]
+    ]
+  },
+  {
+    "id": "AC011",
+    "area": "Chemistry",
+    "lessonId": "chem-glucose",
+    "topic": "Isolated glucose intolerance",
+    "level": "Application",
+    "stem": "A nonpregnant adult undergoes a properly prepared 75 g oral glucose tolerance test. Fasting glucose and A1C are within the normal range. How should the two-hour plasma result be classified using U.S. criteria?",
+    "options": [
+      "Impaired glucose tolerance",
+      "Impaired fasting glucose",
+      "Diabetes by the two-hour criterion",
+      "Normal glucose tolerance"
+    ],
+    "why": [
+      "A two-hour value of 140–199 mg/dL indicates impaired glucose tolerance even when fasting glucose is normal.",
+      "Impaired fasting glucose requires a fasting result from 100 to 125 mg/dL.",
+      "The two-hour diabetes cutoff is 200 mg/dL (11.1 mmol/L).",
+      "The two-hour value is above the normal range despite the other measurements."
+    ],
+    "sources": [
+      [
+        "NIDDK · Diabetes tests and diagnosis",
+        "https://www.niddk.nih.gov/health-information/diabetes/overview/tests-diagnosis"
+      ]
+    ],
+    "table": [
+      [
+        "Test",
+        "Result"
+      ],
+      [
+        "Fasting plasma glucose",
+        "90 mg/dL (5.0 mmol/L)"
+      ],
+      [
+        "Two-hour plasma glucose",
+        "162 mg/dL (9.0 mmol/L)"
+      ],
+      [
+        "A1C",
+        "5.5%"
+      ]
+    ]
+  },
+  {
+    "id": "AC012",
+    "area": "Chemistry",
+    "lessonId": "chem-glucose",
+    "topic": "Classifying adult diabetes",
+    "level": "Application",
+    "stem": "A 41-year-old with obesity and newly diagnosed diabetes has unexpected weight loss and rapidly worsening hyperglycemia. Which result most directly supports autoimmune beta-cell loss as the mechanism?",
+    "options": [
+      "Positive GAD and IA-2 antibodies",
+      "Elevated fasting glucose and A1C",
+      "Elevated triglycerides and low HDL-C",
+      "Positive urine glucose and ketones"
+    ],
+    "why": [
+      "Two different islet autoantibodies strongly support autoimmune diabetes. Adult onset and obesity do not exclude it.",
+      "These tests establish abnormal glycemia but cannot identify the underlying mechanism.",
+      "This lipid pattern is common with insulin resistance and provides no direct evidence of islet autoimmunity.",
+      "Glucosuria and ketosis can reflect metabolic decompensation in more than one form of diabetes."
+    ],
+    "sources": [
+      [
+        "ARUP Consult · Diabetes-associated autoantibodies",
+        "https://arupconsult.com/ati/diabetes-associated-autoantibodies"
+      ],
+      [
+        "NIDDK · Diabetes tests and diagnosis",
+        "https://www.niddk.nih.gov/health-information/diabetes/overview/tests-diagnosis"
+      ]
+    ]
+  },
+  {
+    "id": "AC013",
+    "area": "Chemistry",
+    "lessonId": "chem-vitamins",
+    "topic": "Cobalamin absorption",
+    "level": "Foundation",
+    "stem": "A patient with autoimmune destruction of gastric parietal cells develops macrocytosis and a low vitamin B12 concentration despite a varied diet. Which missing step best explains the vitamin deficiency?",
+    "options": [
+      "Binding to gastric intrinsic factor",
+      "Binding to hepatic transferrin",
+      "Activation by renal hydroxylation",
+      "Formation of bile salt micelles"
+    ],
+    "why": [
+      "Parietal cells supply intrinsic factor. The resulting complex enables efficient cobalamin uptake in the distal ileum.",
+      "Transferrin carries iron in plasma and does not mediate cobalamin uptake.",
+      "Renal hydroxylation is important in vitamin D metabolism.",
+      "Micelles facilitate the absorption of fat-soluble vitamins. B12 uses a separate uptake pathway."
+    ],
+    "sources": [
+      [
+        "Office of Dietary Supplements - Vitamin B12",
+        "https://ods.od.nih.gov/factsheets/VitaminB12-HealthProfessional/"
+      ],
+      [
+        "Office of Dietary Supplements - Vitamin D",
+        "https://ods.od.nih.gov/factsheets/vitaminD-healthProfessional/"
+      ]
+    ]
+  },
+  {
+    "id": "AC014",
+    "area": "Chemistry",
+    "lessonId": "chem-protein",
+    "topic": "Loss of serum proteins",
+    "level": "Application",
+    "stem": "An adult with marked edema excretes 6.5 g of protein per day in urine. Serum protein electrophoresis shows no restricted peak. Which serum pattern is most consistent with this loss?",
+    "options": [
+      "Low albumin with increased alpha-2",
+      "High albumin with increased alpha-2",
+      "Low albumin with a broad gamma increase",
+      "High albumin with reduced alpha-2"
+    ],
+    "why": [
+      "Heavy glomerular protein loss lowers albumin. A relatively prominent alpha-2 fraction is typical of nephrotic syndrome.",
+      "The alpha-2 change fits, but substantial albumin loss usually decreases the serum albumin concentration.",
+      "A broad gamma increase suggests polyclonal stimulation. It is less typical of heavy urinary protein loss.",
+      "This reverses the expected changes in both protein fractions."
+    ],
+    "sources": [
+      [
+        "AAFP · Interpreting serum protein electrophoresis",
+        "https://www.aafp.org/afp/2005/0101/p105"
+      ]
+    ]
+  },
+  {
+    "id": "AC015",
+    "area": "Chemistry",
+    "lessonId": "chem-protein",
+    "topic": "A reduced electrophoretic band",
+    "level": "Application",
+    "stem": "A 36-year-old nonsmoker has emphysema and mildly elevated liver enzymes. Serum electrophoresis repeatedly shows a markedly reduced alpha-1 fraction with preserved albumin. Which serum protein should be quantified first to investigate a unifying cause?",
+    "options": [
+      "Alpha-1 antitrypsin",
+      "Alpha-2 macroglobulin",
+      "Ceruloplasmin",
+      "Haptoglobin"
+    ],
+    "why": [
+      "Deficiency of this major alpha-1 protein can cause premature emphysema and hepatic disease.",
+      "Alpha-2 macroglobulin contributes to a different fraction and often increases in nephrotic syndrome.",
+      "Ceruloplasmin contributes to the alpha-2 region and is used in copper disorders.",
+      "Haptoglobin migrates in the alpha-2 fraction and may fall with intravascular hemolysis."
+    ],
+    "sources": [
+      [
+        "AAFP · Interpreting serum protein electrophoresis",
+        "https://www.aafp.org/afp/2005/0101/p105"
+      ],
+      [
+        "ARUP Consult · Alpha-1 antitrypsin deficiency",
+        "https://arupconsult.com/ati/alpha-1-antitrypsin-deficiency-testing"
+      ]
+    ]
+  },
+  {
+    "id": "AC016",
+    "area": "Chemistry",
+    "lessonId": "chem-isoenzymes",
+    "topic": "Interpreting LD fractions",
+    "level": "Application",
+    "stem": "A patient with painful muscle injury has high total LD and a prominent LD-5 fraction. A reviewer suspects liver injury on the basis of LD-5 alone. Which paired finding would most strongly favor skeletal muscle as the main source?",
+    "options": [
+      "High CK with normal GGT",
+      "Normal CK with high GGT",
+      "Normal CK with high direct bilirubin",
+      "Normal CK with high ALP and GGT"
+    ],
+    "why": [
+      "LD-5 occurs in both tissues. Marked CK elevation after muscle injury supports a substantial skeletal muscle contribution.",
+      "A GGT increase with normal CK provides less support for a muscle origin.",
+      "A conjugated bilirubin increase raises a hepatobiliary concern without providing muscle-specific evidence.",
+      "Combined ALP and GGT elevations favor a hepatobiliary contribution."
+    ],
+    "sources": [
+      [
+        "Labcorp · Lactate dehydrogenase isoenzymes",
+        "https://www.labcorp.com/tests/001842/lactate-dehydrogenase-ld-isoenzymes"
+      ],
+      [
+        "How to approach elevated liver enzymes?",
+        "https://www.aasld.org/liver-fellow-network/core-series/back-basics/how-approach-elevated-liver-enzymes"
+      ],
+      [
+        "Mayo Clinic Laboratories · Creatine Kinase (CK), Serum",
+        "https://www.mayocliniclabs.com/test-catalog/overview/8336"
+      ]
+    ]
+  },
+  {
+    "id": "AC017",
+    "area": "Chemistry",
+    "lessonId": "chem-enzymes",
+    "topic": "Aminotransferase activation",
+    "level": "Challenge",
+    "stem": "A method comparison finds that one AST method gives higher activity in some sera. It adds pyridoxal 5′-phosphate, whereas the other method omits it. Both measure NADH oxidation. Which mechanism could explain the difference?",
+    "options": [
+      "Activation of AST lacking its coenzyme",
+      "Increased synthesis of AST in the serum",
+      "Conversion of ALT into the AST isoenzyme",
+      "Direct replacement of NADH as the reporter"
+    ],
+    "why": [
+      "Pyridoxal phosphate is a vitamin B6 coenzyme that can restore activity to unsaturated aminotransferase molecules.",
+      "Adding a coenzyme affects existing catalytic activity without producing new enzyme protein.",
+      "AST and ALT catalyze distinct reactions. One is not an isoenzyme of the other.",
+      "The monitoring reaction still tracks NADH oxidation in both methods."
+    ],
+    "sources": [
+      [
+        "Mayo Clinic Laboratories · Aspartate Aminotransferase (AST) (GOT), Serum",
+        "https://www.mayocliniclabs.com/test-catalog/Overview/8360"
+      ],
+      [
+        "NIH · Vitamin B6",
+        "https://ods.od.nih.gov/factsheets/VitaminB6-HealthProfessional/"
+      ]
+    ]
+  },
+  {
+    "id": "AC018",
+    "area": "Chemistry",
+    "lessonId": "chem-cardiac",
+    "topic": "Muscle and cardiac biomarkers",
+    "level": "Application",
+    "stem": "A driver with extensive leg muscle trauma develops chest pressure. Serum myoglobin and total CK are markedly elevated. Which additional result would provide the most specific biochemical evidence of acute myocardial injury?",
+    "options": [
+      "A significant rise in hs-cTnI above its 99th percentile",
+      "A further rise in myoglobin over the next two hours",
+      "An increase in CK-MB above its reference interval",
+      "An hs-CRP above the cardiovascular risk threshold"
+    ],
+    "why": [
+      "A dynamic rise in cardiac troponin with a value above the assay-specific limit indicates acute myocardial injury. Infarction also requires evidence of ischemia.",
+      "Skeletal muscle injury releases myoglobin and can explain the increase.",
+      "CK-MB may rise with substantial skeletal muscle injury. Cardiac troponin is preferred.",
+      "An inflammatory response to trauma can increase CRP. Its risk thresholds do not define acute myocardial injury."
+    ],
+    "sources": [
+      [
+        "AHA/ACC · Chest pain guideline",
+        "https://www.heart.org/-/media/phd-files-2/science-news/2/2021/2021-chest-pain-guideline-slide-set-pdf-102821.pdf#page=38"
+      ],
+      [
+        "ACC · High-sensitivity troponin",
+        "https://www.acc.org/latest-in-cardiology/ten-points-to-remember/2022/07/14/18/12/high-sensitivity-ctn-and-2021-chest-pain"
+      ],
+      [
+        "MedlinePlus · Blood myoglobin",
+        "https://medlineplus.gov/ency/article/003663.htm"
+      ],
+      [
+        "Mayo Clinic Laboratories · High-sensitivity CRP",
+        "https://www.mayocliniclabs.com/test-catalog/Overview/800024"
+      ]
+    ]
+  },
+  {
+    "id": "AC019",
+    "area": "Chemistry",
+    "lessonId": "chem-heart",
+    "topic": "Drug effects on cardiac peptides",
+    "level": "Challenge",
+    "stem": "A patient with heart failure feels better six weeks after starting sacubitril/valsartan. BNP has risen modestly and NT-proBNP has fallen on unchanged assays. Renal function is stable. Which mechanism can explain the divergence?",
+    "options": [
+      "Slower BNP breakdown during neprilysin inhibition",
+      "Faster NT-proBNP breakdown by neprilysin",
+      "Selective cardiac release of BNP without its precursor",
+      "Increased renal retention of NT-proBNP"
+    ],
+    "why": [
+      "Inhibiting neprilysin can raise BNP early in therapy. NT-proBNP escapes this direct effect and may fall as ventricular stress improves.",
+      "NT-proBNP is not a substrate for neprilysin.",
+      "Cleavage of the same precursor generates both peptides, which have different clearance pathways.",
+      "Retention would tend to increase NT-proBNP. Its concentration fell here."
+    ],
+    "sources": [
+      [
+        "JACC · Natriuretic peptides during sacubitril/valsartan therapy",
+        "https://pubmed.ncbi.nlm.nih.gov/30846338/"
+      ],
+      [
+        "ACC · Natriuretic peptides in heart failure therapy",
+        "https://www.acc.org/Latest-in-Cardiology/Articles/2014/07/18/13/16/Natriuretic-Peptide-Levels-in-Heart-Failure-Therapy"
+      ]
+    ]
+  },
+  {
+    "id": "AC020",
+    "area": "Chemistry",
+    "lessonId": "chem-hepatic",
+    "topic": "Persistent hyperamylasemia",
+    "level": "Application",
+    "stem": "An asymptomatic adult has high serum amylase on three visits, normal serum lipase, preserved filtration and unexpectedly low urinary amylase. Which explanation best accounts for the discordance between blood and urine?",
+    "options": [
+      "An amylase–immunoglobulin complex",
+      "Increased pancreatic enzyme release",
+      "Increased salivary amylase secretion",
+      "Reduced overall glomerular filtration"
+    ],
+    "why": [
+      "A large macroamylase complex stays in blood because it filters poorly. This can raise serum amylase without pancreatic inflammation.",
+      "Increased release of filterable amylase usually increases its urinary activity as well.",
+      "Excess free salivary amylase is also small enough to undergo filtration.",
+      "The independent evidence of preserved filtration favors a selective amylase abnormality."
+    ],
+    "sources": [
+      [
+        "Mayo Clinic Laboratories · Serum amylase",
+        "https://www.mayocliniclabs.com/test-catalog/Overview/800003"
+      ]
+    ]
+  },
+  {
+    "id": "AC021",
+    "area": "Chemistry",
+    "lessonId": "chem-dynamic",
+    "topic": "Adrenal steroid precursors",
+    "level": "Application",
+    "stem": "An adolescent with progressive androgen excess has borderline early-morning serum 17-hydroxyprogesterone by mass spectrometry. The endocrinologist wants to distinguish partial 21-hydroxylase deficiency from other adrenal enzyme defects. Which study best addresses this question?",
+    "options": [
+      "Adrenal steroid profile after cosyntropin",
+      "Cortisol after overnight dexamethasone",
+      "Paired morning aldosterone and renin",
+      "Serial late-night salivary cortisol"
+    ],
+    "why": [
+      "ACTH stimulation can reveal disproportionate precursor accumulation. The pattern across several adrenal steroids helps localize the enzyme block.",
+      "Dexamethasone suppression evaluates cortisol excess and does not map the precursor response to ACTH.",
+      "Aldosterone and renin evaluate mineralocorticoid regulation. They cannot resolve these steroidogenic defects alone.",
+      "Late-night cortisol evaluates loss of the normal cortisol rhythm."
+    ],
+    "sources": [
+      [
+        "Endocrine Society · Congenital adrenal hyperplasia",
+        "https://www.endocrine.org/clinical-practice-guidelines/congenital-adrenal-hyperplasia-guideline-resources"
+      ]
+    ]
+  },
+  {
+    "id": "AC022",
+    "area": "Chemistry",
+    "lessonId": "chem-calcium",
+    "topic": "Postoperative mineral balance",
+    "level": "Application",
+    "stem": "Thirty-six hours after thyroid surgery, a patient reports tingling around the mouth. Magnesium and kidney function are normal. Which process most directly explains the laboratory findings?",
+    "options": [
+      "Reduced parathyroid hormone secretion",
+      "Resistance to parathyroid hormone",
+      "Vitamin D deficiency with secondary hyperparathyroidism",
+      "Low albumin with preserved free calcium"
+    ],
+    "why": [
+      "Loss of PTH after neck surgery reduces calcium support and phosphate excretion. The low PTH is inappropriate for the hypocalcemia.",
+      "End-organ resistance generally produces a compensatory increase in PTH.",
+      "A compensatory PTH increase is expected in significant vitamin D deficiency.",
+      "The measured ionized calcium confirms a true reduction in the free fraction."
+    ],
+    "sources": [
+      [
+        "Merck Manual · Hypoparathyroidism",
+        "https://www.merckmanuals.com/professional/endocrine-and-metabolic-disorders/parathyroid-disorders/hypoparathyroidism"
+      ],
+      [
+        "Hypercalcemia and Hypocalcemia - Vitamin D Testing",
+        "https://arupconsult.com/content/hypercalcemia-hypocalcemia"
+      ]
+    ],
+    "table": [
+      [
+        "Test",
+        "Patient",
+        "Reference interval"
+      ],
+      [
+        "Ionized calcium",
+        "0.92 mmol/L",
+        "1.15–1.30 mmol/L"
+      ],
+      [
+        "Phosphate",
+        "5.8 mg/dL",
+        "2.5–4.5 mg/dL"
+      ],
+      [
+        "Intact PTH",
+        "5 pg/mL",
+        "15–65 pg/mL"
+      ]
+    ]
+  },
+  {
+    "id": "AC023",
+    "area": "Chemistry",
+    "lessonId": "chem-pituitary",
+    "topic": "Persistent thyroid pattern",
+    "level": "Foundation",
+    "stem": "An otherwise well, nonpregnant adult has the same thyroid pattern at two visits three months apart. The measurements are confirmed on a second platform. Which description best fits these results?",
+    "options": [
+      "Subclinical primary hypothyroidism",
+      "Overt primary hypothyroidism",
+      "Central hypothyroidism",
+      "Subclinical hyperthyroidism"
+    ],
+    "why": [
+      "Persistently elevated TSH with free T4 still inside the reference interval fits subclinical primary hypothyroidism.",
+      "Overt primary hypothyroidism would have low free T4 along with elevated TSH.",
+      "Central hypothyroidism typically has low free T4 with an inadequate TSH response.",
+      "Subclinical hyperthyroidism features low TSH with thyroid hormones in range."
+    ],
+    "sources": [
+      [
+        "Hypothyroidism",
+        "https://arupconsult.com/content/hypothyroidism"
+      ]
+    ],
+    "table": [
+      [
+        "Test",
+        "First visit",
+        "Repeat",
+        "Reference interval"
+      ],
+      [
+        "TSH (mIU/L)",
+        "7.5",
+        "7.2",
+        "0.4–4.5"
+      ],
+      [
+        "Free T4 (ng/dL)",
+        "1.1",
+        "1.2",
+        "0.8–1.8"
+      ]
+    ]
+  },
+  {
+    "id": "AC024",
+    "area": "Chemistry",
+    "lessonId": "chem-cardiac",
+    "topic": "Dietary lipid transport",
+    "level": "Foundation",
+    "stem": "A tracer from a fatty meal appears in a very large triglyceride-rich lipoprotein assembled in intestinal cells. Which structural apolipoprotein and particle should be linked to this early postprandial signal?",
+    "options": [
+      "ApoB-48 in chylomicrons",
+      "ApoB-100 in VLDL",
+      "ApoB-100 in LDL",
+      "ApoA-I in HDL"
+    ],
+    "why": [
+      "Intestinal cells assemble dietary triglycerides into chylomicrons, each containing one apoB-48 molecule.",
+      "VLDL exports triglycerides synthesized or repackaged in the liver.",
+      "LDL is cholesterol rich and arises largely through metabolism of hepatic VLDL.",
+      "HDL participates in cholesterol transport and is not the major carrier of a dietary triglyceride load."
+    ],
+    "sources": [
+      [
+        "Endotext · Lipids and lipoproteins",
+        "https://www.ncbi.nlm.nih.gov/books/NBK305896/"
+      ]
+    ]
+  },
+  {
+    "id": "AC025",
+    "area": "Chemistry",
+    "lessonId": "chem-cardiac",
+    "topic": "Inherited coronary risk",
+    "level": "Challenge",
+    "stem": "An adult with a family history of premature coronary disease has LDL-C of 86 mg/dL and lipoprotein(a) of 170 nmol/L. A previous laboratory reported lipoprotein(a) of 55 mg/dL. Which conclusion is supported?",
+    "options": [
+      "Both exceed risk thresholds, but the trend is uncertain",
+      "Only the current value exceeds a risk threshold",
+      "Only the previous value exceeds a risk threshold",
+      "A constant conversion factor proves the level rose"
+    ],
+    "why": [
+      "Both exceed accepted risk thresholds of 125 nmol/L or 50 mg/dL. Variable particle mass precludes a universal conversion for serial change.",
+      "The prior mass concentration also exceeds 50 mg/dL.",
+      "The current particle concentration exceeds 125 nmol/L.",
+      "Differences in apo(a) size make a fixed conversion between particle and mass units unreliable."
+    ],
+    "sources": [
+      [
+        "AHA · Lipoprotein(a) and heart health",
+        "https://www.heart.org/en/health-topics/cholesterol/genetic-conditions/lipoprotein-a-risks"
+      ],
+      [
+        "ACC · Lipoprotein(a) measurement and interpretation",
+        "https://www.acc.org/latest-in-cardiology/articles/2023/09/19/10/54/an-update-on-lipoprotein-a"
+      ]
+    ]
+  },
+  {
+    "id": "AC026",
+    "area": "Chemistry",
+    "lessonId": "chem-water",
+    "topic": "Osmometry with volatile solutes",
+    "level": "Application",
+    "stem": "Two laboratories test sealed aliquots from a patient with a high serum ethanol concentration. Sodium, glucose and urea measurements agree. Which osmometer is more likely to detect the additional osmotic contribution from ethanol?",
+    "options": [
+      "Freezing point depression osmometer",
+      "Vapor pressure osmometer",
+      "Both techniques to the same extent",
+      "Neither technique detects ethanol"
+    ],
+    "why": [
+      "Freezing point depression captures the osmotic effect of ethanol in the specimen.",
+      "Volatile solutes can enter the vapor phase and escape accurate measurement by this technique.",
+      "The methods diverge for volatile solutes even if they agree on nonvolatile calibrators.",
+      "Ethanol contributes to measured osmolality when a suitable method is used."
+    ],
+    "sources": [
+      [
+        "Serum osmolality in alcohol ingestions",
+        "https://pubmed.ncbi.nlm.nih.gov/2712885/"
+      ],
+      [
+        "KNAUER · Freezing point osmometry",
+        "https://store.knauer.net/blog/knauer-blog-7/everything-to-know-about-osmolality-22"
+      ]
+    ]
+  },
+  {
+    "id": "AC027",
+    "area": "Chemistry",
+    "lessonId": "chem-minerals",
+    "topic": "Phosphate redistribution",
+    "level": "Application",
+    "stem": "An adult develops sustained severe hyperventilation with respiratory alkalosis. Phosphate falls from 3.4 to 1.5 mg/dL (1.10 to 0.48 mmol/L) within hours. Urinary phosphate excretion is low. Which mechanism best fits the time course?",
+    "options": [
+      "Rapid phosphate movement into cells",
+      "Increased renal phosphate wasting",
+      "Sudden failure of intestinal absorption",
+      "Release of phosphate from damaged cells"
+    ],
+    "why": [
+      "Severe respiratory alkalosis can shift phosphate into cells rapidly while kidneys conserve phosphate.",
+      "Renal wasting would cause inappropriately high urinary phosphate loss during hypophosphatemia.",
+      "Reduced intake or uptake alone is a poor explanation for this abrupt decline.",
+      "Cell breakdown releases phosphate into extracellular fluid and tends to raise the serum level."
+    ],
+    "sources": [
+      [
+        "Merck Manual · Hypophosphatemia",
+        "https://www.merckmanuals.com/professional/nephrology/electrolyte-disorders/hypophosphatemia"
+      ],
+      [
+        "Mayo Clinic Laboratories · Serum phosphate",
+        "https://www.mayocliniclabs.com/test-catalog/Overview/8408"
+      ]
+    ]
+  },
+  {
+    "id": "AC028",
+    "area": "Chemistry",
+    "lessonId": "chem-water",
+    "topic": "Chloride electrode interference",
+    "level": "Challenge",
+    "stem": "A specimen with a high salicylate concentration yields the results shown. Method A uses a chloride ion-selective electrode known to respond to salicylate. Method B uses an unaffected reference method. How does the interference change the anion gap calculated without potassium?",
+    "options": [
+      "It lowers the gap by 22 mmol/L",
+      "It raises the gap by 22 mmol/L",
+      "It lowers the gap by 11 mmol/L",
+      "It leaves the calculated gap unchanged"
+    ],
+    "why": [
+      "The gap is sodium minus the sum of chloride and bicarbonate. It falls from 20 to −2 mmol/L when chloride is overestimated.",
+      "Chloride is subtracted, so an erroneously high chloride reduces the calculated gap.",
+      "Chloride enters the equation once with a coefficient of one. The entire 22 mmol/L difference matters.",
+      "Agreement in sodium and bicarbonate cannot offset the method-dependent chloride difference."
+    ],
+    "sources": [
+      [
+        "Pseudohyperchloremia and Negative Anion Gap - Think Salicylate!",
+        "https://pubmed.ncbi.nlm.nih.gov/33864761/"
+      ]
+    ],
+    "table": [
+      [
+        "Analyte (mmol/L)",
+        "Method A",
+        "Method B"
+      ],
+      [
+        "Sodium",
+        "140",
+        "140"
+      ],
+      [
+        "Chloride",
+        "126",
+        "104"
+      ],
+      [
+        "Bicarbonate",
+        "16",
+        "16"
+      ]
+    ]
+  },
+  {
+    "id": "AC029",
+    "area": "Chemistry",
+    "lessonId": "chem-acid",
+    "topic": "A near-normal arterial pH",
+    "level": "Challenge",
+    "stem": "A patient with longstanding hypoventilation has several days of vomiting. For each 1 mmol/L increase in bicarbonate above 24, expect PaCO₂ to rise about 0.7 mm Hg above 40 in simple metabolic alkalosis. Which interpretation best fits the gas?",
+    "options": [
+      "Metabolic alkalosis plus respiratory acidosis",
+      "Metabolic alkalosis with expected compensation",
+      "Metabolic acidosis plus respiratory alkalosis",
+      "Acute respiratory acidosis alone"
+    ],
+    "why": [
+      "With bicarbonate 34, expected PaCO₂ is about 47 mm Hg. The observed 58 supports additional respiratory acidosis, bringing pH near normal.",
+      "The measured PaCO₂ exceeds the rise expected from compensation alone.",
+      "The proposed primary changes would lower both bicarbonate and PaCO₂. Both are increased.",
+      "An acute PaCO₂ rise of 18 mm Hg does not account for a bicarbonate rise of 10 mmol/L."
+    ],
+    "sources": [
+      [
+        "Merck Manual · Acid-base disorders",
+        "https://www.merckmanuals.com/professional/nephrology/acid-base-regulation-and-disorders/acid-base-disorders"
+      ]
+    ],
+    "table": [
+      [
+        "Arterial test",
+        "Result"
+      ],
+      [
+        "pH",
+        "7.39"
+      ],
+      [
+        "PaCO₂",
+        "58 mm Hg"
+      ],
+      [
+        "Bicarbonate",
+        "34 mmol/L"
+      ]
+    ]
+  },
+  {
+    "id": "AC030",
+    "area": "Chemistry",
+    "lessonId": "chem-buffer",
+    "topic": "Discordant bicarbonate results",
+    "level": "Challenge",
+    "stem": "A clinically stable patient has grossly lipemic serum with a total CO₂ of 8 mmol/L on an enzymatic photometric method. A simultaneous arterial blood gas shows pH 7.40, PaCO₂ 40 mm Hg and calculated bicarbonate 24 mmol/L. What should the laboratory investigate first?",
+    "options": [
+      "Lipid interference in the serum assay",
+      "A compensated metabolic acidosis",
+      "A high dissolved CO₂ concentration",
+      "Chronic carbon dioxide retention"
+    ],
+    "why": [
+      "Extreme lipemia can depress photometric total CO₂ results. The internally consistent gas values support checking the serum result by an unaffected method.",
+      "With true bicarbonate near 8 mmol/L, respiratory compensation would require a much lower PaCO₂.",
+      "Dissolved CO₂ adds a small amount to serum total CO₂ and would not produce this large deficit.",
+      "Sustained hypoventilation typically raises both PaCO₂ and bicarbonate."
+    ],
+    "sources": [
+      [
+        "AJKD · Spurious bicarbonate results in severe hyperlipidemia",
+        "https://pubmed.ncbi.nlm.nih.gov/29960797/"
+      ],
+      [
+        "Fundamentals of arterial blood gas interpretation",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9416819/"
+      ]
+    ]
+  },
+  {
+    "id": "AC031",
+    "area": "Chemistry",
+    "lessonId": "chem-pathways",
+    "topic": "CSF pigment formation",
+    "level": "Application",
+    "stem": "A patient presents 18 hours after an abrupt severe headache. Cerebrospinal fluid contains numerous erythrocytes and has a yellow supernatant. Serum bilirubin is normal and CSF protein is only mildly elevated. Which process best explains the yellow pigment in this setting?",
+    "options": [
+      "Local heme breakdown to bilirubin",
+      "Entry of plasma bilirubin from jaundice",
+      "Persistence of intact red cells in suspension",
+      "Oxidation of hemoglobin to methemoglobin"
+    ],
+    "why": [
+      "Heme degradation after bleeding can produce bilirubin in CSF over several hours. The resulting xanthochromia supports prior bleeding in this setting.",
+      "The normal serum bilirubin makes systemic jaundice a poor explanation.",
+      "Intact erythrocytes give a bloody appearance and do not explain yellow pigment in the supernatant.",
+      "Oxidation to methemoglobin creates a brown pigment. The classic yellow component is bilirubin."
+    ],
+    "sources": [
+      [
+        "AAFP · Cerebrospinal fluid analysis",
+        "https://www.aafp.org/afp/2021/0401/p422"
+      ],
+      [
+        "How to approach elevated liver enzymes?",
+        "https://www.aasld.org/liver-fellow-network/core-series/back-basics/how-approach-elevated-liver-enzymes"
+      ]
+    ]
+  },
+  {
+    "id": "AC032",
+    "area": "Chemistry",
+    "lessonId": "chem-protein",
+    "topic": "Spinal fluid albumin",
+    "level": "Foundation",
+    "stem": "A laboratory measures cerebrospinal fluid albumin by immunonephelometry and compares it with serum albumin to assess barrier function. What does the instrument measure to quantify the albumin within the calibrated interval?",
+    "options": [
+      "Light scattered by immune complexes",
+      "Loss of light in the transmitted beam",
+      "Fluorescence emitted by bound albumin",
+      "Migration distance in an electric field"
+    ],
+    "why": [
+      "Antibody binding forms complexes that scatter incident light. A calibration curve relates scattered intensity to albumin concentration.",
+      "Measuring attenuation in the transmitted beam describes turbidimetry.",
+      "The specified method uses scattered incident light without a fluorescent label.",
+      "Electrophoresis separates charged species by migration and uses a different physical principle."
+    ],
+    "sources": [
+      [
+        "Mayo Clinic Laboratories · Spinal fluid albumin",
+        "https://www.mayocliniclabs.com/test-catalog/overview/68001"
+      ]
+    ]
+  },
+  {
+    "id": "AC033",
+    "area": "Chemistry",
+    "lessonId": "chem-markers",
+    "topic": "Trophoblastic tumor follow-up",
+    "level": "Application",
+    "stem": "After treatment of gestational trophoblastic neoplasia, a patient’s serum hCG appears to fall sharply when the testing laboratory changes. The replacement method primarily detects intact hCG. Which approach best protects the validity of follow-up?",
+    "options": [
+      "Trend one assay recognizing multiple hCG variants",
+      "Trend a method specific for intact hCG alone",
+      "Alternate intact hCG with isolated free beta results",
+      "Average the two concentrations at each visit"
+    ],
+    "why": [
+      "Tumors can release different hCG forms. Consistent broad variant recognition helps distinguish biological change from an assay change.",
+      "An intact-only method may miss tumor-associated forms and create an apparent fall.",
+      "The methods measure different sets of molecules and cannot be interchanged as one series.",
+      "A mean of nonequivalent measurements lacks a validated interpretation for tumor follow-up."
+    ],
+    "sources": [
+      [
+        "ARUP Consult · Gestational trophoblastic disease",
+        "https://arupconsult.com/content/gestational-trophoblastic-disease"
+      ],
+      [
+        "NCI · Tumor marker tests in common use",
+        "https://www.cancer.gov/about-cancer/diagnosis-staging/diagnosis/tumor-markers-list"
+      ]
+    ]
+  },
+  {
+    "id": "AC034",
+    "area": "Chemistry",
+    "lessonId": "chem-markers",
+    "topic": "Breast cancer marker selection",
+    "level": "Application",
+    "stem": "A patient with metastatic breast cancer has rising serum CA 27.29. The oncologist needs additional evidence to assess whether a therapy directed against an amplified growth factor receptor gene might help. Which result directly addresses that question?",
+    "options": [
+      "Tumor ERBB2 (HER2) copy status",
+      "Serum CA 27.29 on a second platform",
+      "Serum CA-125 concentration",
+      "Serum CEA doubling time"
+    ],
+    "why": [
+      "ERBB2 encodes HER2. A tumor assay for amplification directly evaluates the requested genetic change.",
+      "A second circulating marker measurement cannot establish gene copy status in the tumor.",
+      "CA-125 is a circulating marker commonly used in ovarian cancer assessment.",
+      "A CEA trend may describe changes in a circulating marker without identifying ERBB2 amplification."
+    ],
+    "sources": [
+      [
+        "NCI · Tumor marker tests in common use",
+        "https://www.cancer.gov/about-cancer/diagnosis-staging/diagnosis/tumor-markers-list"
+      ]
+    ]
+  },
+  {
+    "id": "AC035",
+    "area": "Chemistry",
+    "lessonId": "chem-tdm",
+    "topic": "Peak and trough timing",
+    "level": "Application",
+    "stem": "A local protocol defines a trough as within 30 minutes before the actual dose and a peak as 30 minutes after infusion ends. A dose scheduled for 08:00 starts late at 09:00 and ends at 09:30. Which collection times satisfy both windows?",
+    "options": [
+      "08:50 trough and 10:00 peak",
+      "07:50 trough and 09:00 peak",
+      "08:50 trough and 09:30 peak",
+      "07:50 trough and 10:00 peak"
+    ],
+    "why": [
+      "The first specimen is ten minutes before administration. The second is thirty minutes after completion, as specified.",
+      "The scheduled dose time was superseded. This pair starts too early and ends as administration begins.",
+      "The predose sample fits, but the second sample coincides with infusion completion.",
+      "The postdose specimen fits, but the first is seventy minutes before actual administration."
+    ],
+    "sources": [
+      [
+        "ARUP Consult · Therapeutic drug monitoring",
+        "https://arupconsult.com/content/therapeutic-drug-monitoring"
+      ]
+    ]
+  },
+  {
+    "id": "AC036",
+    "area": "Chemistry",
+    "lessonId": "chem-toxicology",
+    "topic": "Benzodiazepine screen sensitivity",
+    "level": "Application",
+    "stem": "Urine from a patient receiving lorazepam screens negative with a benzodiazepine immunoassay. The assay has little cross-reactivity with lorazepam glucuronide. The result will affect a clinical decision. Which follow-up provides the strongest analytical evidence of exposure?",
+    "options": [
+      "Targeted LC-MS/MS covering lorazepam glucuronide",
+      "Repeat testing with the same class immunoassay",
+      "A new screen targeting only oxazepam",
+      "A quantitative urine creatinine concentration"
+    ],
+    "why": [
+      "A validated definitive assay covering the relevant metabolite can detect exposure missed by a poorly reactive class screen.",
+      "Repeating the same assay preserves its limited sensitivity to the metabolite.",
+      "An oxazepam-specific screen does not directly target the relevant lorazepam metabolite.",
+      "Creatinine can help assess dilution but cannot identify the drug."
+    ],
+    "sources": [
+      [
+        "Urinary benzodiazepine immunoassay performance",
+        "https://pubmed.ncbi.nlm.nih.gov/39163145/"
+      ],
+      [
+        "ARUP Consult · Drug testing",
+        "https://arupconsult.com/content/drug-testing"
+      ]
+    ]
+  },
+  {
+    "id": "AC037",
+    "area": "Chemistry",
+    "lessonId": "chem-prenatal",
+    "topic": "Second-trimester screening pattern",
+    "level": "Application",
+    "stem": "A correctly dated singleton pregnancy has a second-trimester quad screen with the values shown in multiples of the gestational median. Which condition is most closely associated with this combined screening pattern?",
+    "options": [
+      "Trisomy 21",
+      "Trisomy 18",
+      "Open neural tube defect",
+      "Open abdominal wall defect"
+    ],
+    "why": [
+      "Lower AFP and unconjugated estriol with higher hCG and inhibin A are associated with increased trisomy 21 risk. This is a screening pattern.",
+      "Trisomy 18 more often includes low hCG together with low AFP and estriol.",
+      "An open neural tube defect more often increases the maternal serum AFP concentration.",
+      "An abdominal wall defect can allow greater AFP transfer and is associated with elevated AFP."
+    ],
+    "sources": [
+      [
+        "Mayo Clinic Laboratories · Second-trimester quad screen",
+        "https://www.mayocliniclabs.com/test-catalog/overview/113145"
+      ]
+    ],
+    "table": [
+      [
+        "Analyte",
+        "Multiple of median"
+      ],
+      [
+        "AFP",
+        "0.7"
+      ],
+      [
+        "Unconjugated estriol",
+        "0.6"
+      ],
+      [
+        "hCG",
+        "2.4"
+      ],
+      [
+        "Inhibin A",
+        "2.1"
+      ]
+    ]
+  },
+  {
+    "id": "AC038",
+    "area": "Chemistry",
+    "lessonId": "chem-prenatal",
+    "topic": "Fetal fibronectin eligibility",
+    "level": "Application",
+    "stem": "A service uses fetal fibronectin for selected symptomatic patients to estimate short-term risk of preterm delivery. Four patients are at 29 weeks with contractions, no bleeding and no cerclage. Which additional finding puts the patient outside the usual test population?",
+    "options": [
+      "Confirmed rupture of membranes",
+      "A closed cervix on evaluation",
+      "A singleton pregnancy",
+      "Cervical dilation of 1 cm"
+    ],
+    "why": [
+      "Ruptured membranes exclude the patient from the usual symptomatic testing indication. The standard predictive interpretation does not apply.",
+      "A closed cervix alone does not preclude testing for threatened preterm delivery.",
+      "A singleton pregnancy falls within the usual testing population if other criteria are met.",
+      "One centimeter of dilation is below the advanced dilation exclusion."
+    ],
+    "sources": [
+      [
+        "Labcorp · Fetal fibronectin",
+        "https://www.labcorp.com/tests/120857/fetal-fibronectin"
+      ]
+    ]
+  }
+]

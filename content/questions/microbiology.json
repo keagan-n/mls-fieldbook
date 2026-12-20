@@ -1,0 +1,1652 @@
+[
+  {
+    "id": "M01",
+    "area": "Microbiology",
+    "topic": "TB interpretation",
+    "stem": "An asymptomatic adult vaccinated with BCG in childhood has a positive IGRA after a household exposure. The chest radiograph is normal. What can the laboratory conclude from the IGRA itself?",
+    "options": [
+      "It supports infection but cannot classify disease activity",
+      "It establishes active disease in the setting of exposure",
+      "It indicates BCG sensitization because the radiograph is normal",
+      "It establishes latent infection independently of clinical assessment"
+    ],
+    "why": [
+      "A positive response supports infection. Distinguishing latent infection from disease requires a separate evaluation.",
+      "Exposure changes prior probability but the immune response does not establish active disease.",
+      "BCG does not generally affect IGRA results. Imaging cannot attribute a response to vaccination.",
+      "Latent infection is defined after evidence of disease has been excluded. An IGRA alone cannot do that."
+    ],
+    "sources": [
+      [
+        "CDC · Interpreting IGRA",
+        "https://www.cdc.gov/tb/hcp/testing-diagnosis/interferon-gamma-release-assay.html"
+      ],
+      [
+        "CDC · TB diagnosis",
+        "https://www.cdc.gov/tb/hcp/testing-diagnosis/"
+      ]
+    ],
+    "level": "Foundation"
+  },
+  {
+    "id": "M02",
+    "area": "Microbiology",
+    "topic": "Hepatitis C",
+    "stem": "Three weeks after a documented exposure, a previously anti-HCV negative adult has elevated ALT. Anti-HCV remains nonreactive, but HCV RNA is detected. Which interpretation best reconciles the test sequence?",
+    "options": [
+      "Current infection before antibody seroconversion",
+      "Resolved infection with residual antibody",
+      "Absence of infection because screening was negative",
+      "Chronic infection established by the RNA result alone"
+    ],
+    "why": [
+      "RNA can appear within 1–2 weeks. Antibody often takes 8–11 weeks, so this pattern fits early infection.",
+      "No antibody was detected and RNA is present, the opposite of the usual resolved pattern.",
+      "The antibody screen may miss an early infection during the window period.",
+      "RNA demonstrates current infection but does not establish duration."
+    ],
+    "sources": [
+      [
+        "CDC · Hepatitis C",
+        "https://www.cdc.gov/hepatitis-c/hcp/diagnosis-testing/"
+      ]
+    ],
+    "level": "Foundation"
+  },
+  {
+    "id": "M03",
+    "area": "Microbiology",
+    "topic": "Seasonal test performance",
+    "stem": "A rapid influenza assay maintains 70% sensitivity and 98% specificity. Approximately how many more false positives than true positives are expected in summer?",
+    "options": [
+      "6",
+      "14",
+      "20",
+      "0"
+    ],
+    "why": [
+      "20 infected × 0.70 = 14 true positives. 980 unaffected × 0.02 = 19.6 false positives. The expected excess is 5.6, about six.",
+      "14 is the expected true-positive count, not the excess.",
+      "20 approximates the false-positive count alone.",
+      "Equal prevalence and false-positive percentages use different denominators. Sensitivity further reduces the true-positive count."
+    ],
+    "sources": [
+      [
+        "CDC · Rapid influenza testing",
+        "https://www.cdc.gov/flu/php/laboratories/rapidlab.html"
+      ]
+    ],
+    "level": "Challenge",
+    "table": [
+      [
+        "Season",
+        "Symptomatic patients",
+        "Prevalence"
+      ],
+      [
+        "Winter",
+        "1,000",
+        "30%"
+      ],
+      [
+        "Summer",
+        "1,000",
+        "2%"
+      ]
+    ]
+  },
+  {
+    "id": "M04",
+    "area": "Microbiology",
+    "topic": "Antibody kinetics",
+    "stem": "An untreated patient reports eight weeks of joint symptoms. Standard two-tier Lyme testing shows a reactive first-tier immunoassay, positive IgM immunoblot and negative IgG immunoblot. Which reporting judgment is most defensible?",
+    "options": [
+      "The isolated IgM does not establish a positive two-tier result at this duration",
+      "Report recent infection because the IgM and screening tests agree",
+      "Report remote infection because IgG normally disappears first",
+      "Use the screening signal magnitude to establish active disease"
+    ],
+    "why": [
+      "After 30 days of illness, isolated IgM should be disregarded. The second tier lacks supporting IgG.",
+      "Agreement with the screen cannot override the time restriction for IgM.",
+      "IgG may persist for years. Its absence does not document remote disease.",
+      "Screening reactivity alone cannot establish a positive two-tier interpretation."
+    ],
+    "sources": [
+      [
+        "CDC · Antibody kinetics",
+        "https://www.cdc.gov/lyme/hcp/diagnosis-testing/"
+      ]
+    ],
+    "level": "Application"
+  },
+  {
+    "id": "M05",
+    "area": "Microbiology",
+    "topic": "Serial titers",
+    "stem": "The original laboratory has kept its method unchanged. Which inference about the magnitude of titer change is justified?",
+    "options": [
+      "The comparable results show a twofold decrease, below the significant-change criterion",
+      "The outside result establishes an eightfold decline",
+      "The same-method results establish a significant decline because the denominator fell by 32",
+      "The two follow-up results can be averaged to assess response"
+    ],
+    "why": [
+      "64 ÷ 32 = 2, one dilution. A fourfold change requires two dilutions, here to 1:16 or lower for a decline.",
+      "RPR and VDRL titers cannot be compared quantitatively in that way.",
+      "Fold change matters, not the absolute subtraction of denominators.",
+      "Different methods have distinct scales. Averaging cannot remove method bias."
+    ],
+    "sources": [
+      [
+        "CDC · Serial titers",
+        "https://www.cdc.gov/std/treatment-guidelines/syphilis.htm"
+      ]
+    ],
+    "level": "Challenge",
+    "table": [
+      [
+        "Time",
+        "Laboratory",
+        "Test",
+        "Titer"
+      ],
+      [
+        "Pretreatment",
+        "Original",
+        "RPR",
+        "1:64"
+      ],
+      [
+        "Follow-up",
+        "Outside",
+        "VDRL",
+        "1:8"
+      ],
+      [
+        "Follow-up",
+        "Original",
+        "RPR",
+        "1:32"
+      ]
+    ]
+  },
+  {
+    "id": "M06",
+    "area": "Microbiology",
+    "topic": "Molecular test interpretation",
+    "stem": "A multiplex stool panel detects toxigenic C. difficile after laxative use. Diarrhea resolves when the laxative is stopped, and stool toxin immunoassay is negative. Which interpretation respects both assays?",
+    "options": [
+      "Carriage remains possible and molecular detection alone cannot assign the cause",
+      "The panel demonstrates free toxin and confirms toxin-mediated disease",
+      "The negative toxin result excludes carriage of a toxigenic strain",
+      "The discordance establishes an analytical false positive in the panel"
+    ],
+    "why": [
+      "Molecular positivity can occur with an unrelated cause of diarrhea. Resolution after stopping the laxative strengthens that possibility.",
+      "The molecular result addresses a genetic target, not the presence of free toxin.",
+      "Toxin immunoassay can be negative even when the organism is present.",
+      "Different targets can yield discordant results without either assay malfunctioning."
+    ],
+    "sources": [
+      [
+        "CDC · Molecular test interpretation",
+        "https://www.cdc.gov/c-diff/hcp/diagnosis-testing/"
+      ]
+    ],
+    "level": "Foundation"
+  },
+  {
+    "id": "M07",
+    "area": "Microbiology",
+    "topic": "Fungal antigen specificity",
+    "stem": "A patient with pulmonary disease has positive urine antigen results for both Blastomyces and Histoplasma. A trainee proposes multiplying the two positive likelihood ratios to establish coinfection. What most undermines this inference?",
+    "options": [
+      "Shared antigen recognition can make the positive results dependent",
+      "Urine antigen tests measure only the host antibody response",
+      "A second positive test always lowers the first test’s predictive value",
+      "Two different assay names establish independent analytical targets"
+    ],
+    "why": [
+      "Extensive antigen cross-reactivity means a single infection can yield both signals. Treating them as independent double counts evidence.",
+      "These are antigen assays, distinct from patient antibody testing.",
+      "Additional evidence may help or add little. The direction is not fixed.",
+      "Different assay names do not rule out shared recognition."
+    ],
+    "sources": [
+      [
+        "CDC · Fungal antigen specificity",
+        "https://www.cdc.gov/blastomycosis/hcp/testing-algorithm/"
+      ]
+    ],
+    "level": "Application"
+  },
+  {
+    "id": "M08",
+    "area": "Microbiology",
+    "topic": "Postinfectious symptoms",
+    "stem": "Several weeks after treated giardiasis, an adult still has bloating. Three appropriately timed stool examinations on different days are negative for Giardia. Which comment best separates clinical recovery from laboratory evidence?",
+    "options": [
+      "Persistent symptoms can follow clearance, and ongoing infection is less likely",
+      "Persistent symptoms establish refractory infection despite the negative series",
+      "The negative series proves that the initial diagnosis was incorrect",
+      "A symptom-free interval is required before the negative series has any value"
+    ],
+    "why": [
+      "Symptoms can persist for weeks or months after clearance. Repeated negative results lower support for persistent infection.",
+      "Symptoms alone cannot establish a persistent organism or resistance.",
+      "Later negative findings do not invalidate an earlier infection.",
+      "Post-treatment testing can be informative precisely when symptoms persist."
+    ],
+    "sources": [
+      [
+        "CDC · Postinfectious symptoms",
+        "https://www.cdc.gov/giardia/hcp/clinical-care/index.html"
+      ]
+    ],
+    "level": "Foundation"
+  },
+  {
+    "id": "M09",
+    "area": "Microbiology",
+    "topic": "Timing of infection",
+    "stem": "At 11 weeks of pregnancy, a patient has reactive Toxoplasma IgG and IgM on a first available sample. No prior results are available. Which statement best addresses whether infection occurred during pregnancy?",
+    "options": [
+      "Timing is unresolved and warrants specialized confirmatory serology",
+      "IgM establishes acquisition after conception",
+      "IgG excludes infection in the preceding trimester",
+      "Maternal dual reactivity establishes congenital infection"
+    ],
+    "why": [
+      "IgM can persist long after initial infection and can be falsely positive. Reference testing helps assess timing.",
+      "IgM may persist for up to 18 months, exceeding this pregnancy’s duration.",
+      "IgG may already be present with recent infection. A single result cannot date acquisition.",
+      "Maternal serology alone does not establish fetal infection."
+    ],
+    "sources": [
+      [
+        "CDC · Timing of infection",
+        "https://www.cdc.gov/dpdx/toxoplasmosis/index.html"
+      ]
+    ],
+    "level": "Application"
+  },
+  {
+    "id": "M10",
+    "area": "Microbiology",
+    "topic": "Contamination metrics",
+    "stem": "A monthly adult audit includes 240 blood culture sets. Forty are single-set episodes. Among the remaining 100 two-set episodes, six have a skin commensal in only one set and two have the same commensal in both. All paired sets meet the 24-hour rule. What is the CDC primary contamination rate?",
+    "options": [
+      "3.0%",
+      "2.5%",
+      "6.0%",
+      "5.0%"
+    ],
+    "why": [
+      "Eligible sets = 240 − 40 = 200. Six sets meet the isolated commensal criterion. 6 ÷ 200 × 100 = 3.0%.",
+      "6 ÷ 240 includes ineligible single-set episodes.",
+      "6 ÷ 100 uses episodes instead of sets.",
+      "10 ÷ 200 incorrectly includes four sets from concordant pairs."
+    ],
+    "sources": [
+      [
+        "CDC · Contamination metrics",
+        "https://www.cdc.gov/lab-quality/php/prevent-adult-blood-culture-contamination/primary-measure.html"
+      ]
+    ],
+    "level": "Challenge"
+  },
+  {
+    "id": "M11",
+    "area": "Microbiology",
+    "topic": "Transient antigenemia",
+    "stem": "A healthy adult had negative HBsAg at baseline, then a first hepatitis B vaccine dose. Five days later a second screen shows weakly reactive HBsAg, negative total anti-HBc and undetectable anti-HBs. Which possibility should be included before assigning a disease label?",
+    "options": [
+      "Transient detection of vaccine antigen",
+      "Documented chronic infection",
+      "An isolated core antibody pattern",
+      "Serologic evidence of protective response"
+    ],
+    "why": [
+      "The vaccine contains surface antigen. Circulating antigen can cause a temporary signal in the first month, so the vaccine date matters.",
+      "One weak result after vaccination does not establish persistence.",
+      "The core antibody result is negative. The reactive marker is surface antigen.",
+      "The result is for antigen, not measurable protective antibody. It is also early in the series."
+    ],
+    "sources": [
+      [
+        "CDC · Hepatitis B markers and patterns",
+        "https://www.cdc.gov/hepatitis-b/hcp/diagnosis-testing/"
+      ]
+    ],
+    "level": "Application"
+  },
+  {
+    "id": "M12",
+    "area": "Microbiology",
+    "topic": "Isolated core antibody",
+    "stem": "A person about to start immunosuppression has negative HBsAg, negative anti-HBs and repeatedly reactive total anti-HBc. No alternative markers are available. Which summary preserves the most relevant uncertainty?",
+    "options": [
+      "Prior infection with waned surface antibody and occult infection remain possible",
+      "A vaccine response that has fallen below the anti-HBs cutoff",
+      "A proven acute infection in the window period",
+      "Susceptibility established by absent surface markers"
+    ],
+    "why": [
+      "Isolated anti-HBc can occur in several settings. Distinguishing them matters before immunosuppression.",
+      "Vaccination alone produces no antibody against core antigen.",
+      "A total antibody test gives no IgM fraction. The pattern alone cannot date exposure.",
+      "The core antibody result requires interpretation before the person can be called susceptible."
+    ],
+    "sources": [
+      [
+        "CDC · Hepatitis B markers and patterns",
+        "https://www.cdc.gov/hepatitis-b/hcp/diagnosis-testing/"
+      ]
+    ],
+    "level": "Challenge"
+  },
+  {
+    "id": "M13",
+    "area": "Microbiology",
+    "topic": "Flare versus first infection",
+    "stem": "During an acute hepatitis episode a patient has reactive HBsAg and IgM anti-HBc. Records also document persistent HBsAg over the last three years. What most directly challenges a diagnosis of first acute HBV infection?",
+    "options": [
+      "Core IgM can reappear during a severe chronic flare",
+      "Surface antigen normally remains for years after successful vaccination",
+      "Core IgM is a marker of protective vaccination",
+      "HBsAg and anti-HBc are mutually exclusive in chronic infection"
+    ],
+    "why": [
+      "The prior persistent antigen documents chronic infection. IgM anti-HBc is not exclusive to first infection.",
+      "Vaccination can briefly affect antigen results, not explain years of antigenemia.",
+      "The vaccine contains surface antigen. It does not elicit core antibody.",
+      "Chronic infection commonly shows both surface antigen and total core antibody."
+    ],
+    "sources": [
+      [
+        "CDC · Hepatitis B markers and patterns",
+        "https://www.cdc.gov/hepatitis-b/hcp/diagnosis-testing/"
+      ]
+    ],
+    "level": "Challenge"
+  },
+  {
+    "id": "M14",
+    "area": "Microbiology",
+    "topic": "Resolved or false-positive screen",
+    "stem": "A low-risk adult has repeatedly reactive anti-HCV and undetectable HCV RNA. The last possible exposure was two years ago and there is no evidence of recent illness. Which distinction remains unresolved by this pair?",
+    "options": [
+      "Cleared infection versus biologic false reactivity",
+      "High versus low current viral load above the detection limit",
+      "Acute versus chronic ongoing replication",
+      "Immunity after vaccination versus natural infection"
+    ],
+    "why": [
+      "RNA is absent, so the result gives no evidence of current infection. Persistent antibody after clearance and a false-reactive screen can look alike.",
+      "Detectable RNA would be expected in both alternatives as stated.",
+      "Without detectable RNA the pair does not establish current infection at either stage.",
+      "This testing algorithm evaluates infection and prior exposure. A reactive result is not interpreted as a vaccine response."
+    ],
+    "sources": [
+      [
+        "CDC · Hepatitis C testing and interpretation",
+        "https://www.cdc.gov/hepatitis-c/hcp/diagnosis-testing/"
+      ]
+    ],
+    "level": "Application"
+  },
+  {
+    "id": "M15",
+    "area": "Microbiology",
+    "topic": "Infant serology",
+    "stem": "A four-month-old infant with documented perinatal HCV exposure has reactive anti-HCV. A report draft calls this proof of infant infection. Which evidence best corrects the draft?",
+    "options": [
+      "An infant HCV RNA result addresses current infection",
+      "A second positive antibody result on the same sample establishes infant antibody production",
+      "The maternal antibody titer alone establishes transmission",
+      "Normal infant aminotransferases resolve the antibody result"
+    ],
+    "why": [
+      "Maternal antibody may persist in infancy. CDC bases assessment at two to six months on viral RNA.",
+      "Agreement would not distinguish transferred from infant-produced antibodies.",
+      "A maternal marker documents the exposure context, not the infant’s infection status.",
+      "A liver marker cannot determine the origin of the antibody or replace virologic evidence."
+    ],
+    "sources": [
+      [
+        "CDC · Hepatitis C testing and interpretation",
+        "https://www.cdc.gov/hepatitis-c/hcp/diagnosis-testing/"
+      ]
+    ],
+    "level": "Foundation"
+  },
+  {
+    "id": "M16",
+    "area": "Microbiology",
+    "topic": "Total antibody limits",
+    "stem": "A traveler with jaundice has positive total anti-HAV. The electronic chart automatically assigns acute hepatitis A. What is the main analytical flaw?",
+    "options": [
+      "The total assay combines antibodies from different stages",
+      "The total assay only recognizes early IgM",
+      "Vaccination cannot account for a positive total result",
+      "Positive total antibody excludes the possibility of acute illness"
+    ],
+    "why": [
+      "A positive total result alone may represent recent infection, past infection or vaccination. Acute disease requires more specific evidence.",
+      "Total anti-HAV includes IgG and IgM.",
+      "Vaccination can produce detectable antibody included in a total result.",
+      "Recent infection can also yield a positive total result. The test lacks timing information."
+    ],
+    "sources": [
+      [
+        "CDC · Hepatitis A diagnosis",
+        "https://www.cdc.gov/hepatitis-a/hcp/diagnosis-testing/index.html"
+      ]
+    ],
+    "level": "Foundation"
+  },
+  {
+    "id": "M17",
+    "area": "Microbiology",
+    "topic": "Vaccine history and acute markers",
+    "stem": "An asymptomatic adult recently vaccinated against hepatitis A has positive total anti-HAV and positive IgM on a panel ordered for immunity. Which interpretation addresses the unusual test order?",
+    "options": [
+      "Recent vaccination is one explanation for this pattern",
+      "The combination specifically establishes an ongoing outbreak case",
+      "Prior remote infection is established because total antibody includes IgG",
+      "The two results are analytically incompatible"
+    ],
+    "why": [
+      "Recent infection is possible, but vaccination also fits. IgM screening in an asymptomatic person can mislead.",
+      "Timing, symptoms and exposure evidence matter. The marker combination is not unique to an outbreak.",
+      "Total reactivity can include the measured IgM. It does not demonstrate an isolated remote IgG response.",
+      "IgM contributes to total antibody. Concurrent positives are internally consistent."
+    ],
+    "sources": [
+      [
+        "CDC · Hepatitis A diagnosis",
+        "https://www.cdc.gov/hepatitis-a/hcp/diagnosis-testing/index.html"
+      ]
+    ],
+    "level": "Challenge"
+  },
+  {
+    "id": "M18",
+    "area": "Microbiology",
+    "topic": "Timing congenital infection",
+    "stem": "An infant with hearing loss has a first positive CMV molecular result at seven weeks of age. No earlier specimen or result is available. What important limitation applies?",
+    "options": [
+      "Detection this late cannot distinguish congenital from postnatal acquisition",
+      "Hearing loss dates the infection to pregnancy",
+      "Maternal IgG would directly produce a positive molecular result",
+      "A late positive specifically establishes postnatal acquisition"
+    ],
+    "why": [
+      "After three weeks infection could have occurred after birth. The positive result does not settle timing.",
+      "The clinical finding raises suspicion but cannot date transmission.",
+      "Maternal antibody cannot itself supply the molecular target.",
+      "Congenital infection can still be detected later. Both acquisition periods remain possible."
+    ],
+    "sources": [
+      [
+        "CDC · CMV laboratory evidence",
+        "https://www.cdc.gov/cytomegalovirus/php/laboratories/"
+      ]
+    ],
+    "level": "Foundation"
+  },
+  {
+    "id": "M19",
+    "area": "Microbiology",
+    "topic": "Paired serology",
+    "stem": "An adult has two retained serum results obtained eight weeks apart with the same validated assay. Initial CMV IgG was negative and repeat IgG is positive. Current IgM is equivocal. Which feature carries the strongest evidence of recent primary infection?",
+    "options": [
+      "Conversion from negative to positive IgG",
+      "The equivocal IgM signal by itself",
+      "The size of the second IgG result alone",
+      "A negative initial IgG proves remote resolved infection"
+    ],
+    "why": [
+      "Paired IgG seroconversion over this interval provides strong evidence of recent primary infection in an adult.",
+      "An equivocal result cannot establish timing. Even positive IgM may occur with secondary infection.",
+      "A single positive IgG in an adult indicates infection sometime in life.",
+      "A negative baseline provides no evidence of prior immunity. It makes the subsequent change informative."
+    ],
+    "sources": [
+      [
+        "CDC · CMV laboratory evidence",
+        "https://www.cdc.gov/cytomegalovirus/php/laboratories/"
+      ]
+    ],
+    "level": "Application"
+  },
+  {
+    "id": "M20",
+    "area": "Microbiology",
+    "topic": "Antibody maturation",
+    "stem": "A pregnant patient has CMV IgM and IgG in one specimen. A trainee treats positive IgM as proof of new primary infection. Which additional pattern would most strengthen a recent-primary interpretation, with assay limitations acknowledged?",
+    "options": [
+      "Low CMV IgG avidity together with the IgM",
+      "High IgG avidity alone",
+      "Stable IgG positivity for years before pregnancy",
+      "A second positive IgM on the same sample"
+    ],
+    "why": [
+      "Early IgG often binds less avidly. Combined assessment is more informative, though commercial avidity tests vary.",
+      "Higher avidity tends to develop with maturation and generally favors an older response.",
+      "Documented old antibody argues against a first infection now.",
+      "Reproducibility cannot distinguish a primary from a secondary antibody response."
+    ],
+    "sources": [
+      [
+        "CDC · CMV laboratory evidence",
+        "https://www.cdc.gov/cytomegalovirus/php/laboratories/"
+      ]
+    ],
+    "level": "Challenge"
+  },
+  {
+    "id": "M21",
+    "area": "Microbiology",
+    "topic": "Prenatal screening context",
+    "stem": "An asymptomatic pregnant patient without exposure has an unexpected positive rubella IgM on a broad panel. Rubella IgG has high avidity early in pregnancy. Which reading best integrates these data?",
+    "options": [
+      "A distant response is plausible and IgM reactivity needs scrutiny",
+      "A recent primary infection is proven by the IgM result",
+      "High avidity is expected immediately after first antigen exposure",
+      "The IgG result specifically identifies a natural infection"
+    ],
+    "why": [
+      "High avidity supports older exposure or vaccination. In low-risk screening, IgM can be falsely positive.",
+      "Inappropriate screening can yield misleading IgM results, especially when prior probability is low.",
+      "Binding strength generally increases over time.",
+      "Distant vaccine exposure can also produce high-avidity antibody."
+    ],
+    "sources": [
+      [
+        "CDC · Rubella serology",
+        "https://www.cdc.gov/rubella/php/laboratories/serology-testing.html"
+      ]
+    ],
+    "level": "Challenge"
+  },
+  {
+    "id": "M22",
+    "area": "Microbiology",
+    "topic": "Vaccine-associated sensitivity",
+    "stem": "A trainee has documentation of two valid varicella vaccine doses. A later commercial VZV IgG screen is negative. Why should an automatic susceptibility flag be reconsidered?",
+    "options": [
+      "The assay can miss vaccine-induced antibody",
+      "The two doses make an IgG assay analytically invalid",
+      "A negative IgG indicates only a remote wild-type infection",
+      "VZV IgG distinguishes vaccine antibody from infection antibody"
+    ],
+    "why": [
+      "Commercial assays may miss postvaccination responses. CDC gives precedence to a documented complete series in this situation.",
+      "Testing is possible, but the method may lack sensitivity for this purpose.",
+      "Negative IgG does not establish a remote infection or its source.",
+      "Standard IgG cannot distinguish those sources."
+    ],
+    "sources": [
+      [
+        "CDC · Varicella testing",
+        "https://www.cdc.gov/chickenpox/php/laboratories/"
+      ],
+      [
+        "CDC · Varicella immunity",
+        "https://www.cdc.gov/chickenpox/hcp/clinical-overview/"
+      ]
+    ],
+    "level": "Foundation"
+  },
+  {
+    "id": "M23",
+    "area": "Microbiology",
+    "topic": "Heterophile discordance",
+    "stem": "A child has a mononucleosis-like illness. What best explains the apparent conflict?",
+    "options": [
+      "Primary EBV infection can lack detectable heterophile antibody in children",
+      "Absence of EBNA excludes a current primary episode",
+      "Heterophile testing is specific enough to exclude EBV in a child",
+      "VCA IgM usually persists lifelong after remote infection"
+    ],
+    "why": [
+      "VCA IgM without EBNA fits a primary episode. Children often lack the heterophile response measured by the screen.",
+      "EBNA typically appears later, so absence is expected early.",
+      "A negative result can occur in infected children. Specificity does not guarantee sensitivity.",
+      "VCA IgG persists. VCA IgM is associated with the early response."
+    ],
+    "sources": [
+      [
+        "CDC · EBV antibody timing",
+        "https://www.cdc.gov/epstein-barr/php/laboratories/"
+      ]
+    ],
+    "level": "Application",
+    "table": [
+      [
+        "Assay",
+        "Result"
+      ],
+      [
+        "Heterophile test",
+        "Negative"
+      ],
+      [
+        "EBV VCA IgM",
+        "Positive"
+      ],
+      [
+        "EBNA by standard immunofluorescence",
+        "Negative"
+      ]
+    ]
+  },
+  {
+    "id": "M24",
+    "area": "Microbiology",
+    "topic": "Comparing window periods",
+    "stem": "An adult without antiretroviral exposure has negative results 50 days after a single potential HIV exposure. One was a venous laboratory antigen-antibody test, the other an oral antibody self-test. Which comparison uses the CDC’s usual detection windows?",
+    "options": [
+      "The venous test is past its usual window while the oral test may still be within its window",
+      "Both tests have the same 45-day upper window",
+      "The antibody self-test should detect infection before the combined test",
+      "The combination result must be interpreted as a finger-stick rapid test"
+    ],
+    "why": [
+      "The usual venous laboratory combination window extends to 45 days. The antibody-only window can extend to 90 days.",
+      "That figure applies to the venous laboratory combination test, not all antibody tests.",
+      "Adding antigen detection allows an earlier marker to contribute.",
+      "Test format and specimen matter. A finger-stick rapid combination assay has a different stated window."
+    ],
+    "sources": [
+      [
+        "CDC · HIV testing windows",
+        "https://www.cdc.gov/hiv/testing/index.html"
+      ]
+    ],
+    "level": "Challenge"
+  },
+  {
+    "id": "M25",
+    "area": "Microbiology",
+    "topic": "Flavivirus cross-reactivity",
+    "stem": "A returned traveler has a single positive dengue IgM. The history includes prior exposure to other flaviviruses. Which report interpretation best distinguishes this result from definitive attribution?",
+    "options": [
+      "Presumptive recent dengue infection with potential cross-reactivity",
+      "Confirmed dengue with a known infecting serotype",
+      "Evidence restricted to remote infection because IgM crosses between species",
+      "No supportive evidence unless dengue IgG is already detectable"
+    ],
+    "why": [
+      "A single positive IgM supports a recent infection presumptively. Related viruses can stimulate cross-reacting antibodies.",
+      "Routine IgM does not identify a serotype and is not definitive here.",
+      "Cross-reactivity limits specificity. It does not force a remote date.",
+      "IgM provides presumptive evidence on its own. Requiring simultaneous IgG would miss some early responses."
+    ],
+    "sources": [
+      [
+        "CDC · Dengue serology",
+        "https://www.cdc.gov/dengue/hcp/diagnosis-testing/serologic-tests-for-dengue-virus.html"
+      ]
+    ],
+    "level": "Application"
+  },
+  {
+    "id": "M26",
+    "area": "Microbiology",
+    "topic": "West Nile timing",
+    "stem": "A patient with a new febrile illness has reactive West Nile IgG but negative IgM two days after symptom onset. What limitation should accompany interpretation?",
+    "options": [
+      "The IgG may predate illness and the IgM may still be developing",
+      "Absence of IgM rules out an acute episode at this point",
+      "Isolated IgG confirms that this illness is due to West Nile virus",
+      "Prior asymptomatic infection would leave no detectable IgG"
+    ],
+    "why": [
+      "WNV IgG can last years. IgM often appears several days into illness, leaving early uncertainty.",
+      "Day two can precede detectable IgM.",
+      "Prior symptomatic or asymptomatic infection can leave the same IgG result.",
+      "Long-lived IgG may follow infection without recognized symptoms."
+    ],
+    "sources": [
+      [
+        "CDC · West Nile antibody interpretation",
+        "https://www.cdc.gov/west-nile-virus/hcp/diagnosis-testing/"
+      ]
+    ],
+    "level": "Application"
+  },
+  {
+    "id": "M27",
+    "area": "Microbiology",
+    "topic": "Reverse sequence discordance",
+    "stem": "An asymptomatic person has low epidemiologic risk. What is the strongest interpretation of the discordant findings?",
+    "options": [
+      "The initial reactivity lacks corroboration and may be false",
+      "Two independent treponemal methods support infection",
+      "The panel establishes a serofast state after treatment",
+      "The negative RPR specifically identifies late disease"
+    ],
+    "why": [
+      "In a low-probability setting, the second treponemal result helps adjudicate the discordance. The isolated initial result is weak evidence.",
+      "Only the first treponemal assay was reactive.",
+      "A serofast pattern concerns persistent nontreponemal titers. No such titer or treatment history is given.",
+      "A nonreactive RPR alone does not establish a stage. The second treponemal method also lacks reactivity."
+    ],
+    "sources": [
+      [
+        "CDC · Syphilis serology",
+        "https://www.cdc.gov/std/treatment-guidelines/syphilis.htm"
+      ]
+    ],
+    "level": "Challenge",
+    "table": [
+      [
+        "Test",
+        "Result"
+      ],
+      [
+        "Treponemal immunoassay",
+        "Reactive"
+      ],
+      [
+        "RPR",
+        "Nonreactive"
+      ],
+      [
+        "Second treponemal test with different antigens",
+        "Nonreactive"
+      ]
+    ]
+  },
+  {
+    "id": "M28",
+    "area": "Microbiology",
+    "topic": "Persistent antibody after treatment",
+    "stem": "A treated patient had an RPR decline from 1:32 to 1:4 on the same method. A year later the RPR remains 1:4 but a treponemal test is still strongly reactive. Which finding is most useful for interpreting the serologic trend?",
+    "options": [
+      "An eightfold RPR decline followed by a stable residual titer",
+      "Persistent treponemal signal as a quantitative measure of failure",
+      "A decline of only one dilution because two visits are compared",
+      "A fourfold increase because the latest result is 1:4"
+    ],
+    "why": [
+      "32 ÷ 4 = 8, or three twofold dilutions. Low residual nontreponemal reactivity may persist. Stage and timing still matter.",
+      "Treponemal reactivity often persists after treatment and is not used to monitor response.",
+      "Dilutions reflect the titer ratio, not the number of visits.",
+      "The numerator of the fold comparison is the newer titer denominator. It is unchanged from the last visit."
+    ],
+    "sources": [
+      [
+        "CDC · Syphilis serology",
+        "https://www.cdc.gov/std/treatment-guidelines/syphilis.htm"
+      ]
+    ],
+    "level": "Challenge"
+  },
+  {
+    "id": "M29",
+    "area": "Microbiology",
+    "topic": "Serology as a cure marker",
+    "stem": "A patient with previously documented and treated Lyme disease has a persistently positive two-tier IgG result one year later. The chart requests a laboratory statement of cure. Which conclusion is supportable?",
+    "options": [
+      "Persistence alone cannot distinguish past response from ongoing disease",
+      "A positive result this late documents reinfection",
+      "The lack of a negative IgG result proves treatment failure",
+      "A second positive immunoblot would measure current organism burden"
+    ],
+    "why": [
+      "Antibody can remain elevated for months to years and cannot establish cure or failure.",
+      "A prior response can persist through this interval without a new infection.",
+      "Successful treatment need not erase antibody.",
+      "Confirming antibody specificity is different from measuring a current pathogen burden."
+    ],
+    "sources": [
+      [
+        "CDC · Lyme disease testing",
+        "https://www.cdc.gov/lyme/hcp/diagnosis-testing/"
+      ]
+    ],
+    "level": "Foundation"
+  },
+  {
+    "id": "M30",
+    "area": "Microbiology",
+    "topic": "Immune test uncertainty",
+    "stem": "A clinic records an indeterminate QuantiFERON result as negative after a recent household exposure. Which objection is most important?",
+    "options": [
+      "An indeterminate result provides no interpretable estimate of infection likelihood",
+      "Indeterminate is equivalent to a low positive in a contact",
+      "Recent exposure guarantees that a valid negative would exclude infection",
+      "A history of BCG vaccination converts indeterminate results to negative"
+    ],
+    "why": [
+      "The assay did not yield an interpretable classification. This differs from a valid negative result.",
+      "Exposure can change prior probability without converting an uninterpretable result into a positive one.",
+      "Detectable immune responses may lag exposure by weeks.",
+      "BCG history does not provide the missing assay information."
+    ],
+    "sources": [
+      [
+        "CDC · IGRA results",
+        "https://www.cdc.gov/tb/hcp/testing-diagnosis/interferon-gamma-release-assay.html"
+      ]
+    ],
+    "level": "Foundation"
+  },
+  {
+    "id": "M31",
+    "area": "Microbiology",
+    "topic": "Residual molecular signal",
+    "stem": "Six weeks after recovery from laboratory-confirmed COVID-19, a patient develops a new respiratory syndrome and has another positive SARS-CoV-2 NAAT. Which limitation is relevant to the report?",
+    "options": [
+      "Residual nucleic acid and reinfection can both fit this interval",
+      "The interval is too short for a new infection to occur",
+      "The result proves ongoing infectiousness throughout the six weeks",
+      "Persistent RNA has been excluded because symptoms had resolved"
+    ],
+    "why": [
+      "NAAT may remain positive for up to 90 days. Reinfections also occur within that period.",
+      "An earlier positive does not confer complete protection for 90 days.",
+      "Detection at two points gives neither continuous monitoring nor evidence of viable virus throughout.",
+      "Clinical recovery can precede loss of molecular detectability."
+    ],
+    "sources": [
+      [
+        "CDC · COVID-19 test results",
+        "https://www.cdc.gov/covid/testing/"
+      ]
+    ],
+    "level": "Application"
+  },
+  {
+    "id": "M32",
+    "area": "Microbiology",
+    "topic": "Influenza false negatives",
+    "stem": "A rapid influenza assay has 65% sensitivity and 98% specificity. During a surge, 400 of 1,000 symptomatic patients have influenza. Assuming these rates hold, what fraction of all negative results is expected to represent missed infections?",
+    "options": [
+      "About 19%",
+      "35%",
+      "14%",
+      "About 81%"
+    ],
+    "why": [
+      "False negatives = 400 × 0.35 = 140. True negatives = 600 × 0.98 = 588. The requested fraction is 140 ÷ 728 ≈ 19.2%.",
+      "This is the fraction missed among infected patients, not among all negative tests.",
+      "140 ÷ 1,000 uses every patient rather than only negatives.",
+      "588 ÷ 728 is the fraction of negatives that are true negatives, the complement of the question."
+    ],
+    "sources": [
+      [
+        "CDC · Rapid influenza test interpretation",
+        "https://www.cdc.gov/flu/hcp/testing-methods/clinician_guidance_ridt.html"
+      ],
+      [
+        "CDC · Sensitivity and specificity",
+        "https://reach.cdc.gov/sites/default/files/job-aids-resources/Sensitivity_and_Specificity.pdf#page=2"
+      ]
+    ],
+    "level": "Challenge"
+  },
+  {
+    "id": "M33",
+    "area": "Microbiology",
+    "topic": "Throat carriage",
+    "stem": "A child previously documented to carry group A streptococci develops a sore throat during a viral respiratory outbreak. The throat test is again positive. Which interpretive caveat best separates analytical detection from causation?",
+    "options": [
+      "A carrier can test positive during an unrelated viral sore throat",
+      "A viral syndrome makes the positive test analytically false",
+      "Prior carriage excludes symptomatic streptococcal disease at any later time",
+      "A positive test specifically distinguishes infection from carriage"
+    ],
+    "why": [
+      "The target can be present without being the cause of this episode. Clinical context is essential.",
+      "True bacterial carriage and viral illness can coexist.",
+      "A past carrier state does not prove the cause of each later illness.",
+      "The same detection result can occur in both settings."
+    ],
+    "sources": [
+      [
+        "CDC · Strep throat and carriage",
+        "https://www.cdc.gov/group-a-strep/testing/"
+      ]
+    ],
+    "level": "Foundation"
+  },
+  {
+    "id": "M34",
+    "area": "Microbiology",
+    "topic": "Urine report interpretation",
+    "stem": "An older man without localizing urinary symptoms, fever or hemodynamic change has pyuria and bacteriuria meeting the quantitative definition for asymptomatic bacteriuria. Which interpretation corrects the statement that pyuria alone proves a symptomatic UTI?",
+    "options": [
+      "Pyuria can accompany asymptomatic bacteriuria",
+      "Pyuria invalidates the quantitative bacterial count",
+      "The count itself proves symptomatic infection in an older adult",
+      "The lack of symptoms proves that the result arose from a specimen mix-up"
+    ],
+    "why": [
+      "A qualifying urine count without attributable symptoms can fit asymptomatic bacteriuria irrespective of pyuria.",
+      "Leukocytes do not automatically invalidate a count.",
+      "A microbiologic threshold does not supply missing clinical symptoms.",
+      "Genuine asymptomatic bacteriuria can account for the finding."
+    ],
+    "sources": [
+      [
+        "IDSA · Asymptomatic bacteriuria",
+        "https://www.idsociety.org/practice-guideline/asymptomatic-bacteriuria"
+      ]
+    ],
+    "level": "Foundation"
+  },
+  {
+    "id": "M35",
+    "area": "Microbiology",
+    "topic": "Test of cure limitations",
+    "stem": "After clinically resolved C. difficile infection, a molecular result remains positive during a symptom-free follow-up. Why is using this as a routine test of cure problematic?",
+    "options": [
+      "Colonization can persist despite clinical recovery",
+      "The assay can remain positive only during ongoing symptomatic disease",
+      "A positive follow-up proves the original episode was a false positive",
+      "Resolved diarrhea makes every subsequent assay analytically invalid"
+    ],
+    "why": [
+      "The molecular signal may persist after symptoms resolve. CDC discourages routine testing for cure in this situation.",
+      "Colonization and active disease can both give positive results.",
+      "A later result cannot annul the evidence and symptoms at the earlier visit.",
+      "Clinical usefulness is limited here. The issue is interpretation, not automatic analytic failure."
+    ],
+    "sources": [
+      [
+        "CDC · C. difficile clinical overview",
+        "https://www.cdc.gov/c-diff/hcp/clinical-overview/"
+      ]
+    ],
+    "level": "Foundation"
+  },
+  {
+    "id": "M36",
+    "area": "Microbiology",
+    "topic": "Recent exposure window",
+    "stem": "A healthy adult with no symptoms has a valid negative IGRA just 11 days after the last close exposure to infectious TB. Which statement best describes how timing changes interpretation?",
+    "options": [
+      "A detectable immune response may still be developing",
+      "A valid control response excludes a window period",
+      "A nonreactive test documents protective immunity",
+      "An early negative specifically favors active over latent infection"
+    ],
+    "why": [
+      "A response may take two to eight weeks. A negative result soon after contact is less reassuring than a later one.",
+      "Controls indicate test interpretability. They cannot establish that exposure-specific immunity has developed.",
+      "Absence of a measured response does not establish protection.",
+      "An early result cannot classify disease activity."
+    ],
+    "sources": [
+      [
+        "CDC · IGRA results",
+        "https://www.cdc.gov/tb/hcp/testing-diagnosis/interferon-gamma-release-assay.html"
+      ]
+    ],
+    "level": "Application"
+  },
+  {
+    "id": "M37",
+    "area": "Microbiology",
+    "topic": "Persistent Babesia antibody",
+    "stem": "A patient with treated babesiosis 18 months ago now has fatigue and a single reactive Babesia antibody result. There is no direct evidence of current parasitemia. Which comment is most appropriate?",
+    "options": [
+      "A single antibody result cannot confirm recurrent active infection",
+      "The elapsed interval makes residual antibody impossible",
+      "The antibody concentration directly quantifies the proportion of infected cells",
+      "Fatigue converts the positive antibody into proof of relapse"
+    ],
+    "why": [
+      "Antibody can persist for more than a year after apparent clearance. Demonstrating active disease requires additional evidence.",
+      "Antibody persistence can extend beyond twelve months.",
+      "Host antibody is not a count of infected erythrocytes.",
+      "Fatigue is nonspecific and does not distinguish persistent antibody from active disease."
+    ],
+    "sources": [
+      [
+        "IDSA · Babesiosis guidelines",
+        "https://www.idsociety.org/practice-guideline/babesiosis/"
+      ]
+    ],
+    "level": "Foundation"
+  },
+  {
+    "id": "M38",
+    "area": "Microbiology",
+    "topic": "Chronic Chagas evidence",
+    "stem": "An adult with a long history of residence in an endemic region has a reactive T. cruzi blood donor screen. Which statement best captures the distinction between donor screening and clinical diagnosis?",
+    "options": [
+      "The donor result needs a separate clinical assessment with complementary serologic evidence",
+      "The screening signal alone establishes chronic cardiac disease",
+      "A repeat of the identical screen supplies independent antigen evidence",
+      "Chronic infection is excluded because the donor was asymptomatic"
+    ],
+    "why": [
+      "Screening protects the blood supply. No single antibody assay has adequate performance to establish chronic Chagas disease in all patients.",
+      "It neither establishes clinical stage nor documents cardiac involvement.",
+      "Repeating the same method does not supply a distinct antigen system.",
+      "A chronic infection can be identified before clinical manifestations."
+    ],
+    "sources": [
+      [
+        "CDC · Chagas disease diagnosis",
+        "https://www.cdc.gov/chagas/hcp/diagnosis-testing/index.html"
+      ]
+    ],
+    "level": "Application"
+  },
+  {
+    "id": "M39",
+    "area": "Microbiology",
+    "topic": "Cyst-associated antibody sensitivity",
+    "stem": "Imaging suggests a cystic lesion compatible with echinococcosis, but serum antibody testing is negative. Which biological variable most directly limits the negative result?",
+    "options": [
+      "Cyst location, integrity and vitality influence detectable antibody",
+      "Cross-reacting helminth antibodies usually erase the target antibody signal",
+      "Cyst size is determined by the antibody cutoff",
+      "Serum antibody is an obligatory feature of every intact cyst"
+    ],
+    "why": [
+      "Some cyst carriers lack detectable circulating antibody. A negative result must be weighed alongside imaging.",
+      "Cross-reactions more often complicate positive specificity. They do not account for the known variable response here.",
+      "A serologic cutoff defines reactivity, not anatomic size.",
+      "That assumption would make the test universally sensitive, contrary to the clinical evidence."
+    ],
+    "sources": [
+      [
+        "CDC DPDx · Echinococcosis",
+        "https://www.cdc.gov/dpdx/echinococcosis/"
+      ]
+    ],
+    "level": "Application"
+  },
+  {
+    "id": "M40",
+    "area": "Microbiology",
+    "topic": "Serology after prior treatment",
+    "stem": "A traveler with multiple prior treated episodes of schistosomiasis has persistent positive antibody testing after another trip. Why is serology especially difficult to interpret here?",
+    "options": [
+      "Specific antibody can persist after cure",
+      "Positive antibody identifies the exact trip during which infection occurred",
+      "Prior treatment makes all subsequent positive tests analytical errors",
+      "Antibody concentration is equivalent to current egg output"
+    ],
+    "why": [
+      "Repeated previous exposures make current and historical responses hard to separate.",
+      "A persistent response carries no unique exposure date.",
+      "Antibody can be genuinely detectable after clearance.",
+      "The host response is distinct from present parasite production."
+    ],
+    "sources": [
+      [
+        "CDC · Schistosomiasis serology",
+        "https://www.cdc.gov/schistosomiasis/hcp/diagnosis-testing/"
+      ]
+    ],
+    "level": "Application"
+  },
+  {
+    "id": "M41",
+    "area": "Microbiology",
+    "topic": "Helminth cross-reaction",
+    "stem": "An immigrant has positive Strongyloides serology, known prior filarial exposure and a negative single stool examination. Which pair of limitations is most relevant?",
+    "options": [
+      "Serologic cross-reactivity and limited sensitivity of one stool examination",
+      "Universal serologic specificity and perfect sensitivity of stool examination",
+      "Rapid loss of every antibody response and direct measurement of burden by serology",
+      "Interchangeability of antibody testing and stool examination"
+    ],
+    "why": [
+      "Antibodies against other helminths may cross-react, while a single conventional examination can miss infection. Neither result alone settles the case.",
+      "Both assumptions overstate these methods and would make the discordance inexplicable.",
+      "Antibodies may persist and the signal does not directly enumerate parasites.",
+      "They address different biological targets and have different causes of error."
+    ],
+    "sources": [
+      [
+        "CDC · Strongyloidiasis overview",
+        "https://www.cdc.gov/strongyloides/hcp/clinical-overview/"
+      ]
+    ],
+    "level": "Challenge"
+  },
+  {
+    "id": "M42",
+    "area": "Microbiology",
+    "topic": "Interpreting a rapid result",
+    "stem": "A chart displays a positive malaria rapid antigen result and an automatically generated parasite burden of 3% based solely on the test band intensity. What should the reviewer challenge?",
+    "options": [
+      "The numerical estimate is unsupported by this qualitative result",
+      "Only the units should change from percent to cells per microliter",
+      "The band establishes clearance if it is weaker than a previous band",
+      "The numerical estimate is reliable whenever the patient is febrile"
+    ],
+    "why": [
+      "Rapid antigen tests do not determine parasitemia. A band is not a validated percentage of infected cells.",
+      "Changing units cannot produce missing quantitative information.",
+      "These tests are not validated for tracking clearance.",
+      "Symptoms do not calibrate a qualitative signal."
+    ],
+    "sources": [
+      [
+        "CDC · Malaria diagnosis",
+        "https://www.cdc.gov/malaria/hcp/clinical-guidance/evaluation-and-diagnosis.html"
+      ]
+    ],
+    "level": "Application"
+  },
+  {
+    "id": "M43",
+    "area": "Microbiology",
+    "topic": "Maternal versus infant antibody",
+    "stem": "A newborn has Toxoplasma-specific IgG and the mother also has IgG. A report concludes congenital infection solely from this agreement. Which alternative explains the paired result?",
+    "options": [
+      "Maternal IgG crossed the placenta",
+      "Matching results demonstrate independent antibody production by the infant",
+      "Maternal IgG cannot enter fetal circulation",
+      "Infant IgG concentration alone dates maternal infection"
+    ],
+    "why": [
+      "Passive transfer makes a newborn IgG result difficult to attribute to the infant without additional evidence.",
+      "The antibodies may share a maternal source.",
+      "IgG crosses the placenta, unlike the usual behavior of maternal IgM.",
+      "A single measurement cannot establish the time of maternal acquisition."
+    ],
+    "sources": [
+      [
+        "CDC DPDx · Toxoplasmosis",
+        "https://www.cdc.gov/dpdx/toxoplasmosis/index.html"
+      ]
+    ],
+    "level": "Foundation"
+  },
+  {
+    "id": "M44",
+    "area": "Microbiology",
+    "topic": "Fungal biomarker specificity",
+    "stem": "A high-risk hematology patient has a positive serum β-D-glucan result. An interface expands the result into an organism-specific diagnosis of invasive aspergillosis. What is the main problem?",
+    "options": [
+      "The marker can support invasive fungal disease but is not genus-specific",
+      "The marker represents a host antibody unique to Aspergillus",
+      "A positive result establishes the anatomical site of invasion",
+      "In a high-risk population specificity is necessarily 100%"
+    ],
+    "why": [
+      "A positive result can contribute evidence in selected high-risk patients. Aspergillus is only one possible source of the marker.",
+      "The target is a fungal cell-wall constituent, not a genus-specific host response.",
+      "A circulating marker alone cannot localize disease.",
+      "Higher prevalence may raise positive predictive value. It cannot create a genus-specific target."
+    ],
+    "sources": [
+      [
+        "IDSA · Aspergillosis guidelines",
+        "https://www.idsociety.org/practice-guideline/aspergillosis"
+      ]
+    ],
+    "level": "Application"
+  },
+  {
+    "id": "M45",
+    "area": "Microbiology",
+    "topic": "Respiratory Candida",
+    "stem": "An intubated adult has Candida reported in respiratory secretions. The problem list automatically adds Candida pneumonia. There is no separate evidence of tissue invasion. What is the most appropriate laboratory interpretation?",
+    "options": [
+      "Respiratory recovery commonly reflects colonization",
+      "The finding establishes bloodstream spread to the lung",
+      "The finding is proof of specimen misidentification",
+      "Repeated recovery would by itself demonstrate tissue invasion"
+    ],
+    "why": [
+      "Candida is commonly present in the airway in this setting. Recovery alone is weak evidence for Candida pneumonia.",
+      "A respiratory result cannot establish a bloodstream infection or its direction of spread.",
+      "Colonization can give a genuine positive finding from the correct person.",
+      "Repetition of airway detection may reflect persistent colonization. It still does not establish invasion."
+    ],
+    "sources": [
+      [
+        "IDSA · Candidiasis guidelines",
+        "https://www.idsociety.org/practice-guideline/candidiasis/"
+      ]
+    ],
+    "level": "Foundation"
+  },
+  {
+    "id": "M46",
+    "area": "Microbiology",
+    "topic": "Antigen and antibody windows",
+    "stem": "A patient has a new compatible pulmonary syndrome in a region where histoplasmosis is common. During the first week antigen is negative and serum antibody is positive. Why is a categorical interpretation difficult?",
+    "options": [
+      "Early antigen results may be negative and antibody may reflect prior exposure",
+      "The antibody result proves symptom onset coincided with seroconversion",
+      "The negative antigen excludes illness regardless of duration",
+      "The two results must be concordant in anyone with prior infection"
+    ],
+    "why": [
+      "The tests address different biological windows. A new episode remains possible but neither result by itself dates it.",
+      "A single antibody result has no baseline for comparison.",
+      "False-negative antigen results can occur during the first two weeks.",
+      "Evidence of a host response can persist independently of current detectable antigen."
+    ],
+    "sources": [
+      [
+        "CDC · Histoplasmosis testing",
+        "https://www.cdc.gov/histoplasmosis/hcp/algorithm/index.html"
+      ]
+    ],
+    "level": "Application"
+  },
+  {
+    "id": "M47",
+    "area": "Microbiology",
+    "topic": "Discordant fungal serology",
+    "stem": "An adult in an endemic region has a positive Coccidioides antibody EIA early in illness. Immunodiffusion and complement fixation are negative. Which conclusion best explains the residual uncertainty?",
+    "options": [
+      "The EIA is supportive, but discordance may require later reassessment",
+      "Two negatives always overrule a positive by majority vote",
+      "The EIA alone proves extrapulmonary dissemination",
+      "A negative complement fixation result proves there is no antibody of any type"
+    ],
+    "why": [
+      "Early antibody patterns can evolve. CDC describes reassessment of initially discordant serology when appropriate.",
+      "Methods differ in performance and timing. Counting votes ignores those differences.",
+      "Antibody detection alone does not establish anatomic extent.",
+      "This result addresses a particular method and cannot erase a reactive assay with different properties."
+    ],
+    "sources": [
+      [
+        "CDC · Coccidioidomycosis testing",
+        "https://www.cdc.gov/valley-fever/hcp/testing-algorithm/index.html"
+      ]
+    ],
+    "level": "Challenge"
+  },
+  {
+    "id": "M48",
+    "area": "Microbiology",
+    "topic": "Negative fungal antibody",
+    "stem": "A patient has pulmonary findings and a compatible epidemiologic history for blastomycosis. A trainee proposes dropping it from consideration solely because serum antibody is negative. Which performance characteristic matters most?",
+    "options": [
+      "Limited clinical sensitivity of available antibody tests",
+      "Cross-reactivity of a different antigen assay alone",
+      "High specificity guarantees a reliable negative in every patient",
+      "The numerical antibody cutoff establishes the pretest probability"
+    ],
+    "why": [
+      "If a method misses a substantial fraction of affected patients, a negative result cannot reliably exclude disease in a high-suspicion case.",
+      "Cross-reactivity can complicate a positive antigen result. It does not explain the sensitivity of this antibody method.",
+      "Specificity describes results among unaffected people. Negative predictive value also depends on sensitivity and prior probability.",
+      "Context establishes prior probability. The cutoff classifies a measurement."
+    ],
+    "sources": [
+      [
+        "CDC · Blastomycosis testing",
+        "https://www.cdc.gov/blastomycosis/hcp/testing-algorithm/"
+      ]
+    ],
+    "level": "Application"
+  },
+  {
+    "id": "M49",
+    "area": "Microbiology",
+    "topic": "Critical result escalation",
+    "stem": "A finalized microbiology result meets the US laboratory’s critical alert policy. It appears in the electronic record, but the routine interface sends no active alert. What is missing under the reporting standard?",
+    "options": [
+      "Immediate alerting of the requester and responsible user when applicable",
+      "A weekly digest to the laboratory director",
+      "A report amendment that changes the interpretation to noncritical",
+      "A public health report in place of clinical notification"
+    ],
+    "why": [
+      "A result meeting alert criteria triggers immediate communication to the designated parties. Routine passive posting alone does not establish that alert.",
+      "Internal retrospective review does not replace timely communication to responsible recipients.",
+      "The communication gap does not change the result or its urgency.",
+      "Surveillance reporting and immediate clinical communication serve different recipients."
+    ],
+    "sources": [
+      [
+        "42 CFR §493.1291 · Test reports",
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title42-vol5/pdf/CFR-2025-title42-vol5-sec493-1291.pdf#page=1"
+      ]
+    ],
+    "level": "Foundation"
+  },
+  {
+    "id": "M50",
+    "area": "Microbiology",
+    "topic": "Referral report integrity",
+    "stem": "A US laboratory receives a reference laboratory’s final result with a qualification about interpretation. Its interface strips the qualification and replaces it with a more definitive statement. Which reporting obligation is implicated?",
+    "options": [
+      "Preserving the result and its interpretive information from the performing lab",
+      "Editing interpretations is required whenever the local template differs",
+      "Only quantitative results have to be reproduced accurately",
+      "Reporting the performing site removes responsibility for fidelity"
+    ],
+    "why": [
+      "A referring laboratory may not revise the performing laboratory’s result or directly related interpretation. It must be able to reproduce the original report.",
+      "A format preference cannot justify a different meaning.",
+      "Interpretation and qualitative findings also affect clinical use.",
+      "Identifying the site and preserving report content are separate obligations."
+    ],
+    "sources": [
+      [
+        "42 CFR §493.1291 · Test reports",
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title42-vol5/pdf/CFR-2025-title42-vol5-sec493-1291.pdf#page=1"
+      ]
+    ],
+    "level": "Application"
+  },
+  {
+    "id": "M51",
+    "area": "Microbiology",
+    "topic": "Delayed reporting",
+    "stem": "A laboratory outage will delay two microbiology reports beyond established turnaround times. One is urgent and the other is a scheduled outpatient screen. Under the US reporting standard, how should delay notification be prioritized?",
+    "options": [
+      "Assess the need for notification based on the urgency of each request",
+      "Delay decisions should be based solely on the price of each test",
+      "Wait for both results so that delays can be reported together",
+      "Use the same threshold as for a known panic result"
+    ],
+    "why": [
+      "The standard ties delay notification decisions to urgency when the laboratory cannot meet its reporting time frames.",
+      "Cost does not establish the risk of delayed information.",
+      "A combined notice may fail to address the urgent request in time.",
+      "A pending delayed result is a separate reporting problem from an established critical value."
+    ],
+    "sources": [
+      [
+        "42 CFR §493.1291 · Test reports",
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title42-vol5/pdf/CFR-2025-title42-vol5-sec493-1291.pdf#page=1"
+      ]
+    ],
+    "level": "Application"
+  },
+  {
+    "id": "M52",
+    "area": "Microbiology",
+    "topic": "Specimen identity",
+    "stem": "A batch arrives from a clinic. Two people share a surname and the tube labels list only that surname plus a shared room number. Electronic orders have different dates of birth. Which process change most directly addresses the failure?",
+    "options": [
+      "Label each sample immediately with two patient-specific identifiers",
+      "Keep the same labels and add a common batch barcode",
+      "Add the clinic’s address to the requisition",
+      "Assign identity from the intended order of tubes in the rack"
+    ],
+    "why": [
+      "The order cannot repair an ambiguous tube after the fact. Linking two identifiers at collection protects identity.",
+      "A shared code still cannot distinguish these two people.",
+      "The facility is shared and does not resolve the missing patient linkage.",
+      "Rack position is not an independent patient identifier and can change."
+    ],
+    "sources": [
+      [
+        "CDC · Patient identification",
+        "https://reach.cdc.gov/event/ready-set-test-patient-testing-important-get-right-result-session-1"
+      ]
+    ],
+    "level": "Foundation"
+  },
+  {
+    "id": "M53",
+    "area": "Microbiology",
+    "topic": "Reporting versus classification",
+    "stem": "A laboratory message is transmitted automatically to a health department. An analyst counts every message as a distinct confirmed case. What conceptual error should be corrected?",
+    "options": [
+      "Electronic reporting transmits observations, while case classification applies defined criteria",
+      "Automated laboratory reporting prevents any repeat observation",
+      "The sending timestamp alone determines whether a case is confirmed",
+      "Only manually entered reports can supply surveillance evidence"
+    ],
+    "why": [
+      "One person may generate multiple messages. Reporting and meeting a surveillance case definition are distinct events.",
+      "Automation reduces manual processing. It does not restrict each patient to one test.",
+      "Timing can matter, but confirmation depends on the relevant criteria.",
+      "Electronic reporting is a legitimate route for providing laboratory information."
+    ],
+    "sources": [
+      [
+        "CDC · Electronic laboratory reporting",
+        "https://www.cdc.gov/electronic-lab-reporting/php/about/"
+      ],
+      [
+        "CDC · Surveillance case definitions",
+        "https://wonder.cdc.gov/wonder/outside/nndss-list.html"
+      ]
+    ],
+    "level": "Application"
+  },
+  {
+    "id": "M54",
+    "area": "Microbiology",
+    "topic": "Surveillance definitions",
+    "stem": "A clinician documents a probable infection, but available information does not satisfy a jurisdiction’s confirmed surveillance category. A trainee wants the lab to declare that the disease has been excluded. Why is this unsound?",
+    "options": [
+      "A population counting rule and an individual clinical assessment have different purposes",
+      "Surveillance classifications always have higher analytical sensitivity",
+      "A clinical diagnosis automatically fulfills all surveillance criteria",
+      "The two assessments must use the same threshold to be valid"
+    ],
+    "why": [
+      "Surveillance definitions promote comparable case counts. Failure to enter a specific category is not a clinical exclusion test.",
+      "A case definition is not itself a laboratory measurement with fixed analytic sensitivity.",
+      "Each category has defined requirements, which may go beyond the available record.",
+      "They answer different questions and may have different evidence thresholds."
+    ],
+    "sources": [
+      [
+        "CDC · Surveillance case definitions",
+        "https://wonder.cdc.gov/wonder/outside/nndss-list.html"
+      ]
+    ],
+    "level": "Application"
+  },
+  {
+    "id": "M55",
+    "area": "Microbiology",
+    "topic": "Single-set audit",
+    "stem": "An adult service recorded 180 two-set patient episodes and 40 single-set episodes in one month. Each episode was assessed over the relevant 24-hour period. What is the CDC single-set sub-measure?",
+    "options": [
+      "10.0%",
+      "18.2%",
+      "11.1%",
+      "22.2%"
+    ],
+    "why": [
+      "The denominator is 180 × 2 + 40 = 400 sets. The 40 single sets give 40 ÷ 400 = 10%.",
+      "40 ÷ 220 is the share of episodes, not the share of sets.",
+      "40 ÷ 360 omits single sets from their own sub-measure denominator.",
+      "40 ÷ 180 compares two episode counts and ignores set weighting."
+    ],
+    "sources": [
+      [
+        "CDC · Single-set rate",
+        "https://www.cdc.gov/lab-quality/php/prevent-adult-blood-culture-contamination/sub-measure-single-set.html"
+      ],
+      [
+        "CDC · Contamination rate",
+        "https://www.cdc.gov/lab-quality/php/prevent-adult-blood-culture-contamination/primary-measure.html"
+      ]
+    ],
+    "level": "Challenge"
+  },
+  {
+    "id": "M56",
+    "area": "Microbiology",
+    "topic": "Standardized infection ratio",
+    "stem": "A service has 18 observed infections against 24 predicted by its risk adjustment model. Its reported 95% confidence interval for the ratio is 0.44–1.18. Which interpretation respects both numbers?",
+    "options": [
+      "The estimate is 25% below prediction, but the interval includes no difference",
+      "The service has a statistically significant 25% reduction",
+      "The estimate is 33% above prediction",
+      "A confidence interval entirely above zero establishes excess infections"
+    ],
+    "why": [
+      "18 ÷ 24 = 0.75. The null ratio of 1 lies within the confidence interval, so the estimate is uncertain.",
+      "The point estimate is lower, but the interval includes 1. The comparison is also with prediction, not necessarily a prior year.",
+      "That uses 24 ÷ 18, the inverse of the intended measure.",
+      "For a ratio the no-difference value is 1, not 0."
+    ],
+    "sources": [
+      [
+        "CDC NHSN · Patient safety manual",
+        "https://www.cdc.gov/nhsn/pdfs/validation/2024/pcsmanual_2024.pdf#page=119"
+      ]
+    ],
+    "level": "Application"
+  },
+  {
+    "id": "M57",
+    "area": "Microbiology",
+    "topic": "Cluster risk ratio",
+    "stem": "During a defined event, which estimate correctly compares cumulative risk in the exposure group with the comparison group?",
+    "options": [
+      "3.0",
+      "2.0",
+      "0.20",
+      "Approximately 3.86"
+    ],
+    "why": [
+      "The risks are 18 ÷ 60 = 0.30 and 9 ÷ 90 = 0.10. Dividing gives 3.0. This association does not by itself prove causation.",
+      "18 ÷ 9 compares case counts without adjusting for group sizes.",
+      "0.30 − 0.10 is an absolute risk difference rather than a ratio.",
+      "The odds ratio is (18 × 81) ÷ (42 × 9). This question asks for a risk ratio."
+    ],
+    "sources": [
+      [
+        "CDC · Analyzing field epidemiology data",
+        "https://www.cdc.gov/field-epi-manual/php/chapters/analyze-interpret-data.html"
+      ]
+    ],
+    "level": "Application",
+    "table": [
+      [
+        "Attendees",
+        "Became ill",
+        "Total at risk"
+      ],
+      [
+        "Exposure group",
+        "18",
+        "60"
+      ],
+      [
+        "Comparison group",
+        "9",
+        "90"
+      ]
+    ]
+  },
+  {
+    "id": "M58",
+    "area": "Microbiology",
+    "topic": "Stewardship denominator",
+    "stem": "Which comparison uses the correct exposure denominator for this residential facility?",
+    "options": [
+      "A decline from 60 to 50 days of therapy per 1,000 resident-days",
+      "A 4.2% increase in the utilization rate",
+      "A decline from 6 to 5 days of therapy per 1,000 resident-days",
+      "An increase from 50 to 60 days of therapy per 1,000 resident-days"
+    ],
+    "why": [
+      "144 ÷ 2,400 × 1,000 = 60. The second rate is 150 ÷ 3,000 × 1,000 = 50, despite a higher raw count.",
+      "6 ÷ 144 describes growth in the raw numerator. It ignores increased resident-days.",
+      "Those figures are rates per 100 resident-days.",
+      "Those are the normalized rates in reverse chronological order."
+    ],
+    "sources": [
+      [
+        "CDC · Stewardship measures",
+        "https://www.cdc.gov/antibiotic-use/core-elements/pdfs/core-elements-antibiotic-stewardship-appendix-b-508.pdf#page=5"
+      ]
+    ],
+    "level": "Challenge",
+    "table": [
+      [
+        "Month",
+        "Antibiotic days of therapy",
+        "Resident-days"
+      ],
+      [
+        "April",
+        "144",
+        "2,400"
+      ],
+      [
+        "May",
+        "150",
+        "3,000"
+      ]
+    ]
+  },
+  {
+    "id": "M59",
+    "area": "Microbiology",
+    "topic": "Discordance hidden by agreement",
+    "stem": "A respiratory panel is compared with an imperfect comparator. Why is the 99.5% overall agreement insufficient?",
+    "options": [
+      "Positive percent agreement is only 60% and is estimated from ten positives",
+      "The study demonstrates 99.5% clinical sensitivity",
+      "Negative percent agreement is only 60%",
+      "The positive predictive value must equal 6 ÷ 10"
+    ],
+    "why": [
+      "The 995 matches are dominated by comparator negatives. The separate positive and negative agreements and their uncertainty matter.",
+      "Overall agreement is not sensitivity and the comparator does not define true disease.",
+      "The negative comparison is 989 ÷ 990, about 99.9%.",
+      "The denominator here is comparator positives. Predictive value would require true disease status among new-test positives."
+    ],
+    "sources": [
+      [
+        "FDA · Statistical guidance for diagnostic test studies",
+        "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/statistical-guidance-reporting-results-studies-evaluating-diagnostic-tests-guidance-industry-and-fda"
+      ]
+    ],
+    "level": "Challenge",
+    "table": [
+      [
+        "New assay",
+        "Comparator positive",
+        "Comparator negative"
+      ],
+      [
+        "Positive",
+        "6",
+        "1"
+      ],
+      [
+        "Negative",
+        "4",
+        "989"
+      ]
+    ]
+  },
+  {
+    "id": "M60",
+    "area": "Microbiology",
+    "topic": "Residual risk after a negative",
+    "stem": "In a referred population, 20% have a particular infection. A screening test has 90% sensitivity and 95% specificity. If performance is stable, what is the approximate probability of infection among people who test negative?",
+    "options": [
+      "2.6%",
+      "10%",
+      "5%",
+      "20%"
+    ],
+    "why": [
+      "Per 1,000 people, expect 20 false negatives and 760 true negatives. Residual risk = 20 ÷ 780 ≈ 2.6%.",
+      "This is the proportion negative among people who have the infection, which reverses the conditioning.",
+      "This is the false-positive fraction among uninfected people.",
+      "This is the risk before testing. The negative result changes the estimate."
+    ],
+    "sources": [
+      [
+        "CDC · Sensitivity and specificity",
+        "https://reach.cdc.gov/sites/default/files/job-aids-resources/Sensitivity_and_Specificity.pdf#page=2"
+      ]
+    ],
+    "level": "Challenge"
+  }
+]

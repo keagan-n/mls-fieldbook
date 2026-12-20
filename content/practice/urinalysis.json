@@ -1,0 +1,672 @@
+[
+  {
+    "id": "PU01",
+    "area": "Urinalysis",
+    "lessonId": "urine-chemistry",
+    "topic": "Glucose transport",
+    "stem": "A person taking an SGLT2 inhibitor repeatedly has 3+ glucose in fresh urine despite paired plasma glucose near 108 mg/dL and stable glucose monitoring. What mechanism reconciles these findings?",
+    "options": [
+      "Reduced proximal tubular glucose reabsorption",
+      "An obligatory plasma peak above 200 mg/dL",
+      "Increased glucose synthesis by the reagent strip",
+      "A diagnosis of generalized Fanconi syndrome from glucose alone"
+    ],
+    "why": [
+      "The medication reduces glucose reclamation, permitting urinary glucose despite a modest filtered glucose concentration.",
+      "The usual relationship between plasma glucose and glucosuria changes with transporter inhibition.",
+      "The pad reacts with glucose already present. It does not generate the analyte.",
+      "A targeted pharmacologic effect can explain the finding without evidence of broader tubular losses."
+    ],
+    "sources": [
+      [
+        "Office-Based Urinalysis: A Comprehensive Review",
+        "https://www.aafp.org/afp/2022/0700/office-based-urinalysis"
+      ]
+    ]
+  },
+  {
+    "id": "PU02",
+    "area": "Urinalysis",
+    "lessonId": "urine-chemistry",
+    "topic": "Pigmented medication",
+    "stem": "An orange specimen from a patient taking phenazopyridine yields positive bilirubin and nitrite pads. The corresponding serum bilirubin is normal, microscopy shows few leukocytes and controls pass. Which single analytical concern spans both reactions?",
+    "options": [
+      "Pigment-related false positives",
+      "Rapid bladder emptying causing excess nitrite",
+      "Light degradation enhancing bilirubin color",
+      "Vitamin C increasing both reactions"
+    ],
+    "why": [
+      "Phenazopyridine can interfere with both pads. Passing controls lack the patient pigment.",
+      "Short dwell typically reduces nitrite accumulation and does not increase bilirubin.",
+      "Light exposure can reduce bilirubin detection rather than strengthen it.",
+      "Ascorbate can suppress susceptible reactions. It does not explain this paired pattern."
+    ],
+    "sources": [
+      [
+        "Office-Based Urinalysis: A Comprehensive Review",
+        "https://www.aafp.org/afp/2022/0700/office-based-urinalysis"
+      ]
+    ]
+  },
+  {
+    "id": "PU03",
+    "area": "Urinalysis",
+    "lessonId": "urine-chemistry",
+    "topic": "Transient albumin excretion",
+    "stem": "An athlete’s first elevated UACR was obtained immediately after a distance race. Two first-morning collections after recovery are normal. What interpretation best fits?",
+    "options": [
+      "Exercise may have produced a transient increase.",
+      "Creatinine normalization eliminates all exercise effects.",
+      "The highest result establishes persistent albuminuria.",
+      "The normal results invalidate the first assay analytically."
+    ],
+    "why": [
+      "Strenuous activity can temporarily raise UACR. Repeated rested samples do not show sustained elevation here.",
+      "Normalization reduces dilution effects but cannot erase altered albumin excretion.",
+      "One provoked result cannot demonstrate persistence.",
+      "A physiologic change can account for reproducible assays on different days."
+    ],
+    "sources": [
+      [
+        "uACR Urine Test for Albuminuria: How to Get Tested and Understand Your Results",
+        "https://www.kidney.org/kidney-topics/urine-albumin-creatinine-ratio-uacr?page=0"
+      ]
+    ],
+    "table": [
+      [
+        "Collection",
+        "UACR (mg/g)"
+      ],
+      [
+        "After race",
+        "114"
+      ],
+      [
+        "Rested, week 2",
+        "12"
+      ],
+      [
+        "Rested, week 4",
+        "15"
+      ]
+    ]
+  },
+  {
+    "id": "PU04",
+    "area": "Urinalysis",
+    "lessonId": "urine-chemistry",
+    "topic": "Specific gravity limitations",
+    "stem": "A urine specimen obtained soon after iodinated contrast administration has an unexpectedly high refractometric specific gravity with unremarkable glucose and protein pads. Which interpretation is most defensible?",
+    "options": [
+      "Radiographic contrast can elevate apparent specific gravity independently of dehydration.",
+      "Normal glucose and protein make refractometry specific for water loss.",
+      "The high value alone establishes intact maximal concentrating capacity.",
+      "Contrast should lower the result by causing a negative glucose pad."
+    ],
+    "why": [
+      "Excreted contrast alters the refractive properties of urine. Correlate with collection timing before inferring hydration.",
+      "Other dissolved substances can affect refraction.",
+      "An exogenous solute can confound inference about tubular concentrating function.",
+      "The optical contribution of contrast is independent of the glucose reaction."
+    ],
+    "sources": [
+      [
+        "ESUR and EFLM · Contrast interference in laboratory tests",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11213772/"
+      ],
+      [
+        "Office-Based Urinalysis: A Comprehensive Review",
+        "https://www.aafp.org/afp/2022/0700/office-based-urinalysis"
+      ]
+    ]
+  },
+  {
+    "id": "PU05",
+    "area": "Urinalysis",
+    "lessonId": "urine-sediment",
+    "topic": "Leukocyte casts",
+    "stem": "An adult with rising creatinine after a new medication has sterile pyuria and leukocyte casts. Which localization and limitation are best supported?",
+    "options": [
+      "Possible tubulointerstitial inflammation",
+      "Isolated urethral inflammation accounts for cast formation.",
+      "White cell casts establish bacterial pyelonephritis.",
+      "Collection contamination alone explains intact leukocyte casts."
+    ],
+    "why": [
+      "Casts form in renal tubules. White cell casts support an intrarenal process but are not unique to infection.",
+      "Leukocytes introduced below the kidney cannot form intratubular casts there.",
+      "Noninfectious interstitial inflammation can also produce these structures.",
+      "Contaminants can add free cells, not a renal cast matrix."
+    ],
+    "sources": [
+      [
+        "Diagnostic Utility of Urine Microscopy in Kidney Diseases",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11303840/"
+      ]
+    ]
+  },
+  {
+    "id": "PU06",
+    "area": "Urinalysis",
+    "lessonId": "urine-sediment",
+    "topic": "Lipiduria",
+    "stem": "A patient has edema, heavy albuminuria and low serum albumin. Repeated microscopy shows round droplets within tubular casts that form symmetric Maltese crosses under polarized light. Which interpretation best fits?",
+    "options": [
+      "Fatty casts associated with lipiduria",
+      "Red cell casts proving glomerular bleeding",
+      "Waxy casts from chronic low flow",
+      "Free glove starch as the sole explanation"
+    ],
+    "why": [
+      "Birefringent cholesterol-containing droplets in a cast matrix fit lipiduria in this setting.",
+      "The embedded elements have lipid optical properties rather than recognizable erythrocytes.",
+      "Waxy casts have a dense homogeneous matrix rather than multiple birefringent droplets.",
+      "External starch can mimic birefringence but does not explain repeated intratubular incorporation and the protein profile."
+    ],
+    "sources": [
+      [
+        "Diagnostic Utility of Urine Microscopy in Kidney Diseases",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11303840/"
+      ]
+    ]
+  },
+  {
+    "id": "PU07",
+    "area": "Urinalysis",
+    "lessonId": "urine-sediment",
+    "topic": "Alkaline crystalluria",
+    "stem": "A fresh urine sample at pH 8.5 contains colorless rectangular prisms with beveled ends resembling coffin lids. Which material best matches the combined chemistry and morphology?",
+    "options": [
+      "Struvite",
+      "Cystine",
+      "Calcium oxalate dihydrate",
+      "Uric acid"
+    ],
+    "why": [
+      "Struvite is magnesium ammonium phosphate, also called triple phosphate. It commonly forms coffin-lid prisms in alkaline urine.",
+      "Cystine usually forms flat hexagonal plates.",
+      "The classic form resembles an envelope with intersecting diagonals.",
+      "Rhomboids or rosettes in acidic urine are more characteristic."
+    ],
+    "sources": [
+      [
+        "Differential identification of urine crystals with morphologic characteristics and solubility test",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9701861/"
+      ]
+    ]
+  },
+  {
+    "id": "PU08",
+    "area": "Urinalysis",
+    "lessonId": "urine-sediment",
+    "topic": "Cellular casts",
+    "stem": "After exposure to a nephrotoxic medication, a patient has worsening renal function. Microscopy reveals cast matrices packed with nucleated cells showing abundant granular cytoplasm and single round nuclei. Free cells with identical tubular epithelial morphology are present. What process is most directly supported?",
+    "options": [
+      "Shedding of injured renal tubular epithelial cells",
+      "Lower tract squamous contamination",
+      "Isolated glomerular erythrocyte leakage",
+      "A purely hyaline cast response to exertion"
+    ],
+    "why": [
+      "Tubular epithelial cells can detach and become incorporated into casts during tubular injury.",
+      "Contaminating cells are typically broad and flat and cannot form casts in renal tubules.",
+      "Mature erythrocytes lack the documented nuclei.",
+      "Hyaline casts lack the prominent cellular content described."
+    ],
+    "sources": [
+      [
+        "Indian Journal of Nephrology · Urine microscopy in kidney disease",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11303840/"
+      ]
+    ]
+  },
+  {
+    "id": "PU09",
+    "area": "Urinalysis",
+    "lessonId": "urine-serous",
+    "topic": "Pleural pH handling",
+    "stem": "A pleural pH of 7.16 is reported from a syringe containing residual lidocaine. A promptly collected clean specimen yields 7.34. Why should the collection difference be reviewed before classifying the effusion?",
+    "options": [
+      "Residual local anesthetic can spuriously lower pleural pH.",
+      "Ambient air reliably lowers pleural pH by this mechanism.",
+      "The lower pH must be used because it indicates greater severity.",
+      "Anesthetic contamination changes only protein measurements."
+    ],
+    "why": [
+      "Lidocaine can shift a result across a decision threshold. The first specimen may misrepresent the fluid.",
+      "Air exposure tends to raise the measured pH.",
+      "A compromised specimen cannot be prioritized solely for a more abnormal result.",
+      "Pleural pH is specifically sensitive to local anesthetic contamination."
+    ],
+    "sources": [
+      [
+        "British Thoracic Society Guideline for pleural disease",
+        "https://thorax.bmj.com/content/78/Suppl_3/s1"
+      ],
+      [
+        "Pleural effusion guidelines from ICS and NCCP Section 1: Basic principles, laboratory tests and pleural procedures",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11093145/"
+      ]
+    ]
+  },
+  {
+    "id": "PU10",
+    "area": "Urinalysis",
+    "lessonId": "urine-serous",
+    "topic": "Hemorrhagic pleural fluid",
+    "stem": "A patient with chest trauma has bloody pleural drainage. Under a definition requiring pleural hematocrit above half the simultaneous peripheral hematocrit, which interpretation fits?",
+    "options": [
+      "The ratio is 0.60, supporting hemothorax.",
+      "The ratio is 0.18, below threshold.",
+      "The ratio is 1.67, supporting hemothorax.",
+      "A pleural hematocrit below 50% rules out hemothorax."
+    ],
+    "why": [
+      "18 ÷ 30 = 0.60, greater than 0.50. The threshold is relative to the blood hematocrit.",
+      "0.18 expresses fluid hematocrit as a fraction of fluid volume without the blood comparison.",
+      "30 ÷ 18 reverses the specified order.",
+      "The definition does not require an absolute fluid hematocrit of 50%."
+    ],
+    "sources": [
+      [
+        "ATS Core Curriculum 2014: Part I. Adult Pulmonary Medicine",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5467102/"
+      ]
+    ],
+    "table": [
+      [
+        "Specimen",
+        "Hematocrit"
+      ],
+      [
+        "Peripheral blood",
+        "30%"
+      ],
+      [
+        "Pleural fluid",
+        "18%"
+      ]
+    ]
+  },
+  {
+    "id": "PU11",
+    "area": "Urinalysis",
+    "lessonId": "urine-serous",
+    "topic": "Milky pleural fluid",
+    "stem": "Persistent milky drainage follows thoracic surgery. How should the pleural lipid results direct testing?",
+    "options": [
+      "Suspect chylothorax and use chylomicron detection if confirmation is needed.",
+      "Favor cholesterol-rich pseudochylothorax.",
+      "Exclude chyle because triglycerides are below 200 mg/dL.",
+      "Assign empyema on appearance alone."
+    ],
+    "why": [
+      "Triglycerides above 110 mg/dL with cholesterol below 200 mg/dL support chyle. Pleural chylomicron detection can confirm it.",
+      "That pattern more often includes elevated cholesterol and lower triglycerides.",
+      "The commonly used triglyceride decision point is 110 mg/dL, not 200.",
+      "Turbidity has several causes. The lipid profile provides specific evidence for chyle."
+    ],
+    "sources": [
+      [
+        "Non-conservative Management of Chylothorax",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC8350472/"
+      ]
+    ],
+    "table": [
+      [
+        "Pleural analyte",
+        "Concentration"
+      ],
+      [
+        "Triglycerides",
+        "168 mg/dL"
+      ],
+      [
+        "Total cholesterol",
+        "86 mg/dL"
+      ]
+    ]
+  },
+  {
+    "id": "PU12",
+    "area": "Urinalysis",
+    "lessonId": "urine-serous",
+    "topic": "Hemorrhagic ascites",
+    "stem": "An ascites specimen is visibly blood-contaminated. The stated protocol estimates one introduced neutrophil per 250 RBCs. Which calculation correctly shows how contamination affects comparison with 250 neutrophils/µL?",
+    "options": [
+      "330 measured and 210 adjusted per µL",
+      "Measured 330 and adjusted 450/µL",
+      "Measured 330 and adjusted 264/µL",
+      "Measured 600 and adjusted 480/µL"
+    ],
+    "why": [
+      "600 × 0.55 = 330. Subtract 30,000 ÷ 250 = 120. Report the original findings and qualify the estimate.",
+      "Adding the contaminating cells reverses the correction.",
+      "Applying 55% after subtracting 120 from total cells incorrectly treats the correction as total leukocytes.",
+      "The calculation must start from absolute neutrophils rather than the total nucleated count."
+    ],
+    "sources": [
+      [
+        "KASL clinical practice guidelines for liver cirrhosis: Ascites and related complications 2026",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC13430399/"
+      ],
+      [
+        "Why Timing Matters: Paracentesis on Admission for Cirrhosis with Ascites",
+        "https://www.aasld.org/liver-fellow-network/core-series/why-series/why-timing-matters-paracentesis-admission-cirrhosis"
+      ]
+    ],
+    "table": [
+      [
+        "Ascitic measurement",
+        "Result"
+      ],
+      [
+        "RBCs",
+        "30,000/µL"
+      ],
+      [
+        "Nucleated cells",
+        "600/µL"
+      ],
+      [
+        "Neutrophils",
+        "55%"
+      ]
+    ]
+  },
+  {
+    "id": "PU13",
+    "area": "Urinalysis",
+    "lessonId": "urine-csf",
+    "topic": "Blood contamination model",
+    "stem": "An adult has peripheral leukocytosis. The laboratory compares its fixed CSF correction with a patient-specific estimate of introduced WBCs using the blood WBC-to-RBC ratio. Which estimate follows the patient-specific model?",
+    "options": [
+      "40 introduced WBC/µL, leaving 12/µL",
+      "16 introduced WBC/µL, leaving 36/µL",
+      "8 introduced WBC/µL, leaving 44/µL",
+      "12 introduced WBC/µL, leaving 40/µL"
+    ],
+    "why": [
+      "20,000 ÷ 4,000,000 = 1 per 200. Multiply by 8,000 to obtain 40 and subtract from 52. This is an estimate only.",
+      "This applies a fixed 1 per 500, ignoring peripheral leukocytosis.",
+      "This applies a fixed 1 per 1,000 instead of the measured ratio.",
+      "These are the correct numbers in reversed roles."
+    ],
+    "sources": [
+      [
+        "Cerebrospinal Fluid Analysis",
+        "https://www.aafp.org/afp/2021/0401/p422"
+      ]
+    ],
+    "table": [
+      [
+        "Count per µL",
+        "Blood",
+        "CSF"
+      ],
+      [
+        "RBC",
+        "4,000,000",
+        "8,000"
+      ],
+      [
+        "WBC",
+        "20,000",
+        "52"
+      ]
+    ]
+  },
+  {
+    "id": "PU14",
+    "area": "Urinalysis",
+    "lessonId": "urine-csf",
+    "topic": "CSF differential",
+    "stem": "An adult presents early in a febrile meningeal illness. Which comment accounts for the apparently discordant CSF findings without prematurely excluding an urgent cause?",
+    "options": [
+      "Early viral and bacterial causes remain possible.",
+      "Neutrophils alone establish bacterial meningitis.",
+      "A preserved glucose ratio excludes bacterial meningitis.",
+      "Protein above 45 mg/dL excludes viral meningitis."
+    ],
+    "why": [
+      "Neutrophil predominance can occur early in viral disease. Use the full clinical and microbiological evaluation.",
+      "The differential overlaps in early disease.",
+      "A ratio of 0.60 does not independently rule it out.",
+      "Viral infection can cause a modest protein rise."
+    ],
+    "sources": [
+      [
+        "Cerebrospinal Fluid Analysis",
+        "https://www.aafp.org/afp/2021/0401/p422"
+      ]
+    ],
+    "table": [
+      [
+        "Measurement",
+        "Result"
+      ],
+      [
+        "CSF WBC",
+        "145/µL"
+      ],
+      [
+        "Neutrophils",
+        "68%"
+      ],
+      [
+        "CSF protein",
+        "78 mg/dL"
+      ],
+      [
+        "CSF glucose",
+        "60 mg/dL"
+      ],
+      [
+        "Serum glucose",
+        "100 mg/dL"
+      ]
+    ]
+  },
+  {
+    "id": "PU15",
+    "area": "Urinalysis",
+    "lessonId": "urine-csf",
+    "topic": "Crystal-positive joints",
+    "stem": "A febrile patient has an acutely inflamed native knee. Synovial fluid contains strongly negatively birefringent needles and 18,000 leukocytes/µL. Under SANJO guidance, which interpretation is most defensible?",
+    "options": [
+      "Urate deposition with infection still possible",
+      "The crystal finding makes bacterial testing unnecessary.",
+      "A count under 25,000 confirms a sterile joint.",
+      "The crystals specifically indicate calcium pyrophosphate disease."
+    ],
+    "why": [
+      "A count below 25,000 reduces probability without eliminating septic arthritis. Crystals can coexist with infection.",
+      "A demonstrated crystal process does not exclude a simultaneous infectious process.",
+      "The cutoff changes probability rather than establishing sterility.",
+      "Strong negative birefringence and needles favor urate."
+    ],
+    "sources": [
+      [
+        "Guideline for management of septic arthritis in native joints (SANJO)",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9901514/"
+      ],
+      [
+        "NEJM · Calcium pyrophosphate deposition disease",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6240444/"
+      ]
+    ]
+  },
+  {
+    "id": "PU16",
+    "area": "Urinalysis",
+    "lessonId": "urine-csf",
+    "topic": "Mixed crystal populations",
+    "stem": "Two distinct crystal populations recur in multiple fields of one synovial specimen. With the long axes parallel to the compensator slow axis, slender needles appear yellow and short rhomboids blue. Both reverse colors after stage rotation. What should be considered?",
+    "options": [
+      "Coexisting urate and calcium pyrophosphate crystals",
+      "Only urate, with all differences explained by orientation",
+      "Only calcium pyrophosphate because all crystals reverse color",
+      "A failed compensator because two colors appear together"
+    ],
+    "why": [
+      "Different signs at the same orientation with corresponding morphologies support two populations. Confirm and report each.",
+      "The long axes were aligned in the same direction before rotation.",
+      "Color reversal occurs with either optical sign. The initial orientation distinguishes them.",
+      "Opposite optical signs can produce different colors simultaneously under one compensator."
+    ],
+    "sources": [
+      [
+        "NEJM · Calcium pyrophosphate deposition disease",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6240444/"
+      ],
+      [
+        "Compensated microscopy · Concurrent gout and pseudogout",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6459035/"
+      ]
+    ]
+  },
+  {
+    "id": "PU17",
+    "area": "Urinalysis",
+    "lessonId": "urine-special",
+    "topic": "Motile cell yield",
+    "stem": "Two complete ejaculates have comparable collection conditions. Use volume × concentration × total motile fraction. Which comparison is correct?",
+    "options": [
+      "A 24 million, B 30 million",
+      "Both have 60 million motile sperm.",
+      "A has 8 million and B has 20 million.",
+      "B has twice the motile yield of A."
+    ],
+    "why": [
+      "A gives 3 × 20 × 0.40 = 24. B gives 1.5 × 40 × 0.50 = 30 million.",
+      "Both contain 60 million total sperm before adjusting for motility.",
+      "These are motile concentrations per mL. Whole-sample totals require volume.",
+      "Twice the concentration is offset by half the volume. B has 1.25 times A’s motile count."
+    ],
+    "sources": [
+      [
+        "Total motile sperm count: a better indicator for the severity of male factor infertility than the WHO sperm classification system.",
+        "https://pubmed.ncbi.nlm.nih.gov/25788568/"
+      ],
+      [
+        "SEMB · Semen Analysis with Strict Morphology, Semen",
+        "https://www.mayocliniclabs.com/test-catalog/Overview/60556"
+      ]
+    ],
+    "table": [
+      [
+        "Measurement",
+        "A",
+        "B"
+      ],
+      [
+        "Volume (mL)",
+        "3.0",
+        "1.5"
+      ],
+      [
+        "Concentration (million/mL)",
+        "20",
+        "40"
+      ],
+      [
+        "Total motility",
+        "40%",
+        "50%"
+      ]
+    ]
+  },
+  {
+    "id": "PU18",
+    "area": "Urinalysis",
+    "lessonId": "urine-special",
+    "topic": "Gestational normalization",
+    "stem": "Two amniotic specimens are tested by the same method. The laboratory reflexes at AFP ≥2.0 multiples of the appropriate gestational median. Which specimen qualifies?",
+    "options": [
+      "Only specimen B",
+      "Only specimen A",
+      "Both specimens",
+      "Neither specimen"
+    ],
+    "why": [
+      "A gives 26 ÷ 16 = 1.625 MoM. B gives 22 ÷ 10 = 2.2 MoM. The lower raw value crosses the threshold.",
+      "Choosing the higher concentration ignores the gestational difference.",
+      "Using the same lower median for both incorrectly flags A.",
+      "Dividing the reference median by the measured value inverts the MoM calculation."
+    ],
+    "sources": [
+      [
+        "AFPA · Alpha-Fetoprotein, Amniotic Fluid",
+        "https://www.mayocliniclabs.com/test-catalog/overview/9950"
+      ]
+    ],
+    "table": [
+      [
+        "AFP (same units)",
+        "A",
+        "B"
+      ],
+      [
+        "Measured",
+        "26",
+        "22"
+      ],
+      [
+        "Matched median",
+        "16",
+        "10"
+      ]
+    ]
+  },
+  {
+    "id": "PU19",
+    "area": "Urinalysis",
+    "lessonId": "urine-special",
+    "topic": "Enzyme replacement",
+    "stem": "A patient already receiving pancreatic enzyme replacement submits a properly collected formed stool. Fecal elastase is 64 µg/g. Which interpretation follows AGA best practice advice?",
+    "options": [
+      "The result supports exocrine insufficiency despite ongoing replacement.",
+      "Treatment makes every fecal elastase result uninterpretable.",
+      "This falls in the indeterminate interval.",
+      "The result directly measures the adequacy of the prescribed dose."
+    ],
+    "why": [
+      "The assay can be performed during replacement. A value below 100 µg/g in an appropriate specimen provides good evidence.",
+      "Ongoing replacement does not automatically invalidate testing.",
+      "Indeterminate values are 100–200 µg/g.",
+      "Fecal elastase evaluates endogenous pancreatic function rather than quantifying the administered dose."
+    ],
+    "sources": [
+      [
+        "AGA Clinical Practice Update on the Epidemiology, Evaluation, and Management of Exocrine Pancreatic Insufficiency: Expert Review.",
+        "https://pubmed.ncbi.nlm.nih.gov/37737818/"
+      ]
+    ]
+  },
+  {
+    "id": "PU20",
+    "area": "Urinalysis",
+    "lessonId": "urine-special",
+    "topic": "Timed fecal fat",
+    "stem": "An adult completes a documented 72-hour stool collection while consuming 110 g fat per day. The laboratory recovers 33 g of fat in total. Which interpretation matches the Mayo timed collection criterion?",
+    "options": [
+      "11 g/day, suggesting malabsorption",
+      "33 g/day, proving a pancreatic cause",
+      "0.46 g/day, within range",
+      "3.7 g/day, within range"
+    ],
+    "why": [
+      "72 hours is three days. 33 ÷ 3 = 11 g/day, above 7 g/day during the specified diet.",
+      "The recovered mass covers three days. Excess excretion alone cannot localize the cause.",
+      "33 ÷ 72 yields grams per hour rather than per day.",
+      "Dividing by the number of days twice artificially lowers excretion."
+    ],
+    "sources": [
+      [
+        "FATF - Overview: Fat, Feces",
+        "https://www.mayocliniclabs.com/test-catalog/Overview/607701"
+      ]
+    ]
+  }
+]

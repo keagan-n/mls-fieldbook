@@ -1,0 +1,1771 @@
+[
+  {
+    "id": "H01",
+    "area": "Hematology",
+    "topic": "Microcytosis",
+    "stem": "An untransfused 12-year-old has mild anemia and no inflammation. Which interpretation fits the index and hemoglobin fractionation?",
+    "options": [
+      "Mentzer index 10.5, β-thalassemia trait",
+      "Mentzer index 10.5, α-thalassemia trait",
+      "Mentzer index 10.5, isolated iron deficiency",
+      "Mentzer index 15.8, β-thalassemia trait"
+    ],
+    "why": [
+      "62 ÷ 5.9 = 10.5. The low pediatric screening index, preserved count and increased HbA₂ together favor β trait.",
+      "The calculation fits, but isolated α trait usually has normal or slightly decreased HbA₂.",
+      "The preserved RBC count, ferritin and raised HbA₂ weigh against isolated iron deficiency.",
+      "The phenotype fits, but MCV divided by the RBC count is 10.5."
+    ],
+    "sources": [
+      [
+        "Thalassemias | Choose the Right Test",
+        "https://arupconsult.com/content/thalassemias"
+      ]
+    ],
+    "level": "Challenge",
+    "table": [
+      [
+        "Test",
+        "Result"
+      ],
+      [
+        "MCV",
+        "62 fL"
+      ],
+      [
+        "RBC",
+        "5.9 × 10⁶/µL (5.9 × 10¹²/L)"
+      ],
+      [
+        "Ferritin",
+        "Normal"
+      ],
+      [
+        "HbA₂",
+        "5.4% (upper limit 3.5%)"
+      ]
+    ]
+  },
+  {
+    "id": "H02",
+    "area": "Hematology",
+    "topic": "Globin genetics",
+    "stem": "One parent carries --/αα and the other carries -α/αα. Assuming ordinary segregation and no additional variants, what is the risk per pregnancy of HbH disease and of deletion of all four α genes, respectively?",
+    "options": [
+      "25% and 0%",
+      "50% and 0%",
+      "25% and 25%",
+      "0% and 25%"
+    ],
+    "why": [
+      "The -- and -α gametes meet with probability ½ × ½ = ¼. The second parent cannot transmit --.",
+      "Only half the offspring inheriting -- also inherit -α. Both events are required.",
+      "A four-gene deletion would require both parents to transmit --.",
+      "Three deletions are possible, but the second parent always transmits at least one functional gene."
+    ],
+    "sources": [
+      [
+        "Thalassemias | Choose the Right Test",
+        "https://arupconsult.com/content/thalassemias"
+      ]
+    ],
+    "level": "Challenge"
+  },
+  {
+    "id": "H03",
+    "area": "Hematology",
+    "topic": "Molecular testing",
+    "stem": "Familial microcytosis persists despite normal iron studies and normal adult HbA₂. The common α-globin deletion panel is negative. Which study directly investigates a nondeletional α-globin variant missed by this panel?",
+    "options": [
+      "Sequence HBA1 and HBA2",
+      "Sequence HBB",
+      "Quantify HbA₂ by an alternate method",
+      "Repeat targeted common-deletion testing"
+    ],
+    "why": [
+      "A targeted panel interrogates specified deletions. Sequencing can identify nondeletion changes in the α genes.",
+      "HBB evaluates the β chain and leaves the suspected α loci unresolved.",
+      "HbA₂ can remain normal in α trait, so repeating the same assay does not address the molecular question.",
+      "The assay excludes only its targets. Broader deletion analysis may still be needed after sequencing."
+    ],
+    "sources": [
+      [
+        "Thalassemias | Choose the Right Test",
+        "https://arupconsult.com/content/thalassemias"
+      ]
+    ],
+    "level": "Foundation"
+  },
+  {
+    "id": "H04",
+    "area": "Hematology",
+    "topic": "Hemolysis",
+    "stem": "Spherocytes are present in an anemic patient with no transfusion history or reported family history. Which mechanism has the most direct support?",
+    "options": [
+      "Antibody-associated red cell destruction",
+      "Inherited membrane instability",
+      "Mechanical fragmentation",
+      "Isolated marrow suppression"
+    ],
+    "why": [
+      "The biochemical pattern indicates hemolysis. IgG on the red cells supports an immune mechanism in this context.",
+      "Spherocytes fit, but an isolated inherited defect would leave the IgG coating unexplained.",
+      "Fragmentation would favor schistocytes and does not account for IgG binding.",
+      "Low production alone fails to explain the combined biochemical evidence of red cell breakdown."
+    ],
+    "sources": [
+      [
+        "Hemolytic Anemias | Choose the Right Test",
+        "https://arupconsult.com/content/hemolytic-anemias"
+      ]
+    ],
+    "level": "Foundation",
+    "table": [
+      [
+        "Test",
+        "Result"
+      ],
+      [
+        "LDH",
+        "Increased"
+      ],
+      [
+        "Indirect bilirubin",
+        "Increased"
+      ],
+      [
+        "Haptoglobin",
+        "Very low"
+      ],
+      [
+        "Direct antiglobulin test",
+        "Strongly positive with anti-IgG"
+      ]
+    ]
+  },
+  {
+    "id": "H05",
+    "area": "Hematology",
+    "topic": "Marrow response",
+    "stem": "Hemoglobin falls after marrow-suppressive therapy. Urine contains hemoglobin without intact RBCs. What best reconciles the findings?",
+    "options": [
+      "Hemolysis with limited marrow compensation",
+      "Isolated hypoproliferation without hemolysis",
+      "Urinary loss of intact erythrocytes",
+      "Hemolysis with brisk compensatory erythropoiesis"
+    ],
+    "why": [
+      "The destruction markers and hemoglobinuria support hemolysis. Suppression can blunt the expected reticulocyte response.",
+      "A low reticulocyte count fits, but urinary hemoglobin and haptoglobin depletion need an explanation.",
+      "Microscopy lacks intact cells, and simple urinary blood loss poorly explains the destruction markers.",
+      "Active destruction fits, but a brisk response would ordinarily raise the absolute reticulocyte count."
+    ],
+    "sources": [
+      [
+        "Hemolytic Anemias | Choose the Right Test",
+        "https://arupconsult.com/content/hemolytic-anemias"
+      ]
+    ],
+    "level": "Challenge",
+    "table": [
+      [
+        "Measurement",
+        "Finding"
+      ],
+      [
+        "LDH",
+        "Rising"
+      ],
+      [
+        "Unconjugated bilirubin",
+        "Rising"
+      ],
+      [
+        "Haptoglobin",
+        "Nearly absent"
+      ],
+      [
+        "Absolute reticulocytes",
+        "Low"
+      ]
+    ]
+  },
+  {
+    "id": "H06",
+    "area": "Hematology",
+    "topic": "Fragment quantitation",
+    "stem": "An adult with thrombocytopenia and biochemical hemolysis has 17 unequivocal fragments among 1,000 red cells. Other shape abnormalities are scant. Which report best reflects the 2021 ICSH interpretation?",
+    "options": [
+      "1.7% schistocytes, suspicious for thrombotic microangiopathy",
+      "0.17% schistocytes, within the adult interval",
+      "1.7% schistocytes, diagnostic of TTP",
+      "1.7% schistocytes, within a 5% adult limit"
+    ],
+    "why": [
+      "17 ÷ 1,000 × 100 = 1.7%. This exceeds 1% in an adult and warrants correlation.",
+      "This moves the decimal one place too far. Seventeen per thousand equals 1.7 per hundred.",
+      "Fragments have multiple causes. They cannot distinguish TTP from other microangiopathies on their own.",
+      "The higher allowance applies to preterm infants, not this adult."
+    ],
+    "sources": [
+      [
+        "ICSH | 2021 Update of the 2012 Recommendations for Identification, Diagnostic Value, and Quantitation of Schistocytes",
+        "https://www.icsh.org/2021-update-of-the-2012-icsh-recommendations-for-schistocytes"
+      ],
+      [
+        "Hemolytic Anemias | Choose the Right Test",
+        "https://arupconsult.com/content/hemolytic-anemias"
+      ]
+    ],
+    "level": "Application"
+  },
+  {
+    "id": "H07",
+    "area": "Hematology",
+    "topic": "Intrinsic pathway",
+    "stem": "An adult has had three operations without unusual bleeding. A factor assay confirms an isolated severe deficiency. Which deficient factor best reconciles the repeated screen and phenotype?",
+    "options": [
+      "XII",
+      "VIII",
+      "IX",
+      "VII"
+    ],
+    "why": [
+      "A contact factor deficiency may markedly prolong aPTT without clinical bleeding.",
+      "Severe VIII deficiency prolongs aPTT but would usually produce a bleeding phenotype.",
+      "Severe IX deficiency also impairs clinical hemostasis, making the operative history less compatible.",
+      "VII deficiency typically prolongs PT with preserved aPTT, the reverse pattern."
+    ],
+    "sources": [
+      [
+        "Prolonged Clotting Time Evaluation | Choose the Right Test",
+        "https://arupconsult.com/content/prolonged-clotting-time-evaluation"
+      ]
+    ],
+    "level": "Challenge",
+    "table": [
+      [
+        "Screen",
+        "Result"
+      ],
+      [
+        "aPTT",
+        "81 s (interval 25–35 s)"
+      ],
+      [
+        "PT",
+        "Normal"
+      ],
+      [
+        "Platelets",
+        "Normal"
+      ]
+    ]
+  },
+  {
+    "id": "H08",
+    "area": "Hematology",
+    "topic": "Extrinsic pathway",
+    "stem": "An asymptomatic adult has isolated PT prolongation on repeat collection. Platelets, fibrinogen and aPTT are normal. Drugs and acquired inhibitors have been excluded. If a single severe factor deficiency explains the screening results, which activity should be low?",
+    "options": [
+      "VII",
+      "V",
+      "X",
+      "XI"
+    ],
+    "why": [
+      "The isolated PT pattern points to the extrinsic pathway and VII.",
+      "A severe common pathway defect should affect both PT and aPTT.",
+      "X participates in the common pathway, so severe deficiency also affects aPTT.",
+      "XI deficiency is associated with prolonged aPTT rather than isolated PT prolongation."
+    ],
+    "sources": [
+      [
+        "Prolonged Clotting Time Evaluation | Choose the Right Test",
+        "https://arupconsult.com/content/prolonged-clotting-time-evaluation"
+      ]
+    ],
+    "level": "Foundation"
+  },
+  {
+    "id": "H09",
+    "area": "Hematology",
+    "topic": "Myeloid neoplasms",
+    "stem": "Persistent left-shifted granulocytosis, basophilia and splenomegaly suggest chronic myeloid leukemia. Marrow chromosome banding failed because no metaphases were available. Which test directly assesses the suspected fusion without requiring metaphases?",
+    "options": [
+      "Interphase FISH for BCR and ABL1",
+      "Conventional chromosome banding of the same failed culture",
+      "Interphase FISH for PML and RARA",
+      "JAK2 V617F mutation analysis"
+    ],
+    "why": [
+      "BCR::ABL1 is the relevant fusion. Interphase FISH can assess the rearrangement without dividing cells.",
+      "The failed culture supplied no metaphases for banding. Interphase nuclei remain useful.",
+      "This method works in interphase, but its probes target a different rearrangement.",
+      "JAK2 testing addresses other myeloproliferative neoplasms and does not identify BCR::ABL1."
+    ],
+    "sources": [
+      [
+        "ARUP · Chronic myeloid leukemia",
+        "https://arupconsult.com/content/chronic-myelogenous-leukemia"
+      ]
+    ],
+    "level": "Foundation"
+  },
+  {
+    "id": "H10",
+    "area": "Hematology",
+    "topic": "Consumptive patterns",
+    "stem": "A critically ill adult develops falling platelets, fragmented red cells, rising LDH and prolongation of both PT and aPTT. Which process can account for the smear and both clotting times without a second disorder?",
+    "options": [
+      "Disseminated intravascular coagulation",
+      "Isolated immune thrombocytopenia",
+      "Isolated mechanical valve hemolysis",
+      "Inherited factor VII deficiency"
+    ],
+    "why": [
+      "DIC can combine fragmentation, platelet consumption and broad coagulation abnormalities. Confirmation requires context and further testing.",
+      "An isolated platelet disorder poorly explains fragmented cells and prolongation of both clotting times.",
+      "Shear can account for the fragments but does not by itself explain the combined coagulation abnormalities.",
+      "VII deficiency can prolong PT but leaves the aPTT, fragmentation and falling platelets unexplained."
+    ],
+    "sources": [
+      [
+        "Prolonged Clotting Time Evaluation | Choose the Right Test",
+        "https://arupconsult.com/content/prolonged-clotting-time-evaluation"
+      ],
+      [
+        "Hemolytic Anemias | Choose the Right Test",
+        "https://arupconsult.com/content/hemolytic-anemias"
+      ]
+    ],
+    "level": "Application"
+  },
+  {
+    "id": "H11",
+    "area": "Hematology",
+    "topic": "Platelet adhesion",
+    "stem": "A child with mucosal bleeding has giant platelets and thrombocytopenia. In a technically adequate study the ristocetin response is absent but responses to ADP and collagen are preserved. Plasma VWF studies are normal. Which defect fits?",
+    "options": [
+      "Reduced GPIb/IX/V expression",
+      "Absent GPIIb/IIIa expression",
+      "Deficient dense granule content",
+      "Loss of platelet α granules"
+    ],
+    "why": [
+      "The GPIb complex binds VWF. Loss of this interaction explains the selective failure of ristocetin-mediated agglutination in Bernard-Soulier syndrome.",
+      "Glanzmann typically preserves ristocetin response.",
+      "This secretion defect affects secondary waves.",
+      "Loss of α granules suggests gray platelet syndrome. It does not characteristically abolish only the ristocetin response."
+    ],
+    "sources": [
+      [
+        "Functional Platelet Disorders",
+        "https://arupconsult.com/content/functional-platelet-disorders"
+      ]
+    ],
+    "level": "Application"
+  },
+  {
+    "id": "H12",
+    "area": "Hematology",
+    "topic": "Platelet aggregation",
+    "stem": "Lifelong mucosal bleeding accompanies normal platelet morphology and fibrinogen. Aggregation is absent with collagen, ADP and epinephrine but preserved with ristocetin. Which disorder fits?",
+    "options": [
+      "Glanzmann thrombasthenia",
+      "Bernard-Soulier syndrome",
+      "Gray platelet syndrome",
+      "Afibrinogenemia"
+    ],
+    "why": [
+      "Preserved adhesion with broad aggregation failure suggests GPIIb/IIIa dysfunction.",
+      "Its selective ristocetin defect reverses this pattern.",
+      "Large pale platelets would be expected.",
+      "This mimic conflicts with normal fibrinogen."
+    ],
+    "sources": [
+      [
+        "Functional Platelet Disorders",
+        "https://arupconsult.com/content/functional-platelet-disorders"
+      ]
+    ],
+    "level": "Foundation"
+  },
+  {
+    "id": "H13",
+    "area": "Hematology",
+    "topic": "Platelet secretion",
+    "stem": "With medication effects excluded, a patient lacks secondary ADP and epinephrine waves and releases little ATP. Which test distinguishes missing dense granules from impaired release of existing granules?",
+    "options": [
+      "Whole-mount platelet electron microscopy",
+      "Repeat ATP release measurement",
+      "GPIb receptor quantitation",
+      "Routine platelet count"
+    ],
+    "why": [
+      "Direct enumeration shows whether granules are present.",
+      "Low release still fits either mechanism.",
+      "This evaluates adhesion rather than granule stores.",
+      "Dense granule deficiency can occur with normal counts."
+    ],
+    "sources": [
+      [
+        "Functional Platelet Disorders",
+        "https://arupconsult.com/content/functional-platelet-disorders"
+      ]
+    ],
+    "level": "Challenge"
+  },
+  {
+    "id": "H14",
+    "area": "Hematology",
+    "topic": "Platelet morphology",
+    "stem": "A family has lifelong bleeding and macrothrombocytopenia. Platelets appear gray and nearly agranular. GPIb expression and ristocetin response are preserved. Which diagnosis fits?",
+    "options": [
+      "Gray platelet syndrome",
+      "Bernard-Soulier syndrome",
+      "Wiskott-Aldrich syndrome",
+      "Isolated delta storage pool deficiency"
+    ],
+    "why": [
+      "Large pale granule-poor platelets with low counts are characteristic.",
+      "Large platelets fit but preserved ristocetin function argues against it.",
+      "Platelets are typically unusually small.",
+      "Routine size and count are generally normal."
+    ],
+    "sources": [
+      [
+        "Functional Platelet Disorders",
+        "https://arupconsult.com/content/functional-platelet-disorders"
+      ]
+    ],
+    "level": "Application"
+  },
+  {
+    "id": "H15",
+    "area": "Hematology",
+    "topic": "VWF interpretation",
+    "stem": "Which activity-to-antigen ratio and interpretation fit this reproducible baseline von Willebrand factor pattern before subtyping?",
+    "options": [
+      "Ratio 0.30, disproportionate functional loss",
+      "Ratio 0.30, proportional quantitative loss",
+      "Ratio 3.33, excess activity",
+      "Ratio 0.70, borderline"
+    ],
+    "why": [
+      "18 ÷ 60 = 0.30. Activity falls far more than quantity, suggesting a qualitative defect.",
+      "Proportional reductions keep the ratio nearer one.",
+      "60 ÷ 18 reverses the calculation.",
+      "1 − 0.30 measures fractional loss instead of residual activity divided by antigen."
+    ],
+    "sources": [
+      [
+        "Von Willebrand Disease - VWD",
+        "https://arupconsult.com/content/von-willebrand-disease"
+      ]
+    ],
+    "level": "Application",
+    "table": [
+      [
+        "Assay",
+        "Result (IU/dL)"
+      ],
+      [
+        "VWF platelet-binding activity",
+        "18"
+      ],
+      [
+        "VWF antigen",
+        "60"
+      ]
+    ]
+  },
+  {
+    "id": "H16",
+    "area": "Hematology",
+    "topic": "VWF subtyping",
+    "stem": "A patient has reduced VWF activity relative to antigen, loss of large multimers and enhanced low-dose ristocetin responsiveness. Which pair remains difficult to separate with these data?",
+    "options": [
+      "Type 2B and platelet-type VWD",
+      "Type 1 and type 3",
+      "Type 2A and type 1",
+      "Type 2N and hemophilia A"
+    ],
+    "why": [
+      "Both can show enhanced low-dose responses and loss of large multimers.",
+      "Quantitative depletion fails to explain hyperresponsiveness.",
+      "2A can lose large multimers but lacks typical low-dose enhancement.",
+      "These enter the differential with disproportionate factor VIII reduction."
+    ],
+    "sources": [
+      [
+        "Von Willebrand Disease - VWD",
+        "https://arupconsult.com/content/von-willebrand-disease"
+      ]
+    ],
+    "level": "Challenge"
+  },
+  {
+    "id": "H17",
+    "area": "Hematology",
+    "topic": "Factor stabilization",
+    "stem": "Markedly low FVIII coexists with appreciable VWF antigen and near-proportional platelet-binding activity. Which assay specifically tests a VWF-mediated mimic of hemophilia A?",
+    "options": [
+      "VWF binding to FVIII",
+      "Low-dose ristocetin testing",
+      "Repeat VWF antigen",
+      "Multimer sizing"
+    ],
+    "why": [
+      "Defective stabilization in type 2N can lower FVIII despite preserved platelet binding.",
+      "This probes exaggerated platelet interaction.",
+      "Quantity cannot establish FVIII binding.",
+      "Normal size distribution does not ensure functional FVIII binding."
+    ],
+    "sources": [
+      [
+        "Von Willebrand Disease - VWD",
+        "https://arupconsult.com/content/von-willebrand-disease"
+      ]
+    ],
+    "level": "Challenge"
+  },
+  {
+    "id": "H18",
+    "area": "Hematology",
+    "topic": "Preanalytical context",
+    "stem": "A patient with lifelong heavy menstrual bleeding has normal VWF results during febrile inflammation. Earlier values were borderline low. Which interpretation is defensible?",
+    "options": [
+      "Repeat VWF studies after recovery to assess baseline activity.",
+      "Use the febrile sample to rule out mild quantitative deficiency.",
+      "Assign type 1 from the earlier borderline antigen value.",
+      "Assign type 2 from the change between samples."
+    ],
+    "why": [
+      "Inflammation can elevate VWF transiently, masking mild deficiency. Repeat testing in the baseline state can clarify the discrepancy.",
+      "Mild disease can yield normal values intermittently.",
+      "Mild reductions require clinical and functional correlation.",
+      "Subtype assignment needs functional evidence beyond temporal variation."
+    ],
+    "sources": [
+      [
+        "Von Willebrand Disease - VWD",
+        "https://arupconsult.com/content/von-willebrand-disease"
+      ]
+    ],
+    "level": "Application"
+  },
+  {
+    "id": "H19",
+    "area": "Hematology",
+    "topic": "Clinical probability",
+    "stem": "There is no thrombosis, skin necrosis or acute systemic reaction. Infection is a possible but unproven alternative. What is the 4Ts score?",
+    "options": [
+      "5, intermediate",
+      "4, intermediate",
+      "6, high",
+      "3, low"
+    ],
+    "why": [
+      "A fall of (240 − 96) / 240 = 60% with nadir ≥20 earns 2. Clear day 7 onset adds 2, no thrombotic sequelae adds 0 and a possible alternative adds 1. Total 5 is intermediate.",
+      "A possible alternative earns one point. Zero requires a definite explanation.",
+      "Two points for other causes require no apparent competing explanation.",
+      "A score of 3 would omit the two timing points despite clear day 7 onset."
+    ],
+    "sources": [
+      [
+        "Heparin-Induced Thrombocytopenia - HIT",
+        "https://arupconsult.com/content/heparin-induced-thrombocytopenia"
+      ]
+    ],
+    "level": "Challenge",
+    "table": [
+      [
+        "Heparin exposure",
+        "Platelets (× 10³/µL or × 10⁹/L)"
+      ],
+      [
+        "Days 1–6",
+        "Stable at 240"
+      ],
+      [
+        "Day 7",
+        "First decline to 158"
+      ],
+      [
+        "Day 8",
+        "Nadir of 96"
+      ]
+    ]
+  },
+  {
+    "id": "H20",
+    "area": "Hematology",
+    "topic": "Antibody function",
+    "stem": "A postoperative patient has intermediate HIT probability and weakly positive PF4–heparin IgG immunoassay. Which follow-up directly tests whether the antibodies activate donor platelets?",
+    "options": [
+      "Serotonin release assay",
+      "Repeat PF4 IgG ELISA",
+      "Serial platelet counts",
+      "Broader antibody immunoassay"
+    ],
+    "why": [
+      "The functional assay tests antibody-mediated platelet activation.",
+      "Reproducible binding alone cannot establish activation.",
+      "Counts track evolution without identifying the mechanism.",
+      "Including more isotypes still measures binding."
+    ],
+    "sources": [
+      [
+        "Heparin-Induced Thrombocytopenia - HIT",
+        "https://arupconsult.com/content/heparin-induced-thrombocytopenia"
+      ]
+    ],
+    "level": "Foundation"
+  },
+  {
+    "id": "H21",
+    "area": "Hematology",
+    "topic": "Consumption scoring",
+    "stem": "Apply the classic ISTH overt DIC scoring system with qualitative fibrin marker categories. What is the result for this septic patient?",
+    "options": [
+      "5, compatible with overt DIC",
+      "4, below threshold",
+      "6, compatible with overt DIC",
+      "7, compatible with overt DIC"
+    ],
+    "why": [
+      "Platelets below 50 add 2, a moderate marker rise adds 2, fibrinogen above 1 adds 0 and PT prolongation of 3–6 seconds adds 1. Total 5 is compatible with overt DIC under this historical rubric.",
+      "Moderate D-dimer increase contributes two points, not one.",
+      "Fibrinogen above 1 g/L adds no point.",
+      "Neither the strongest marker rise nor PT prolongation over six seconds applies."
+    ],
+    "sources": [
+      [
+        "Disseminated Intravascular Coagulation - DIC",
+        "https://arupconsult.com/content/disseminated-intravascular-coagulation"
+      ],
+      [
+        "Updated definition and scoring of disseminated intravascular coagulation in 2025: communication from the ISTH SSC Subcommittee on Disseminated Intravascular Coagulation.",
+        "https://pubmed.ncbi.nlm.nih.gov/40216223/"
+      ]
+    ],
+    "level": "Challenge",
+    "table": [
+      [
+        "Test",
+        "Finding"
+      ],
+      [
+        "Platelets",
+        "42,000/µL (42 × 10⁹/L)"
+      ],
+      [
+        "D-dimer",
+        "Moderate increase by local criteria"
+      ],
+      [
+        "Fibrinogen",
+        "180 mg/dL (1.8 g/L)"
+      ],
+      [
+        "PT",
+        "4 seconds above control"
+      ]
+    ]
+  },
+  {
+    "id": "H22",
+    "area": "Hematology",
+    "topic": "Microangiopathy",
+    "stem": "An adult with schistocytes and thrombocytopenia has renal injury and recent diarrhea. Pretreatment plasma ADAMTS13 activity is 3% with a neutralizing inhibitor. Which diagnosis best fits?",
+    "options": [
+      "Immune-mediated TTP",
+      "Congenital TTP",
+      "Shiga toxin-associated HUS",
+      "Complement-mediated HUS"
+    ],
+    "why": [
+      "Severe deficiency plus neutralizing antibody strongly supports acquired inhibition.",
+      "Severe deficiency fits but the inhibitor favors an acquired cause.",
+      "Diarrhea does not outweigh enzyme-specific inhibition.",
+      "Kidney injury alone cannot explain this inhibitor."
+    ],
+    "sources": [
+      [
+        "Thrombotic Microangiopathies - Thrombotic Thrombocytopenic Purpura and Hemolytic Uremic Syndrome",
+        "https://arupconsult.com/content/thrombotic-microangiopathies"
+      ]
+    ],
+    "level": "Foundation"
+  },
+  {
+    "id": "H23",
+    "area": "Hematology",
+    "topic": "Specimen timing",
+    "stem": "A patient with suspected TTP is about to receive plasma exchange. The laboratory needs an ADAMTS13 activity result representative of the presenting illness, with reflex inhibitor testing. Which collection plan is best?",
+    "options": [
+      "Draw plasma immediately before the first exchange and send promptly.",
+      "Collect after the first exchange to reduce antibody interference.",
+      "Collect midway through the first replacement infusion.",
+      "Submit a postexchange sample corrected for replacement volume."
+    ],
+    "why": [
+      "Collect before exchange without delaying urgent treatment. Replacement plasma can raise measured activity and dilute the inhibitor.",
+      "Removing inhibitor and supplying enzyme obscure the original abnormality.",
+      "A midprocedure sample already contains replacement ADAMTS13 and may underestimate the inhibitor.",
+      "A simple volume adjustment cannot reconstruct initial enzyme activity and inhibitor effects after exchange."
+    ],
+    "sources": [
+      [
+        "Thrombotic Microangiopathies - Thrombotic Thrombocytopenic Purpura and Hemolytic Uremic Syndrome",
+        "https://arupconsult.com/content/thrombotic-microangiopathies"
+      ]
+    ],
+    "level": "Application"
+  },
+  {
+    "id": "H24",
+    "area": "Hematology",
+    "topic": "Antiphospholipid antibodies",
+    "stem": "A patient with thrombosis has qualifying anticardiolipin IgG results at weeks 0 and 8. Which additional result would satisfy the conventional laboratory persistence interval for this marker?",
+    "options": [
+      "Qualifying anticardiolipin IgG in a new sample at week 14",
+      "Qualifying anticardiolipin IgG in a new sample at week 10",
+      "Positive lupus anticoagulant in a new sample at week 14",
+      "Concordant anticardiolipin IgG on the stored week 0 aliquot tested at week 14"
+    ],
+    "why": [
+      "The new sample is 14 weeks after baseline, exceeding the minimum 12 weeks for the same marker. This addresses persistence only.",
+      "Ten weeks from baseline remains too short even with three positive tests.",
+      "A different marker cannot establish anticardiolipin persistence.",
+      "Reproducibility cannot demonstrate persistence over time."
+    ],
+    "sources": [
+      [
+        "Antiphospholipid Syndrome - APS",
+        "https://arupconsult.com/content/antiphospholipid-syndrome"
+      ]
+    ],
+    "level": "Foundation"
+  },
+  {
+    "id": "H25",
+    "area": "Hematology",
+    "topic": "Assay interference",
+    "stem": "A clot-based lupus anticoagulant panel becomes positive after anticoagulation starts. Solid-phase anticardiolipin and anti-β₂GPI assays are negative. Which conclusion is safest?",
+    "options": [
+      "Check anticoagulant exposure and assay susceptibility before interpreting.",
+      "Use negative solid-phase results to exclude lupus anticoagulant.",
+      "Interpret the clotting result as an underestimate of inhibitor strength.",
+      "Use this single sample to document persistent antibody positivity."
+    ],
+    "why": [
+      "Anticoagulants can distort clot testing in either direction. Review timing and method.",
+      "The three marker groups can disagree.",
+      "False positives are also possible.",
+      "Persistence requires retesting at least 12 weeks apart."
+    ],
+    "sources": [
+      [
+        "Antiphospholipid Syndrome - APS",
+        "https://arupconsult.com/content/antiphospholipid-syndrome"
+      ]
+    ],
+    "level": "Challenge"
+  },
+  {
+    "id": "H26",
+    "area": "Hematology",
+    "topic": "Erythrocytosis",
+    "stem": "Sustained erythrocytosis and low erythropoietin prompt evaluation for polycythemia vera. A targeted JAK2 V617F assay is negative. Which focused reflex addresses a recognized alternative driver in this phenotype?",
+    "options": [
+      "JAK2 exon 12 testing",
+      "CALR",
+      "MPL",
+      "Repeat the identical V617F assay"
+    ],
+    "why": [
+      "A V617F-specific assay misses exon 12 variants linked to polycythemia vera.",
+      "This reflex is more useful in thrombocythemia or myelofibrosis.",
+      "MPL is another driver sought in platelet-predominant or fibrotic disease.",
+      "With adequate analytical quality, repeating the same target cannot detect another exon."
+    ],
+    "sources": [
+      [
+        "Myeloproliferative Neoplasms - MPNs",
+        "https://arupconsult.com/content/myeloproliferative-neoplasms"
+      ]
+    ],
+    "level": "Application"
+  },
+  {
+    "id": "H27",
+    "area": "Hematology",
+    "topic": "Clonal thrombocytosis",
+    "stem": "Persistent thrombocytosis with atypical megakaryocytes remains unexplained. BCR::ABL1, JAK2 V617F, CALR and MPL testing is negative. Which additional study is most likely to identify another somatic variant supporting clonality?",
+    "options": [
+      "Expanded myeloid sequencing panel",
+      "A second assay restricted to JAK2 V617F",
+      "Platelet aggregation studies",
+      "Reticulin staining of a marrow core"
+    ],
+    "why": [
+      "A broader panel may identify somatic variants supporting clonality in a triple-negative presentation. Classification still requires marrow and clinical correlation.",
+      "A second targeted assay could detect a missed V617F but does not address a different driver.",
+      "They characterize function rather than a shared somatic variant.",
+      "Fibrosis grading answers a structural question rather than testing genetic clonality."
+    ],
+    "sources": [
+      [
+        "Myeloproliferative Neoplasms - MPNs",
+        "https://arupconsult.com/content/myeloproliferative-neoplasms"
+      ]
+    ],
+    "level": "Challenge"
+  },
+  {
+    "id": "H28",
+    "area": "Hematology",
+    "topic": "Marrow fibrosis",
+    "stem": "A patient previously diagnosed with essential thrombocythemia develops splenomegaly and anemia. The aspirate is scant. Which specimen and stain combination directly grades suspected marrow fibrosis?",
+    "options": [
+      "Core biopsy with reticulin and trichrome",
+      "Aspirate with iron stain",
+      "Peripheral blood with Wright stain",
+      "Core biopsy with iron stain"
+    ],
+    "why": [
+      "The core preserves marrow architecture, allowing fibrosis assessment.",
+      "This evaluates storage iron and ring sideroblasts.",
+      "Circulating changes may suggest progression but cannot grade marrow stroma.",
+      "The specimen preserves architecture but iron staining does not demonstrate the requested fibers."
+    ],
+    "sources": [
+      [
+        "Myeloproliferative Neoplasms - MPNs",
+        "https://arupconsult.com/content/myeloproliferative-neoplasms"
+      ]
+    ],
+    "level": "Foundation"
+  },
+  {
+    "id": "H29",
+    "area": "Hematology",
+    "topic": "Driver specificity",
+    "stem": "A patient with JAK2 V617F has high platelets, mild erythrocytosis and splenomegaly. Which interpretation belongs in a report before marrow morphology is available?",
+    "options": [
+      "A shared driver supports a myeloproliferative process pending classification.",
+      "The mutation establishes polycythemia vera despite the platelet predominance.",
+      "The mutation establishes fibrotic-stage primary myelofibrosis.",
+      "The platelet count establishes essential thrombocythemia in this mutation carrier."
+    ],
+    "why": [
+      "PV, ET and primary myelofibrosis can all carry V617F. Blood values, marrow features and other criteria help separate them.",
+      "Its high frequency in PV does not confer exclusivity.",
+      "Fibrosis requires tissue assessment.",
+      "Several JAK2-positive neoplasms can raise the platelet count. This feature does not uniquely identify ET."
+    ],
+    "sources": [
+      [
+        "Myeloproliferative Neoplasms - MPNs",
+        "https://arupconsult.com/content/myeloproliferative-neoplasms"
+      ]
+    ],
+    "level": "Application"
+  },
+  {
+    "id": "H30",
+    "area": "Hematology",
+    "topic": "Clonal B-cell count",
+    "stem": "An asymptomatic adult has stable findings over six months. There is no adenopathy, organomegaly, other tissue disease or cytopenia. Which classification and clonal count fit?",
+    "options": [
+      "Monoclonal B-cell lymphocytosis at 3.6 × 10⁹/L",
+      "CLL at 8 × 10⁹/L",
+      "SLL at 3.6 × 10⁹/L",
+      "Reactive lymphocytosis without a clone"
+    ],
+    "why": [
+      "8 × 0.45 = 3.6. The clone is below five without tissue involvement.",
+      "Total lymphocytes include nonclonal populations.",
+      "The count fits but tissue involvement is absent.",
+      "Flow has detected a discrete clonal population."
+    ],
+    "sources": [
+      [
+        "Chronic Lymphocytic Leukemia - CLL",
+        "https://arupconsult.com/content/chronic-lymphocytic-leukemia"
+      ]
+    ],
+    "level": "Challenge",
+    "table": [
+      [
+        "Finding",
+        "Result"
+      ],
+      [
+        "Absolute lymphocyte count",
+        "8,000/µL (8 × 10⁹/L)"
+      ],
+      [
+        "CLL-like B-cell clone",
+        "45% of lymphocytes"
+      ]
+    ]
+  },
+  {
+    "id": "H31",
+    "area": "Hematology",
+    "topic": "Lymphoid tissue",
+    "stem": "A CLL-phenotype blood clone measures 2 × 10⁹/L (2,000/µL) in an adult with progressive adenopathy. Cytopenias are absent. Which approach best distinguishes SLL from incidental monoclonal B-cell lymphocytosis?",
+    "options": [
+      "Excisional or core biopsy of an enlarged node",
+      "Repeat peripheral blood clone quantitation",
+      "Peripheral blood total leukocyte count",
+      "IGHV sequence analysis"
+    ],
+    "why": [
+      "Low circulating clonal counts can accompany nodal SLL. Tissue histology and immunophenotyping establish whether the node is involved.",
+      "Even a consistently low blood clone count cannot demonstrate or exclude nodal involvement.",
+      "The relevant circulating population is the clonal B-cell count.",
+      "Mutation status informs prognosis but does not demonstrate nodal involvement."
+    ],
+    "sources": [
+      [
+        "Chronic Lymphocytic Leukemia - CLL",
+        "https://arupconsult.com/content/chronic-lymphocytic-leukemia"
+      ]
+    ],
+    "level": "Application"
+  },
+  {
+    "id": "H32",
+    "area": "Hematology",
+    "topic": "Mature B-cell neoplasms",
+    "stem": "Blood contains a CD5-positive clonal B-cell population with atypical CD23 expression. Which finding most strongly redirects a provisional CLL workup toward mantle cell lymphoma?",
+    "options": [
+      "IGH::CCND1 by directed FISH",
+      "Kappa light chain restriction",
+      "CD19 positivity",
+      "Unmutated IGHV"
+    ],
+    "why": [
+      "In this differential the t(11;14) fusion supports mantle cell lymphoma.",
+      "Restriction supports clonality in either disease.",
+      "Both are B-cell neoplasms.",
+      "This has prognostic implications within CLL without establishing mantle cell lymphoma."
+    ],
+    "sources": [
+      [
+        "Chronic Lymphocytic Leukemia - CLL",
+        "https://arupconsult.com/content/chronic-lymphocytic-leukemia"
+      ]
+    ],
+    "level": "Application"
+  },
+  {
+    "id": "H33",
+    "area": "Hematology",
+    "topic": "Molecular prognosis",
+    "stem": "A CLL report documents light-chain restriction and a normal 17p FISH result. The clinician requests direct assessment of somatic hypermutation of the clonal immunoglobulin variable region. Which study answers that question?",
+    "options": [
+      "IGHV sequence analysis",
+      "Repeat 17p FISH",
+      "Quantitative CD5 flow cytometry",
+      "Serum light-chain ratio"
+    ],
+    "why": [
+      "Sequence comparison determines the clone’s IGHV mutation status.",
+      "This looks for a chromosomal deletion at another locus.",
+      "Surface expression does not measure variable region sequence divergence.",
+      "Protein concentration cannot reveal the clonal heavy-chain nucleotide sequence."
+    ],
+    "sources": [
+      [
+        "Chronic Lymphocytic Leukemia - CLL",
+        "https://arupconsult.com/content/chronic-lymphocytic-leukemia"
+      ]
+    ],
+    "level": "Foundation"
+  },
+  {
+    "id": "H34",
+    "area": "Hematology",
+    "topic": "AML genetics",
+    "stem": "Marrow contains 42% myeloid blasts. Cytogenetics detects inv(16)(p13.1q22), but the molecular requisition lists RUNX1::RUNX1T1. Which target best matches the chromosome finding?",
+    "options": [
+      "CBFB::MYH11",
+      "RUNX1::RUNX1T1",
+      "PML::RARA",
+      "DEK::NUP214"
+    ],
+    "why": [
+      "The specified chromosome 16 inversion joins these genes.",
+      "This corresponds to t(8;21).",
+      "This is typically associated with t(15;17).",
+      "This corresponds to t(6;9)."
+    ],
+    "sources": [
+      [
+        "Acute Myeloid Leukemia - AML",
+        "https://arupconsult.com/content/acute-myeloid-leukemia"
+      ]
+    ],
+    "level": "Foundation"
+  },
+  {
+    "id": "H35",
+    "area": "Hematology",
+    "topic": "Residual disease",
+    "stem": "An AML patient had t(8;21) at diagnosis. After therapy, few blasts remain by morphology. Which approach specifically quantifies the original fusion transcript at low levels?",
+    "options": [
+      "Quantitative RT-PCR for RUNX1::RUNX1T1",
+      "Quantitative RT-PCR for CBFB::MYH11",
+      "Repeat blast percentage",
+      "Interphase FISH for PML::RARA"
+    ],
+    "why": [
+      "The baseline rearrangement identifies this transcript for molecular monitoring.",
+      "This target fits a chromosome 16 rearrangement.",
+      "Morphology does not measure transcript abundance.",
+      "The probe addresses a different fusion and detects DNA rather than transcript levels."
+    ],
+    "sources": [
+      [
+        "Acute Myeloid Leukemia - AML",
+        "https://arupconsult.com/content/acute-myeloid-leukemia"
+      ],
+      [
+        "Detection and Quantification of Acute Myeloid Leukemia-Associated Fusion Transcripts.",
+        "https://pubmed.ncbi.nlm.nih.gov/28735486/"
+      ]
+    ],
+    "level": "Application"
+  },
+  {
+    "id": "H36",
+    "area": "Hematology",
+    "topic": "Promyelocytic differentiation",
+    "stem": "A marrow with abnormal promyelocytes shows t(15;17), but the automated report labels it AML with BCR::ABL1. Which fusion best fits the chromosome finding and warrants urgent confirmation?",
+    "options": [
+      "PML::RARA",
+      "BCR::ABL1",
+      "DEK::NUP214",
+      "CBFB::MYH11"
+    ],
+    "why": [
+      "The chromosome pair and morphology suggest PML::RARA. Suspected APL is an emergency requiring immediate escalation and prompt genetic confirmation.",
+      "BCR::ABL1 classically involves chromosomes 9 and 22.",
+      "That entity is associated with chromosomes 6 and 9.",
+      "CBFB::MYH11 usually corresponds to inv(16) or t(16;16), rather than the reported t(15;17)."
+    ],
+    "sources": [
+      [
+        "Acute Myeloid Leukemia - AML",
+        "https://arupconsult.com/content/acute-myeloid-leukemia"
+      ],
+      [
+        "Management of acute promyelocytic leukemia: updated recommendations from an expert panel of the European LeukemiaNet",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6509567/"
+      ]
+    ],
+    "level": "Foundation"
+  },
+  {
+    "id": "H37",
+    "area": "Hematology",
+    "topic": "Cryptic rearrangements",
+    "stem": "A child with B-ALL has an apparently normal karyotype. A cryptic ETV6::RUNX1 rearrangement remains suspected. Which test directly addresses the unresolved cytogenetic question?",
+    "options": [
+      "Interphase FISH with ETV6 and RUNX1 probes",
+      "Repeat the same banded karyotype",
+      "BCR::ABL1 transcript quantitation",
+      "Flow cytometric blast enumeration"
+    ],
+    "why": [
+      "Targeted probes can reveal a lesion hidden by routine banding.",
+      "A cryptic lesion may remain below banding resolution.",
+      "This targets a different gene pair.",
+      "Cell phenotype and number cannot directly identify that fusion."
+    ],
+    "sources": [
+      [
+        "Acute Lymphoblastic Leukemia - ALL",
+        "https://arupconsult.com/content/acute-lymphoblastic-leukemia"
+      ]
+    ],
+    "level": "Application"
+  },
+  {
+    "id": "H38",
+    "area": "Hematology",
+    "topic": "Genomic methods",
+    "stem": "An ALL specimen fails metaphase analysis. A copy-number microarray detects a focal deletion but no other changes. What important limitation belongs in the interpretation?",
+    "options": [
+      "A balanced exchange can leave copy number unchanged.",
+      "The focal loss establishes the identity of a fusion partner.",
+      "A failed metaphase culture also invalidates DNA copy-number testing.",
+      "Preserved copy number elsewhere excludes recurrent fusion genes."
+    ],
+    "why": [
+      "Balanced exchanges can preserve copy number. Fusion-directed testing remains relevant.",
+      "A deletion is a net loss of material.",
+      "It can use extracted DNA even when metaphase studies fail.",
+      "Fusion partners can rearrange without a measurable gain or loss."
+    ],
+    "sources": [
+      [
+        "Acute Lymphoblastic Leukemia - ALL",
+        "https://arupconsult.com/content/acute-lymphoblastic-leukemia"
+      ]
+    ],
+    "level": "Application"
+  },
+  {
+    "id": "H39",
+    "area": "Hematology",
+    "topic": "Specimen selection",
+    "stem": "A newly diagnosed B-ALL patient has 76% marrow lymphoblasts but virtually none in blood. A cellular sequencing panel is validated on marrow aspirate or peripheral blood with at least 10% blasts. Which specimen is most likely to characterize the presenting clone?",
+    "options": [
+      "Representative diagnostic marrow aspirate",
+      "Large-volume peripheral blood sample at diagnosis",
+      "Remission marrow with undetectable blasts",
+      "Cell-free serum separated at diagnosis"
+    ],
+    "why": [
+      "The marrow contains abundant target cells for the validated assay.",
+      "Volume cannot reliably compensate for minimal circulating disease.",
+      "Removing disease before characterization may eliminate the target.",
+      "That substitutes an unvalidated matrix with uncertain target recovery."
+    ],
+    "sources": [
+      [
+        "Acute Lymphoblastic Leukemia - ALL",
+        "https://arupconsult.com/content/acute-lymphoblastic-leukemia"
+      ]
+    ],
+    "level": "Application"
+  },
+  {
+    "id": "H40",
+    "area": "Hematology",
+    "topic": "Monoclonal protein typing",
+    "stem": "A patient with anemia and rouleaux has a narrow serum electrophoresis peak. Which additional method determines whether the peak contains IgG kappa or IgG lambda?",
+    "options": [
+      "Serum immunofixation",
+      "Total IgG concentration",
+      "Repeat peak densitometry",
+      "Serum free light-chain ratio"
+    ],
+    "why": [
+      "Heavy-chain and light-chain antisera characterize the discrete protein.",
+      "Both monoclonal and polyclonal IgG contribute.",
+      "Peak area estimates amount rather than light-chain identity.",
+      "Unbound chains do not directly identify the light chain on the intact peak."
+    ],
+    "sources": [
+      [
+        "Plasma Cell Dyscrasias",
+        "https://arupconsult.com/content/plasma-cell-dyscrasias"
+      ]
+    ],
+    "level": "Foundation"
+  },
+  {
+    "id": "H41",
+    "area": "Hematology",
+    "topic": "Plasma cell screening",
+    "stem": "Patients with suspected monoclonal gammopathy may undergo serum protein electrophoresis despite a normal free light-chain ratio. Which finding could explain a discrete electrophoretic peak in that setting?",
+    "options": [
+      "Intact monoclonal IgG with little excess free light chain",
+      "Proportional polyclonal increases across many immunoglobulins",
+      "A marked isolated free κ excess with unchanged free λ",
+      "An absent immunoglobulin fraction from severe hypogammaglobulinemia"
+    ],
+    "why": [
+      "A clone can produce intact immunoglobulin without enough unbound chain excess to distort the free light-chain ratio.",
+      "A broad distribution of polyclonal proteins usually produces diffuse elevation rather than a narrow peak.",
+      "An isolated free κ excess would increase the κ/λ ratio.",
+      "A missing fraction explains a reduced background but does not itself supply a discrete peak."
+    ],
+    "sources": [
+      [
+        "Plasma Cell Dyscrasias",
+        "https://arupconsult.com/content/plasma-cell-dyscrasias"
+      ]
+    ],
+    "level": "Challenge"
+  },
+  {
+    "id": "H42",
+    "area": "Hematology",
+    "topic": "Low-abundance proteins",
+    "stem": "Clinical findings suggest AL amyloidosis but routine serum electrophoresis has no discrete spike. Which expansion best addresses small circulating and urinary monoclonal proteins?",
+    "options": [
+      "Serum and urine immunofixation, urine electrophoresis and serum free light chains",
+      "Serum total protein, albumin and calculated globulin",
+      "Serum quantitative immunoglobulins and urine total protein",
+      "Repeat serum electrophoresis and a routine urine dipstick"
+    ],
+    "why": [
+      "Small monoclonal proteins can escape routine serum electrophoresis. Immunofixation in both matrices and free light-chain testing add complementary detection. Finding a monoclonal protein alone does not establish the type of amyloid present.",
+      "A small clone can leave aggregate protein concentrations unremarkable.",
+      "Concentration measurements cannot establish clonality or type a small monoclonal band.",
+      "Repeating the same serum method does not improve sensitivity, and a dipstick does not type urinary light chains."
+    ],
+    "sources": [
+      [
+        "Plasma Cell Dyscrasias",
+        "https://arupconsult.com/content/plasma-cell-dyscrasias"
+      ]
+    ],
+    "level": "Application"
+  },
+  {
+    "id": "H43",
+    "area": "Hematology",
+    "topic": "Lipemic interference",
+    "stem": "Marked lipemia is visible. Cell counts agree with the smear and red cell clumps are absent. Which derived result and mechanism warrant investigation?",
+    "options": [
+      "MCHC 46.2 g/dL, turbidity inflating Hb",
+      "MCHC 21.7 g/dL, falsely low Hb",
+      "MCHC 46.2 g/dL, isolated platelet clumping",
+      "MCHC 33.3 g/dL, expected concordance"
+    ],
+    "why": [
+      "18 × 100 ÷ 39 = 46.2 g/dL. The implausibly high MCHC and visible lipemia suggest turbidity is inflating photometric Hb.",
+      "39 ÷ 18 × 10 gives 21.7, but MCHC places Hb in the numerator and multiplies by 100 for Hct in percent.",
+      "Platelet clumps do not explain excess photometric Hb.",
+      "Assuming the usual approximate ratio hides the discrepancy."
+    ],
+    "sources": [
+      [
+        "Unreliable Automated Complete Blood Count Results: Causes, Recognition, and Resolution - PMC",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9057813/"
+      ]
+    ],
+    "level": "Challenge",
+    "table": [
+      [
+        "CBC parameter",
+        "Result"
+      ],
+      [
+        "Photometric Hb",
+        "18.0 g/dL (180 g/L)"
+      ],
+      [
+        "Hct",
+        "39% (0.39 L/L)"
+      ]
+    ]
+  },
+  {
+    "id": "H44",
+    "area": "Hematology",
+    "topic": "Interference correction",
+    "stem": "A laboratory’s validated lipemia correction subtracts the apparent plasma Hb times the plasma volume fraction from the whole-blood result. Whole-blood Hb is 15.0 g/dL (150 g/L), apparent plasma Hb is 4.0 g/dL (40 g/L) and Hct is 40% (0.40 L/L). What are corrected Hb and MCHC in g/dL?",
+    "options": [
+      "12.6 and 31.5 g/dL",
+      "11.0 and 27.5 g/dL",
+      "13.4 and 33.5 g/dL",
+      "15.0 and 37.5 g/dL"
+    ],
+    "why": [
+      "15 − 4 × 0.60 = 12.6 g/dL. Then 12.6 × 100 ÷ 40 = 31.5 g/dL.",
+      "This subtracts the full plasma value without adjusting its volume fraction.",
+      "Using 0.40 applies the cell fraction instead of plasma fraction.",
+      "These values leave the interference uncorrected."
+    ],
+    "sources": [
+      [
+        "Unreliable Automated Complete Blood Count Results: Causes, Recognition, and Resolution - PMC",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9057813/"
+      ]
+    ],
+    "level": "Challenge"
+  },
+  {
+    "id": "H45",
+    "area": "Hematology",
+    "topic": "Index reconstruction",
+    "stem": "Extreme hyperglycemia has distorted the automated red cell volume. What recalculated MCV and MCHC fit the validated measurements?",
+    "options": [
+      "80 fL and 33.3 g/dL",
+      "80 fL and 26.7 g/dL",
+      "125 fL and 33.3 g/dL",
+      "8 fL and 3.33 g/dL"
+    ],
+    "why": [
+      "36 × 10 ÷ 4.5 = 80 fL. Then 12 × 100 ÷ 36 = 33.3 g/dL.",
+      "12 × 10 ÷ 4.5 gives MCH in pg rather than MCHC.",
+      "4.5 ÷ 36 × 1,000 yields 125 but incorrectly inverts the volume-to-count relationship.",
+      "MCV requires 36 × 10 ÷ 4.5 and MCHC requires 12 × 100 ÷ 36 when Hct is a percentage."
+    ],
+    "sources": [
+      [
+        "Unreliable Automated Complete Blood Count Results: Causes, Recognition, and Resolution - PMC",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9057813/"
+      ]
+    ],
+    "level": "Application",
+    "table": [
+      [
+        "Measurement",
+        "Result"
+      ],
+      [
+        "Spun hematocrit",
+        "36% (0.36 L/L)"
+      ],
+      [
+        "Hemoglobin",
+        "12.0 g/dL (120 g/L)"
+      ],
+      [
+        "RBC count",
+        "4.50 × 10⁶/µL (4.50 × 10¹²/L)"
+      ]
+    ]
+  },
+  {
+    "id": "H46",
+    "area": "Hematology",
+    "topic": "Cold agglutination",
+    "stem": "A specimen arrives after transport in winter. The smear shows red cell clusters. Which verification best targets the suspected interference?",
+    "options": [
+      "Warm per protocol, rerun promptly and examine a fresh film.",
+      "Replace lipemic plasma, then correct only the photometric Hb.",
+      "Recalculate MCV using the original RBC count and spun hematocrit.",
+      "Chill the tube before repeating the count and film."
+    ],
+    "why": [
+      "Cold agglutination can count clusters as fewer, larger cells. Confirm dispersion after warming.",
+      "That targets optical turbidity rather than aggregation.",
+      "The initial RBC count may already be falsely low from clustering, so reusing it propagates the error.",
+      "Cooling can reinforce the interference."
+    ],
+    "sources": [
+      [
+        "Unreliable Automated Complete Blood Count Results: Causes, Recognition, and Resolution - PMC",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9057813/"
+      ]
+    ],
+    "level": "Application",
+    "table": [
+      [
+        "CBC",
+        "Prior",
+        "Current"
+      ],
+      [
+        "Hb",
+        "13.5 g/dL (135 g/L)",
+        "13.5 g/dL (135 g/L)"
+      ],
+      [
+        "RBC (× 10⁶/µL or × 10¹²/L)",
+        "4.50",
+        "2.50"
+      ],
+      [
+        "MCV (fL)",
+        "90",
+        "120"
+      ],
+      [
+        "MCHC",
+        "33.3 g/dL (333 g/L)",
+        "45.0 g/dL (450 g/L)"
+      ]
+    ]
+  },
+  {
+    "id": "H47",
+    "area": "Hematology",
+    "topic": "Platelet verification",
+    "stem": "An EDTA smear shows platelet clumps. A properly filled citrate specimen gives 143 × 10⁹/L (143,000/µL) with no residual clumps. Using the laboratory’s validated 1.1 dilution correction, what value is reported to the nearest integer?",
+    "options": [
+      "157 × 10⁹/L",
+      "130 × 10⁹/L",
+      "143 × 10⁹/L",
+      "173 × 10⁹/L"
+    ],
+    "why": [
+      "143 × 1.1 = 157.3. The clean repeat smear supports use of the citrate result.",
+      "Dividing by 1.1 compounds dilution.",
+      "This skips the specified correction.",
+      "Multiplying by 1.1 twice overcorrects the count."
+    ],
+    "sources": [
+      [
+        "Unreliable Automated Complete Blood Count Results: Causes, Recognition, and Resolution - PMC",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9057813/"
+      ]
+    ],
+    "level": "Foundation"
+  },
+  {
+    "id": "H48",
+    "area": "Hematology",
+    "topic": "Analyzer flags",
+    "stem": "A room-temperature specimen develops visible precipitate and unexpectedly high automated white cell and platelet counts. The precipitate dissolves at 37°C and counts normalize. Which explanation fits?",
+    "options": [
+      "Cryoprotein particles registered in both count channels.",
+      "Cold red cell aggregates increased mean cell volume.",
+      "A partially clotted specimen trapped platelets.",
+      "Turbid plasma increased the photometric hemoglobin reading."
+    ],
+    "why": [
+      "Cold precipitation can create particles large enough to register as leukocytes and platelets. Reversibility with warming supports this explanation.",
+      "Red cell aggregation primarily distorts red cell count and volume. It poorly explains this pair of elevated particle counts.",
+      "Consumption predicts a low platelet count and a clot does not reversibly dissolve this way.",
+      "An Hb optical error alone cannot explain both particle counts."
+    ],
+    "sources": [
+      [
+        "Unreliable Automated Complete Blood Count Results: Causes, Recognition, and Resolution - PMC",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9057813/"
+      ]
+    ],
+    "level": "Application"
+  },
+  {
+    "id": "H49",
+    "area": "Hematology",
+    "topic": "Cross-channel interference",
+    "stem": "The EDTA analyzer reports low platelets and leukocytosis. A film shows numerous platelet aggregates but few leukocytes. A clump-free alternate sample normalizes both results after dilution adjustment. Why?",
+    "options": [
+      "Platelet clusters escaped platelet counting and entered the WBC gate.",
+      "A red cell agglutinin reduced RBC count and increased MCV.",
+      "An acute leukocyte increase caused the platelet consumption.",
+      "Citrate dilution lowered both counts proportionally."
+    ],
+    "why": [
+      "Platelet aggregates can be too large for the platelet gate and large enough for leukocyte counting. This creates two false results from one artifact.",
+      "The film shows platelet aggregates, and the discordant counts concern platelets and leukocytes.",
+      "The repeat and original smear do not support excess leukocytes.",
+      "Dilution alone would reduce both raw counts. It cannot explain the platelet recovery and leukocyte normalization after correction."
+    ],
+    "sources": [
+      [
+        "Unreliable Automated Complete Blood Count Results: Causes, Recognition, and Resolution - PMC",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9057813/"
+      ]
+    ],
+    "level": "Challenge"
+  },
+  {
+    "id": "H50",
+    "area": "Hematology",
+    "topic": "Iron restriction",
+    "stem": "An anemic patient has active inflammatory arthritis. Which mechanism best explains this combination?",
+    "options": [
+      "Iron sequestration limiting erythropoiesis",
+      "Isolated severe absolute iron depletion",
+      "Unrestricted iron delivery to marrow",
+      "Complete loss of iron stores proven by low serum iron"
+    ],
+    "why": [
+      "Iron can be stored but unavailable during inflammation. Low binding capacity and normal receptor support this pattern.",
+      "Usually raises TIBC and soluble receptor while lowering ferritin.",
+      "Low circulating iron with anemia argues against ample available iron.",
+      "Inflammatory restriction also lowers serum iron, so storage depletion is unproven."
+    ],
+    "sources": [
+      [
+        "Anemia of Chronic Disease - Anemia of Inflammation",
+        "https://arupconsult.com/content/anemia-chronic-disease-anemia-inflammation"
+      ],
+      [
+        "Iron Deficiency Anemia",
+        "https://arupconsult.com/content/iron-deficiency-anemia"
+      ]
+    ],
+    "level": "Foundation",
+    "table": [
+      [
+        "Test",
+        "Finding"
+      ],
+      [
+        "Serum iron",
+        "Low"
+      ],
+      [
+        "TIBC",
+        "Low"
+      ],
+      [
+        "Ferritin",
+        "Elevated"
+      ],
+      [
+        "Soluble transferrin receptor",
+        "Normal"
+      ]
+    ]
+  },
+  {
+    "id": "H51",
+    "area": "Hematology",
+    "topic": "Mixed anemia",
+    "stem": "A patient with chronic inflammation develops microcytosis. Ferritin is equivocal during a flare. Which additional pattern most supports superimposed absolute iron deficiency over inflammation alone?",
+    "options": [
+      "Elevated soluble transferrin receptor and increased TIBC",
+      "Normal receptor and low TIBC",
+      "Low serum iron",
+      "High ferritin during the flare"
+    ],
+    "why": [
+      "Both move toward absolute deficiency rather than typical isolated inflammation.",
+      "This favors inflammation-related restriction.",
+      "Both mechanisms can lower serum iron.",
+      "Inflammation makes this result difficult to interpret in isolation."
+    ],
+    "sources": [
+      [
+        "Anemia of Chronic Disease - Anemia of Inflammation",
+        "https://arupconsult.com/content/anemia-chronic-disease-anemia-inflammation"
+      ],
+      [
+        "Iron Deficiency Anemia",
+        "https://arupconsult.com/content/iron-deficiency-anemia"
+      ]
+    ],
+    "level": "Application"
+  },
+  {
+    "id": "H52",
+    "area": "Hematology",
+    "topic": "Megaloblastic anemia",
+    "stem": "Macrocytosis and hypersegmented neutrophils accompany borderline serum B12. Renal function is normal. Which biochemical finding best distinguishes functional B12 deficiency from isolated folate deficiency?",
+    "options": [
+      "Elevated methylmalonic acid and elevated homocysteine",
+      "Normal methylmalonic acid and elevated homocysteine",
+      "Normal methylmalonic acid and normal homocysteine",
+      "Reduced methylmalonic acid and elevated homocysteine"
+    ],
+    "why": [
+      "With normal renal function, increased methylmalonic acid favors impaired B12-dependent metabolism. Homocysteine can rise in either deficiency.",
+      "This pattern can accompany isolated folate deficiency.",
+      "This lacks biochemical support for significant functional deficiency.",
+      "A low methylmalonic acid value does not support B12-related metabolite accumulation. Increased homocysteine is nonspecific."
+    ],
+    "sources": [
+      [
+        "Megaloblastic Anemia",
+        "https://arupconsult.com/content/megaloblastic-anemia"
+      ]
+    ],
+    "level": "Foundation"
+  },
+  {
+    "id": "H53",
+    "area": "Hematology",
+    "topic": "Pernicious anemia",
+    "stem": "An adult with macrocytic anemia, normal renal function, low B12 and high methylmalonic acid is being evaluated for pernicious anemia. Which positive test most specifically supports that cause?",
+    "options": [
+      "Intrinsic factor blocking antibody",
+      "Repeat methylmalonic acid",
+      "Plasma homocysteine",
+      "Parietal cell antibody"
+    ],
+    "why": [
+      "This autoantibody specifically supports pernicious anemia after B12 deficiency is established.",
+      "The metabolite reflects deficiency without identifying its cause.",
+      "Several nutrient deficiencies can raise it.",
+      "This autoimmune marker has lower specificity than intrinsic factor antibody."
+    ],
+    "sources": [
+      [
+        "Megaloblastic Anemia",
+        "https://arupconsult.com/content/megaloblastic-anemia"
+      ],
+      [
+        "PCAB - Overview: Parietal Cell Antibodies, IgG, Serum",
+        "https://www.mayocliniclabs.com/test-catalog/overview/83728"
+      ]
+    ],
+    "level": "Foundation"
+  },
+  {
+    "id": "H54",
+    "area": "Hematology",
+    "topic": "Clone quantitation",
+    "stem": "After several red cell transfusions, validated PNH flow cytometry detects GPI deficiency in 42% of granulocytes and 6% of erythrocytes. Which reporting approach best accounts for the discrepancy?",
+    "options": [
+      "Report both fractions and use granulocytes to estimate clone size.",
+      "Report a pooled clone size of 24% across both lineages.",
+      "Use the erythrocyte fraction as the sole estimate of clone size.",
+      "Withhold the granulocyte fraction until the lineages agree."
+    ],
+    "why": [
+      "Donor erythrocytes can dilute the deficient red cell fraction. The granulocyte measurement is less confounded by recent RBC transfusion.",
+      "The measurements represent different cell populations with unequal confounding.",
+      "Granulocytes are especially useful after red cell transfusion.",
+      "Transfusion can produce exactly this discrepancy."
+    ],
+    "sources": [
+      [
+        "Paroxysmal Nocturnal Hemoglobinuria - PNH",
+        "https://arupconsult.com/content/paroxysmal-nocturnal-hemoglobinuria"
+      ]
+    ],
+    "level": "Challenge"
+  },
+  {
+    "id": "H55",
+    "area": "Hematology",
+    "topic": "Flow cytometry",
+    "stem": "A laboratory investigates DAT-negative intravascular hemolysis with cytopenias. Which simplified flow strategy uses independent lineage markers before measuring loss of GPI-linked structures in suspected PNH?",
+    "options": [
+      "Identify granulocytes with CD15 and monocytes with CD64, then assess FLAER and CD157.",
+      "Gate on bright FLAER and CD157 events, then assess CD15 and CD64.",
+      "Identify granulocytes and monocytes by scatter, then measure only CD15 and CD64.",
+      "Restrict testing to CD59 expression on erythrocytes after red cell transfusion."
+    ],
+    "why": [
+      "CD15 and CD64 help identify the two lineages independently of the GPI defect. FLAER binding and CD157 expression then assess GPI-linked structures.",
+      "Requiring bright FLAER and CD157 selects against the deficient population before it can be counted.",
+      "These identify lineages without demonstrating the target defect.",
+      "Donor erythrocytes can dilute the abnormal population."
+    ],
+    "sources": [
+      [
+        "Paroxysmal Nocturnal Hemoglobinuria - PNH",
+        "https://arupconsult.com/content/paroxysmal-nocturnal-hemoglobinuria"
+      ]
+    ],
+    "level": "Application"
+  },
+  {
+    "id": "H56",
+    "area": "Hematology",
+    "topic": "Complement-mediated hemolysis",
+    "stem": "A child with abrupt postinfectious hemoglobinuria has biochemical hemolysis and a C3-only DAT. The consultant suspects paroxysmal cold hemoglobinuria. Which test specifically addresses this hypothesis?",
+    "options": [
+      "Donath–Landsteiner test",
+      "Repeat polyspecific DAT",
+      "Cold agglutinin titer",
+      "Spectrin analysis"
+    ],
+    "why": [
+      "This is the targeted follow-up for suspected paroxysmal cold hemoglobinuria.",
+      "It confirms coating without distinguishing the mechanism.",
+      "This evaluates an alternative cold-reactive mechanism.",
+      "This investigates inherited membrane structure rather than complement-mediated immune lysis."
+    ],
+    "sources": [
+      [
+        "Hemolytic Anemias",
+        "https://arupconsult.com/content/hemolytic-anemias"
+      ]
+    ],
+    "level": "Foundation"
+  },
+  {
+    "id": "H57",
+    "area": "Hematology",
+    "topic": "Membrane defects",
+    "stem": "Persistent anemia with elliptocytes has an uncertain hereditary basis. The laboratory specifically wants to evaluate red cell skeletal proteins implicated in hereditary elliptocytosis. Which study fits?",
+    "options": [
+      "Protein 4.1 and spectrin analysis by SDS-PAGE",
+      "DAT with IgG and C3",
+      "Hemoglobin fractionation",
+      "Ektacytometry"
+    ],
+    "why": [
+      "This directly examines structural proteins associated with hereditary elliptocytosis.",
+      "This investigates immune coating of cells.",
+      "This separates globins rather than membrane skeletal proteins.",
+      "Deformability testing can support diagnosis but does not directly separate proteins."
+    ],
+    "sources": [
+      [
+        "Hemolytic Anemias",
+        "https://arupconsult.com/content/hemolytic-anemias"
+      ]
+    ],
+    "level": "Application"
+  },
+  {
+    "id": "H58",
+    "area": "Hematology",
+    "topic": "Sickle screening",
+    "stem": "An untransfused adult with no prior hemoglobin analysis has a positive HbS solubility screen. Which next study best distinguishes carrier and disease patterns?",
+    "options": [
+      "Quantitative hemoglobin fractionation with appropriate confirmation",
+      "Duplicate solubility testing on an independent sample",
+      "Total hemoglobin and absolute reticulocyte count",
+      "Review of a peripheral smear for sickled cells"
+    ],
+    "why": [
+      "Solubility screens for HbS without defining the other fractions. HPLC or electrophoresis with appropriate confirmation can distinguish common patterns.",
+      "Repeating presence detection cannot establish genotype.",
+      "Counts can reflect anemia and marrow response but cannot identify the hemoglobin fractions.",
+      "A peripheral film can support a sickling disorder, but absence of sickled cells does not establish carrier status."
+    ],
+    "sources": [
+      [
+        "Hemoglobinopathies",
+        "https://arupconsult.com/content/hemoglobinopathies"
+      ]
+    ],
+    "level": "Application"
+  },
+  {
+    "id": "H59",
+    "area": "Hematology",
+    "topic": "Transfusion interference",
+    "stem": "An adult previously documented to have β⁰/β⁰ thalassemia now shows a substantial HbA fraction ten days after multiple red cell transfusions. Which interpretation best reconciles these results?",
+    "options": [
+      "Transfused erythrocytes contribute measurable HbA.",
+      "Increased endogenous HbF production generates HbA.",
+      "β⁰ alleles permit residual normal β-chain synthesis.",
+      "Iron repletion restores production of normal β chains."
+    ],
+    "why": [
+      "Transfused red cells carry donor hemoglobin, so fractionation soon after transfusion can reflect a mixture of donor and recipient proteins.",
+      "HbF contains γ chains. Increasing HbF does not supply the β chains needed for HbA.",
+      "Absent β-chain output prevents normal native HbA production. Residual output characterizes β⁺ alleles.",
+      "Correcting iron deficiency cannot restore β-chain production from two nonfunctional alleles."
+    ],
+    "sources": [
+      [
+        "Hemoglobinopathies",
+        "https://arupconsult.com/content/hemoglobinopathies"
+      ],
+      [
+        "Thalassemias",
+        "https://arupconsult.com/content/thalassemias"
+      ]
+    ],
+    "level": "Challenge"
+  },
+  {
+    "id": "H60",
+    "area": "Hematology",
+    "topic": "Variant identification",
+    "stem": "Two related patients share an electrophoretic band in a common variant position but show discordant clinical phenotypes. A rare comigrating variant is suspected. Which strategy best establishes identity?",
+    "options": [
+      "Molecular characterization of the relevant globin genes",
+      "Assignment by migration position on the original gel",
+      "Repeat electrophoresis using identical separation conditions",
+      "Quantitation of the shared band by densitometry"
+    ],
+    "why": [
+      "Different variants can share mobility. Sequence-level testing can resolve the ambiguity.",
+      "Mobility provides presumptive identification when variants comigrate.",
+      "A reproducible migration position may still represent different variants.",
+      "Band intensity estimates abundance but cannot establish sequence identity."
+    ],
+    "sources": [
+      [
+        "Hemoglobinopathies",
+        "https://arupconsult.com/content/hemoglobinopathies"
+      ]
+    ],
+    "level": "Application"
+  }
+]

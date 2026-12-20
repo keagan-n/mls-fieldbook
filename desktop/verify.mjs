@@ -1,0 +1,89 @@
+import { listPackage, extractFile } from '@electron/asar'
+import { strict as assert } from 'node:assert'
+import { execFileSync } from 'node:child_process'
+import { open, readFile, readdir } from 'node:fs/promises'
+import { join, resolve } from 'node:path'
+import config from './package.json' with { type: 'json' }
+
+const root = resolve(import.meta.dirname, '..')
+const target = process.argv[2] ?? process.platform + '-' + process.arch
+assert.match(target, /^(darwin|win32|linux)-(arm64|x64)$/)
+const base = join(root, 'release', 'MLS Fieldbook-' + target)
+const mac = target.startsWith('darwin-')
+const app = join(base, 'MLS Fieldbook.app')
+const archive = mac ? join(app, 'Contents/Resources/app.asar') : join(base, 'resources/app.asar')
+const packaged = (name) => extractFile(archive, name)
+const json = (name) => JSON.parse(packaged(name).toString('utf8'))
+const manifest = json('package.json')
+assert.deepEqual(manifest, {
+  name: 'mls-fieldbook',
+  productName: 'MLS Fieldbook',
+  version: config.version,
+  main: 'main.cjs',
+})
+const out = join(root, 'dist')
+const expected = new Map([
+  ['web/index.html', join(out, 'index.html')],
+  ['main.cjs', join(import.meta.dirname, 'main.cjs')],
+  ['THIRD_PARTY_NOTICES.txt', join(root, 'THIRD_PARTY_NOTICES.txt')],
+])
+for (const file of await readdir(join(out, 'assets'))) {
+  expected.set('web/assets/' + file, join(out, 'assets', file))
+}
+const names = listPackage(archive, { isPack: false }).map((f) =>
+  f.replaceAll('\\', '/').replace(/^\//, ''),
+)
+assert.deepEqual(
+  names.sort(),
+  ['package.json', 'links.json', 'web', 'web/assets', ...expected.keys()].sort(),
+)
+for (const [name, path] of expected) {
+  assert.ok(packaged(name).equals(await readFile(path)), 'Stale or altered asset ' + name)
+}
+
+const bank = JSON.parse(await readFile(join(root, 'app/generated.json'), 'utf8'))
+const urls = [
+  ...bank.guide,
+  ...bank.amtGuide,
+  ...bank.lessons.flatMap((l) => l.sources),
+  ...bank.cases.flatMap((q) => q.sources),
+]
+const allowed = new Set(urls.map(([, url]) => new URL(url).href))
+const links = json('links.json')
+assert.ok(links.every((url) => url.startsWith('https://')))
+assert.deepEqual(links.sort(), [...allowed].sort())
+
+if (mac) {
+  execFileSync('codesign', ['--verify', '--strict', '--deep', app], { stdio: 'inherit' })
+  execFileSync(
+    'lipo',
+    [
+      '-verify_arch',
+      target === 'darwin-arm64' ? 'arm64' : 'x86_64',
+      join(app, 'Contents/MacOS/MLS Fieldbook'),
+    ],
+    { stdio: 'inherit' },
+  )
+} else if (target.startsWith('win32-')) {
+  const exe = await open(join(base, 'MLS Fieldbook.exe'))
+  try {
+    const header = Buffer.alloc(4096)
+    await exe.read(header, 0, header.length, 0)
+    assert.equal(header.toString('ascii', 0, 2), 'MZ')
+    const pe = header.readUInt32LE(60)
+    assert.equal(header.readUInt32LE(pe), 0x4550)
+    assert.equal(header.readUInt16LE(pe + 4), target === 'win32-x64' ? 0x8664 : 0xaa64)
+  } finally {
+    await exe.close()
+  }
+}
+console.log(
+  'Verified',
+  target,
+  manifest.version,
+  'with',
+  names.length,
+  'archive entries and',
+  links.length,
+  'approved references.',
+)

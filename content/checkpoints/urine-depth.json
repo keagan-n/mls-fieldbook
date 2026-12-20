@@ -1,0 +1,230 @@
+[
+  {
+    "id": "XU001",
+    "area": "Urinalysis",
+    "topic": "Partitioned collection",
+    "lessonId": "urine-polyuria",
+    "level": "Challenge",
+    "stem": "Two consecutive intervals give the results shown. Plasma osmolality remains 300 mOsm/kg. Using 1 kg water per liter, what net free water volume was excreted?",
+    "options": [
+      "Positive 0.5 L",
+      "Negative 0.5 L",
+      "Positive 1.0 L",
+      "Negative 0.625 L"
+    ],
+    "why": [
+      "Total osmoles = 2 × 150 + 0.5 × 600 = 600. Isotonic equivalent = 600/300 = 2 L. Actual volume exceeds it by 0.5 L.",
+      "This reverses actual volume and isotonic equivalent.",
+      "This accounts only for the first interval.",
+      "The unweighted mean osmolality of 375 ignores unequal volumes."
+    ],
+    "sources": [
+      [
+        "Kidney International Reports · Urine electrolytes and osmolality",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC8116912/"
+      ],
+      [
+        "Free water clearance in hyponatremia",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6150768/"
+      ]
+    ],
+    "table": [
+      [
+        "Interval",
+        "Volume",
+        "Osmolality"
+      ],
+      [
+        "First",
+        "2.0 L",
+        "150 mOsm/kg"
+      ],
+      [
+        "Second",
+        "0.5 L",
+        "600 mOsm/kg"
+      ]
+    ]
+  },
+  {
+    "id": "XU002",
+    "area": "Urinalysis",
+    "topic": "Concentration versus fraction",
+    "lessonId": "urine-tubules",
+    "level": "Challenge",
+    "stem": "Paired specimens have the same plasma phosphate and creatinine. What changed in fractional phosphate excretion between visits?",
+    "options": [
+      "It doubled despite lower urine phosphate",
+      "It fell 40% with urine phosphate",
+      "It fell 70% with urine creatinine",
+      "It remained stable because plasma results match"
+    ],
+    "why": [
+      "Urine phosphate/creatinine rises from 40/200 = 0.20 to 24/60 = 0.40. The plasma factor is unchanged.",
+      "The urine creatinine denominator fell more rapidly.",
+      "This ignores changes in phosphate and the inverse denominator.",
+      "The urine ratio also enters the fraction."
+    ],
+    "sources": [
+      [
+        "Brazilian Society of Nephrology · Stone evaluation",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11913452/"
+      ],
+      [
+        "Phosphate handling in hypophosphatemia",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6047245/"
+      ]
+    ],
+    "table": [
+      [
+        "Urine, mg/dL",
+        "Visit 1",
+        "Visit 2"
+      ],
+      [
+        "Phosphate",
+        "40",
+        "24"
+      ],
+      [
+        "Creatinine",
+        "200",
+        "60"
+      ]
+    ]
+  },
+  {
+    "id": "XU003",
+    "area": "Urinalysis",
+    "topic": "Time-weighted stone profile",
+    "lessonId": "urine-stones",
+    "level": "Challenge",
+    "stem": "Two containers comprise a complete day. Which pair gives daily oxalate output and the mean concentration across the combined collection?",
+    "options": [
+      "45 mg/day and 22.5 mg/L",
+      "50 mg/day and 25 mg/L",
+      "45 mg/day and 25 mg/L",
+      "40 mg/day and 20 mg/L"
+    ],
+    "why": [
+      "0.5 × 30 + 1.5 × 20 = 45 mg over 2 L. Divide by 2.",
+      "A simple concentration average assumes equal volumes.",
+      "The total is right but the concentration ignores volume weighting.",
+      "This uses only the second concentration for the whole day."
+    ],
+    "sources": [
+      [
+        "American Journal of Kidney Diseases · Stone disease",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11370273/"
+      ],
+      [
+        "AUA · Medical management of kidney stones",
+        "https://www.auanet.org/documents/Guidelines/PDF/clinical-guidance/Medical-Management-of-Kidney-Stones.pdf#page=1"
+      ]
+    ],
+    "table": [
+      [
+        "Container",
+        "Volume",
+        "Oxalate"
+      ],
+      [
+        "A",
+        "500 mL",
+        "30 mg/L"
+      ],
+      [
+        "B",
+        "1,500 mL",
+        "20 mg/L"
+      ]
+    ]
+  },
+  {
+    "id": "XU004",
+    "area": "Urinalysis",
+    "topic": "Reconciliation of ratios",
+    "lessonId": "urine-protein",
+    "level": "Challenge",
+    "stem": "A single sample gives albumin/creatinine 820 mg/g and total protein/creatinine 0.42 g/g. What should occur before interpreting the presumed source?",
+    "options": [
+      "Reconcile specimen identity, units and assays",
+      "Report predominantly tubular protein loss",
+      "Report albumin as 19.5% of protein",
+      "Treat the higher value as proof of overflow"
+    ],
+    "why": [
+      "820/420 ≈ 1.95. Albumin cannot physically comprise 195% of the total protein.",
+      "The estimated share is internally inconsistent.",
+      "The total is 420 mg/g, not 4,200 mg/g.",
+      "Incompatible measurements cannot identify excess light chain delivery."
+    ],
+    "sources": [
+      [
+        "Pediatric Nephrology · Proteinuria patterns",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7056687/"
+      ],
+      [
+        "Albumin-to-protein ratio and renal histopathology",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC12558413/"
+      ]
+    ]
+  },
+  {
+    "id": "XU005",
+    "area": "Urinalysis",
+    "topic": "Changing permeability",
+    "lessonId": "urine-barrier",
+    "level": "Challenge",
+    "stem": "Paired measurements are repeated during a neurologic illness. Serum values remain stable. Which interpretation best integrates the higher CSF IgG on day two?",
+    "options": [
+      "The index remains 0.5 as both CSF proteins double",
+      "The index doubles because CSF IgG doubles",
+      "The index halves as albumin transfer increases",
+      "The higher CSF IgG proves new local synthesis"
+    ],
+    "why": [
+      "Day one gives (3/1,000)/(24/4,000) = 0.5. Both quotients double on day two, leaving their ratio unchanged.",
+      "The albumin quotient doubles as well.",
+      "IgG rises proportionally with albumin.",
+      "Increased transfer can account for the parallel change."
+    ],
+    "sources": [
+      [
+        "Mayo Clinic Laboratories · CSF IgG index",
+        "https://www.mayocliniclabs.com/test-catalog/Overview/2762"
+      ],
+      [
+        "Oligoclonal bands in neuroimmunological diseases",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10116428/"
+      ]
+    ],
+    "table": [
+      [
+        "Analyte, mg/dL",
+        "Day 1",
+        "Day 2"
+      ],
+      [
+        "Serum IgG",
+        "1,000",
+        "1,000"
+      ],
+      [
+        "CSF IgG",
+        "3",
+        "6"
+      ],
+      [
+        "Serum albumin",
+        "4,000",
+        "4,000"
+      ],
+      [
+        "CSF albumin",
+        "24",
+        "48"
+      ]
+    ]
+  }
+]

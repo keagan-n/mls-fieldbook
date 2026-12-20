@@ -1,0 +1,29 @@
+{
+  "name": "mls-fieldbook",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "content": "python3 tools/content.py",
+    "dev": "npm run content && vite",
+    "build": "npm run content && tsc --noEmit && vite build --base=./",
+    "portable": "npm run build && python3 tools/portable.py",
+    "test": "npm run content && python3 -m unittest discover -s tests && vitest run",
+    "typecheck": "tsc --noEmit",
+    "check": "npm test && npm run build"
+  },
+  "dependencies": {
+    "@fontsource-variable/dm-sans": "^5.3.1",
+    "lucide-react": "^1.94.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "prettier": "^3.10.3",
+    "typescript": "5.9.3",
+    "vite": "^8.4.4",
+    "vitest": "^5.1.2"
+  }
+}

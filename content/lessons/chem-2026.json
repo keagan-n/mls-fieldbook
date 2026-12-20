@@ -1,0 +1,376 @@
+[
+  {
+    "id": "chem-fuels",
+    "title": "Glucose storage and fasting",
+    "area": "Chemistry",
+    "objective": "Distinguish glucose breakdown, storage and new production from the organ and time course in the case.",
+    "cases": [],
+    "sections": [
+      {
+        "title": "Start with the carbon source",
+        "body": "The phrase “break down sugar” can hide several different processes. Glycolysis takes glucose toward pyruvate, generating ATP in the cytosol. Glycogenesis puts glucose units into glycogen. Glycogenolysis frees those units from an existing store. Gluconeogenesis produces glucose from precursors such as lactate, glycerol and glucogenic amino acids.\n\nAsk whether the product in the question is ATP, stored carbohydrate or free glucose in the circulation. A cell using glucose rapidly may be producing lactate even as the liver converts that lactate back to glucose. These are simultaneous fluxes in different compartments.",
+        "table": [
+          [
+            "Process",
+            "Starting material",
+            "Useful clue"
+          ],
+          [
+            "Glycolysis",
+            "Glucose",
+            "Pyruvate or lactate and ATP production"
+          ],
+          [
+            "Glycogenesis",
+            "Available glucose units",
+            "Expansion of glycogen stores"
+          ],
+          [
+            "Glycogenolysis",
+            "Glycogen",
+            "Use of an existing store"
+          ],
+          [
+            "Gluconeogenesis",
+            "Lactate, glycerol or amino acids",
+            "New glucose from noncarbohydrate precursors"
+          ]
+        ]
+      },
+      {
+        "title": "Identify the organ",
+        "body": "The liver can release free glucose because it can convert glucose 6-phosphate to glucose. Skeletal muscle stores glycogen too, but its glycogen primarily supports local energy needs. Muscle lacks the glucose 6-phosphatase activity needed to export that store directly as free glucose. Muscle can still supply carbon to the liver as lactate or alanine.\n\nMature red cells lack mitochondria and rely on glycolysis for ATP. Continued cellular glucose consumption after collection can lower the measured concentration. Always consider collection delay before explaining an unexpected isolated low glucose as a disorder of fasting metabolism."
+      },
+      {
+        "title": "Use the time course",
+        "body": "After a carbohydrate-rich meal, insulin favors storage and suppresses hepatic glucose production. As insulin falls relative to glucagon in fasting, hepatic glycogen breakdown and gluconeogenesis both contribute. With prolonged fasting the finite hepatic glycogen reserve dwindles and new glucose production becomes more important. The kidney also contributes to gluconeogenesis.\n\nA question may describe rising ketones as fatty acids become a major fuel. Pair that observation with glucose, pH, bicarbonate and the clinical history. Ketones alone do not establish diabetic ketoacidosis."
+      }
+    ],
+    "example": {
+      "prompt": "A person maintains glucose during a prolonged fast despite little hepatic glycogen. Labeled glycerol appears in circulating glucose. Which route explains the label?",
+      "solution": "Glycerol carbon entered new glucose through gluconeogenesis. Releasing preexisting glycogen cannot account for newly incorporated glycerol carbon. The observation identifies a route, but it does not quantify all sources of glucose."
+    },
+    "recall": {
+      "prompt": "How can a muscle contribute carbon to circulating glucose without releasing glucose from its glycogen directly?",
+      "solution": "Muscle can supply lactate or alanine. The liver converts these precursors to glucose and has the enzyme activity needed to release it."
+    },
+    "sources": [
+      [
+        "Human liver glucose metabolism",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5293555/"
+      ],
+      [
+        "Glycogen metabolism in humans",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4802397/"
+      ],
+      [
+        "Regulation of hepatic glucose output",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4674831/"
+      ]
+    ]
+  },
+  {
+    "id": "chem-isoenzymes",
+    "title": "Enzyme fractions and tissue sources",
+    "area": "Chemistry",
+    "objective": "Interpret total activity, fractional distribution and absolute isoenzyme activity together.",
+    "cases": [],
+    "sections": [
+      {
+        "title": "Calculate the activity of interest",
+        "body": "Isoenzymes catalyze the same chemical reaction but differ in molecular composition and tissue distribution. An activity assay combines contributions from all active forms the method detects. A fractionation result is often a proportion of that total. Read the reporting units before multiplying. A mass concentration and a catalytic activity are different measurements.\n\nIf fractions sum to approximately 100%, multiply a fraction expressed as a decimal by the total activity to estimate its contribution in U/L. A lower percentage can coexist with more absolute activity when the total has risen."
+      },
+      {
+        "title": "Recognize overlapping patterns",
+        "body": "Creatine kinase contains M and B subunits. Skeletal muscle usually contributes a prominent MM fraction. MB can also rise after skeletal muscle injury, particularly after major exertion or regeneration. When the question concerns acute myocardial injury and cardiac troponin is available, a CK fraction by itself is a poor substitute for the recommended cardiac marker.",
+        "table": [
+          [
+            "Finding",
+            "Useful association",
+            "Important competing explanation"
+          ],
+          [
+            "CK-MM predominance",
+            "Skeletal muscle contribution",
+            "Exercise or injury can raise total CK"
+          ],
+          [
+            "CK-MB increase",
+            "Myocardial contribution possible",
+            "Skeletal muscle can contribute"
+          ],
+          [
+            "LD1 and LD2 elevation",
+            "Erythrocyte-rich fractions",
+            "Collection hemolysis"
+          ],
+          [
+            "LD5 predominance",
+            "Liver or skeletal muscle",
+            "Correlate with other enzymes"
+          ],
+          [
+            "ALP rise",
+            "Bone or hepatobiliary origin",
+            "Age, growth or pregnancy may matter"
+          ]
+        ]
+      },
+      {
+        "title": "Challenge the apparent localization",
+        "body": "When an LD result appears to suggest a tissue source, inspect the specimen quality information. Red cells contain considerable LD activity. Hemolysis in the tube can introduce actual enzyme and alter the distribution of fractions. Repeating the same aliquot can reproduce the interference.\n\nAn alkaline phosphatase result requires clinical context as well. Elevation during bone growth may be physiologic. Separate liver, bone and other fractions can help when two processes coexist. Compare absolute fraction activities with the appropriate method and age intervals. Avoid assigning disease solely from a high percentage of a fraction."
+      }
+    ],
+    "example": {
+      "prompt": "Total ALP rose from 150 to 300 U/L. The liver fraction fell from 60% to 40%. Did liver-associated activity decrease?",
+      "solution": "It rose from 150 × 0.60 = 90 U/L to 300 × 0.40 = 120 U/L. The proportional contribution fell because other activity increased even more. Check the absolute activity against the assay’s interval."
+    },
+    "recall": {
+      "prompt": "Why might a rise in both potassium and LD in a visibly hemolyzed tube be more informative than a second identical LD result?",
+      "solution": "Cell disruption can release both analytes together. A repeat on that same tube only tests repeatability. An independently collected specimen helps assess the patient’s actual concentrations."
+    },
+    "sources": [
+      [
+        "Labcorp · Creatine kinase isoenzymes",
+        "https://www.labcorp.com/tests/002154/creatine-kinase-ck-total-plus-isoenzymes"
+      ],
+      [
+        "Labcorp · Lactate dehydrogenase isoenzymes",
+        "https://www.labcorp.com/tests/001842/lactate-dehydrogenase-ld-isoenzymes"
+      ],
+      [
+        "Mayo Clinic Laboratories · Alkaline phosphatase fractions",
+        "https://www.mayocliniclabs.com/test-catalog/Overview/622157"
+      ],
+      [
+        "AHA/ACC · Chest pain guideline",
+        "https://www.heart.org/-/media/phd-files-2/science-news/2/2021/2021-chest-pain-guideline-slide-set-pdf-102821.pdf#page=38"
+      ]
+    ]
+  },
+  {
+    "id": "chem-heart",
+    "title": "Cardiac stress, injury and inflammation",
+    "area": "Chemistry",
+    "objective": "Choose a biomarker for the clinical question and recognize when the context changes its meaning.",
+    "cases": [],
+    "sections": [
+      {
+        "title": "Separate injury from wall stress",
+        "body": "A dyspneic patient can have several abnormal cardiac markers for different reasons. Cardiac troponin I or T assesses myocardial injury. A rise or fall with at least one value above the assay’s applicable 99th percentile supports acute injury. Evidence of ischemia is also needed to classify an acute myocardial infarction.\n\nBNP and NT-proBNP are related peptides released in response to cardiac wall stress. They support evaluation for heart failure in the appropriate setting. They cannot identify the cause of a troponin change by themselves.",
+        "table": [
+          [
+            "Clinical question",
+            "Useful result",
+            "Interpretive check"
+          ],
+          [
+            "Is myocardial injury acute?",
+            "Serial cardiac troponin",
+            "Assay-specific limit and change over time"
+          ],
+          [
+            "Is wall stress contributing to dyspnea?",
+            "BNP or NT-proBNP",
+            "Kidney function, age and body size"
+          ],
+          [
+            "Is there low-grade inflammatory risk?",
+            "hs-CRP at a stable baseline",
+            "Concurrent acute illness"
+          ]
+        ]
+      },
+      {
+        "title": "Read the peptide in context",
+        "body": "Processing of proBNP yields biologically active BNP and the N-terminal fragment. Different assays measure different targets. Although two labs may report both in pg/mL, the values and decision limits are not interchangeable.\n\nAdvanced kidney disease, increasing age and atrial fibrillation can raise natriuretic peptide levels. Obesity can produce lower concentrations than expected even in heart failure. An isolated value therefore changes the weight of a hypothesis without proving or excluding the disease in every patient. A serial comparison is most interpretable with the same analyte and a consistent method."
+      },
+      {
+        "title": "Distinguish sensitivity from specificity",
+        "body": "High-sensitivity CRP measures the same protein as a conventional CRP method, with better precision at low concentrations. It is useful for evaluating low-grade inflammation when the patient is clinically stable. A large increase during acute illness is a poor estimate of the person’s baseline cardiovascular risk.\n\nMyoglobin can rise with skeletal muscle injury as well as cardiac injury. A rapid rise does not provide tissue specificity. Current chest pain guidance favors cardiac troponin when available. Match the biomarker to the intended use before interpreting a number."
+      }
+    ],
+    "example": {
+      "prompt": "A patient with advanced kidney disease has a stable high troponin on repeat testing. NT-proBNP is elevated. Is there enough information to call acute infarction?",
+      "solution": "No. A stable elevation lacks the described rise or fall supporting acute injury. NT-proBNP can reflect wall stress and reduced renal function. Neither supplies the missing evidence of acute ischemia."
+    },
+    "recall": {
+      "prompt": "Why can an acute inflammatory illness make an analytically accurate hs-CRP result unsuitable for a cardiovascular risk assessment?",
+      "solution": "The assay can accurately measure an acute-phase response. That current response may not represent stable, low-grade baseline inflammation."
+    },
+    "sources": [
+      [
+        "AHA/ACC · Chest pain guideline",
+        "https://www.heart.org/-/media/phd-files-2/science-news/2/2021/2021-chest-pain-guideline-slide-set-pdf-102821.pdf#page=38"
+      ],
+      [
+        "ACC · Interpreting natriuretic peptides",
+        "https://www.acc.org/latest-in-cardiology/articles/2014/07/18/14/23/which-marker-is-the-best-for-assessing-acute-heart-failure-or-does-it-matter"
+      ],
+      [
+        "ACC · Heart failure with preserved ejection fraction",
+        "https://www.acc.org/latest-in-cardiology/ten-points-to-remember/2023/04/17/16/40/2023-acc-expert-consensus-on-hfpef"
+      ],
+      [
+        "ACC · Cardiovascular disease and diabetes",
+        "https://www.acc.org/Latest-in-Cardiology/ten-points-to-remember/2023/09/11/03/37/2023-esc-guidelines-cvd-diabetes-part-2-esc-2023"
+      ],
+      [
+        "Mayo Clinic Laboratories · High-sensitivity CRP",
+        "https://www.mayocliniclabs.com/test-catalog/Overview/800024"
+      ]
+    ]
+  },
+  {
+    "id": "chem-buffer",
+    "title": "Blood gas consistency and buffering",
+    "area": "Chemistry",
+    "objective": "Reconstruct the relationship between pH, carbon dioxide and bicarbonate before classifying an acid–base disorder.",
+    "cases": [],
+    "sections": [
+      {
+        "title": "Read the ratio",
+        "body": "At 37 °C the usual teaching approximation is pH = 6.1 + log₁₀[HCO₃⁻ / (0.03 × PaCO₂)]. Use bicarbonate in mmol/L and PaCO₂ in mm Hg. The factor 0.03 converts gas pressure to an approximate dissolved CO₂ concentration. Inserting a pressure in kPa without changing the coefficient breaks the equation.\n\nAn illustrative bicarbonate of 24 with PaCO₂ of 40 gives a denominator of 1.2. The resulting ratio is 20 and its base-10 logarithm is approximately 1.30. The predicted pH is 7.40. This gives a mental anchor without requiring a logarithm for every comparison.",
+        "table": [
+          [
+            "HCO₃⁻ (mmol/L)",
+            "PaCO₂ (mm Hg)",
+            "Ratio",
+            "Approximate pH"
+          ],
+          [
+            "24",
+            "40",
+            "20",
+            "7.40"
+          ],
+          [
+            "12",
+            "40",
+            "10",
+            "7.10"
+          ],
+          [
+            "24",
+            "80",
+            "10",
+            "7.10"
+          ],
+          [
+            "12",
+            "20",
+            "20",
+            "7.40"
+          ]
+        ]
+      },
+      {
+        "title": "Change one variable at a time",
+        "body": "Halving the numerator or doubling the denominator halves the ratio. Either change lowers pH by about 0.30. Conversely, doubling the ratio raises pH by about 0.30. Changing numerator and denominator in the same proportion can leave pH nearly unchanged even when both components are abnormal.\n\nAfter checking mathematical consistency, compare the PaCO₂ with the expected physiologic response. Normal pH alone cannot distinguish appropriate compensation from two primary processes acting in opposite directions."
+      },
+      {
+        "title": "Compare methods thoughtfully",
+        "body": "A blood gas analyzer typically measures pH and PCO₂ and calculates actual bicarbonate. A chemistry panel usually measures total CO₂, which includes bicarbonate and dissolved CO₂. Closely timed results should be reasonably similar, but exact identity is not expected.\n\nA major discrepancy warrants review of the sample source, collection times, handling, units and calculation. A specimen exposed to air can lose CO₂. Two calculated quantities derived from the same measured pair are not independent confirmation."
+      }
+    ],
+    "example": {
+      "prompt": "A gas report shows pH 7.40, PaCO₂ 40 mm Hg and actual bicarbonate 12 mmol/L. Are these values internally consistent?",
+      "solution": "No. With a denominator of 1.2 the reported bicarbonate gives a ratio of 10. That corresponds to pH about 7.10. Verify the original report, units and specimen association before classifying the acid–base state."
+    },
+    "recall": {
+      "prompt": "If PaCO₂ and bicarbonate both fall by half, why can the pH look normal?",
+      "solution": "Both sides of the ratio fall by the same factor. The ratio and its logarithm remain unchanged. The abnormal values still call for a compensation check."
+    },
+    "sources": [
+      [
+        "Fundamentals of arterial blood gas interpretation",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9416819/"
+      ],
+      [
+        "Comparing measurements of carbon dioxide content",
+        "https://acutecaretesting.org/en/articles/parameters-that-reflect-the-carbon-dioxide-content-of-blood"
+      ]
+    ]
+  },
+  {
+    "id": "chem-prenatal",
+    "title": "Prenatal biochemical markers",
+    "area": "Chemistry",
+    "objective": "Match the specimen and timing to the purpose of a fetal assessment, and separate historical methods from current practice.",
+    "cases": [],
+    "sections": [
+      {
+        "title": "Check the sample and the gestational age",
+        "body": "Maternal serum alpha-fetoprotein (AFP) is a screening marker. Expected concentrations change with gestational age. The multiple of the median (MoM) compares a measured concentration with an appropriate median. A laboratory may also adjust for maternal characteristics and multiple gestation. Verify the inputs before interpreting a flagged result.\n\nAn increased maternal AFP can occur with an open fetal defect, but screening alone cannot assign the cause. Amniotic fluid AFP is a separate measurement with its own reference system. Acetylcholinesterase testing can add evidence when amniotic fluid AFP is elevated. Blood contamination complicates interpretation.",
+        "table": [
+          [
+            "Assessment",
+            "Marker or measurement",
+            "Question it addresses"
+          ],
+          [
+            "Maternal serum screening",
+            "AFP relative to a gestational median",
+            "Is further evaluation indicated?"
+          ],
+          [
+            "Amniotic fluid evaluation",
+            "AFP and acetylcholinesterase",
+            "Is there evidence supporting an open fetal defect?"
+          ],
+          [
+            "Short-term preterm birth risk",
+            "Cervicovaginal fetal fibronectin",
+            "How likely is delivery soon in a suitable patient?"
+          ]
+        ]
+      },
+      {
+        "title": "Interpret a short-term risk result",
+        "body": "Fetal fibronectin is an extracellular matrix protein associated with the interface between fetal membranes and maternal tissue. In a patient who meets the test’s gestational and clinical criteria, a negative result can lower the estimated risk of delivery in the near term. It cannot guarantee a term delivery. The time horizon and the starting probability matter.\n\nA positive result alone cannot establish active labor. Check the intended population and specimen acceptability before interpreting any risk estimate. Avoid extending predictive values from one population to another."
+      },
+      {
+        "title": "Recognize historical chemistry questions",
+        "body": "The amniotic fluid lecithin-to-sphingomyelin ratio historically reflected increasing surfactant phospholipid production. The numerator generally rises with lung maturation. A historical maturity index does not establish overall fetal readiness for delivery.\n\nAnother legacy test, ΔOD450, estimated bilirubin-related absorbance in amniotic fluid in pregnancies complicated by red cell alloimmunization. Distinguish the historical measurement from current assessment. The Society for Maternal-Fetal Medicine recommends middle cerebral artery peak systolic velocity for noninvasive assessment of fetal anemia in at-risk pregnancies."
+      }
+    ],
+    "example": {
+      "prompt": "An AFP concentration of 72 units is divided by a median of 30 units. Dating is corrected and the applicable median becomes 40. How should the unadjusted MoM change?",
+      "solution": "The original comparison was 72 / 30 = 2.4 MoM. The updated comparison is 72 / 40 = 1.8 MoM. The measured concentration stayed fixed. The change reflects a different expected value. A laboratory must apply its validated adjustments and screening rules."
+    },
+    "recall": {
+      "prompt": "Why is a negative fetal fibronectin result in a suitable symptomatic patient different from a normal fetal lung maturity result?",
+      "solution": "The fibronectin result informs the short-term probability of delivery. A lung maturity index concerns surfactant production. They address different questions and neither predicts the entire pregnancy outcome."
+    },
+    "sources": [
+      [
+        "Mayo Clinic Laboratories · Maternal serum AFP",
+        "https://www.mayocliniclabs.com/test-catalog/Overview/113382"
+      ],
+      [
+        "Mayo Clinic Laboratories · Amniotic fluid AFP",
+        "https://www.mayocliniclabs.com/test-catalog/Overview/9950"
+      ],
+      [
+        "ARUP · Prenatal screening",
+        "https://arupconsult.com/content/prenatal-screening-and-diagnosis"
+      ],
+      [
+        "Labcorp · Fetal fibronectin",
+        "https://www.labcorp.com/tests/120857/fetal-fibronectin"
+      ],
+      [
+        "Predictive value of cervical fetal fibronectin",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6497400/"
+      ],
+      [
+        "Surfactant activity and methods of assessment",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC8847822/"
+      ],
+      [
+        "SMFM · The fetus at risk for anemia",
+        "https://publications.smfm.org/publications/586-society-for-maternal-fetal-medicine-clinical-guideline-8/"
+      ]
+    ]
+  }
+]

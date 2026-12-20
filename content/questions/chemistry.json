@@ -1,0 +1,1826 @@
+[
+  {
+    "id": "C01",
+    "area": "Chemistry",
+    "topic": "Lipoproteins",
+    "stem": "LDL-C was withheld at both visits. What is the relative change in non-HDL-C from baseline?",
+    "options": [
+      "20% decrease",
+      "25% decrease",
+      "40% decrease",
+      "Cannot calculate without LDL-C"
+    ],
+    "why": [
+      "Non-HDL-C falls from 255 − 55 = 200 to 205 − 45 = 160 mg/dL. The fall is 40/200 × 100 = 20%.",
+      "Dividing the decrease of 40 mg/dL by the follow-up value of 160 gives 25%. Use the baseline denominator.",
+      "40 mg/dL is the absolute difference. The percentage needs the starting concentration.",
+      "Subtracting HDL-C from total cholesterol needs no LDL-C result."
+    ],
+    "sources": [
+      [
+        "National Lipid Association · ApoB and cardiovascular risk",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11734832/"
+      ],
+      [
+        "American College of Cardiology · Calculating non-HDL cholesterol",
+        "https://www.acc.org/Education-and-Meetings/Patient-Case-Quizzes/A-54-Year-Old-Man-With-Optimal-LDL-C-and-a-Family-History-of-Coronary-Heart-Disease-Assessing-CV-Risk-Beyond-Low-Density-Lipoprotein-Cholesterol"
+      ],
+      [
+        "Laboratory unit conversions",
+        "https://www.labcorp.com/test-menu/resources/si-unit-conversion-table"
+      ]
+    ],
+    "level": "Application",
+    "table": [
+      [
+        "Lipid",
+        "Baseline",
+        "Follow-up"
+      ],
+      [
+        "Total cholesterol",
+        "255 mg/dL (6.60 mmol/L)",
+        "205 mg/dL (5.31 mmol/L)"
+      ],
+      [
+        "HDL-C",
+        "55 mg/dL (1.42 mmol/L)",
+        "45 mg/dL (1.17 mmol/L)"
+      ]
+    ]
+  },
+  {
+    "id": "C02",
+    "area": "Chemistry",
+    "topic": "Glycated hemoglobin",
+    "stem": "A patient with HbS trait is recovering from acute blood loss with marked reticulocytosis. Two methods documented to tolerate HbS trait report similar HbA1c results, both below the value expected from sustained glucose monitoring. What best explains the agreement?",
+    "options": [
+      "Younger circulating cells have had less time to accumulate glycation.",
+      "The two assays must share an HbS-specific positive bias.",
+      "Reticulocytosis prolongs mean red-cell age, lowering glycation.",
+      "Agreement excludes a biological limitation of HbA1c."
+    ],
+    "why": [
+      "Recovery shifts the population toward younger red cells. Shorter exposure lowers HbA1c across methods.",
+      "A positive bias would raise the measured value, and both methods have been checked for this trait.",
+      "Reticulocytes are young. Longer exposure at the same glucose would favor more glycation.",
+      "Independent assays can agree on the same red-cell population while the relationship to average glucose is altered."
+    ],
+    "sources": [
+      [
+        "NGSP · Red-cell survival",
+        "https://ngsp.org/factors.asp"
+      ],
+      [
+        "NGSP · Method-specific interference",
+        "https://ngsp.org/interf.asp"
+      ]
+    ],
+    "level": "Challenge"
+  },
+  {
+    "id": "C03",
+    "area": "Chemistry",
+    "topic": "Renal function",
+    "stem": "Two stable adults each have a reported eGFR of 60 mL/min/1.73 m². Their body surface areas are 1.30 and 2.25 m², respectively. What are their approximate unindexed estimates in mL/min, in the same order?",
+    "options": [
+      "45 and 78",
+      "80 and 46",
+      "60 and 60",
+      "78 and 135"
+    ],
+    "why": [
+      "Multiply by actual BSA divided by 1.73 m². The estimates are 60 × 1.30/1.73 ≈ 45 and 60 × 2.25/1.73 ≈ 78 mL/min.",
+      "Multiplying by 1.73/BSA reverses the conversion and makes the smaller patient appear to filter more.",
+      "Their indexed estimates are identical. Removing the common normalization gives different absolute estimates.",
+      "Multiplication by BSA alone leaves out the reference area of 1.73 m²."
+    ],
+    "sources": [
+      [
+        "NIDDK · Body surface area adjustment",
+        "https://www.niddk.nih.gov/research-funding/research-programs/kidney-clinical-research-epidemiology/laboratory/ckd-drug-dosing-providers"
+      ]
+    ],
+    "level": "Application"
+  },
+  {
+    "id": "C04",
+    "area": "Chemistry",
+    "topic": "Acid–base balance",
+    "stem": "An arterial specimen from a patient with a newly elevated anion gap gives the following results. Use Winter’s formula with a ±2 mm Hg interval (about ±0.27 kPa). Which interpretation fits?",
+    "options": [
+      "Metabolic acidosis with additional respiratory alkalosis",
+      "Metabolic acidosis with appropriate compensation",
+      "Metabolic acidosis with additional respiratory acidosis",
+      "Isolated acute respiratory alkalosis"
+    ],
+    "why": [
+      "Expected PaCO₂ = 1.5 × 14 + 8 = 29 mm Hg, range 27–31. The measured 25 is lower. Excess CO₂ removal offsets the metabolic acidosis and brings pH near normal.",
+      "The PaCO₂ falls below the expected lower limit of 27 mm Hg. An ordinary pH can conceal two opposing disorders.",
+      "Additional CO₂ retention would put PaCO₂ above 31 mm Hg.",
+      "The new gap and markedly reduced bicarbonate support metabolic acidosis. An isolated acute respiratory alkalosis would raise pH and cause a smaller bicarbonate fall."
+    ],
+    "sources": [
+      [
+        "Kidney Diseases · Expected compensation in acid–base disorders",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5260542/"
+      ]
+    ],
+    "level": "Challenge",
+    "table": [
+      [
+        "Measurement",
+        "Result"
+      ],
+      [
+        "pH",
+        "7.37"
+      ],
+      [
+        "Bicarbonate",
+        "14 mmol/L"
+      ],
+      [
+        "PaCO₂",
+        "25 mm Hg (3.3 kPa)"
+      ]
+    ]
+  },
+  {
+    "id": "C05",
+    "area": "Chemistry",
+    "topic": "Cardiac markers",
+    "stem": "A high-sensitivity troponin assay has an applicable 99th percentile of 18 ng/L. The serial changes exceed analytical variation. No information about ischemia is available. What can the laboratory conclude?",
+    "options": [
+      "Acute myocardial injury, with mechanism undetermined",
+      "Chronic stable injury because the final value remains high",
+      "Myocardial infarction established by the peak alone",
+      "No injury because the initial value was below the limit"
+    ],
+    "why": [
+      "The rise and fall with values above 18 ng/L supports acute injury. The series alone cannot establish an ischemic cause.",
+      "A final elevated result does not erase the marked temporal change. Stable elevation would show little change.",
+      "Crossing the assay threshold indicates injury. Infarction also requires evidence of ischemia.",
+      "The subsequent values exceed the limit. A single early result cannot override the observed rise."
+    ],
+    "sources": [
+      [
+        "ACC · High-sensitivity troponin",
+        "https://www.acc.org/latest-in-cardiology/ten-points-to-remember/2022/07/14/18/12/high-sensitivity-ctn-and-2021-chest-pain"
+      ],
+      [
+        "ACC · Acute injury criteria",
+        "https://www.acc.org/-/media/Non-Clinical/Files-PDFs-Excel-MS-Word-etc/Tools-and-Practice-Support/Quality-Programs/Emergency-Department-2020/Presentations/1-3-Does-the-99th-Percentile-cTn-Value-Mean-Anything-to-the-Clinician_Gore.pdf#page=4"
+      ]
+    ],
+    "level": "Application",
+    "table": [
+      [
+        "Time from arrival",
+        "Troponin (ng/L)"
+      ],
+      [
+        "0 hours",
+        "8"
+      ],
+      [
+        "2 hours",
+        "64"
+      ],
+      [
+        "4 hours",
+        "32"
+      ]
+    ]
+  },
+  {
+    "id": "C06",
+    "area": "Chemistry",
+    "topic": "Liver enzymes",
+    "stem": "Bilirubin is four times its upper limit. The lab classifies R values between 2 and 5 as mixed. Which result should its R-value calculator return?",
+    "options": [
+      "3, mixed",
+      "1, cholestatic",
+      "9, hepatocellular",
+      "2.25, mixed"
+    ],
+    "why": [
+      "ALT is 360/40 = 9 times its limit. ALP is 360/120 = 3 times its limit. R = 9/3 = 3, within the mixed interval.",
+      "The raw activities match, but the two enzymes have different reference limits. Normalize each first.",
+      "Nine is the normalized ALT alone. The normalized ALP still belongs in the denominator.",
+      "Dividing 9 by the bilirubin multiple of 4 gives 2.25. The denominator must use ALP."
+    ],
+    "sources": [
+      [
+        "AASLD · Liver injury patterns",
+        "https://www.aasld.org/liver-fellow-network/core-series/back-basics/how-approach-elevated-liver-enzymes"
+      ]
+    ],
+    "level": "Application",
+    "table": [
+      [
+        "Enzyme",
+        "Activity (U/L)",
+        "Upper reference limit (U/L)"
+      ],
+      [
+        "ALT",
+        "360",
+        "40"
+      ],
+      [
+        "ALP",
+        "360",
+        "120"
+      ]
+    ]
+  },
+  {
+    "id": "C07",
+    "area": "Chemistry",
+    "topic": "Therapeutic drug monitoring",
+    "stem": "The lab lists a free phenytoin target of 1.0–2.0 µg/mL (4.0–7.9 µmol/L) and an expected free fraction of 8–14%. Which comment fits this steady-state trough?",
+    "options": [
+      "Free fraction elevated, free concentration in target",
+      "Free fraction elevated, free concentration above target",
+      "Free fraction in range, free concentration below target",
+      "Free fraction low, free concentration in target"
+    ],
+    "why": [
+      "1.6/8.0 × 100 = 20%, above 14%. The measured 1.6 µg/mL still falls inside the free concentration target.",
+      "20% exceeds the fractional interval, but 1.6 µg/mL is below the upper concentration target of 2.0.",
+      "Assuming 10% free would predict 0.8 µg/mL. Direct measurement shows twice that amount.",
+      "The ratio of total to free is 5. Its reciprocal gives 0.20, or 20% free."
+    ],
+    "sources": [
+      [
+        "Mayo Clinic Laboratories · Free phenytoin",
+        "https://www.mayocliniclabs.com/test-catalog/overview/37052"
+      ],
+      [
+        "Laboratory unit conversions",
+        "https://www.labcorp.com/test-menu/resources/si-unit-conversion-table"
+      ]
+    ],
+    "level": "Application",
+    "table": [
+      [
+        "Phenytoin",
+        "Concentration"
+      ],
+      [
+        "Total",
+        "8.0 µg/mL (31.7 µmol/L)"
+      ],
+      [
+        "Free",
+        "1.6 µg/mL (6.3 µmol/L)"
+      ]
+    ]
+  },
+  {
+    "id": "C08",
+    "area": "Chemistry",
+    "topic": "Thyroid assays",
+    "stem": "A high-dose biotin user has serum tested by two susceptible streptavidin–biotin assays. TSH uses a sandwich design and free T4 a competitive design. In both, excess biotin reduces capture of the labeled complex. How should results change when the same serum is retested on comparable unaffected assays?",
+    "options": [
+      "TSH increased and free T4 decreased",
+      "TSH decreased and free T4 increased",
+      "Both results increased",
+      "Both results decreased"
+    ],
+    "why": [
+      "In the sandwich method, less captured signal mimics low TSH. In the competitive method, less signal mimics high free T4. Removing these biases raises TSH and lowers free T4.",
+      "This is the direction of bias on the affected platform, not the change after removing it.",
+      "Only the sandwich assay interprets a weaker signal as a lower result. The competitive free T4 result is biased upward before retesting.",
+      "Removing interference lowers the apparent free T4, but the sandwich TSH result should rise."
+    ],
+    "sources": [
+      [
+        "ARUP Consult · Thyroid assay interference",
+        "https://arupconsult.com/content/analytical-considerations-evaluation-thyroid-function"
+      ],
+      [
+        "ADLM · Biotin effects in sandwich and competitive assays",
+        "https://myadlm.org/cln/articles/2018/janfeb/meeting-the-biotin-challenge"
+      ]
+    ],
+    "level": "Challenge"
+  },
+  {
+    "id": "C09",
+    "area": "Chemistry",
+    "topic": "Heme synthesis",
+    "stem": "Two random urine specimens for porphobilinogen are frozen promptly. Specimen X travels shielded from light in an amber container. Specimen Y travels in a clear tube exposed to light for hours. Which assessment is justified?",
+    "options": [
+      "X is appropriately protected. Degradation could bias Y low.",
+      "Both meet requirements because freezing replaces light protection.",
+      "Y meets requirements because an amber container interferes with testing.",
+      "Neither meets requirements because a timed collection is mandatory."
+    ],
+    "why": [
+      "The method requires immediate freezing and light protection. Extended light exposure can degrade the analyte, reducing recovery.",
+      "The catalog specifies both precautions. A temperature record alone does not establish compliance.",
+      "The requirement specifically favors protection from light. The amber collection container is appropriate.",
+      "Random urine is appropriate for this assay. A timed collection would not correct degradation."
+    ],
+    "sources": [
+      [
+        "Mayo Clinic Laboratories · PBGU",
+        "https://www.mayocliniclabs.com/test-catalog/Overview/82068"
+      ]
+    ],
+    "level": "Foundation"
+  },
+  {
+    "id": "C10",
+    "area": "Chemistry",
+    "topic": "Ammonia handling",
+    "stem": "A laboratory uses a plasma ammonia method that requires continuous cooling from collection to analysis. Which record meets that requirement? All samples arrived in the correct tube within the allowed time.",
+    "options": [
+      "Immediate ice, refrigerated centrifugation, plasma held on ice",
+      "Immediate ice, ambient centrifugation, plasma held on ice",
+      "Ambient transport, refrigerated centrifugation, plasma held on ice",
+      "Immediate ice, refrigerated centrifugation, plasma held at room temperature"
+    ],
+    "why": [
+      "The specified procedure maintains cooling from collection through refrigerated separation and the wait for analysis.",
+      "The specimen is cooled before and after separation, but the centrifugation step must also be refrigerated.",
+      "Cooling starts too late. This procedure calls for ice immediately after collection.",
+      "The final hold breaches the procedure, which keeps separated plasma on ice until analysis."
+    ],
+    "sources": [
+      [
+        "Mayo Clinic Laboratories · NH3V specimen requirements",
+        "https://www.mayocliniclabs.com/test-catalog/Overview/35130"
+      ]
+    ],
+    "level": "Foundation"
+  },
+  {
+    "id": "C11",
+    "area": "Chemistry",
+    "topic": "Diabetes confirmation",
+    "stem": "An asymptomatic nonpregnant adult has fasting plasma glucose 131 mg/dL (7.3 mmol/L) and laboratory HbA1c 6.2% (44 mmol/mol) on the same day. Neither assay has a known interference. Which repeat test directly resolves this discordance under ADA criteria?",
+    "options": [
+      "Fasting plasma glucose on another sample",
+      "HbA1c alone in three months",
+      "A second reading of the original glucose tube",
+      "A fasting home meter reading"
+    ],
+    "why": [
+      "The fasting value exceeds 126 mg/dL. Repeat the test that crossed its diagnostic threshold.",
+      "The initial HbA1c falls below 6.5%. Repeating only that result leaves the elevated fasting measurement unconfirmed.",
+      "Replicate analysis evaluates analytical precision. Confirmation requires an independent result.",
+      "Capillary self-monitoring cannot substitute for a diagnostic laboratory plasma measurement."
+    ],
+    "sources": [
+      [
+        "ADA · Diabetes diagnosis and classification, 2026",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC12690183/"
+      ],
+      [
+        "Laboratory unit conversions",
+        "https://www.labcorp.com/test-menu/resources/si-unit-conversion-table"
+      ]
+    ],
+    "level": "Application"
+  },
+  {
+    "id": "C12",
+    "area": "Chemistry",
+    "topic": "Specimen stability",
+    "stem": "A remote clinic sends unseparated samples by a two-hour courier. Fasting glucose results drift low despite sodium fluoride tubes. Centrifugation is unavailable. Which validated collection change most directly limits early glucose loss?",
+    "options": [
+      "Use a rapidly acting citrate-buffered glycolysis inhibitor",
+      "Collect in conventional fluoride–oxalate tubes and invert immediately",
+      "Collect into plain clot tubes",
+      "Use a gel tube without centrifugation"
+    ],
+    "why": [
+      "Acidification quickly inhibits glycolysis while the cells remain in contact with plasma.",
+      "Mixing is necessary, but fluoride blocks a later glycolytic step. Early glucose consumption can continue even with good mixing.",
+      "Clotting leaves metabolically active cells together with the glucose during transport.",
+      "The barrier forms during centrifugation. Unspun gel cannot isolate cells."
+    ],
+    "sources": [
+      [
+        "Guidelines and Recommendations for Laboratory Analysis in the Diagnosis and…",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC12376302/"
+      ]
+    ],
+    "level": "Application"
+  },
+  {
+    "id": "C13",
+    "area": "Chemistry",
+    "topic": "Ketoacidosis monitoring",
+    "stem": "During treatment of ketoacidosis, plasma β-hydroxybutyrate falls from 6.1 to 1.2 mmol/L while urine nitroprusside changes from 1+ to 3+. What best accounts for the apparent reversal?",
+    "options": [
+      "Oxidation of β-hydroxybutyrate to acetoacetate",
+      "Direct measurement of β-hydroxybutyrate by the strip",
+      "A threefold rise in circulating ketone concentration",
+      "Conversion of acetoacetate exclusively to β-hydroxybutyrate"
+    ],
+    "why": [
+      "Acetoacetate reacts with nitroprusside. Its transient rise can intensify the strip reaction as the major circulating ketoacid falls.",
+      "The standard nitroprusside reaction fails to measure β-hydroxybutyrate directly.",
+      "The urine grades are semiquantitative and depend on a different ketone species.",
+      "That direction would deplete the principal strip-reactive ketone and increase circulating β-hydroxybutyrate."
+    ],
+    "sources": [
+      [
+        "Hyperglycaemic crises in adults with diabetes: a consensus report",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11343900/"
+      ]
+    ],
+    "level": "Foundation"
+  },
+  {
+    "id": "C14",
+    "area": "Chemistry",
+    "topic": "Metabolic recovery",
+    "stem": "An adult recovering from diabetic ketoacidosis still has positive urine ketones. Which interpretation of the current results follows the 2024 consensus?",
+    "options": [
+      "Biochemical resolution criteria are met",
+      "Bicarbonate must also reach 18 mmol/L",
+      "Urine must become ketone negative first",
+      "The decision requires a normal anion gap"
+    ],
+    "why": [
+      "Plasma ketones are below 0.6 mmol/L and pH reaches 7.30. Either the pH or bicarbonate criterion suffices alongside the ketone criterion.",
+      "The pH already satisfies the alternative acid–base criterion.",
+      "Urine acetoacetate can persist as circulating β-hydroxybutyrate clears.",
+      "Treatment-related hyperchloremia can confound gap-based assessment. The consensus uses direct ketone and acid–base results."
+    ],
+    "sources": [
+      [
+        "Hyperglycaemic crises in adults with diabetes: a consensus report",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11343900/"
+      ],
+      [
+        "Laboratory unit conversions",
+        "https://www.labcorp.com/test-menu/resources/si-unit-conversion-table"
+      ]
+    ],
+    "level": "Challenge",
+    "table": [
+      [
+        "Test",
+        "Result"
+      ],
+      [
+        "Glucose",
+        "164 mg/dL (9.1 mmol/L)"
+      ],
+      [
+        "Venous pH",
+        "7.32"
+      ],
+      [
+        "Bicarbonate",
+        "16 mmol/L"
+      ],
+      [
+        "Plasma β-hydroxybutyrate",
+        "0.4 mmol/L"
+      ]
+    ]
+  },
+  {
+    "id": "C15",
+    "area": "Chemistry",
+    "topic": "Hypoglycemia investigation",
+    "stem": "During symptomatic hypoglycemia, insulin and C-peptide are both inappropriately high. An insulin-secreting tumor and accidental ingestion of a family member’s glipizide are under consideration. What most directly separates these possibilities?",
+    "options": [
+      "Assay the episode serum for hypoglycemic agents including glipizide",
+      "Repeat C-peptide after a meal",
+      "Measure proinsulin during the same episode",
+      "Confirm high insulin by a second immunoassay"
+    ],
+    "why": [
+      "A secretagogue stimulates endogenous insulin release. Documenting the drug during hypoglycemia addresses the competing explanation.",
+      "Both mechanisms can yield endogenous C-peptide. Feeding adds a normal secretory stimulus.",
+      "Both a secretagogue and a secreting tumor can increase endogenous insulin precursors. Drug testing directly evaluates the exposure.",
+      "Analytical confirmation can verify insulin concentration, but both proposed causes can raise it."
+    ],
+    "sources": [
+      [
+        "HYPOG · Hypoglycemic Agent Screen, Serum",
+        "https://www.mayocliniclabs.com/test-catalog/Overview/82439"
+      ]
+    ],
+    "level": "Foundation"
+  },
+  {
+    "id": "C16",
+    "area": "Chemistry",
+    "topic": "Atherogenic particles",
+    "stem": "Two fasting patients have similar LDL cholesterol. The patient with higher triglycerides has much higher apolipoprotein B. What explains this discordance?",
+    "options": [
+      "More circulating apoB-containing particles despite similar LDL cholesterol mass",
+      "More HDL particles each containing apoB",
+      "Multiple apoB molecules accumulating on each mature LDL particle",
+      "A fixed ratio of LDL cholesterol to total apoB"
+    ],
+    "why": [
+      "Each major atherogenic particle carries one apoB molecule. Cholesterol cargo varies, and triglyceride-rich particles also contribute.",
+      "HDL is primarily associated with apoA-I. It does not account for the extra apoB.",
+      "LDL carries one structural apoB molecule per particle.",
+      "A fixed ratio would prevent this discordance. Particle composition and the mix of particle classes vary."
+    ],
+    "sources": [
+      [
+        "National Lipid Association · ApoB and cardiovascular risk",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11734832/"
+      ]
+    ],
+    "level": "Application"
+  },
+  {
+    "id": "C17",
+    "area": "Chemistry",
+    "topic": "LDL reporting",
+    "stem": "Both LDL equations in a laboratory are validated only through triglycerides of 800 mg/dL (9.0 mmol/L). Both measured cholesterol results meet method-specific lipemia limits. What can the lab report without extrapolating?",
+    "options": [
+      "Non-HDL cholesterol 280 mg/dL and a withheld calculated LDL",
+      "Friedewald LDL cholesterol 88 mg/dL",
+      "An extended Martin–Hopkins LDL because the sample was fasting",
+      "Sampson LDL with triglycerides entered as 800 mg/dL"
+    ],
+    "why": [
+      "310 − 30 = 280 mg/dL. This subtraction avoids estimating VLDL cholesterol beyond either model’s validated range.",
+      "310 − 30 − 960/5 gives 88, but the assumed triglyceride-to-VLDL ratio is unreliable here.",
+      "Fasting status does not extend the laboratory’s upper validation limit.",
+      "Clipping an observed result to the validation boundary introduces an invented input."
+    ],
+    "sources": [
+      [
+        "Retiring Friedewald, Rethinking Direct LDL-C: Modern LDL-C Equations Outperform Both…",
+        "https://academic.oup.com/clinchem/article/71/11/1099/8266032"
+      ],
+      [
+        "Laboratory unit conversions",
+        "https://www.labcorp.com/test-menu/resources/si-unit-conversion-table"
+      ]
+    ],
+    "level": "Challenge",
+    "table": [
+      [
+        "Fasting lipid",
+        "Result"
+      ],
+      [
+        "Total cholesterol",
+        "310 mg/dL (8.03 mmol/L)"
+      ],
+      [
+        "HDL cholesterol",
+        "30 mg/dL (0.78 mmol/L)"
+      ],
+      [
+        "Triglycerides",
+        "960 mg/dL (10.84 mmol/L)"
+      ]
+    ]
+  },
+  {
+    "id": "C18",
+    "area": "Chemistry",
+    "topic": "Osmolality gap",
+    "stem": "Measured osmolality is 330 mOsm/kg. The laboratory calculates 299 mOsm/kg before accounting for ethanol. Ethanol is 95 mg/dL (20.6 mmol/L). Using its specified ethanol contribution of mg/dL divided by 3.8, what residual gap remains?",
+    "options": [
+      "6 mOsm/kg",
+      "31 mOsm/kg",
+      "56 mOsm/kg",
+      "25 mOsm/kg"
+    ],
+    "why": [
+      "Ethanol contributes 95/3.8 = 25. The residual is 330 − (299 + 25) = 6 mOsm/kg.",
+      "330 − 299 = 31 is the gap before including ethanol.",
+      "Adding 25 to the initial gap counts ethanol in the wrong direction.",
+      "This is ethanol’s estimated contribution alone. Subtract it from the initial gap."
+    ],
+    "sources": [
+      [
+        "Osmolality Gap - Calculation and Interpretation",
+        "https://www.healthcare.uiowa.edu/path_handbook/appendix/chem/osmo_gap.html"
+      ],
+      [
+        "Laboratory unit conversions",
+        "https://www.labcorp.com/test-menu/resources/si-unit-conversion-table"
+      ]
+    ],
+    "level": "Application"
+  },
+  {
+    "id": "C19",
+    "area": "Chemistry",
+    "topic": "Albumin and anion gap",
+    "stem": "The lab excludes potassium and adjusts the anion gap to albumin 4.0 g/dL (40 g/L) using 2.5 mmol/L per g/dL. What is the adjusted gap?",
+    "options": [
+      "18 mmol/L",
+      "12 mmol/L",
+      "6 mmol/L",
+      "16 mmol/L"
+    ],
+    "why": [
+      "The observed gap is 139 − 109 − 18 = 12. Add 2.5 × (4.0 − 1.6) = 6 mmol/L.",
+      "This omits the contribution of the missing negatively charged albumin.",
+      "Subtracting the correction lowers a gap already depressed by hypoalbuminemia.",
+      "Multiplying 2.5 by measured albumin gives 4. The correction uses the deficit of 2.4 g/dL."
+    ],
+    "sources": [
+      [
+        "CJASN · Acid–base disorders and gap interpretation",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10101555/"
+      ],
+      [
+        "Laboratory unit conversions",
+        "https://www.labcorp.com/test-menu/resources/si-unit-conversion-table"
+      ]
+    ],
+    "level": "Challenge",
+    "table": [
+      [
+        "Analyte",
+        "Result"
+      ],
+      [
+        "Sodium",
+        "139 mmol/L"
+      ],
+      [
+        "Chloride",
+        "109 mmol/L"
+      ],
+      [
+        "Bicarbonate",
+        "18 mmol/L"
+      ],
+      [
+        "Albumin",
+        "1.6 g/dL (16 g/L)"
+      ]
+    ]
+  },
+  {
+    "id": "C20",
+    "area": "Chemistry",
+    "topic": "Mixed metabolic disorders",
+    "stem": "A patient with persistent vomiting has normal albumin. Baseline anion gap is 12 mmol/L without potassium and baseline bicarbonate is 24 mmol/L. What does the delta analysis suggest?",
+    "options": [
+      "High-gap acidosis plus metabolic alkalosis",
+      "Isolated high-gap acidosis",
+      "High-gap acidosis plus normal-gap acidosis",
+      "Isolated chloride-depletion alkalosis"
+    ],
+    "why": [
+      "Gap = 142 − 91 − 21 = 30. Adding its rise of 18 to bicarbonate gives 39 mmol/L, well above baseline.",
+      "A gap rise of 18 would predict a much larger bicarbonate decline than the observed 3 mmol/L.",
+      "A second metabolic acidosis would drive the corrected bicarbonate below baseline.",
+      "Vomiting fits chloride depletion, but alkalosis alone does not account for the marked anion-gap elevation."
+    ],
+    "sources": [
+      [
+        "CJASN · Acid–base disorders and gap interpretation",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10101555/"
+      ]
+    ],
+    "level": "Challenge",
+    "table": [
+      [
+        "Analyte",
+        "Current result (mmol/L)"
+      ],
+      [
+        "Sodium",
+        "142"
+      ],
+      [
+        "Chloride",
+        "91"
+      ],
+      [
+        "Bicarbonate",
+        "21"
+      ]
+    ]
+  },
+  {
+    "id": "C21",
+    "area": "Chemistry",
+    "topic": "Parathyroid feedback",
+    "stem": "Repeated ionized calcium is high, kidney function is preserved and intact PTH is near the upper end of its reference interval. Which branch of a calcium workup best fits?",
+    "options": [
+      "Investigate PTH-dependent hypercalcemia",
+      "Exclude parathyroid disease because PTH is in range",
+      "Attribute the result to increased albumin binding",
+      "Classify as typical PTH-related peptide excess"
+    ],
+    "why": [
+      "At high ionized calcium, PTH should be suppressed. A reference-range result can be physiologically inappropriate.",
+      "The population interval ignores the expected feedback response at this calcium concentration.",
+      "The abnormality was confirmed in the ionized fraction, independent of an isolated rise in bound calcium.",
+      "Humoral hypercalcemia from PTH-related peptide usually suppresses endogenous PTH."
+    ],
+    "sources": [
+      [
+        "Hypercalcemia and Hypocalcemia - Vitamin D Testing",
+        "https://arupconsult.com/content/hypercalcemia-hypocalcemia"
+      ]
+    ],
+    "level": "Foundation"
+  },
+  {
+    "id": "C22",
+    "area": "Chemistry",
+    "topic": "Vitamin D metabolism",
+    "stem": "A patient with suspected granulomatous disease has elevated calcium, suppressed PTH and ordinary 25-hydroxyvitamin D. Which measurement evaluates increased production of the active vitamin D metabolite?",
+    "options": [
+      "1,25-dihydroxyvitamin D",
+      "Repeat total 25-hydroxyvitamin D alone",
+      "PTH-related peptide",
+      "Ionized calcium"
+    ],
+    "why": [
+      "Extrarenal activation can increase calcitriol despite an unremarkable circulating precursor concentration.",
+      "This estimates vitamin D stores but does not quantify conversion to the active form.",
+      "This investigates an alternative mediator of hypercalcemia, independent of calcitriol production.",
+      "This confirms the free calcium concentration without identifying the metabolite driving it."
+    ],
+    "sources": [
+      [
+        "Hypercalcemia and Hypocalcemia - Vitamin D Testing",
+        "https://arupconsult.com/content/hypercalcemia-hypocalcemia"
+      ]
+    ],
+    "level": "Foundation"
+  },
+  {
+    "id": "C23",
+    "area": "Chemistry",
+    "topic": "Pituitary thyroid axis",
+    "stem": "After pituitary surgery, a stable outpatient has repeatedly low free T4 and a TSH midway through its reference interval. Assay interference has been excluded. Which laboratory rule risks overlooking this pattern?",
+    "options": [
+      "Measuring free T4 only when TSH is outside its interval",
+      "Ordering free T4 together with TSH after pituitary surgery",
+      "Flagging low free T4 independently of TSH",
+      "Reviewing paired hormone results against prior pituitary history"
+    ],
+    "why": [
+      "In central hypothyroidism, TSH can be inappropriately normal despite low free T4. The reflex would stop too early.",
+      "The paired measurements expose the inadequate feedback response.",
+      "An independent flag preserves the abnormal result for review.",
+      "The history makes a central defect more apparent even with an in-range TSH."
+    ],
+    "sources": [
+      [
+        "Hypothyroidism",
+        "https://arupconsult.com/content/hypothyroidism"
+      ]
+    ],
+    "level": "Application"
+  },
+  {
+    "id": "C24",
+    "area": "Chemistry",
+    "topic": "Aldosterone screening",
+    "stem": "A patient with resistant hypertension has potassium 2.8 mmol/L, suppressed renin and an aldosterone concentration just below the laboratory’s positive screening threshold. What limitation belongs in the interpretation?",
+    "options": [
+      "Hypokalemia may suppress aldosterone and mask a positive screen",
+      "Low potassium inevitably raises aldosterone into the positive range",
+      "Suppressed renin alone establishes autonomous aldosterone secretion",
+      "The low potassium validates a negative screen"
+    ],
+    "why": [
+      "Low potassium can blunt secretion. The guideline supports repeating a negative screen after potassium normalization.",
+      "Potassium depletion may lower aldosterone, reversing this predicted effect.",
+      "Renin alone lacks specificity. Aldosterone and confounders must also be assessed.",
+      "The electrolyte abnormality creates a false-negative risk that weakens this conclusion."
+    ],
+    "sources": [
+      [
+        "Primary Aldosteronism",
+        "https://www.endocrine.org/clinical-practice-guidelines/primary-aldosteronism-2"
+      ]
+    ],
+    "level": "Challenge"
+  },
+  {
+    "id": "C25",
+    "area": "Chemistry",
+    "topic": "Hormone ratios",
+    "stem": "A patient takes a beta blocker. Using ng/dL and ng/mL/h, which aldosterone-to-renin ratio and potential medication effect should accompany review of this screen?",
+    "options": [
+      "60, potentially inflated by suppressed renin",
+      "60, potentially depressed by suppressed renin",
+      "2.4, potentially inflated by increased renin",
+      "0.017, potentially depressed by increased aldosterone"
+    ],
+    "why": [
+      "12/0.2 = 60 in the laboratory’s conventional units. Beta blockade can reduce the denominator.",
+      "Reducing a positive denominator increases the quotient if the numerator stays fixed.",
+      "12 × 0.2 is a product. Increasing renin would lower the ratio.",
+      "0.2/12 reverses the required ratio. Aldosterone belongs in the numerator."
+    ],
+    "sources": [
+      [
+        "Primary Aldosteronism",
+        "https://www.endocrine.org/clinical-practice-guidelines/primary-aldosteronism-2"
+      ],
+      [
+        "Laboratory unit conversions",
+        "https://www.labcorp.com/test-menu/resources/si-unit-conversion-table"
+      ]
+    ],
+    "level": "Challenge",
+    "table": [
+      [
+        "Analyte",
+        "Result"
+      ],
+      [
+        "Aldosterone",
+        "12 ng/dL (333 pmol/L)"
+      ],
+      [
+        "Plasma renin activity",
+        "0.2 ng/mL/h (0.2 µg/L/h)"
+      ]
+    ]
+  },
+  {
+    "id": "C26",
+    "area": "Chemistry",
+    "topic": "Cortisol testing",
+    "stem": "A patient with a regular nighttime sleep schedule undergoing evaluation for cortisol excess takes an anticonvulsant known to accelerate dexamethasone clearance. Which initial testing plan avoids this specific confounder?",
+    "options": [
+      "Two late-night salivary cortisol collections on separate nights with a regular sleep schedule",
+      "An overnight dexamethasone suppression test without drug assessment",
+      "One random afternoon serum cortisol",
+      "A single plasma ACTH as the screening endpoint"
+    ],
+    "why": [
+      "These assess the nocturnal cortisol nadir without relying on dexamethasone exposure.",
+      "Rapid clearance can reduce exposure and mimic failure to suppress.",
+      "Normal diurnal variation limits the diagnostic value of an isolated random result.",
+      "ACTH helps investigate the source after excess cortisol is established."
+    ],
+    "sources": [
+      [
+        "Diagnosis of Cushing’s Syndrome Guideline Resources",
+        "https://www.endocrine.org/clinical-practice-guidelines/diagnosis-of-cushing-syndrome"
+      ]
+    ],
+    "level": "Challenge"
+  },
+  {
+    "id": "C27",
+    "area": "Chemistry",
+    "topic": "Prolactin immunoassay",
+    "stem": "MRI shows a very large sellar mass. A two-site prolactin assay yields only a modest elevation. Which procedure specifically tests for a falsely low concentration caused by extreme antigen excess?",
+    "options": [
+      "Repeat with a validated high dilution and compare back-calculated values",
+      "Repeat neat serum in duplicate",
+      "Precipitate macroprolactin as the only follow-up",
+      "Test for heterophile interference with a blocking reagent"
+    ],
+    "why": [
+      "Dilution can restore sandwich formation. A disproportionate rise after correction supports a high-dose hook effect.",
+      "Both measurements can reproduce the same antigen excess.",
+      "Macroprolactin usually explains excess measured immunoreactivity rather than a falsely low result.",
+      "This targets interfering antibodies. It does not directly relieve saturation by excess prolactin."
+    ],
+    "sources": [
+      [
+        "Diagnosis and Treatment of Hyperprolactinemia: An Endocrine Society Clinical…",
+        "https://academic.oup.com/jcem/article/96/2/273/2709487"
+      ]
+    ],
+    "level": "Foundation"
+  },
+  {
+    "id": "C28",
+    "area": "Chemistry",
+    "topic": "Macroprolactin",
+    "stem": "An asymptomatic patient repeatedly has high total prolactin. After validated polyethylene glycol precipitation and correction for dilution, monomeric prolactin falls within the method’s post-treatment interval. What most likely contributed to the initial elevation?",
+    "options": [
+      "Large immunoreactive prolactin complexes",
+      "A large excess of free monomeric prolactin",
+      "A high-dose hook effect causing the initial high value",
+      "A simple failure to account for dilution"
+    ],
+    "why": [
+      "Polyethylene glycol removes much of the high-molecular-weight fraction. Normal residual monomer supports macroprolactin predominance.",
+      "Excess monomer would generally remain elevated against the validated post-treatment interval.",
+      "The classic hook effect in a sandwich assay produces negative bias at extreme concentrations.",
+      "The reported post-treatment value was already corrected and compared with the appropriate interval."
+    ],
+    "sources": [
+      [
+        "Diagnosis and Treatment of Hyperprolactinemia: An Endocrine Society Clinical…",
+        "https://academic.oup.com/jcem/article/96/2/273/2709487"
+      ]
+    ],
+    "level": "Application"
+  },
+  {
+    "id": "C29",
+    "area": "Chemistry",
+    "topic": "Gonadal feedback",
+    "stem": "A symptomatic adult man has low testosterone on two separate fasting morning specimens, normal sex hormone-binding globulin and clearly elevated LH and FSH. Where does the pattern localize the main defect?",
+    "options": [
+      "Testes",
+      "Hypothalamic gonadotropin-releasing hormone deficiency",
+      "Pituitary gonadotropin deficiency",
+      "Isolated reduction in binding protein"
+    ],
+    "why": [
+      "Low testosterone despite strong gonadotropin stimulation supports primary gonadal dysfunction.",
+      "Reduced hypothalamic drive would leave gonadotropins low or inappropriately normal.",
+      "Both measured pituitary hormones are elevated, indicating preserved compensatory output.",
+      "Binding protein is normal, and an isolated binding change would poorly explain the compensatory LH rise."
+    ],
+    "sources": [
+      [
+        "Male Hypogonadism",
+        "https://arupconsult.com/content/hypogonadism-male"
+      ]
+    ],
+    "level": "Foundation"
+  },
+  {
+    "id": "C30",
+    "area": "Chemistry",
+    "topic": "Metanephrine collection",
+    "stem": "Plasma normetanephrine is just above a supine reference limit after a patient walks rapidly to the laboratory and is sampled sitting upright. Which repeat design best tests whether sympathetic activation caused this borderline elevation?",
+    "options": [
+      "Rest supine for at least 20 minutes before sampling and use matching supine limits",
+      "Collect immediately after another brisk walk",
+      "Sample standing and apply the same supine limits",
+      "Rerun the original plasma in duplicate"
+    ],
+    "why": [
+      "Posture and exertion can increase sympathetic activity. Standardized supine rest aligns collection with the reference population.",
+      "Repeating the same stimulus retains the suspected source of elevation.",
+      "Upright posture preserves the mismatch between specimen collection and reference conditions.",
+      "Replicates address analytical variation without removing the physiological effect present at collection."
+    ],
+    "sources": [
+      [
+        "ARUP Consult · Metanephrine sampling",
+        "https://arupconsult.com/content/pheochromocytoma"
+      ]
+    ],
+    "level": "Application"
+  },
+  {
+    "id": "C31",
+    "area": "Chemistry",
+    "topic": "Filtration markers",
+    "stem": "A patient loses substantial muscle mass during rehabilitation. Serum creatinine falls from 1.0 to 0.6 mg/dL (88 to 53 µmol/L), and creatinine-based eGFR rises. Which conclusion is most defensible before interpreting the change as recovery?",
+    "options": [
+      "Reduced creatinine production could mimic improved filtration",
+      "The change proves a proportional increase in measured GFR",
+      "Muscle loss should raise creatinine at unchanged filtration",
+      "Indexing to 1.73 m² eliminates effects of muscle loss"
+    ],
+    "why": [
+      "Less muscle can lower creatinine generation. A creatinine equation may then overestimate filtration.",
+      "The laboratory estimated GFR from a marker affected by muscle mass. It did not measure clearance directly.",
+      "Reduced muscle mass generally lowers production, giving the opposite effect.",
+      "Surface-area normalization cannot correct altered marker production in an individual."
+    ],
+    "sources": [
+      [
+        "Clinical Measurements & eGFR Accuracy - NIDDK",
+        "https://www.niddk.nih.gov/research-funding/research-programs/kidney-clinical-research-epidemiology/laboratory/factors-affecting-egfr-accuracy/clinical-measurements"
+      ],
+      [
+        "Laboratory unit conversions",
+        "https://www.labcorp.com/test-menu/resources/si-unit-conversion-table"
+      ]
+    ],
+    "level": "Foundation"
+  },
+  {
+    "id": "C32",
+    "area": "Chemistry",
+    "topic": "Kidney function estimates",
+    "stem": "A stable adult has a creatinine-based eGFR close to an important decision threshold. Standardized creatinine and cystatin C are available without obvious nonrenal confounders. Which routine estimate offers better accuracy on average?",
+    "options": [
+      "2021 CKD-EPI creatinine–cystatin C equation",
+      "Use the unweighted mean of two separately reported single-marker eGFR values",
+      "Creatinine alone reported with more decimal places",
+      "The lower of the two single-marker estimates"
+    ],
+    "why": [
+      "Combining complementary markers generally improves accuracy near decision thresholds.",
+      "An arithmetic average does not reproduce the coefficients or marker interactions of the validated combined equation.",
+      "Additional digits change display precision without improving estimation accuracy.",
+      "Selecting the smaller estimate introduces directional bias without a validated combining rule."
+    ],
+    "sources": [
+      [
+        "eGFR Equations for Adults - NIDDK",
+        "https://www.niddk.nih.gov/research-funding/research-programs/kidney-clinical-research-epidemiology/laboratory/glomerular-filtration-rate-equations/adults"
+      ]
+    ],
+    "level": "Application"
+  },
+  {
+    "id": "C33",
+    "area": "Chemistry",
+    "topic": "Monoclonal proteins",
+    "stem": "Serum electrophoresis shows a narrow 0.6 g/dL (6 g/L) peak. The clinician requests the heavy-chain class and associated light-chain type. What directly characterizes this peak?",
+    "options": [
+      "Serum immunofixation electrophoresis",
+      "Repeat densitometry of the peak",
+      "Quantitative total IgG alone",
+      "Serum free light-chain ratio alone"
+    ],
+    "why": [
+      "Class-specific antisera identify which heavy and light chains align with the restricted band.",
+      "Peak area estimates quantity without assigning immunoglobulin class.",
+      "Total IgG includes polyclonal immunoglobulin and provides no paired light-chain identity.",
+      "The ratio can reveal an imbalance but cannot assign the peak’s heavy-chain class."
+    ],
+    "sources": [
+      [
+        "Plasma Cell Dyscrasias",
+        "https://arupconsult.com/content/plasma-cell-dyscrasias"
+      ],
+      [
+        "Laboratory unit conversions",
+        "https://www.labcorp.com/test-menu/resources/si-unit-conversion-table"
+      ]
+    ],
+    "level": "Foundation"
+  },
+  {
+    "id": "C34",
+    "area": "Chemistry",
+    "topic": "Free light chains",
+    "stem": "A patient with unexplained anemia, renal impairment and skeletal lesions has no distinct serum electrophoretic spike. Which addition most directly evaluates a clone secreting predominantly unbound immunoglobulin chains?",
+    "options": [
+      "Quantify serum free κ and λ with their ratio",
+      "Calculate total protein minus albumin",
+      "Repeat a routine albumin-selective urine strip",
+      "Measure only total IgA, IgG and IgM"
+    ],
+    "why": [
+      "A light-chain process can lack a prominent intact immunoglobulin spike. Interpret the ratio with renal function in mind.",
+      "The globulin fraction combines many proteins and cannot resolve free light-chain imbalance.",
+      "A strip emphasizing albumin can miss substantial nonalbumin protein.",
+      "Intact immunoglobulin quantification does not directly measure unbound light chains."
+    ],
+    "sources": [
+      [
+        "Plasma Cell Dyscrasias",
+        "https://arupconsult.com/content/plasma-cell-dyscrasias"
+      ]
+    ],
+    "level": "Application"
+  },
+  {
+    "id": "C35",
+    "area": "Chemistry",
+    "topic": "Enzyme source",
+    "stem": "A patient recovering from a fracture has isolated alkaline phosphatase elevation. Which additional routine enzyme result would support a concurrent hepatobiliary source rather than attributing everything to bone repair?",
+    "options": [
+      "Elevated gamma-glutamyltransferase",
+      "Elevated creatine kinase",
+      "Elevated pancreatic lipase",
+      "Elevated lactate dehydrogenase alone"
+    ],
+    "why": [
+      "GGT elevation alongside ALP supports hepatobiliary involvement. It does not identify a specific obstruction.",
+      "CK primarily points toward muscle injury and cannot localize ALP to bile ducts.",
+      "Lipase supports a pancreatic process but does not establish hepatic ALP origin.",
+      "LD is widely distributed, so isolated elevation offers little tissue specificity."
+    ],
+    "sources": [
+      [
+        "How to approach elevated liver enzymes?",
+        "https://www.aasld.org/liver-fellow-network/core-series/back-basics/how-approach-elevated-liver-enzymes"
+      ]
+    ],
+    "level": "Foundation"
+  },
+  {
+    "id": "C36",
+    "area": "Chemistry",
+    "topic": "Hepatic synthesis",
+    "stem": "Within 24 hours of severe acute hepatic injury, ALT rises sharply and PT lengthens while albumin stays normal. Anticoagulants and vitamin K deficiency have been excluded. Why can this pattern occur?",
+    "options": [
+      "Shorter-lived clotting factors decline before circulating albumin",
+      "ALT activity directly measures new albumin production",
+      "Normal albumin excludes an acute loss of hepatic synthesis",
+      "PT prolongation requires a simultaneous drop in albumin"
+    ],
+    "why": [
+      "PT can change rapidly when factor synthesis falls. Albumin reflects a much longer turnover interval.",
+      "ALT release reflects cell injury. Its activity does not quantify synthetic output.",
+      "Albumin persists for weeks and may initially remain normal despite impaired synthesis.",
+      "Clotting factors and albumin turn over at different rates, so their changes need not coincide."
+    ],
+    "sources": [
+      [
+        "How to approach elevated liver enzymes?",
+        "https://www.aasld.org/liver-fellow-network/core-series/back-basics/how-approach-elevated-liver-enzymes"
+      ]
+    ],
+    "level": "Application"
+  },
+  {
+    "id": "C37",
+    "area": "Chemistry",
+    "topic": "Bilirubin fractions",
+    "stem": "A patient has reticulocytosis and normal liver enzyme activities. Which interpretation best links the bilirubin fractions to the blood findings?",
+    "options": [
+      "Predominantly indirect bilirubin from increased heme turnover",
+      "Predominantly direct bilirubin from impaired bile flow",
+      "Equal proportions of conjugated and unconjugated pigment",
+      "An indirect concentration of 5.8 mg/dL from failed excretion"
+    ],
+    "why": [
+      "5.4 − 0.4 = 5.0 mg/dL indirect. Increased red-cell turnover can increase bilirubin production before conjugation.",
+      "Direct bilirubin represents only 0.4/5.4 ≈ 7% of the total.",
+      "Equal fractions would each be approximately 2.7 mg/dL.",
+      "The total already includes the direct fraction. Adding it again double counts that component."
+    ],
+    "sources": [
+      [
+        "How to approach elevated liver enzymes?",
+        "https://www.aasld.org/liver-fellow-network/core-series/back-basics/how-approach-elevated-liver-enzymes"
+      ],
+      [
+        "ARUP Consult · Biochemical evidence of hemolysis",
+        "https://arupconsult.com/content/hemolytic-anemias"
+      ],
+      [
+        "Laboratory unit conversions",
+        "https://www.labcorp.com/test-menu/resources/si-unit-conversion-table"
+      ]
+    ],
+    "level": "Challenge",
+    "table": [
+      [
+        "Test",
+        "Result"
+      ],
+      [
+        "Total bilirubin",
+        "5.4 mg/dL (92 µmol/L)"
+      ],
+      [
+        "Direct bilirubin",
+        "0.4 mg/dL (6.8 µmol/L)"
+      ],
+      [
+        "Haptoglobin",
+        "Low"
+      ]
+    ]
+  },
+  {
+    "id": "C38",
+    "area": "Chemistry",
+    "topic": "Pancreatic injury",
+    "stem": "A patient presents with characteristic severe epigastric pain radiating to the back. Lipase is 285 U/L against an upper limit of 75 U/L. Amylase is normal and imaging is pending. Which assessment fits standard acute pancreatitis criteria?",
+    "options": [
+      "Pain and lipase satisfy two diagnostic criteria",
+      "Both enzymes must exceed three times their limits",
+      "Imaging is always required to supply the second criterion",
+      "The lipase increase is below the diagnostic multiple"
+    ],
+    "why": [
+      "285/75 = 3.8 times the upper limit. Characteristic pain plus this enzyme elevation meets two of three criteria.",
+      "Lipase alone can satisfy the biochemical component. Both enzyme results need not be elevated.",
+      "Characteristic pain already supplies a separate criterion from the enzyme result.",
+      "Three times 75 is 225 U/L. The measured 285 U/L exceeds that benchmark."
+    ],
+    "sources": [
+      [
+        "Acute Pancreatitis",
+        "https://arupconsult.com/content/pancreatitis-acute"
+      ]
+    ],
+    "level": "Application"
+  },
+  {
+    "id": "C39",
+    "area": "Chemistry",
+    "topic": "Iron status",
+    "stem": "A patient has chronic inflammatory disease, microcytosis, low serum iron and a ferritin value within its reference interval. Which additional finding most directly supports superimposed iron deficiency when erythropoietic turnover is otherwise stable?",
+    "options": [
+      "Increased soluble transferrin receptor",
+      "Increased C-reactive protein",
+      "Low serum iron on a second sample",
+      "An isolated further rise in ferritin during a flare"
+    ],
+    "why": [
+      "Cellular iron demand raises soluble receptor concentration. It is less affected by inflammation than ferritin.",
+      "This documents inflammation, which can independently lower circulating iron.",
+      "Iron restriction can persist in both absolute deficiency and inflammatory sequestration.",
+      "Ferritin can rise with the acute-phase response, obscuring depleted stores."
+    ],
+    "sources": [
+      [
+        "Iron Deficiency Anemia",
+        "https://arupconsult.com/content/iron-deficiency-anemia"
+      ]
+    ],
+    "level": "Application"
+  },
+  {
+    "id": "C40",
+    "area": "Chemistry",
+    "topic": "Tumor marker interpretation",
+    "stem": "A marker elevated before treatment of a known malignancy falls serially on the same method. A screening service proposes using the same cutoff to diagnose that cancer in asymptomatic adults. Which distinction matters most?",
+    "options": [
+      "Monitoring an established marker and screening an unselected population require different evidence",
+      "A decline establishes eradication of all malignant cells",
+      "A reproducible assay automatically provides cancer specificity",
+      "A pretreatment elevation proves all cancers of that type secrete the marker"
+    ],
+    "why": [
+      "A personal trend can support treatment assessment. Benign elevations and marker-negative cancers can undermine population screening.",
+      "A falling marker can accompany response without excluding residual disease.",
+      "Analytical consistency cannot remove elevations caused by nonmalignant conditions.",
+      "One patient’s expression pattern cannot establish sensitivity across the population."
+    ],
+    "sources": [
+      [
+        "Tumor Markers - NCI",
+        "https://www.cancer.gov/about-cancer/diagnosis-staging/diagnosis/tumor-markers-fact-sheet"
+      ]
+    ],
+    "level": "Application"
+  },
+  {
+    "id": "C41",
+    "area": "Chemistry",
+    "topic": "Toxic alcohol interference",
+    "stem": "During unexplained high-gap acidosis, simultaneous measurements give lactate 16 mmol/L on a susceptible blood-gas analyzer and 2 mmol/L on an unaffected laboratory platform. QC is acceptable. What specific concern does this discrepancy raise?",
+    "options": [
+      "Ethylene glycol metabolites reacting in the first assay",
+      "Uniform accumulation of endogenous lactate alone",
+      "An isolated rise in blood urea nitrogen",
+      "Apply the mean of the two lactate measurements as the best estimate"
+    ],
+    "why": [
+      "Glycolate or glyoxylate can mimic lactate on susceptible methods. The 14 mmol/L gap warrants investigation.",
+      "True circulating lactate should affect both simultaneous measurements comparably.",
+      "Urea affects osmolality but does not explain the characteristic method-specific lactate reaction.",
+      "Averaging can preserve major bias when one assay cross-reacts. Review method specificity rather than treating the disagreement as random scatter."
+    ],
+    "sources": [
+      [
+        "Laboratory Testing Pitfalls in Toxicology Patients…",
+        "https://poisoncontrol.utah.edu/news/2023/02/laboratory-testing-pitfalls-toxicology-patients"
+      ]
+    ],
+    "level": "Challenge"
+  },
+  {
+    "id": "C42",
+    "area": "Chemistry",
+    "topic": "Acetaminophen timing",
+    "stem": "A reliably timed, single ingestion of immediate-release acetaminophen occurred at 13:15. A specimen collected at 15:45 contains 68 µg/mL (450 µmol/L). Which comment correctly addresses use of the standard acute ingestion nomogram?",
+    "options": [
+      "The sample is early. The first eligible time is 17:15.",
+      "Plot the result at the four-hour point as a conservative estimate.",
+      "Use the measured value to extrapolate backward from a presumed half-life.",
+      "Plot at 15:45 on an axis representing clock time."
+    ],
+    "why": [
+      "The interval is 2.5 hours. Adding four hours to 13:15 gives 17:15, the earliest standard plotting time.",
+      "Absorption may continue after the early sample. Moving it forward can understate risk.",
+      "The early absorption phase does not support a simple elimination calculation.",
+      "The axis measures elapsed time from ingestion. Clock time alone cannot locate the result."
+    ],
+    "sources": [
+      [
+        "JAMA Network Open · US and Canadian acetaminophen consensus",
+        "https://pubmed.ncbi.nlm.nih.gov/37552484/"
+      ],
+      [
+        "Laboratory unit conversions",
+        "https://www.labcorp.com/test-menu/resources/si-unit-conversion-table"
+      ]
+    ],
+    "level": "Application"
+  },
+  {
+    "id": "C43",
+    "area": "Chemistry",
+    "topic": "Drug-screen coverage",
+    "stem": "An emergency panel reports a negative morphine-calibrated urine opiate screen. The assay insert documents negligible fentanyl cross-reactivity. Which follow-up directly addresses suspected fentanyl exposure?",
+    "options": [
+      "Order a validated fentanyl and norfentanyl assay",
+      "Report all opioid exposure excluded",
+      "Repeat the same panel after diluting the specimen",
+      "Confirm morphine and codeine alone by mass spectrometry"
+    ],
+    "why": [
+      "A targeted assay includes the synthetic opioid and its metabolite, closing the original panel’s coverage gap.",
+      "The class label exceeds this assay’s actual analytical coverage.",
+      "Dilution lowers analyte concentration and cannot create the missing antibody specificity.",
+      "High specificity for unrelated targets still leaves fentanyl unevaluated."
+    ],
+    "sources": [
+      [
+        "Drug Testing",
+        "https://arupconsult.com/content/drug-testing"
+      ]
+    ],
+    "level": "Foundation"
+  },
+  {
+    "id": "C44",
+    "area": "Chemistry",
+    "topic": "Salicylate physiology",
+    "stem": "An adult with tinnitus and tachypnea has a newly increased anion gap and normal albumin. Predicted PaCO₂ is 29 ± 2 mm Hg (about 3.9 ± 0.27 kPa). Which pattern supports salicylate toxicity?",
+    "options": [
+      "Concurrent respiratory alkalosis and metabolic acidosis",
+      "Simple metabolic acidosis with expected compensation",
+      "Metabolic alkalosis with respiratory compensation",
+      "Respiratory acidosis with renal compensation"
+    ],
+    "why": [
+      "The increased gap supports metabolic acid accumulation. Expected PaCO₂ is 1.5 × 14 + 8 = 29 mm Hg. The measured 20 is 7 mm Hg below the lower limit of 27. Concurrent respiratory stimulation fits salicylate toxicity but does not confirm the exposure.",
+      "The expected interval is 27–31 mm Hg. The observed value lies outside it.",
+      "Bicarbonate would be elevated and compensatory CO₂ would tend to rise.",
+      "Primary respiratory acidosis requires CO₂ retention. The measured CO₂ is markedly reduced."
+    ],
+    "sources": [
+      [
+        "American College of Medical Toxicology · Salicylate toxicity",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4371029/"
+      ],
+      [
+        "CJASN · Acid–base disorders and gap interpretation",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10101555/"
+      ],
+      [
+        "Kidney Diseases · Expected compensation in acid–base disorders",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5260542/"
+      ]
+    ],
+    "level": "Challenge",
+    "table": [
+      [
+        "Arterial result",
+        "Value"
+      ],
+      [
+        "pH",
+        "7.47"
+      ],
+      [
+        "PaCO₂",
+        "20 mm Hg (2.7 kPa)"
+      ],
+      [
+        "Bicarbonate",
+        "14 mmol/L"
+      ]
+    ]
+  },
+  {
+    "id": "C45",
+    "area": "Chemistry",
+    "topic": "Dyshemoglobins",
+    "stem": "Several people develop headaches near an indoor generator. One has conventional pulse oximetry of 99% after leaving the building. Which laboratory approach best addresses the suspected exposure?",
+    "options": [
+      "Blood carboxyhemoglobin by multiwavelength CO-oximetry, documenting elapsed time",
+      "Use the pulse reading alone to exclude carbon monoxide",
+      "Calculate oxygen saturation from dissolved oxygen alone",
+      "Delay measurement until the following day to increase sensitivity"
+    ],
+    "why": [
+      "Conventional two-wavelength oximetry can mislead in carbon monoxide exposure. Time away from the source can lower measured carboxyhemoglobin.",
+      "An apparently reassuring conventional saturation cannot reliably distinguish carboxyhemoglobin.",
+      "Gas tension does not directly identify the fraction of hemoglobin occupied by carbon monoxide.",
+      "Carboxyhemoglobin falls after exposure ends, reducing the chance of detecting an earlier elevation."
+    ],
+    "sources": [
+      [
+        "Clinical Guidance for Carbon Monoxide Poisoning Following Disasters and Severe…",
+        "https://www.cdc.gov/carbon-monoxide/hcp/clinical-guidance/index.html"
+      ]
+    ],
+    "level": "Foundation"
+  },
+  {
+    "id": "C46",
+    "area": "Chemistry",
+    "topic": "Vancomycin exposure",
+    "stem": "For a serious invasive MRSA infection, an estimated 24-hour vancomycin AUC is 510 mg·h/L and broth microdilution MIC is 1 mg/L. The trough is 12 mg/L. What follows from the 2020 consensus exposure target?",
+    "options": [
+      "The AUC meets the 400–600 target at the stated MIC",
+      "Exposure is necessarily low because the trough is below 15 mg/L",
+      "Divide AUC by the trough to obtain the target index",
+      "Multiply 510 by 24 before comparing with the target"
+    ],
+    "why": [
+      "510/1 gives a numerical AUC/MIC of 510. The AUC-based assessment is within the recommended interval for this setting.",
+      "A trough-only threshold can misclassify exposure when a reliable AUC is available.",
+      "The denominator in AUC/MIC is the organism’s MIC, not the patient’s trough.",
+      "The supplied AUC already integrates the entire 24-hour interval."
+    ],
+    "sources": [
+      [
+        "ASHP/PIDS/SIDP/IDSA Revised Consensus Guideline and Review for Therapeutic…",
+        "https://www.idsociety.org/practice-guideline/vancomycin"
+      ]
+    ],
+    "level": "Application"
+  },
+  {
+    "id": "C47",
+    "area": "Chemistry",
+    "topic": "Therapeutic antibodies",
+    "stem": "After digoxin-specific Fab treatment, total digoxin immunoreactivity rises sharply despite clinical improvement. Which measurement best evaluates the remaining unbound drug if laboratory assessment is needed?",
+    "options": [
+      "A validated free digoxin assay after separating antibody-bound drug",
+      "Total digoxin interpreted against the pretreatment interval",
+      "A serial dilution of the original total assay alone",
+      "Apply the pretreatment protein-binding fraction to the new total result"
+    ],
+    "why": [
+      "The free fraction excludes much of the Fab-bound pool that can confound total digoxin results.",
+      "The new binding compartment changes what total immunoreactivity means.",
+      "Dilution does not reliably separate circulating free drug from antibody-bound complexes.",
+      "Therapeutic Fab changes the binding equilibrium. The pre-Fab fraction cannot recover the post-Fab free concentration."
+    ],
+    "sources": [
+      [
+        "FRDIG · Digoxin, Free, Serum",
+        "https://www.mayocliniclabs.com/test-catalog/Overview/82130"
+      ]
+    ],
+    "level": "Challenge"
+  },
+  {
+    "id": "C48",
+    "area": "Chemistry",
+    "topic": "Immunosuppressant monitoring",
+    "stem": "A transplant clinic requests a tacrolimus trough. Only separated plasma from a properly timed draw arrives. Why is the validated whole-blood method unsuitable for this aliquot?",
+    "options": [
+      "Most circulating tacrolimus partitions into blood cells",
+      "Plasma contains the entire circulating drug pool",
+      "Timing automatically compensates for the lost cellular fraction",
+      "The plasma result can always be multiplied by ten"
+    ],
+    "why": [
+      "Removing erythrocytes removes much of the measured drug. A whole-blood target cannot be applied directly to plasma.",
+      "The cellular fraction makes a major contribution to whole-blood concentration.",
+      "A trough describes collection time. It cannot restore the required specimen matrix.",
+      "Cell partition and hematocrit vary. A population percentage does not validate a universal conversion."
+    ],
+    "sources": [
+      [
+        "TAKRO · Tacrolimus, Blood",
+        "https://www.mayocliniclabs.com/test-catalog/Overview/800075"
+      ]
+    ],
+    "level": "Foundation"
+  },
+  {
+    "id": "C49",
+    "area": "Chemistry",
+    "topic": "Lithium sampling",
+    "stem": "A clinic compares steady-state lithium results at a fixed 12-hour postdose interval. A patient takes the evening dose at 21:30 and is sampled at 05:30. How should the laboratory document this result for longitudinal comparison?",
+    "options": [
+      "An 8-hour sample, four hours earlier than the clinic’s target",
+      "A 12-hour result because collection occurred the next morning",
+      "A 16-hour result because the evening dose precedes midnight",
+      "A result directly convertible to 12 hours by multiplying by 8/12"
+    ],
+    "why": [
+      "Midnight accounts for 2.5 hours and the next morning adds 5.5. The intended 12-hour collection is 09:30.",
+      "Calendar day changes do not determine elapsed dosing time.",
+      "Sixteen hours after 21:30 would be 13:30 the following day.",
+      "Time-dependent drug disposition cannot be corrected by simple linear scaling."
+    ],
+    "sources": [
+      [
+        "LITH · Lithium, Serum",
+        "https://www.mayocliniclabs.com/test-catalog/overview/37046"
+      ]
+    ],
+    "level": "Foundation"
+  },
+  {
+    "id": "C50",
+    "area": "Chemistry",
+    "topic": "Toxic alcohol time course",
+    "stem": "Following a suspected toxic alcohol exposure, the initially large osmolality gap decreases while the anion gap and acidemia worsen. No antidote has been given. Which mechanism explains the divergent trends?",
+    "options": [
+      "Parent alcohol is converted into acidic metabolites",
+      "A falling osmolality gap proves all toxic species have cleared",
+      "Bicarbonate regeneration raises the anion gap with unchanged sodium and chloride",
+      "The two gaps must move together because they measure the same property"
+    ],
+    "why": [
+      "The parent contributes to the osmolality gap. Accumulating organic anions increase the anion gap as the parent concentration falls.",
+      "An osmolality gap may narrow while toxic metabolites continue to accumulate.",
+      "In Na − (Cl + bicarbonate), raising bicarbonate lowers the gap.",
+      "One compares measured and calculated particle concentrations. The other reflects unmeasured ionic charge."
+    ],
+    "sources": [
+      [
+        "Laboratory Testing Pitfalls in Toxicology Patients…",
+        "https://poisoncontrol.utah.edu/news/2023/02/laboratory-testing-pitfalls-toxicology-patients"
+      ],
+      [
+        "Osmolality Gap - Calculation and Interpretation",
+        "https://www.healthcare.uiowa.edu/path_handbook/appendix/chem/osmo_gap.html"
+      ]
+    ],
+    "level": "Application"
+  },
+  {
+    "id": "C51",
+    "area": "Chemistry",
+    "topic": "Phenylalanine metabolism",
+    "stem": "Confirmatory plasma testing after an abnormal newborn screen shows phenylalanine 720 µmol/L and tyrosine 40 µmol/L. Which ratio and impaired biochemical conversion merit investigation?",
+    "options": [
+      "18, phenylalanine to tyrosine",
+      "18, tyrosine to phenylalanine",
+      "0.056, phenylalanine to tyrosine",
+      "18, branched-chain ketoacid oxidation"
+    ],
+    "why": [
+      "720/40 = 18. Reduced phenylalanine hydroxylation raises substrate relative to product, with enzyme and cofactor defects both possible.",
+      "The arithmetic fits, but reversing the pathway would predict accumulation of the wrong substrate.",
+      "40/720 gives the reciprocal. The named phenylalanine-to-tyrosine ratio places phenylalanine first.",
+      "A defect there affects leucine, isoleucine and valine metabolism rather than this aromatic amino acid conversion."
+    ],
+    "sources": [
+      [
+        "PKU · Phenylalanine and Tyrosine, Plasma",
+        "https://www.mayocliniclabs.com/test-catalog/Overview/8380"
+      ]
+    ],
+    "level": "Application"
+  },
+  {
+    "id": "C52",
+    "area": "Chemistry",
+    "topic": "Branched-chain metabolism",
+    "stem": "An infant has increased leucine, isoleucine and valine. A second-tier method separates and confirms elevated alloisoleucine. Which biochemical defect best unifies the results?",
+    "options": [
+      "Branched-chain ketoacid dehydrogenase deficiency",
+      "Phenylalanine hydroxylase deficiency",
+      "An isolated defect in tyrosine degradation",
+      "An isolated reduction in intestinal leucine absorption"
+    ],
+    "why": [
+      "Leucine, isoleucine and valine share this oxidative pathway. Alloisoleucine strongly supports maple syrup urine disease.",
+      "This would preferentially elevate phenylalanine rather than the three branched-chain amino acids.",
+      "Tyrosine pathway disruption does not explain the characteristic alloisoleucine finding.",
+      "Reduced uptake of a single substrate would not account for simultaneous accumulation across the pathway."
+    ],
+    "sources": [
+      [
+        "ALLOI · Allo-isoleucine, Blood Spot",
+        "https://www.mayocliniclabs.com/test-catalog/Overview/88888"
+      ]
+    ],
+    "level": "Foundation"
+  },
+  {
+    "id": "C53",
+    "area": "Chemistry",
+    "topic": "Functional vitamin markers",
+    "stem": "A patient with macrocytosis has borderline serum vitamin B12, normal renal function and elevated homocysteine. Which additional finding favors functional B12 deficiency over isolated folate deficiency?",
+    "options": [
+      "Increased methylmalonic acid",
+      "A second elevated homocysteine",
+      "Low serum folate alone",
+      "A higher mean corpuscular volume"
+    ],
+    "why": [
+      "Cobalamin supports methylmalonyl-CoA metabolism. Deficiency can raise methylmalonic acid, whereas isolated folate deficiency usually spares this pathway.",
+      "Both deficiencies can impair homocysteine remethylation, limiting discrimination.",
+      "This supports a folate deficit and does not by itself establish impaired cobalamin function.",
+      "Either deficiency can cause macrocytosis. Cell size does not isolate the vitamin pathway."
+    ],
+    "sources": [
+      [
+        "Megaloblastic Anemia Testing Algorithm",
+        "https://arupconsult.com/sites/default/files/Megaloblastic%20Anemia%20Testing%20Algorithm.pdf#page=1"
+      ],
+      [
+        "NIH · Vitamin B12 and renal effects on methylmalonic acid",
+        "https://ods.od.nih.gov/factsheets/VitaminB12-HealthProfessional/"
+      ]
+    ],
+    "level": "Foundation"
+  },
+  {
+    "id": "C54",
+    "area": "Chemistry",
+    "topic": "Erythrocyte porphyrins",
+    "stem": "A patient reports painful photosensitivity. Washed erythrocytes show a large increase in protoporphyrin with 97% in the metal-free fraction. Which biochemical defect best fits this fractionation pattern?",
+    "options": [
+      "Reduced ferrochelatase activity",
+      "Excess synthesis of protoporphyrin from an activating ALAS2 variant",
+      "Reduced iron availability with predominantly zinc-bound protoporphyrin",
+      "Failure to conjugate bilirubin after heme breakdown"
+    ],
+    "why": [
+      "Ferrochelatase inserts iron into protoporphyrin. Marked accumulation with 97% metal-free is typical of ferrochelatase deficiency. Confirm the cause with additional testing.",
+      "X-linked protoporphyria can also cause photosensitivity, but its metal-free proportion is typically around 50–85%. The much higher fraction here favors deficient iron insertion.",
+      "Impaired iron supply favors zinc incorporation. The marked metal-free predominance instead points toward a ferrochelatase defect.",
+      "Bilirubin conjugation occurs downstream of heme degradation and cannot explain this erythrocyte precursor pattern."
+    ],
+    "sources": [
+      [
+        "PEWE · Porphyrins Evaluation, Washed Erythrocytes",
+        "https://www.mayocliniclabs.com/test-catalog/Overview/31893"
+      ],
+      [
+        "Consensus guidelines · Erythropoietic and X-linked protoporphyria",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9968824/"
+      ]
+    ],
+    "level": "Challenge"
+  },
+  {
+    "id": "C55",
+    "area": "Chemistry",
+    "topic": "Sodium methods",
+    "stem": "A patient has extreme hypercholesterolemia and normal glucose. Which mechanism explains the lower sodium result?",
+    "options": [
+      "Reduced plasma water fraction violates the diluted method’s assumption",
+      "Hyperglycemia moves water into extracellular fluid",
+      "A direct electrode dilutes the specimen more than the chemistry analyzer",
+      "True severe hypotonic hyponatremia with equivalent sodium activity on both platforms"
+    ],
+    "why": [
+      "Excess lipid displaces water per unit plasma volume. Indirect ISE can underestimate sodium when the assumed water fraction is too high.",
+      "Glucose is normal. A real dilution of plasma water sodium would also affect the direct method.",
+      "Direct ISE measures undiluted sample, avoiding the implicated predilution step.",
+      "The preserved measured osmolality and direct result argue against this explanation."
+    ],
+    "sources": [
+      [
+        "PSEUDOHYPONATREMIA IN THE SETTING OF HYPERCHOLESTEROLEMIA",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6873867/"
+      ]
+    ],
+    "level": "Challenge",
+    "table": [
+      [
+        "Measurement",
+        "Result"
+      ],
+      [
+        "Sodium, diluted indirect ISE",
+        "121 mmol/L"
+      ],
+      [
+        "Sodium, undiluted direct ISE",
+        "137 mmol/L"
+      ],
+      [
+        "Measured osmolality",
+        "287 mOsm/kg"
+      ]
+    ]
+  },
+  {
+    "id": "C56",
+    "area": "Chemistry",
+    "topic": "Gas equilibration",
+    "stem": "An arterial specimen from a patient receiving high inspired oxygen initially has PaO₂ near 320 mm Hg (42.7 kPa). A large room-air bubble remains in the syringe during agitation at sea level. With prolonged equilibration, what directional bias is expected?",
+    "options": [
+      "Oxygen tension decreases and carbon dioxide tension decreases",
+      "Oxygen tension increases and carbon dioxide tension decreases",
+      "Both gas tensions increase",
+      "Oxygen tension decreases and carbon dioxide tension increases"
+    ],
+    "why": [
+      "Ambient oxygen tension is near 150 mm Hg, below this sample’s initial value. Ambient CO₂ is also below arterial CO₂.",
+      "Air can increase oxygen tension in a hypoxemic sample, but the initial tension here exceeds ambient.",
+      "Both partial pressure gradients favor loss from this specimen.",
+      "CO₂ would tend to diffuse toward the very low ambient CO₂ tension."
+    ],
+    "sources": [
+      [
+        "Preanalytical considerations in blood gas analysis",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3900096/"
+      ]
+    ],
+    "level": "Challenge"
+  },
+  {
+    "id": "C57",
+    "area": "Chemistry",
+    "topic": "Ex vivo oxygen consumption",
+    "stem": "A patient with extreme leukocytosis has pulse saturation 98%. An air-free arterial sample analyzed after a long room-temperature delay has unexpectedly low PaO₂. An immediately analyzed repeat on the same analyzer with unchanged oxygen support is normal. What best explains the first result?",
+    "options": [
+      "Ongoing oxygen consumption by abundant leukocytes",
+      "Carbon dioxide loss during prolonged air exposure",
+      "Equilibration with an air bubble in a low-oxygen sample",
+      "A constant negative calibration bias on both measurements"
+    ],
+    "why": [
+      "Cellular metabolism continues after collection. High leukocyte numbers can accelerate the decline in oxygen tension.",
+      "This requires gas exchange with air. The specimen was air-free and the key change is oxygen loss during delay.",
+      "No bubble was observed, and room air would usually raise a low initial oxygen tension toward ambient.",
+      "The immediate repeat on the same system was normal. The delay is the discriminating feature."
+    ],
+    "sources": [
+      [
+        "Preanalytical considerations in blood gas analysis",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3900096/"
+      ]
+    ],
+    "level": "Application"
+  },
+  {
+    "id": "C58",
+    "area": "Chemistry",
+    "topic": "Additive contamination",
+    "stem": "A nonhemolyzed chemistry specimen collected during a difficult draw shows abrupt severe potassium elevation and simultaneous calcium depression. A correctly recollected specimen is normal. Which contaminant can directly explain both changes?",
+    "options": [
+      "Potassium EDTA",
+      "Sodium citrate",
+      "Potassium chloride solution",
+      "Isotonic saline"
+    ],
+    "why": [
+      "The additive supplies potassium and chelates calcium. Even relatively small carryover can distort both measurements.",
+      "Citrate can bind calcium but supplies sodium rather than the large potassium load.",
+      "It can add potassium but lacks the calcium-chelating action of EDTA.",
+      "Dilution by saline generally lowers potassium instead of causing a striking increase."
+    ],
+    "sources": [
+      [
+        "kEDTA Sample Contamination: A Reappraisal.",
+        "https://pubmed.ncbi.nlm.nih.gov/31639684/"
+      ]
+    ],
+    "level": "Foundation"
+  },
+  {
+    "id": "C59",
+    "area": "Chemistry",
+    "topic": "Hemolysis interference",
+    "stem": "A chemistry tube from a traumatic draw has a high hemolysis index and unexpectedly high potassium and LD. The analyzer can perform a specimen blank. Why might blanking alone fail to restore valid values?",
+    "options": [
+      "Cell rupture adds actual intracellular analytes to the specimen",
+      "Only the enzyme result can change because potassium is measured by an electrode",
+      "A specimen blank can estimate the potassium released from the hemoglobin concentration",
+      "Passing reagent QC excludes a specimen-specific effect"
+    ],
+    "why": [
+      "Blanking may address absorbance interference. It cannot remove potassium or LD released before measurement.",
+      "An electrode can accurately detect potassium liberated after collection. The specimen itself no longer represents circulating plasma.",
+      "The amount released depends on cellular content and specimen conditions. Subtracting a background signal does not measure the original potassium.",
+      "Controls can show normal analytical performance while the collected tube contains additional intracellular solutes."
+    ],
+    "sources": [
+      [
+        "Educational Case: Hemolysis and Lipemia Interference With Laboratory Testing",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6876161/"
+      ],
+      [
+        "ARUP Consult · Hemolysis and biochemical markers",
+        "https://arupconsult.com/content/hemolytic-anemias"
+      ]
+    ],
+    "level": "Challenge"
+  },
+  {
+    "id": "C60",
+    "area": "Chemistry",
+    "topic": "Lipemic specimens",
+    "stem": "A turbid specimen produces implausible results in a photometric assay. Repeat aspiration reproduces the result, reagent controls pass and the lipemia index exceeds the method’s validated limit. Which interpretation best fits?",
+    "options": [
+      "Patient-specific light scattering can produce reproducible analytical bias",
+      "Duplicate agreement proves the optical result is accurate",
+      "Passing nonlipemic controls excludes specimen interference",
+      "Use the interference threshold from another photometric assay on the same analyzer"
+    ],
+    "why": [
+      "Suspended lipid particles alter optical transmission. Agreement between repeats does not establish accuracy beyond the interference limit.",
+      "Replicates can share the same systematic matrix effect.",
+      "Those controls do not reproduce the patient’s lipid burden.",
+      "Wavelength and reaction design affect susceptibility. Assay-specific thresholds cannot be transferred merely because the analyzer is shared."
+    ],
+    "sources": [
+      [
+        "Educational Case: Hemolysis and Lipemia Interference With Laboratory Testing",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6876161/"
+      ]
+    ],
+    "level": "Application"
+  }
+]

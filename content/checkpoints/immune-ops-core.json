@@ -1,0 +1,438 @@
+[
+  {
+    "id": "IZ001",
+    "area": "Immunology",
+    "lessonId": "immune-function",
+    "topic": "Shared complement blockade",
+    "level": "Challenge",
+    "stem": "After eculizumab begins, a patient’s CH50 and AH50 fall below detection. Both were normal before treatment. C3 and C4 concentrations remain normal. What best accounts for the new pattern?",
+    "options": [
+      "Blockade of a shared terminal component",
+      "Loss of an early classical component",
+      "Isolated loss of alternative pathway factor B",
+      "A congenital absence of terminal C9"
+    ],
+    "why": [
+      "Eculizumab targets C5. Both functional assays depend on terminal complement activity, so both can fall despite normal measured C3 and C4.",
+      "An isolated early classical defect would generally leave alternative pathway activity intact.",
+      "Factor B loss impairs the alternative pathway and does not explain the new CH50 suppression.",
+      "Complete congenital absence cannot readily explain normal pretreatment terminal function. The medication supplies a direct explanation for the change."
+    ],
+    "sources": [
+      [
+        "ARUP Consult · Complement deficiency testing",
+        "https://arupconsult.com/sites/default/files/Complement%20Deficiency%20Testing%20Algorithm.pdf#page=1"
+      ]
+    ]
+  },
+  {
+    "id": "IZ002",
+    "area": "Immunology",
+    "lessonId": "immune-timing",
+    "topic": "Isolated core antibody",
+    "level": "Challenge",
+    "stem": "An adult has no prior records, symptoms or known date of hepatitis B exposure. Which explanation best describes the limits of this single panel?",
+    "table": [
+      [
+        "Marker",
+        "Result"
+      ],
+      [
+        "HBsAg",
+        "Negative"
+      ],
+      [
+        "Total anti-HBc",
+        "Positive"
+      ],
+      [
+        "Anti-HBs",
+        "Negative"
+      ]
+    ],
+    "options": [
+      "Prior infection with waning anti-HBs is possible.",
+      "Recovery with current surface antibody is documented.",
+      "The pattern establishes the acute window period.",
+      "Vaccination alone explains the reactive core marker."
+    ],
+    "why": [
+      "Loss of detectable surface antibody after past infection can leave isolated core antibody. Other possibilities include false reactivity and occult infection.",
+      "The surface antibody result is negative, so this panel cannot document detectable anti-HBs.",
+      "The window period is possible but cannot be selected over other explanations from these three results alone.",
+      "Standard hepatitis B vaccination targets surface antigen. Vaccination alone does not elicit core antibody."
+    ],
+    "sources": [
+      [
+        "CDC · Isolated hepatitis B core antibody",
+        "https://www.cdc.gov/mmwr/volumes/72/rr/rr7201a1.htm"
+      ]
+    ]
+  },
+  {
+    "id": "IZ003",
+    "area": "Immunology",
+    "lessonId": "immune-rheumatic",
+    "topic": "Qualifying anti-dsDNA evidence",
+    "level": "Challenge",
+    "stem": "A patient meets the ANA entry requirement for the 2019 EULAR/ACR lupus classification criteria. Four methods give positive anti-dsDNA results. Based on the available validation evidence, which method meets the requirement for this antibody criterion?",
+    "table": [
+      [
+        "Method",
+        "Sensitivity",
+        "Specificity",
+        "Comparison group"
+      ],
+      [
+        "A",
+        "86%",
+        "99%",
+        "Healthy volunteers"
+      ],
+      [
+        "B",
+        "99%",
+        "89%",
+        "Relevant disease controls"
+      ],
+      [
+        "C",
+        "76%",
+        "90%",
+        "Relevant disease controls"
+      ],
+      [
+        "D",
+        "92%",
+        "88%",
+        "Relevant disease controls"
+      ]
+    ],
+    "options": [
+      "Method C",
+      "Method B",
+      "Method A",
+      "Method D"
+    ],
+    "why": [
+      "C demonstrates at least 90% specificity against relevant disease controls. Exactly 90% qualifies. The result contributes to classification but cannot classify a patient on its own.",
+      "High sensitivity does not overcome the specificity of 89%.",
+      "Healthy controls alone do not document the required discrimination from other relevant diseases.",
+      "Specificity in the appropriate group is 88%, below the boundary."
+    ],
+    "sources": [
+      [
+        "EULAR/ACR · 2019 lupus classification criteria",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6827566/"
+      ]
+    ]
+  },
+  {
+    "id": "IZ004",
+    "area": "Immunology",
+    "lessonId": "immune-organ",
+    "topic": "Thyroglobulin antibody interference",
+    "level": "Challenge",
+    "stem": "During follow-up of differentiated thyroid cancer, a patient’s thyroglobulin becomes undetectable by a two-site immunometric assay. Anti-thyroglobulin antibodies are newly detectable. Which issue limits confidence in the apparent fall?",
+    "options": [
+      "Autoantibodies can mask measurable thyroglobulin.",
+      "The antibody result measures residual tumor mass.",
+      "A two-site format eliminates antibody interference.",
+      "The antibody result documents increased antigen recovery."
+    ],
+    "why": [
+      "Patient antibodies can interfere with recognition of thyroglobulin in an immunometric assay, producing an inappropriately low result. Review both trends in clinical context.",
+      "An antibody concentration cannot be converted directly into the mass of remaining tumor.",
+      "Recognition of multiple sites does not guarantee access to those sites in the presence of patient antibodies.",
+      "Detection of an antibody is not evidence of improved analytical recovery. Interference can reduce measured antigen."
+    ],
+    "sources": [
+      [
+        "American Thyroid Association · Thyroglobulin assays",
+        "https://www.thyroid.org/professionals/laboratory-services-library/thyroglobulin-tg-assays/"
+      ]
+    ]
+  },
+  {
+    "id": "IZ005",
+    "area": "Immunology",
+    "lessonId": "immune-signals",
+    "topic": "Pollen and food component reactivity",
+    "level": "Challenge",
+    "stem": "A patient with birch pollen allergy reports mouth itching after eating peanut. The component profile shows IgE to birch Bet v 1 and peanut Ara h 8. IgE to Ara h 2 is undetectable. Which interpretation best connects the findings?",
+    "options": [
+      "Cross-recognition of similar pollen and food proteins",
+      "Evidence of sensitization specifically to peanut Ara h 2",
+      "An IgE profile that predicts the next reaction’s severity",
+      "Exclusion of peanut symptoms by absent Ara h 2 reactivity"
+    ],
+    "why": [
+      "Ara h 8 resembles Bet v 1. Cross-reactive IgE can account for this combination of pollen sensitization and oral symptoms.",
+      "The detected peanut target is Ara h 8. The record supplies no positive evidence for Ara h 2 sensitization.",
+      "Component recognition alone cannot predict the severity of a future event.",
+      "A negative result for one component cannot exclude clinically relevant responses to a different component."
+    ],
+    "sources": [
+      [
+        "Birch pollen cross-reactivity with peanut Ara h 8",
+        "https://pubmed.ncbi.nlm.nih.gov/15577846/"
+      ],
+      [
+        "AAAAI · Peanut allergy diagnostic practice parameter",
+        "https://www.aaaai.org/Aaaai/media/Media-Library-PDFs/Allergist%20Resources/Statements%20and%20Practice%20Parameters/PIIS0091674920311374.pdf#page=30"
+      ]
+    ]
+  },
+  {
+    "id": "IZ006",
+    "area": "Immunology",
+    "lessonId": "immune-transplant",
+    "topic": "Timing of a virtual crossmatch",
+    "level": "Challenge",
+    "stem": "A kidney transplant candidate had no detectable anti-HLA antibodies in January. Multiple transfusions followed in March. In April a virtual crossmatch uses only the January antibody data and complete donor typing. Which information gap matters most?",
+    "options": [
+      "Recipient antibody status after transfusion",
+      "The donor’s calculated panel reactive antibody",
+      "The recipient’s ABO group before the first transfusion",
+      "A second copy of the donor’s original HLA typing"
+    ],
+    "why": [
+      "Transfusion can stimulate new anti-HLA antibodies. A virtual comparison based on an earlier sample can therefore miss newly acquired donor-specific reactivity.",
+      "A donor’s breadth of sensitization does not identify the candidate’s antibodies against this donor.",
+      "ABO compatibility is an independent consideration. Historical ABO information cannot reveal newly acquired anti-HLA antibodies.",
+      "Reviewing unchanged donor typing again leaves the interval in the recipient’s antibody history unresolved."
+    ],
+    "sources": [
+      [
+        "KDIGO · Kidney transplant candidate evaluation",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7147399/"
+      ],
+      [
+        "HLA sensitization after transfusion",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC13595195/"
+      ]
+    ]
+  },
+  {
+    "id": "LZ001",
+    "area": "Lab operations",
+    "lessonId": "ops-qc",
+    "topic": "Assigning quantitative control targets",
+    "level": "Challenge",
+    "stem": "A US nonwaived laboratory receives a new lot of commercially assayed quantitative control. Several values are supplied. Under the default CLIA control standard, which value has sufficient support for use as the stated target?",
+    "table": [
+      [
+        "Target",
+        "Same method",
+        "Same instrument",
+        "Verified locally"
+      ],
+      [
+        "A",
+        "Yes",
+        "Yes",
+        "No"
+      ],
+      [
+        "B",
+        "Yes",
+        "No",
+        "Yes"
+      ],
+      [
+        "C",
+        "No",
+        "Yes",
+        "Yes"
+      ],
+      [
+        "D",
+        "Yes",
+        "Yes",
+        "Yes"
+      ]
+    ],
+    "options": [
+      "Target D",
+      "Target B",
+      "Target A",
+      "Target C"
+    ],
+    "why": [
+      "The assigned value matches both method and instrument and has been verified locally. Maintain lot-specific statistical parameters.",
+      "Matching methodology alone cannot justify a stated value assigned to a different instrument.",
+      "The target matches the system but lacks required local verification.",
+      "Instrument identity does not overcome the difference in methodology."
+    ],
+    "sources": [
+      [
+        "42 CFR § 493.1256 · Control procedures",
+        "https://www.law.cornell.edu/cfr/text/42/493.1256"
+      ]
+    ]
+  },
+  {
+    "id": "LZ002",
+    "area": "Lab operations",
+    "lessonId": "ops-methods",
+    "topic": "Precision across days",
+    "level": "Challenge",
+    "stem": "Each day a laboratory makes three replicate measurements of the same stable material in one run. A reviewer reports only the small spread within each row. What important feature does that summary miss?",
+    "table": [
+      [
+        "Day",
+        "First (mg/L)",
+        "Second (mg/L)",
+        "Third (mg/L)"
+      ],
+      [
+        "1",
+        "99",
+        "100",
+        "101"
+      ],
+      [
+        "2",
+        "110",
+        "111",
+        "109"
+      ],
+      [
+        "3",
+        "91",
+        "89",
+        "90"
+      ]
+    ],
+    "options": [
+      "Run means differ despite good repeatability.",
+      "The assigned concentration shows persistent bias.",
+      "Replicates scatter more widely on the last day.",
+      "The experiment estimates variation among laboratories."
+    ],
+    "why": [
+      "The daily means are 100, 110 and 90 mg/L. Each row is tightly grouped, but the between-run shifts matter for precision over time. With one run per day, day and run effects cannot be separated.",
+      "No independently assigned target is provided. The table alone cannot establish persistent bias relative to a target.",
+      "Each row spans 2 mg/L and has the same spread around its own mean.",
+      "All observations came from one laboratory. Multiple days cannot substitute for multiple sites."
+    ],
+    "sources": [
+      [
+        "CLSI · Repeatability and within-laboratory precision",
+        "https://clsi.org/about/press-releases/clsi-released-an-updated-standard-on-evaluation-of-precision-of-quantitative-measurement-procedures/"
+      ]
+    ]
+  },
+  {
+    "id": "LZ003",
+    "area": "Lab operations",
+    "lessonId": "ops-statistics",
+    "topic": "Pooling negative predictive values",
+    "level": "Challenge",
+    "stem": "Two clinics use the same test. Every patient receives independent reference classification and no patient appears twice. What is the negative predictive value for all negative results pooled across clinics?",
+    "table": [
+      [
+        "Clinic",
+        "All negative results",
+        "Disease present among negatives"
+      ],
+      [
+        "A",
+        "80",
+        "4"
+      ],
+      [
+        "B",
+        "20",
+        "3"
+      ]
+    ],
+    "options": [
+      "93%",
+      "85%",
+      "90%",
+      "97%"
+    ],
+    "why": [
+      "Among 100 negative results, 7 are false negatives. The remaining 93 are true negatives, giving 93 ÷ 100 = 93%.",
+      "The smaller clinic’s NPV is 17 ÷ 20 = 85%. That omits the larger clinic entirely.",
+      "Averaging 95% and 85% gives 90% but gives the smaller clinic the same weight as the larger clinic.",
+      "This counts only the three false negatives from the second clinic and overlooks the four in the first."
+    ],
+    "sources": [
+      [
+        "Predictive values in diagnostic studies",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4608333/"
+      ]
+    ]
+  },
+  {
+    "id": "LZ004",
+    "area": "Lab operations",
+    "lessonId": "ops-quality",
+    "topic": "Critical result communication",
+    "level": "Challenge",
+    "stem": "A US nonwaived laboratory verifies an alert value indicating imminent danger. The requesting facility and the individual responsible for using the result are distinct, known parties. Routine chart posting does not generate an alert. What does 42 CFR 493.1291(g) require?",
+    "options": [
+      "Immediately alert both responsible parties.",
+      "Alert the requester at the next scheduled review.",
+      "Notify only the individual using the result.",
+      "Post the result and await a chart acknowledgment."
+    ],
+    "why": [
+      "The requirement covers the requesting individual or entity and, when applicable, the individual responsible for using the result. Both are identified here.",
+      "Waiting for routine review fails the immediacy requirement.",
+      "This omits the requesting facility, which must also be alerted.",
+      "Passive posting without an alert does not meet the stated obligation."
+    ],
+    "sources": [
+      [
+        "42 CFR § 493.1291 · Test report",
+        "https://www.law.cornell.edu/cfr/text/42/493.1291"
+      ]
+    ]
+  },
+  {
+    "id": "LZ005",
+    "area": "Lab operations",
+    "lessonId": "ops-management",
+    "topic": "Allocated labor per report",
+    "level": "Challenge",
+    "stem": "A laboratory allocates $900 in paid staff time across two services in proportion to recorded hours. Service A also uses $180 of supplies. Ignoring other costs, what is the allocated cost per completed report for A?",
+    "table": [
+      [
+        "Service",
+        "Staff hours",
+        "Completed reports"
+      ],
+      [
+        "A",
+        "12",
+        "90"
+      ],
+      [
+        "B",
+        "18",
+        "10"
+      ]
+    ],
+    "options": [
+      "$6.00",
+      "$9.00",
+      "$4.00",
+      "$12.00"
+    ],
+    "why": [
+      "A accounts for 12 of 30 staff hours, so its share is $900 × 12/30 = $360. Adding $180 gives $540. Dividing by 90 reports gives $6.00.",
+      "Dividing $900 by all 100 reports gives a pooled labor average. It ignores the required time allocation and supplies.",
+      "This includes A’s allocated labor of $360 ÷ 90 but omits $180 in supplies.",
+      "Assigning all $900 in labor to A yields ($900 + $180) ÷ 90 = $12.00 and ignores work performed for B."
+    ],
+    "sources": [
+      [
+        "Time allocation in laboratory costing",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5066665/"
+      ]
+    ]
+  }
+]

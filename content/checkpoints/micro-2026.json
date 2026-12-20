@@ -1,0 +1,364 @@
+[
+  {
+    "id": "XM001",
+    "area": "Microbiology",
+    "lessonId": "micro-respiratory",
+    "topic": "Season and predictive value",
+    "level": "Challenge",
+    "stem": "A respiratory test with fixed sensitivity and specificity is used first when almost no patients have the target condition and later when it is common. What happens to the proportion of false negatives among all negative reports?",
+    "options": [
+      "It increases with prevalence.",
+      "It decreases with prevalence.",
+      "It stays equal to specificity.",
+      "It remains one minus sensitivity."
+    ],
+    "why": [
+      "More disease in the tested group means a larger share of negative reports can represent missed disease. Negative predictive value falls.",
+      "That is the expected direction for the probability that a negative is a true negative.",
+      "Specificity conditions on lack of disease, not on the reported result.",
+      "One minus sensitivity uses all affected patients as the denominator."
+    ],
+    "sources": [
+      [
+        "CDC · Rapid influenza evidence",
+        "https://www.cdc.gov/flu/hcp/testing-methods/clinician_guidance_ridt.html"
+      ],
+      [
+        "CDC · Sensitivity and specificity",
+        "https://reach.cdc.gov/sites/default/files/job-aids-resources/Sensitivity_and_Specificity.pdf#page=2"
+      ]
+    ]
+  },
+  {
+    "id": "XM002",
+    "area": "Microbiology",
+    "lessonId": "micro-infection",
+    "topic": "Different clinical endpoints",
+    "level": "Challenge",
+    "stem": "Two services claim to measure symptomatic C. difficile disease. Service A counts every positive record. Service B also requires documentation of compatible symptoms. Which bias can inflate A’s estimate?",
+    "options": [
+      "Counting asymptomatic carriage as illness",
+      "Excluding patients with positive reports",
+      "Counting only records with active diarrhea",
+      "Applying an additional clinical criterion"
+    ],
+    "why": [
+      "A positive assay alone can include patients without the target clinical syndrome.",
+      "A includes every positive record, making this exclusion inconsistent with the definition.",
+      "This restriction is closer to service B’s definition.",
+      "Service A is missing a clinical criterion, not adding one."
+    ],
+    "sources": [
+      [
+        "CDC · C. difficile assay limitations",
+        "https://www.cdc.gov/c-diff/hcp/diagnosis-testing/"
+      ],
+      [
+        "CDC · C. difficile clinical overview",
+        "https://www.cdc.gov/c-diff/hcp/clinical-overview/"
+      ]
+    ]
+  },
+  {
+    "id": "XM003",
+    "area": "Microbiology",
+    "lessonId": "micro-hepatitis",
+    "topic": "Changing hepatitis C markers",
+    "level": "Challenge",
+    "stem": "A patient with a history of successfully treated hepatitis C has reactive antibody and undetectable HCV RNA on a current valid specimen. What is the strongest conclusion?",
+    "options": [
+      "No current viremia is demonstrated.",
+      "Reinfection is confirmed by the antibody.",
+      "The original diagnosis must have been wrong.",
+      "The antibody proves immunity to reinfection."
+    ],
+    "why": [
+      "HCV antibody may persist after successful treatment. Undetectable RNA supplies no evidence of current viremia in this sample.",
+      "A persistent antibody response does not identify a new episode.",
+      "Earlier infection can be real despite a later negative RNA result.",
+      "Antibody positivity is not proof of protective immunity."
+    ],
+    "sources": [
+      [
+        "CDC · Hepatitis C testing and interpretation",
+        "https://www.cdc.gov/hepatitis-c/hcp/diagnosis-testing/"
+      ]
+    ]
+  },
+  {
+    "id": "XM004",
+    "area": "Microbiology",
+    "lessonId": "micro-pregnancy",
+    "topic": "Exposure versus transmission",
+    "level": "Challenge",
+    "stem": "An expectant parent has documented CMV IgG seroconversion. The report is copied to the neonatal record as “congenital CMV confirmed.” What is the interpretive error?",
+    "options": [
+      "Maternal acquisition alone does not prove fetal infection.",
+      "IgG seroconversion establishes passive neonatal protection.",
+      "Maternal IgG cannot form in a primary infection.",
+      "The dates of maternal samples determine neonatal disease severity."
+    ],
+    "why": [
+      "Seroconversion supports maternal infection during the interval. It cannot by itself demonstrate transmission or neonatal disease.",
+      "Transferred maternal antibody is not evidence of guaranteed protection.",
+      "IgG seroconversion is useful precisely because it can accompany a primary episode.",
+      "Maternal timing cannot determine an individual newborn’s clinical course."
+    ],
+    "sources": [
+      [
+        "CDC · CMV laboratory evidence",
+        "https://www.cdc.gov/cytomegalovirus/php/laboratories/"
+      ]
+    ]
+  },
+  {
+    "id": "XM005",
+    "area": "Microbiology",
+    "lessonId": "micro-viruses",
+    "topic": "Evidence after a recent exposure",
+    "level": "Challenge",
+    "stem": "A clinician requests the meaning of a nonreactive HIV result eight days after an exposure. The specific assay is unknown. Which issue most limits an exclusion statement?",
+    "options": [
+      "The assay-dependent window may still be open.",
+      "Any nonreactive result excludes exposure indefinitely.",
+      "The reported category identifies the assay generation.",
+      "A window period applies only to reactive results."
+    ],
+    "why": [
+      "Different assays have different times to detect infection. Eight days is too early for an unqualified exclusion.",
+      "A nonreactive result cannot establish what exposures occurred or exclude later events.",
+      "A categorical result alone does not identify the target or platform.",
+      "A window period is particularly relevant to an early negative result."
+    ],
+    "sources": [
+      [
+        "CDC · HIV testing windows",
+        "https://www.cdc.gov/hiv/testing/index.html"
+      ]
+    ]
+  },
+  {
+    "id": "XM006",
+    "area": "Microbiology",
+    "lessonId": "micro-spirochetes",
+    "topic": "Titer arithmetic",
+    "level": "Challenge",
+    "stem": "The same laboratory reports an RPR of 1:16 followed by 1:4 using the same method. A chart note describes a 12-fold decline. Which correction is justified?",
+    "options": [
+      "A fourfold decline over two dilution steps",
+      "A twofold decline over two dilution steps",
+      "A twelvefold decline over one dilution step",
+      "A sixteenfold decline over four dilution steps"
+    ],
+    "why": [
+      "Divide the reciprocals. Sixteen divided by four is four, and the sequence is 16 to 8 to 4.",
+      "Two consecutive factor-of-two changes multiply to four.",
+      "Subtracting denominators does not give the fold change.",
+      "A sixteenfold change would require a different endpoint."
+    ],
+    "sources": [
+      [
+        "CDC · Syphilis serology",
+        "https://www.cdc.gov/std/treatment-guidelines/syphilis.htm"
+      ]
+    ]
+  },
+  {
+    "id": "XM007",
+    "area": "Microbiology",
+    "lessonId": "micro-parasites",
+    "topic": "Waning symptoms and persistent antibody",
+    "level": "Challenge",
+    "stem": "Two people with positive schistosome antibody results differ markedly. One has a documented treated infection and the other has never been evaluated. Why does antibody alone fail to distinguish their current infection status?",
+    "options": [
+      "Antibody can persist after successful treatment.",
+      "Prior treatment removes all detectable immune memory.",
+      "A positive response measures current parasite burden.",
+      "The result dates infection to the last month."
+    ],
+    "why": [
+      "A durable host response can outlast active infection. Treatment history affects what a positive result can establish.",
+      "Immune memory need not disappear when infection resolves.",
+      "A positive qualitative result is not a quantitative measure of burden.",
+      "An isolated positive antibody cannot reliably date acquisition."
+    ],
+    "sources": [
+      [
+        "CDC · Schistosomiasis serology",
+        "https://www.cdc.gov/schistosomiasis/hcp/diagnosis-testing/"
+      ]
+    ]
+  },
+  {
+    "id": "XM008",
+    "area": "Microbiology",
+    "lessonId": "micro-fungi",
+    "topic": "Related fungal antigens",
+    "level": "Challenge",
+    "stem": "A clinician interprets two reactive antigen assays for related endemic mycoses as proof of simultaneous infections. The insert documents cross-reactivity. Which assumption fails?",
+    "options": [
+      "That the two signals provide independent species evidence",
+      "That a shared epitope can yield more than one reactive result",
+      "That the clinical setting contributes to interpretation",
+      "That antigen and antibody tests have different targets"
+    ],
+    "why": [
+      "A common antigenic determinant could explain both results, so two positives cannot independently establish two infections.",
+      "This is precisely the alternative that must be considered.",
+      "Clinical setting remains relevant when results overlap.",
+      "That distinction is valid but does not resolve the two antigen findings."
+    ],
+    "sources": [
+      [
+        "CDC · Histoplasmosis testing",
+        "https://www.cdc.gov/histoplasmosis/hcp/algorithm/index.html"
+      ],
+      [
+        "CDC · Blastomycosis testing",
+        "https://www.cdc.gov/blastomycosis/hcp/testing-algorithm/"
+      ]
+    ]
+  },
+  {
+    "id": "XM009",
+    "area": "Microbiology",
+    "lessonId": "micro-reporting",
+    "topic": "Amended report communication",
+    "level": "Challenge",
+    "stem": "A final result was sent to a referring clinician and to a second authorized service. It is later corrected after a transcription error. What is missing if the laboratory only replaces the value in its own database?",
+    "options": [
+      "Notification to the users of the incorrect report",
+      "A second patient identifier generated after release",
+      "Conversion of the corrected report into a new test order",
+      "Deletion of all evidence that a correction occurred"
+    ],
+    "why": [
+      "Prompt correction includes notification to the appropriate recipient and users of the erroneous result. The original and corrected record must be retained.",
+      "Generating an identifier does not communicate the correction.",
+      "A new order is not a substitute for a corrected report.",
+      "Removing the original prevents traceability."
+    ],
+    "sources": [
+      [
+        "42 CFR §493.1291 · Test reports",
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title42-vol5/pdf/CFR-2025-title42-vol5-sec493-1291.pdf#page=1"
+      ]
+    ]
+  },
+  {
+    "id": "XM010",
+    "area": "Microbiology",
+    "lessonId": "micro-quality",
+    "topic": "Effect of case mix",
+    "level": "Challenge",
+    "stem": "A study deliberately includes equal numbers with and without a condition. A screening service has a prevalence near 1%. Which reported statistic most directly requires the new prevalence before it can represent the service?",
+    "options": [
+      "Positive predictive value",
+      "Proportion positive among affected cases",
+      "Proportion negative among unaffected cases",
+      "Within-run repeatability"
+    ],
+    "why": [
+      "Predictive value uses the distribution of affected and unaffected people in the tested population.",
+      "This is sensitivity. It may vary with case spectrum, but prevalence is not in its definition.",
+      "This is specificity. It conditions on absence of disease.",
+      "Repeatability estimates measurement agreement, which is a separate issue from post-test probability."
+    ],
+    "sources": [
+      [
+        "FDA · Statistical guidance for diagnostic test studies",
+        "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/statistical-guidance-reporting-results-studies-evaluating-diagnostic-tests-guidance-industry-and-fda"
+      ],
+      [
+        "CDC · Sensitivity and specificity",
+        "https://reach.cdc.gov/sites/default/files/job-aids-resources/Sensitivity_and_Specificity.pdf#page=2"
+      ]
+    ]
+  },
+  {
+    "id": "XM011",
+    "area": "Microbiology",
+    "lessonId": "micro-susceptibility",
+    "topic": "Changing reporting rules",
+    "level": "Challenge",
+    "stem": "An older reporting system stored one symbol for both susceptible and susceptible-dose dependent. How should an analyst calculate the historical proportion specifically reported as dose dependent?",
+    "options": [
+      "Recover the original categories before calculating it.",
+      "Classify every merged record as dose dependent.",
+      "Divide the merged total equally between the categories.",
+      "Apply the fraction from the newest month to every earlier month."
+    ],
+    "why": [
+      "The merged symbol lacks the distinction needed for the numerator. Original details or an explicit missing-data limitation are required.",
+      "This assumes all ordinary susceptible reports were absent.",
+      "An equal split is a guess with no supporting evidence.",
+      "A current proportion cannot establish the historical category for a particular record."
+    ],
+    "sources": [
+      [
+        "FDA · Interpretive categories",
+        "https://www.fda.gov/drugs/development-resources/fda-recognized-antimicrobial-susceptibility-test-interpretive-criteria"
+      ]
+    ]
+  },
+  {
+    "id": "XM012",
+    "area": "Microbiology",
+    "lessonId": "micro-postinfectious",
+    "topic": "Different stages of illness",
+    "level": "Challenge",
+    "stem": "A child has renal edema, red cell casts and low C3. A consultant asks whether the evidence also establishes acute rheumatic fever. What is the strongest response?",
+    "options": [
+      "The pattern is nephritic. Independent clinical criteria would be needed for rheumatic fever.",
+      "Low complement alone establishes rheumatic carditis in a child.",
+      "Red cell casts represent a major joint manifestation of rheumatic fever.",
+      "A nephritic syndrome establishes current streptococcal pharyngitis."
+    ],
+    "why": [
+      "The renal findings support glomerular involvement. A separate rheumatic fever assessment requires its own pattern of evidence.",
+      "Complement consumption does not identify carditis.",
+      "Red cell casts are urinary findings and cannot establish a joint manifestation.",
+      "A delayed syndrome can follow resolution of the initiating illness."
+    ],
+    "sources": [
+      [
+        "CDC · Poststreptococcal glomerulonephritis",
+        "https://www.cdc.gov/group-a-strep/hcp/clinical-guidance/post-streptococcal-glomerulonephritis.html"
+      ],
+      [
+        "CDC · Acute rheumatic fever",
+        "https://www.cdc.gov/group-a-strep/hcp/clinical-guidance/acute-rheumatic-fever.html"
+      ]
+    ]
+  },
+  {
+    "id": "XM013",
+    "area": "Microbiology",
+    "lessonId": "micro-course",
+    "topic": "Laboratory result versus clinical claim",
+    "level": "Challenge",
+    "stem": "An adult with remote EBV antibodies develops a painful vesicular eruption limited to one dermatome. Which point best prevents attributing the eruption to EBV solely because the antibody test is reactive?",
+    "options": [
+      "Long-lived EBV antibodies can coexist with a different current illness.",
+      "An EBV antibody result directly establishes the cause of any new eruption.",
+      "A dermatomal eruption requires a new primary varicella infection.",
+      "Detection of EBV antibody prevents reactivation of other herpesviruses."
+    ],
+    "why": [
+      "The immune response may reflect remote exposure. A dermatomal eruption can be compatible with varicella-zoster reactivation and needs its own assessment.",
+      "Serology for remote exposure cannot establish the cause of every concurrent symptom.",
+      "A reactivation syndrome can follow childhood disease by many years.",
+      "EBV antibodies do not provide that protection against an unrelated virus."
+    ],
+    "sources": [
+      [
+        "CDC · Shingles",
+        "https://www.cdc.gov/shingles/hcp/clinical-overview/"
+      ],
+      [
+        "CDC · EBV timing",
+        "https://www.cdc.gov/epstein-barr/php/laboratories/"
+      ]
+    ]
+  }
+]

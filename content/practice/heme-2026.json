@@ -1,0 +1,1030 @@
+[
+  {
+    "id": "GH001",
+    "area": "Hematology",
+    "topic": "Viscoelastic endpoints",
+    "lessonId": "heme-viscoelastic",
+    "level": "Foundation",
+    "stem": "A conventional TEG trace has a prolonged flat interval before the first 2 mm of amplitude. Which reported variable directly captures this delay?",
+    "options": [
+      "R time",
+      "K time",
+      "Maximum amplitude",
+      "LY30"
+    ],
+    "why": [
+      "R ends when the initial amplitude threshold is reached.",
+      "K begins at that threshold.",
+      "MA measures peak firmness rather than elapsed time.",
+      "This describes loss after the peak."
+    ],
+    "sources": [
+      [
+        "Thromboelastography applications and interpretation",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10725099/"
+      ],
+      [
+        "Thromboelastography and clot kinetics",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9428586/"
+      ]
+    ]
+  },
+  {
+    "id": "GH002",
+    "area": "Hematology",
+    "topic": "Propagation",
+    "lessonId": "heme-viscoelastic",
+    "level": "Foundation",
+    "stem": "A clot begins forming at the expected time but gains firmness slowly. Which conventional TEG combination reflects this phase?",
+    "options": [
+      "Long K and shallow alpha angle",
+      "Short K and steep alpha angle",
+      "Long R with ordinary K",
+      "Normal K with increased LY30"
+    ],
+    "why": [
+      "Delayed widening lengthens K and reduces the slope.",
+      "Both findings indicate rapid buildup.",
+      "This localizes the delay to initiation.",
+      "Increased breakdown occurs after peak firmness."
+    ],
+    "sources": [
+      [
+        "Thromboelastography applications and interpretation",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10725099/"
+      ],
+      [
+        "Thromboelastography and clot kinetics",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9428586/"
+      ]
+    ]
+  },
+  {
+    "id": "GH003",
+    "area": "Hematology",
+    "topic": "Paired heparinase channels",
+    "lessonId": "heme-viscoelastic",
+    "level": "Application",
+    "stem": "A postprocedural sample has prolonged kaolin R. Which explanation best fits the matched heparinase comparison?",
+    "options": [
+      "A heparin-sensitive delay",
+      "Isolated loss of platelet aggregation",
+      "Primary failure of fibrin breakdown",
+      "Severe factor depletion alone"
+    ],
+    "why": [
+      "Removing a heparin effect shortens R into the supplied interval.",
+      "A platelet defect would not be selectively reversed by heparinase.",
+      "This would affect later clot persistence.",
+      "A missing coagulation factor is not replaced by heparinase."
+    ],
+    "sources": [
+      [
+        "Thromboelastography applications and interpretation",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10725099/"
+      ],
+      [
+        "TEG 6s · Heparin neutralization channels",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11775113/"
+      ]
+    ],
+    "table": [
+      [
+        "Kaolin channel",
+        "R time",
+        "Local interval"
+      ],
+      [
+        "Ordinary",
+        "18 min",
+        "5–10 min"
+      ],
+      [
+        "With heparinase",
+        "7 min",
+        "5–10 min"
+      ]
+    ]
+  },
+  {
+    "id": "GH004",
+    "area": "Hematology",
+    "topic": "Firmness channels",
+    "lessonId": "heme-viscoelastic",
+    "level": "Application",
+    "stem": "A whole-blood trace shows low MA. A matched functional fibrinogen channel with platelet inhibition shows preserved firmness. Where should investigation focus first?",
+    "options": [
+      "Platelet number and function",
+      "Excess fibrin breakdown alone",
+      "Heparin effect on initiation alone",
+      "Absent functional fibrinogen"
+    ],
+    "why": [
+      "The fibrin channel is preserved while overall strength is low.",
+      "No postpeak loss has been specified.",
+      "The comparison addresses firmness rather than R correction.",
+      "The isolated fibrin contribution is preserved."
+    ],
+    "sources": [
+      [
+        "Thromboelastography applications and interpretation",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10725099/"
+      ],
+      [
+        "TEG 6s · Heparin neutralization channels",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11775113/"
+      ]
+    ]
+  },
+  {
+    "id": "GH005",
+    "area": "Hematology",
+    "topic": "Missing K",
+    "lessonId": "heme-viscoelastic",
+    "level": "Challenge",
+    "stem": "A weak conventional tracing reaches 2 mm at minute 6, peaks at 16 mm and then narrows. The instrument leaves K blank. Which inference is justified?",
+    "options": [
+      "The 20 mm endpoint was never reached",
+      "K is zero because initiation occurred",
+      "K is 10 minutes by subtraction",
+      "The blank establishes complete fibrinolysis"
+    ],
+    "why": [
+      "K requires progression from 2 to 20 mm. MA of 16 precludes it.",
+      "Reaching 2 mm starts the interval.",
+      "16 is amplitude in mm and 6 is time in minutes.",
+      "An absent propagation endpoint cannot quantify postpeak loss."
+    ],
+    "sources": [
+      [
+        "Thromboelastography and clot kinetics",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9428586/"
+      ],
+      [
+        "Thromboelastography applications and interpretation",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10725099/"
+      ]
+    ]
+  },
+  {
+    "id": "GH006",
+    "area": "Hematology",
+    "topic": "Lysis clock",
+    "lessonId": "heme-viscoelastic",
+    "level": "Challenge",
+    "stem": "Using the amplitude convention, which LY30 value follows from this trace?",
+    "options": [
+      "20%",
+      "8%",
+      "80%",
+      "10%"
+    ],
+    "why": [
+      "Thirty minutes after MA is minute 50. (50 − 40)/50 × 100 = 20%.",
+      "This uses minute 30 from the start, ten minutes after MA.",
+      "This is the proportion of peak amplitude remaining.",
+      "The loss is 10 mm, which needs normalization to the peak."
+    ],
+    "sources": [
+      [
+        "Thromboelastography and clot kinetics",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9428586/"
+      ]
+    ],
+    "table": [
+      [
+        "Elapsed time",
+        "Amplitude"
+      ],
+      [
+        "20 min, peak",
+        "50 mm"
+      ],
+      [
+        "30 min",
+        "46 mm"
+      ],
+      [
+        "50 min",
+        "40 mm"
+      ]
+    ]
+  },
+  {
+    "id": "GH007",
+    "area": "Hematology",
+    "topic": "Control of activation",
+    "lessonId": "heme-fibrinolysis",
+    "level": "Foundation",
+    "stem": "Which protein primarily limits the formation of plasmin by inhibiting tissue plasminogen activator?",
+    "options": [
+      "PAI-1",
+      "Alpha-2 antiplasmin",
+      "Plasminogen",
+      "Factor XIIIa"
+    ],
+    "why": [
+      "PAI-1 acts upstream by inhibiting plasminogen activation.",
+      "This primarily neutralizes plasmin after activation.",
+      "This is the precursor converted to plasmin.",
+      "It promotes clot stabilization by cross-linking."
+    ],
+    "sources": [
+      [
+        "ISTH SSC · Strengths and limits of fibrinolysis assays",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10109242/"
+      ],
+      [
+        "ARUP · Fibrinolytic disorders",
+        "https://arupconsult.com/content/fibrinolytic-disorders"
+      ]
+    ]
+  },
+  {
+    "id": "GH008",
+    "area": "Hematology",
+    "topic": "Split product identity",
+    "lessonId": "heme-fibrinolysis",
+    "level": "Foundation",
+    "stem": "Digestion yields separate terminal D and E fragments without linked D regions. Which measurement can detect such material if the antibody panel recognizes both fragments?",
+    "options": [
+      "Broad FDP assay",
+      "D-dimer-specific assay",
+      "Functional fibrinogen assay",
+      "Plasminogen activity assay"
+    ],
+    "why": [
+      "Suitable broad antibodies can recognize products of fibrinogen digestion.",
+      "Separate D regions lack the required linked structure.",
+      "Clottability does not directly quantify these fragments.",
+      "Precursor function does not enumerate cleavage products."
+    ],
+    "sources": [
+      [
+        "Disorders of fibrinogen and fibrinolysis",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10125022/"
+      ],
+      [
+        "ISTH SSC · Strengths and limits of fibrinolysis assays",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10109242/"
+      ]
+    ]
+  },
+  {
+    "id": "GH009",
+    "area": "Hematology",
+    "topic": "Delayed hemorrhage",
+    "lessonId": "heme-fibrinolysis",
+    "level": "Application",
+    "stem": "A patient repeatedly stops bleeding after procedures and develops recurrent bleeding hours later. Initial coagulation, VWF, platelet studies and XIII activity are unremarkable. What further mechanism deserves consideration?",
+    "options": [
+      "Excessive enzymatic clot dissolution",
+      "Absent fibrin formation from severe factor I deficiency",
+      "Failure of XIII-mediated cross-linking",
+      "Complete absence of platelet VWF receptor function"
+    ],
+    "why": [
+      "Premature plasmin-mediated breakdown can disrupt an initially effective clot.",
+      "Initial clotting studies would generally be abnormal.",
+      "The reported activity weakens this explanation.",
+      "Platelet studies and initial hemostasis argue against a severe adhesion defect."
+    ],
+    "sources": [
+      [
+        "ARUP · Fibrinolytic disorders",
+        "https://arupconsult.com/content/fibrinolytic-disorders"
+      ],
+      [
+        "ISTH SSC · Strengths and limits of fibrinolysis assays",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10109242/"
+      ]
+    ]
+  },
+  {
+    "id": "GH010",
+    "area": "Hematology",
+    "topic": "Discordant degradation markers",
+    "lessonId": "heme-fibrinolysis",
+    "level": "Application",
+    "stem": "A broad FDP method recognizes fibrinogen and fibrin fragments. FDP rises substantially while D-dimer remains near baseline. Which mechanism can explain the discrepancy?",
+    "options": [
+      "Digestion of circulating fibrinogen",
+      "Selective formation of more D-dimer",
+      "Increased synthesis of intact fibrinogen alone",
+      "Complete absence of proteolytic activity"
+    ],
+    "why": [
+      "This can generate recognized fragments without linked D regions.",
+      "This would tend to increase the specific assay signal.",
+      "Intact protein lacks the degradation signal.",
+      "The increased fragments argue for breakdown."
+    ],
+    "sources": [
+      [
+        "ISTH SSC · Strengths and limits of fibrinolysis assays",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10109242/"
+      ],
+      [
+        "Mayo Clinic Laboratories · D-dimer",
+        "https://www.mayocliniclabs.com/test-catalog/overview/602174"
+      ]
+    ]
+  },
+  {
+    "id": "GH011",
+    "area": "Hematology",
+    "topic": "PAI-1 limitations",
+    "lessonId": "heme-fibrinolysis",
+    "level": "Challenge",
+    "stem": "A patient with reproducible delayed bleeding has PAI-1 activity at the lower measurement boundary. The method was optimized for increased activity. Which assessment is warranted?",
+    "options": [
+      "Review low-end discrimination and complementary testing",
+      "Diagnose complete absence from the floor value",
+      "Exclude deficiency because the assay can detect excess",
+      "Calculate PAI-1 antigen by multiplying D-dimer"
+    ],
+    "why": [
+      "Normal low values may overlap deficient samples. Consider suitable antigen and activity methods.",
+      "Analytical resolution at the low end may be inadequate.",
+      "Detection at high concentration does not establish low-end sensitivity.",
+      "The measurements have no fixed conversion."
+    ],
+    "sources": [
+      [
+        "ISTH SSC · Strengths and limits of fibrinolysis assays",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10109242/"
+      ],
+      [
+        "ARUP · Fibrinolytic disorders",
+        "https://arupconsult.com/content/fibrinolytic-disorders"
+      ]
+    ]
+  },
+  {
+    "id": "GH012",
+    "area": "Hematology",
+    "topic": "Assay comparability",
+    "lessonId": "heme-fibrinolysis",
+    "level": "Challenge",
+    "stem": "Two reports give broad FDP 12 mg/L and D-dimer 4 mg/L FEU. A trainee reports 8 mg/L of fibrinogen-only fragments. Which assumption makes that calculation unsound?",
+    "options": [
+      "The assays share an additive calibration",
+      "Fibrinogen is susceptible to proteolysis",
+      "Cross-linked fibrin can yield D-dimer",
+      "Both measurements may rise after clot breakdown"
+    ],
+    "why": [
+      "Unlike responses to different fragment populations cannot be subtracted as matched masses.",
+      "Fibrinogen digestion is possible and underlies the question.",
+      "This biochemical premise is valid.",
+      "Overlap can occur but does not establish numerical equivalence."
+    ],
+    "sources": [
+      [
+        "ISTH SSC · Strengths and limits of fibrinolysis assays",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10109242/"
+      ],
+      [
+        "Mayo Clinic Laboratories · D-dimer",
+        "https://www.mayocliniclabs.com/test-catalog/overview/602174"
+      ],
+      [
+        "Haematologica · Interpreting high D-dimer",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10985443/"
+      ]
+    ]
+  },
+  {
+    "id": "GH013",
+    "area": "Hematology",
+    "topic": "Diagnostic threshold",
+    "lessonId": "heme-itp",
+    "level": "Foundation",
+    "stem": "Verified counts are persistently 82 × 10⁹/L with otherwise ordinary blood counts. How does this relate to the usual numerical definition of ITP?",
+    "options": [
+      "It meets the count criterion only",
+      "The count must be below 10 × 10⁹/L",
+      "This proves a primary immune cause",
+      "It rules out an inherited disorder"
+    ],
+    "why": [
+      "Below 100 × 10⁹/L is compatible with ITP. Other causes still need exclusion.",
+      "Profound thrombocytopenia is not required for the definition.",
+      "Many causes give this platelet concentration.",
+      "Inherited thrombocytopenia can produce similar counts."
+    ],
+    "sources": [
+      [
+        "International consensus · Primary immune thrombocytopenia",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6880896/"
+      ],
+      [
+        "Adult immune thrombocytopenia diagnostic guide",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10770234/"
+      ]
+    ]
+  },
+  {
+    "id": "GH014",
+    "area": "Hematology",
+    "topic": "Platelet kinetics",
+    "lessonId": "heme-itp",
+    "level": "Foundation",
+    "stem": "Which combination can contribute to thrombocytopenia in ITP even with evidence of peripheral immune clearance?",
+    "options": [
+      "Increased removal and impaired production",
+      "Reduced removal and increased production",
+      "Increased platelet size without any true loss",
+      "Reduced splenic uptake and normal production"
+    ],
+    "why": [
+      "Immune mechanisms can affect megakaryocytes as well as circulating platelets.",
+      "Both changes favor a larger circulating pool.",
+      "This can cause analytical undercounting but does not define immune destruction.",
+      "This would tend to extend platelet survival."
+    ],
+    "sources": [
+      [
+        "Spanish ITP Working Group · Diagnostic approach",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10607106/"
+      ],
+      [
+        "Adult immune thrombocytopenia diagnostic guide",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10770234/"
+      ]
+    ]
+  },
+  {
+    "id": "GH015",
+    "area": "Hematology",
+    "topic": "Spurious count",
+    "lessonId": "heme-itp",
+    "level": "Application",
+    "stem": "An asymptomatic patient has platelets 21 × 10⁹/L in EDTA with aggregates on the film. A validated alternative collection gives 175 × 10⁹/L without aggregates. What best fits?",
+    "options": [
+      "Anticoagulant-dependent pseudothrombocytopenia",
+      "Spontaneous resolution of severe ITP",
+      "Congenital marrow platelet failure",
+      "Disseminated platelet consumption"
+    ],
+    "why": [
+      "The count normalizes when aggregation disappears in the alternative preparation.",
+      "A specimen-specific change better explains the paired findings.",
+      "True production failure would affect both specimens.",
+      "A systemic process would not reverse with a change in tube."
+    ],
+    "sources": [
+      [
+        "Gulati et al. · Unreliable automated CBC results",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9057813/"
+      ],
+      [
+        "International consensus · Primary immune thrombocytopenia",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6880896/"
+      ]
+    ]
+  },
+  {
+    "id": "GH016",
+    "area": "Hematology",
+    "topic": "Platelet antibodies",
+    "lessonId": "heme-itp",
+    "level": "Application",
+    "stem": "A specialist orders glycoprotein-specific antibody testing for an atypical case. The result is negative. What can the laboratory conclude?",
+    "options": [
+      "ITP remains possible",
+      "An immune mechanism is excluded",
+      "A production defect is established",
+      "Secondary ITP is specifically excluded"
+    ],
+    "why": [
+      "Limited sensitivity prevents reliable exclusion from a negative result.",
+      "Some clinically compatible cases lack detectable antibodies.",
+      "The antibody assay does not measure marrow production.",
+      "Clinical context is needed to determine an associated condition."
+    ],
+    "sources": [
+      [
+        "International consensus · Primary immune thrombocytopenia",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6880896/"
+      ],
+      [
+        "Adult immune thrombocytopenia diagnostic guide",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10770234/"
+      ]
+    ]
+  },
+  {
+    "id": "GH017",
+    "area": "Hematology",
+    "topic": "Immature platelets",
+    "lessonId": "heme-itp",
+    "level": "Challenge",
+    "stem": "A young adult has reduced platelet counts since childhood, an affected parent, giant platelets and an elevated immature platelet fraction. Which interpretation best respects the family history?",
+    "options": [
+      "Assess inherited macrothrombocytopenia",
+      "Use the immature fraction to confirm ITP",
+      "Conclude all giant platelets are recent releases",
+      "Exclude an inherited condition because the parent is well"
+    ],
+    "why": [
+      "The immature fraction can be elevated outside ITP. Lifelong familial findings strengthen an inherited explanation.",
+      "The measurement lacks that specificity.",
+      "Cell size can reflect an inherited structural disorder.",
+      "An inherited phenotype may produce little clinical bleeding."
+    ],
+    "sources": [
+      [
+        "International consensus · Primary immune thrombocytopenia",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6880896/"
+      ],
+      [
+        "Adult immune thrombocytopenia diagnostic guide",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10770234/"
+      ],
+      [
+        "Inherited platelet disorders on the blood smear",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7074415/"
+      ]
+    ]
+  },
+  {
+    "id": "GH018",
+    "area": "Hematology",
+    "topic": "Marrow referral",
+    "lessonId": "heme-itp",
+    "level": "Challenge",
+    "stem": "Which presentation most clearly requires evaluation beyond the routine pathway for otherwise typical isolated ITP?",
+    "options": [
+      "Patient C",
+      "Patient A",
+      "Patient B",
+      "Patient D"
+    ],
+    "why": [
+      "Unexplained anemia, leukopenia and abnormal precursors raise concern for marrow disease.",
+      "This isolated pattern can enter the usual exclusion-based workup.",
+      "Scattered large platelets can occur with increased turnover.",
+      "Isolated thrombocytopenia with ordinary morphology lacks the additional warning findings."
+    ],
+    "sources": [
+      [
+        "International consensus · Primary immune thrombocytopenia",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6880896/"
+      ],
+      [
+        "Haematologica · Diagnosis of myelodysplastic syndromes",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11788627/"
+      ]
+    ],
+    "table": [
+      [
+        "Patient",
+        "Platelets, 10⁹/L",
+        "Other CBC findings"
+      ],
+      [
+        "A",
+        "18",
+        "Ordinary"
+      ],
+      [
+        "B",
+        "44",
+        "Large platelets only"
+      ],
+      [
+        "C",
+        "68",
+        "Anemia, leukopenia and blasts"
+      ],
+      [
+        "D",
+        "30",
+        "Ordinary"
+      ]
+    ]
+  },
+  {
+    "id": "GH019",
+    "area": "Hematology",
+    "topic": "T-cell gating",
+    "lessonId": "heme-subsets",
+    "level": "Foundation",
+    "stem": "Which gate best estimates conventional helper T cells after identifying viable peripheral blood lymphocytes?",
+    "options": [
+      "CD3 positive and CD4 positive",
+      "CD3 negative and CD4 positive",
+      "CD19 positive and CD3 negative",
+      "CD3 negative and CD56 positive"
+    ],
+    "why": [
+      "CD3 establishes T-cell identity before CD4 assignment.",
+      "This gate excludes conventional T cells.",
+      "This favors a B-cell population.",
+      "This is more consistent with an NK-cell gate."
+    ],
+    "sources": [
+      [
+        "Mayo Clinic Laboratories · Quantitative T, B and NK subsets",
+        "https://www.mayocliniclabs.com/test-catalog/Overview/800295"
+      ],
+      [
+        "CDC · Single-platform lymphocyte counts",
+        "https://www.cdc.gov/mmwr/preview/mmwrhtml/rr5202a1.htm"
+      ]
+    ]
+  },
+  {
+    "id": "GH020",
+    "area": "Hematology",
+    "topic": "Natural killer cells",
+    "lessonId": "heme-subsets",
+    "level": "Foundation",
+    "stem": "A panel includes CD3, CD19 and a combined CD16/CD56 reagent. Which phenotype best fits the conventional NK gate?",
+    "options": [
+      "CD3− CD19− CD16/56+",
+      "CD3+ CD19− CD16/56+",
+      "CD3− CD19+ CD16/56−",
+      "CD3+ CD19− CD16/56−"
+    ],
+    "why": [
+      "This identifies lymphocytes bearing NK markers outside the T and B populations.",
+      "CD3-positive lymphocytes are excluded from conventional NK enumeration.",
+      "CD19 supports B-cell identity.",
+      "CD3 supports T-cell identity."
+    ],
+    "sources": [
+      [
+        "Mayo Clinic Laboratories · Quantitative T, B and NK subsets",
+        "https://www.mayocliniclabs.com/test-catalog/Overview/800295"
+      ],
+      [
+        "CDC · Single-platform lymphocyte counts",
+        "https://www.cdc.gov/mmwr/preview/mmwrhtml/rr5202a1.htm"
+      ],
+      [
+        "Peripheral blood lymphocyte subset reference study",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4275386/"
+      ]
+    ]
+  },
+  {
+    "id": "GH021",
+    "area": "Hematology",
+    "topic": "Subset concentration",
+    "lessonId": "heme-subsets",
+    "level": "Application",
+    "stem": "A differential gives 30% lymphocytes at WBC 6,000/µL. CD19-positive B cells account for 20% of all lymphocytes. What concentration follows?",
+    "options": [
+      "360/µL",
+      "1,200/µL",
+      "1,800/µL",
+      "600/µL"
+    ],
+    "why": [
+      "6,000 × 0.30 × 0.20 = 360.",
+      "This applies the B-cell percentage to all leukocytes.",
+      "This is the total lymphocyte count.",
+      "Subtracting percentages from different denominators is invalid."
+    ],
+    "sources": [
+      [
+        "CDC · Single-platform lymphocyte counts",
+        "https://www.cdc.gov/mmwr/preview/mmwrhtml/rr5202a1.htm"
+      ]
+    ]
+  },
+  {
+    "id": "GH022",
+    "area": "Hematology",
+    "topic": "Subset ratio",
+    "lessonId": "heme-subsets",
+    "level": "Application",
+    "stem": "Both percentages refer to the same lymphocyte gate. What is the CD4-to-CD8 ratio and the absolute CD8 T-cell count?",
+    "options": [
+      "2.0 and 300/µL",
+      "0.5 and 300/µL",
+      "2.0 and 600/µL",
+      "0.5 and 600/µL"
+    ],
+    "why": [
+      "40/20 = 2.0 and 1,500 × 0.20 = 300.",
+      "The ratio is inverted.",
+      "600 is the CD4 T-cell count.",
+      "This reverses both subset assignments."
+    ],
+    "sources": [
+      [
+        "CDC · Single-platform lymphocyte counts",
+        "https://www.cdc.gov/mmwr/preview/mmwrhtml/rr5202a1.htm"
+      ],
+      [
+        "Mayo Clinic Laboratories · Quantitative T, B and NK subsets",
+        "https://www.mayocliniclabs.com/test-catalog/Overview/800295"
+      ]
+    ],
+    "table": [
+      [
+        "Measurement",
+        "Result"
+      ],
+      [
+        "Absolute lymphocytes",
+        "1,500/µL"
+      ],
+      [
+        "CD3+ CD4+",
+        "40%"
+      ],
+      [
+        "CD3+ CD8+",
+        "20%"
+      ]
+    ]
+  },
+  {
+    "id": "GH023",
+    "area": "Hematology",
+    "topic": "Absolute counting beads",
+    "lessonId": "heme-subsets",
+    "level": "Challenge",
+    "stem": "The tube contains 40,000 assigned beads for 50 µL blood. The instrument acquires only part of the suspension. What target concentration follows?",
+    "options": [
+      "200/µL",
+      "20/µL",
+      "800/µL",
+      "3,200/µL"
+    ],
+    "why": [
+      "1,000/4,000 × 40,000/50 = 200. The bead ratio accounts for partial acquisition.",
+      "Dividing acquired events by the original volume assumes complete acquisition.",
+      "This is the assigned bead concentration per microliter of blood.",
+      "The target-to-bead ratio was inverted."
+    ],
+    "sources": [
+      [
+        "CDC · Single-platform lymphocyte counts",
+        "https://www.cdc.gov/mmwr/preview/mmwrhtml/rr5202a1.htm"
+      ]
+    ],
+    "table": [
+      [
+        "Acquired population",
+        "Events"
+      ],
+      [
+        "Target cells",
+        "1,000"
+      ],
+      [
+        "Beads",
+        "4,000"
+      ]
+    ]
+  },
+  {
+    "id": "GH024",
+    "area": "Hematology",
+    "topic": "Changing gates",
+    "lessonId": "heme-subsets",
+    "level": "Challenge",
+    "stem": "A gate correction removes 20% of acquired target events and 20% of bead events. Blood volume and assigned bead total are unchanged. How does the calculated absolute concentration change?",
+    "options": [
+      "No change in the numerical estimate",
+      "A 20% decrease",
+      "A 25% increase",
+      "A 36% decrease"
+    ],
+    "why": [
+      "The two factors of 0.80 cancel. Gate validity still requires review.",
+      "This ignores the smaller bead denominator.",
+      "This applies the denominator change alone.",
+      "Multiplying both factors treats the two counts as a product."
+    ],
+    "sources": [
+      [
+        "CDC · Single-platform lymphocyte counts",
+        "https://www.cdc.gov/mmwr/preview/mmwrhtml/rr5202a1.htm"
+      ],
+      [
+        "European Journal of Immunology · Flow cytometry guidance",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11115438/"
+      ]
+    ]
+  },
+  {
+    "id": "GH025",
+    "area": "Hematology",
+    "topic": "Repeatability",
+    "lessonId": "heme-analyzer",
+    "level": "Foundation",
+    "stem": "A hematology laboratory repeats a stable low-count sample ten times in a single run. Which property is most directly assessed from the spread?",
+    "options": [
+      "Within-run precision",
+      "Agreement with a reference procedure",
+      "Clinical reference interval",
+      "Full measuring range"
+    ],
+    "why": [
+      "Replicate variability estimates repeatability under the specified conditions.",
+      "Agreement requires an independent comparator or assigned value.",
+      "This requires information on the reference population.",
+      "One concentration cannot establish performance across a range."
+    ],
+    "sources": [
+      [
+        "42 CFR 493.1253 · Performance specifications",
+        "https://www.law.cornell.edu/cfr/text/42/493.1253"
+      ],
+      [
+        "Sysmex XQ-320 hematology analyzer evaluation",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10943257/"
+      ]
+    ]
+  },
+  {
+    "id": "GH026",
+    "area": "Hematology",
+    "topic": "Calibration verification",
+    "lessonId": "heme-analyzer",
+    "level": "Foundation",
+    "stem": "What is the principal purpose of calibration verification for a quantitative hematology channel?",
+    "options": [
+      "Confirm accuracy across the reportable range",
+      "Assign a new patient reference interval",
+      "Replace routine control measurements",
+      "Resolve all patient-specific interferences"
+    ],
+    "why": [
+      "Known values spanning the range challenge the established calibration relationship.",
+      "Reference intervals describe a population rather than the calibration response.",
+      "Ongoing QC remains a separate performance assessment.",
+      "Verification materials do not model every abnormal specimen."
+    ],
+    "sources": [
+      [
+        "42 CFR 493.1255 · Calibration and verification",
+        "https://www.law.cornell.edu/cfr/text/42/493.1255"
+      ]
+    ]
+  },
+  {
+    "id": "GH027",
+    "area": "Hematology",
+    "topic": "Control failure",
+    "lessonId": "heme-analyzer",
+    "level": "Application",
+    "stem": "The high platelet control fails twice and the cause is unresolved. The next patient result is close to the historical value. What is appropriate?",
+    "options": [
+      "Hold affected results and investigate",
+      "Release because the patient result is stable",
+      "Release all values below the failed control",
+      "Average the patient value with the prior result"
+    ],
+    "why": [
+      "Plausible patient data cannot substitute for acceptable control performance.",
+      "A historical match cannot override failed controls.",
+      "A single failure does not define the affected range without investigation.",
+      "Averaging unrelated specimens does not correct a system problem."
+    ],
+    "sources": [
+      [
+        "42 CFR 493.1256 · Control procedures",
+        "https://www.law.cornell.edu/cfr/text/42/493.1256"
+      ],
+      [
+        "Gulati et al. · Unreliable automated CBC results",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9057813/"
+      ]
+    ]
+  },
+  {
+    "id": "GH028",
+    "area": "Hematology",
+    "topic": "Maintenance trigger",
+    "lessonId": "heme-analyzer",
+    "level": "Application",
+    "stem": "A critical measurement component is replaced in a US nonwaived CBC analyzer. The replacement may affect performance. Calibration verification occurred two months ago. What does the applicable CLIA rule require?",
+    "options": [
+      "Repeat calibration verification after the event",
+      "Wait four months for the next scheduled check",
+      "Replace verification with a normal patient result",
+      "Defer verification until a control fails"
+    ],
+    "why": [
+      "An event-based trigger applies independently of the six-month interval.",
+      "Waiting ignores the critical replacement.",
+      "One specimen lacks known values over the reportable range.",
+      "The specified event can trigger verification without prior QC failure."
+    ],
+    "sources": [
+      [
+        "42 CFR 493.1255 · Calibration and verification",
+        "https://www.law.cornell.edu/cfr/text/42/493.1255"
+      ],
+      [
+        "CMS · CLIA calibration verification",
+        "https://edit.cms.gov/files/document/clia-brochure-calibration-and-calibration-verification-april-2006.pdf#page=4"
+      ]
+    ]
+  },
+  {
+    "id": "GH029",
+    "area": "Hematology",
+    "topic": "Carryover threshold",
+    "lessonId": "heme-analyzer",
+    "level": "Challenge",
+    "stem": "A protocol defines carryover as 100 × (L1 − L3)/(H3 − L3) and accepts up to 1.0%. How should this sequence be classified?",
+    "options": [
+      "1.5%, exceeds limit",
+      "1.0%, meets limit",
+      "0.5%, meets limit",
+      "3.0%, exceeds limit"
+    ],
+    "why": [
+      "100 × (13 − 10)/(210 − 10) = 1.5%.",
+      "This uses the fall from L1 to L2 only.",
+      "This uses L2 minus L3 instead of L1 minus L3.",
+      "The absolute excess of three needs division by the high-low difference."
+    ],
+    "sources": [
+      [
+        "Sysmex XQ-320 hematology analyzer evaluation",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10943257/"
+      ]
+    ],
+    "table": [
+      [
+        "Result",
+        "WBC, 10⁹/L"
+      ],
+      [
+        "H3",
+        "210"
+      ],
+      [
+        "L1",
+        "13"
+      ],
+      [
+        "L2",
+        "11"
+      ],
+      [
+        "L3",
+        "10"
+      ]
+    ]
+  },
+  {
+    "id": "GH030",
+    "area": "Hematology",
+    "topic": "Bias versus spread",
+    "lessonId": "heme-analyzer",
+    "level": "Challenge",
+    "stem": "Two platelet methods test a material assigned 100 × 10⁹/L. Which comparison correctly separates mean error from repeatability?",
+    "options": [
+      "A is tighter but biased high",
+      "A is closer to target and tighter",
+      "B is tighter and biased low",
+      "Both have the same mean bias"
+    ],
+    "why": [
+      "A averages 110 with range 2. B averages 100 with range 20.",
+      "A has smaller spread but its mean differs from target by 10.",
+      "B spans 20 and its mean matches target.",
+      "Means differ by 10 at the tested concentration."
+    ],
+    "sources": [
+      [
+        "Sysmex XQ-320 hematology analyzer evaluation",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10943257/"
+      ],
+      [
+        "42 CFR 493.1253 · Performance specifications",
+        "https://www.law.cornell.edu/cfr/text/42/493.1253"
+      ]
+    ],
+    "table": [
+      [
+        "Method",
+        "Replicate 1",
+        "Replicate 2",
+        "Replicate 3"
+      ],
+      [
+        "A",
+        "109",
+        "110",
+        "111"
+      ],
+      [
+        "B",
+        "90",
+        "100",
+        "110"
+      ]
+    ]
+  }
+]

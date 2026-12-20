@@ -1,0 +1,497 @@
+[
+  {
+    "id": "AU001",
+    "area": "Urinalysis",
+    "lessonId": "urine-chemistry",
+    "topic": "Confirmatory bilirubin",
+    "level": "Application",
+    "stem": "A fresh, orange urine has an equivocal bilirubin pad. Controls are acceptable. The Ictotest mat shows only orange color throughout the specified reading interval. Which interpretation follows the manufacturer’s endpoint?",
+    "options": [
+      "Bilirubin is unconfirmed by this test",
+      "Orange establishes a weak positive",
+      "The result establishes excess urobilinogen",
+      "The result establishes unconjugated bilirubinuria"
+    ],
+    "why": [
+      "The required blue or purple reaction did not develop. Background orange alone is insufficient.",
+      "The intensity of the specimen pigment cannot substitute for the specified color.",
+      "The confirmatory reaction targets bilirubin, a different analyte.",
+      "Unconjugated bilirubin is poorly water soluble and the required reaction is absent."
+    ],
+    "sources": [
+      [
+        "Siemens Healthineers · Ictotest bilirubin",
+        "https://www.siemens-healthineers.com/en-us/poct-urinalysis/ictotest-reagent-tablets"
+      ],
+      [
+        "American Family Physician · Office urinalysis",
+        "https://www.aafp.org/afp/2022/0700/office-based-urinalysis"
+      ]
+    ]
+  },
+  {
+    "id": "AU002",
+    "area": "Urinalysis",
+    "lessonId": "urine-chemistry",
+    "topic": "Pigment identification",
+    "level": "Application",
+    "stem": "A trauma patient develops brown urine after prolonged muscle compression. Which urinary constituent best explains the combined findings?",
+    "options": [
+      "Myoglobin",
+      "Intact erythrocytes",
+      "Conjugated bilirubin",
+      "Free hemoglobin"
+    ],
+    "why": [
+      "Severe muscle injury releases a heme protein detected by the blood pad without intact RBCs.",
+      "Substantial intact cell loss should produce more cells in this fresh sediment.",
+      "The bilirubin result and strong heme signal favor another pigment.",
+      "Hemolysis can produce a similar dipstick pattern, but the muscle findings and plasma results favor myoglobin."
+    ],
+    "sources": [
+      [
+        "AAST consensus · Rhabdomyolysis",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC8804685/"
+      ],
+      [
+        "American Family Physician · Office urinalysis",
+        "https://www.aafp.org/afp/2022/0700/office-based-urinalysis"
+      ]
+    ],
+    "table": [
+      [
+        "Finding",
+        "Result"
+      ],
+      [
+        "Urine blood",
+        "3+"
+      ],
+      [
+        "Fresh sediment",
+        "0–1 RBC per high-power field"
+      ],
+      [
+        "Urine bilirubin",
+        "Negative"
+      ],
+      [
+        "Serum creatine kinase",
+        "Markedly increased"
+      ],
+      [
+        "Plasma free hemoglobin",
+        "Normal"
+      ]
+    ]
+  },
+  {
+    "id": "AU003",
+    "area": "Urinalysis",
+    "lessonId": "urine-chemistry",
+    "topic": "Porphobilinogen confirmation",
+    "level": "Application",
+    "stem": "An outside report describes a positive qualitative Hoesch screen during severe unexplained abdominal pain. Which quantitative urine measurements best evaluate an acute hepatic porphyria during symptoms? ALA denotes aminolevulinic acid.",
+    "options": [
+      "Porphobilinogen, ALA and creatinine",
+      "Total porphyrins and specific gravity only",
+      "Bilirubin, urobilinogen and creatinine",
+      "Free hemoglobin and myoglobin"
+    ],
+    "why": [
+      "Measure both precursors and normalize to creatinine to assess the qualitative finding in context.",
+      "Total porphyrins can be nonspecific and do not substitute for both precursors.",
+      "These are heme breakdown markers and a concentration reference, not the required precursor tests.",
+      "These assess heme pigment release rather than precursor accumulation."
+    ],
+    "sources": [
+      [
+        "AGA · Acute hepatic porphyria diagnosis",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10335308/"
+      ]
+    ]
+  },
+  {
+    "id": "AU004",
+    "area": "Urinalysis",
+    "lessonId": "urine-sediment",
+    "topic": "Polarization artifacts",
+    "level": "Application",
+    "stem": "Bright round particles with central indentations show irregular asymmetric Maltese crosses. There are no lipid-containing casts and quantitative urinary protein is ordinary. What is the most likely explanation?",
+    "options": [
+      "Starch contamination",
+      "Glomerular lipid leakage",
+      "Cystine crystalluria",
+      "Red cell casts"
+    ],
+    "why": [
+      "An irregular cross with a central indentation favors starch. Birefringence alone cannot establish lipiduria.",
+      "Lipid droplets usually give more symmetric arms and heavy protein loss would strengthen this explanation.",
+      "Cystine typically forms distinct hexagonal plates.",
+      "These require erythrocytes embedded in a cylindrical matrix."
+    ],
+    "sources": [
+      [
+        "Urinary sediment · Starch and Maltese crosses",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4421384/"
+      ],
+      [
+        "Indian Journal of Nephrology · Urine microscopy",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11303840/"
+      ]
+    ]
+  },
+  {
+    "id": "AU005",
+    "area": "Urinalysis",
+    "lessonId": "urine-sediment",
+    "topic": "Crystal hydration",
+    "level": "Application",
+    "stem": "A fresh urine sediment contains abundant clear square envelopes with diagonal lines and a second population of colorless dumbbells. Which pairing can account for both appearances?",
+    "options": [
+      "Calcium oxalate dihydrate and monohydrate",
+      "Uric acid and ammonium biurate",
+      "Cystine and cholesterol",
+      "Calcium phosphate and magnesium ammonium phosphate"
+    ],
+    "why": [
+      "The dihydrate often resembles an envelope. The monohydrate can form dumbbells.",
+      "Rhomboids and spiculated spheres would be more characteristic.",
+      "These more often appear as hexagons and notched plates.",
+      "Wedges or rosettes and coffin-lid prisms would be stronger clues."
+    ],
+    "sources": [
+      [
+        "Journal of Clinical Laboratory Analysis · Urine crystals",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9701861/"
+      ]
+    ]
+  },
+  {
+    "id": "AU006",
+    "area": "Urinalysis",
+    "lessonId": "urine-protein",
+    "topic": "Bence Jones protein",
+    "level": "Application",
+    "stem": "A patient with a plasma cell clone has a discrete urinary electrophoretic band. Which immunofixation finding most directly identifies Bence Jones protein in that band?",
+    "options": [
+      "Restricted free lambda with no matching heavy chain",
+      "Restricted IgG and kappa at the same position",
+      "A broad mixture of free kappa and lambda",
+      "An isolated prominent albumin band"
+    ],
+    "why": [
+      "A monoclonal free immunoglobulin light chain is Bence Jones protein.",
+      "A matching heavy chain suggests an intact monoclonal immunoglobulin.",
+      "A mixed distribution lacks evidence for a single restricted light chain.",
+      "Albumin does not contain immunoglobulin light chains."
+    ],
+    "sources": [
+      [
+        "European Myeloma Network · Myeloma evaluation",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6278986/"
+      ],
+      [
+        "Pediatric Nephrology · Proteinuria patterns",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7056687/"
+      ]
+    ]
+  },
+  {
+    "id": "AU007",
+    "area": "Urinalysis",
+    "lessonId": "urine-tubules",
+    "topic": "Filtered load",
+    "level": "Application",
+    "stem": "A freely filtered solute undergoes no secretion. Its filterable plasma concentration doubles while filtration rate halves. The reabsorbed fraction remains 90%. How does the amount excreted per minute change?",
+    "options": [
+      "It stays constant",
+      "It doubles",
+      "It falls by half",
+      "It falls to one tenth of baseline"
+    ],
+    "why": [
+      "Filtered load is concentration × filtration rate. The factors 2 and ½ cancel, so the same 10% is excreted.",
+      "This considers the plasma concentration alone.",
+      "This considers the filtration change alone.",
+      "Ten percent is the fraction of filtered load excreted at both times."
+    ],
+    "sources": [
+      [
+        "Clinical Journal of the ASN · Proximal tubule dysfunction",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6730515/"
+      ],
+      [
+        "Brazilian Society of Nephrology · Stone evaluation",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11913452/"
+      ]
+    ]
+  },
+  {
+    "id": "AU008",
+    "area": "Urinalysis",
+    "lessonId": "urine-stones",
+    "topic": "Calcium stone risk",
+    "level": "Application",
+    "stem": "Two complete 24-hour urine collections show similar volume, citrate, pH and creatinine excretion. Which change in dietary exposure most plausibly explains both new findings?",
+    "options": [
+      "Increased sodium intake",
+      "Reduced dietary sodium exposure",
+      "Increased fluid intake alone",
+      "Reduced intestinal oxalate absorption alone"
+    ],
+    "why": [
+      "Greater sodium intake can raise urinary sodium and promote urinary calcium loss.",
+      "This usually shifts sodium and calcium excretion downward.",
+      "Dilution does not explain parallel increases in daily solute amounts.",
+      "Oxalate handling does not explain the paired rise in sodium and calcium."
+    ],
+    "sources": [
+      [
+        "Canadian Urological Association · Stone evaluation",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9245965/"
+      ],
+      [
+        "American Journal of Kidney Diseases · Stone disease",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11370273/"
+      ]
+    ],
+    "table": [
+      [
+        "Daily excretion",
+        "Initial",
+        "Repeat"
+      ],
+      [
+        "Sodium",
+        "90 mmol",
+        "210 mmol"
+      ],
+      [
+        "Calcium",
+        "160 mg",
+        "280 mg"
+      ]
+    ]
+  },
+  {
+    "id": "AU009",
+    "area": "Urinalysis",
+    "lessonId": "urine-polyuria",
+    "topic": "Isosmotic excretion",
+    "level": "Application",
+    "stem": "A patient produces 4 mL/min of urine during a high-solute infusion. Urine and plasma osmolalities both measure 290 mOsm/kg. What are osmolar clearance and conventional free water clearance?",
+    "options": [
+      "4 and 0 mL/min",
+      "0 and 4 mL/min",
+      "2 and 2 mL/min",
+      "8 and −4 mL/min"
+    ],
+    "why": [
+      "Equal osmolalities give an osmolar clearance of 4 × 290/290 = 4 mL/min. Free water clearance is 4 − 4 = 0.",
+      "This treats the urine as if it contained no particles.",
+      "That would require urine half as concentrated as plasma.",
+      "That would require urine twice as concentrated as plasma."
+    ],
+    "sources": [
+      [
+        "Kidney International Reports · Urine electrolytes and osmolality",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC8116912/"
+      ],
+      [
+        "Free water clearance in hyponatremia",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6150768/"
+      ]
+    ]
+  },
+  {
+    "id": "AU010",
+    "area": "Urinalysis",
+    "lessonId": "urine-special",
+    "topic": "Stool blood method",
+    "level": "Application",
+    "stem": "A patient with suspected upper gastrointestinal bleeding has a negative fecal immunochemical screen designed for colorectal bleeding. Which limitation most directly explains why the result cannot exclude the suspected source?",
+    "options": [
+      "Globin can degrade during intestinal transit",
+      "Gastric blood lacks hemoglobin",
+      "The assay detects dietary heme preferentially",
+      "The assay requires intact stool erythrocytes"
+    ],
+    "why": [
+      "Human globin from an upper source may be degraded before it reaches the stool.",
+      "The protein is initially present in blood from either location.",
+      "Immunochemical testing targets human hemoglobin rather than dietary heme activity.",
+      "Its target is a protein, so intact cell recovery is unnecessary."
+    ],
+    "sources": [
+      [
+        "Mayo Clinic Laboratories · Immunochemical fecal occult blood",
+        "https://www.mayocliniclabs.com/test-catalog/overview/607700"
+      ]
+    ]
+  },
+  {
+    "id": "AU011",
+    "area": "Urinalysis",
+    "lessonId": "urine-serous",
+    "topic": "Renal protein loss and ascites",
+    "level": "Application",
+    "stem": "An adult with generalized edema has the findings shown. Which interpretation best integrates urine and ascitic fluid results?",
+    "options": [
+      "Renal protein loss with a low gradient",
+      "Portal hypertension with a high gradient",
+      "Cardiac congestion with protein-rich ascites",
+      "Isolated intestinal loss with no renal contribution"
+    ],
+    "why": [
+      "The albumin gradient is 1.8 − 1.2 = 0.6 g/dL. Heavy urinary loss and hypoalbuminemia support a nephrotic contribution.",
+      "The gradient is below the usual 1.1 g/dL threshold. Interpret cautiously in severe hypoalbuminemia.",
+      "The fluid protein is low and the usual high gradient is absent.",
+      "Urinary loss of 6 g/day directly documents substantial renal protein loss."
+    ],
+    "sources": [
+      [
+        "Ascites in kidney disease · Interpretation of ascitic profiles",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11970822/"
+      ],
+      [
+        "CMAJ · Evaluation of proteinuria and hematuria",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC99317/"
+      ]
+    ],
+    "table": [
+      [
+        "Measurement",
+        "Result"
+      ],
+      [
+        "Urine protein",
+        "6 g/day"
+      ],
+      [
+        "Serum albumin",
+        "1.8 g/dL"
+      ],
+      [
+        "Ascitic albumin",
+        "1.2 g/dL"
+      ],
+      [
+        "Ascitic total protein",
+        "1.5 g/dL"
+      ]
+    ]
+  },
+  {
+    "id": "AU012",
+    "area": "Urinalysis",
+    "lessonId": "urine-csf",
+    "topic": "Glucose equilibration",
+    "level": "Application",
+    "stem": "A patient’s blood glucose was stable near 100 mg/dL for several hours, then rose to 250 mg/dL immediately before lumbar puncture. CSF glucose is 65 mg/dL. Why can the simultaneous ratio mislead?",
+    "options": [
+      "CSF glucose reflects earlier blood concentrations",
+      "CSF glucose must equal simultaneous plasma glucose",
+      "A glucose ratio directly measures barrier albumin transfer",
+      "The specimen must have been diluted by blood"
+    ],
+    "why": [
+      "The ratio of 65/250 = 0.26 can appear low because the recent plasma rise has not fully equilibrated with CSF.",
+      "Concentrations differ physiologically even at steady state.",
+      "Protein quotients address a separate transport question.",
+      "Recent blood contamination would not by itself explain the lag after a plasma rise."
+    ],
+    "sources": [
+      [
+        "Blood glucose and CSF glucose over time",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10174426/"
+      ]
+    ]
+  },
+  {
+    "id": "AU013",
+    "area": "Urinalysis",
+    "lessonId": "urine-barrier",
+    "topic": "Serum contribution to CSF IgG",
+    "level": "Application",
+    "stem": "Patients A and B have equal CSF IgG concentrations and identical CSF-to-serum albumin quotients. Patient B has twice the serum IgG of patient A. What relationship should their IgG indices show?",
+    "options": [
+      "B has half the index of A",
+      "B has twice the index of A",
+      "Both indices are equal",
+      "A has four times the index of B"
+    ],
+    "why": [
+      "The CSF-to-serum IgG quotient halves when serum IgG doubles. Both albumin quotients remain the same.",
+      "Serum IgG belongs in the denominator of its quotient.",
+      "Matching CSF concentrations cannot remove differences in serum IgG.",
+      "The twofold difference enters only one quotient."
+    ],
+    "sources": [
+      [
+        "Mayo Clinic Laboratories · CSF IgG index",
+        "https://www.mayocliniclabs.com/test-catalog/Overview/2762"
+      ],
+      [
+        "Oligoclonal bands in neuroimmunological diseases",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10116428/"
+      ]
+    ]
+  },
+  {
+    "id": "AU014",
+    "area": "Urinalysis",
+    "lessonId": "urine-tubules",
+    "topic": "Distal acidification",
+    "level": "Application",
+    "stem": "A patient with preserved filtration has persistent hyperchloremic normal-gap metabolic acidosis, low potassium and calcium phosphate stones. Fresh urine remains at pH 6.4 during acidosis. Interfering medications and infection have been excluded. Which defect best fits?",
+    "options": [
+      "Impaired distal hydrogen ion secretion",
+      "Isolated proximal glucose transport failure",
+      "Increased collecting duct water permeability",
+      "Reduced aldosterone action with potassium retention"
+    ],
+    "why": [
+      "The kidney fails to acidify urine appropriately during systemic acidosis. The stone pattern also supports distal renal tubular acidosis.",
+      "Glucose wasting alone does not explain the acidification defect.",
+      "Water permeability affects concentration without explaining this acid-base pattern.",
+      "That pattern usually includes hyperkalemia, unlike the measured deficit."
+    ],
+    "sources": [
+      [
+        "Review of renal tubular acidosis evaluation",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5158160/"
+      ],
+      [
+        "American Journal of Kidney Diseases · Stone disease",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11370273/"
+      ]
+    ]
+  },
+  {
+    "id": "AU015",
+    "area": "Urinalysis",
+    "lessonId": "urine-chemistry",
+    "topic": "Early urine pregnancy testing",
+    "level": "Application",
+    "stem": "An asymptomatic patient tests shortly before the expected menstrual period after drinking several large glasses of water. The urine pregnancy test is negative with a valid control. Which limitation remains?",
+    "options": [
+      "Urinary hCG may be below detection",
+      "A valid control confirms adequate hCG concentration",
+      "Water intake abruptly stops placental hCG production",
+      "The negative result establishes absence of pregnancy"
+    ],
+    "why": [
+      "Early timing and dilution can lower urine hCG below the threshold. A later first-morning specimen can improve detection.",
+      "The control checks test performance rather than the patient’s hormone level.",
+      "Fluid intake changes urine concentration without switching off hormone synthesis.",
+      "A test performed this early can miss pregnancy despite valid controls."
+    ],
+    "sources": [
+      [
+        "FDA · Urine pregnancy testing",
+        "https://www.fda.gov/medical-devices/home-use-tests/pregnancy"
+      ]
+    ]
+  }
+]

@@ -1,0 +1,337 @@
+[
+  {
+    "id": "XC101",
+    "area": "Chemistry",
+    "lessonId": "chem-fuels",
+    "topic": "Percentages versus output",
+    "level": "Challenge",
+    "stem": "A tracer study reports the fraction of hepatic glucose production derived from newly synthesized glucose. What happened to the absolute contribution from glycogen breakdown? Assume only two sources.",
+    "options": [
+      "It fell from 1.2 to 0.4 units.",
+      "It fell from 1.2 to 0.8 units.",
+      "It rose from 0.8 to 1.2 units.",
+      "It stayed at 0.8 units throughout."
+    ],
+    "why": [
+      "Glycogen supplies 60% of 2.0 initially and 25% of 1.6 later. Those contributions are 1.2 and 0.4.",
+      "The second contribution is 25% of 1.6, not half the total.",
+      "These figures represent the newly synthesized component, which rises while the glycogen contribution falls.",
+      "Multiplying the first reported fraction by total output gives 0.8 for new synthesis only."
+    ],
+    "sources": [
+      [
+        "Regulation of hepatic glucose output",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4674831/"
+      ],
+      [
+        "Human liver glucose metabolism",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5293555/"
+      ]
+    ],
+    "table": [
+      [
+        "Measure",
+        "Earlier",
+        "Later"
+      ],
+      [
+        "Total output, arbitrary units",
+        "2.0",
+        "1.6"
+      ],
+      [
+        "New synthesis",
+        "40%",
+        "75%"
+      ]
+    ]
+  },
+  {
+    "id": "XC102",
+    "area": "Chemistry",
+    "lessonId": "chem-fuels",
+    "topic": "Two sources, one shared step",
+    "level": "Challenge",
+    "stem": "A hypothetical defect prevents liver cells from converting glucose 6-phosphate into free glucose. Glycogen mobilization to glucose 6-phosphate remains intact. Which source of hepatic glucose release is limited?",
+    "options": [
+      "Both glycogen and gluconeogenic precursors",
+      "Glycogen only, because lactate bypasses the step",
+      "Lactate only, because glycogen yields free glucose directly",
+      "Neither, since phosphorylated glucose enters blood freely"
+    ],
+    "why": [
+      "Both pathways converge at glucose 6-phosphate for most of their glucose release. Losing the final step constrains both.",
+      "Lactate carbon also reaches the phosphorylated intermediate during gluconeogenesis.",
+      "Most glucose units from glycogen pass through glucose 1-phosphate and then glucose 6-phosphate.",
+      "The charged phosphate prevents ordinary glucose export through the usual transporter."
+    ],
+    "sources": [
+      [
+        "Human liver glucose metabolism",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5293555/"
+      ],
+      [
+        "Glycogen metabolism in humans",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4802397/"
+      ]
+    ]
+  },
+  {
+    "id": "XC103",
+    "area": "Chemistry",
+    "lessonId": "chem-isoenzymes",
+    "topic": "Mixed sources of LD",
+    "level": "Challenge",
+    "stem": "Two closely spaced specimens have comparable ALT results. The first specimen is grossly hemolyzed. Which interpretation best explains the absolute fraction changes on redraw?",
+    "options": [
+      "Cell disruption added LD1 and LD2 in tube 1.",
+      "Both specimens show equal red cell contamination.",
+      "The change is confined to liver-associated LD5.",
+      "A fall in total LD proves rapid tissue recovery."
+    ],
+    "why": [
+      "The first tube contains an extra 460 U/L of LD1 plus LD2 while LD5 is essentially stable. The collection difference supports erythrocyte release.",
+      "Equal contamination is inconsistent with the hemolysis information and selective change.",
+      "The LD5 difference is only 2 U/L. Most of the total difference lies in the first two fractions.",
+      "Collection quality changed between samples, so the trend cannot be read solely as recovery."
+    ],
+    "sources": [
+      [
+        "Labcorp · Lactate dehydrogenase isoenzymes",
+        "https://www.labcorp.com/tests/001842/lactate-dehydrogenase-ld-isoenzymes"
+      ]
+    ],
+    "table": [
+      [
+        "Activity (U/L)",
+        "Tube 1",
+        "Redraw"
+      ],
+      [
+        "Total LD",
+        "780",
+        "315"
+      ],
+      [
+        "LD1 + LD2",
+        "610",
+        "150"
+      ],
+      [
+        "LD5",
+        "90",
+        "88"
+      ]
+    ]
+  },
+  {
+    "id": "XC104",
+    "area": "Chemistry",
+    "lessonId": "chem-isoenzymes",
+    "topic": "Fraction below a percentage cutoff",
+    "level": "Challenge",
+    "stem": "A laboratory flags CK-MB activity above 20 U/L and separately flags its fraction above 5%. Total CK is 800 U/L and CK-MB activity is 32 U/L. Which flag pattern should appear?",
+    "options": [
+      "Activity only",
+      "Fraction only",
+      "Both thresholds exceeded",
+      "Neither threshold exceeded"
+    ],
+    "why": [
+      "The MB activity exceeds 20 U/L, but 32 / 800 × 100 is only 4%.",
+      "The percentage is below its limit and the activity exceeds its limit.",
+      "A large total can keep the proportional contribution under the threshold.",
+      "The absolute MB activity is high under the supplied policy even when its fraction is small."
+    ],
+    "sources": [
+      [
+        "Labcorp · Creatine kinase isoenzymes",
+        "https://www.labcorp.com/tests/002154/creatine-kinase-ck-total-plus-isoenzymes"
+      ]
+    ]
+  },
+  {
+    "id": "XC105",
+    "area": "Chemistry",
+    "lessonId": "chem-heart",
+    "topic": "Competing modifiers",
+    "level": "Challenge",
+    "stem": "A patient with obesity and advanced kidney disease has NT-proBNP near a local decision limit. Why is a universal numerical correction for the two conditions difficult to defend?",
+    "options": [
+      "Their effects can oppose one another and vary in size.",
+      "Both conditions cause the same fixed percentage rise.",
+      "The two effects cancel exactly in every patient.",
+      "The assay measures creatinine as part of its signal."
+    ],
+    "why": [
+      "Obesity may lower concentrations while advanced renal dysfunction may raise them. The magnitude is individual.",
+      "Both the direction and magnitude differ across the conditions.",
+      "Opposite directions do not establish equal sizes or exact cancellation.",
+      "Kidney function affects interpretation of the peptide concentration without making creatinine the assay target."
+    ],
+    "sources": [
+      [
+        "ACC · Heart failure with preserved ejection fraction",
+        "https://www.acc.org/latest-in-cardiology/ten-points-to-remember/2023/04/17/16/40/2023-acc-expert-consensus-on-hfpef"
+      ],
+      [
+        "ACC · Cardiovascular disease and diabetes",
+        "https://www.acc.org/Latest-in-Cardiology/ten-points-to-remember/2023/09/11/03/37/2023-esc-guidelines-cvd-diabetes-part-2-esc-2023"
+      ]
+    ]
+  },
+  {
+    "id": "XC106",
+    "area": "Chemistry",
+    "lessonId": "chem-heart",
+    "topic": "Clinical question and marker selection",
+    "level": "Challenge",
+    "stem": "A lab is reviewing two order sets. One evaluates acute chest pain and one assesses low-grade inflammatory risk in stable outpatients. Both currently offer only CK-MB and standard CRP. Which pairing best addresses the two intended uses, respectively?",
+    "options": [
+      "High-sensitivity cardiac troponin and hs-CRP",
+      "Myoglobin and conventional CRP",
+      "High-sensitivity CRP and cardiac troponin",
+      "Total creatine kinase and myoglobin"
+    ],
+    "why": [
+      "Cardiac troponin is preferred for acute myocardial injury. High-sensitivity CRP supports precise measurement of low baseline CRP.",
+      "Myoglobin lacks cardiac specificity and conventional CRP is less precise at low concentrations.",
+      "The two assays are matched to the wrong clinical questions.",
+      "Both can reflect muscle injury and neither addresses low-grade baseline inflammation."
+    ],
+    "sources": [
+      [
+        "AHA/ACC · Chest pain guideline",
+        "https://www.heart.org/-/media/phd-files-2/science-news/2/2021/2021-chest-pain-guideline-slide-set-pdf-102821.pdf#page=38"
+      ],
+      [
+        "Mayo Clinic Laboratories · High-sensitivity CRP",
+        "https://www.mayocliniclabs.com/test-catalog/Overview/800024"
+      ]
+    ]
+  },
+  {
+    "id": "XC107",
+    "area": "Chemistry",
+    "lessonId": "chem-buffer",
+    "topic": "Reporting units",
+    "level": "Challenge",
+    "stem": "An interface began transmitting PaCO₂ as 5.33 kPa. A downstream calculation still multiplies this numerical value by 0.03, a coefficient for mm Hg. A measured pH of 7.40 is unchanged. What happens to calculated bicarbonate? Use 1 kPa ≈ 7.5 mm Hg.",
+    "options": [
+      "It is about 7.5 times too low.",
+      "It is about 7.5 times too high.",
+      "It is unchanged because pH is fixed.",
+      "It is about 0.30 mmol/L too low."
+    ],
+    "why": [
+      "At fixed pH, bicarbonate is proportional to PCO₂ in the correct unit. Entering 5.33 instead of about 40 divides the estimate by 7.5.",
+      "The numerical pressure has become smaller. The resulting concentration falls in the same direction.",
+      "A fixed pH fixes a ratio. Both the concentration and the gas term can change proportionally.",
+      "The value 0.30 approximates the logarithm of 2. It does not represent this concentration error."
+    ],
+    "sources": [
+      [
+        "Fundamentals of arterial blood gas interpretation",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9416819/"
+      ],
+      [
+        "Comparing measurements of carbon dioxide content",
+        "https://acutecaretesting.org/en/articles/parameters-that-reflect-the-carbon-dioxide-content-of-blood"
+      ]
+    ]
+  },
+  {
+    "id": "XC108",
+    "area": "Chemistry",
+    "lessonId": "chem-buffer",
+    "topic": "Independent measurement",
+    "level": "Challenge",
+    "stem": "An analyst claims that a low calculated blood gas bicarbonate is independently confirmed because the instrument can reconstruct its measured pH using that bicarbonate and the original PCO₂. What would provide a more independent check?",
+    "options": [
+      "Compare a closely timed chemistry total CO₂ result.",
+      "Rearrange the same equation to solve for PCO₂.",
+      "Repeat the calculation with one additional decimal.",
+      "Convert the same PCO₂ into kPa and back to mm Hg."
+    ],
+    "why": [
+      "A separately measured total CO₂ offers a different analytical observation. Allow for dissolved CO₂ and sample differences.",
+      "The original inputs generated the calculated bicarbonate. Rearrangement uses the same information.",
+      "More digits can change rounding but do not add evidence.",
+      "Reversible unit conversion cannot independently verify a measured result."
+    ],
+    "sources": [
+      [
+        "Fundamentals of arterial blood gas interpretation",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9416819/"
+      ],
+      [
+        "Comparing measurements of carbon dioxide content",
+        "https://acutecaretesting.org/en/articles/parameters-that-reflect-the-carbon-dioxide-content-of-blood"
+      ]
+    ]
+  },
+  {
+    "id": "XC109",
+    "area": "Chemistry",
+    "lessonId": "chem-prenatal",
+    "topic": "Interpretive context",
+    "level": "Challenge",
+    "stem": "A prenatal report contains one maternal serum AFP and one amniotic fluid AFP value, both expressed as multiples of the median. An analyst averages them to produce a final fetal risk index. What is the principal flaw?",
+    "options": [
+      "Each ratio uses its own specimen-specific reference model.",
+      "Only the amniotic result requires correct gestational age.",
+      "Serum concentrations must first be expressed in the same mass units.",
+      "The two ratios always refer to a common reference population."
+    ],
+    "why": [
+      "Converting to multiples does not validate averaging different specimen models or establish the performance of a new risk index.",
+      "Maternal serum AFP interpretation also depends on gestational dating.",
+      "Both ratios are dimensionless. Converting original units does not validate the proposed combination.",
+      "Each denominator must be appropriate to the specimen and the relevant gestational context."
+    ],
+    "sources": [
+      [
+        "Mayo Clinic Laboratories · Amniotic fluid AFP",
+        "https://www.mayocliniclabs.com/test-catalog/Overview/9950"
+      ],
+      [
+        "Mayo Clinic Laboratories · Maternal serum AFP",
+        "https://www.mayocliniclabs.com/test-catalog/Overview/113382"
+      ]
+    ]
+  },
+  {
+    "id": "XC110",
+    "area": "Chemistry",
+    "lessonId": "chem-prenatal",
+    "topic": "Clinical use of fetal chemistry",
+    "level": "Challenge",
+    "stem": "A patient has positive fetal fibronectin and a historical record from another pregnancy showing a mature lecithin-to-sphingomyelin pattern. What can reasonably be inferred for the current pregnancy?",
+    "options": [
+      "The current result may raise short-term delivery risk if test criteria are met.",
+      "The historical result establishes current pulmonary maturity at the same gestation.",
+      "The two results together confirm that delivery is imminent.",
+      "The current result directly measures fetal surfactant production."
+    ],
+    "why": [
+      "The current result has a defined predictive use. Its positive predictive value is limited and clinical features matter.",
+      "A prior pregnancy cannot establish the current fetus’s lung development.",
+      "Neither result demonstrates active labor. The old result belongs to another pregnancy.",
+      "Fetal fibronectin reflects an interface protein, not the surfactant phospholipid balance."
+    ],
+    "sources": [
+      [
+        "Labcorp · Fetal fibronectin",
+        "https://www.labcorp.com/tests/120857/fetal-fibronectin"
+      ],
+      [
+        "Predictive value of cervical fetal fibronectin",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6497400/"
+      ],
+      [
+        "Surfactant activity and methods of assessment",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC8847822/"
+      ]
+    ]
+  }
+]

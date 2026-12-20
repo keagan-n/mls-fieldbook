@@ -1,0 +1,1951 @@
+[
+  {
+    "id": "PB01",
+    "area": "Blood banking",
+    "topic": "Mixed sample investigation",
+    "lessonId": "blood-grouping",
+    "stem": "An adult’s ABO result changed abruptly from historical O to apparent AB. The current tube has strong anti-A and anti-B reactions and no reverse grouping reactivity. There is no transplant history. Which action most directly investigates possible wrong blood in tube?",
+    "options": [
+      "Obtain an independently identified current sample.",
+      "Repeat the same tube using another reagent lot.",
+      "Perform D genotyping on the submitted cells.",
+      "Increase plasma concentration in the original reverse test."
+    ],
+    "why": [
+      "The current typing is internally consistent yet conflicts with history. A separately identified sample tests the identity concern.",
+      "Repetition can reproduce another person’s coherent ABO result.",
+      "D genotype does not establish ABO sample identity.",
+      "The reverse result fits AB and is not the source of the historical discrepancy."
+    ],
+    "sources": [
+      [
+        "Lifeblood · Pretransfusion testing",
+        "https://www.lifeblood.com.au/health-professionals/clinical-practice/transfusion-process/pretransfusion-specimen-collection-compatibility-testing"
+      ],
+      [
+        "Lifeblood · ABO system",
+        "https://www.lifeblood.com.au/health-professionals/testing/blood-groups/ABO"
+      ]
+    ]
+  },
+  {
+    "id": "PB02",
+    "area": "Blood banking",
+    "topic": "ABO inference",
+    "lessonId": "blood-grouping",
+    "stem": "A new adult sample gives the pattern below. Controls are valid. Which interpretation reconciles forward and reverse typing without invoking an unexpected antibody?",
+    "table": [
+      [
+        "Test",
+        "Result"
+      ],
+      [
+        "Anti-A",
+        "0"
+      ],
+      [
+        "Anti-B",
+        "0"
+      ],
+      [
+        "A₁ cells",
+        "4+"
+      ],
+      [
+        "B cells",
+        "4+"
+      ],
+      [
+        "O control cells",
+        "0"
+      ]
+    ],
+    "options": [
+      "Group O with expected plasma antibodies",
+      "Group AB with missing antigens",
+      "Group A with acquired B activity",
+      "Group B with weak anti-A"
+    ],
+    "why": [
+      "No A or B antigen is detected, and both expected antibodies are present in plasma.",
+      "AB ordinarily has both antigens and neither expected reverse reaction.",
+      "A typical acquired B pattern retains forward A reactivity. Both forward reactions here are negative.",
+      "Group B would ordinarily react with anti-B and lack reverse B-cell reactivity."
+    ],
+    "sources": [
+      [
+        "JPAC UK transfusion guidelines · Pre-transfusion testing",
+        "https://www.jpac.org.uk/guidelines/red-book/chapters/13/13-3/"
+      ],
+      [
+        "Lifeblood · ABO system",
+        "https://www.lifeblood.com.au/health-professionals/testing/blood-groups/ABO"
+      ]
+    ]
+  },
+  {
+    "id": "PB03",
+    "area": "Blood banking",
+    "topic": "Genotype limits",
+    "lessonId": "blood-grouping",
+    "stem": "An adult has an unresolved ABO discrepancy after repeat serology. The local emergency policy specifies high-titer-negative group O red cells for unresolved groups. A genotype predicts group A. How should that result affect urgent selection?",
+    "options": [
+      "Retain unresolved status and select appropriate high-titer-negative O cells.",
+      "Assign group A from genotype and issue A cells.",
+      "Assign group AB because the serum findings conflict.",
+      "Use D genotype to resolve A versus O."
+    ],
+    "why": [
+      "Genotype alone does not resolve this serologic discrepancy. Apply the stated unresolved-group policy and other compatibility requirements.",
+      "A prediction alone cannot resolve this serologic conflict.",
+      "AB requires supporting evidence rather than disagreement between methods.",
+      "RHD is not the ABO locus."
+    ],
+    "sources": [
+      [
+        "JPAC UK transfusion guidelines · Pre-transfusion testing",
+        "https://www.jpac.org.uk/guidelines/red-book/chapters/13/13-3/"
+      ]
+    ]
+  },
+  {
+    "id": "PB04",
+    "area": "Blood banking",
+    "topic": "Serologic D discrepancy",
+    "lessonId": "blood-grouping",
+    "stem": "A patient types D positive with one monoclonal reagent and negative with another. The matched controls are negative and the result reproduces on a second sample. What study most directly characterizes a potential inherited variant?",
+    "options": [
+      "RHD genotyping",
+      "Repeat antibody screen",
+      "ABO subgroup testing",
+      "Plasma anti-D titration"
+    ],
+    "why": [
+      "Weak or partial D variants can differ in reagent reactivity. Genotyping can clarify the inherited basis.",
+      "A plasma screen does not define the patient’s RHD sequence.",
+      "ABO subgroups do not account for differential D reactivity.",
+      "A titer measures antibody reactivity rather than red cell antigen genotype."
+    ],
+    "sources": [
+      [
+        "JPAC UK transfusion guidelines · Pre-transfusion testing",
+        "https://www.jpac.org.uk/guidelines/red-book/chapters/13/13-3/"
+      ]
+    ]
+  },
+  {
+    "id": "PB05",
+    "area": "Blood banking",
+    "topic": "Temperature-dependent discrepancy",
+    "lessonId": "blood-grouping",
+    "stem": "An adult types AB on forward testing. Reverse reactions change as shown. Which mechanism best explains the mismatch at room temperature?",
+    "table": [
+      [
+        "Reagent cells",
+        "Room temperature",
+        "37 °C"
+      ],
+      [
+        "A₁",
+        "2+",
+        "0"
+      ],
+      [
+        "B",
+        "2+",
+        "0"
+      ],
+      [
+        "O",
+        "2+",
+        "0"
+      ]
+    ],
+    "options": [
+      "An unexpected cold-reactive plasma antibody",
+      "Missing anti-B from an A individual",
+      "A discrepancy confined to anti-A typing reagent",
+      "Expected reverse antibodies in group AB"
+    ],
+    "why": [
+      "The reaction with O cells and disappearance at 37 °C support cold interference. Investigate specificity before finalizing.",
+      "Forward results show both A and B, and the room-temperature reactions are additional rather than missing.",
+      "A forward reagent cannot explain reactivity against all three reverse cells.",
+      "Ordinary AB plasma lacks expected anti-A and anti-B."
+    ],
+    "sources": [
+      [
+        "JPAC UK transfusion guidelines · Pre-transfusion testing",
+        "https://www.jpac.org.uk/guidelines/red-book/chapters/13/13-3/"
+      ],
+      [
+        "Lifeblood · ABO system",
+        "https://www.lifeblood.com.au/health-professionals/testing/blood-groups/ABO"
+      ]
+    ]
+  },
+  {
+    "id": "PB06",
+    "area": "Blood banking",
+    "topic": "Electronic eligibility",
+    "lessonId": "blood-compatibility",
+    "stem": "A validated system has a confirmed current blood group for each adult and all other local electronic issue criteria are satisfied. Which record qualifies for routine electronic compatibility testing?",
+    "table": [
+      [
+        "Record",
+        "Current screen",
+        "History"
+      ],
+      [
+        "A",
+        "Negative",
+        "Anti-E"
+      ],
+      [
+        "B",
+        "Positive, workup pending",
+        "None"
+      ],
+      [
+        "C",
+        "Negative",
+        "None"
+      ],
+      [
+        "D",
+        "Anti-K",
+        "Anti-K"
+      ]
+    ],
+    "options": [
+      "Record C",
+      "Record A",
+      "Record B",
+      "Record D"
+    ],
+    "why": [
+      "C has a negative current screen and no significant history.",
+      "Prior anti-E remains significant despite a negative current screen.",
+      "An unidentified positive screen needs investigation before eligibility can be established.",
+      "Anti-K is clinically significant."
+    ],
+    "sources": [
+      [
+        "FDA · Computer crossmatch guidance",
+        "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/computer-crossmatch-computerized-analysis-compatibility-between-donors-cell-type-and-recipients"
+      ],
+      [
+        "FDA · Blood establishment inspection program",
+        "https://www.fda.gov/media/84887/download#page=59"
+      ],
+      [
+        "Lifeblood · Pretransfusion testing",
+        "https://www.lifeblood.com.au/health-professionals/clinical-practice/transfusion-process/pretransfusion-specimen-collection-compatibility-testing"
+      ],
+      [
+        "Component compatibility",
+        "https://www.lifeblood.com.au/health-professionals/products/component-compatibility"
+      ]
+    ]
+  },
+  {
+    "id": "PB07",
+    "area": "Blood banking",
+    "topic": "Reciprocal compatibility",
+    "lessonId": "blood-compatibility",
+    "stem": "Two adults need one plasma unit each. Group AB inventory is depleted. Under routine compatibility without low-titer exceptions, how should a single A and a single B plasma unit be assigned to recipients A and O?",
+    "options": [
+      "A plasma to A, B plasma to O",
+      "B plasma to A, A plasma to O",
+      "Reserve both for A because O requires O plasma",
+      "Reserve both for O because A requires AB plasma"
+    ],
+    "why": [
+      "A plasma lacks anti-A. O recipient cells have neither target for the B plasma’s anti-A.",
+      "B plasma can expose the A recipient’s red cells to anti-A.",
+      "Group O recipients have no A or B target on their erythrocytes.",
+      "Group A plasma is a compatible choice for A recipients."
+    ],
+    "sources": [
+      [
+        "Component compatibility",
+        "https://www.lifeblood.com.au/health-professionals/products/component-compatibility"
+      ],
+      [
+        "Lifeblood · ABO system",
+        "https://www.lifeblood.com.au/health-professionals/testing/blood-groups/ABO"
+      ]
+    ]
+  },
+  {
+    "id": "PB08",
+    "area": "Blood banking",
+    "topic": "Crossmatch phase",
+    "lessonId": "blood-compatibility",
+    "stem": "Immediate-spin testing is compatible in a patient with known anti-Fyᵃ. A technologist proposes issuing the unit based on this result. What remains necessary for routine release?",
+    "options": [
+      "Verify Fy(a−) status and perform IAT compatibility testing.",
+      "Confirm immediate-spin compatibility with a second reader.",
+      "Substitute an ABO-identical unit without Duffy typing.",
+      "Verify only the donor DAT before release."
+    ],
+    "why": [
+      "A clinically significant antibody requires antigen selection and a method capable of assessing relevant IgG reactivity.",
+      "A second reading does not change the phase of testing.",
+      "ABO identity provides no guarantee about Fyᵃ.",
+      "A donor DAT cannot demonstrate compatibility with the recipient’s plasma."
+    ],
+    "sources": [
+      [
+        "FDA · Computer crossmatch guidance",
+        "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/computer-crossmatch-computerized-analysis-compatibility-between-donors-cell-type-and-recipients"
+      ],
+      [
+        "FDA · Blood establishment inspection program",
+        "https://www.fda.gov/media/84887/download#page=59"
+      ],
+      [
+        "Lifeblood · Pretransfusion testing",
+        "https://www.lifeblood.com.au/health-professionals/clinical-practice/transfusion-process/pretransfusion-specimen-collection-compatibility-testing"
+      ],
+      [
+        "Phenotyped red cell components",
+        "https://www.lifeblood.com.au/health-professionals/products/blood-components/modifications/red-cell-phenotyped"
+      ]
+    ]
+  },
+  {
+    "id": "PB09",
+    "area": "Blood banking",
+    "topic": "Limited inventory",
+    "lessonId": "blood-compatibility",
+    "stem": "Two K-negative recipients are being evaluated for transfusion. Under Lifeblood priorities, which patient has the most direct known risk from receiving K-positive cells?",
+    "options": [
+      "A patient with previously documented anti-K",
+      "A patient without anti-K who is receiving a first elective transfusion",
+      "Both have identical risk because both lack K",
+      "Neither has risk if ABO is matched"
+    ],
+    "why": [
+      "A history of anti-K is the highest listed indication. The patient has already formed an antibody against the antigen.",
+      "This patient can become sensitized but has no documented anti-K.",
+      "Antigen status alone ignores prior immune exposure.",
+      "ABO matching does not remove K from donor cells."
+    ],
+    "sources": [
+      [
+        "Component compatibility",
+        "https://www.lifeblood.com.au/health-professionals/products/component-compatibility"
+      ]
+    ]
+  },
+  {
+    "id": "PB10",
+    "area": "Blood banking",
+    "topic": "Emergency transition",
+    "lessonId": "blood-compatibility",
+    "stem": "An emergency team has issued uncrossmatched O cells. A valid current specimen now types B D negative and the antibody screen is positive. Why can fully compatible units take longer than group-specific emergency units?",
+    "options": [
+      "The antibody may require identification and antigen-negative selection.",
+      "A positive screen automatically changes the ABO type.",
+      "Group B recipients require testing only against A cells.",
+      "A positive screen proves all B units are incompatible."
+    ],
+    "why": [
+      "Antibody identification, typing and serologic crossmatching add time. Emergency status must be communicated under local policy.",
+      "ABO grouping and unexpected antibody screening answer different questions.",
+      "Testing must address the unexpected antibody even when ABO is established.",
+      "Risk depends on the antigen carried by each unit."
+    ],
+    "sources": [
+      [
+        "Emergency provision of red cells",
+        "https://www.lifeblood.com.au/health-professionals/inventory-management/emergency-provision-of-red-cells"
+      ],
+      [
+        "Lifeblood · Pretransfusion testing",
+        "https://www.lifeblood.com.au/health-professionals/clinical-practice/transfusion-process/pretransfusion-specimen-collection-compatibility-testing"
+      ]
+    ]
+  },
+  {
+    "id": "PB11",
+    "area": "Blood banking",
+    "topic": "Residual specificity",
+    "lessonId": "blood-panels",
+    "stem": "Anti-E has been confirmed. Every cell below lacks E. Within the displayed possibilities, which additional specificity best fits the remaining reactions? Assume adequate expression and controls.",
+    "table": [
+      [
+        "Cell",
+        "K",
+        "Fyᵃ",
+        "Jkᵇ",
+        "IAT"
+      ],
+      [
+        "1",
+        "−",
+        "+",
+        "+",
+        "2+"
+      ],
+      [
+        "2",
+        "−",
+        "−",
+        "+",
+        "2+"
+      ],
+      [
+        "3",
+        "+",
+        "+",
+        "−",
+        "0"
+      ],
+      [
+        "4",
+        "−",
+        "−",
+        "−",
+        "0"
+      ]
+    ],
+    "options": [
+      "Anti-Jkᵇ",
+      "Anti-K",
+      "Anti-Fyᵃ",
+      "Anti-K plus anti-Fyᵃ"
+    ],
+    "why": [
+      "Both Jkᵇ-positive cells react, including the cell lacking K and Fyᵃ. Confirm with additional selected cells.",
+      "A K-positive cell is nonreactive while K-negative cells react.",
+      "Fyᵃ is absent on one reactive cell and present on a nonreactive one.",
+      "The double-negative second cell still reacts and the double-positive third cell does not."
+    ],
+    "sources": [
+      [
+        "JPAC UK transfusion guidelines · Pre-transfusion testing",
+        "https://www.jpac.org.uk/guidelines/red-book/chapters/13/13-3/"
+      ]
+    ]
+  },
+  {
+    "id": "PB12",
+    "area": "Blood banking",
+    "topic": "Independent exclusions",
+    "lessonId": "blood-panels",
+    "stem": "All panel cells positive for a candidate anti-c target also carry E. Anti-E is already confirmed. Which selected cell would most directly test additional anti-c without anti-E interference?",
+    "options": [
+      "c+ E−",
+      "c− E+",
+      "c+ E+",
+      "c− E−"
+    ],
+    "why": [
+      "The candidate target is present without the known interfering antigen.",
+      "This challenges only anti-E among the two.",
+      "Both antibodies could explain a reaction.",
+      "Neither candidate target is present."
+    ],
+    "sources": [
+      [
+        "JPAC UK transfusion guidelines · Pre-transfusion testing",
+        "https://www.jpac.org.uk/guidelines/red-book/chapters/13/13-3/"
+      ]
+    ]
+  },
+  {
+    "id": "PB13",
+    "area": "Blood banking",
+    "topic": "Mixture versus single antibody",
+    "lessonId": "blood-panels",
+    "stem": "Assume only anti-K, anti-E and anti-Fyᵃ are possibilities and target expression is adequate. Which minimum mixture explains all reactions?",
+    "table": [
+      [
+        "Cell",
+        "K",
+        "E",
+        "Fyᵃ",
+        "IAT"
+      ],
+      [
+        "1",
+        "+",
+        "−",
+        "−",
+        "2+"
+      ],
+      [
+        "2",
+        "−",
+        "−",
+        "+",
+        "2+"
+      ],
+      [
+        "3",
+        "−",
+        "+",
+        "−",
+        "0"
+      ],
+      [
+        "4",
+        "+",
+        "+",
+        "+",
+        "3+"
+      ]
+    ],
+    "options": [
+      "Anti-K and anti-Fyᵃ",
+      "Anti-K and anti-E",
+      "Anti-E and anti-Fyᵃ",
+      "Anti-K alone"
+    ],
+    "why": [
+      "Cells 1 and 2 independently implicate K and Fyᵃ. E alone is nonreactive on cell 3.",
+      "Cell 2 lacks both proposed targets yet reacts.",
+      "Cell 1 lacks both proposed targets yet reacts.",
+      "Cell 2 is K negative and reactive."
+    ],
+    "sources": [
+      [
+        "JPAC UK transfusion guidelines · Pre-transfusion testing",
+        "https://www.jpac.org.uk/guidelines/red-book/chapters/13/13-3/"
+      ]
+    ]
+  },
+  {
+    "id": "PB14",
+    "area": "Blood banking",
+    "topic": "Unexpected reactivity",
+    "lessonId": "blood-panels",
+    "stem": "A panel initially supports anti-Jkᵃ. An additional cell lacking Jkᵃ reacts at IAT. Identity and reagent checks pass. Which interpretation best guides completion of the investigation?",
+    "options": [
+      "Keep anti-Jkᵃ under consideration and investigate another specificity.",
+      "Exclude anti-Jkᵃ solely because one negative cell reacts.",
+      "Assign anti-Jkᵃ alone based on the strongest reactions.",
+      "Treat the extra reaction as proof of an autoantibody."
+    ],
+    "why": [
+      "Antibody mixtures can create reactions outside a single pattern. Test appropriately selected Jkᵃ-negative cells for additional targets.",
+      "A second antibody could account for the extra reaction.",
+      "Strength alone cannot dismiss an unexplained reaction.",
+      "A reactive allogeneic cell alone does not establish self-reactivity."
+    ],
+    "sources": [
+      [
+        "JPAC UK transfusion guidelines · Pre-transfusion testing",
+        "https://www.jpac.org.uk/guidelines/red-book/chapters/13/13-3/"
+      ]
+    ]
+  },
+  {
+    "id": "PB15",
+    "area": "Blood banking",
+    "topic": "Temperature separation",
+    "lessonId": "blood-panels",
+    "stem": "Two reaction patterns appear on selected cells. Assume no other antibodies interfere. Which assignment fits both phases?",
+    "table": [
+      [
+        "Cell",
+        "M",
+        "K",
+        "Room temp",
+        "Warm IAT"
+      ],
+      [
+        "1",
+        "+",
+        "−",
+        "2+",
+        "0"
+      ],
+      [
+        "2",
+        "−",
+        "+",
+        "0",
+        "2+"
+      ],
+      [
+        "3",
+        "+",
+        "+",
+        "2+",
+        "2+"
+      ],
+      [
+        "4",
+        "−",
+        "−",
+        "0",
+        "0"
+      ]
+    ],
+    "options": [
+      "Cold anti-M and IAT-reactive anti-K",
+      "Cold anti-K and IAT-reactive anti-M",
+      "Anti-M at both phases",
+      "Anti-K at both phases"
+    ],
+    "why": [
+      "Room-temperature reactions track M. At the warm IAT phase the positive cells instead carry K.",
+      "This reverses the phase assignments.",
+      "Cell 2 lacks M yet reacts at IAT.",
+      "Cell 1 lacks K yet reacts in the cold."
+    ],
+    "sources": [
+      [
+        "JPAC UK transfusion guidelines · Pre-transfusion testing",
+        "https://www.jpac.org.uk/guidelines/red-book/chapters/13/13-3/"
+      ],
+      [
+        "Serological best practices",
+        "https://professionaleducation.blood.ca/en/transfusion/best-practices/serological-best-practices"
+      ]
+    ]
+  },
+  {
+    "id": "PB16",
+    "area": "Blood banking",
+    "topic": "Rare-cell strategy",
+    "lessonId": "blood-panels",
+    "stem": "An untransfused patient has a negative autocontrol and a broad reactive panel. A reference lab tests cells matched to the patient’s extended common antigen profile. Reactivity disappears with several such cells known to carry the suspected high-frequency antigen. What does this favor?",
+    "options": [
+      "A mixture directed at common antigens absent from the matched cells",
+      "An antibody directed solely at the retained high-frequency antigen",
+      "An antibody specific for the patient’s own phenotype",
+      "An antibody to an antigen missing from every reactive panel cell"
+    ],
+    "why": [
+      "Matching can remove multiple common targets simultaneously. Follow-up selected cells should separate the components.",
+      "The proposed target is retained, so a single antibody to it should still react.",
+      "Matched cells and the autocontrol are nonreactive.",
+      "An absent target cannot account for the initial broad reactivity."
+    ],
+    "sources": [
+      [
+        "JPAC UK transfusion guidelines · Pre-transfusion testing",
+        "https://www.jpac.org.uk/guidelines/red-book/chapters/13/13-3/"
+      ]
+    ]
+  },
+  {
+    "id": "PB17",
+    "area": "Blood banking",
+    "topic": "Treatment timeline",
+    "lessonId": "blood-interference",
+    "stem": "Three months after discontinuing daratumumab, a patient still has broad IAT reactivity across screening cells. ABO and D typing are straightforward. Which interpretation should guide further workup?",
+    "options": [
+      "Residual anti-CD38 interference remains plausible.",
+      "Drug interference must end with the last infusion.",
+      "Normal D typing excludes anti-CD38 effects.",
+      "The pattern specifically establishes anti-D."
+    ],
+    "why": [
+      "IAT interference can persist for up to six months after treatment. An appropriate strategy must still exclude underlying alloantibodies.",
+      "Drug-associated serologic effects can outlast administration.",
+      "Routine ABO and D typing are generally unaffected.",
+      "Panreactivity including D-negative cells is inconsistent with isolated anti-D."
+    ],
+    "sources": [
+      [
+        "Association Bulletin #16-02 - Mitigating the Anti-CD38 Interference with Serologic Testing REVISED",
+        "https://www.aabb.org/docs/default-source/default-document-library/resources/association-bulletins/ab16-02-revised.pdf#page=3"
+      ]
+    ]
+  },
+  {
+    "id": "PB18",
+    "area": "Blood banking",
+    "topic": "Baseline preparation",
+    "lessonId": "blood-interference",
+    "stem": "A patient transfused three weeks ago will start a therapeutic monoclonal antibody that interferes with IAT. Under JPAC guidance, which baseline record best preserves future matching information?",
+    "options": [
+      "ABO/D, DAT, antibody evaluation and extended genotyping",
+      "ABO/D and current serologic phenotype without antibody testing",
+      "DAT and immediate-spin crossmatch without antigen profiling",
+      "Antibody screening deferred until after the first infusion"
+    ],
+    "why": [
+      "Recent donor cells complicate phenotype assignment. Baseline antibody assessment and genotype supply complementary information.",
+      "Recent transfusion may mix cell populations and antibody history is missing.",
+      "These checks do not establish extended matching targets.",
+      "Waiting introduces a preventable source of interference."
+    ],
+    "sources": [
+      [
+        "JPAC UK transfusion guidelines · Pre-transfusion testing",
+        "https://www.jpac.org.uk/guidelines/red-book/chapters/13/13-3/"
+      ]
+    ]
+  },
+  {
+    "id": "PB19",
+    "area": "Blood banking",
+    "topic": "Residual panreactivity",
+    "lessonId": "blood-interference",
+    "stem": "A patient receiving anti-CD38 has historical anti-E. E-negative donor units remain reactive at the AHG crossmatch using untreated cells. Which explanation best reconciles appropriate antigen selection and persistent reactivity?",
+    "options": [
+      "Therapeutic antibody can react with CD38 on matched donor cells.",
+      "E-negative cells must be expressing a higher density of E.",
+      "Eliminating E removes CD38 from mature red cells.",
+      "A reactive AHG test establishes a new anti-K specificity."
+    ],
+    "why": [
+      "Antigen matching does not remove CD38. AABB describes a validated DTT-treated donor cell approach for this problem.",
+      "The stipulated E-negative typing opposes that explanation.",
+      "These are distinct targets.",
+      "Broad drug-related reactivity cannot identify anti-K on its own."
+    ],
+    "sources": [
+      [
+        "Association Bulletin #16-02 - Mitigating the Anti-CD38 Interference with Serologic Testing REVISED",
+        "https://www.aabb.org/docs/default-source/default-document-library/resources/association-bulletins/ab16-02-revised.pdf#page=3"
+      ]
+    ]
+  },
+  {
+    "id": "PB20",
+    "area": "Blood banking",
+    "topic": "Treatment sensitivity",
+    "lessonId": "blood-interference",
+    "stem": "An anti-CD38 interference protocol uses DTT-treated cells. A patient has documented anti-Ytᵃ. Why must the service retain the historical information even after a negative treated screen?",
+    "options": [
+      "DTT may destroy Ytᵃ and mask the antibody.",
+      "DTT converts anti-Ytᵃ into anti-K.",
+      "DTT neutralizes antibodies in the patient’s untreated plasma.",
+      "DTT-treated cells establish the patient’s Ytᵃ phenotype."
+    ],
+    "why": [
+      "Ytᵃ is among the antigens whose reactivity can be lost with treatment. A negative result cannot erase the history.",
+      "Chemical modification of reagent cells cannot change antibody specificity.",
+      "In this protocol reagent cells are treated, not patient plasma.",
+      "The test concerns reagent cell targets rather than patient antigen expression."
+    ],
+    "sources": [
+      [
+        "Association Bulletin #16-02 - Mitigating the Anti-CD38 Interference with Serologic Testing REVISED",
+        "https://www.aabb.org/docs/default-source/default-document-library/resources/association-bulletins/ab16-02-revised.pdf#page=3"
+      ]
+    ]
+  },
+  {
+    "id": "PB21",
+    "area": "Blood banking",
+    "topic": "Interference localization",
+    "lessonId": "blood-interference",
+    "stem": "A patient taking anti-CD38 has several unexpected serologic findings. Which requires a separate explanation because anti-CD38 alone would not normally cause it?",
+    "table": [
+      [
+        "Test",
+        "Observation"
+      ],
+      [
+        "A",
+        "Forward and reverse ABO disagree"
+      ],
+      [
+        "B",
+        "All screening cells react at AHG"
+      ],
+      [
+        "C",
+        "Untreated AHG crossmatches react"
+      ],
+      [
+        "D",
+        "Direct antiglobulin test is weak positive"
+      ]
+    ],
+    "options": [
+      "Test A",
+      "Test B",
+      "Test C",
+      "Test D"
+    ],
+    "why": [
+      "Anti-CD38 typically spares ABO typing. The discrepancy requires its own resolution.",
+      "Broad IAT positivity is characteristic.",
+      "Donor cells can also carry the target.",
+      "DAT results can vary in exposed patients."
+    ],
+    "sources": [
+      [
+        "Association Bulletin #16-02 - Mitigating the Anti-CD38 Interference with Serologic Testing REVISED",
+        "https://www.aabb.org/docs/default-source/default-document-library/resources/association-bulletins/ab16-02-revised.pdf#page=3"
+      ]
+    ]
+  },
+  {
+    "id": "PB22",
+    "area": "Blood banking",
+    "topic": "Plasma versus cells",
+    "lessonId": "blood-interference",
+    "stem": "In an anti-M workup, the laboratory treats patient plasma to reduce IgM activity. The untreated sample reacts in the cold and at 37 °C. Cold reactivity weakens markedly after treatment but a warm component remains. What does this suggest?",
+    "options": [
+      "An IgG contribution may coexist with IgM.",
+      "The reagent cells have lost Kell antigens.",
+      "Only an IgM component is possible.",
+      "The patient’s M phenotype has changed."
+    ],
+    "why": [
+      "Reduction of IgM activity with residual warm reactivity supports investigation of an IgG component.",
+      "The plasma, not the reagent erythrocytes, was treated.",
+      "Residual activity after reduction argues against assuming all reactivity was IgM.",
+      "A plasma treatment does not modify inherited cell antigens."
+    ],
+    "sources": [
+      [
+        "Serological best practices",
+        "https://professionaleducation.blood.ca/en/transfusion/best-practices/serological-best-practices"
+      ]
+    ]
+  },
+  {
+    "id": "PB23",
+    "area": "Blood banking",
+    "topic": "Membrane transport",
+    "lessonId": "blood-antigens",
+    "stem": "A rare donor lacks both common Kidd antigens and Jk3. Which molecular function is most directly associated with the affected blood group carrier?",
+    "options": [
+      "Urea transport across the red cell membrane",
+      "Erythroid regulation of Duffy transcription",
+      "Formation of the XK–Kell disulfide complex",
+      "Presentation of the platelet HPA-1a target"
+    ],
+    "why": [
+      "The Kidd glycoprotein is the UT-B urea transporter encoded by SLC14A1.",
+      "Duffy transcription involves a different locus.",
+      "The XK complex belongs to a distinct membrane system.",
+      "HPA-1a is a platelet antigen rather than a Kidd epitope."
+    ],
+    "sources": [
+      [
+        "Kidd blood group system · Journal review",
+        "https://pubmed.ncbi.nlm.nih.gov/28065763/"
+      ]
+    ]
+  },
+  {
+    "id": "PB24",
+    "area": "Blood banking",
+    "topic": "Kidd inheritance",
+    "lessonId": "blood-antigens",
+    "stem": "A Jk(a+b+) parent and a Jk(a−b+) parent have only the conventional codominant JK*A and JK*B alleles. Which phenotype distribution is expected?",
+    "options": [
+      "Half Jk(a+b+) and half Jk(a−b+)",
+      "Half Jk(a+b−) and half Jk(a−b+)",
+      "All Jk(a+b+)",
+      "One quarter Jk(a−b−)"
+    ],
+    "why": [
+      "The first parent transmits A or B equally. The second supplies B every time, yielding AB or BB.",
+      "Every child inherits B, excluding an a-only phenotype.",
+      "The first parent can also transmit B.",
+      "Neither parent contributes a null allele."
+    ],
+    "sources": [
+      [
+        "Kidd blood group system · Journal review",
+        "https://pubmed.ncbi.nlm.nih.gov/28065763/"
+      ]
+    ]
+  },
+  {
+    "id": "PB25",
+    "area": "Blood banking",
+    "topic": "Kell inventory",
+    "lessonId": "blood-antigens",
+    "stem": "A supplier’s donor data show the frequencies below. A report uses the frequency for anti-K when planning for a patient with anti-k. What is the approximate magnitude and direction of the resulting yield error?",
+    "table": [
+      [
+        "Antigen absent",
+        "Donors"
+      ],
+      [
+        "K",
+        "92.5%"
+      ],
+      [
+        "k",
+        "1.6%"
+      ]
+    ],
+    "options": [
+      "Overestimation by about 58-fold",
+      "Underestimation by about 58-fold",
+      "Overestimation by about 1.6-fold",
+      "Underestimation by about 92-fold"
+    ],
+    "why": [
+      "92.5 / 1.6 = 57.8. K-negative units are much more frequent than k-negative units in this dataset.",
+      "The incorrect percentage is higher, so the error is an overestimate.",
+      "1.6 is the percentage compatible for k, not the ratio.",
+      "92.5 is one of the percentages, not the relative error factor."
+    ],
+    "sources": [
+      [
+        "Phenotyped red cell components",
+        "https://www.lifeblood.com.au/health-professionals/products/blood-components/modifications/red-cell-phenotyped"
+      ]
+    ]
+  },
+  {
+    "id": "PB26",
+    "area": "Blood banking",
+    "topic": "Kidd recall response",
+    "lessonId": "blood-antigens",
+    "stem": "A patient had previous pregnancies, a negative admission screen and no immediate reaction. Six days after receiving Jk(b+) cells, hemoglobin falls, LDH rises and anti-Jkᵇ is detected in a Jk(b−) patient. What best explains the initially negative screen?",
+    "options": [
+      "A low-level antibody rose after reexposure to Jkᵇ.",
+      "The donor cells converted the recipient’s JK genotype.",
+      "The original result excluded prior sensitization.",
+      "An anti-Jkᵇ response requires absence of both Kidd antigens."
+    ],
+    "why": [
+      "Kidd antibodies are associated with strong anamnestic responses. A low initial level can evade detection.",
+      "Transfusion introduces antigen without rewriting the recipient’s germline.",
+      "A negative screen reflects detectability at collection, not lifetime exposure.",
+      "A person who expresses Jkᵃ can lack Jkᵇ and form anti-Jkᵇ."
+    ],
+    "sources": [
+      [
+        "Duffy GATA motif disruption and erythroid gene expression",
+        "https://pubmed.ncbi.nlm.nih.gov/28065763/"
+      ],
+      [
+        "Delayed haemolytic transfusion reactions (DHTR)",
+        "https://www.lifeblood.com.au/health-professionals/clinical-practice/adverse-events/DHTR"
+      ]
+    ]
+  },
+  {
+    "id": "PB27",
+    "area": "Blood banking",
+    "topic": "Duffy expression",
+    "lessonId": "blood-antigens",
+    "stem": "One chromosome carries an expressed FY*A allele. The other carries FY*B with a validated erythroid-silent promoter variant. Assuming no additional variants, which red cell phenotype is predicted?",
+    "options": [
+      "Fy(a+b−)",
+      "Fy(a+b+)",
+      "Fy(a−b+)",
+      "Fy(a−b−)"
+    ],
+    "why": [
+      "The expressed A allele supplies Fyᵃ. The silent B allele does not provide erythroid Fyᵇ.",
+      "This would require expression of the B allele in red cells.",
+      "This reverses which allele is transcriptionally active.",
+      "The intact expressed A allele prevents a null red cell phenotype."
+    ],
+    "sources": [
+      [
+        "Disruption of a GATA motif in the Duffy gene promoter abolishes erythroid gene expression in Duffy-negat",
+        "https://pubmed.ncbi.nlm.nih.gov/7663520/"
+      ]
+    ]
+  },
+  {
+    "id": "PB28",
+    "area": "Blood banking",
+    "topic": "Noninvasive monitoring",
+    "lessonId": "blood-pregnancy",
+    "stem": "At 26 weeks, a fetus is confirmed to carry the antigen targeted by a clinically important maternal alloantibody. The obstetric service wants a noninvasive assessment of developing fetal anemia. Which measurement addresses that aim?",
+    "options": [
+      "Middle cerebral artery peak systolic velocity",
+      "Maternal DAT reaction grade",
+      "Paternal red cell antigen strength",
+      "Maternal total serum IgG"
+    ],
+    "why": [
+      "Fetal MCA Doppler velocity is a noninvasive marker used to assess anemia risk in HDFN.",
+      "A maternal DAT assesses coating of maternal cells.",
+      "Paternal expression informs inheritance, not current fetal anemia.",
+      "Total IgG cannot isolate the clinically relevant response."
+    ],
+    "sources": [
+      [
+        "Hemolytic Disease of the Fetus and Newborn",
+        "https://arupconsult.com/content/hemolytic-disease-newborn"
+      ]
+    ]
+  },
+  {
+    "id": "PB29",
+    "area": "Blood banking",
+    "topic": "Target absent",
+    "lessonId": "blood-pregnancy",
+    "stem": "A pregnant patient has anti-E. Paternal typing is E positive, but validated fetal testing predicts E-negative cells. Which conclusion follows if the fetal prediction is correct?",
+    "options": [
+      "This fetus lacks the target for maternal anti-E.",
+      "Paternal E positivity guarantees fetal susceptibility.",
+      "Anti-E becomes anti-e when E is absent.",
+      "The result excludes hemolysis from any cause."
+    ],
+    "why": [
+      "Immune injury from this specific antibody requires fetal expression of E.",
+      "A heterozygous parent need not transmit E.",
+      "Antibody specificity does not switch to an antithetical target.",
+      "The result addresses only the antigen tested."
+    ],
+    "sources": [
+      [
+        "Hemolytic Disease of the Fetus and Newborn",
+        "https://arupconsult.com/content/hemolytic-disease-newborn"
+      ],
+      [
+        "ARUP Consult · Fetal antigen genotyping",
+        "https://arupconsult.com/ati/alloimmune-hemolytic-disease-fetus-and-newborn-rhcc-rhee-rhd-or-kell-antigen-genotyping"
+      ]
+    ]
+  },
+  {
+    "id": "PB30",
+    "area": "Blood banking",
+    "topic": "Neonatal panel gap",
+    "lessonId": "blood-pregnancy",
+    "stem": "An infant has unexplained anemia and a positive DAT. Maternal screening cells were nonreactive. A paternal low-prevalence RBC antigen is suspected. Which comparison best addresses the gap?",
+    "options": [
+      "Test maternal plasma against appropriate paternal cells and confirm with antigen-selected cells.",
+      "Repeat maternal testing on the same routine screening set.",
+      "Use paternal DAT grade to assign maternal specificity.",
+      "Determine only maternal total immunoglobulin concentrations."
+    ],
+    "why": [
+      "A paternal cell can supply a fetal target missing from routine screening cells. Confirm specificity while accounting for unrelated reactivity.",
+      "Repeating the same cells leaves their antigen coverage unchanged.",
+      "A paternal DAT assesses preexisting coating of paternal cells.",
+      "Total immunoglobulins do not identify antibodies against rare erythrocyte targets."
+    ],
+    "sources": [
+      [
+        "Serological best practices",
+        "https://professionaleducation.blood.ca/en/transfusion/best-practices/serological-best-practices"
+      ]
+    ]
+  },
+  {
+    "id": "PB31",
+    "area": "Blood banking",
+    "topic": "Fetal erythropoiesis",
+    "lessonId": "blood-pregnancy",
+    "stem": "Two fetuses have comparable anemia. The anti-K exposed fetus has substantially fewer reticulocytes than the anti-D exposed fetus. Which mechanism helps explain this distinction?",
+    "options": [
+      "Inhibition of susceptible erythroid progenitors by anti-K",
+      "Selective stimulation of erythroblast proliferation by anti-K",
+      "Loss of platelets as the sole target of anti-K",
+      "Inability of maternal IgG to reach fetal blood"
+    ],
+    "why": [
+      "Anti-K can suppress erythropoiesis as well as contribute to red cell destruction, blunting reticulocytosis.",
+      "Stimulation would tend to increase new cell output.",
+      "The relevant evidence concerns erythroid precursors rather than isolated platelet loss.",
+      "Placental transfer is central to alloimmune fetal injury."
+    ],
+    "sources": [
+      [
+        "Inhibition of erythroid progenitor cells by anti-Kell antibodies in fetal alloimmune anemia.",
+        "https://pubmed.ncbi.nlm.nih.gov/9504940/"
+      ],
+      [
+        "Hemolytic Disease of the Fetus and Newborn",
+        "https://arupconsult.com/content/hemolytic-disease-newborn"
+      ]
+    ]
+  },
+  {
+    "id": "PB32",
+    "area": "Blood banking",
+    "topic": "Anti-M in pregnancy",
+    "lessonId": "blood-pregnancy",
+    "stem": "A pregnant patient’s anti-M is confirmed to have an IgG component active at 37 °C. Under Canadian Blood Services serological recommendations, which plan directly evaluates fetal risk?",
+    "options": [
+      "Follow antibody titers and assess the paternal M antigen.",
+      "Use the cold titer alone and omit antigen assessment.",
+      "Determine the paternal N antigen without testing M.",
+      "Use the maternal DAT as a substitute for serial antibody testing."
+    ],
+    "why": [
+      "Warm-reactive IgG anti-M warrants ongoing assessment and paternal M testing under the cited guidance.",
+      "Cold reactivity alone does not characterize the IgG component of concern.",
+      "N positivity can coexist with M and does not resolve fetal eligibility for the target.",
+      "The maternal DAT evaluates cell coating rather than the concentration of circulating antibody."
+    ],
+    "sources": [
+      [
+        "Serological best practices",
+        "https://professionaleducation.blood.ca/en/transfusion/best-practices/serological-best-practices"
+      ]
+    ]
+  },
+  {
+    "id": "PB33",
+    "area": "Blood banking",
+    "topic": "RhIg scope",
+    "lessonId": "blood-pregnancy",
+    "stem": "A nonsensitized D-negative mother delivers a D-negative infant confirmed by appropriate testing. There was no other D-positive cell exposure. Which observation most directly determines the need for routine postpartum D prophylaxis after this delivery?",
+    "options": [
+      "The newborn lacks the D antigen responsible for sensitization.",
+      "The mother has no anti-D, so exposure is automatically assumed.",
+      "The maternal ABO group predicts whether RhIg is needed.",
+      "The newborn’s hemoglobin concentration defines D exposure."
+    ],
+    "why": [
+      "RhIg addresses risk from D-positive red cells. Confirmed D-negative neonatal status with no other relevant exposure removes that indication here.",
+      "Absence of anti-D defines susceptibility but does not prove exposure.",
+      "ABO and D are separate antigen systems.",
+      "A hemoglobin concentration is not an antigen test."
+    ],
+    "sources": [
+      [
+        "DailyMed · RhoGAM prescribing information",
+        "https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?name=MICRHOGAM+ULTRA-FILTERED+PLUS&setid=d87e4d0b-2442-4135-b3f9-5c4f74845b87#page=6"
+      ]
+    ]
+  },
+  {
+    "id": "PB34",
+    "area": "Blood banking",
+    "topic": "Donation purpose",
+    "lessonId": "blood-donation",
+    "stem": "Under ordinary US federal hemoglobin thresholds, a woman with 11.8 g/dL is evaluated first for routine allogeneic donation and then for an autologous collection. No alternative thresholds apply. Which statement about the hemoglobin criterion is correct?",
+    "options": [
+      "She meets the autologous threshold only.",
+      "She meets both thresholds.",
+      "She meets the allogeneic threshold only.",
+      "She meets neither threshold."
+    ],
+    "why": [
+      "11.8 g/dL exceeds the autologous minimum of 11.0 but falls short of the routine female allogeneic minimum of 12.5. Other criteria still apply.",
+      "The allogeneic threshold is higher than her result.",
+      "This reverses the relative thresholds.",
+      "The autologous threshold is met."
+    ],
+    "sources": [
+      [
+        "21 CFR § 630.10 - General donor eligibility requirements.",
+        "https://www.law.cornell.edu/cfr/text/21/630.10"
+      ]
+    ]
+  },
+  {
+    "id": "PB35",
+    "area": "Blood banking",
+    "topic": "Boundary review",
+    "lessonId": "blood-donation",
+    "stem": "Which recorded finding falls outside the routine US donor examination limits and requires a physician determination and documentation before an exception could be allowed?",
+    "table": [
+      [
+        "Observation",
+        "Reading"
+      ],
+      [
+        "Blood pressure",
+        "112/48 mmHg"
+      ],
+      [
+        "Temperature",
+        "37.5 °C"
+      ],
+      [
+        "Pulse",
+        "76/min, regular"
+      ]
+    ],
+    "options": [
+      "Diastolic pressure",
+      "Systolic pressure",
+      "Oral temperature",
+      "Regular pulse"
+    ],
+    "why": [
+      "The routine lower diastolic limit is 50 mmHg. A value of 48 falls below it.",
+      "The systolic result is between 90 and 180 mmHg.",
+      "The oral temperature is at the stated maximum of 37.5 °C, without exceeding it.",
+      "A regular pulse of 76 is within 50–100/min."
+    ],
+    "sources": [
+      [
+        "21 CFR § 630.10 - General donor eligibility requirements.",
+        "https://www.law.cornell.edu/cfr/text/21/630.10"
+      ]
+    ]
+  },
+  {
+    "id": "PB36",
+    "area": "Blood banking",
+    "topic": "Rolling collection limit",
+    "lessonId": "blood-donation",
+    "stem": "A routine US platelet donor completed 24 plateletpheresis collections in the preceding 12 months, 8 in the current calendar year. The last collection was 21 days ago. What limits collection today?",
+    "options": [
+      "The rolling 12-month total is already at the maximum.",
+      "The annual limit resets on January 1 and permits collection.",
+      "The most recent interval is shorter than seven days.",
+      "The maximum counts 24 individual platelet products per visit."
+    ],
+    "why": [
+      "Ordinary US limits count up to 24 collections during a rolling 12 months. A calendar-year reset would undercount.",
+      "The 16 prior-year visits inside the window still count.",
+      "Twenty-one days exceeds the minimum intervals for platelet yields.",
+      "The annual rule counts collection procedures rather than product yield."
+    ],
+    "sources": [
+      [
+        "21 CFR § 640.21 - Eligibility of donors.",
+        "https://www.law.cornell.edu/cfr/text/21/640.21"
+      ]
+    ]
+  },
+  {
+    "id": "PB37",
+    "area": "Blood banking",
+    "topic": "Two interval rules",
+    "lessonId": "blood-donation",
+    "stem": "A US donor gave fewer than 6 × 10¹¹ platelets on both Monday and Wednesday. A third routine collection is proposed for Friday of the same week. Which restriction governs?",
+    "options": [
+      "The proposed visit would exceed two collections within seven calendar days.",
+      "The latest interval fails the two-calendar-day minimum.",
+      "The seven-day high-yield rule applies to each prior visit.",
+      "The two earlier visits count as a single collection because yields were low."
+    ],
+    "why": [
+      "The Wednesday-to-Friday interval reaches two calendar days, but three visits fit into one seven-day period.",
+      "Two calendar days have elapsed, so the independent frequency cap matters.",
+      "Neither prior collection reached the high-yield trigger.",
+      "Each visit counts separately regardless of yield."
+    ],
+    "sources": [
+      [
+        "21 CFR § 640.21 - Eligibility of donors.",
+        "https://www.law.cornell.edu/cfr/text/21/640.21"
+      ]
+    ]
+  },
+  {
+    "id": "PB38",
+    "area": "Blood banking",
+    "topic": "Device-specific exception",
+    "lessonId": "blood-donation",
+    "stem": "A US donor gave one whole blood unit four calendar days ago. The service is assessing the federal interval exception for a subsequent plateletpheresis. Which documented device volume meets its volume condition, assuming other criteria are satisfied?",
+    "options": [
+      "Extracorporeal volume of 95 mL",
+      "Extracorporeal volume of 100 mL",
+      "Extracorporeal volume of 105 mL",
+      "Collection bag capacity of 95 mL with extracorporeal volume unknown"
+    ],
+    "why": [
+      "At least two calendar days have passed and 95 mL is less than 100 mL. Both conditions matter.",
+      "The limit is strictly less than 100 mL.",
+      "This exceeds the volume bound.",
+      "The relevant measure is extracorporeal volume, not the final collection bag capacity."
+    ],
+    "sources": [
+      [
+        "21 CFR § 640.21 - Eligibility of donors.",
+        "https://www.law.cornell.edu/cfr/text/21/640.21"
+      ]
+    ]
+  },
+  {
+    "id": "PB39",
+    "area": "Blood banking",
+    "topic": "Pooled cryoprecipitate",
+    "lessonId": "blood-dating",
+    "stem": "A US prestorage pool of cryoprecipitated AHF is frozen at −25 °C. Under standard federal dating, which date starts the one-year period?",
+    "table": [
+      [
+        "Record",
+        "Date"
+      ],
+      [
+        "Source 1 collected",
+        "January 4, 2026"
+      ],
+      [
+        "Source 2 collected",
+        "January 3, 2026"
+      ],
+      [
+        "Pool assembled",
+        "January 5, 2026"
+      ],
+      [
+        "Final labeling",
+        "January 6, 2026"
+      ]
+    ],
+    "options": [
+      "January 3, 2026",
+      "January 4, 2026",
+      "January 5, 2026",
+      "January 6, 2026"
+    ],
+    "why": [
+      "The oldest source blood collection anchors the date. January 3 is earliest.",
+      "The later source cannot extend the age of the oldest component.",
+      "Pool assembly does not reset the source collection clock.",
+      "Final labeling is not the storage anchor."
+    ],
+    "sources": [
+      [
+        "21 CFR § 610.53 - Dating periods for Whole Blood and blood components.",
+        "https://www.law.cornell.edu/cfr/text/21/610.53"
+      ]
+    ]
+  },
+  {
+    "id": "PB40",
+    "area": "Blood banking",
+    "topic": "Closed-system processing",
+    "lessonId": "blood-dating",
+    "stem": "A rare frozen red cell unit is deglycerolized in a closed system with additive solution added. Under standard US dating at 1–6 °C, which period applies after bag entry?",
+    "options": [
+      "14 days",
+      "24 hours",
+      "42 days",
+      "10 years"
+    ],
+    "why": [
+      "The closed process with additive solution has its own 14-day period after entry.",
+      "Twenty-four hours corresponds to the standard open-system example.",
+      "The ordinary fresh additive-solution period cannot be restarted after deglycerolization.",
+      "Frozen storage dating does not persist once the unit is thawed and processed."
+    ],
+    "sources": [
+      [
+        "21 CFR § 610.53 - Dating periods for Whole Blood and blood components.",
+        "https://www.law.cornell.edu/cfr/text/21/610.53"
+      ]
+    ]
+  },
+  {
+    "id": "PB41",
+    "area": "Blood banking",
+    "topic": "Frozen plasma labels",
+    "lessonId": "blood-dating",
+    "stem": "A US inventory manager sees two products stored at −25 °C for 19 months. Their labels specify Fresh Frozen Plasma and Plasma, respectively. Under the standard federal table with no alternate approvals, which remains within its listed period?",
+    "options": [
+      "Plasma only",
+      "Fresh Frozen Plasma only",
+      "Both products",
+      "Neither product"
+    ],
+    "why": [
+      "The component named Plasma is dated five years under this table. Fresh Frozen Plasma has a one-year period.",
+      "The one-year FFP period has elapsed.",
+      "A shared freezer does not create a shared dating period.",
+      "The separately labeled Plasma remains inside five years."
+    ],
+    "sources": [
+      [
+        "21 CFR § 610.53 - Dating periods for Whole Blood and blood components.",
+        "https://www.law.cornell.edu/cfr/text/21/610.53"
+      ]
+    ]
+  },
+  {
+    "id": "PB42",
+    "area": "Blood banking",
+    "topic": "Platelet label exception",
+    "lessonId": "blood-dating",
+    "stem": "A US system approved for a specific platelet storage temperature and dating period differs from the ordinary 20–24 °C entry. Which record determines whether the alternative can be applied?",
+    "options": [
+      "Approved or cleared system instructions for the intended conditions",
+      "An unrelated bag’s manufacturer dating statement",
+      "The red cell additive-solution dating table",
+      "The default shelf life extended by a local inventory forecast"
+    ],
+    "why": [
+      "Federal dating recognizes specified conditions in applicable approved or cleared system instructions. Confirm product and system identity.",
+      "An unrelated container does not establish authorization for this system.",
+      "Red cell dating addresses a different component.",
+      "Inventory needs cannot establish an alternate storage period."
+    ],
+    "sources": [
+      [
+        "21 CFR § 610.53 - Dating periods for Whole Blood and blood components.",
+        "https://www.law.cornell.edu/cfr/text/21/610.53"
+      ]
+    ]
+  },
+  {
+    "id": "PB43",
+    "area": "Blood banking",
+    "topic": "Temperature and movement",
+    "lessonId": "blood-dating",
+    "stem": "An Australian service audits standard platelet storage under Lifeblood guidance. The temperature logger is satisfactory. Which remaining observation specifically conflicts with routine storage requirements?",
+    "options": [
+      "Stacked bags resting on an inactive agitator",
+      "Bags in one layer on a gently moving agitator",
+      "Continuous gentle agitation with temperature 22 °C",
+      "Single-layer storage at 21 °C with continuous gentle motion"
+    ],
+    "why": [
+      "Lifeblood specifies gentle continuous agitation in a single layer. Temperature alone cannot demonstrate compliance.",
+      "Single-layer placement and gentle movement fit the handling requirements.",
+      "22 °C lies within the stated range and movement is maintained.",
+      "21 °C with single-layer gentle motion meets these stated conditions."
+    ],
+    "sources": [
+      [
+        "Storage and handling",
+        "https://www.lifeblood.com.au/health-professionals/products/storage-and-handling"
+      ]
+    ]
+  },
+  {
+    "id": "PB44",
+    "area": "Blood banking",
+    "topic": "Concentrated proteins",
+    "lessonId": "blood-components",
+    "stem": "An inventory chart compares products for a bleeding patient with a specific request for fibrinogen and factor XIII in a relatively concentrated plasma-derived component. Which pairing is correct?",
+    "options": [
+      "Cryoprecipitate with fibrinogen and factor XIII",
+      "Cryoprecipitate with a complete vitamin K-dependent factor profile",
+      "Red cell concentrate with fibrinogen and von Willebrand factor",
+      "Platelet concentrate with the complete plasma coagulation factor profile"
+    ],
+    "why": [
+      "Cryoprecipitate retains much of the source plasma’s fibrinogen and factor XIII as well as factor VIII and VWF.",
+      "It is not used as a balanced source of the vitamin K-dependent factors.",
+      "Residual red cell plasma is not a concentrated source of these proteins.",
+      "Platelet concentrates are not a broad coagulation replacement product."
+    ],
+    "sources": [
+      [
+        "Use of cryoprecipitate",
+        "https://www.lifeblood.com.au/health-professionals/clinical-practice/use-of-blood-components/use-of-cryoprecipitate"
+      ],
+      [
+        "Use of fresh frozen plasma (FFP)",
+        "https://www.lifeblood.com.au/health-professionals/clinical-practice/use-of-blood-components/use-of-fresh-frozen-plasma"
+      ]
+    ]
+  },
+  {
+    "id": "PB45",
+    "area": "Blood banking",
+    "topic": "Specific replacement",
+    "lessonId": "blood-components",
+    "stem": "A bleeding patient has a confirmed isolated coagulation factor deficiency. Under Lifeblood guidance, which change most directly makes FFP a consideration when broad replacement was initially unnecessary?",
+    "options": [
+      "No suitable specific factor concentrate is available.",
+      "A suitable concentrate has become immediately available.",
+      "An isolated mildly abnormal INR is found in a nonbleeding control.",
+      "The clinical request changes to volume expansion alone."
+    ],
+    "why": [
+      "The guidance includes single-factor replacement in bleeding when specific concentrates are unavailable.",
+      "Effective targeted replacement generally removes the rationale for plasma in this isolated deficiency.",
+      "An unrelated mild laboratory abnormality does not establish replacement need.",
+      "FFP is not indicated solely for volume expansion."
+    ],
+    "sources": [
+      [
+        "Use of fresh frozen plasma (FFP)",
+        "https://www.lifeblood.com.au/health-professionals/clinical-practice/use-of-blood-components/use-of-fresh-frozen-plasma"
+      ]
+    ]
+  },
+  {
+    "id": "PB46",
+    "area": "Blood banking",
+    "topic": "Plasma exposure",
+    "lessonId": "blood-components",
+    "stem": "A patient with severe IgA deficiency, anti-IgA and previous anaphylactic transfusion reactions requires therapeutic plasma. How does selection differ from washing a red cell component?",
+    "options": [
+      "Seek plasma from suitable IgA-deficient donors.",
+      "Apply an RBC washing cycle to standard plasma.",
+      "Choose standard plasma on the basis of D negativity.",
+      "Irradiate standard plasma to remove IgA."
+    ],
+    "why": [
+      "The plasma itself is the required component. Guidance for confirmed anti-IgA reactions includes IgA-deficient donor plasma.",
+      "Removing the plasma would remove the therapeutic component.",
+      "D status does not identify residual IgA.",
+      "Irradiation does not selectively remove plasma proteins."
+    ],
+    "sources": [
+      [
+        "Anaphylactic transfusion reactions and IgA deficiency",
+        "https://professionaleducation.blood.ca/en/transfusion/publications/anaphylactic-transfusion-reactions-and-iga-deficiency"
+      ]
+    ]
+  },
+  {
+    "id": "PB47",
+    "area": "Blood banking",
+    "topic": "Component risk",
+    "lessonId": "blood-components",
+    "stem": "Two patients are at recognized risk of transfusion-associated graft-versus-host disease. One needs cellular support, the other needs standard frozen plasma. Why is viable donor lymphocyte content central to choosing a modification?",
+    "options": [
+      "Engraftment requires viable donor T cells in the transfused product.",
+      "Soluble donor antibodies must synthesize new lymphocytes.",
+      "Residual IgA directs donor marrow proliferation.",
+      "Plasma coagulation factors trigger antigen-specific lymphocyte replication."
+    ],
+    "why": [
+      "The relevant risk is transfer of viable donor T lymphocytes capable of proliferation, which directs attention to cellular products.",
+      "Antibodies are proteins and cannot produce cells.",
+      "IgA-related reactions have a different mechanism.",
+      "Replacing coagulation proteins does not supply a viable lymphocyte population."
+    ],
+    "sources": [
+      [
+        "Lifeblood · Transfusion-associated graft-versus-host disease",
+        "https://www.lifeblood.com.au/health-professionals/clinical-practice/adverse-events/TA-GVHD"
+      ]
+    ]
+  },
+  {
+    "id": "PB48",
+    "area": "Blood banking",
+    "topic": "RhD versus plasma",
+    "lessonId": "blood-components",
+    "stem": "A D-negative adult requires plasma. Under Lifeblood practice, which feature is central when selecting between available nonidentical plasma units?",
+    "options": [
+      "Donor plasma ABO antibodies against recipient red cell antigens",
+      "Recipient anti-D binding D antigen on soluble factor VIII",
+      "ABO antigens expressed by transfused intact red cells as the principal plasma issue",
+      "Donor leukocyte HLA matching to select the intended coagulation factor"
+    ],
+    "why": [
+      "Plasma compatibility focuses on antibodies transferred to the recipient and the red cell targets they could attack.",
+      "D is a red cell antigen, not a factor VIII determinant.",
+      "The main ABO direction for plasma is the donor antibodies toward recipient cells.",
+      "HLA matching is not the criterion for replacement of plasma factors."
+    ],
+    "sources": [
+      [
+        "Component compatibility",
+        "https://www.lifeblood.com.au/health-professionals/products/component-compatibility"
+      ],
+      [
+        "Use of fresh frozen plasma (FFP)",
+        "https://www.lifeblood.com.au/health-professionals/clinical-practice/use-of-blood-components/use-of-fresh-frozen-plasma"
+      ]
+    ]
+  },
+  {
+    "id": "PB49",
+    "area": "Blood banking",
+    "topic": "Plasma indication review",
+    "lessonId": "blood-components",
+    "stem": "A nonbleeding patient with liver disease has INR 1.5 before a low-bleeding-risk procedure. No other indication exists. Which interpretation matches Lifeblood guidance?",
+    "options": [
+      "The isolated mild result does not establish an FFP indication.",
+      "An INR above 1.0 independently indicates FFP.",
+      "Any liver disease requires preprocedure plasma.",
+      "Cryoprecipitate is a direct substitute for INR normalization."
+    ],
+    "why": [
+      "The guidance discourages routine FFP for mild INR elevation before low-risk procedures in this setting.",
+      "The reference point alone is not a replacement trigger.",
+      "Clinical bleeding and procedural context affect the decision.",
+      "Cryoprecipitate supplies selected proteins rather than balanced factor replacement."
+    ],
+    "sources": [
+      [
+        "Use of fresh frozen plasma (FFP)",
+        "https://www.lifeblood.com.au/health-professionals/clinical-practice/use-of-blood-components/use-of-fresh-frozen-plasma"
+      ]
+    ]
+  },
+  {
+    "id": "PB50",
+    "area": "Blood banking",
+    "topic": "Respiratory trajectory",
+    "lessonId": "blood-reactions",
+    "stem": "An adult with a known ARDS risk factor deteriorates before receiving plasma. Imaging shows progressive bilateral edema without convincing volume overload. Review attributes deterioration to the underlying lung injury. Why is TRALI type II poorly supported?",
+    "table": [
+      [
+        "Time",
+        "PaO₂/FiO₂"
+      ],
+      [
+        "12 hours before",
+        "320"
+      ],
+      [
+        "6 hours before",
+        "260"
+      ],
+      [
+        "Immediately before",
+        "190"
+      ],
+      [
+        "2 hours after",
+        "160"
+      ]
+    ],
+    "options": [
+      "Respiratory status was already deteriorating during the preceding 12 hours.",
+      "The posttransfusion oxygenation ratio remained above 300.",
+      "Any ARDS risk factor excludes type II by definition.",
+      "The event began outside the six-hour window."
+    ],
+    "why": [
+      "Type II requires preceding respiratory stability. The falling ratio before transfusion supports a preexisting trajectory of lung injury.",
+      "The posttransfusion ratio is 160, well below 300.",
+      "Type II explicitly allows a risk factor under specified conditions.",
+      "The sample after transfusion was obtained within two hours. Timing alone is insufficient."
+    ],
+    "sources": [
+      [
+        "Management of suspected reactions",
+        "https://www.lifeblood.com.au/health-professionals/clinical-practice/adverse-events/management-of-suspected-reactions"
+      ],
+      [
+        "A consensus redefinition of transfusion‐related acute lung injury",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6850655/"
+      ]
+    ]
+  },
+  {
+    "id": "PB51",
+    "area": "Blood banking",
+    "topic": "Noncardiogenic edema",
+    "lessonId": "blood-reactions",
+    "stem": "Within four hours of plasma transfusion a previously stable adult without an ARDS risk factor has acute hypoxemia, a PaO₂/FiO₂ ratio of 205 and new bilateral edema on imaging. There is no substantial hydrostatic contribution. Which classification fits best?",
+    "options": [
+      "TRALI type I",
+      "TRALI type II",
+      "TACO",
+      "Isolated urticarial reaction"
+    ],
+    "why": [
+      "Acute hypoxemic bilateral edema within six hours without an ARDS risk factor or primary hydrostatic mechanism fits type I.",
+      "Type II requires an ARDS risk factor or qualifying preexisting mild ARDS.",
+      "Evidence for hydrostatic volume overload is absent.",
+      "Skin-limited allergy does not explain this lung injury."
+    ],
+    "sources": [
+      [
+        "Management of suspected reactions",
+        "https://www.lifeblood.com.au/health-professionals/clinical-practice/adverse-events/management-of-suspected-reactions"
+      ],
+      [
+        "A consensus redefinition of transfusion‐related acute lung injury",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6850655/"
+      ]
+    ]
+  },
+  {
+    "id": "PB52",
+    "area": "Blood banking",
+    "topic": "Early systemic symptoms",
+    "lessonId": "blood-reactions",
+    "stem": "Four minutes into a transfusion a patient develops the findings below. No pulmonary infiltrates are seen. Which syndrome should lead the differential?",
+    "table": [
+      [
+        "Observation",
+        "Finding"
+      ],
+      [
+        "Blood pressure",
+        "74/42 mmHg"
+      ],
+      [
+        "Airway",
+        "Wheeze and lip swelling"
+      ],
+      [
+        "Skin",
+        "Generalized hives"
+      ],
+      [
+        "Temperature",
+        "Unchanged"
+      ]
+    ],
+    "options": [
+      "Severe allergic transfusion reaction",
+      "Isolated mild urticaria",
+      "Transfusion-associated circulatory overload",
+      "Delayed hemolytic transfusion reaction"
+    ],
+    "why": [
+      "Sudden hypotension with bronchospasm and angioedema supports anaphylaxis. This is an emergency requiring immediate response under local protocol.",
+      "Airway and circulatory compromise exceed a skin-limited reaction.",
+      "The airway swelling and absent pulmonary edema do not support hydrostatic overload.",
+      "A delayed antibody response does not explain symptoms within minutes."
+    ],
+    "sources": [
+      [
+        "Severe allergic reactions",
+        "https://www.lifeblood.com.au/health-professionals/clinical-practice/adverse-events/severe-allergic-reactions"
+      ],
+      [
+        "Management of suspected reactions",
+        "https://www.lifeblood.com.au/health-professionals/clinical-practice/adverse-events/management-of-suspected-reactions"
+      ]
+    ]
+  },
+  {
+    "id": "PB53",
+    "area": "Blood banking",
+    "topic": "Fever attribution",
+    "lessonId": "blood-reactions",
+    "stem": "During platelet transfusion a patient develops a temperature of 39.5 °C, shaking chills and hypotension. The postreaction DAT is negative. What limits a provisional diagnosis of uncomplicated febrile nonhemolytic reaction?",
+    "options": [
+      "Urgent exclusion of other serious causes remains necessary.",
+      "Negative DAT excludes all severe transfusion reactions.",
+      "The platelet component establishes cytokine release as the cause.",
+      "A rise above 39 °C specifically identifies a nonhemolytic mechanism."
+    ],
+    "why": [
+      "Hypotension with high fever and rigors warrants urgent evaluation for dangerous alternatives, including contamination and hemolysis, under the reaction protocol.",
+      "DAT evaluates red cell coating and cannot exclude other systemic reactions.",
+      "The component type alone does not establish the mechanism.",
+      "The size of the fever does not determine its cause."
+    ],
+    "sources": [
+      [
+        "Management of suspected reactions",
+        "https://www.lifeblood.com.au/health-professionals/clinical-practice/adverse-events/management-of-suspected-reactions"
+      ]
+    ]
+  },
+  {
+    "id": "PB54",
+    "area": "Blood banking",
+    "topic": "Matched sample review",
+    "lessonId": "blood-reactions",
+    "stem": "A reaction investigation compares correctly identified specimens before and after RBC transfusion. Which paired change gives the strongest evidence for new immune red cell injury?",
+    "options": [
+      "New DAT reactivity accompanied by newly increased plasma free hemoglobin",
+      "Unchanged positive DAT with stable hemoglobin and clear plasma",
+      "An isolated unchanged antibody history without a new hemolysis marker",
+      "An isolated mild temperature rise with stable red cell measurements"
+    ],
+    "why": [
+      "The change demonstrates new cell coating alongside evidence of hemolysis. Correlate with compatibility testing and clinical findings.",
+      "Preexisting coating alone does not establish newly developing injury.",
+      "Past antibodies identify risk without proving current hemolysis.",
+      "Fever is nonspecific without supporting evidence of red cell destruction."
+    ],
+    "sources": [
+      [
+        "Acute haemolytic reactions",
+        "https://www.lifeblood.com.au/health-professionals/clinical-practice/adverse-events/acute-haemolytic-reactions"
+      ],
+      [
+        "Management of suspected reactions",
+        "https://www.lifeblood.com.au/health-professionals/clinical-practice/adverse-events/management-of-suspected-reactions"
+      ]
+    ]
+  },
+  {
+    "id": "PB55",
+    "area": "Blood banking",
+    "topic": "Isolated laboratory finding",
+    "lessonId": "blood-reactions",
+    "stem": "A new red cell alloantibody is detected 11 days after an RBC transfusion. Hemoglobin is stable, bilirubin and LDH have not increased and no hemoglobinuria is present. What remains unproven?",
+    "options": [
+      "Active delayed destruction of transfused red cells",
+      "The presence of a newly detectable antibody",
+      "The temporal relationship to transfusion",
+      "A potential future compatibility issue"
+    ],
+    "why": [
+      "Serologic detection alone does not establish hemolysis. The supplied measurements show no supporting change.",
+      "The antibody has been demonstrated in the current sample.",
+      "The date places the finding after transfusion even though causation requires interpretation.",
+      "An identified alloantibody can affect later unit selection even without present hemolysis."
+    ],
+    "sources": [
+      [
+        "Delayed haemolytic transfusion reactions (DHTR)",
+        "https://www.lifeblood.com.au/health-professionals/clinical-practice/adverse-events/DHTR"
+      ],
+      [
+        "Lifeblood · Pretransfusion testing",
+        "https://www.lifeblood.com.au/health-professionals/clinical-practice/transfusion-process/pretransfusion-specimen-collection-compatibility-testing"
+      ]
+    ]
+  },
+  {
+    "id": "PB56",
+    "area": "Blood banking",
+    "topic": "Opposite ABO direction",
+    "lessonId": "blood-platelets",
+    "stem": "A group O patient has a lower platelet increment after A platelets than after O platelets at comparable doses. There is no biochemical evidence of red cell hemolysis. Which ABO mechanism fits?",
+    "options": [
+      "Recipient anti-A can accelerate clearance of donor platelets.",
+      "Donor anti-B destroys recipient group O erythrocytes.",
+      "Recipient anti-D recognizes platelet ABO antigen.",
+      "Donor A platelets lack any ABO-associated targets."
+    ],
+    "why": [
+      "Group O plasma can contain anti-A directed against ABO antigens on A platelets, shortening their survival.",
+      "Group O erythrocytes lack the B target.",
+      "D and A represent different antigen systems.",
+      "ABO antigen mismatch can influence platelet recovery."
+    ],
+    "sources": [
+      [
+        "Component compatibility",
+        "https://www.lifeblood.com.au/health-professionals/products/component-compatibility"
+      ]
+    ]
+  },
+  {
+    "id": "PB57",
+    "area": "Blood banking",
+    "topic": "Competing causes",
+    "lessonId": "blood-platelets",
+    "stem": "A patient with persistent fever, active bleeding and splenomegaly has several poor platelet increments. HLA and HPA antibody testing is negative. Which interpretation best uses the available evidence?",
+    "options": [
+      "Consumption and splenic sequestration may coexist.",
+      "Poor increments establish immune refractoriness despite competing causes.",
+      "The negative antibody studies prove a dosing error.",
+      "HLA matching directly corrects hypersplenic sequestration."
+    ],
+    "why": [
+      "Fever, bleeding and splenomegaly are recognized nonimmune contributors and can coexist.",
+      "Poor recovery is not specific to alloimmune clearance.",
+      "Negative antibody tests cannot demonstrate an incorrect dose.",
+      "Antigen selection does not remove splenic sequestration."
+    ],
+    "sources": [
+      [
+        "Platelet disorders",
+        "https://www.lifeblood.com.au/health-professionals/clinical-practice/clinical-indications/platelet-disorders"
+      ]
+    ]
+  },
+  {
+    "id": "PB58",
+    "area": "Blood banking",
+    "topic": "Normalized recovery",
+    "lessonId": "blood-platelets",
+    "stem": "Local policy triggers an immune refractoriness workup only if two consecutive one-hour corrected count increments are below 5,000 using counts per µL. The patient’s body surface area is 2 m². Which conclusion follows from the paired episodes?",
+    "table": [
+      [
+        "Episode",
+        "Pre (/µL)",
+        "1 h (/µL)",
+        "Dose (10¹¹)"
+      ],
+      [
+        "1",
+        "10,000",
+        "16,000",
+        "3"
+      ],
+      [
+        "2",
+        "9,000",
+        "15,000",
+        "2"
+      ]
+    ],
+    "options": [
+      "Only episode 1 is below threshold.",
+      "Both are below threshold.",
+      "Only episode 2 is below threshold.",
+      "Neither is below threshold."
+    ],
+    "why": [
+      "Episode 1 gives (16,000 − 10,000) × 2 / 3 = 4,000. Episode 2 gives (15,000 − 9,000) × 2 / 2 = 6,000. The specified two-low rule is unmet.",
+      "Similar raw rises do not imply similar dose-normalized responses.",
+      "The larger first dose gives the lower normalized recovery.",
+      "The first CCI of 4,000 falls below 5,000."
+    ],
+    "sources": [
+      [
+        "Diagnosis and Management of Platelet Alloimmunization",
+        "https://ashpublications.org/thehematologist/article-abstract/doi/10.1182/hem.V10.6.1023/462589"
+      ],
+      [
+        "Educational Case: Platelet refractoriness",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9115717/"
+      ]
+    ]
+  },
+  {
+    "id": "PB59",
+    "area": "Blood banking",
+    "topic": "Donor avoidance",
+    "lessonId": "blood-platelets",
+    "stem": "A patient has anti-HLA-A2 and anti-HLA-B7. For this simplified antibody avoidance exercise, which listed platelet donor avoids both targets? Assume there are no other unacceptable antigens.",
+    "table": [
+      [
+        "Donor",
+        "HLA-A",
+        "HLA-B"
+      ],
+      [
+        "1",
+        "2, 24",
+        "8, 44"
+      ],
+      [
+        "2",
+        "1, 24",
+        "7, 44"
+      ],
+      [
+        "3",
+        "1, 24",
+        "8, 44"
+      ],
+      [
+        "4",
+        "2, 24",
+        "7, 44"
+      ]
+    ],
+    "options": [
+      "Donor 3",
+      "Donor 1",
+      "Donor 2",
+      "Donor 4"
+    ],
+    "why": [
+      "Donor 3 carries A1, A24, B8 and B44. None matches either identified antibody.",
+      "Donor 1 carries A2.",
+      "Donor 2 carries B7.",
+      "Donor 4 carries both targeted antigens."
+    ],
+    "sources": [
+      [
+        "Educational Case: Platelet refractoriness",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9115717/"
+      ]
+    ]
+  },
+  {
+    "id": "PB60",
+    "area": "Blood banking",
+    "topic": "Platelet-specific antibodies",
+    "lessonId": "blood-platelets",
+    "stem": "A transfusion service confirms immune platelet refractoriness. A platelet-specific alloantibody is identified, without detectable HLA antibodies. Which approach addresses the identified specificity?",
+    "options": [
+      "Select units lacking the implicated HPA antigen.",
+      "Select units by HLA-A and HLA-B matching alone.",
+      "Use ABO identity as the only matching criterion.",
+      "Replace pooled platelets with unselected single-donor units."
+    ],
+    "why": [
+      "HPA-compatible products avoid the demonstrated platelet-specific target. Platelet crossmatching may also help identify suitable units.",
+      "Matching HLA cannot guarantee absence of a distinct platelet antigen.",
+      "ABO matching does not establish the HPA phenotype.",
+      "A single donor may still carry the implicated HPA antigen."
+    ],
+    "sources": [
+      [
+        "Platelet disorders",
+        "https://www.lifeblood.com.au/health-professionals/clinical-practice/clinical-indications/platelet-disorders"
+      ],
+      [
+        "Educational Case: Platelet refractoriness",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9115717/"
+      ]
+    ]
+  }
+]
