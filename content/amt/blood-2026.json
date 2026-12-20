@@ -134,7 +134,7 @@
     "area": "Blood banking",
     "topic": "Weak D validity",
     "lessonId": "blood-rh",
-    "stem": "For the cited Erytype S interpretation chart, an initially negative anti-D result is followed by a reactive weak D test. The DAT is also positive. How should the laboratory classify that weak D result?",
+    "stem": "A donor’s Erytype S anti-D test is initially negative. The laboratory then obtains the results shown. How should the antiglobulin-phase weak D result be classified?",
     "table": [
       [
         "Test",
@@ -158,16 +158,16 @@
       ]
     ],
     "options": [
-      "Invalid in this pattern",
-      "Confirmed weak D",
-      "Confirmed D negative",
-      "Confirmed partial D"
+      "Invalid because the cells are already coated",
+      "Weak D confirmed by the 2+ reaction",
+      "D negative because the Rh control is negative",
+      "Partial D confirmed by discordant grades"
     ],
     "why": [
-      "The chart classifies this pattern as invalid. Preexisting coating can cause AHG reactivity.",
-      "A reactive antiglobulin phase cannot establish weak D in this pattern.",
-      "The initial negative alone does not resolve the follow-up.",
-      "Partial D cannot be assigned from these findings."
+      "The positive direct antiglobulin test (DAT) shows the cells were already coated. This method cannot attribute the weak D reaction specifically to the added anti-D in that setting.",
+      "A 2+ reaction has strength but lacks specificity here. A positive DAT prevents the usual weak D interpretation.",
+      "The Rh control concerns the initial typing phase. It cannot validate an antiglobulin reaction on already coated cells.",
+      "Discordant grades do not identify which D epitopes are present. The invalid follow-up cannot establish partial D."
     ],
     "sources": [
       [
@@ -389,10 +389,10 @@
       "Jk(a−b−)"
     ],
     "why": [
-      "The b-only phenotype lacks Jka but retains Jk3.",
-      "The a-only phenotype expresses Jka.",
-      "Both antithetical targets are present.",
-      "The rare null phenotype also lacks Jk3."
+      "Read the first sign for Jkᵃ and the second for Jkᵇ. The first is negative here, so anti-Jkᵃ lacks its target. Expression of Jkᵇ preserves Jk3.",
+      "The first sign is positive. These cells express Jkᵃ despite lacking Jkᵇ.",
+      "Both signs are positive. Coexpression of Jkᵇ does not remove the Jkᵃ target.",
+      "The Kidd-null phenotype lacks Jkᵃ, but it also lacks Jk3. This meets only one of the two conditions."
     ],
     "sources": [
       [
@@ -437,7 +437,7 @@
     "area": "Blood banking",
     "topic": "Column readout",
     "lessonId": "blood-rouleaux",
-    "stem": "On the cited IH-Card, most agglutinates lie in the upper portion of the gel. They do not form a single line at the top, and there is no separate free population. Which grade fits?",
+    "stem": "An IH-Card antiglobulin well shows most aggregates in the upper half of the gel. They extend into the column without forming a single surface line. No separate population of free cells is visible. Which reaction grade fits?",
     "options": [
       "3+",
       "1+",
@@ -445,10 +445,10 @@
       "4+"
     ],
     "why": [
-      "Most aggregates in the upper portion fit 3+.",
-      "Weak positive aggregates concentrate toward the lower portion.",
-      "A 2+ pattern distributes aggregates through the column.",
-      "A 4+ pattern forms a line at the top."
+      "The upper-half distribution without a compact line at the surface fits a 3+ reaction on this card. The absence of a second free-cell population helps exclude a mixed field.",
+      "At 1+, small aggregates are concentrated toward the lower part of the gel.",
+      "At 2+, aggregates are distributed through the column. This reaction is concentrated higher.",
+      "A 4+ reaction forms a distinct line at the surface with few aggregates below it."
     ],
     "sources": [
       [
@@ -583,18 +583,18 @@
     "area": "Blood banking",
     "topic": "Eluate pattern",
     "lessonId": "blood-aiha",
-    "stem": "A recently transfused recipient has a new IgG-positive DAT and falling hemoglobin. Anti-E is identified in an eluate. What record would most directly support binding to donor cells?",
+    "stem": "Eight days after one red cell transfusion, a patient develops a falling hemoglobin, rising indirect bilirubin and a new IgG-positive DAT. An eluate contains anti-E. Which pair of records best supports alloantibody binding specifically to transfused cells?",
     "options": [
-      "Recipient E− before transfusion, implicated donor E+",
-      "Recipient E− before transfusion, implicated donor E−",
-      "Recipient and all recent donors confirmed E negative",
-      "No E typing and a negative test for complement alone"
+      "Pretransfusion recipient E−, donor E+",
+      "Pretransfusion recipient E−, donor E−",
+      "Pretransfusion recipient E+, donor E−",
+      "Pretransfusion recipient E+, donor E+"
     ],
     "why": [
-      "An E-negative recipient can have alloanti-E coating a transfused E-positive population.",
-      "This donor lacks the proposed target.",
-      "There is no documented E-positive transfused population.",
-      "Complement status cannot show which population carries E."
+      "The patient lacked E before transfusion and the donor supplied E-positive cells. That distribution places the eluate’s target on the transfused population and fits delayed immune hemolysis.",
+      "Neither documented population supplies the target. The donor record fails to explain anti-E binding.",
+      "The target is documented on the patient’s cells alone. It cannot explain coating of these donor cells.",
+      "Both populations type E positive. The records do not distinguish the donor population as the source of the target."
     ],
     "sources": [
       [
@@ -699,26 +699,44 @@
     "area": "Blood banking",
     "topic": "Fetal stain interpretation",
     "lessonId": "blood-pregnancy",
-    "stem": "A D-negative mother has an unexpectedly large apparent fetomaternal bleed by Kleihauer-Betke testing. Her own blood has a documented large population of HbF-containing cells. What limitation should be communicated?",
+    "stem": "A D-negative mother has delivered a strongly D-positive infant. She has a documented maternal F-cell population and no recent transfusions. Two validated estimates on the same postpartum sample disagree. D typing is unequivocal and interference from Rh immune globulin has been excluded. What best explains the difference?",
     "options": [
-      "Maternal F cells may inflate the estimate",
-      "Maternal HbF selectively destroys fetal cells",
-      "A positive fetal stain establishes fetal D status",
-      "The estimate must be low because the mother lacks D"
+      "Maternal F cells contribute to the acid-elution count",
+      "Maternal F cells contribute to the D-positive count",
+      "Fetal D expression reduces hemoglobin retention",
+      "Both methods measure the same feature of red cells"
     ],
     "why": [
-      "The stain can count maternal HbF-containing cells as fetal. Seek a discriminating method when needed.",
-      "Maternal HbF is a measurement confounder, not a mechanism of cell destruction.",
-      "Hemoglobin composition is distinct from D expression.",
-      "This stain does not require D antigen to retain fetal hemoglobin."
+      "Acid elution distinguishes cells by hemoglobin retention. Maternal cells containing HbF can inflate the apparent fetal count. The D-based method uses a separate marker that distinguishes the two populations here.",
+      "These maternal red cells lack D, even when they contain substantial HbF. They would not add to the D-positive count.",
+      "D is a membrane antigen. The retention of fetal hemoglobin depends on hemoglobin composition, and diminished retention would lower the acid-elution estimate.",
+      "Only one method depends on intracellular hemoglobin. The other detects a red cell surface antigen, which explains why maternal HbF affects them differently."
     ],
     "sources": [
       [
         "Transfusion · Fetomaternal hemorrhage and RhIG assessment",
         "https://pubmed.ncbi.nlm.nih.gov/40616214/"
+      ],
+      [
+        "Detection of fetomaternal hemorrhage · Comparing assays",
+        "https://onlinelibrary.wiley.com/doi/full/10.1002/ajh.22255"
       ]
     ],
-    "level": "Challenge"
+    "level": "Challenge",
+    "table": [
+      [
+        "Method",
+        "Apparent fetal cells"
+      ],
+      [
+        "Kleihauer-Betke acid elution",
+        "2.4%"
+      ],
+      [
+        "Anti-D flow cytometry",
+        "0.4%"
+      ]
+    ]
   },
   {
     "id": "AB022",
@@ -929,7 +947,7 @@
     "area": "Blood banking",
     "topic": "Reserved infant supply",
     "lessonId": "blood-neonatal",
-    "stem": "An infant requires two prescribed 18 mL red cell transfusions on different days. A suitable assigned unit has three available 12 mL portions with adequate dating. How much additional suspension from a second donor is needed if the portions can be allocated as required?",
+    "stem": "An infant has two scheduled red cell orders of 18 mL each. A single assigned donation supplies four sealed portions as shown. Each order must be covered by portions still available that day. How much additional suspension from another donor is needed?",
     "options": [
       "0 mL",
       "6 mL",
@@ -937,10 +955,10 @@
       "18 mL"
     ],
     "why": [
-      "Two orders require 36 mL in all. Three portions provide 36 mL, so the assigned donation can cover both.",
-      "Six is the shortfall of a single portion for one order, ignoring the remaining portions.",
-      "A full additional portion is unnecessary.",
-      "The calculation must include all three available portions."
+      "The first order can use the 12 mL available today plus one 6 mL portion. The remaining 12 mL and 6 mL both cover tomorrow. The assigned donation supplies all 36 mL.",
+      "Six milliliters would be missing from one order if only a 12 mL portion were counted. A matching 6 mL portion is available each day.",
+      "Discarding the portion dated only through today would leave a 12 mL gap. That portion is still available for the first order.",
+      "There is enough volume dated through tomorrow to cover the second order after today’s shorter-dated portion is used."
     ],
     "sources": [
       [
@@ -948,7 +966,34 @@
         "https://pmc.ncbi.nlm.nih.gov/articles/PMC4624535/"
       ]
     ],
-    "level": "Application"
+    "level": "Application",
+    "table": [
+      [
+        "Portion",
+        "Volume",
+        "Available through"
+      ],
+      [
+        "A",
+        "12 mL",
+        "Today"
+      ],
+      [
+        "B",
+        "6 mL",
+        "Tomorrow"
+      ],
+      [
+        "C",
+        "12 mL",
+        "Tomorrow"
+      ],
+      [
+        "D",
+        "6 mL",
+        "Tomorrow"
+      ]
+    ]
   },
   {
     "id": "AB029",
@@ -981,18 +1026,18 @@
     "area": "Blood banking",
     "topic": "Medication purpose",
     "lessonId": "blood-deferrals",
-    "stem": "A US donor record states “antiviral medication stopped four months ago.” Under FDA individual risk guidance, what missing information distinguishes a completed prevention interval from a longer or permanent deferral?",
+    "stem": "A US donor record mentions antiretroviral medication, with the last dose four months ago. To classify this medication history under the FDA’s May 2023 individual risk guidance, which two missing details most directly determine the applicable deferral category?",
     "options": [
-      "Indication and route of administration",
-      "Manufacturer and prescription quantity",
-      "Prescription cost and pharmacy address",
-      "Dose strength and time of day taken"
+      "Reason for use and route of administration",
+      "Course duration and total number of doses",
+      "Most recent HIV test date and test method",
+      "Treatment start date and dose frequency"
     ],
     "why": [
-      "Treatment for HIV carries a permanent deferral under this guidance. Oral prevention has a three-month interval and injected prevention has two years.",
-      "Brand and quantity do not establish the clinical purpose.",
-      "Billing details do not define a deferral category.",
-      "Dose strength and clock time cannot distinguish prevention from treatment."
+      "The guidance distinguishes treatment of HIV, which carries a permanent deferral, from prevention. For prevention the intervals are three months after the last oral dose and two years after the last injection. Four months distinguishes these two intervals.",
+      "A brief course and a long course can have the same interval after the last dose. Duration does not establish indication or route.",
+      "A negative test alone cannot classify medication exposure. The guidance separately considers use of antiretrovirals.",
+      "The date that matters for preventive medication is the last dose. Its frequency does not establish whether the medication was used for treatment or prevention."
     ],
     "sources": [
       [
@@ -1092,18 +1137,18 @@
     "area": "Blood banking",
     "topic": "Posttransfusion platelet loss",
     "lessonId": "blood-platelets",
-    "stem": "Investigation of severe isolated thrombocytopenia seven days after transfusion supports post-transfusion purpura. Which antibody specificity is most often implicated?",
+    "stem": "Seven days after transfusion a patient develops extensive purpura and severe isolated thrombocytopenia. The investigation supports post-transfusion purpura. Which alloantibody is most often implicated?",
     "options": [
       "Anti-HPA-1a",
-      "Anti-Jka",
-      "Anti-Luᵃ",
-      "Anti-Fyb"
+      "Anti-HPA-1b",
+      "Anti-HLA class I",
+      "Anti-Jkᵃ"
     ],
     "why": [
-      "Anti-HPA-1a is the most frequent implicated platelet specificity.",
-      "Jka is a Kidd red cell target.",
-      "Luᵃ belongs to the Lutheran red cell system.",
-      "Fyb is a Duffy red cell antigen."
+      "Anti-HPA-1a is the most frequent specificity in this delayed platelet loss syndrome. The timing and profound fall help distinguish it from a poor immediate platelet increment.",
+      "Anti-HPA-1b has been implicated, but the other antigen of this pair is the usual target.",
+      "HLA antibodies can contribute to poor platelet increments and have been implicated in post-transfusion purpura. They are less typical than anti-HPA-1a here.",
+      "Anti-Jkᵃ is a Kidd red cell alloantibody. It is a better fit for delayed red cell hemolysis than for an isolated platelet fall."
     ],
     "sources": [
       [
@@ -1156,18 +1201,18 @@
     "area": "Blood banking",
     "topic": "Interpreting a small increment",
     "lessonId": "blood-pbm",
-    "stem": "Two adults each receive one RBC unit. The measured rise is 4 g/L in each. Which difference most limits applying the usual approximate 10 g/L expectation to patient B?",
+    "stem": "Two adults each receive one red cell unit. A reviewer expects an increase of about 10 g/L in a 70 kg nonbleeding adult. Which finding most limits applying this estimate to patient B?",
     "options": [
-      "Ongoing hemorrhage in B",
-      "The same starting hemoglobin in both",
-      "The same body weight in both",
-      "The use of g/L in both reports"
+      "B is losing red cells during the observation period",
+      "B started with less hemoglobin per unit volume",
+      "B had a smaller rise after conversion to g/L",
+      "B weighs more than the reference adult"
     ],
     "why": [
-      "The usual estimate assumes a nonbleeding 70 kg adult. Continuing losses can offset the transfused red cells.",
-      "The matched baseline cannot explain a difference in applicability.",
-      "Both have the reference weight for this estimate.",
-      "The reports already use the same units."
+      "Continuing hemorrhage can offset the added red cells. A rough increment for a nonbleeding adult cannot predict the net change during active losses.",
+      "Convert 6.5 g/dL to 65 g/L. The starting concentrations are identical.",
+      "B rose by 0.4 g/dL, equal to 4 g/L. A also rose by 4 g/L. The difference concerns the assumptions behind the estimate.",
+      "Both patients match the reference weight. The bleeding status is what differs."
     ],
     "sources": [
       [
@@ -1188,9 +1233,14 @@
         "70 kg"
       ],
       [
-        "Initial Hb",
+        "Starting Hb",
         "65 g/L",
-        "65 g/L"
+        "6.5 g/dL"
+      ],
+      [
+        "Follow-up Hb",
+        "69 g/L",
+        "6.9 g/dL"
       ],
       [
         "Ongoing bleeding",
@@ -1204,18 +1254,18 @@
     "area": "Blood banking",
     "topic": "CMV risk recognition",
     "lessonId": "blood-neonatal",
-    "stem": "Which neonatal history specifically matches the premature infant risk group for CMV transmission described in the US Circular of Information?",
+    "stem": "Which record matches the specific premature-infant group highlighted for transfusion-transmitted CMV risk in the US Circular of Information?",
     "options": [
-      "A 950 g preterm infant of a CMV-seronegative mother",
-      "A 3,300 g term infant of a CMV-seronegative mother",
-      "A 3,200 g term infant with ABO incompatibility alone",
-      "A 3,100 g term infant with an isolated positive DAT"
+      "Preterm, 950 g at birth, CMV-seronegative mother",
+      "Preterm, 950 g at birth, CMV-seropositive mother",
+      "Preterm, 1,500 g at birth, CMV-seronegative mother",
+      "Preterm, 1,500 g at birth, CMV-seropositive mother"
     ],
     "why": [
-      "The Circular highlights premature infants weighing 1,200 g or less born to CMV-seronegative mothers.",
-      "This infant does not match the specified prematurity and weight criteria.",
-      "ABO incompatibility alone does not describe this CMV risk group.",
-      "Red cell coating alone does not identify this CMV risk group."
+      "The Circular names premature infants weighing 1,200 g or less born to CMV-seronegative mothers. This record meets both the weight and maternal serology criteria.",
+      "The weight fits, but the mother is seropositive. Falling outside this particular description does not imply zero risk.",
+      "The mother is seronegative, but 1,500 g exceeds the weight specified in the Circular.",
+      "This infant exceeds the specified weight and the mother is seropositive. Prematurity alone does not match the full description."
     ],
     "sources": [
       [
@@ -1230,18 +1280,18 @@
     "area": "Blood banking",
     "topic": "Processing deadline",
     "lessonId": "blood-dating",
-    "stem": "A refrigerated red cell unit with six days of original dating left enters an open washing system at 09:00 Tuesday. Under US default dating, which expiry applies if storage stays at 1–6 °C?",
+    "stem": "A refrigerated red cell unit has six days left on its original label. An open-system wash record shows entry into the bag at 09:00 Tuesday, completion at 10:00 and relabeling at 11:00. Storage stays at 1–6 °C. Under default US dating, which expiry applies?",
     "options": [
       "09:00 Wednesday",
-      "18:00 Wednesday",
-      "09:00 Friday",
-      "Original expiry date"
+      "10:00 Wednesday",
+      "11:00 Wednesday",
+      "09:00 Thursday"
     ],
     "why": [
-      "Default open-system dating is 24 hours after entry, so the hour is 09:00 the following day.",
-      "18:00 Wednesday is 33 hours after entry, beyond the allowed period.",
-      "A 72-hour label rule is not a 72-hour dating authorization.",
-      "The opening imposes a shorter interval."
+      "The open-system interval starts at entry into the bag. Adding 24 hours to 09:00 Tuesday gives 09:00 Wednesday, earlier than the original expiry.",
+      "This starts the clock at completion. The system was already open for an hour by then.",
+      "Relabeling documents the revised date. It does not restart the allowable interval.",
+      "This allows 48 hours after entry. Refrigerated storage under the stated open-system rule allows only 24 hours."
     ],
     "sources": [
       [

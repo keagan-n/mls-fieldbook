@@ -262,3 +262,42 @@ button.save-lesson[aria-pressed='true'] {
     grid-row: 1 / span 2;
   }
 }
+
+.walkthrough ol {
+  list-style: none;
+  counter-reset: reasoning;
+  padding: 0;
+  margin: 0 0 30px;
+}
+.walkthrough li {
+  counter-increment: reasoning;
+  position: relative;
+  padding: 4px 0 16px 46px;
+  line-height: 1.65;
+  color: #35344e;
+  font-size: 17px;
+}
+.walkthrough li::before {
+  content: counter(reasoning);
+  position: absolute;
+  top: 3px;
+  left: 0;
+  display: grid;
+  place-items: center;
+  height: 30px;
+  width: 30px;
+  background: #ece7fc;
+  border-radius: 50%;
+  color: #5236ae;
+  font-size: 15px;
+  font-weight: 660;
+}
+.walkthrough li:last-child {
+  padding-bottom: 0;
+}
+@media (max-width: 740px) {
+  .walkthrough li {
+    padding-left: 39px;
+    font-size: 16px;
+  }
+}

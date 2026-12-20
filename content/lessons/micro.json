@@ -16,6 +16,10 @@
         "body": "Imagine a waiting room of people with similar symptoms. Prevalence is the proportion with the condition in that group. It is usually a poor idea to borrow prevalence from a survey of the general population. Symptoms, time of year and referral patterns change who is in the room.\n\nSensitivity asks what proportion of affected people test positive. Specificity asks what proportion of unaffected people test negative. A clinician reading a positive result asks a different question. Among people with this result, how many actually have the condition? To answer it, count the true positives and false positives together."
       },
       {
+        "title": "How much doubt remains after a negative result?",
+        "body": "Draw two rows, one for people with the condition and one for those without it. A negative result can come from either row. In the first row, multiply by the fraction missed, which is one minus sensitivity. In the second row, multiply by specificity. These are the two groups that could contain your patient.\n\nNow cover the positive column. The fraction of people with disease among all those left is the residual probability of disease after a negative result. Its complement is the negative predictive value. A test that misses one in five affected people does not necessarily leave one in five people with negative results affected. The size of the second row makes the difference."
+      },
+      {
         "title": "A respiratory result in two seasons",
         "body": "For a fixed sensitivity and specificity, the false-positive fraction among unaffected people can stay the same while the fraction of positive results that are false changes markedly. At low prevalence, many more unaffected people contribute to the positive pool. Even a small false-positive fraction can matter.\n\nAt high influenza activity, reverse the question. A negative rapid result may leave enough residual probability to matter. Separate the chance of a negative test among affected people from the chance of disease among those with negative results. The denominators switch.",
         "table": [
@@ -76,7 +80,15 @@
         "CDC · COVID-19 test results",
         "https://www.cdc.gov/covid/testing/"
       ]
-    ]
+    ],
+    "walkthrough": {
+      "prompt": "Among 1,000 symptomatic patients, 400 have influenza. A hypothetical rapid test has 80% sensitivity and 95% specificity. What fraction of negative results come from patients with influenza?",
+      "steps": [
+        "Of the 400 affected patients, 20% are missed. That gives 80 false negatives.",
+        "Of the other 600, 95% have negative results. That adds 570 true negatives to the same column.",
+        "There are 650 negative results altogether. Of these, 80 ÷ 650, or about 12.3%, come from affected patients. The negative predictive value is the remaining 87.7%."
+      ]
+    }
   },
   {
     "id": "micro-infection",
@@ -95,6 +107,10 @@
       {
         "title": "Separate the clinical questions",
         "body": "Three questions are easy to collapse. Is a target detectable? Is there evidence the host has responded to it? Does it explain the current syndrome? Each question requires a different bridge from the measured signal to an interpretation.\n\nA positive signal can occur without symptomatic infection. It may represent carriage, colonization or a prior response. In a case vignette, identify the symptoms that led to testing and look for an alternative explanation. The same result can have a different meaning when the symptom was absent or has resolved."
+      },
+      {
+        "title": "When two findings share a cause",
+        "body": "Think of a report showing that older adults with delirium more often have bacteria in their urine than adults without delirium. There are several possible reasons. Age, underlying illness and restricted mobility can differ between these groups. Those differences can make two findings occur together even when one does not cause the other. This is confounding.\n\nTo judge the individual case, look for evidence that connects the urine finding to the illness. New symptoms that localize to the urinary tract carry different information from a change in behavior. Pyuria supplies evidence of inflammation, but it can also accompany asymptomatic bacteriuria. Counting the white cells as independent proof of the source can make a weak explanation look stronger."
       },
       {
         "title": "Interpret the marker in context",
@@ -157,7 +173,15 @@
         "CDC · IGRA results",
         "https://www.cdc.gov/tb/hcp/testing-diagnosis/interferon-gamma-release-assay.html"
       ]
-    ]
+    ],
+    "walkthrough": {
+      "prompt": "An older adult with new confusion has bacteriuria and pyuria. The history records no new local urinary symptoms, fever or hemodynamic instability. What does the report support?",
+      "steps": [
+        "Separate the observations. The laboratory documented bacteriuria and white cells. The clinical record documents a change in mental status.",
+        "Ask which observation localizes the cause of confusion. Neither the urine findings alone nor confusion alone establishes that connection.",
+        "The association remains unexplained. Other causes of delirium still warrant evaluation. New localizing signs or systemic illness would change the clinical question."
+      ]
+    }
   },
   {
     "id": "micro-hepatitis",
@@ -178,6 +202,10 @@
       {
         "title": "Read antigen and antibody separately",
         "body": "A hepatitis panel is easier to interpret if every assay is translated into a question before the pattern is assigned. Surface antigen asks whether antigen is circulating. Surface antibody reflects a host response that can follow vaccination or recovery. Antibody against the core points toward exposure beyond a surface-antigen vaccine. A total antibody test combines components and may persist after a clinical episode.\n\nA positive hepatitis B surface antigen generally supports current infection, but a recent vaccine dose can transiently contribute antigen. A chronicity label needs a timeline. IgM against the core often supports recent infection, yet it can recur with severe flares in someone with chronic infection."
+      },
+      {
+        "title": "A low antibody result years after vaccination",
+        "body": "An antibody concentration describes circulating antibody on the day it was measured. Immune memory can persist after that concentration falls. The difference matters when interpreting the hepatitis B vaccination record of an immunocompetent health care worker.\n\nA documented complete vaccine series and an anti-HBs concentration of at least 10 mIU/mL measured one to two months after the final dose establish a vaccine response in this setting. If the only sample was obtained years later and is below the threshold, two histories fit. The person may never have responded adequately, or a response may have waned below the reporting cutoff. A late value alone cannot distinguish these histories. Look for the dated result before assigning a label."
       },
       {
         "title": "Explain the missing marker",
@@ -240,8 +268,20 @@
       [
         "CDC · Hepatitis C testing and interpretation",
         "https://www.cdc.gov/hepatitis-c/hcp/diagnosis-testing/"
+      ],
+      [
+        "CDC · Hepatitis B vaccination records and antibody response",
+        "https://www.cdc.gov/hepatitis-b/hcp/infection-control/"
       ]
-    ]
+    ],
+    "walkthrough": {
+      "prompt": "Two immunocompetent staff members completed vaccination eight years ago. Both now have anti-HBs of 6 mIU/mL. One had 86 mIU/mL six weeks after the last dose. The other has no earlier result. Is their documented status the same?",
+      "steps": [
+        "Six weeks falls within the recommended interval for documenting the initial response. The first worker exceeded the threshold at that time.",
+        "The later decline is compatible with lasting protection in a documented responder. It does not erase the earlier evidence.",
+        "The second worker’s original response is unknown. The identical current concentration cannot establish primary vaccine failure."
+      ]
+    }
   },
   {
     "id": "micro-pregnancy",
@@ -261,6 +301,10 @@
       {
         "title": "Keep three timelines",
         "body": "A maternal antibody result, a date of fetal exposure and a neonatal test describe different events. Place each on a timeline. Start with gestational age when the maternal sample was obtained. Identify any documented earlier negative result and the date of the infant sample relative to birth.\n\nMaternal IgG crosses the placenta. A newborn can therefore have detectable specific IgG without producing that antibody independently. Infant IgM and IgA have a different interpretation because they do not ordinarily cross the placenta. Very early samples can still be affected by maternal blood contamination, and a negative antibody test may miss congenital infection."
+      },
+      {
+        "title": "Why an unexpected IgM needs context",
+        "body": "Rubella immunity and a new rubella illness are different questions. In routine prenatal assessment, specific IgG provides evidence about immunity. Adding IgM to an immunity panel introduces a second question about recent infection even when nothing in the history suggested it.\n\nIn a population with very few recent infections, most samples come from people without the illness. Even a small fraction of false reactivity in that large group can outnumber the true positives. Rheumatoid factor can contribute to false reactivity. A recent vaccination is a different explanation because it can elicit a genuine antibody response. A signal can therefore be misleading for more than one reason. The distinction affects what can be inferred about fetal exposure."
       },
       {
         "title": "Use avidity as a timing clue",
@@ -327,7 +371,15 @@
         "CDC · Varicella immunity",
         "https://www.cdc.gov/chickenpox/hcp/clinical-overview/"
       ]
-    ]
+    ],
+    "walkthrough": {
+      "prompt": "A prenatal record documents rubella IgG two years before conception. A broad panel now shows both IgG and IgM. There is no rash, recognized exposure or recent travel. Does this date a primary illness to the pregnancy?",
+      "steps": [
+        "The earlier IgG establishes that an immune response was already detectable before conception. The current IgG is consistent with that history.",
+        "The unexpected IgM occurs in a setting with low prior probability. Review the history and the possibility of nonspecific reactivity.",
+        "The results do not date a primary maternal infection or establish fetal infection. The unexpected finding needs appropriate clinical and laboratory review."
+      ]
+    }
   },
   {
     "id": "micro-viruses",
@@ -344,6 +396,10 @@
       {
         "title": "Draw the right time axis",
         "body": "A date such as day five is incomplete without a starting event. Five days since exposure and five days since symptom onset need not describe the same phase of infection. Establish the event, identify what the assay measures and consider which markers might reasonably be detectable at that point.\n\nA marker can lag exposure, peak around symptoms or remain measurable long after recovery. The early absence of a response is different from a response that was never generated. In a patient with immune suppression, the assumptions about timing may also change."
+      },
+      {
+        "title": "What the word “early” describes",
+        "body": "An antigen name can refer to the stage of the viral life cycle in which a protein appears. The time that a patient continues to have antibody to that protein is a separate interval. In Epstein–Barr virus serology, early antigen (EA) IgG often declines within three to six months. A minority of healthy people retain it for years.\n\nTo interpret several positive markers, identify the ones expected to persist. VCA IgG and EBNA generally persist after a past infection. An additional positive EA IgG can still fit that same history. To argue for a new primary episode, look for a pattern that distinguishes it from past infection. Counting the number of reactive tests gives too much weight to persistent antibody."
       },
       {
         "title": "Match the name to the target",
@@ -401,7 +457,15 @@
         "CDC · West Nile antibody interpretation",
         "https://www.cdc.gov/west-nile-virus/hcp/diagnosis-testing/"
       ]
-    ]
+    ],
+    "walkthrough": {
+      "prompt": "A student with fatigue has VCA IgG, EBNA by standard immunofluorescence and EA IgG. VCA IgM is absent. A report from three years ago already recorded VCA IgG and EBNA. How much does EA IgG add?",
+      "steps": [
+        "The dated record places an established EBV response years before the current illness.",
+        "EA IgG can persist in healthy people. The earlier report did not measure it, so there is no demonstrated change in that marker.",
+        "Past infection explains the pattern. This panel alone neither establishes a new primary infection nor attributes the current fatigue to EBV."
+      ]
+    }
   },
   {
     "id": "micro-spirochetes",
@@ -419,6 +483,10 @@
       {
         "title": "Two kinds of evidence",
         "body": "A treponemal antibody result can indicate present or previous infection. Most patients retain this response after treatment. The strength of that signal is not a measure of treatment success. Nontreponemal results such as RPR and VDRL can be reported as titers and followed over time. Even these results can remain at a low level after an appropriate decline.\n\nCheck that serial results came from the same type of test, ideally from the same laboratory and manufacturer. Two results expressed as 1 to a number look comparable on paper, yet different test systems need not give equivalent titers."
+      },
+      {
+        "title": "Read the overall Lyme result",
+        "body": "A report can show more than one result for a single episode. In the US two-tier approach to Lyme serology, a reactive or equivocal first result raises a question that the second result helps settle. The combined interpretation is what matters. In the standard approach, the two stages use different formats. Some modified approaches use two enzyme immunoassays. Two lines labeled EIA can therefore be parts of one evaluation.\n\nA negative second result after a reactive first result leaves the overall criteria for positivity unmet. That conclusion describes the evidence on the report. Its ability to exclude infection still depends on when the patient became ill. Early symptoms can precede a detectable response. Months later, a confirmed response might persist from a previous episode."
       },
       {
         "title": "Count steps instead of subtracting",
@@ -473,7 +541,15 @@
         "CDC · Lyme disease testing",
         "https://www.cdc.gov/lyme/hcp/diagnosis-testing/"
       ]
-    ]
+    ],
+    "walkthrough": {
+      "prompt": "A portal flags a reactive first-tier result in red. The second tier is negative. The patient reports five days of symptoms. A summary says “confirmed by serology.” Which part of the record needs correction?",
+      "steps": [
+        "Read both entries together. A flag identifies an individual result outside its expected range and does not give the combined interpretation.",
+        "The negative second tier means this pair fails the criteria for a positive serologic result. The summary overstates the evidence.",
+        "Retain the timing in the interpretation. During an early illness, failure to meet serologic criteria cannot by itself rule out Lyme disease."
+      ]
+    }
   },
   {
     "id": "micro-parasites",
@@ -493,6 +569,10 @@
       {
         "title": "Identify what remains after recovery",
         "body": "Persistent symptoms can outlast an infection, and detectable antibodies can outlast both symptoms and infection. A problem stem may deliberately offer one of these as apparently decisive evidence. Translate it into a narrower statement before evaluating the choices.\n\nFor example, after giardiasis a person may have ongoing gastrointestinal symptoms despite clearance. Repeated negative examinations lower the support for continuing infection without explaining every symptom. In babesiosis, an antibody response may persist for over a year. A single positive result cannot by itself demonstrate a new active episode."
+      },
+      {
+        "title": "Translate the differential into an absolute count",
+        "body": "Eosinophils are often reported as a percentage of all circulating white cells. If the number of other white cells falls, that percentage can rise even when the number of eosinophils stays fixed. To recover the concentration, multiply the total white count by the eosinophil fraction. Keep the original count units until the last step.\n\nIn the CDC travel assessment framework, peripheral eosinophilia begins at 500 cells/µL. A raised count is a clue with several possible explanations, including allergic disease, medication reactions and certain helminth infections. The degree of elevation does not identify a parasite or measure the severity of infection. A value below the threshold also cannot exclude all parasitic illnesses."
       },
       {
         "title": "Consider the host and anatomical setting",
@@ -565,8 +645,20 @@
       [
         "CDC · Malaria diagnosis",
         "https://www.cdc.gov/malaria/hcp/clinical-guidance/evaluation-and-diagnosis.html"
+      ],
+      [
+        "CDC Yellow Book · Interpreting eosinophilia after travel",
+        "https://www.cdc.gov/yellow-book/hcp/post-travel-evaluation/post-travel-parasitic-disease.html"
       ]
-    ]
+    ],
+    "walkthrough": {
+      "prompt": "Two travelers have gastrointestinal symptoms. One has 3.0 × 10⁹ leukocytes/L with 12% eosinophils. The other has 12.0 × 10⁹/L with 6% eosinophils. Who meets the stated threshold?",
+      "steps": [
+        "In the first case, 3.0 × 0.12 gives 0.36 × 10⁹/L. Each 1 × 10⁹/L equals 1,000 cells/µL, so this is 360 cells/µL.",
+        "In the second case, 12.0 × 0.06 gives 0.72 × 10⁹/L, or 720 cells/µL.",
+        "Only the second traveler meets the threshold despite a lower percentage. The count identifies a finding that needs an explanation, not its cause."
+      ]
+    }
   },
   {
     "id": "micro-fungi",
@@ -585,6 +677,10 @@
       {
         "title": "Classify the result",
         "body": "Ask whether a test measures a fungal component, a host response or the presence of an organism at a sampled site. Each observation establishes something different. A circulating component may support infection in an appropriate clinical setting, yet it may not identify a genus. Antibody may reflect exposure months or years earlier. A finding from a nonsterile site need not imply tissue invasion.\n\nIn high-risk patients a serum β-D-glucan result can contribute to evaluation for invasive fungal disease. It is not specific for Aspergillus. A report mapping every positive signal to one genus makes an unsupported leap from the molecule to its source."
+      },
+      {
+        "title": "Why a large number can still be inconclusive",
+        "body": "Imagine two explanations for Candida in urine from a patient with an indwelling bladder catheter. The yeast might be present without causing urinary disease, or it might be associated with symptomatic infection. A useful distinguishing feature would have to occur much more often under one explanation than the other. A result that is common in both settings has little power to separate them.\n\nA catheter complicates the interpretation of both yeast quantity and urine white cells. A high colony count describes what was recovered from the specimen. Pyuria documents inflammatory cells. Either can occur with colonization in this setting. Reporting both observations accurately still leaves the location, extent and clinical significance of the process uncertain."
       },
       {
         "title": "Do not double count evidence",
@@ -650,7 +746,15 @@
         "CDC · Coccidioidomycosis testing",
         "https://www.cdc.gov/valley-fever/hcp/testing-algorithm/index.html"
       ]
-    ]
+    ],
+    "walkthrough": {
+      "prompt": "The chart of a catheterized patient lists candiduria on two reports, a higher count on the second and persistent pyuria. No urinary symptoms or systemic findings are described. Has progression to kidney infection been demonstrated?",
+      "steps": [
+        "Identify what changed. A numerical result increased across the two reports. The clinical course is missing.",
+        "The catheter limits how well counts and pyuria distinguish infection from colonization. Repetition does not remove that limitation.",
+        "Neither observation localizes a process to the kidney. Clarify the clinical findings before assigning disease or progression. An incomplete symptom history is different from documented absence of symptoms."
+      ]
+    }
   },
   {
     "id": "micro-reporting",
@@ -669,6 +773,10 @@
       {
         "title": "Begin with an unbroken identity link",
         "body": "The most precise result is unsafe if it belongs to the wrong person. Two patient-specific identifiers link the person, the order and the specimen. A location, rack position or batch identifier can help track logistics without establishing patient identity. Two people can share a room or a surname. A correct electronic order cannot repair an ambiguous physical label by itself.\n\nIn a case question, locate the point where identity became uncertain. A downstream check may detect the problem but cannot necessarily reconstruct the missing link. The best prevention addresses the earlier step. Resolve discrepancies according to the laboratory’s policy rather than inferring identity from the expected result."
+      },
+      {
+        "title": "What a correction must preserve",
+        "body": "Consider what happens after a final result leaves the laboratory. The ordering clinician may read it, a covering clinician may act on it and another system may retain a copy. Changing the current value in one database cannot tell those recipients that an earlier decision rested on an error.\n\nFor US nonwaived testing, the reporting standard addresses notification, the corrected report and retention. The laboratory promptly alerts the authorized ordering person and the person using the result when applicable. It promptly issues the correction to those recipients and keeps copies of both versions. A traceable record makes it possible to reconstruct which information was available when. A local procedure can specify how notification and acknowledgment are documented."
       },
       {
         "title": "Separate urgency, fidelity and correction",
@@ -726,7 +834,15 @@
         "CDC · Surveillance case definitions",
         "https://wonder.cdc.gov/wonder/outside/nndss-list.html"
       ]
-    ]
+    ],
+    "walkthrough": {
+      "prompt": "An incorrect interpretation appeared on a final report at 09:00. A covering physician used it at 09:15. At 09:30 the interface silently replaced the text. Which obligations remain?",
+      "steps": [
+        "A transmitted final result was wrong. This is a reporting error, even though the current display now shows the correct interpretation.",
+        "Promptly notify the authorized ordering person and the covering physician who used the result. Issue the corrected report to the appropriate recipients.",
+        "Preserve the original and corrected reports. A screen showing only the latest text cannot demonstrate what the physician saw at 09:15."
+      ]
+    }
   },
   {
     "id": "micro-quality",
@@ -746,6 +862,10 @@
       {
         "title": "Decide what counts once",
         "body": "Suppose a patient contributes two sets to an audit. Counting patients, encounters or sets answers three different questions. Write the unit above the denominator before calculating. Apply age, timing and eligibility criteria before adding observations to the numerator.\n\nThe CDC adult blood culture contamination measure focuses on qualifying sets in episodes with at least two sets within the specified 24-hour window. A common skin commensal in just one of multiple sets can meet the probable contamination criterion. A single-set episode lacks the comparison needed for this measure. The separate single-set measure keeps that gap visible. These are population-level quality tools. They cannot adjudicate every patient’s diagnosis."
+      },
+      {
+        "title": "When a high agreement rate hides disagreement",
+        "body": "Start with a table in which the columns come from the comparison method. The positive column contains every result it called positive, including those the other method missed. Divide the number positive by both methods by that column total to obtain positive percent agreement. Repeat with the negative column for negative percent agreement.\n\nOverall agreement gives each observation the same weight. When almost all comparison results are negative, the overall number mainly describes agreement on negatives. It can remain high even when half the positives disagree. Keep the actual counts beside each percentage. A value calculated from ten observations has much more uncertainty than the same percentage calculated from a thousand."
       },
       {
         "title": "Compare the right quantities",
@@ -819,6 +939,14 @@
         "CDC · Sensitivity and specificity",
         "https://reach.cdc.gov/sites/default/files/job-aids-resources/Sensitivity_and_Specificity.pdf#page=2"
       ]
-    ]
+    ],
+    "walkthrough": {
+      "prompt": "A service compares 500 paired reports. The comparator calls 10 positive and 490 negative. Both methods call 6 positive and both call 489 negative. Is a headline of 99% agreement sufficient?",
+      "steps": [
+        "Add the two kinds of agreement. The total is 6 + 489 = 495 out of 500, or 99%. The headline is numerically correct.",
+        "Among comparator positives, agreement is 6/10 = 60%. Among comparator negatives, agreement is 489/490, about 99.8%.",
+        "The headline hides four disagreements among ten positive comparisons. These are agreement estimates. Without a trustworthy reference for disease status, the table cannot tell us which method was correct."
+      ]
+    }
   }
 ]

@@ -135,7 +135,7 @@
     "id": "B04",
     "area": "Blood banking",
     "topic": "Donor selection",
-    "stem": "A group A, D-positive recipient has clinically significant anti-E and anti-K. For a routine serologic crossmatch, which unit passes both ABO and antigen selection before crossmatching?",
+    "stem": "A group A, D-positive recipient now has anti-E. The blood bank also confirmed anti-K after an earlier transfusion, but anti-K is undetectable in today’s sample. Which red cell unit meets both ABO and antigen criteria for consideration at serologic crossmatch?",
     "options": [
       "O positive, E− K−",
       "A positive, E− K+",
@@ -143,10 +143,10 @@
       "B positive, E− K−"
     ],
     "why": [
-      "O red cells are ABO compatible and lack both target antigens.",
-      "Matching ABO does not protect the K-positive cells from anti-K.",
-      "D negativity does not imply E negativity. Anti-E still has a target.",
-      "Both non-ABO targets are absent, but the B antigen conflicts with recipient anti-B."
+      "A group A recipient can receive group O red cells. The E-negative, K-negative phenotype also accounts for both the current anti-E and the documented anti-K.",
+      "The K antigen remains relevant. A previously identified antibody may become undetectable and rise again after reexposure.",
+      "D and E are distinct Rh antigens. These D-negative cells still carry the target of the current anti-E.",
+      "Avoiding E and K addresses both alloantibodies, but the B antigen conflicts with the recipient’s expected anti-B."
     ],
     "sources": [
       [
@@ -156,6 +156,10 @@
       [
         "Component compatibility",
         "https://www.lifeblood.com.au/health-professionals/products/component-compatibility"
+      ],
+      [
+        "Lifeblood · Delayed haemolytic transfusion reaction",
+        "https://www.lifeblood.com.au/health-professionals/clinical-practice/adverse-events/DHTR"
       ]
     ],
     "level": "Challenge"
@@ -690,7 +694,8 @@
         "https://www.jpac.org.uk/guidelines/red-book/chapters/13/13-3/"
       ]
     ],
-    "level": "Challenge"
+    "level": "Challenge",
+    "lessonId": "blood-rare"
   },
   {
     "id": "B21",
@@ -805,7 +810,7 @@
     "id": "B24",
     "area": "Blood banking",
     "topic": "Kidd system",
-    "stem": "A transfused Jk(a−b−) patient develops anti-Jk3. Both Jk(a+b−) and Jk(a−b+) donor cells react. Which rare phenotype should lack the target?",
+    "stem": "An antibody reacts with panel cells that express either common Kidd antigen. The autocontrol is negative, and a reference laboratory identifies anti-Jk3. Which donor phenotype is expected to lack the target?",
     "options": [
       "Jk(a−b−)",
       "Jk(a−b+)",
@@ -813,10 +818,10 @@
       "Jk(a+b+)"
     ],
     "why": [
-      "Kidd-null cells lack the shared determinant associated with expression of either common antigen.",
-      "Although Jkᵃ is absent, expression of Jkᵇ retains Jk3.",
-      "Jkᵃ expression also retains Jk3.",
-      "Expression of both antigens still presents the shared target."
+      "Jk3 is carried on the Kidd protein expressed with either Jkᵃ or Jkᵇ. A Kidd-null phenotype lacks both common antigens and the shared determinant.",
+      "These cells lack Jkᵃ, but expression of Jkᵇ retains Jk3.",
+      "Absence of Jkᵇ would matter for isolated anti-Jkᵇ. The Jkᵃ-bearing protein still carries Jk3.",
+      "Both common antigens are expressed. Either one is enough for the shared target to be present."
     ],
     "sources": [
       [
@@ -830,18 +835,18 @@
     "id": "B25",
     "area": "Blood banking",
     "topic": "Duffy expression",
-    "stem": "RBCs type Fy(a−b−), yet testing detects two FYB coding alleles. Both carry an erythroid promoter silencing variant. Which explanation reconciles these results?",
+    "stem": "An untransfused patient repeatedly types Fy(a−b−). Sequencing finds two intact FYB coding regions and the same change in a promoter GATA binding site on both alleles. Which effect best reconciles the results?",
     "options": [
-      "The promoter variant suppresses erythroid transcription of FYB.",
-      "The coding sequence ensures normal erythroid Fyᵇ expression.",
-      "Lack of Fyᵇ requires deletion of both FYB coding sequences.",
-      "A promoter effect confined to nonerythroid tissue accounts for the RBC finding."
+      "Reduced FYB transcription in erythroid precursors",
+      "A change in the amino acid sequence of the Fyᵇ epitope",
+      "Loss of both FYB coding regions from the genome",
+      "Reduced FYB expression confined to nonerythroid cells"
     ],
     "why": [
-      "An intact coding region cannot produce detectable erythroid antigen if transcription is suppressed in erythroid cells.",
-      "Transcriptional regulation matters in addition to sequence identity.",
-      "Promoter silencing provides another mechanism.",
-      "The observed deficit is on red cells, so a change confined to nonerythroid tissue would not explain it."
+      "A promoter controls gene expression. Loss of an erythroid transcription factor binding site can leave the coding region intact while removing detectable Fyᵇ from red cells.",
+      "The reported change is in a regulatory sequence. An altered protein epitope would call for evidence of a coding change.",
+      "Sequencing found both coding regions. A deletion of both copies would give a different molecular result.",
+      "A defect confined to other tissues leaves red cell expression unexplained. The discrepancy occurs in the erythroid lineage."
     ],
     "sources": [
       [
@@ -903,7 +908,8 @@
         "https://www.lifeservebloodcenter.org/for-hospitals/resource-guide/antibody-information/"
       ]
     ],
-    "level": "Application"
+    "level": "Application",
+    "lessonId": "blood-mns"
   },
   {
     "id": "B28",
@@ -928,7 +934,8 @@
         "https://professionaleducation.blood.ca/en/transfusion/best-practices/serological-best-practices"
       ]
     ],
-    "level": "Application"
+    "level": "Application",
+    "lessonId": "blood-mns"
   },
   {
     "id": "B29",
@@ -985,23 +992,27 @@
     "id": "B30",
     "area": "Blood banking",
     "topic": "Platelet alloimmunization",
-    "stem": "Repeated poor early platelet increments persist after nonimmune contributors are assessed. Testing identifies broad HLA class I alloimmunization without HPA antibodies. Which selection strategy directly addresses the measured target?",
+    "stem": "A patient repeatedly has poor early platelet increments after nonimmune causes are assessed. Testing shows antibodies against HLA-A2 and HLA-B7, with no HPA antibodies. Assuming no other HLA targets, which donor profile avoids both known specificities?",
     "options": [
-      "Platelets selected to avoid targeted HLA class I antigens",
-      "Platelets selected solely for matching HPA genotypes",
-      "Random single-donor platelets from an ABO-identical donor",
-      "Leukoreduced platelets without HLA selection"
+      "HLA-A2 absent, HLA-B7 absent",
+      "HLA-A2 absent, HLA-B7 present",
+      "HLA-A2 present, HLA-B7 absent",
+      "HLA-A2 present, HLA-B7 present"
     ],
     "why": [
-      "Platelets express class I antigens. Matching or avoiding targeted HLA specificities addresses immune clearance.",
-      "It addresses a different antigen family with no identified antibodies here.",
-      "Single-donor collection alone does not ensure HLA compatibility.",
-      "Leukoreduction helps prevent sensitization but leaves platelet HLA targets in place."
+      "Platelets carry HLA class I antigens. Excluding both targets removes the two identified opportunities for antibody binding. Other factors can still influence the increment.",
+      "This donor avoids A2 but retains B7, one of the two recognized targets.",
+      "The B7 target is absent, but anti-A2 can still bind the donor platelets.",
+      "These are the antigens the patient’s antibodies recognize. Matching the donor to that antibody list would supply both targets."
     ],
     "sources": [
       [
         "Platelet refractoriness · Peer-reviewed case discussion",
         "https://pmc.ncbi.nlm.nih.gov/articles/PMC9115717/"
+      ],
+      [
+        "ASH · Diagnosis and management of platelet alloimmunization",
+        "https://ashpublications.org/thehematologist/article-abstract/doi/10.1182/hem.V10.6.1023/462589"
       ]
     ],
     "level": "Foundation"
@@ -1407,18 +1418,18 @@
     "id": "B46",
     "area": "Blood banking",
     "topic": "Red cell stock rotation",
-    "stem": "Assume standard US closed-system dates. Which of these equivalent RBC units has the least time left?",
+    "stem": "A stock review compares equivalent, unmodified red cell units stored at 1–6 °C. Under standard US closed-system dating, which unit reaches expiration first?",
     "options": [
-      "CPD with 2 days left",
-      "CPDA-1 with 4 days left",
-      "Additive solution with 5 days left",
-      "All expire together in 2 days"
+      "The CPD unit",
+      "The CPDA-1 unit",
+      "The additive-solution unit",
+      "All three on the same day"
     ],
     "why": [
-      "CPD has 21 − 19 = 2 days remaining, compared with 4 and 5 for the other products.",
-      "35 − 31 = 4 is correct, but CPD expires sooner.",
-      "42 − 37 = 5 days. The oldest unit has the longest remaining interval here.",
-      "The preservatives have different dating periods and the collection dates differ."
+      "The CPD limit is 21 days. After 19 days, 2 remain. The corresponding intervals for the other units are 4 and 5 days.",
+      "CPDA-1 allows 35 days. At day 31 the unit has 4 days left, longer than the CPD unit.",
+      "The additive-solution limit is 42 days. Even though this unit is the oldest, it has 5 days left.",
+      "Subtract elapsed time from the dating period for each preservative. The three remaining intervals differ."
     ],
     "sources": [
       [
@@ -1558,18 +1569,18 @@
     "id": "B51",
     "area": "Blood banking",
     "topic": "Emergency plasma inventory",
-    "stem": "An adult trauma patient of unknown ABO group needs emergency plasma. Group AB inventory is nearly exhausted. Local policy permits plasma qualified for low anti-B titers as an alternative. Which inventory fits?",
+    "stem": "An adult trauma patient’s ABO group is unknown and AB plasma is unavailable. For this exercise the hospital permits group A emergency plasma only when the anti-B titer is below 1:64. All results use the same method. Which unit meets the stated exception?",
     "options": [
-      "Low-titer group A plasma",
-      "Unselected group A plasma",
-      "Unselected group O plasma",
-      "Any D-negative plasma"
+      "Group A with anti-B at 1:32",
+      "Group A with anti-B at 1:64",
+      "Group A with anti-B at 1:128",
+      "Group O with anti-B at 1:16"
     ],
     "why": [
-      "Group A plasma contains anti-B. A low-titer qualification permits this alternative under the stated emergency policy while the ABO group is being resolved.",
-      "This omits the low-titer qualification in the stated policy.",
-      "Plasma selection depends on donor antibodies. Group O plasma may contain both anti-A and anti-B.",
-      "D status does not address donor ABO antibodies."
+      "A titer of 1:32 indicates less reactivity on dilution than 1:64. This group A unit meets both conditions of the hospital’s example policy.",
+      "This is exactly the cutoff. The stated rule requires a value below it.",
+      "A larger denominator here indicates reactivity persists through greater dilution. The titer exceeds the cutoff.",
+      "The anti-B titer is low, but group O plasma can also contain anti-A. It falls outside the stated group A exception."
     ],
     "sources": [
       [
@@ -1616,7 +1627,8 @@
         "Biological father",
         "C/c"
       ]
-    ]
+    ],
+    "lessonId": "blood-rh"
   },
   {
     "id": "B53",
@@ -1795,7 +1807,8 @@
         "https://pmc.ncbi.nlm.nih.gov/articles/PMC4797460/"
       ]
     ],
-    "level": "Challenge"
+    "level": "Challenge",
+    "lessonId": "blood-graft"
   },
   {
     "id": "B60",
@@ -1820,6 +1833,7 @@
         "https://pmc.ncbi.nlm.nih.gov/articles/PMC4797460/"
       ]
     ],
-    "level": "Application"
+    "level": "Application",
+    "lessonId": "blood-graft"
   }
 ]

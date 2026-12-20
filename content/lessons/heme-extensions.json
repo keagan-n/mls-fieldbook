@@ -8,7 +8,7 @@
     "sections": [
       {
         "title": "Read a band as a position",
-        "body": "An amino acid substitution can change a globin chain’s charge and alter the migration of the assembled hemoglobin. Different substitutions can also produce very similar mobility. A band beside the S control on alkaline cellulose acetate identifies a migration region. Several hemoglobins can occupy that region. Ask which alternatives the method can actually separate before using a disease name.\n\nA second separation can change the overlap. Conventional acid citrate agar and alkaline cellulose acetate behave differently because the medium and conditions change the interactions governing migration. Read each plate against its own controls. A variant that moves with A on the acid plate may still be distinct from A on the alkaline plate. A single visible band can contain more than one fraction.",
+        "body": "An amino acid substitution can change a globin chain’s charge and alter the migration of the assembled hemoglobin. Different substitutions can also produce very similar mobility. A band beside the S control on alkaline cellulose acetate identifies a migration region. Several hemoglobins can occupy that region. Ask which alternatives the method can actually separate before using a disease name.\n\nA sickle solubility screen illustrates how much information a single signal can leave out. A positive screen suggests HbS, but it cannot show how much HbA is present or which other variants accompany HbS. Quantifying the fractions and reconciling them with transfusion history and confirmatory findings helps distinguish trait from disease.\n\nA second separation can change the overlap. Conventional acid citrate agar and alkaline cellulose acetate behave differently because the medium and conditions change the interactions governing migration. Read each plate against its own controls. A variant that moves with A on the acid plate may still be distinct from A on the alkaline plate. A single visible band can contain more than one fraction.",
         "table": [
           [
             "Conventional alkaline region",
@@ -31,6 +31,10 @@
             "Does a complementary method resolve an additional fraction?"
           ]
         ]
+      },
+      {
+        "title": "Read a newborn screening pattern in order",
+        "body": "A newborn screening report can list hemoglobins in descending order of abundance. In that convention the letters summarize a mixture. Their order does not show the sequence in which peaks emerged from a column or the direction bands migrated on a gel.\n\nHbF usually dominates at birth. As beta-chain production increases after birth, the proportions of hemoglobins containing beta chains change. In a newborn with detectable HbF, HbA and HbS, compare the amounts of A and S before interpreting the pattern. FAS means A exceeds S and is commonly associated with sickle cell trait. FSA means S exceeds A and raises the possibility of sickle beta-plus thalassemia, which can reduce production of normal beta chains.\n\nEarly measurements can overlap. Some infants initially showing FSA prove to have trait on confirmation. Gestational age, prior transfusion and the method used matter when interpreting a small fraction. Protein findings guide follow-up, and genetic testing can resolve ambiguous patterns."
       },
       {
         "title": "Read a chromatogram in two dimensions",
@@ -69,6 +73,10 @@
       [
         "ARUP · Hemoglobinopathies",
         "https://arupconsult.com/content/hemoglobinopathies"
+      ],
+      [
+        "Confirmatory genetic testing after newborn FAS and FSA screening patterns",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7021279/"
       ]
     ],
     "example": {
@@ -79,7 +87,15 @@
       "prompt": "Why can a sharp, reproducible HPLC peak contain two hemoglobins?",
       "solution": "Two species with similar retention can reach the detector together. Reproducibility measures the combined signal without establishing its composition."
     },
-    "buildsOn": "heme-globin"
+    "buildsOn": "heme-globin",
+    "walkthrough": {
+      "prompt": "Two untransfused newborns have simplified reports listing the same three fractions. One has F 78%, A 14% and S 8%. The other has F 78%, A 8% and S 14%. Are the screening interpretations identical?",
+      "steps": [
+        "Order each report by abundance. The first is FAS and the second is FSA. HbF is equally dominant in both.",
+        "The first pattern favors trait. The second warrants consideration of reduced production of normal beta chains alongside HbS.",
+        "The order changes the differential. Neither report alone establishes a final genotype, particularly when the minor fractions overlap early in life."
+      ]
+    }
   },
   {
     "id": "heme-membrane",
@@ -90,7 +106,11 @@
     "sections": [
       {
         "title": "Separate shape from mechanical cause",
-        "body": "A normal biconcave erythrocyte has enough membrane to change shape as it passes through narrow spaces. A cell that loses surface area while retaining much of its volume approaches a sphere. It has little reserve for swelling and is less able to deform in the spleen. This explains how a small membrane defect can lead to shortened survival and compensatory reticulocytosis.\n\nIn hereditary spherocytosis, impaired attachment of the membrane skeleton to the lipid bilayer promotes progressive membrane loss. Proteins involved include ankyrin, band 3, spectrin and protein 4.2. Defects in connections within the skeleton can instead compromise recovery after stretching and favor elliptocytes. Severe hereditary pyropoikilocytosis can produce striking microcytosis, fragments and elliptocytes, with decreased binding of the fluorescent membrane dye discussed below. A protein can participate in more than one interaction, so shape alone cannot name the affected gene."
+        "body": "A normal biconcave erythrocyte has enough membrane to change shape as it passes through narrow spaces. A cell that loses surface area while retaining much of its volume approaches a sphere. It has little reserve for swelling and is less able to deform in the spleen. This explains how a small membrane defect can lead to shortened survival and compensatory reticulocytosis.\n\nIn hereditary spherocytosis, impaired attachment of the membrane skeleton to the lipid bilayer promotes progressive membrane loss. Proteins involved include ankyrin, band 3, spectrin and protein 4.2. Defects in connections within the skeleton can instead compromise recovery after stretching and favor elliptocytes. Severe hereditary pyropoikilocytosis can produce striking microcytosis, fragments and elliptocytes, with decreased binding of the fluorescent membrane dye discussed below. A protein can participate in more than one interaction, so shape alone cannot name the affected gene.\n\nAsk whether the question concerns protein abundance or cell performance. SDS-PAGE separates membrane proteins so the laboratory can compare bands such as spectrin and protein 4.1. A reduced band can support a quantitative defect. A normal amount of protein still leaves open a problem with how its molecules interact. A deformation study examines the resulting behavior of the whole cell."
+      },
+      {
+        "title": "Compare like-sized cells before interpreting a weak signal",
+        "body": "A fluorescence measurement made on a whole red cell depends partly on how much membrane is available to label. This is important for the eosin-5-maleimide (EMA) binding test. EMA binds membrane proteins, especially band 3. A lower signal can reflect loss of membrane-associated targets, but the reference cells also influence how large the difference appears.\n\nSuppose a laboratory expresses the patient’s mean fluorescence as a percentage of the control mean. Divide the patient signal by the control signal and multiply by 100. To express the reduction instead, subtract that percentage from 100. Always check which quantity the report uses. A smaller percentage of control corresponds to a larger percentage reduction.\n\nInfant red cells can be larger than adult reference cells. An unusually low reference signal from smaller controls can make a patient result look deceptively close to normal. Review comparability of cell sizes alongside the blood film and independent evidence of hemolysis."
       },
       {
         "title": "Predict the lysis pattern",
@@ -161,7 +181,15 @@
       "prompt": "Why might two patients with similar MCHC values have opposite osmotic shifts?",
       "solution": "A dense cell may have lost surface area or lost water. Surface loss limits swelling. Dehydration can leave room to take up more water before rupture."
     },
-    "buildsOn": "heme-hemolysis"
+    "buildsOn": "heme-hemolysis",
+    "walkthrough": {
+      "prompt": "An infant’s mean fluorescence is 84 arbitrary units. A set of smaller adult control cells averages 90, while comparable infant cells average 105. How does the apparent reduction change?",
+      "steps": [
+        "Against the adult group, 84 ÷ 90 is about 93% of control, a reduction of roughly 7%.",
+        "Against the comparable infant group, 84 ÷ 105 is 80% of control, a reduction of 20%.",
+        "The patient signal never changed. The smaller control cells masked much of the difference. A laboratory’s validated comparison and limits are needed before classification."
+      ]
+    }
   },
   {
     "id": "heme-aplasia",
@@ -173,6 +201,10 @@
       {
         "title": "Recognize failure of production",
         "body": "Anemia, neutropenia and thrombocytopenia can arise when a small pool of functioning hematopoietic stem and progenitor cells cannot replace circulating cells. A very low absolute reticulocyte count despite substantial anemia strengthens the production hypothesis. A reticulocyte percentage can appear ordinary when the red cell denominator is already small. Review absolute counts, prior results, medications, exposures and blood film findings together.\n\nThe core biopsy answers a question the aspirate differential cannot. How much marrow contains hematopoietic tissue rather than fat? Assess a representative core against the patient’s age. Patchy residual islands can distort the impression from a small sample. A dilute aspirate without particles cannot establish that the tissue itself is empty."
+      },
+      {
+        "title": "Identify which lineages have stopped producing cells",
+        "body": "A very low absolute reticulocyte count in an anemic patient suggests that few new red cells are reaching circulation. It does not reveal whether the failure extends to the rest of the marrow. Compare the neutrophil and platelet counts with the red cell findings, then ask whether the marrow shows the same distribution of loss.\n\nIn pure red cell aplasia, developing red cells are markedly reduced or absent. Severe anemia and very few reticulocytes can coexist with preserved granulocyte development and megakaryocytes. The marrow can retain substantial overall cellularity because the other lineages are still present.\n\nIn generalized aplastic anemia, loss of blood-forming tissue affects multiple lineages. A representative core and the pattern of peripheral cytopenias therefore carry more information than the hemoglobin concentration alone. The distinction matters before applying severity criteria. A grading system for established aplastic anemia assumes that the underlying disorder has already been identified."
       },
       {
         "title": "Grade confirmed disease systematically",
@@ -233,6 +265,10 @@
       [
         "ARUP · Paroxysmal Nocturnal Hemoglobinuria",
         "https://arupconsult.com/content/paroxysmal-nocturnal-hemoglobinuria"
+      ],
+      [
+        "ASH · Pure red cell aplasia",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6142432/"
       ]
     ],
     "example": {
@@ -243,7 +279,15 @@
       "prompt": "Why does a small PNH population in a pancytopenic patient require a separate hemolysis assessment?",
       "solution": "Flow measures the deficient cell population. Evidence of red cell injury and its clinical impact determines whether hemolysis contributes materially to the presentation."
     },
-    "buildsOn": "heme-marrow"
+    "buildsOn": "heme-marrow",
+    "walkthrough": {
+      "prompt": "Two adults both have hemoglobin 7 g/dL and very few reticulocytes. In A, neutrophils and platelets are preserved and marrow shows almost no erythroblasts. In B, all three circulating lineages are reduced and the core is markedly hypocellular. Which pattern suggests a selective defect?",
+      "steps": [
+        "Both patients have inadequate red cell output. The shared hemoglobin and reticulocyte results do not distinguish the breadth of failure.",
+        "A has selective loss of erythroid precursors with preserved other counts, a pattern compatible with pure red cell aplasia.",
+        "B has evidence of broader marrow failure. Alternative causes of hypocellular pancytopenia still need consideration before assigning a grade."
+      ]
+    }
   },
   {
     "id": "heme-nodal",
@@ -255,6 +299,10 @@
       {
         "title": "Decide what the specimen can show",
         "body": "A persistent enlarged node may contain a small group of abnormal cells surrounded by many ordinary lymphocytes. A suspension can characterize the cells it recovers, but it loses information about their location. Tissue sections show whether normal compartments persist, follicles crowd together or a diffuse population replaces the architecture. When clinical suspicion remains high after limited sampling, assess whether a larger biopsy is needed.\n\nThis distinction matters in classic Hodgkin lymphoma. Large Hodgkin and Reed–Sternberg cells can be sparse within a mixed inflammatory background. A routine flow result dominated by ordinary T cells and polytypic B cells cannot reliably exclude a process represented by rare large cells. Correlate stains directly with the suspicious cells in tissue."
+      },
+      {
+        "title": "Orient yourself in an ordinary lymph node",
+        "body": "Start at the capsule and move inward. The outer cortex contains rounded follicles rich in B cells. In a stimulated follicle, a germinal center develops inside a surrounding mantle of smaller B cells. The deeper paracortex contains many T cells. These regions provide a reference for deciding which compartment has expanded or been displaced.\n\nA B-cell marker such as CD20 can outline follicles, while a T-cell marker such as CD3 helps show the intervening and deeper T-cell zones. The location of a signal matters. A strong B-cell stain in a follicle is expected. The same stain spread through broad sheets that erase the usual boundaries raises a different question.\n\nUse the low-power pattern to decide where to inspect individual cells. A predominantly reactive background may surround a small abnormal population. Conversely, a prominent normal compartment can dominate a limited sample. A percentage from a cell suspension cannot reconstruct either arrangement."
       },
       {
         "title": "Compare whole follicles",
@@ -316,6 +364,10 @@
       [
         "CAP and ASCP · Adult lymphoma workup",
         "https://www.cap.org/wp-content/uploads/documents/lymphoma_adults_teaching_powerpoint.pdf?download=true#page=15"
+      ],
+      [
+        "The lymph node at a glance · Spatial organization of the immune response",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7063836/"
       ]
     ],
     "example": {
@@ -326,7 +378,15 @@
       "prompt": "What internal comparison helps assess weak PAX5 staining in suspected classic Hodgkin lymphoma?",
       "solution": "Compare the atypical large nuclei with strongly stained background small B-cell nuclei in the same section. The contrast also helps establish that the stain worked."
     },
-    "buildsOn": "heme-lymphoid"
+    "buildsOn": "heme-lymphoid",
+    "walkthrough": {
+      "prompt": "Two nodes each yield a suspension containing 65% B cells. In one section, CD20 highlights separate follicles with preserved intervening CD3-positive zones. In the other, large CD20-positive cells form broad sheets. Does the matching percentage imply comparable architecture?",
+      "steps": [
+        "The percentage describes only the cells recovered into suspension. It carries no information about their original location.",
+        "The first section preserves recognizable compartments. The second raises concern for an abnormal expansion replacing the usual arrangement.",
+        "Cell size, tissue pattern and additional markers guide classification. The shared B-cell percentage can neither establish nor exclude lymphoma."
+      ]
+    }
   },
   {
     "id": "heme-factor-assays",
@@ -338,6 +398,10 @@
       {
         "title": "Understand what the assay replaces",
         "body": "In a one-stage factor VIII assay, the patient sample supplies factor VIII to plasma that lacks it but provides the other factors needed for the reaction. An aPTT-based endpoint measures how effectively the sample restores clotting. A calibration curve converts clotting time to activity. Greater activity generally yields a shorter time within the validated range. The method depends on everything else in the mixture allowing the reaction to proceed normally.\n\nA factor IX assay changes the missing factor. A common interfering substance can distort several one-stage assays at once. When multiple intrinsic factor activities appear unexpectedly low, review sample integrity, anticoagulants and inhibitors before diagnosing simultaneous inherited deficiencies."
+      },
+      {
+        "title": "Distinguish factor activity from inhibitor strength",
+        "body": "A low factor VIII activity result describes how much clotting function the sample supplies under the assay conditions. It leaves several explanations open. The patient may have too little factor, the factor may function poorly, an antibody may neutralize it, or a drug may affect the measurement.\n\nAn inhibitor assay asks a different question. How much known factor activity survives exposure to the patient’s plasma compared with a matched control? In the Bethesda framework, residual activity is expressed relative to that control. One Bethesda unit corresponds to inhibition that leaves half the expected factor VIII activity under the defined assay conditions.\n\nThe units help prevent a common error. A patient factor activity reported in IU/dL and an inhibitor titer reported in Bethesda units per milliliter describe different properties. A residual percentage belongs to the comparison inside the inhibitor assay. It cannot be read directly as the patient’s circulating factor level."
       },
       {
         "title": "Use dilutions as a diagnostic clue",
@@ -403,6 +467,14 @@
       [
         "International recommendations for acquired hemophilia A",
         "https://pmc.ncbi.nlm.nih.gov/articles/PMC7327664/"
+      ],
+      [
+        "Nijmegen-Bethesda assay for factor VIII inhibitors",
+        "https://pubmed.ncbi.nlm.nih.gov/23546724/"
+      ],
+      [
+        "Validation of Nijmegen-Bethesda assay measurements",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4477703/"
       ]
     ],
     "example": {
@@ -413,6 +485,14 @@
       "prompt": "Why is a request for “chromogenic VIII” incomplete during emicizumab therapy?",
       "solution": "The species of the reagents determines whether the drug contributes to the reaction. Verify the assay design and whether the request concerns factor activity or inhibitor titer."
     },
-    "buildsOn": "heme-coagulation"
+    "buildsOn": "heme-coagulation",
+    "walkthrough": {
+      "prompt": "A patient’s own factor VIII activity is 4 IU/dL. A valid inhibitor study reports 40 IU/dL in its test mixture and 80 IU/dL in the matched control. A learner calls this “40% residual activity.” What needs correction?",
+      "steps": [
+        "The control supplies the denominator. Residual activity is 100 × 40 ÷ 80 = 50%.",
+        "Half of the expected activity remains. This is the reference point for one Bethesda unit in the tested material before accounting for any patient dilution.",
+        "The patient’s original activity remains a separate 4 IU/dL result. Neither 40 nor 50 replaces it, and the final inhibitor titer requires the assay’s dilution information."
+      ]
+    }
   }
 ]

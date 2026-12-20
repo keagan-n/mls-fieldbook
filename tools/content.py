@@ -128,7 +128,9 @@ def index_lessons(chapters):
         )
         text_fields(lesson, ["title", "objective"])
         require(
-            len(lesson["sections"]) >= 3 and isinstance(lesson["cases"], list),
+            isinstance(lesson.get("sections"), list)
+            and len(lesson["sections"]) >= 4
+            and isinstance(lesson["cases"], list),
             f"Incomplete lesson {key}",
         )
         for section in lesson["sections"]:
@@ -137,6 +139,24 @@ def index_lessons(chapters):
                 validate_table(section["table"], key)
         for exercise in ("example", "recall"):
             text_fields(lesson[exercise], ["prompt", "solution"])
+        walkthrough = lesson.get("walkthrough")
+        require(isinstance(walkthrough, dict), f"{key} invalid walkthrough")
+        text_fields(walkthrough, ["prompt"])
+        steps = walkthrough.get("steps")
+        require(
+            isinstance(steps, list)
+            and len(steps) >= 3
+            and all(map(string, steps))
+            and len({s.strip() for s in steps}) == len(steps)
+            and len(
+                {
+                    lesson[x]["prompt"].strip()
+                    for x in ("example", "walkthrough", "recall")
+                }
+            )
+            == 3,
+            f"{key} needs a second, distinct case with worked reasoning",
+        )
         index[key] = lesson
         for qid in lesson["cases"]:
             require(qid not in owner, f"{qid} mapped more than once")
@@ -152,6 +172,11 @@ def index_lessons(chapters):
                 f"{key} must build on a core lesson in the same subject",
             )
     return owner, index
+
+
+def form_group(item):
+    """A more specific review link must not reshuffle a saved exam."""
+    return item.get("formGroup", item["lessonId"])
 
 
 def assemble_forms(items):
@@ -174,17 +199,17 @@ def assemble_forms(items):
             )
             # The extra application items rotate across smaller subjects.
             quota = Counter((i + n) % 3 for n in range(len(group)))
-            freq = Counter(q["lessonId"] for q in group)
+            freq = Counter(form_group(q) for q in group)
             group.sort(
                 key=lambda q: (
                     "table" not in q,
-                    -freq[q["lessonId"]],
-                    q["lessonId"],
+                    -freq[form_group(q)],
+                    form_group(q),
                     q["id"],
                 )
             )
             for q in group:
-                key = q["lessonId"]
+                key = form_group(q)
                 j = min(
                     (k for k in quota if quota[k]),
                     key=lambda k: (
@@ -220,9 +245,20 @@ def assemble(exam, practice, chapters, checkpoints=(), amt=()):
             validate_common(q)
             text_fields(q, ["topic", "stem"])
             qid = q["id"]
-            lesson = links.get(qid) if pool == "exam" else q.get("lessonId")
+            lesson = q.get("lessonId")
             require(
-                lesson in index and index[lesson]["area"] == q["area"],
+                "formGroup" not in q, f"{qid} form group is assigned by the compiler"
+            )
+            if pool == "exam":
+                group = links[qid]
+                require(index[group]["area"] == q["area"], f"{qid} exam area mismatch")
+                lesson = q.get("lessonId", group)
+                if lesson != group:
+                    q = dict(q, formGroup=group)
+            require(
+                string(lesson)
+                and lesson in index
+                and index[lesson]["area"] == q["area"],
                 f"{qid} lesson mismatch {lesson}",
             )
             if "table" in q:

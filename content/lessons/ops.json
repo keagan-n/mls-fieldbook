@@ -16,6 +16,10 @@
         "body": "A control is a specimen with an expected range of results. Repeated measurements of the same material show how much variation to expect when a method is working consistently. A Levey–Jennings chart places successive results against the control mean and lines at one, two and three standard deviations (SD) above and below it.\n\nDifferent materials can have very different concentrations and spreads. To compare them, subtract each material’s own mean and divide by its own SD. A level with a mean of 80 and SD of 2 that measures 85 is at +2.5 SD. A higher concentration control at 205 with a mean of 200 and SD of 5 is only at +1 SD. The deviations in concentration are identical, but their meaning differs."
       },
       {
+        "title": "Read a sequence even when no individual point looks extreme",
+        "body": "A control chart contains two kinds of information. The distance from the mean describes how unusual an individual measurement is. The order of the points can reveal sustained behavior that no individual result would flag. The 10x rule looks for ten consecutive results on the same side of the mean. The points can move up and down within that half of the chart.\n\nA trend is a different observation. A series can rise steadily from below the mean to above it without meeting the same-side condition. Conversely, an alternating sequence of small and large positive deviations can meet the same-side rule without a steady increase.\n\nThe decision also depends on how the laboratory applies the rules. An exercise that explicitly evaluates 10x independently can flag a sequence with no 1₂s warning. A classical procedure that first requires a warning before examining those additional rules uses a different decision path."
+      },
+      {
         "title": "Apply a named rule set",
         "body": "In the classical Westgard procedure, a result beyond 2 SD triggers inspection of additional rules. Modern implementations may evaluate every rule independently. Check which version the laboratory uses. For this comparison, each control level has its own established mean. A plus or minus sign indicates direction from that mean.",
         "table": [
@@ -94,7 +98,15 @@
         "CMS · Individualized Quality Control Plan FAQ",
         "https://www.cms.gov/files/document/sc-13-59-clia-original-release-date-2025-08-03.pdf#page=4"
       ]
-    ]
+    ],
+    "walkthrough": {
+      "prompt": "A laboratory independently evaluates 10x for one control level. After a value below the mean, the next ten standardized results alternate between +0.3 and +0.8 SD. Which aspect of the sequence matters?",
+      "steps": [
+        "All ten values exceed the mean, even though the sequence reverses direction repeatedly.",
+        "The tenth positive value completes the same-side sequence. No point needs to exceed 2 SD under this stated implementation.",
+        "The sequence flags a possible shift. It cannot identify the cause, and it does not show a continuously rising trend."
+      ]
+    }
   },
   {
     "id": "ops-methods",
@@ -141,6 +153,10 @@
         ]
       },
       {
+        "title": "Predict which precision statistic survives a unit change",
+        "body": "A measurement expressed in mg/L has a number ten times as large as the same measurement in mg/dL. The distribution changes scale along with every individual result. Both the mean and the standard deviation gain the same factor, so their ratio stays constant. The percentage coefficient of variation (CV) therefore survives this kind of unit conversion.\n\nAn additive shift behaves differently. Adding the same amount to every result moves the mean while leaving each observation’s distance from the mean unchanged. The standard deviation stays fixed, yet the CV changes because its denominator has changed. A smaller CV in that circumstance does not demonstrate less random variation.\n\nThis distinction matters when comparing reports before and after a method adjustment. Look at the means and standard deviations behind the percentages. A comparison is most meaningful when both methods are evaluated at comparable concentrations and on a scale with a meaningful zero."
+      },
+      {
         "title": "Look at clinical decision points",
         "body": "A method comparison often represents the new result as y = a + bx, where x represents the comparison method. Subtract x to estimate the difference at any chosen concentration. The result is a + (b − 1)x. The intercept contributes a constant difference and a slope away from one contributes a concentration-dependent difference.\n\nTwo methods may correlate almost perfectly while disagreeing enough to change interpretation. A fitted line can also cross the identity line. In that situation positive and negative differences can cancel in the overall mean. Examine clinically important concentrations separately and consider the uncertainty around the fitted relationship."
       },
@@ -178,7 +194,15 @@
         "NIST · Coefficient of variation",
         "https://itl.nist.gov/div898/software/dataplot/refman2/auxillar/coefvari.htm"
       ]
-    ]
+    ],
+    "walkthrough": {
+      "prompt": "A control has mean 40 mg/dL and SD 2 mg/dL. One export converts all values to mg/L. A separate faulty export adds 10 mg/dL to every original reading. Which export preserves the CV?",
+      "steps": [
+        "The original CV is 100 × 2 ÷ 40 = 5%.",
+        "Conversion gives mean 400 mg/L and SD 20 mg/L, so the CV remains 5%.",
+        "The offset gives mean 50 mg/dL and SD 2 mg/dL, producing a CV of 4%. The lower percentage reflects the altered denominator."
+      ]
+    }
   },
   {
     "id": "ops-statistics",
@@ -224,6 +248,10 @@
         ]
       },
       {
+        "title": "Test whether overall agreement hides a small subgroup",
+        "body": "Overall percent agreement counts every matching pair and divides by the total number of pairs. This gives each specimen equal weight. If almost every comparator result is negative, the negative group can dominate the summary. Poor agreement among the few comparator-positive specimens can disappear inside a high overall percentage.\n\nOne way to understand the arithmetic is to split the total into contributions. Positive percent agreement measures the fraction matched within the comparator-positive group. Negative percent agreement measures the fraction matched within the comparator-negative group. The overall value weights these two percentages by the numbers of specimens in their groups. A simple average of the two percentages gives each group equal weight and answers a different question.\n\nIf the comparator is not a reliable reference for disease status, these measurements describe agreement. They cannot tell which method was correct on a discordant specimen or whether both missed the same condition."
+      },
+      {
         "title": "Change the population",
         "body": "When the condition is rare, the group without it is large. Even a small false-positive rate applied to that group can produce more positive results than true disease does. This is why predictive values from an artificially balanced validation set can mislead a screening service.\n\nFor a projection, start with the proposed population size and prevalence. Allocate the people to affected and unaffected groups first. Apply sensitivity to the affected group and one minus specificity to the unaffected group. This calculation assumes the test characteristics transfer. Different disease severity or referral patterns can challenge that assumption."
       },
@@ -253,7 +281,15 @@
         "NIST Dataplot · Binomial interval and standard error",
         "https://itl.nist.gov/div898/software/dataplot/refman2/auxillar/exacbino.htm"
       ]
-    ]
+    ],
+    "walkthrough": {
+      "prompt": "An evaluation includes 20 comparator positives and 980 comparator negatives. The new test agrees on 10 of the positives and all 980 negatives. Why might a headline of 99% agreement mislead?",
+      "steps": [
+        "The overall proportion is (10 + 980) ÷ 1,000 = 99%.",
+        "Positive percent agreement is 10 ÷ 20 = 50%. Negative percent agreement is 980 ÷ 980 = 100%.",
+        "The large negative group contributes 980 of the 990 matches. The headline conceals disagreement on half of the comparator positives."
+      ]
+    }
   },
   {
     "id": "ops-quality",
@@ -270,6 +306,10 @@
       {
         "title": "Start with an authorized method",
         "body": "A technologist receives a revised calculation sheet after a software update. The arithmetic matches the manufacturer’s examples and the staff have rehearsed the change. One question remains before implementation. Which version is authorized for patient testing?\n\nUnder US CLIA, the current laboratory director must approve, sign and date procedures and changes before use. Method verification, staff training and authorization generate different evidence. A practical document system records the effective date and makes the current version easy to find at the workstation. A supervisor can then reconstruct which instructions governed a particular result without guessing from a file’s modification date."
+      },
+      {
+        "title": "Reconstruct which procedure governed an older result",
+        "body": "A procedure can have an approval date, an initial use date and a discontinuation date. They answer different questions. Approval records authorization before implementation. Initial use and discontinuation define the operational interval during which that version governed testing. The current revision alone cannot establish how an older report was produced.\n\nFor the US CLIA test procedure retention requirement, a copy of each procedure must remain available for at least two years after discontinuation, with its initial use and discontinuation dates. The interval starts when that procedure is discontinued. A method used for many years does not use up this retention period while still active. Other applicable requirements may call for a longer period.\n\nWhen a result is questioned, the relevant historical procedure may describe an older calculation or reportable range. Recalculating under today’s instructions might answer what the current system would do while leaving the original investigation unresolved."
       },
       {
         "title": "Test the routine system",
@@ -335,8 +375,20 @@
       [
         "OSHA · Bloodborne pathogens standard",
         "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.1030"
+      ],
+      [
+        "42 CFR § 493.1105 · Test procedure retention",
+        "https://www.law.cornell.edu/cfr/text/42/493.1105"
       ]
-    ]
+    ],
+    "walkthrough": {
+      "prompt": "Version A entered use April 1, 2020 and was discontinued April 1, 2025. Version B received approval March 15, 2025 and entered use April 1, 2025. An inquiry in May 2026 concerns a result from March 20, 2025. Which version matters?",
+      "steps": [
+        "Version B had approval but had not entered use. Version A governed testing on March 20.",
+        "The two-year minimum for version A runs from April 1, 2025 to April 1, 2027.",
+        "The inquiry falls inside that period. The historical version and its use dates should still be available."
+      ]
+    }
   },
   {
     "id": "ops-management",
@@ -381,6 +433,10 @@
         ]
       },
       {
+        "title": "Match the assessment to the decision being taught",
+        "body": "A measurable learning objective needs an observable action and a criterion for success. The assessment should also preserve the conditions that make the action meaningful. Someone who can recognize the correct plan when shown four alternatives may still struggle to create a plan from an unfamiliar workload. Both activities can generate a score, but they test different performances.\n\nA useful scoring design separates the overall percentage from any requirement that must be met on every case. For example, a local training program might allow one arithmetic error across ten scenarios but require every escalation decision to be correct. The same total score can then represent two different outcomes. State both requirements before reviewing performance.\n\nA later evaluation can examine a new set of realistic records to see whether learning transfers beyond the examples used in training. A repeated exercise with identical answers provides weaker evidence about handling an unfamiliar case."
+      },
+      {
         "title": "Find the break-even point",
         "body": "For a simple model, subtract variable cost per report from revenue per report. The remainder is the contribution toward fixed costs. Divide fixed costs by that contribution to find the number of reports that covers all costs. When comparing in-house testing with referral, the avoided referral charge can replace revenue if income is otherwise unchanged.\n\nA zero or negative contribution cannot recover a positive fixed cost by increasing volume. A positive contribution still needs enough capacity. If the calculated break-even volume exceeds what one analyzer can complete, the proposed equipment plan needs revision.\n\nAverages based on full batches underestimate cost when the last batch is partially filled. For capacity of 25 reports per batch, 51 reports require three batches. A direct cost calculation using three control sets is more defensible than treating the final report as a fraction of a complete run.\n\nIf a continuous calculation gives 37.2 reports, the smallest feasible volume covering costs is 38 whole reports under a constant unit-cost assumption. If an additional control batch is triggered, calculate actual costs again at that integer volume."
       },
@@ -406,7 +462,15 @@
         "CDC · Designing measurable learning objectives",
         "https://www.cdc.gov/training-development/php/about/design-training-learning-objectives.html"
       ]
-    ]
+    ],
+    "walkthrough": {
+      "prompt": "A training exercise requires at least nine of ten schedules to be correct and every urgent referral to be identified. Two learners each score nine. One missed an ordinary scheduling constraint and the other missed an urgent referral. Who met the stated objective?",
+      "steps": [
+        "Both met the overall threshold because 9 ÷ 10 = 90%.",
+        "Only the first learner met the separate referral criterion. The second missed a required decision.",
+        "The first learner meets both conditions. The identical total scores do not make the performances equivalent under this rubric."
+      ]
+    }
   },
   {
     "id": "immune-function",
@@ -423,6 +487,10 @@
       {
         "title": "What does the assay count?",
         "body": "A concentration assay asks how much of a molecule the reagent can recognize. A functional assay asks whether a biological process proceeds under defined conditions. A protein may retain the structure recognized by the detecting antibody while losing the ability to perform its normal task. Conversely, a low activity signal may reflect loss of function in the tube during transport.\n\nC1 esterase inhibitor illustrates this distinction. In a patient with recurrent swelling, normal or elevated C1 inhibitor antigen combined with reproducibly reduced inhibitor function raises concern for a dysfunctional protein. Finding antigen alone does not establish adequate inhibition. Check handling and confirm unexpected results before attaching a specific inherited diagnosis."
+      },
+      {
+        "title": "How active complement can leave low levels in blood",
+        "body": "Complement proteins circulate in forms that can be activated in sequence. During an immune response, one activated component helps convert molecules of the next component into active fragments. Some fragments attach to targets, and others help recruit immune cells. Repeated activation can use up circulating protein faster than the body replaces it. This is called consumption.\n\nIn systemic lupus erythematosus, antibodies can bind material released from the body’s own cells. These antibody–antigen complexes can activate the classical complement pathway. C4 participates early in this pathway and C3 participates farther along. Concentrations of both can fall together. A sample taken during vigorous activation may therefore have less remaining capacity to complete a functional complement test.\n\nThe time course helps separate explanations. A lifelong absence of one component usually produces a persistent defect. Several components falling together from a documented baseline and then recovering support an acquired process. Concentrations alone cannot identify its cause."
       },
       {
         "title": "Localize the break in complement activity",
@@ -492,8 +560,24 @@
       [
         "Mayo Clinic Laboratories · Functional C1 inhibitor",
         "https://www.mayocliniclabs.com/test-catalog/Overview/616906"
+      ],
+      [
+        "ARUP Consult · Complement deficiency and consumption",
+        "https://arupconsult.com/content/complement-deficiency"
+      ],
+      [
+        "ARUP Consult · Laboratory findings in systemic lupus erythematosus",
+        "https://arupconsult.com/content/systemic-lupus-erythematosus"
       ]
-    ]
+    ],
+    "walkthrough": {
+      "prompt": "A person with established lupus has C3 of 118 mg/dL and C4 of 26 mg/dL when well. During new symptoms, C3 is 55 mg/dL, C4 is 7 mg/dL and CH50 is low. Later all three return to baseline. Why is complete inherited C4 deficiency a poor explanation?",
+      "steps": [
+        "The earlier measurable C4 and normal functional result show that the classical pathway previously had the components needed to function.",
+        "During symptoms, two proteins at different stages fell together. Consumption could leave less C3 and C4 available to support CH50 activity.",
+        "Recovery strengthens the case for a temporary process. These changes support complement consumption in context, while other findings determine whether lupus activity explains the symptoms."
+      ]
+    }
   },
   {
     "id": "immune-timing",
@@ -509,6 +593,10 @@
       {
         "title": "Put every result on a timeline",
         "body": "A serology report is a sample of an evolving response. Before comparing positive and negative signs, identify the target of each assay, whether it detects antigen or host antibody, and the time between symptoms, exposures and collection. An early negative antibody result and a late positive antibody result can describe the same illness.\n\nIgM often appears early, but its meaning depends on the antigen and disease. IgG can persist long after the event that produced it. A strong signal from one specimen rarely gives a precise infection date. Some markers support a particular interpretation only in combination."
+      },
+      {
+        "title": "When the antibody came from someone else",
+        "body": "An antibody result identifies what the antibody recognizes. Establishing who made it requires a history. In active immunity, a person’s own B cells respond to an antigen. Some become plasma cells that secrete antibodies, and some become memory cells capable of responding to a later encounter.\n\nPassive immunity occurs when a person receives antibodies already made by another immune system. Maternal IgG crossing the placenta is one example. An immune globulin preparation is another. These molecules can bind their targets as soon as they arrive. Their presence provides no evidence that the recipient formed memory cells.\n\nHepatitis B immune globulin, abbreviated HBIG, contains antibody to the hepatitis B surface antigen. The same anti-HBs assay detects antibodies supplied by HBIG and antibodies produced after vaccination. Passive anti-HBs can remain measurable for four to six months. A positive result soon after HBIG can therefore be genuine while the recipient’s own response remains uncertain."
       },
       {
         "title": "Read hepatitis B markers by target",
@@ -575,8 +663,24 @@
       [
         "Lupus Anticoagulant Reflex Panel",
         "https://arupconsult.com/ati/lupus-anticoagulant-reflex-panel"
+      ],
+      [
+        "CDC · Hepatitis B immune responses",
+        "https://www.cdc.gov/pinkbook/hcp/table-of-contents/chapter-10-hepatitis-b.html"
+      ],
+      [
+        "CDC · Active and passive immunity",
+        "https://www.cdc.gov/vaccines/basics/immunity-types.html"
       ]
-    ]
+    ],
+    "walkthrough": {
+      "prompt": "Two adults have negative hepatitis B surface antigen, negative total core antibody and positive surface antibody. Adult A has a documented completed vaccine series and no recent immune globulin. Adult B received HBIG three weeks ago and has no vaccination records. Can both reports document vaccine response?",
+      "steps": [
+        "The surface antibody is present in both. Negative core antibody provides no serologic evidence of prior natural exposure in this pattern.",
+        "Adult A’s history and pattern fit vaccine-associated immunity. The vaccine contains surface antigen, so a core antibody response is not expected.",
+        "Adult B has a recent external source of anti-HBs. The positive result cannot distinguish transferred antibody from a personal vaccine response or establish lasting immune memory."
+      ]
+    }
   },
   {
     "id": "immune-rheumatic",
@@ -593,6 +697,10 @@
       {
         "title": "Begin with the phenotype",
         "body": "An antinuclear antibody (ANA) result detects reactivity against a broad group of cellular targets. The same positive screen can occur in several connective tissue diseases and in people without systemic autoimmune disease. A patient with objective synovitis and a patient with unexplained fatigue therefore begin with different probabilities of inflammatory disease.\n\nUse the clinical findings to select the next question. A photosensitive eruption with abnormal urine findings suggests a different follow-up from Raynaud phenomenon with progressive skin thickening. In a compatible lupus presentation, antibodies to double-stranded DNA or Smith antigen supply more specific support. Neither result alone assesses renal injury. The organ problem requires its own measurements."
+      },
+      {
+        "title": "How the clinical picture changes the meaning of a positive ANA",
+        "body": "An antinuclear antibody (ANA) screen detects antibodies that react with cellular targets. A person can have these antibodies without having lupus. When lupus is the condition under consideration, a genuine antibody signal in a person without lupus still counts as a false positive for that particular diagnosis.\n\nSensitivity asks what proportion of people with the disease have a positive test. Positive predictive value reverses the question. Among all people with a positive result, how many have the disease? The second proportion depends on how common the disease was in the tested group before the result was available.\n\nA compatible history changes that starting probability. A group selected for inflammatory arthritis and characteristic skin or kidney findings is more likely to include people with lupus than a group selected for isolated fatigue. The same screening test can therefore have a very different yield in the two groups."
       },
       {
         "title": "Match specificity to the finding",
@@ -658,8 +766,24 @@
       [
         "ACR/EULAR · Primary Sjögren classification study",
         "https://pubmed.ncbi.nlm.nih.gov/27789466/"
+      ],
+      [
+        "American College of Rheumatology · Antinuclear antibodies",
+        "https://rheumatology.org/I-Am-A/Patient-Caregiver/Diseases-Conditions/Antinuclear-Antibodies-ANA"
+      ],
+      [
+        "Understanding diagnostic tests · Sensitivity, specificity and predictive values",
+        "https://pubmed.ncbi.nlm.nih.gov/17407452/"
       ]
-    ]
+    ],
+    "walkthrough": {
+      "prompt": "Use a hypothetical screen with 90% sensitivity and 90% specificity. These are teaching values. In two groups of 1,000 people, one has 10 people with the disease and the other has 200. What share of positive results represents disease in each group?",
+      "steps": [
+        "In the first group, 9 of 10 affected people test positive. With 90% specificity, 10% of the 990 unaffected people also test positive, adding 99.",
+        "That gives 9 true positives among 108 positive results, about 8%. In the second group there are 180 true positives and 80 false positives.",
+        "The second group yields 180 ÷ 260, about 69%. Test performance stayed fixed. The proportion of affected people entering each group changed the interpretation."
+      ]
+    }
   },
   {
     "id": "immune-organ",
@@ -675,6 +799,10 @@
       {
         "title": "Check whether the patient can make the measured antibody",
         "body": "A negative test can miss disease when the patient makes little of the antibody class being measured. In celiac disease, the usual first serologic question is whether IgA directed against tissue transglutaminase is present. A companion total IgA measurement determines whether the patient produces enough of that class for a negative specific result to be informative.\n\nWhen IgA is profoundly deficient, a second IgA assay can repeat the original limitation even if its antigen differs. An appropriate IgG-based assay for tissue transglutaminase or deamidated gliadin peptides addresses the class problem. A different limitation arises after gluten withdrawal. Antibody concentrations can fall after the dietary stimulus disappears. Normal total IgA cannot correct that loss of sensitivity.\n\nHLA-DQ2 and HLA-DQ8 genotyping answers a susceptibility question. Absence of the relevant susceptibility types makes celiac disease unlikely. Presence is common enough that it cannot prove active disease. A genotype remains informative about inheritance even when the current diet complicates serology."
+      },
+      {
+        "title": "How a stomach antibody can explain a blood count",
+        "body": "Vitamin B12 is needed for normal DNA synthesis. In the stomach, parietal cells produce intrinsic factor, a protein that carries B12 through part of its journey. Cells in the terminal ileum, the last part of the small intestine, recognize the B12–intrinsic factor complex and absorb the vitamin.\n\nAutoimmune injury to parietal cells can reduce intrinsic factor production. Blocking antibodies can also interfere with the binding of B12 to intrinsic factor. Either problem can reduce absorption despite adequate dietary intake. In bone marrow, impaired DNA synthesis slows nuclear maturation as developing cells continue to grow. Larger red cells and unusually segmented neutrophil nuclei are familiar clues to this process.\n\nAn antibody to a parietal cell target supports gastric autoimmunity but also occurs in other settings. A positive intrinsic factor blocking antibody is more specific for pernicious anemia in a compatible patient. Some affected people lack detectable blocking antibody, so a negative result leaves other evidence important."
       },
       {
         "title": "Ask whether the target fits the syndrome",
@@ -732,8 +860,28 @@
       [
         "Autoimmune Hepatitis",
         "https://arupconsult.com/content/autoimmune-hepatitis"
+      ],
+      [
+        "ARUP Consult · Macrocytic anemia and blood film findings",
+        "https://arupconsult.com/content/anemia"
+      ],
+      [
+        "Mayo Clinic Laboratories · Intrinsic factor blocking antibody",
+        "https://www.mayocliniclabs.com/test-catalog/overview/9335"
+      ],
+      [
+        "Mayo Clinic Laboratories · Parietal cell antibodies",
+        "https://www.mayocliniclabs.com/test-catalog/overview/83728"
       ]
-    ]
+    ],
+    "walkthrough": {
+      "prompt": "An adult has anemia, a mean red cell volume of 114 fL, hypersegmented neutrophils and low vitamin B12. Dietary intake appears adequate. Parietal cell antibodies are present and intrinsic factor blocking antibody is absent. Which parts of the explanation are secure?",
+      "steps": [
+        "The enlarged red cells, neutrophil changes and low vitamin B12 fit impaired DNA synthesis. The cell appearance alone could also occur with folate deficiency.",
+        "Adequate intake leaves absorption as a possible source of the deficiency. Gastric autoimmunity could reduce delivery of B12 to the ileum by reducing intrinsic factor.",
+        "The parietal cell antibody supports that possibility. The absent blocking antibody leaves the precise cause unresolved because this test misses some cases of pernicious anemia."
+      ]
+    }
   },
   {
     "id": "immune-signals",
@@ -750,6 +898,10 @@
       {
         "title": "Separate recognition from symptoms",
         "body": "A food-specific IgE assay asks whether circulating IgE recognizes material in an allergen preparation. A positive result establishes sensitization. People can remain tolerant of a food despite measurable specific IgE. A matching skin prick result adds a second demonstration of sensitization, but the history of exposure and symptoms still matters.\n\nBroad testing in someone with little reason to suspect a reaction can produce findings that distract from the clinical question. Start with the suspected exposure, the interval before symptoms and the reproducibility of the reaction. A medically supervised oral food challenge is a reference assessment in selected cases. It requires clinical oversight because an allergic reaction is possible."
+      },
+      {
+        "title": "Why biotin can move two thyroid results in opposite directions",
+        "body": "Some immunoassays use the strong attraction between the vitamin biotin and a protein called streptavidin to hold the measured complexes in place. When a sample contains enough free biotin, some of the available attachment sites can become occupied by that free vitamin. Fewer labeled complexes are retained and the measured signal falls.\n\nThe direction of the reported concentration depends on the assay design. A sandwich assay normally gives more signal as the amount of target increases. A loss of signal can therefore produce a falsely low concentration. In a competitive assay, the patient’s target competes with a labeled molecule. More target normally means less label is retained. The same signal loss can now produce a falsely high concentration.\n\nThese effects depend on the particular assay. A supplement history matters most when the affected measurements use a susceptible design. An apparently consistent pair of thyroid results can arise from a single shared interference."
       },
       {
         "title": "Identify a change from baseline",
@@ -815,8 +967,24 @@
       [
         "Mayo Clinic Laboratories · hCG interference",
         "https://www.mayocliniclabs.com/test-catalog/Overview/606587"
+      ],
+      [
+        "AACC · Biotin interference in laboratory tests",
+        "https://pubmed.ncbi.nlm.nih.gov/32445355/"
+      ],
+      [
+        "American Thyroid Association · Immunoassay accuracy and biotin",
+        "https://www.thyroid.org/professionals/laboratory-services-library/accuracy-and-reproducibility/"
       ]
-    ]
+    ],
+    "walkthrough": {
+      "prompt": "A patient taking a high-dose biotin supplement has low thyroid-stimulating hormone (TSH) and high free thyroxine (T4) on one platform. Both are within range on a platform without biotin-based capture. The first TSH assay is a sandwich assay and the free T4 assay is competitive. How can one interference explain both?",
+      "steps": [
+        "Start with the common event. Excess free biotin can reduce retained signal in both susceptible assays.",
+        "For TSH, a smaller signal corresponds to less measured hormone. For free T4, a smaller signal corresponds to more measured hormone.",
+        "The opposing errors mimic an overactive thyroid. Agreement with the predicted directions and the method-dependent discrepancy support interference as an explanation."
+      ]
+    }
   },
   {
     "id": "immune-transplant",
@@ -831,6 +999,10 @@
       {
         "title": "Read the two records in the correct direction",
         "body": "A recipient antibody report lists targets recognized by the recipient’s immune system. A donor HLA typing report lists antigens the donor expresses. The two records use similar names for very different observations. An antibody to HLA-B8 in a recipient does not imply the recipient carries B8. A donor typed B8 does not automatically have an antibody against B8.\n\nDuring virtual crossmatching, the laboratory compares relevant antibody specificities with the proposed donor’s HLA typing. A shared target is a potential donor-specific antibody (DSA). Whether it represents unacceptable risk depends on the underlying evidence and transplant program criteria. A laboratory should distinguish a potential overlap from a completed compatibility decision."
+      },
+      {
+        "title": "Why a full sibling has a one-in-four chance of an HLA match",
+        "body": "The genes encoding human leukocyte antigens (HLA) lie close together on chromosome 6. A set of variants traveling together on one chromosome is called a haplotype. A child inherits one haplotype from each biological parent and expresses HLA molecules from both sets.\n\nFor a simple family calculation, give one parent haplotypes A and B and the other C and D. The letters here label whole inherited blocks. Assume all four blocks are distinct and that no exchange occurs within a block. Each child has four equally likely combinations. If the recipient inherited AC, a full sibling can inherit AC, AD, BC or BD.\n\nAC shares both blocks. AD and BC each share one, a relationship called haploidentical. BD shares neither inherited block with this recipient. The same family can therefore contain siblings with very different HLA relationships. Actual typing establishes which combination a particular person inherited."
       },
       {
         "title": "Understand the population denominator",
@@ -893,7 +1065,23 @@
       [
         "Principles of Virtual Crossmatch Testing for Kidney Transplantation.",
         "https://pubmed.ncbi.nlm.nih.gov/35685330/"
+      ],
+      [
+        "The HLA system · Inheritance of parental haplotypes",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC2628004/"
+      ],
+      [
+        "Histocompatibility · HLA matching among relatives",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3680359/"
       ]
-    ]
+    ],
+    "walkthrough": {
+      "prompt": "A transplant candidate has three full siblings. Under the simplified inheritance model, is the chance of at least one sibling matching both haplotypes 75%?",
+      "steps": [
+        "Start with one sibling. One of four combinations matches both blocks, so the chance of missing a full match is 3/4.",
+        "Each sibling’s inheritance is independent in this model. The chance all three miss is (3/4) × (3/4) × (3/4) = 27/64.",
+        "Subtract from one. The chance of at least one full match is 37/64, about 58%. Adding three separate 25% probabilities would count some families with multiple matches more than once."
+      ]
+    }
   }
 ]

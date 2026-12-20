@@ -235,10 +235,10 @@
     "topic": "Modified methods",
     "stem": "A US laboratory changes a cleared assay to use a specimen type outside its labeling. A supervisor proposes the verification checklist used for the original unmodified assay. Which plan addresses the change under CLIA?",
     "options": [
-      "Establish applicable specifications including analytical sensitivity and interference",
-      "Verify precision alone on the new matrix",
-      "Use the original clearance and compare two QC levels",
-      "Compare patient reference intervals alone"
+      "Establish performance specifications for the modified assay",
+      "Verify precision in the new specimen type and retain the other claims",
+      "Retain the original clearance claims and compare two control levels",
+      "Compare patient reference intervals for the two specimen types"
     ],
     "why": [
       "Before reporting, establish applicable accuracy, precision, analytical sensitivity, specificity including interference, reportable range, reference intervals and any other relevant characteristics for the modified system.",
@@ -285,10 +285,10 @@
     "topic": "Control selection",
     "stem": "An audit of a US nonwaived titer assay finds that staff run one negative control and one strongly reactive sample with no assigned titer, scored only as positive. The standard CLIA default applies. Which change directly checks the missing performance characteristic?",
     "options": [
-      "Retain the negative and include control material with assigned titer reactivity",
-      "Record two negative replicates",
-      "Run two strong controls as positive or negative",
-      "Replace both with a single endpoint calibrator"
+      "Keep the negative and add a control with an assigned titer",
+      "Use two replicates of the negative control as a matched pair",
+      "Score two strongly reactive controls as positive or negative",
+      "Replace both controls with one assigned endpoint calibrator"
     ],
     "why": [
       "Under the default rule, each testing day needs a negative control and one with titered reactivity. Assessing the expected endpoint challenges the dilution series.",

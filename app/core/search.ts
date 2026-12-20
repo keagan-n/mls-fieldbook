@@ -13,6 +13,8 @@ const searchText = new Map(
         ...l.sections.map((section) => section.title + ' ' + section.body),
         l.example.prompt,
         l.example.solution,
+        l.walkthrough.prompt,
+        ...l.walkthrough.steps,
         l.recall.prompt,
         l.recall.solution,
         ...studyBank

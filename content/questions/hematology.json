@@ -188,7 +188,8 @@
         "Absolute reticulocytes",
         "Low"
       ]
-    ]
+    ],
+    "lessonId": "heme-reticulocytes"
   },
   {
     "id": "H06",
@@ -217,7 +218,8 @@
         "https://arupconsult.com/content/hemolytic-anemias"
       ]
     ],
-    "level": "Application"
+    "level": "Application",
+    "lessonId": "heme-film"
   },
   {
     "id": "H07",
@@ -378,10 +380,10 @@
       "Afibrinogenemia"
     ],
     "why": [
-      "Preserved adhesion with broad aggregation failure suggests GPIIb/IIIa dysfunction.",
-      "Its selective ristocetin defect reverses this pattern.",
-      "Large pale platelets would be expected.",
-      "This mimic conflicts with normal fibrinogen."
+      "GPIIb/IIIa normally binds fibrinogen to bridge activated platelets. Its dysfunction impairs the response to several agonists while sparing ristocetin-induced agglutination through GPIb.",
+      "A GPIb defect would impair the ristocetin response. Here that is the preserved response.",
+      "Deficient alpha granules usually leave conspicuously large, pale platelets. The reported morphology is normal.",
+      "Loss of the fibrinogen bridge can mimic a receptor defect, but this patient has a normal fibrinogen result."
     ],
     "sources": [
       [
@@ -395,18 +397,18 @@
     "id": "H13",
     "area": "Hematology",
     "topic": "Platelet secretion",
-    "stem": "With medication effects excluded, a patient lacks secondary ADP and epinephrine waves and releases little ATP. Which test distinguishes missing dense granules from impaired release of existing granules?",
+    "stem": "A patient has normal platelet numbers and no relevant medication exposure. Secondary responses to ADP and epinephrine are absent. ATP release is low on two occasions. Which study would most directly distinguish a shortage of dense granules from impaired secretion of existing granules?",
     "options": [
       "Whole-mount platelet electron microscopy",
-      "Repeat ATP release measurement",
-      "GPIb receptor quantitation",
-      "Routine platelet count"
+      "Repeat measurement of ATP secretion",
+      "Flow cytometry for platelet GPIb expression",
+      "Optical platelet count and mean volume"
     ],
     "why": [
-      "Direct enumeration shows whether granules are present.",
-      "Low release still fits either mechanism.",
-      "This evaluates adhesion rather than granule stores.",
-      "Dense granule deficiency can occur with normal counts."
+      "Electron microscopy allows the dense granules to be counted. A reduced number favors a storage defect. A normal number with low ATP release directs attention to granule contents or secretion.",
+      "Low ATP release is the shared finding. Reproducing it cannot distinguish an inventory problem from a release problem.",
+      "GPIb supports platelet adhesion. Its surface density does not reveal how many dense granules are present.",
+      "A platelet count and mean volume can both be normal in a dense granule disorder. Neither measures the contents of individual platelets."
     ],
     "sources": [
       [
@@ -420,7 +422,7 @@
     "id": "H14",
     "area": "Hematology",
     "topic": "Platelet morphology",
-    "stem": "A family has lifelong bleeding and macrothrombocytopenia. Platelets appear gray and nearly agranular. GPIb expression and ristocetin response are preserved. Which diagnosis fits?",
+    "stem": "Two siblings have lifelong nosebleeds and thrombocytopenia. Their blood films show unusually large, pale platelets with few visible granules. GPIb expression and ristocetin-induced agglutination are preserved. Which diagnosis best accounts for all three findings?",
     "options": [
       "Gray platelet syndrome",
       "Bernard-Soulier syndrome",
@@ -428,15 +430,19 @@
       "Isolated delta storage pool deficiency"
     ],
     "why": [
-      "Large pale granule-poor platelets with low counts are characteristic.",
-      "Large platelets fit but preserved ristocetin function argues against it.",
-      "Platelets are typically unusually small.",
-      "Routine size and count are generally normal."
+      "Deficient alpha granules leave large platelets with little visible granulation. The low count and inherited bleeding history fit the same defect.",
+      "A defect of the GPIb complex can also cause large platelets and a low count. Preserved ristocetin-induced agglutination argues against the classic form.",
+      "This disorder can cause thrombocytopenia, but the expected platelets are unusually small.",
+      "Delta granules are dense granules. Their isolated deficiency usually leaves the platelet count and routine film appearance normal."
     ],
     "sources": [
       [
         "Functional Platelet Disorders",
         "https://arupconsult.com/content/functional-platelet-disorders"
+      ],
+      [
+        "MedlinePlus Genetics · Gray platelet syndrome",
+        "https://medlineplus.gov/genetics/condition/gray-platelet-syndrome/"
       ]
     ],
     "level": "Application"
@@ -610,10 +616,10 @@
       "Broader antibody immunoassay"
     ],
     "why": [
-      "The functional assay tests antibody-mediated platelet activation.",
-      "Reproducible binding alone cannot establish activation.",
-      "Counts track evolution without identifying the mechanism.",
-      "Including more isotypes still measures binding."
+      "Serotonin release provides a functional readout of platelet activation. It addresses the question left open by a weakly positive PF4–heparin antibody test.",
+      "A second immunoassay can confirm reproducible antibody binding. Some binding antibodies do not activate platelets.",
+      "Counts help track thrombocytopenia over time. Postoperative platelet loss has multiple causes and cannot demonstrate the antibody’s effect.",
+      "A broader immunoassay can detect additional antibody classes but still measures binding, leaving platelet activation unresolved."
     ],
     "sources": [
       [
@@ -936,7 +942,8 @@
         "https://arupconsult.com/content/chronic-lymphocytic-leukemia"
       ]
     ],
-    "level": "Application"
+    "level": "Application",
+    "lessonId": "heme-nodal"
   },
   {
     "id": "H32",
@@ -1000,10 +1007,10 @@
       "DEK::NUP214"
     ],
     "why": [
-      "The specified chromosome 16 inversion joins these genes.",
-      "This corresponds to t(8;21).",
-      "This is typically associated with t(15;17).",
-      "This corresponds to t(6;9)."
+      "The inversion brings two regions of chromosome 16 together. This pairs CBFB with MYH11. An assay specific to the fusion on the requisition would leave this target untested.",
+      "This fusion is associated with t(8;21). The requisition conflicts with the reported inversion.",
+      "PML and RARA usually join in t(15;17), which involves two different chromosomes.",
+      "The characteristic rearrangement for this fusion is t(6;9). Neither breakpoint matches the report."
     ],
     "sources": [
       [
@@ -1150,7 +1157,7 @@
     "id": "H40",
     "area": "Hematology",
     "topic": "Monoclonal protein typing",
-    "stem": "A patient with anemia and rouleaux has a narrow serum electrophoresis peak. Which additional method determines whether the peak contains IgG kappa or IgG lambda?",
+    "stem": "An adult with anemia and rouleaux has a narrow serum electrophoresis peak. A second report describes a discrete band at that position in the anti-IgG and anti-kappa lanes, with no matching band in the anti-lambda lane. Which method produced the second report?",
     "options": [
       "Serum immunofixation",
       "Total IgG concentration",
@@ -1158,10 +1165,10 @@
       "Serum free light-chain ratio"
     ],
     "why": [
-      "Heavy-chain and light-chain antisera characterize the discrete protein.",
-      "Both monoclonal and polyclonal IgG contribute.",
-      "Peak area estimates amount rather than light-chain identity.",
-      "Unbound chains do not directly identify the light chain on the intact peak."
+      "Immunofixation uses separate antisera to identify proteins at the same migration position. Matching restricted bands identify an IgG kappa component. The pattern alone does not establish myeloma.",
+      "Quantitative IgG includes polyclonal background. It gives a concentration without showing a restricted band.",
+      "Integrating the peak area estimates quantity. It cannot assign an immunoglobulin type.",
+      "The ratio compares unbound kappa and lambda in serum. It cannot pair a light chain with the IgG in this peak."
     ],
     "sources": [
       [
@@ -1403,7 +1410,8 @@
         "https://pmc.ncbi.nlm.nih.gov/articles/PMC9057813/"
       ]
     ],
-    "level": "Foundation"
+    "level": "Foundation",
+    "lessonId": "heme-itp"
   },
   {
     "id": "H48",
@@ -1510,18 +1518,18 @@
     "id": "H51",
     "area": "Hematology",
     "topic": "Mixed anemia",
-    "stem": "A patient with chronic inflammation develops microcytosis. Ferritin is equivocal during a flare. Which additional pattern most supports superimposed absolute iron deficiency over inflammation alone?",
+    "stem": "A patient with chronic inflammatory disease develops microcytosis during a flare. Ferritin is equivocal, serum iron is low and there is no evidence of hemolysis. Which combination most strongly supports an additional absolute iron deficiency?",
     "options": [
-      "Elevated soluble transferrin receptor and increased TIBC",
-      "Normal receptor and low TIBC",
-      "Low serum iron",
-      "High ferritin during the flare"
+      "High soluble transferrin receptor and high TIBC",
+      "Normal soluble transferrin receptor and low TIBC",
+      "Low soluble transferrin receptor and low TIBC",
+      "Normal soluble transferrin receptor and normal TIBC"
     ],
     "why": [
-      "Both move toward absolute deficiency rather than typical isolated inflammation.",
-      "This favors inflammation-related restriction.",
-      "Both mechanisms can lower serum iron.",
-      "Inflammation makes this result difficult to interpret in isolation."
+      "Iron-deprived erythroid cells increase transferrin receptor expression. A rise in soluble receptor together with higher binding capacity supports depleted stores, even when inflammation clouds the ferritin result.",
+      "Inflammation can reduce transferrin and therefore total iron binding capacity (TIBC). The receptor gives little additional support for depleted stores.",
+      "Both results can be low in inflammation. The soluble receptor has moved opposite to the usual direction in absolute deficiency.",
+      "Both measurements can remain within range in inflammation. Low serum iron alone cannot distinguish restricted iron availability from depleted stores."
     ],
     "sources": [
       [
@@ -1539,7 +1547,7 @@
     "id": "H52",
     "area": "Hematology",
     "topic": "Megaloblastic anemia",
-    "stem": "Macrocytosis and hypersegmented neutrophils accompany borderline serum B12. Renal function is normal. Which biochemical finding best distinguishes functional B12 deficiency from isolated folate deficiency?",
+    "stem": "A patient with macro-ovalocytes and hypersegmented neutrophils has high homocysteine, borderline vitamin B12 and normal renal function. Which paired result on repeat testing most favors impaired B12-dependent metabolism over isolated folate deficiency?",
     "options": [
       "Elevated methylmalonic acid and elevated homocysteine",
       "Normal methylmalonic acid and elevated homocysteine",
@@ -1547,8 +1555,8 @@
       "Reduced methylmalonic acid and elevated homocysteine"
     ],
     "why": [
-      "With normal renal function, increased methylmalonic acid favors impaired B12-dependent metabolism. Homocysteine can rise in either deficiency.",
-      "This pattern can accompany isolated folate deficiency.",
+      "Both vitamins are needed in homocysteine metabolism. A separate pathway uses B12 to metabolize methylmalonyl-CoA, so impaired B12 function can also raise methylmalonic acid. Normal renal function limits a competing explanation.",
+      "Folate deficiency can raise homocysteine while leaving the methylmalonyl-CoA pathway intact.",
       "This lacks biochemical support for significant functional deficiency.",
       "A low methylmalonic acid value does not support B12-related metabolite accumulation. Increased homocysteine is nonspecific."
     ],
@@ -1556,6 +1564,10 @@
       [
         "Megaloblastic Anemia",
         "https://arupconsult.com/content/megaloblastic-anemia"
+      ],
+      [
+        "NIH Office of Dietary Supplements · Vitamin B12",
+        "https://ods.od.nih.gov/factsheets/VitaminB12-HealthProfessional/"
       ]
     ],
     "level": "Foundation"
@@ -1668,18 +1680,18 @@
     "id": "H57",
     "area": "Hematology",
     "topic": "Membrane defects",
-    "stem": "Persistent anemia with elliptocytes has an uncertain hereditary basis. The laboratory specifically wants to evaluate red cell skeletal proteins implicated in hereditary elliptocytosis. Which study fits?",
+    "stem": "A parent and child both have persistent elliptocytes. Their red cells deform abnormally under shear. Which additional study would most directly show a quantitative difference in a red cell skeletal protein?",
     "options": [
-      "Protein 4.1 and spectrin analysis by SDS-PAGE",
-      "DAT with IgG and C3",
-      "Hemoglobin fractionation",
-      "Ektacytometry"
+      "SDS-PAGE of spectrin and protein 4.1",
+      "Direct antiglobulin testing for IgG and C3",
+      "Capillary separation of hemoglobin fractions",
+      "Ektacytometry across an osmotic gradient"
     ],
     "why": [
-      "This directly examines structural proteins associated with hereditary elliptocytosis.",
-      "This investigates immune coating of cells.",
-      "This separates globins rather than membrane skeletal proteins.",
-      "Deformability testing can support diagnosis but does not directly separate proteins."
+      "Gel electrophoresis separates membrane proteins. Comparing band abundance can reveal a deficiency of a skeletal component, even though a functional defect can exist with normal abundance.",
+      "A direct antiglobulin test detects immune coating on red cells. It does not measure structural protein abundance.",
+      "Hemoglobin analysis examines the oxygen-carrying protein inside the cell. Elliptocytosis here raises a question about its supporting membrane skeleton.",
+      "This maps deformability under shear. It can support a membrane disorder while leaving the specific protein and its abundance unresolved."
     ],
     "sources": [
       [
@@ -1687,7 +1699,8 @@
         "https://arupconsult.com/content/hemolytic-anemias"
       ]
     ],
-    "level": "Application"
+    "level": "Application",
+    "lessonId": "heme-membrane"
   },
   {
     "id": "H58",
@@ -1712,7 +1725,8 @@
         "https://arupconsult.com/content/hemoglobinopathies"
       ]
     ],
-    "level": "Application"
+    "level": "Application",
+    "lessonId": "heme-separation"
   },
   {
     "id": "H59",
@@ -1766,6 +1780,7 @@
         "https://arupconsult.com/content/hemoglobinopathies"
       ]
     ],
-    "level": "Application"
+    "level": "Application",
+    "lessonId": "heme-separation"
   }
 ]

@@ -191,7 +191,8 @@
         "4 hours",
         "32"
       ]
-    ]
+    ],
+    "lessonId": "chem-heart"
   },
   {
     "id": "C06",
@@ -491,16 +492,16 @@
     "id": "C15",
     "area": "Chemistry",
     "topic": "Hypoglycemia investigation",
-    "stem": "During symptomatic hypoglycemia, insulin and C-peptide are both inappropriately high. An insulin-secreting tumor and accidental ingestion of a family member’s glipizide are under consideration. What most directly separates these possibilities?",
+    "stem": "During a spontaneous episode of hypoglycemia an adult has high insulin, high C-peptide and suppressed ketones. The patient has access to a relative’s glipizide. Which additional test on a retained sample from the episode would most directly distinguish medication exposure from an insulin-secreting tumor?",
     "options": [
-      "Assay the episode serum for hypoglycemic agents including glipizide",
-      "Repeat C-peptide after a meal",
-      "Measure proinsulin during the same episode",
-      "Confirm high insulin by a second immunoassay"
+      "A hypoglycemic-agent screen that covers glipizide",
+      "A repeat C-peptide on a different platform",
+      "A quantitative proinsulin measurement",
+      "A repeat insulin on a second immunoassay"
     ],
     "why": [
-      "A secretagogue stimulates endogenous insulin release. Documenting the drug during hypoglycemia addresses the competing explanation.",
-      "Both mechanisms can yield endogenous C-peptide. Feeding adds a normal secretory stimulus.",
+      "Both possibilities stimulate release of insulin from the patient’s own beta cells. A screen covering the suspected secretagogue tests the exposure itself while drug may still be detectable.",
+      "Another C-peptide result could support endogenous secretion, a feature shared by both possibilities.",
       "Both a secretagogue and a secreting tumor can increase endogenous insulin precursors. Drug testing directly evaluates the exposure.",
       "Analytical confirmation can verify insulin concentration, but both proposed causes can raise it."
     ],
@@ -873,7 +874,8 @@
         "https://www.endocrine.org/clinical-practice-guidelines/diagnosis-of-cushing-syndrome"
       ]
     ],
-    "level": "Challenge"
+    "level": "Challenge",
+    "lessonId": "chem-dynamic"
   },
   {
     "id": "C27",
@@ -954,17 +956,17 @@
     "id": "C30",
     "area": "Chemistry",
     "topic": "Metanephrine collection",
-    "stem": "Plasma normetanephrine is just above a supine reference limit after a patient walks rapidly to the laboratory and is sampled sitting upright. Which repeat design best tests whether sympathetic activation caused this borderline elevation?",
+    "stem": "A patient walked briskly to the laboratory before a seated draw. Plasma normetanephrine is 1.2 times the upper limit derived from a supine reference population. Which repeat design best evaluates a possible physiologic elevation while retaining that reference limit?",
     "options": [
-      "Rest supine for at least 20 minutes before sampling and use matching supine limits",
-      "Collect immediately after another brisk walk",
-      "Sample standing and apply the same supine limits",
-      "Rerun the original plasma in duplicate"
+      "Sample supine after 20 minutes of supine rest",
+      "Sample seated after 20 minutes of seated rest",
+      "Sample supine immediately after another brisk walk",
+      "Reanalyze two aliquots from the original collection"
     ],
     "why": [
       "Posture and exertion can increase sympathetic activity. Standardized supine rest aligns collection with the reference population.",
-      "Repeating the same stimulus retains the suspected source of elevation.",
-      "Upright posture preserves the mismatch between specimen collection and reference conditions.",
+      "Rest reduces exertion, but seated collection still differs from the posture used to establish this interval.",
+      "Changing posture at the instant of collection leaves the recent sympathetic stimulus uncontrolled.",
       "Replicates address analytical variation without removing the physiological effect present at collection."
     ],
     "sources": [
@@ -1238,18 +1240,18 @@
     "id": "C40",
     "area": "Chemistry",
     "topic": "Tumor marker interpretation",
-    "stem": "A marker elevated before treatment of a known malignancy falls serially on the same method. A screening service proposes using the same cutoff to diagnose that cancer in asymptomatic adults. Which distinction matters most?",
+    "stem": "An oncology service follows a tumor marker that was elevated at diagnosis and fell during treatment. A screening program proposes using the same assay and cutoff for adults without symptoms. Which evidence addresses the additional question raised by population screening?",
     "options": [
-      "Monitoring an established marker and screening an unselected population require different evidence",
-      "A decline establishes eradication of all malignant cells",
-      "A reproducible assay automatically provides cancer specificity",
-      "A pretreatment elevation proves all cancers of that type secrete the marker"
+      "Performance in the intended screening population, including false positives and missed cancers",
+      "Serial marker changes in patients with measurable disease receiving the same treatment",
+      "Precision near the proposed threshold across several reagent lots and laboratories",
+      "Marker concentrations in patients selected because their pretreatment results were high"
     ],
     "why": [
-      "A personal trend can support treatment assessment. Benign elevations and marker-negative cancers can undermine population screening.",
-      "A falling marker can accompany response without excluding residual disease.",
-      "Analytical consistency cannot remove elevations caused by nonmalignant conditions.",
-      "One patient’s expression pattern cannot establish sensitivity across the population."
+      "An individual trend can track a marker-producing tumor. Screening also includes people with benign elevations and cancers that release little marker. Study both groups and assess screening benefits and harms.",
+      "Response data from known cases help evaluate monitoring. They cannot count false positives among people without disease.",
+      "Precision addresses analytical variation. Even an exact result may reflect a benign condition.",
+      "Selecting patients for a high baseline result removes marker-negative cancers and can exaggerate apparent sensitivity."
     ],
     "sources": [
       [
@@ -1257,7 +1259,8 @@
         "https://www.cancer.gov/about-cancer/diagnosis-staging/diagnosis/tumor-markers-fact-sheet"
       ]
     ],
-    "level": "Application"
+    "level": "Application",
+    "lessonId": "chem-markers"
   },
   {
     "id": "C41",
@@ -1267,14 +1270,14 @@
     "options": [
       "Ethylene glycol metabolites reacting in the first assay",
       "Uniform accumulation of endogenous lactate alone",
-      "An isolated rise in blood urea nitrogen",
-      "Apply the mean of the two lactate measurements as the best estimate"
+      "Retention of urea in severe renal impairment",
+      "Reduced hepatic clearance of circulating lactate"
     ],
     "why": [
       "Glycolate or glyoxylate can mimic lactate on susceptible methods. The 14 mmol/L gap warrants investigation.",
       "True circulating lactate should affect both simultaneous measurements comparably.",
       "Urea affects osmolality but does not explain the characteristic method-specific lactate reaction.",
-      "Averaging can preserve major bias when one assay cross-reacts. Review method specificity rather than treating the disagreement as random scatter."
+      "Slower clearance raises actual lactate in the circulation. It does not selectively increase the result on one platform."
     ],
     "sources": [
       [
@@ -1470,21 +1473,25 @@
     "topic": "Immunosuppressant monitoring",
     "stem": "A transplant clinic requests a tacrolimus trough. Only separated plasma from a properly timed draw arrives. Why is the validated whole-blood method unsuitable for this aliquot?",
     "options": [
-      "Most circulating tacrolimus partitions into blood cells",
-      "Plasma contains the entire circulating drug pool",
-      "Timing automatically compensates for the lost cellular fraction",
-      "The plasma result can always be multiplied by ten"
+      "Most circulating drug is associated with erythrocytes",
+      "The assay target is an exclusively plasma-bound fraction",
+      "A plasma trough reflects the same pool at a different time",
+      "A fixed plasma-to-blood ratio applies at steady state"
     ],
     "why": [
       "Removing erythrocytes removes much of the measured drug. A whole-blood target cannot be applied directly to plasma.",
       "The cellular fraction makes a major contribution to whole-blood concentration.",
-      "A trough describes collection time. It cannot restore the required specimen matrix.",
+      "A trough defines the sampling time. The difference between these specimens is the missing cells, even when collection times match.",
       "Cell partition and hematocrit vary. A population percentage does not validate a universal conversion."
     ],
     "sources": [
       [
         "TAKRO · Tacrolimus, Blood",
         "https://www.mayocliniclabs.com/test-catalog/Overview/800075"
+      ],
+      [
+        "Tacrolimus distribution in blood and plasma",
+        "https://pubmed.ncbi.nlm.nih.gov/31840222/"
       ]
     ],
     "level": "Foundation"
@@ -1620,7 +1627,8 @@
         "https://ods.od.nih.gov/factsheets/VitaminB12-HealthProfessional/"
       ]
     ],
-    "level": "Foundation"
+    "level": "Foundation",
+    "lessonId": "chem-vitamins"
   },
   {
     "id": "C54",
@@ -1692,7 +1700,8 @@
         "Measured osmolality",
         "287 mOsm/kg"
       ]
-    ]
+    ],
+    "lessonId": "chem-water"
   },
   {
     "id": "C56",
@@ -1767,7 +1776,8 @@
         "https://pubmed.ncbi.nlm.nih.gov/31639684/"
       ]
     ],
-    "level": "Foundation"
+    "level": "Foundation",
+    "lessonId": "chem-minerals"
   },
   {
     "id": "C59",

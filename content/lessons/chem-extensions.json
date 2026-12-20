@@ -12,6 +12,10 @@
         "body": "A one-hour glucose of 148 mg/dL could trigger a second test or sit comfortably below a diagnostic cutoff. Find the glucose dose before looking at the number. Check whether the patient is pregnant, how far along they are, whether a fast was required and which timed specimens arrived.\n\nThese strategies apply to routine gestational diabetes testing at 24–28 weeks in a patient without known diabetes. Earlier assessment for previously unrecognized diabetes is a different question. Applying the late-pregnancy thresholds in the first trimester can misclassify a result."
       },
       {
+        "title": "Read each glucose value against the right time point",
+        "body": "The quantity of glucose is only one part of an oral glucose test. Timing tells you whether a sample measures baseline regulation, the response to a load or the ability to bring glucose down afterward. A value taken before the load and one taken later represent different physiological conditions. The same numerical value can fall on opposite sides of the relevant limits.\n\nStart with a blank row for each required time point. Copy the stated limit next to its time, then enter the corresponding result. Check whether the rule says “at or above” or “above.” Only count abnormalities after verifying that the load, fasting status and collection times match the intended strategy. The number of abnormal measurements required is part of the definition. Transferring a cutoff from another testing strategy can change the classification."
+      },
+      {
         "title": "Separate the screen from the diagnostic series",
         "body": "In a two-step program, the initial 50 g challenge uses a single one-hour sample. Fasting is unnecessary for that screen. Programs select a threshold, commonly 130, 135 or 140 mg/dL. A positive screen prompts the diagnostic series under that protocol. It contributes no values to the count of abnormal results in the diagnostic series.\n\nDiagnostic oral glucose tolerance tests (OGTTs) use fasting plasma glucose and timed postload samples. Check that the overnight fast lasted at least eight hours. Carbohydrate restriction in the preceding days may elevate a postload result. Standard preparation includes at least 150 g of carbohydrate per day for three days."
       },
@@ -101,7 +105,15 @@
         "NIDDK · Gestational diabetes testing",
         "https://www.niddk.nih.gov/health-information/diabetes/overview/what-is-diabetes/gestational/tests-diagnosis"
       ]
-    ]
+    ],
+    "walkthrough": {
+      "prompt": "In a one-step 75 g example, meeting any of the stated limits qualifies. The limits for fasting, one hour and two hours are 92, 180 and 153 mg/dL. The values in order are 91, 170 and 153 mg/dL. Which measurement determines the result?",
+      "steps": [
+        "Match the fasting and one-hour samples with their own limits. Both are below them, even though 170 is the largest number in the series.",
+        "The two-hour value equals its threshold. It counts under the supplied rule because equality is included.",
+        "One qualifying value meets the stated one-step definition. Requiring two high values would import a rule from a different testing strategy."
+      ]
+    }
   },
   {
     "id": "chem-lipoproteins",
@@ -141,6 +153,10 @@
             "Receptor-mediated uptake"
           ]
         ]
+      },
+      {
+        "title": "Follow the particle after triglyceride removal",
+        "body": "A triglyceride-rich particle changes as it travels. Lipoprotein lipase acts on its triglycerides, allowing fatty acids to become available to tissues. The remaining particle contains less triglyceride but still carries other lipids and surface proteins. The liver recognizes signals on remnants and removes them from circulation. Hydrolyzing triglyceride and clearing a remnant are separate steps.\n\nA defect early in this sequence can leave very large triglyceride-rich particles in plasma even when the patient has fasted. A later clearance problem can leave cholesterol-rich remnants after much of the triglyceride has already been removed. A high triglyceride concentration alone cannot tell you which step is affected. Look for the particles reported, their source, fasting status and any secondary contributors. A laboratory phenotype can suggest a mechanism without identifying an inherited variant."
       },
       {
         "title": "Locate the failed step",
@@ -188,7 +204,15 @@
         "Glycerol interference in triglyceride measurement",
         "https://pmc.ncbi.nlm.nih.gov/articles/PMC8928288/"
       ]
-    ]
+    ],
+    "walkthrough": {
+      "prompt": "A teaching report describes persistent fasting chylomicrons, extreme triglyceride elevation and very low measured lipoprotein lipase activity. Another report describes abundant remnant particles that have already lost much of their triglyceride. Which step best distinguishes these patterns?",
+      "steps": [
+        "Chylomicrons carry dietary triglyceride. Their persistence with low lipase activity supports reduced processing of the original triglyceride load.",
+        "The other sample has evidence that initial triglyceride removal occurred. Persistence of the products instead raises a question about remnant clearance.",
+        "Both patterns can yield elevated triglycerides. The identity and state of the particles provide information the total concentration cannot supply."
+      ]
+    }
   },
   {
     "id": "chem-affinity",
@@ -218,6 +242,10 @@
             "Lower, easier release"
           ]
         ]
+      },
+      {
+        "title": "Separate oxygen pressure, saturation and content",
+        "body": "Oxygen pressure reflects dissolved oxygen. Saturation describes the fraction of available hemoglobin binding sites occupied by oxygen. Content describes how much oxygen a volume of blood actually carries. A dissociation curve links pressure and saturation. It does not specify how much hemoglobin is in that volume.\n\nFor a simplified estimate of oxygen bound to ordinary hemoglobin, multiply grams of hemoglobin per deciliter by 1.34 mL oxygen per gram and by saturation written as a fraction. Including dissolved oxygen requires another term based on pressure. If the pressure is identical in two samples, that dissolved contribution is the same. A fall in hemoglobin can reduce content markedly even when pressure and saturation look entirely reassuring. A change in the amount of hemoglobin alone does not demonstrate an affinity shift."
       },
       {
         "title": "Distinguish a shift from movement along the curve",
@@ -268,8 +296,20 @@
       [
         "Oxygen transport to tissues · Hill equation",
         "https://pmc.ncbi.nlm.nih.gov/articles/PMC5445261/"
+      ],
+      [
+        "Oxygen content and hemoglobin binding capacity",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3391361/"
       ]
-    ]
+    ],
+    "walkthrough": {
+      "prompt": "Two samples have the same oxygen pressure and 98% saturation. Hemoglobin is 15 g/dL in A and 8 g/dL in B. Estimate oxygen bound to hemoglobin in each sample using the simplified factor.",
+      "steps": [
+        "Convert 98% to 0.98. Keep the unit mL O₂ per dL of blood throughout.",
+        "A carries 1.34 × 15 × 0.98 ≈ 19.7 mL/dL bound to hemoglobin. B carries 1.34 × 8 × 0.98 ≈ 10.5 mL/dL.",
+        "The difference reflects fewer binding sites per deciliter. The data give no reason to invoke an altered P₅₀. Delivery to tissues also depends on blood flow."
+      ]
+    }
   },
   {
     "id": "chem-newborn",
@@ -282,6 +322,10 @@
       {
         "title": "Put the result on an hour-by-hour timeline",
         "body": "Record gestational age at birth, age in hours when the sample was taken, bilirubin method and relevant risk factors. The 2022 American Academy of Pediatrics (AAP) guideline used here covers infants born at 35 weeks or later. It accounts for gestational age in the curves. A separate set of curves addresses additional neurotoxicity risks such as hemolysis. Avoid counting gestational age twice.\n\nJaundice in the first 24 hours deserves prompt objective measurement. Skin color alone cannot quantify bilirubin. These exercises focus on laboratory interpretation and supply any threshold needed for comparison."
+      },
+      {
+        "title": "Match the bilirubin measurement to the clinical question",
+        "body": "A total serum bilirubin, a direct-reacting fraction and an estimate from the skin describe different things. A transcutaneous instrument estimates bilirubin using light reflected from tissue. It is useful for screening. A serum result directly addresses the biochemical measurement used in the age-specific reference framework. A fractionated serum report provides further information about how bilirubin is being processed.\n\nTwo questions can therefore arise from the same sample. Where does the total fall relative to the appropriate age-specific line? Is the direct-reacting component unusual enough to require separate consideration? For the AAP framework for newborns at least 35 weeks’ gestation, use the total serum value without subtracting the direct component. A concern about the direct fraction still deserves independent attention. Check the birth and collection timestamps before assigning the age."
       },
       {
         "title": "Decide whether the screen needs confirmation",
@@ -339,7 +383,15 @@
         "Light exposure and direct bilirubin by bilirubin oxidase",
         "https://pubmed.ncbi.nlm.nih.gov/28656812/"
       ]
-    ]
+    ],
+    "walkthrough": {
+      "prompt": "A 38-week infant was born Monday at 20:30. A serum specimen collected Wednesday at 02:30 gives total bilirubin 12.4 mg/dL and direct bilirubin 1.3 mg/dL. What coordinates belong on an hour-specific total bilirubin display?",
+      "steps": [
+        "The first 24 hours end Tuesday at 20:30. Another six hours brings the collection age to 30 hours.",
+        "Use 12.4 mg/dL at 30 hours. Subtraction would give an indirect estimate of 11.1 mg/dL, which answers a different laboratory question.",
+        "Gestational age and the specified risk factors determine the relevant comparison. The direct result must also be interpreted separately. The two coordinates alone do not establish a care decision."
+      ]
+    }
   },
   {
     "id": "chem-tubular",
@@ -352,6 +404,10 @@
       {
         "title": "Confirm the blood pattern",
         "body": "A low serum total CO₂ can reflect metabolic acidosis or adaptation to respiratory alkalosis. Start with the blood gas and history. Once metabolic acidosis is established, calculate the serum anion gap using the laboratory’s convention. Without potassium, subtract chloride and bicarbonate from sodium. Compare with the local interval and check albumin, since low albumin can hide an increased gap.\n\nWhen chloride replaces lost bicarbonate, the gap often stays near baseline. Consider gastrointestinal losses, chloride-rich fluids and renal processes. The classic renal tubular patterns are easiest to interpret when filtration is relatively preserved."
+      },
+      {
+        "title": "Why a low urine pH can accompany inadequate acid removal",
+        "body": "Urine pH describes the activity of free hydrogen ions. Most acid carried out in urine is attached to buffers. Ammonia can accept a hydrogen ion to form ammonium, allowing the kidney to excrete acid while keeping the free hydrogen ion concentration within a limited range. The amount of buffer available therefore matters as well as the final pH.\n\nA small amount of acid added to poorly buffered fluid can produce a very low pH. More acid can leave the body in a well-buffered specimen even if its pH is higher. This distinction helps explain why a patient with impaired ammonium production can have acidic urine during a systemic acidosis. Check the urinary ammonium response directly when the case supplies it. If a surrogate is used, first inspect its assumptions, including which anion accompanies the ammonium."
       },
       {
         "title": "Locate the transport problem",
@@ -422,6 +478,14 @@
         "Urine anion gap and ammonium in chronic kidney disease",
         "https://pmc.ncbi.nlm.nih.gov/articles/PMC5967420/"
       ]
-    ]
+    ],
+    "walkthrough": {
+      "prompt": "Two patients have comparable persistent metabolic acidosis and complete 24-hour collections. A has urine pH 5.1 and ammonium 12 mmol/day. B has pH 5.5 and ammonium 48 mmol/day. Which specimen carries more acid as ammonium?",
+      "steps": [
+        "The lower pH in A indicates greater free hydrogen ion activity. It does not count the acid bound to buffers.",
+        "Compare the daily ammonium amounts. B contains 48 ÷ 12 = 4 times as much ammonium as A.",
+        "B therefore carries more acid in that particular form. Total net acid excretion would also require information about titratable acid and urinary bicarbonate."
+      ]
+    }
   }
 ]

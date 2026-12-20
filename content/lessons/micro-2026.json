@@ -11,6 +11,10 @@
         "body": "A resistance label describes a microorganism in relation to a specific antimicrobial. It does not describe the patient becoming resistant. A clinical report answers one question about a drug–organism pair. It cannot by itself establish that the organism is responsible for the patient’s illness.\n\nFor example, an incidental finding in urine can occur without urinary symptoms. The laboratory category can be accurate while the presence of a symptomatic urinary infection remains uncertain. The history, specimen context and applicable guidelines determine whether that finding warrants attention."
       },
       {
+        "title": "What an unreported category does to a percentage",
+        "body": "A service wants to know the proportion of reports in a specific category. Before dividing, decide what the denominator means. All records describe the workload. Only records with an available interpretation can describe the observed distribution of categories. If some interpretations are missing, report the size of that gap separately.\n\nAn omitted interpretation can occur for a reason related to what was assessed. The subset with a reported result may therefore differ systematically from the entire group. A higher proportion in one service could reflect the cases that entered its summary. Compare the inclusion rules, reporting conventions and amount of missing data before interpreting a difference between services."
+      },
+      {
         "title": "Preserve the exact category",
         "body": "US FDA terminology distinguishes susceptible, susceptible-dose dependent, intermediate and resistant. Interpret the actual wording and the recognized system named on the report. A qualifier can carry a clinical assumption that is lost if an interface shortens it.",
         "table": [
@@ -62,7 +66,15 @@
         "IDSA · Asymptomatic bacteriuria",
         "https://www.idsociety.org/practice-guideline/asymptomatic-bacteriuria"
       ]
-    ]
+    ],
+    "walkthrough": {
+      "prompt": "An audit includes 120 records. Eighty contain a category, including 20 marked resistant. The rest have no reported interpretation. A chart claims that 16.7% of interpretable results were resistant. Is that label accurate?",
+      "steps": [
+        "The chart used 20 ÷ 120, which describes the fraction of all records carrying that label. Forty records have no category.",
+        "For the stated question, use the 80 interpretable results. The proportion is 20 ÷ 80 = 25%. Report that one third of all records lacked an interpretation.",
+        "Keep the remaining 40 separate. Assigning them to a category would invent evidence, and the observed 25% cannot be assumed to hold among missing results."
+      ]
+    }
   },
   {
     "id": "micro-postinfectious",
@@ -74,6 +86,10 @@
       {
         "title": "Place the two illnesses on a timeline",
         "body": "In a postinfectious syndrome, the event motivating a laboratory evaluation may follow the original illness by days or weeks. Distinguish the question “Was there a preceding infection?” from “What explains the current organ injury?” A rising antibody response can support the first question without identifying the mechanism of the second.\n\nA history of sore throat alone is nonspecific. A current negative throat result cannot reconstruct the entire preceding interval. Current detection can also reflect carriage. Combine the clinical timeline with evidence appropriate to that time frame."
+      },
+      {
+        "title": "Which findings count separately?",
+        "body": "The revised Jones criteria organize evidence for acute rheumatic fever by clinical manifestation. For a typical first episode, two major criteria or one major plus two minor criteria support the diagnosis along with evidence of preceding group A streptococcal infection. Population risk affects how some manifestations are classified. Certain presentations, including chorea, require separate clinical judgment.\n\nA longer list of abnormal findings does not always add more criteria. A prolonged PR interval can be a minor cardiac finding after age is considered. If carditis already counts as a major manifestation, the prolonged interval cannot also add a minor criterion. Similarly, joint pain should not be counted again when arthritis has been counted. The criteria prevent one process from receiving credit twice."
       },
       {
         "title": "Localize the organ injury",
@@ -126,8 +142,20 @@
       [
         "CDC · Strep throat and carriage",
         "https://www.cdc.gov/group-a-strep/testing/"
+      ],
+      [
+        "CDC · Revised Jones criteria and exceptions",
+        "https://www.cdc.gov/group-a-strep/hcp/clinical-guidance/diagnosing-acute-rheumatic-fever.html"
       ]
-    ]
+    ],
+    "walkthrough": {
+      "prompt": "A first-episode vignette documents carditis, a prolonged PR interval, a qualifying fever and evidence of preceding streptococcal infection. No other manifestations are given. Does this supply one major and two minor criteria?",
+      "steps": [
+        "Carditis supplies one major criterion. The prolonged PR interval describes additional cardiac evidence and cannot count again.",
+        "The qualifying fever supplies one minor criterion. Evidence of the preceding infection supports the timing and is a separate requirement.",
+        "The listed findings supply one major and one minor criterion. They fall short of the usual combination. A complete clinical assessment is still needed."
+      ]
+    }
   },
   {
     "id": "micro-course",
@@ -139,6 +167,10 @@
       {
         "title": "Name the state before interpreting the test",
         "body": "An infection can be followed by clinical recovery, persistent immunity, ongoing asymptomatic carriage or a period of latency. Those states carry different implications. A positive result becomes easier to interpret once you know whether the test measures a host antibody, an organism-associated signal or evidence of tissue injury.\n\nAn antibody can persist long after the illness resolves. Detection of an organism at a body site where carriage is common can be incidental. Neither finding alone establishes current tissue damage."
+      },
+      {
+        "title": "Symptoms can outlast the event that caused them",
+        "body": "A useful timeline includes the original illness, the first day of the current symptoms and the time when visible signs resolved. These dates need not coincide. A complication can persist after the original illness appears to have cleared. Continuing symptoms alone cannot tell you whether the original process is still active.\n\nAfter herpes zoster, pain can persist in the distribution of the affected nerve. The CDC describes postherpetic neuralgia as pain in the area of the prior rash that persists beyond 90 days from rash onset. Start the interval with the first day of the eruption. Using the date the skin healed shortens the calculated interval and can change the classification even when the patient history is identical."
       },
       {
         "title": "Recall how latency differs from a new exposure",
@@ -195,7 +227,19 @@
       [
         "CDC · IGRA results",
         "https://www.cdc.gov/tb/hcp/testing-diagnosis/interferon-gamma-release-assay.html"
+      ],
+      [
+        "CDC · Clinical features and complications of herpes zoster",
+        "https://www.cdc.gov/shingles/hcp/clinical-signs/index.html"
       ]
-    ]
+    ],
+    "walkthrough": {
+      "prompt": "A localized shingles eruption began 104 days ago. The skin healed 80 days ago. Burning pain has continued in the same area without a second eruption. Which interval matters?",
+      "steps": [
+        "Map the pain to the earlier rash. The distribution supports a relationship to the same episode.",
+        "Count from rash onset. The patient has had persistent pain more than 90 days from that point, even though healing occurred only 80 days ago.",
+        "This history fits postherpetic neuralgia. A persistent consequence of an episode can account for the pain without proof of another episode."
+      ]
+    }
   }
 ]

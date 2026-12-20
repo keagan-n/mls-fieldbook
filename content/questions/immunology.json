@@ -321,10 +321,10 @@
     "topic": "Inflammatory arthritis",
     "stem": "A patient with persistent symmetric small-joint synovitis has negative rheumatoid factor but strongly positive anti-CCP. Which comment best accounts for the discordance?",
     "options": [
-      "Anti-CCP independently supports rheumatoid arthritis and is more specific than RF",
-      "The negative RF invalidates the anti-CCP result",
-      "Both assays measure antibodies to the Fc region of IgG",
-      "Anti-CCP positivity alone establishes erosions"
+      "Anti-CCP remains supportive and is more specific than RF",
+      "Anti-CCP requires detectable RF to be interpretable",
+      "Both tests target the Fc region of immunoglobulin G",
+      "Anti-CCP documents existing erosive joint damage"
     ],
     "why": [
       "Anti-CCP and RF recognize different targets. Anti-CCP generally has greater specificity for rheumatoid arthritis, so the negative RF does not cancel its evidence.",
@@ -371,10 +371,10 @@
     "topic": "Sjögren classification",
     "stem": "An eligible patient with persistent dry eyes has no exclusions. Anti-SSA is positive, anti-SSB is positive and Schirmer testing is 4 mm in 5 minutes in one eye. Other scoring features are absent. Under the 2016 ACR/EULAR primary Sjögren criteria, what is the score?",
     "options": [
-      "4, meeting the classification threshold",
-      "3, below the threshold",
-      "5, exceeding the threshold",
-      "7, exceeding the threshold"
+      "4 points, threshold met",
+      "3 points, below threshold",
+      "5 points, threshold met",
+      "7 points, threshold met"
     ],
     "why": [
       "Anti-SSA contributes 3 and Schirmer ≤5 mm in 5 minutes contributes 1. The threshold is 4.",

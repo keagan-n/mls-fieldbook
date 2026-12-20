@@ -286,7 +286,7 @@
     "lessonId": "chem-cardiac",
     "topic": "Serial change conventions",
     "level": "Challenge",
-    "stem": "A protocol flags an absolute rise ≥8 ng/L and requires a value above 15 ng/L. Which series meets both criteria?",
+    "stem": "A local high-sensitivity cardiac troponin exercise requires a rise of at least 8 ng/L in concentration and a value above 15 ng/L. Which series meets both criteria?",
     "table": [
       [
         "Series",
@@ -321,10 +321,10 @@
       "D"
     ],
     "why": [
-      "22 − 14 = 8 ng/L and 22 exceeds 15.",
-      "The rise is 10, but the peak is only 13.",
-      "Both values are high but the rise is 6.",
-      "This is a fall of 11 rather than a rise."
+      "Check the two conditions separately. The increase is 22 − 14 = 8 ng/L, which meets the inclusive change threshold. The final 22 ng/L also exceeds the separate 15 ng/L limit.",
+      "13 − 3 = 10 ng/L meets the change criterion, but neither value exceeds 15 ng/L.",
+      "Both results exceed 15 ng/L, but the change is only 88 − 82 = 6 ng/L. A high starting value cannot replace the required rise.",
+      "20 − 31 = −11 ng/L. The change is large in magnitude but the protocol specifically requires an increase."
     ],
     "sources": [
       [
@@ -1045,10 +1045,10 @@
       "B at 4 mg/g"
     ],
     "why": [
-      "8/0.5 = 16 versus 12/2 = 6 mg/g.",
-      "This multiplies rather than divides.",
-      "A has 2 g creatinine per litre.",
-      "A dilute denominator increases the normalized result."
+      "Divide each urine porphobilinogen (PBG) concentration by creatinine from that same episode. The liter units cancel. A gives 12 ÷ 2 = 6 mg/g and B gives 8 ÷ 0.5 = 16 mg/g. B has less PBG per liter but more per gram of creatinine.",
+      "Multiplying 12 by 2 gives 24. To find an amount per gram, divide by the 2 g of creatinine in each liter.",
+      "12 mg/L is the unadjusted concentration. It would equal 12 mg/g only if creatinine were 1 g/L.",
+      "Multiplying by 0.5 halves the result. Dividing by 0.5 doubles it because each liter contains only half a gram of creatinine."
     ],
     "sources": [
       [

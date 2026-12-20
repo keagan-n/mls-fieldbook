@@ -10,13 +10,15 @@ Every item should test one defensible best answer under the conditions given. Di
 
 | Directory | Purpose |
 | --- | --- |
-| `content/lessons` | Lessons with stable IDs, an objective, at least three sections, an example and a separate recall prompt. The `cases` list assigns each ASCP form item to exactly one lesson. |
+| `content/lessons` | Lessons with stable IDs, an objective, at least four teaching sections, two worked cases and a separate recall prompt. The `cases` list preserves each ASCP item’s original grouping for exam assembly. |
 | `content/practice` | Regular study cases, including the pool used by custom practice and timed sets. Each has an explicit `lessonId`. |
 | `content/checkpoints` | Separate delayed checks with different data, reasoning cues or contexts. They should assess the same underlying principle. |
-| `content/questions` | Items reserved for three ASCP forms. The compiler allocates all 300 cases deterministically. |
+| `content/questions` | Items reserved for three ASCP forms. The compiler allocates all 300 cases deterministically. An optional `lessonId` can link feedback to a more specific lesson in the same subject without changing the exam grouping. |
 | `content/amt` | Dedicated AMT cases. Stable ID ranges map the seven study sections to nine AMT work areas. |
 
 Each file is a UTF-8 JSON array. Use stable case IDs, exact area names and HTTPS references as title and URL pairs. The first row of each optional table contains headings. The first option is the key in source. Keep all four rationales in the same order as their options. The renderer permutes presentation order for each attempt and stores the original option index. Avoid references to answer letters in a rationale. Keep a case ID tied to the same learning task and answer semantics across releases. Plan a profile migration before removing or reusing IDs.
+
+Write each section around a decision the learner has to make. Explain the underlying mechanism, the observation it predicts and what would make an interpretation unsafe. Use `example.prompt` and `example.solution` to model one decision. Change a key finding or context for `walkthrough.prompt`. Its `steps` array has at least three different explanations that show how to get from the evidence to a conclusion, including any limits on that conclusion. The `recall` exercise asks the learner to retrieve the principle independently. Keep these examples separate from scored items and exam content.
 
 An advanced lesson uses `buildsOn` to point to a core lesson in the same subject and an empty `cases` array. This creates two-way links in the reader and preserves the full mock forms. The three priority subjects have at least eight regular cases and two delayed checks for each advanced lesson. Refresh [the lesson index](lessons.md) with `python3 -m tools.catalog` after editing. Use `npm run check` to validate the generated index and packaged content.
 

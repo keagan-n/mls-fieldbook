@@ -12,7 +12,9 @@ from tools.content import (
     AREAS,
     AMT_AREAS,
     ROOT,
+    assemble,
     assemble_forms,
+    load,
     compile_content,
     index_lessons,
     validate_common,
@@ -54,6 +56,31 @@ class Curriculum(unittest.TestCase):
                 [q for q in reversed(list(self.bank.values())) if q["pool"] == "exam"]
             ),
         )
+
+    def test_review_links_preserve_saved_exam_forms(self):
+        # The original form group belongs to the lesson's cases array.
+        # A later, narrower teaching link must not change a saved exam.
+        owners, lessons = index_lessons(self.bundle["lessons"])
+        exam = [q for q in self.bank.values() if q["pool"] == "exam"]
+        original = [dict(q, lessonId=owners[q["id"]]) for q in exam]
+        for q in original:
+            q.pop("formGroup", None)
+        self.assertEqual(assemble_forms(original), self.bundle["forms"])
+        for q in exam:
+            self.assertEqual(q["area"], lessons[q["lessonId"]]["area"])
+            self.assertEqual(q.get("formGroup", q["lessonId"]), owners[q["id"]])
+        self.assertEqual(self.bank["B59"]["lessonId"], "blood-graft")
+        exam_source = load("questions")
+        for fields in [
+            {"lessonId": "missing"},
+            {"lessonId": "chem-acid"},
+            {"formGroup": "blood-graft"},
+        ]:
+            malformed = [
+                dict(q, **fields) if q["id"] == "B59" else q for q in exam_source
+            ]
+            with self.subTest(fields=fields), self.assertRaisesRegex(ValueError, "B59"):
+                assemble(malformed, [], self.bundle["lessons"], amt=load("amt"))
 
     def test_amt_separate_work_areas(self):
         form = self.bundle["amtForm"]
@@ -111,6 +138,32 @@ class Curriculum(unittest.TestCase):
         grandchild = {**child, "id": "chem-extra-more", "buildsOn": "chem-extra"}
         with self.assertRaises(ValueError):
             index_lessons([core, child, grandchild])
+
+    def test_lessons_teach_with_distinct_cases(self):
+        seen = {" ".join(q["stem"].casefold().split()) for q in self.bank.values()}
+        for chapter in self.bundle["lessons"]:
+            with self.subTest(lesson=chapter["id"]):
+                self.assertGreaterEqual(len(chapter["sections"]), 4)
+                self.assertGreaterEqual(len(set(chapter["walkthrough"]["steps"])), 3)
+                for key in ("example", "walkthrough", "recall"):
+                    prompt = " ".join(chapter[key]["prompt"].casefold().split())
+                    self.assertNotIn(prompt, seen)
+                    seen.add(prompt)
+
+    def test_incomplete_lesson_rejected(self):
+        chapter = next(l for l in self.bundle["lessons"] if l["id"] == "chem-acid")
+        w = chapter["walkthrough"]
+        for override in [
+            {"sections": chapter["sections"][:3]},
+            {"walkthrough": None},
+            {"walkthrough": dict(w, steps=w["steps"][:2])},
+            {"walkthrough": dict(w, steps=["One", "Two", "  Two  "])},
+            {"walkthrough": dict(w, steps=["One", "Two", "   "])},
+            {"walkthrough": dict(w, prompt=chapter["example"]["prompt"])},
+            {"walkthrough": dict(w, prompt=chapter["recall"]["prompt"])},
+        ]:
+            with self.subTest(keys=override.keys()), self.assertRaises(ValueError):
+                index_lessons([dict(chapter, **override)])
 
     def test_clinical_editorial_checks(self):
         for q in self.bank.values():

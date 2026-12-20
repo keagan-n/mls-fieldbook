@@ -263,7 +263,7 @@ export function Reader({ lesson: l, back }: { lesson: Lesson; back: () => void }
             <h2>{s.title}</h2>
             <Paragraphs body={s.body} />
             {s.table && <DataTable rows={s.table} label={s.title} />}
-            {l.id === 'ops-qc' && i === 1 && <ControlPlot />}
+            {l.id === 'ops-qc' && i === 2 && <ControlPlot />}
           </section>
         ))}
         <LabExample topic={l.id} />
@@ -272,6 +272,15 @@ export function Reader({ lesson: l, back }: { lesson: Lesson; back: () => void }
           <strong>{l.example.prompt}</strong>
           <Paragraphs body={l.example.solution} />
         </div>
+        <section className="walkthrough">
+          <h2>Work through another case</h2>
+          <p>{l.walkthrough.prompt}</p>
+          <ol>
+            {l.walkthrough.steps.map((line, i) => (
+              <li key={i}>{line}</li>
+            ))}
+          </ol>
+        </section>
         <section>
           <h2>Check your recall</h2>
           <p>{l.recall.prompt}</p>

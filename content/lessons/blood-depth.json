@@ -48,6 +48,10 @@
         ]
       },
       {
+        "title": "Use the family record to resolve chromosome pairing",
+        "body": "A typing result lists detectable antigens across both inherited chromosomes. It usually does not tell you which antigens traveled together from one parent. This arrangement is called phase. A family record can sometimes establish phase when a single person’s typing cannot.\n\nFirst write the contribution that is certain. A parent typed by genotype as rr has two cde copies and therefore contributes cde to every child under the conventional model. Any C, D or E found in the child must then have come from the other parent. The c and e already supplied by the known chromosome cannot reveal whether the second chromosome also supplies those antigens.\n\nThis reasoning assumes ordinary antigen expression, reliable records and no transfused cell mixture. When two candidate combinations both account for a phenotype, report the remaining possibilities. A common genotype can be a useful prediction but its frequency cannot turn an ambiguous phenotype into proof."
+      },
+      {
         "title": "Phenotype leaves more than one possibility",
         "body": "R₁r and R₁R₀ both produce cells reactive with anti-D, anti-C, anti-c and anti-e but nonreactive with anti-E. In the first combination only R₁ supplies D. In the second both chromosomes supply D. There is no fifth reaction that reveals this difference by simply counting positive signs.\n\nPopulation frequencies can suggest a likely arrangement. They cannot establish phase for an individual. Family testing can sometimes remove an ambiguity. In a conventional cross with rr, a confirmed D-negative child requires a D-negative contribution from the other parent."
       },
@@ -77,7 +81,15 @@
         "UK JPAC · Pretransfusion testing guidance",
         "https://www.jpac.org.uk/guidelines/red-book/chapters/13/13-3/"
       ]
-    ]
+    ],
+    "walkthrough": {
+      "prompt": "An rr parent and a parent with an unresolved genotype have a child typed D positive, C positive, c positive, E negative and e positive. What haplotype did the second parent contribute under the conventional model?",
+      "steps": [
+        "The rr parent contributes cde. This explains c and e but neither D nor C.",
+        "The other chromosome must supply C and D. Absence of E requires the conventional e alternative.",
+        "The transmitted chromosome is CDe, written R₁. The other parent’s untransmitted chromosome remains unknown."
+      ]
+    }
   },
   {
     "id": "blood-carbohydrates",
@@ -89,6 +101,10 @@
       {
         "title": "Follow the precursor on red cells",
         "body": "An ABO transferase needs a suitable starting structure. On red cells, FUT1 ordinarily generates H substance on type 2 chains. A and B transferases modify this substrate with different terminal sugars. Ordinary group O cells retain abundant unmodified H because they lack effective A and B transferase activity.\n\nAn apparent group O pattern can therefore arise for two very different reasons. The cells may have H but lack an active A or B transferase, or they may lack H itself. In the classic Bombay phenotype the precursor is missing. A genetically functional A transferase would still have no ordinary red cell H substrate on which to act."
+      },
+      {
+        "title": "Distinguish an absent enzyme product from an absent precursor",
+        "body": "ABO typing observes the surface product of a sequence of reactions. A phenotype can therefore be explained by a change at more than one point in that sequence. A person with ordinary group O red cells makes H substance but has no functional A or B activity to convert it into those determinants. Much H remains on the membrane.\n\nIn the classic Bombay phenotype the starting H structure itself is absent. Even an inherited A or B transferase cannot build the ordinary red cell product without the appropriate substrate. These cells can also type negative with both anti-A and anti-B. The similar forward group conceals a critical difference in what is present on the cell.\n\nLook at the plasma side as an independent clue. Ordinary O reagent cells carry H. An unexpected plasma reaction with those cells can expose an antibody directed at a structure that a routine A and B comparison alone does not isolate. Other causes of extra reactivity still need consideration."
       },
       {
         "title": "Investigate unexpected O-cell reactivity",
@@ -160,7 +176,15 @@
         "Lifeblood · ABO system",
         "https://www.lifeblood.com.au/health-professionals/testing/blood-groups/ABO"
       ]
-    ]
+    ],
+    "walkthrough": {
+      "prompt": "Two adults lack forward reactions with anti-A and anti-B. Only one has plasma reacting broadly with ordinary group O cells. Why should their records remain distinct?",
+      "steps": [
+        "Both results establish absent detectable A and B under the test conditions.",
+        "The O cells introduce abundant H without A or B. Their reactivity raises an additional H-related possibility.",
+        "The discrepancy needs independent confirmation. Forward typing alone cannot distinguish ordinary O from a precursor defect."
+      ]
+    }
   },
   {
     "id": "blood-enzymes",
@@ -172,6 +196,10 @@
       {
         "title": "Change one feature at a time",
         "body": "Each panel row describes one donor cell. A column describes one antigen. If every E-positive donor also expresses Jkᵃ, a positive reaction on those donors cannot distinguish the two targets. Find a cell expressing E without Jkᵃ and a second expressing Jkᵃ without E. Check the expression of other candidate targets before deciding what a reaction means.\n\nAn informative negative reaction requires the target to be present in a form the assay can detect. Antibody concentration, expression strength and method all matter. When an antibody shows dosage, cells carrying two copies of the relevant allele may react more strongly than heterozygous cells. A weak antibody can therefore escape detection on a heterozygote."
+      },
+      {
+        "title": "Recognize when a second method adds no separation",
+        "body": "Suppose every reactive cell carries both E and Jkᵃ. It is tempting to use stronger reactions after papain to select one of the two. That comparison helps only if the competing explanations predict different results. Both Rh and Kidd reactivity can increase after treatment, so either single antibody or a mixture could produce the same change.\n\nA more informative comparison varies the antigens independently. A cell carrying E without Jkᵃ isolates the E hypothesis. A cell carrying Jkᵃ without E tests the other possibility. When a negative result matters, check whether the target is well expressed. A weak antibody can give less reaction with a cell carrying only one copy of the relevant allele.\n\nThe strength of an agglutination grade does not tell you how many antibodies are present. An isolated 3+ result and a pair of 1+ results cannot be added or compared as if they were concentrations."
       },
       {
         "title": "Compare treated and untreated cells",
@@ -240,7 +268,15 @@
         "UK JPAC · Pretransfusion testing guidance",
         "https://www.jpac.org.uk/guidelines/red-book/chapters/13/13-3/"
       ]
-    ]
+    ],
+    "walkthrough": {
+      "prompt": "The original double-positive cells react more strongly after papain. An untreated E-positive, Jkᵃ-negative cell reacts, and an E-negative, Jk(a+b−) cell does not. Which hypothesis gains support?",
+      "steps": [
+        "Enhancement on double-positive cells does not distinguish Rh from Kidd reactivity.",
+        "The first selected cell reacts without Jkᵃ, supporting an E-related specificity.",
+        "The second supplies Jkᵃ without E and is nonreactive. Anti-E is better supported, subject to further exclusions and confirmation."
+      ]
+    }
   },
   {
     "id": "blood-ahg",
@@ -249,6 +285,10 @@
     "objective": "Identify which material carries antibody at each stage and decide whether a negative antiglobulin result is valid.",
     "cases": [],
     "sections": [
+      {
+        "title": "Decide where the antibody is being detected",
+        "body": "Antibody can circulate freely in plasma or travel attached to a red cell. The term sensitized describes a red cell with antibody bound to it. Immunoglobulin G (IgG) can bind a cell without producing visible clumping by itself. Anti-human globulin (AHG) reagents help reveal material attached to the cell. Depending on the reagent, targets may include IgG, fragments of complement proteins, or both.\n\nThe direct antiglobulin test (DAT) examines red cells from the patient's circulation. The indirect antiglobulin test (IAT) used in an antibody screen asks whether antibody in the patient's plasma can bind selected reagent cells under the test conditions. A person may have detectable free antibody even when their own red cells lack the corresponding target.\n\nNeither test by itself measures the rate of red cell destruction. To assess whether hemolysis is occurring, consider hemoglobin over time and independent markers such as unconjugated bilirubin, lactate dehydrogenase and haptoglobin. Cell coating and red cell loss are distinct observations."
+      },
       {
         "title": "Start with the cells in the tube",
         "body": "For a direct antiglobulin test, the question is whether the patient’s circulating red cells already carry detectable immunoglobulin or complement. The cells are the sample of interest. A polyspecific reagent may detect IgG, complement or both. Separate monospecific tests help determine which coating is present.\n\nIn an indirect antiglobulin test, the laboratory creates an opportunity for binding outside the body. Patient plasma meets red cells with selected antigens. An antibody screen uses reagent cells. An antiglobulin crossmatch uses donor cells. An antigen typing test may instead expose a patient’s cells to a known antibody. The final readout can look similar while the biological question changes."
@@ -308,8 +348,24 @@
       [
         "UK JPAC · Pretransfusion testing guidance",
         "https://www.jpac.org.uk/guidelines/red-book/chapters/13/13-3/"
+      ],
+      [
+        "Interpreting the Coombs test alongside hemolysis markers",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC1373708/"
+      ],
+      [
+        "Lifeblood · Rh blood group",
+        "https://www.lifeblood.com.au/health-professionals/testing/blood-groups/rh"
       ]
-    ]
+    ],
+    "walkthrough": {
+      "prompt": "A patient with E-negative red cells and no recent transfusion has confirmed anti-E in plasma. The antibody screen is positive and the DAT is negative. Why is this combination plausible?",
+      "steps": [
+        "The antibody name tells you its target. Anti-E can bind E-positive cells used in screening.",
+        "The patient's own cells lack E. Anti-E has no corresponding target on those cells, so it provides no reason for a positive DAT.",
+        "The screen and DAT interrogate different red cell populations. A negative DAT leaves the plasma antibody and its relevance to future donor red cells intact."
+      ]
+    }
   },
   {
     "id": "blood-aiha",
@@ -321,6 +377,10 @@
       {
         "title": "Establish red cell destruction independently",
         "body": "A positive DAT establishes detectable coating under the conditions of that assay. To decide whether the coating accompanies active injury, review the hemoglobin trend, reticulocytes, bilirubin, LDH and haptoglobin. A recent transfusion introduces donor cells that can carry a target absent from the patient. Medication exposure can also change interpretation.\n\nWarm-reactive autoantibodies are commonly IgG. When IgG-coated cells pass through the spleen, macrophages can remove membrane or clear whole erythrocytes. Loss of membrane favors a rounded cell with reduced central pallor. A spherocyte supports this mechanism but can also arise from an inherited membrane abnormality."
+      },
+      {
+        "title": "Separate cold antibody strength from temperature range",
+        "body": "A cold agglutinin titer describes how far a sample can be diluted while a reaction remains detectable at a specified temperature. A thermal amplitude describes the highest temperature at which that antibody still reacts under the stated conditions. Those are separate properties. A high titer measured in the cold does not tell you whether the antibody still binds at temperatures closer to those in the circulation.\n\nAn antibody that remains reactive at warmer temperatures has more opportunity to encounter red cells under conditions that permit binding. In a patient with compatible clinical findings, that temperature range may be more informative than the strongest cold reaction. The direct antiglobulin test adds a third measurement by showing material already attached to circulating cells.\n\nThese observations cannot establish the rate of red cell destruction. A trend in hemoglobin and evidence of hemolysis are needed before assigning symptomatic anemia to a cold antibody."
       },
       {
         "title": "Interpret what remains attached",
@@ -374,8 +434,20 @@
       [
         "UK JPAC · Pretransfusion testing guidance",
         "https://www.jpac.org.uk/guidelines/red-book/chapters/13/13-3/"
+      ],
+      [
+        "Cold autoimmune hemolytic anemia · Titer and thermal amplitude",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9088174/"
       ]
-    ]
+    ],
+    "walkthrough": {
+      "prompt": "Sample A has a cold titer of 1 in 1,024 with no reactivity above 10 °C. Sample B has a titer of 1 in 128 at the same low temperature but still reacts at 30 °C. Which observation raises greater concern about binding in circulation?",
+      "steps": [
+        "A remains reactive at greater dilution under cold conditions.",
+        "B has the broader thermal amplitude because it still reacts at 30 °C.",
+        "B therefore raises more concern on temperature grounds. Clinical significance still depends on evidence of injury in the patient."
+      ]
+    }
   },
   {
     "id": "blood-qc",
@@ -387,6 +459,10 @@
       {
         "title": "Decide what is being judged",
         "body": "The same four observations can tell different stories depending on whether the rule concerns a mean, an individual limit or the percentage of units meeting a threshold. Read the product name and the statistic before calculating. These examples use the ordinary US provisions cited below. A licensed manufacturing system or a different component may carry additional requirements.\n\nFor the whole-blood-derived platelet processing criterion in 21 CFR 640.24, the specified yield is at least 5.5 × 10¹⁰ platelets per unit in at least 75% of units tested. Count qualifying units first. The highest value cannot compensate for several units below threshold. The process must also yield an unclumped product without visible hemolysis."
+      },
+      {
+        "title": "A mean and a pass rate answer different questions",
+        "body": "An audit can go wrong even when every individual measurement is accurate. The error comes from summarizing the data with the wrong statistic. A pass rate gives one vote to each unit. A unit barely above the threshold contributes exactly as much to that rate as a unit far above it. An arithmetic mean instead preserves the magnitude of each observation.\n\nFor US cryoprecipitated antihemophilic factor (AHF), the potency calculation in 21 CFR 640.56 concerns average factor VIII activity per container among at least four representative containers each month. Use total units per container, which is different from a concentration in units per milliliter. The specified corrective action threshold is a mean below 80 units per container.\n\nThe platelet processing percentage in 21 CFR 640.24 belongs to another product and another statistic. Transferring a percentage rule to the cryoprecipitate results can reverse the conclusion."
       },
       {
         "title": "Convert concentration into total yield",
@@ -445,7 +521,15 @@
         "21 CFR § 640.56 · Cryoprecipitate potency",
         "https://www.law.cornell.edu/cfr/text/21/640.56"
       ]
-    ]
+    ],
+    "walkthrough": {
+      "prompt": "A monthly review lists four representative cryoprecipitate containers with 82, 83, 85 and 62 units of factor VIII. An auditor reports that three of four reached 80. Does that settle the federal mean criterion?",
+      "steps": [
+        "The fraction reaching 80 is 3 ÷ 4 = 75%. That does not answer the mean question.",
+        "Sum the activities to obtain 312 units. Divide by four containers to obtain 78 units per container.",
+        "The average is below 80. The specified corrective action criterion applies despite the apparent 75% pass rate."
+      ]
+    }
   },
   {
     "id": "blood-shipping",
@@ -486,6 +570,10 @@
         ]
       },
       {
+        "title": "Connect each temperature to the correct component",
+        "body": "A shipment can contain records from several time periods or more than one validated container. A correct numerical reading becomes misleading if it is assigned to the wrong product. For a retrospective review, map each logger identifier to a shipper and each shipper to its component labels. Keep the start and end of transit separate from time spent in routine storage.\n\nThe US shipping table illustrates why the mapping matters. Ordinary liquid red cells have a transit interval of 1–10 °C. For platelets labeled for storage at 20–24 °C, the rule describes using all reasonable methods to maintain the temperature as close as possible to that range. A separate provision covers platelets labeled for cold storage.\n\nAn isolated number in a spreadsheet cannot establish which requirement was met. A plausible match between product and temperature is a hypothesis. The identity links and complete time record provide the evidence to evaluate it."
+      },
+      {
         "title": "Follow the product label",
         "body": "Platelet handling depends on the labeled product. Under 21 CFR 600.15, a platelet component labeled for storage at 1–6 °C has a different shipping provision from a conventional room-temperature product. The fact that both bags contain platelets is insufficient to choose a transport system.\n\nWhen handling a discrepancy, separate the physical observations from the release decision. Preserve the temperature record, identify affected units and follow the service’s validated disposition process. A laboratory should not invent a new expiration period by subtracting the length of an excursion."
       },
@@ -515,7 +603,15 @@
         "21 CFR § 610.53 · Component dating and storage",
         "https://www.law.cornell.edu/cfr/text/21/610.53"
       ]
-    ]
+    ],
+    "walkthrough": {
+      "prompt": "Two labeled shippers travel together. One contains liquid red cells and the other contains platelets labeled 20–24 °C. Logger J reads 5 °C and logger K reads 22 °C. The logger assignment page is missing. Can the reviewer conclude both shipments met their requirements?",
+      "steps": [
+        "J is compatible with the red cell shipping range. K is consistent with the platelet target.",
+        "Reversing those assignments would give a very different interpretation of both records.",
+        "Neither the mapping nor the full temperature history is established by these readings. The conclusion remains unresolved."
+      ]
+    }
   },
   {
     "id": "blood-pbm",
@@ -527,6 +623,10 @@
       {
         "title": "Translate the concentration before interpreting it",
         "body": "Hemoglobin is often reported in grams per deciliter in US laboratories and grams per liter elsewhere. A liter contains ten deciliters, so 76 g/L is 7.6 g/dL. A tenfold unit error can turn a familiar result into a biologically implausible one. Read the unit in the report and the unit in the guideline before comparing the numbers.\n\nHemoglobin concentration reflects both circulating hemoglobin and the volume in which it is distributed. A large fluid infusion can lower the measured concentration even when no red cells have left the body. Active hemorrhage can change both the mass and volume rapidly. A threshold developed in stable patients may be inappropriate under those conditions."
+      },
+      {
+        "title": "Distinguish a concentration change from a change in mass",
+        "body": "A hemoglobin result gives the grams of hemoglobin in a specified volume of whole blood. The result can fall because the numerator decreases, the denominator increases, or both change. This distinction explains why an apparently small increment after transfusion deserves interpretation alongside changes in circulating volume.\n\nFor a simplified calculation, convert the concentration to grams per liter and multiply by an assumed circulating blood volume in liters. The product estimates circulating hemoglobin mass in grams. Dividing that same mass by a different volume shows the effect of dilution alone. Transfusion, bleeding and hemolysis can change the mass as well.\n\nThe arithmetic describes a model with known volumes. An infused fluid volume does not necessarily remain entirely inside the circulation. A patient’s measured concentration alone cannot establish the blood volume or prove how much hemoglobin was lost. Trial thresholds for stable patients answer a separate clinical question."
       },
       {
         "title": "Identify the population in the question",
@@ -581,7 +681,15 @@
         "Lifeblood · Use of red cells",
         "https://www.lifeblood.com.au/health-professionals/clinical-practice/use-of-blood-components/use-of-red-cells"
       ]
-    ]
+    ],
+    "walkthrough": {
+      "prompt": "In an illustrative model, circulating hemoglobin is 90 g/L in 4.0 L of blood. The volume increases to 4.5 L with no hemoglobin added or lost. What change would be measured?",
+      "steps": [
+        "Initial mass is 90 g/L × 4.0 L = 360 g.",
+        "At 4.5 L the concentration becomes 360 g ÷ 4.5 L = 80 g/L.",
+        "The fall is 10 g/L or 1.0 g/dL despite unchanged circulating hemoglobin mass. The concentration difference alone cannot prove red cell destruction."
+      ]
+    }
   },
   {
     "id": "blood-exchange",
@@ -593,6 +701,10 @@
       {
         "title": "Two outcomes can move independently",
         "body": "Simple transfusion adds red cells. Automated red cell exchange removes a portion of the circulating red cells while replacing them with donor cells. In sickle cell disease, exchange can reduce the proportion of sickling hemoglobin without producing a large increase in total red cell volume. Two patients may finish with similar hematocrits yet have very different HbS percentages.\n\nThe laboratory provides preprocedure and postprocedure measurements. An exchange service also considers patient size, vascular access, replacement unit characteristics, compatible supply and the clinical indication. The arithmetic below interprets simplified cases. It does not set equipment parameters or prescribe an individual treatment target."
+      },
+      {
+        "title": "Read the starting mixture before comparing two exchanges",
+        "body": "Patients on repeated red cell exchange programs may enter the next procedure with a mixture of their own red cells and previously transfused donor cells. A starting HbS value of 45% therefore has a different meaning from a starting value of 90%. The final HbS percentage alone cannot tell you which procedure produced the greater proportional reduction.\n\nWith negligible HbS in replacement cells and comparable cellular hemoglobin content, the postexchange HbS percentage divided by the preexchange percentage estimates the fraction of the starting cell population remaining. The denominator is the patient’s own starting result for that episode. A lower ratio implies greater relative replacement in this model.\n\nDistinguish the fraction remaining from the fraction removed. They add to one. Neither number alone describes net red cell gain, which also depends on the starting and ending red cell volumes."
       },
       {
         "title": "Estimate the fraction remaining",
@@ -646,7 +758,19 @@
       [
         "Red cell exchange · Predicted and observed parameters",
         "https://pmc.ncbi.nlm.nih.gov/articles/PMC10429712/"
+      ],
+      [
+        "Automated red cell exchange · Fraction of cells remaining",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10905321/"
       ]
-    ]
+    ],
+    "walkthrough": {
+      "prompt": "Two exchanges both finish with 18% HbS. Episode A began at 45% and episode B began at 90%. Under the simplified model, which produced a larger proportional reduction?",
+      "steps": [
+        "For A the fraction remaining is 18 ÷ 45 = 0.40. The corresponding reduction is 60%.",
+        "For B it is 18 ÷ 90 = 0.20, corresponding to an 80% reduction.",
+        "B produced the larger proportional reduction. Equal final percentages do not establish equal replacement fractions or equal net red cell balances."
+      ]
+    }
   }
 ]

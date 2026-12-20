@@ -53,11 +53,15 @@ While practicing, choose **Add lessons** or open **Reading list → Add lessons*
 
 ### 3. Learn a concept, then try it
 
-Choose **Start with a lesson** in Study or search **Library → Lessons**. The [lesson index](docs/lessons.md) lists every objective and its case count. A lesson walks through the reasoning, shows a worked example and asks you to recall the key idea before revealing the explanation. **Mark as read** records reading separately from question performance.
+Choose **Start with a lesson** in Study or search **Library → Lessons**. The [lesson index](docs/lessons.md) lists every objective and its case count. Each lesson explains the concepts, shows a worked example and walks through the reasoning in a second case. A recall prompt gives you a chance to explain the key idea before revealing the answer. **Mark as read** records reading separately from question performance.
 
 | Search all 140 lessons | Follow your chosen order |
 | --- | --- |
 | ![Searchable library with lessons and learning objectives](docs/images/library.png) | ![Acid–base lesson with the selected chapters on the left](docs/images/lesson.png) |
+
+In **Acid–base disorders**, two patients have the same sodium and bicarbonate values. What changes when their chloride results differ? Calculate both gaps before reading the three steps, then explain which finding still needs an explanation.
+
+![Two acid–base cases with the same bicarbonate and a three-step comparison of their anion gaps](docs/images/walkthrough.png)
 
 Several lessons let you change a value or test a pattern. Predict the outcome first, then check what changed.
 
@@ -83,7 +87,7 @@ Choose **Practice this lesson** for three related cases. Mark guesses with **I�
 
 | Try the recall prompt | Review the reasoning behind an answer |
 | --- | --- |
-| ![Worked example and revealed recall explanation](docs/images/recall.png) | ![Practice feedback with the answer rationale and lesson controls](docs/images/feedback.png) |
+| ![Recall explanation and controls for the next lesson](docs/images/recall.png) | ![Practice feedback with the answer rationale and lesson controls](docs/images/feedback.png) |
 
 Practice adapts to recent mistakes, uncertainty and past attempts. A small selection eventually repeats cases. A fresh check on a studied topic can appear after a gap of at least a day. **Save & exit** holds your place and lets you edit topics. **Finish & review** counts checked cases. There is no daily quota.
 
@@ -112,9 +116,9 @@ Use **A–D** to choose an option and **Enter** to check or advance. **F** toggl
 
 ## What is included
 
-Chemistry, Hematology and Blood banking account for 90 lessons and 1,288 cases. Each of their 15 new advanced lessons includes eight regular cases and two delayed checks. The full exam forms are unchanged.
+Chemistry, Hematology and Blood banking account for 90 lessons and 1,288 cases. Each of the 15 advanced lessons in these subjects includes eight regular cases and two delayed checks.
 
-The app contains 140 lessons and 1,814 original four-choice cases, including 464 cases with tables. Each case has an explanation for each choice and a linked lesson. The 290 delayed checks and 510 full-exam cases have their own pools. The study tools add 140 recall prompts, 23 variable calculation exercises and 57 reference targets, counted separately from cases.
+The app contains 140 lessons with 280 worked examples and 1,814 original four-choice cases, including 469 cases with tables. Each case has an explanation for each choice and a linked lesson. The 290 delayed checks and 510 full-exam cases have their own pools. The study tools add 140 recall prompts, 23 variable calculation exercises and 57 reference targets, counted separately from cases.
 
 | Section | Lessons | Regular practice | Delayed checks | ASCP forms | AMT form | Cases |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |

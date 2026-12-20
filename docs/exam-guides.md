@@ -54,4 +54,6 @@ For AMT, include calculations that can be worked by hand. Add repeatability, sta
 
 ## Coverage limits
 
+Across the three ASCP forms, review links lead to 18 chemistry lessons, 16 hematology lessons and 15 blood banking lessons. The AMT form links to 25 lessons in each of those subjects. Each subject has 30 lessons with regular practice and separate delayed checks. Working through the lessons covers more of the library than repeating a single exam. These counts describe the available review links, not the number of objectives tested.
+
 A topic match does not establish full coverage of every task. A written exercise cannot demonstrate microscope handling, real slide recognition, physical collection skills or operator competency. Microbiology exercises emphasize interpretation, quality and reporting and cover only part of both outlines. For visual and practical skills, pair cases with instructor-supervised training and appropriately licensed teaching images. Independent clinical review and learner performance data are still needed before making claims about difficulty or predictive validity.

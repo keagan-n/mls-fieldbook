@@ -26,6 +26,7 @@ export type Lesson = {
   sections: { title: string; body: string; table?: string[][] }[]
   sources: Reference[]
   example: Exercise
+  walkthrough: { prompt: string; steps: string[] }
   recall: Exercise
 }
 export type Credential = 'ASCP' | 'AMT'

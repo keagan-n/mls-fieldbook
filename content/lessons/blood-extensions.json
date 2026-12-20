@@ -34,12 +34,16 @@
         ]
       },
       {
+        "title": "Why an apparent anti-U pattern may have a second explanation",
+        "body": "A pattern that fits every panel reaction can still be ambiguous if the antigen columns change together. In many panels, every conventional U-positive cell carries S, s or both. The rare U-negative comparison cells may lack both S and s. That arrangement makes one apparent pattern consistent with two different models.\n\nUnder a single-antibody model, anti-U would account for all the U-positive reactions. Under a two-antibody model, anti-S would react with S-positive cells and anti-s with s-positive cells. Together they could cover the same rows. A negative cell lacking all three targets is compatible with either model.\n\nThis is a reasoning exercise about identifiability. Whether a given patient could produce the proposed antibodies depends on reliable antigen history and variant expression. Weak or partial U can complicate the assessment further. More rows of exactly the same antigen combinations cannot settle the distinction."
+      },
+      {
         "title": "Look for cells that separate hypotheses",
         "body": "A strong reaction with an M+S+ cell supports either specificity if both are still in consideration. An M−S+ cell and an M+S− cell separate them. Look beyond the reactive cells to determine what the negatives actually exclude. Some examples of anti-M react strongly with M+N− cells yet weakly or imperceptibly with M+N+ cells. A negative result on a heterozygous cell may reflect antigen dosage.\n\nA short panel is useful for ranking possibilities. Independent evidence, appropriate exclusions, the patient’s reliable antigen type and the service’s identification criteria still matter. Recent transfusion can make an apparent patient phenotype misleading."
       },
       {
         "title": "Translate the antibody into a component decision",
-        "body": "Anti-M often reacts best below body temperature. Its name alone does not specify a transfusion requirement. Canadian Blood Services describes 37 °C indirect antiglobulin test compatibility as an option in most patients with anti-M and specifically recommends M-negative units for people with sickle cell disease and anti-M. Follow the applicable local policy. IgG anti-M reactive at 37 °C during pregnancy deserves separate obstetric assessment.\n\nFor a clinically significant anti-U, a routine inventory search can return many incompatible units. A normal reaction with control material does not prove that a rare antigen-negative donor has been found. Involve the reference service and confirm appropriate target negativity and compatibility. Previous clinically significant specificity still matters if a later screen becomes weak."
+        "body": "Anti-M often reacts best below body temperature. Its name alone does not specify a transfusion requirement. Canadian Blood Services describes 37 °C indirect antiglobulin test compatibility as an option in most patients with anti-M and specifically recommends M-negative units for people with sickle cell disease and anti-M. Follow the applicable local policy. IgG anti-M reactive at 37 °C during pregnancy deserves separate obstetric assessment.\n\nA stronger anti-M reaction in a gel indirect antiglobulin test than in a saline tube method can reflect how the antibody behaves in the two systems. Read the method and temperature together before attributing a stronger result to a change in the patient. A discrepancy still needs resolution under the service’s compatibility policy.\n\nFor a clinically significant anti-U, a routine inventory search can return many incompatible units. A normal reaction with control material does not prove that a rare antigen-negative donor has been found. Involve the reference service and confirm appropriate target negativity and compatibility. Previous clinically significant specificity still matters if a later screen becomes weak."
       }
     ],
     "example": {
@@ -71,7 +75,15 @@
         "Lifeblood · Phenotyped red cells",
         "https://www.lifeblood.com.au/health-professionals/products/blood-components/modifications/red-cell-phenotyped"
       ]
-    ]
+    ],
+    "walkthrough": {
+      "prompt": "An abbreviated panel fits anti-U and also a mixture of anti-S with anti-s. A reference cell lacks S and s yet expresses variant U. The plasma reacts with this cell. How does that change the comparison?",
+      "steps": [
+        "The two-antibody model predicts a negative reaction because neither S nor s is present. It cannot explain the entire pattern.",
+        "Some anti-U-like antibodies recognize variant U, so the new result can fit this mechanism.",
+        "Variant reactivity depends on the antibody and cell. An additional specificity is still possible, and a positive result alone cannot establish the exact antibody."
+      ]
+    }
   },
   {
     "id": "blood-scd",
@@ -84,6 +96,10 @@
       {
         "title": "Start with the patient’s own antigen record",
         "body": "The American Society of Hematology suggests obtaining an extended antigen profile early in sickle cell disease (SCD), ideally before the first transfusion. At minimum the suggested profile includes C/c, E/e, K, Jkᵃ/Jkᵇ, Fyᵃ/Fyᵇ, M/N and S/s. A profile describes the patient. It does not mean every unit must match every recorded antigen.\n\nSerologic typing may reflect donor cells after a transfusion in the preceding three months. Genotyping is preferred for an extended profile and can identify variants that routine serology misses. Retrieve prior antibody findings across hospitals. An antibody can decline below detection between encounters and still matter for the next transfusion."
+      },
+      {
+        "title": "Keep historical antibodies visible when the screen changes",
+        "body": "An extended antigen profile and an antibody record describe opposite sides of a possible interaction. The profile lists targets the patient carries or lacks. The antibody record documents specific immune responses that have actually been detected. A patient who lacks five antigens need not have five antibodies. Conversely, an antibody that was once identified can become undetectable on a later screen.\n\nThis distinction matters when a person with sickle cell disease receives care at different hospitals. A new screen reflects what is detectable in that sample under those test conditions. An earlier documented clinically significant antibody can still constrain red cell selection. The preventive matching policy and antibody history must both be reflected in the comparison.\n\nFor a simplified inventory calculation, start with units already meeting the baseline requirements. Remove units carrying each prohibited antigen, taking care to count overlapping exclusions only once. The remaining number is an inventory estimate before final compatibility assessment."
       },
       {
         "title": "Separate prevention from treatment history",
@@ -137,7 +153,15 @@
         "Lifeblood · Phenotyped red cells",
         "https://www.lifeblood.com.au/health-professionals/products/blood-components/modifications/red-cell-phenotyped"
       ]
-    ]
+    ],
+    "walkthrough": {
+      "prompt": "Twelve units already meet a patient’s preventive matching requirements. Historical anti-Jkᵃ and anti-S must also be respected. Five units carry Jkᵃ, four carry S and two carry both. How many lack both targets?",
+      "steps": [
+        "The two antigen-positive lists contain 5 + 4 = 9 entries.",
+        "Two units occur in both lists, so only 9 − 2 = 7 distinct units are excluded.",
+        "Of the 12 units, 12 − 7 = 5 lack both targets. A negative screen today would not erase the documented history."
+      ]
+    }
   },
   {
     "id": "blood-graft",
@@ -149,7 +173,7 @@
     "sections": [
       {
         "title": "Keep two ABO records visible",
-        "body": "Allogeneic hematopoietic stem cell transplantation replaces a blood-forming system. HLA compatibility and ABO compatibility are separate questions. Record the original recipient group, graft donor group, transplant phase and interim transfusions before interpreting today’s forward and reverse results. In this discussion donor means the graft donor, which can differ from the donor of an intervening red cell unit.\n\nStart with the antibody direction. If recipient plasma contains an antibody to an antigen on donor red cells, the mismatch is major. If donor plasma or donor B cells provide antibody against residual recipient red cells, the mismatch is minor. Both directions can coexist. The terms describe direction and do not rank clinical severity.",
+        "body": "Allogeneic hematopoietic stem cell transplantation replaces a blood-forming system. HLA compatibility and ABO compatibility are separate questions. Record the original recipient group, graft donor group, transplant phase and interim transfusions before interpreting today’s forward and reverse results. In this discussion donor means the graft donor, which can differ from the donor of an intervening red cell unit.\n\nStart with the antibody direction. If recipient plasma contains an antibody to an antigen on donor red cells, the mismatch is major. If donor plasma or donor B cells provide antibody against residual recipient red cells, the mismatch is minor. Both directions can coexist. The terms describe direction and do not rank clinical severity.\n\nWhen a transplant program requires interim components compatible with both groups, reason in opposite directions for red cells and plasma. List the antibodies that might encounter transfused cells, then the antigens that could encounter transfused plasma. For a B recipient with an A graft, both anti-A and anti-B matter. Group O red cells lack both targets. Group AB plasma lacks both expected antibodies. The program determines when to change that strategy.",
         "table": [
           [
             "Recipient → graft donor",
@@ -184,6 +208,10 @@
         ]
       },
       {
+        "title": "A changing forward type does not establish complete conversion",
+        "body": "Forward typing samples the red cells circulating today. After hematopoietic transplantation, those cells can include residual recipient cells, new graft-derived red cells and recently transfused cells. A typing reagent recognizes its antigen across all three sources. It cannot tell which source supplied a reacting cell.\n\nReverse typing gives complementary information about circulating antibodies. Antibody production by surviving recipient cells can persist after donor-derived blood formation begins. A forward result that appears donor-like can therefore coexist with an antibody directed against that same donor group. That apparent contradiction is important evidence when evaluating a proposed change in transfusion support.\n\nTransplant programs use their own criteria for transition. Evidence of donor erythroid recovery, serial assessment of anti-donor antibodies and information about graft stability can answer different questions. A transfusion history is essential when interpreting apparent changes in red cell expression."
+      },
+      {
         "title": "Use the timing to locate antibody production",
         "body": "At infusion the amount of incompatible red cells or plasma carried by a graft matters. For example, recipient anti-A may attack mature A cells within a marrow product. These cells are distinct from the donor progenitors that will later produce erythrocytes.\n\nA second pattern commonly appears around the second week. Donor B lymphocytes transferred with the graft can produce antibody against residual recipient cells. This passenger lymphocyte syndrome can cause a newly positive direct antiglobulin test, a falling hemoglobin concentration and biochemical evidence of hemolysis. An antibody detected immediately after infusion could instead have arrived in donor plasma. Reconstruct the timing and specificity before attributing the source."
       },
@@ -213,7 +241,15 @@
         "Immune-mediated anemia after hematopoietic transplantation",
         "https://pmc.ncbi.nlm.nih.gov/articles/PMC9043947/"
       ]
-    ]
+    ],
+    "walkthrough": {
+      "prompt": "A group O recipient of a group A graft has mixed A-positive and A-negative red cells with persistent anti-A. Recent transfused units were all group O. Can those units explain the entire mixed result?",
+      "steps": [
+        "Group O transfused cells can contribute to the A-negative population, as can residual recipient cells.",
+        "The documented O units cannot supply A-positive cells. Emerging donor erythrocytes are a possible source of that population.",
+        "Persistent anti-A leaves a separate compatibility concern. A mixed forward group alone cannot establish a completed transition."
+      ]
+    }
   },
   {
     "id": "blood-surveillance",
@@ -226,6 +262,10 @@
       {
         "title": "Use the right definitions for the right purpose",
         "body": "A patient who develops new symptoms during transfusion needs immediate assessment under the local reaction protocol. Stop the transfusion and summon appropriate clinical help. Never wait for a numerical threshold before responding. The calculations in this lesson apply to retrospective review after the patient is receiving care.\n\nThe January 2026 CDC NHSN hemovigilance protocol version 3.0 retains allergic, febrile nonhemolytic and hypotensive reaction definitions in its archive. These are useful for comparing case records. The protocol no longer requests these categories for routine NHSN module submission. A facility can retain its own surveillance and other reporting obligations."
+      },
+      {
+        "title": "Reconstruct onset before judging the strength of a link",
+        "body": "A reaction record can contain several times for the same event. The end of transfusion starts the posttransfusion interval. Symptom onset places the patient within or outside the case window. The time the laboratory received the report tells you when someone communicated the event. Substituting one time for another can change the classification even when every entered time is correct.\n\nIn the archived CDC allergic reaction criteria, a qualifying combination of manifestations can establish the case category over a four-hour window. The most certain attribution to transfusion uses a shorter interval and requires absence of competing environmental, drug or dietary risks. Evidence that another exposure could explain the event changes the causal assessment without erasing the symptoms.\n\nA chart with an uncertain onset can still support a precise range. If that range crosses a classification boundary, retain the uncertainty instead of assigning a convenient point estimate."
       },
       {
         "title": "Reconstruct a temperature or pressure change",
@@ -280,7 +320,15 @@
         "Lifeblood · Suspected transfusion reactions",
         "https://www.lifeblood.com.au/health-professionals/clinical-practice/adverse-events/management-of-suspected-reactions"
       ]
-    ]
+    ],
+    "walkthrough": {
+      "prompt": "A transfusion ended at 10:00. The patient was symptom-free at 11:45. At 12:20 the nurse documented new hives and itching, with no exact onset recorded. No competing exposures are known. What can a reviewer conclude?",
+      "steps": [
+        "Onset was later than 11:45 and no later than 12:20, between 105 and 140 minutes after completion.",
+        "Both findings occurred within four hours, supporting the archived definitive allergic case definition.",
+        "The range crosses the two-hour attribution boundary. The record cannot establish that symptoms began within the shorter interval required for definite imputability."
+      ]
+    }
   },
   {
     "id": "blood-plasma-exchange",
@@ -293,6 +341,10 @@
       {
         "title": "Locate the target before calculating a volume",
         "body": "Therapeutic plasma exchange removes plasma and returns cellular components with replacement fluid. A red cell exchange instead targets the erythrocyte population. A patient can have a small red cell volume and a large plasma compartment at the same time. Decide which one contains the substance of interest.\n\nWhen estimated whole blood volume is supplied, use plasma volume = blood volume × (1 − hematocrit as a fraction). A blood volume of 5 L with hematocrit 40% contains about 2 L of red cells and 3 L of plasma. One liter is 1,000 mL. An exchanged volume of 4,500 mL in this example represents 4,500 ÷ 3,000 = 1.5 plasma volumes. This approximation describes the compartment and does not prescribe a treatment."
+      },
+      {
+        "title": "When the replacement fluid contains the measured protein",
+        "body": "A volume exchange mixes the fluid that remains with the fluid entering the circulation. The usual percentage loss calculation assumes that replacement contributes none of the measured substance. That assumption can fit an unwanted antibody. It can fail for a useful plasma protein supplied by donor plasma.\n\nIn a simplified constant-volume model, imagine marking the source of each part of the final mixture. After a one-plasma-volume exchange, about 37% of the original fluid remains and about 63% of the final compartment comes from replacement. Each source contributes its concentration multiplied by that fraction. Adding the contributions gives the final concentration when the protein is stable and there is no redistribution or synthesis.\n\nA useful check is that the predicted concentration should lie between the initial and replacement concentrations. If replacement contains more protein than the patient’s plasma, the concentration can rise even though much of the patient’s original plasma has been removed."
       },
       {
         "title": "Account for mixing during removal",
@@ -368,6 +420,14 @@
         "Plasma volume and modeled removal",
         "https://pmc.ncbi.nlm.nih.gov/articles/PMC7480555/"
       ]
-    ]
+    ],
+    "walkthrough": {
+      "prompt": "A teaching model starts with a stable marker at 10 units/L and replacement plasma at 50 units/L. One exchange leaves 37% of the original fluid. What is the predicted marker concentration?",
+      "steps": [
+        "Original plasma contributes 0.37 × 10 = 3.7 units/L to the final mixture.",
+        "Replacement contributes 0.63 × 50 = 31.5 units/L.",
+        "The sum is 35.2 units/L. That lies between 10 and 50 units/L. Using 3.7 alone would incorrectly assume marker-free replacement."
+      ]
+    }
   }
 ]

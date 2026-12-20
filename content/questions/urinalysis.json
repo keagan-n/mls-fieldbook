@@ -520,10 +520,10 @@
     "topic": "Semen quality control",
     "stem": "A laboratory requires 2–7 days of abstinence. A patient abstains for four days but reports losing the first portion of the ejaculate during collection. The submitted 1.2 mL measures 25 million sperm/mL. What can the laboratory defend?",
     "options": [
-      "The submitted portion contains approximately 30 million sperm, with full ejaculate total unknown",
-      "The entire ejaculate contained exactly 30 million sperm",
-      "The entire ejaculate contained 25 million sperm",
-      "The sample violates the stated 2–7 day abstinence window"
+      "30 million recovered, full count unknown",
+      "30 million recovered, full count 30 million",
+      "25 million recovered, full count 25 million",
+      "30 million recovered, abstinence too short"
     ],
     "why": [
       "1.2 × 25 = 30 million in the submitted portion. The missing fraction prevents a reliable whole-ejaculate total.",

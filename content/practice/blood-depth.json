@@ -1242,10 +1242,10 @@
       "Immune anti-E"
     ],
     "why": [
-      "The preparation targets D-positive fetal cells.",
-      "Little c is a distinct antigen.",
-      "K is outside the Rh system.",
-      "E is separate from D."
+      "Rh immune globulin supplies passive anti-D after potential exposure to D-positive fetal red cells. The goal is to prevent the mother from making her own lasting immune anti-D.",
+      "Lowercase c is a separate Rh antigen. Protection against D sensitization does not extend to c.",
+      "K belongs to the Kell system. The preparation has D specificity.",
+      "E belongs to the Rh system alongside D, but the antibodies recognize different targets."
     ],
     "sources": [
       [
@@ -1628,10 +1628,10 @@
       "Both have five years"
     ],
     "why": [
-      "The generic Plasma entry has five years.",
-      "FFP has one year.",
-      "This applies only to FFP here.",
-      "The longer Plasma period cannot be assigned to FFP."
+      "The default US dating table lists Plasma and Fresh Frozen Plasma as separate products. At −20 °C both meet the stated frozen storage limit, but the entry labeled Plasma allows five years from collection.",
+      "Fresh Frozen Plasma has a one-year default period from collection. Fresh in the name does not confer longer frozen dating.",
+      "One year is the entry for Fresh Frozen Plasma. Applying it to both ignores the separate Plasma entry.",
+      "Five years belongs to Plasma in this comparison. The identical freezer temperature does not give both labels identical dating."
     ],
     "sources": [
       [
@@ -2460,10 +2460,10 @@
       "C, d, E"
     ],
     "why": [
-      "R₀ represents cDe.",
-      "CDe is R₁.",
-      "cDE is R₂.",
-      "Lowercase d denotes absence of D."
+      "Start with the uppercase R, which indicates D is present. R₀ is the cDe combination. Read the final lowercase e separately from uppercase E.",
+      "CDe represents R₁. The change from c to C matters even though D and e match.",
+      "cDE represents R₂. It carries E instead of e.",
+      "Lowercase d is a placeholder for absent D, inconsistent with an uppercase R haplotype."
     ],
     "sources": [
       [
@@ -2486,10 +2486,10 @@
       "C negative, D negative"
     ],
     "why": [
-      "Cde and cde supply C but no D.",
-      "This reverses both findings.",
-      "Neither chromosome supplies D.",
-      "The r′ haplotype supplies C."
+      "Expand r′r to Cde/cde. A single C is sufficient for anti-C to react. Both haplotypes have lowercase d, meaning neither supplies D.",
+      "This misses C on r′ and introduces a D that neither chromosome carries.",
+      "The C result fits r′, but a positive D reaction would require a D-bearing haplotype.",
+      "The D result fits. The second chromosome’s c does not cancel the C supplied by r′."
     ],
     "sources": [
       [
@@ -2534,10 +2534,10 @@
       "R₀R₀"
     ],
     "why": [
-      "Two CDe copies supply neither E nor c.",
-      "R₂ supplies both prohibited targets.",
-      "The r chromosome supplies c.",
-      "Both R₀ copies express c."
+      "Exclude a donor as soon as either chromosome contributes E or c. R₁R₁ expands to CDe/CDe. Uppercase C and lowercase e are allowed here, and neither prohibited antigen is present.",
+      "R₂ is cDE and supplies both prohibited antigens. The acceptable R₁ copy cannot cancel them.",
+      "The r chromosome is cde. It lacks E but still supplies c, so the donor meets only one restriction.",
+      "Both R₀ chromosomes are cDe. They lack E but supply c."
     ],
     "sources": [
       [
@@ -2560,10 +2560,10 @@
       "R₁R₂ and R₁r"
     ],
     "why": [
-      "CDe paired with cde or cDe supplies the same detected antigen set.",
-      "R₁R₁ lacks c.",
-      "R₀r lacks C.",
-      "R₁R₂ expresses E."
+      "R₁ is CDe, so it supplies C, D and e. Either r (cde) or R₀ (cDe) adds c without adding E. Routine positive D typing cannot tell whether one or both chromosomes supplied D.",
+      "R₁R₁ is CDe/CDe. Neither copy supplies c, so the required c-positive result rules out the pair.",
+      "R₀r is cDe/cde. Both chromosomes carry lowercase c and neither supplies uppercase C.",
+      "R₁R₂ includes cDE. Just one copy of R₂ makes the expected phenotype E positive."
     ],
     "sources": [
       [
@@ -4147,10 +4147,10 @@
       "Patient D"
     ],
     "why": [
-      "79 g/L is 7.9 g/dL, below 8.",
-      "70 g/L equals 7.0 g/dL and does not cross the rule.",
-      "75 g/L equals 7.5 g/dL.",
-      "81 g/L exceeds 8.0 g/dL."
+      "Compare like units before applying the strict cutoff. There are 10 dL in 1 L, so 79 g/L ÷ 10 = 7.9 g/dL. This is below the orthopedic alert threshold of 8.0 g/dL. The alert itself does not mandate transfusion.",
+      "70 g/L ÷ 10 = 7.0 g/dL. The protocol says below, so equality does not trigger an alert.",
+      "75 g/L ÷ 10 = 7.5 g/dL, exactly the cardiac surgery threshold. This patient would trigger only under an inclusive rule.",
+      "81 g/L ÷ 10 = 8.1 g/dL. That exceeds the listed threshold by 0.1 g/dL."
     ],
     "sources": [
       [

@@ -246,10 +246,10 @@
       "Lewis"
     ],
     "why": [
-      "P is globoside in GLOB.",
-      "P1PK contains the precursor Pᵏ and the distinct P1 antigen.",
-      "Lutheran includes Luᵃ and Luᵇ.",
-      "Lewis includes Leᵃ and Leᵇ."
+      "The decisive word is globoside. It is the P antigen of the GLOB system. Pᵏ is a precursor whose conversion produces P, so the superscript changes the identity of the target.",
+      "P1PK includes Pᵏ and P1. The biochemical link between Pᵏ and P does not place them in the same blood group system.",
+      "Luᵃ and Luᵇ are Lutheran antigens. Neither is the globoside named here.",
+      "Leᵃ and Leᵇ are Lewis antigens, distinct from the P antigen in the question."
     ],
     "sources": [
       [
@@ -922,10 +922,10 @@
       "RBC unit D"
     ],
     "why": [
-      "C has all specified attributes.",
-      "A expresses c despite D negativity.",
-      "B lacks the required irradiation.",
-      "D does not meet the HbS requirement."
+      "Apply the antigen requirement separately from the product modifications. Unit C is O D-negative and lacks c, so maternal anti-c has no c target. It is also HbS-negative and irradiated. Final compatibility testing still applies.",
+      "Unit A lacks D but carries c. D negativity alone does not protect against maternal anti-c.",
+      "Unit B meets the blood group and HbS criteria but has no documented irradiation, a separate requirement.",
+      "Unit D meets the antigen and irradiation criteria, but its HbS result is positive."
     ],
     "sources": [
       [

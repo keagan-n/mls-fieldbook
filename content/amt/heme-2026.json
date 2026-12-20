@@ -79,10 +79,10 @@
       "Normal ferritin and increased hepcidin"
     ],
     "why": [
-      "Increased binding capacity with low stores supports absolute deficiency.",
-      "This is typical of inflammation with iron retention.",
-      "This supports an inflammatory setting.",
-      "Higher hepcidin favors restricted release from stores."
+      "A low ferritin suggests depleted stores. Rising transferrin increases total iron binding capacity (TIBC), so the two results point in the same direction.",
+      "Inflammation can raise ferritin and lower transferrin. Iron may be stored yet unavailable for hemoglobin production.",
+      "An elevated C-reactive protein supports active inflammation. Reduced binding capacity fits that context and does little to show depleted stores.",
+      "Higher hepcidin restricts iron release. A normal ferritin during inflammation cannot rule out depletion, but this pair favors sequestration."
     ],
     "sources": [
       [
@@ -191,7 +191,7 @@
     "lessonId": "heme-acute",
     "topic": "Cytogenetic correlation",
     "level": "Application",
-    "stem": "Myeloid blasts show a clonal t(8;21)(q22;q22.1). Which fusion should the molecular laboratory correlate with the karyotype?",
+    "stem": "A marrow report identifies myeloid blasts and t(8;21)(q22;q22.1). The molecular report is negative for PML::RARA. Which additional fusion result would directly address the abnormality in the karyotype?",
     "options": [
       "RUNX1::RUNX1T1",
       "PML::RARA",
@@ -199,10 +199,10 @@
       "BCR::ABL1"
     ],
     "why": [
-      "The recurrent 8 and 21 exchange joins these partners.",
-      "The classic exchange involves chromosomes 15 and 17.",
-      "This typically involves chromosome 16.",
-      "This association involves chromosomes 9 and 22."
+      "The exchange between chromosomes 8 and 21 brings RUNX1 and RUNX1T1 together. The negative result already on file addresses a different rearrangement.",
+      "This target corresponds to the classic t(15;17). Repeating it would still leave the observed chromosome pair unexplained.",
+      "CBFB::MYH11 usually involves an inversion of chromosome 16 or a translocation between two copies of chromosome 16.",
+      "BCR::ABL1 classically involves chromosomes 9 and 22. Neither chromosome appears in this reported exchange."
     ],
     "sources": [
       [
@@ -251,7 +251,7 @@
     "lessonId": "heme-reticulocytes",
     "topic": "Subset versus total",
     "level": "Application",
-    "stem": "What percentage of circulating reticulocytes lies outside the immature fraction?",
+    "stem": "A marrow recovery report lists an absolute reticulocyte count and its immature subset. What percentage of circulating reticulocytes lies outside that subset?",
     "options": [
       "75%",
       "25%",
@@ -259,10 +259,10 @@
       "80%"
     ],
     "why": [
-      "The remaining count is 100 − 25 = 75 of 100.",
-      "This is the immature fraction itself.",
-      "Adding 25 to 100 counts the immature subset twice.",
-      "This uses 125 as total even though the subset was already included."
+      "The immature count of 45 × 10⁹/L is part of the total. Subtract first, then divide by all reticulocytes. (180 − 45) ÷ 180 = 0.75, or 75%.",
+      "45 ÷ 180 gives the immature fraction. The question asks for its complement.",
+      "45 ÷ 225 treats the subset as a separate population, counting it twice in the denominator.",
+      "180 ÷ 225 divides the entire count by an inflated total. The subset outside the immature fraction is 135 × 10⁹/L."
     ],
     "sources": [
       [
@@ -276,16 +276,16 @@
     ],
     "table": [
       [
-        "Reticulocyte result",
-        "Concentration"
+        "Reticulocytes",
+        "Absolute count"
       ],
       [
         "All reticulocytes",
-        "100 × 10⁹/L"
+        "180 × 10⁹/L"
       ],
       [
         "Immature subset",
-        "25 × 10⁹/L"
+        "45 × 10⁹/L"
       ]
     ]
   },
@@ -333,10 +333,10 @@
       "Red cells with Howell-Jolly bodies"
     ],
     "why": [
-      "These mature cells contain detectable nonheme iron.",
-      "RNA would not explain the positive iron reaction.",
-      "Denatured globin is evaluated with supravital preparations.",
-      "Nuclear remnants lack the indicated iron reaction."
+      "A siderocyte is a mature red cell containing stainable nonheme iron. Small peripheral clusters that give a positive iron reaction are Pappenheimer bodies.",
+      "Reticulocytes retain ribosomal RNA. RNA can produce a network with supravital staining but does not account for iron-positive clusters.",
+      "Heinz bodies contain precipitated hemoglobin. The negative test for that material and the positive nonheme iron stain favor a different inclusion.",
+      "Howell-Jolly bodies are nuclear remnants. They often appear as a single rounded inclusion and do not give the indicated iron reaction."
     ],
     "sources": [
       [
@@ -355,18 +355,18 @@
     "lessonId": "heme-film",
     "topic": "Fetal hemoglobin retention",
     "level": "Application",
-    "stem": "A postpartum Kleihauer-Betke assay relies on HbF resistance to acid elution to identify fetal cells. The mother has persistently elevated HbF. Why might a fetal-cell estimate be too high?",
+    "stem": "A postpartum Kleihauer-Betke estimate is higher than expected. The mother has hereditary persistence of fetal hemoglobin. Which population can contribute to a positive count even in the absence of fetal red cells?",
     "options": [
-      "Maternal F cells may retain hemoglobin",
-      "Maternal HbA retains more stain than fetal HbF",
-      "D-negative fetal cells necessarily disappear",
-      "Maternal plasma anti-D creates fetal HbF"
+      "Maternal red cells containing HbF",
+      "Maternal red cells expressing D alone",
+      "Maternal red cells coated with IgG alone",
+      "Maternal red cells containing only HbA"
     ],
     "why": [
-      "The method detects acid-resistant hemoglobin. Maternal HbF may be included with fetal cells.",
-      "HbF is relatively resistant to acid elution.",
-      "Acid resistance depends on hemoglobin characteristics rather than D expression.",
-      "Plasma antibodies do not determine globin synthesis."
+      "The method relies on acid resistance of fetal hemoglobin. A maternal F cell can retain stain just as a fetal cell does, inflating the estimated fetal fraction.",
+      "D is a membrane antigen. D expression by itself does not determine whether intracellular hemoglobin resists elution.",
+      "IgG coating is relevant to antiglobulin testing. It does not identify the hemoglobin in the cell.",
+      "Adult hemoglobin is relatively susceptible to elution. A cell with only HbA is unlikely to account for a strongly stained population."
     ],
     "sources": [
       [
@@ -415,7 +415,7 @@
     "lessonId": "heme-differential",
     "topic": "Falling totals",
     "level": "Application",
-    "stem": "How does the absolute neutrophil count change after chemotherapy?",
+    "stem": "After chemotherapy the neutrophil percentage rises on the differential. How does the absolute neutrophil count change between these two reports?",
     "options": [
       "Falls by half",
       "Doubles",
@@ -423,10 +423,10 @@
       "Remains unchanged"
     ],
     "why": [
-      "8 × 0.20 = 1.6 and 2 × 0.40 = 0.8 × 10⁹/L.",
-      "This uses the percentage change alone.",
-      "This uses the WBC change alone.",
-      "The percentage doubled but the total decreased fourfold."
+      "Include both segmented neutrophils and bands. Before treatment, 8 × 0.20 gives 1.6 × 10⁹/L. After treatment, 2 × 0.40 gives 0.8 × 10⁹/L. The absolute count halves.",
+      "The combined percentage doubles, but each percentage describes a different total white count.",
+      "This is the fall in total white cells. The increasing neutrophil fraction partly offsets it.",
+      "To preserve the absolute count after a fourfold fall in WBC, the fraction would need to rise from 20% to 80%."
     ],
     "sources": [
       [
@@ -450,9 +450,14 @@
         "2"
       ],
       [
-        "Segments plus bands",
-        "20%",
-        "40%"
+        "Segmented neutrophils",
+        "16%",
+        "30%"
+      ],
+      [
+        "Bands",
+        "4%",
+        "10%"
       ]
     ]
   },
@@ -492,7 +497,7 @@
     "lessonId": "heme-chamber",
     "topic": "CSF chamber volume",
     "level": "Application",
-    "stem": "Two undiluted CSF chamber areas each represent 0.5 µL. Nine nucleated cells appear on one side and seven on the other. Both sides meet local acceptance. What is the concentration?",
+    "stem": "A CSF chamber count uses one part specimen and one part diluent. Each accepted chamber area contains 1 µL of diluted fluid. The two areas contain nine and seven nucleated cells. What concentration was present in the original CSF?",
     "options": [
       "16 cells/µL",
       "8 cells/µL",
@@ -500,10 +505,10 @@
       "4 cells/µL"
     ],
     "why": [
-      "Sixteen cells occupy 0.5 + 0.5 = 1 µL.",
-      "Eight is the mean count per half microliter.",
-      "This uses the sum with the volume of one side.",
-      "Multiplying mean count by volume reverses the conversion."
+      "Combine both counts and both volumes. The diluted concentration is (9 + 7) ÷ 2 = 8 cells/µL. The original specimen supplies half the volume, so its concentration is 16 cells/µL.",
+      "This is correct for the diluted fluid. The report asks for the original concentration.",
+      "This applies the dilution factor to the sum from both sides while using only one side’s volume.",
+      "Dividing by two again would describe a further dilution. The original specimen was more concentrated."
     ],
     "sources": [
       [
@@ -570,7 +575,7 @@
     "lessonId": "heme-chamber",
     "topic": "Semen reporting",
     "level": "Application",
-    "stem": "Which value describes the concentration of motile sperm per milliliter in this complete specimen?",
+    "stem": "A report lists progressive and nonprogressive motility separately. What is the concentration of all motile sperm in this complete specimen?",
     "options": [
       "8 million/mL",
       "24 million/mL",
@@ -578,15 +583,19 @@
       "12 million/mL"
     ],
     "why": [
-      "60/3 = 20 million/mL, and 20 × 0.40 = 8.",
-      "This is the total number motile in the specimen.",
-      "This includes both motile and immotile cells.",
-      "This is the immotile concentration."
+      "Both categories count as motile. Divide 60 million by 3 mL, then apply the combined fraction of 30% + 10%. This gives 8 million motile sperm per mL.",
+      "There are 24 million motile sperm in the entire specimen. The requested unit is per milliliter.",
+      "The total concentration includes cells that do not move. Apply the motile fraction to this value.",
+      "The remaining 60% are immotile. Multiplying the total concentration by 0.60 counts that group."
     ],
     "sources": [
       [
         "Mayo Clinic Laboratories · Semen analysis",
         "https://www.mayocliniclabs.com/test-catalog/Overview/60556"
+      ],
+      [
+        "WHO · Laboratory manual for the examination and processing of human semen, sixth edition",
+        "https://www.who.int/publications/i/item/9789240030787"
       ]
     ],
     "table": [
@@ -603,8 +612,12 @@
         "3 mL"
       ],
       [
-        "Total motility",
-        "40%"
+        "Progressive motility",
+        "30%"
+      ],
+      [
+        "Nonprogressive motility",
+        "10%"
       ]
     ]
   },
@@ -798,18 +811,18 @@
     "lessonId": "heme-subsets",
     "topic": "Ratio stability",
     "level": "Application",
-    "stem": "What information would a ratio-only summary hide about these serial T-cell results?",
+    "stem": "A follow-up summary contains only the CD4 to CD8 ratio. Which change in absolute counts is hidden by that summary? Both percentages use all lymphocytes as their denominator.",
     "options": [
       "Both subset concentrations fell by 50%",
-      "The ratio fell from 2 to 1",
+      "Each subset concentration rose by 25%",
       "Only the CD8 concentration decreased",
-      "The combined concentration stayed stable"
+      "Both subset concentrations were unchanged"
     ],
     "why": [
-      "Both ratios are 2, even though both absolute counts halved.",
-      "400/200 remains 2.",
-      "The CD4 count also fell.",
-      "The sum decreased from 1,200 to 600/µL."
+      "Initially 2,000 × 0.40 and 2,000 × 0.20 give 800 and 400 cells/µL. Later 800 × 0.50 and 800 × 0.25 give 400 and 200 cells/µL. Both ratios equal 2 despite the decline.",
+      "Each percentage rose by one quarter relative to its starting value. The total lymphocyte count fell enough to reverse that direction in absolute terms.",
+      "Absolute CD4 also fell. The larger percentage now refers to a much smaller lymphocyte population.",
+      "A stable ratio can reflect proportional changes in both counts. It does not establish stability of either count."
     ],
     "sources": [
       [
@@ -823,19 +836,24 @@
     ],
     "table": [
       [
-        "Absolute count",
+        "Measurement",
         "Initial",
         "Repeat"
       ],
       [
-        "CD4 T cells/µL",
-        "800",
-        "400"
+        "Lymphocytes/µL",
+        "2,000",
+        "800"
       ],
       [
-        "CD8 T cells/µL",
-        "400",
-        "200"
+        "CD4 T cells",
+        "40%",
+        "50%"
+      ],
+      [
+        "CD8 T cells",
+        "20%",
+        "25%"
       ]
     ]
   },
@@ -892,18 +910,18 @@
     "lessonId": "heme-analyzer",
     "topic": "Bias evaluation",
     "level": "Application",
-    "stem": "An analyzer consistently reads 10% above assigned values at three levels with little replicate scatter. Which issue is most evident?",
+    "stem": "Replicate platelet counts cluster closely at each of three assigned levels. Which pattern best describes the disagreement between the analyzer means and the assigned values?",
     "options": [
       "Proportional positive bias",
-      "Random counting instability",
-      "Constant absolute offset",
-      "Lack of reproducibility alone"
+      "Excess random imprecision",
+      "Constant positive offset",
+      "Proportional negative bias"
     ],
     "why": [
-      "The relative deviation is similar across the range despite good repeatability.",
-      "The replicates cluster tightly around displaced means.",
-      "A 10% deviation increases in absolute size as concentration rises.",
-      "The dominant issue is systematic disagreement with assigned values."
+      "Subtract the assigned value at each level. The gaps of 5, 20 and 40 × 10⁹/L all equal 10% of the assigned value. The analyzer consistently reads high by the same fraction.",
+      "Close replicate agreement indicates good repeatability. It says little about agreement with the assigned value.",
+      "A constant offset would add the same number of platelets per liter at every level. The absolute difference increases here.",
+      "A negatively biased method would report values below the assigned concentrations. All three means are above them."
     ],
     "sources": [
       [
@@ -914,6 +932,28 @@
         "42 CFR 493.1253 · Performance specifications",
         "https://www.law.cornell.edu/cfr/text/42/493.1253"
       ]
+    ],
+    "table": [
+      [
+        "Level",
+        "Assigned, 10⁹/L",
+        "Mean, 10⁹/L"
+      ],
+      [
+        "Low",
+        "50",
+        "55"
+      ],
+      [
+        "Middle",
+        "200",
+        "220"
+      ],
+      [
+        "High",
+        "400",
+        "440"
+      ]
     ]
   },
   {
@@ -922,18 +962,18 @@
     "lessonId": "heme-analyzer",
     "topic": "Range verification",
     "level": "Application",
-    "stem": "A scheduled US calibration verification must include low, midpoint and high concentrations spanning a reportable WBC interval of 0.5–100 × 10⁹/L. Which set best represents the requested range?",
+    "stem": "A US laboratory is reviewing calibration verification for a WBC method with a reportable interval of 0.5–100 × 10⁹/L. Which three assigned concentrations, in 10⁹/L, best cover the required parts of that interval?",
     "options": [
       "0.5, 50 and 100",
-      "5, 10 and 15",
-      "0.5, 1 and 2",
-      "50, 75 and 100"
+      "0.5, 5 and 100",
+      "0.5, 50 and 60",
+      "40, 50 and 100"
     ],
     "why": [
-      "These values span both endpoints and the approximate midpoint.",
-      "These cluster near ordinary counts and miss both limits.",
-      "These test only the low end.",
-      "These omit the minimum level."
+      "The set covers the minimum, approximate midpoint and upper limit. The midpoint of 0.5 and 100 is 50.25 × 10⁹/L, so 50 is a suitable middle level in this example.",
+      "The endpoints are represented, but 5 clusters near the lower end. It leaves the middle of the interval unchallenged.",
+      "This covers the low end and midpoint but stops well below the upper limit.",
+      "The midpoint and upper limit are represented. The lowest proposed material is far from the lower limit of 0.5."
     ],
     "sources": [
       [
@@ -982,18 +1022,18 @@
     "lessonId": "heme-acute",
     "topic": "Tracking a diagnostic clone",
     "level": "Application",
-    "stem": "A marrow was positive for a specific NPM1 insertion at diagnosis. A follow-up assay detects only a different common NPM1 insertion. Its result is negative. What should the report emphasize?",
+    "stem": "A patient’s diagnostic marrow had a type B NPM1 insertion. A follow-up report reads “Type A NPM1 insertion undetected.” The assay is validated only for type A and controls passed. Which interpretation belongs in the report?",
     "options": [
-      "The diagnostic sequence was outside assay coverage",
-      "Any NPM1 assay excludes residual disease",
-      "The original clone has changed its lineage",
-      "The diagnostic insertion has necessarily reverted"
+      "The original molecular target was outside assay coverage",
+      "The original insertion fell below the limit of detection",
+      "The result documents loss of the diagnostic clone",
+      "The clone changed from a type B to a type A insertion"
     ],
     "why": [
-      "A negative assay for another insertion cannot establish clearance of the original molecular target.",
-      "Coverage differs among variant-specific methods.",
-      "No evidence of a lineage change follows from missing assay coverage.",
-      "The original sequence was never tested on follow-up."
+      "Match the exact insertion between reports. A valid negative result for type A leaves the original type B target unassessed.",
+      "A detection limit applies to a target the method can measure. The assay has no established sensitivity for the type B insertion.",
+      "Evidence of molecular clearance requires an informative comparison with the diagnostic target. This result provides no such comparison.",
+      "A change to type A would require evidence of type A. That is the only insertion tested, and it was undetected."
     ],
     "sources": [
       [
@@ -1012,18 +1052,18 @@
     "lessonId": "heme-hemolysis",
     "topic": "Complement-sensitive populations",
     "level": "Application",
-    "stem": "After red cell transfusion, flow demonstrates a substantial GPI-deficient granulocyte population but a small deficient RBC fraction. Which effect of transfusion can widen this difference?",
+    "stem": "After a red cell transfusion, flow cytometry finds a GPI-deficient population in 38% of granulocytes and 6% of red cells. Which effect of transfusion can make the measured red cell fraction smaller even if production of deficient cells is unchanged?",
     "options": [
-      "Donor red cells dilute the patient RBC fraction",
-      "Donor hemoglobin restores missing GPI anchors",
-      "Transfusion induces the same clone in all granulocytes",
-      "Donor cells selectively remove normal recipient RBCs"
+      "Donor cells increase the denominator of the red cell fraction",
+      "Donor cells increase the numerator of the red cell fraction",
+      "Donor cells dilute the granulocyte fraction more than the red cell fraction",
+      "Donor cells dilute both deficient fractions to the same degree"
     ],
     "why": [
-      "Normal donor RBCs enlarge the erythroid denominator without equivalently replacing recipient granulocytes.",
-      "Transfusion adds cells without repairing the patient clone.",
-      "A GPI-deficient clone is not inferred to arise from red cell exposure.",
-      "The observed pattern requires no selective destruction of normal cells."
+      "Donor red cells with intact GPI-linked proteins enter the red cell count. They reduce the measured proportion of deficient cells without a comparable change in the granulocyte sample.",
+      "The numerator counts GPI-deficient red cells. Normal donor red cells expand the total without increasing that numerator.",
+      "The granulocyte gate excludes red cells. A red cell transfusion principally dilutes the erythroid population.",
+      "Each fraction uses its own cell lineage as the denominator. A red cell transfusion does not replace comparable numbers of recipient granulocytes."
     ],
     "sources": [
       [
@@ -1102,18 +1142,18 @@
     "lessonId": "heme-coagulation",
     "topic": "Time-dependent effect",
     "level": "Application",
-    "stem": "Two otherwise comparable mixing studies start with prolonged patient aPTTs. Which specimen shows the greater reason to investigate an inhibitor with delayed activity?",
+    "stem": "Both patients have isolated aPTT prolongation. Anticoagulant interference has been excluded and matched controls are acceptable. A mix meets this laboratory’s correction criterion at 35 s or less. Which specimen shows evidence of a time-dependent inhibitor?",
     "options": [
-      "Specimen A",
-      "Specimen B",
-      "Both equally, because both corrected initially",
-      "Neither, because PT is normal"
+      "Specimen A alone",
+      "Specimen B alone",
+      "Both specimens",
+      "Neither specimen"
     ],
     "why": [
-      "Initial correction followed by loss of correction under validated incubation supports delayed inhibition.",
-      "Sustained correction more strongly supports replacement of a missing factor.",
-      "Incubation reveals a difference between the specimens.",
-      "An intrinsic pathway inhibitor can spare PT."
+      "A corrects initially at 31 s, then loses correction at 57 s. This pattern raises suspicion for delayed inhibition. Specific factor and inhibitor testing is needed to identify the cause.",
+      "B stays within the local correction limit. A small shift within that limit does not show loss of correction.",
+      "Both unmixed samples are prolonged. The difference emerges when their mixed results are compared over time.",
+      "An immediate correction can miss an inhibitor whose effect increases during incubation. Specimen A illustrates that limitation."
     ],
     "sources": [
       [
@@ -1127,22 +1167,22 @@
     ],
     "table": [
       [
-        "Specimen",
+        "aPTT",
+        "Patient",
         "Immediate mix",
-        "Incubated mix",
-        "PT"
+        "Incubated mix"
       ],
       [
         "A",
-        "Corrected",
-        "Prolonged",
-        "Normal"
+        "69 s",
+        "31 s",
+        "57 s"
       ],
       [
         "B",
-        "Corrected",
-        "Corrected",
-        "Normal"
+        "68 s",
+        "32 s",
+        "34 s"
       ]
     ]
   },
@@ -1247,13 +1287,13 @@
       "Less color and higher calibrated anti-Xa",
       "More color and higher calibrated anti-Xa",
       "Less color and lower calibrated anti-Xa",
-      "Unchanged color and doubled anti-Xa on the same curve"
+      "More color and lower calibrated anti-Xa"
     ],
     "why": [
       "Greater inhibition leaves less active enzyme but maps to more measured heparin activity.",
       "The chromogenic signal reflects residual enzyme and falls with inhibition.",
       "The calibration reverses the direction of the raw signal.",
-      "The same valid calibration cannot assign two concentrations to the same signal."
+      "This pair is internally consistent with more residual enzyme. It indicates less heparin effect, the reverse of the proposed change."
     ],
     "sources": [
       [
@@ -1306,18 +1346,18 @@
     "lessonId": "heme-viscoelastic",
     "topic": "Trace persistence",
     "level": "Application",
-    "stem": "Which comparison follows from conventional TEG amplitude-based lysis calculations for these two specimens?",
+    "stem": "Two thromboelastography traces have different maximum amplitudes (MA). At 30 minutes after each maximum, what proportion of the peak amplitude has each trace lost?",
     "options": [
-      "B loses 40% and A loses 10%",
-      "A loses 90% and B loses 60%",
-      "B loses 20% and A loses 5%",
-      "Both lose the same proportion"
+      "A lost 10% and B lost 40%",
+      "A lost 90% and B lost 60%",
+      "A lost 6% and B lost 20%",
+      "A lost 12% and B lost 33%"
     ],
     "why": [
-      "B loses 20/50 and A loses 5/50. The difference arises after the peak.",
-      "Those are the percentages remaining.",
-      "These are absolute millimeter changes without division by MA.",
-      "Matching initial firmness does not imply equal persistence."
+      "For A, the loss is (60 − 54) ÷ 60 = 10%. For B, it is (50 − 30) ÷ 50 = 40%. Divide each drop by that trace’s own maximum.",
+      "These fractions describe the amplitude remaining at 30 minutes. Subtract each from 100% to obtain loss.",
+      "These numbers describe the decreases in millimeters. A loss in millimeters must still be normalized to peak amplitude.",
+      "Dividing each decrease by the other specimen’s peak gives these values. The two peaks differ."
     ],
     "sources": [
       [
@@ -1341,13 +1381,13 @@
         "6 min"
       ],
       [
-        "Peak",
-        "50 mm",
+        "MA",
+        "60 mm",
         "50 mm"
       ],
       [
-        "30 minutes after peak",
-        "45 mm",
+        "30 minutes after MA",
+        "54 mm",
         "30 mm"
       ]
     ]
@@ -1388,18 +1428,18 @@
     "lessonId": "heme-fibrinolysis",
     "topic": "Fibrinolytic inhibitor defect",
     "level": "Application",
-    "stem": "A patient with delayed postoperative bleeding has low functional alpha-2 antiplasmin despite an ordinary antigen concentration. Which mechanism is most compatible with this pair after analytical confirmation?",
+    "stem": "A patient reports delayed bleeding after dental procedures. The results below were reproduced, and analytical interference has been excluded. Which mechanism is best supported?",
     "options": [
-      "Antiplasmin is present but functionally impaired",
-      "The protein is completely absent",
-      "Plasmin formation is completely blocked",
-      "Fibrinogen synthesis is selectively absent"
+      "Reduced plasmin inhibition per unit of antiplasmin",
+      "Reduced amount of normally functioning antiplasmin",
+      "Reduced conversion of plasminogen to plasmin",
+      "Reduced fibrin production from low fibrinogen"
     ],
     "why": [
-      "Disproportionately low activity with preserved antigen suggests a qualitative defect.",
-      "An ordinary antigen result argues against absence.",
-      "Loss of direct inhibition permits greater persistence of plasmin.",
-      "The measured protein is an inhibitor, not the fibrinogen substrate."
+      "The antigen assay detects a normal amount of protein, yet activity is markedly low. A qualitative antiplasmin defect can let plasmin continue breaking down a clot after it forms.",
+      "A purely quantitative deficiency would generally reduce antigen and activity in parallel.",
+      "The abnormality concerns inhibition of active plasmin. Less generation of plasmin would tend to slow fibrin removal.",
+      "Fibrinogen is within the supplied interval. Low substrate would not explain the gap between antiplasmin activity and antigen."
     ],
     "sources": [
       [
@@ -1413,6 +1453,32 @@
       [
         "Disorders of fibrinogen and fibrinolysis",
         "https://pmc.ncbi.nlm.nih.gov/articles/PMC10125022/"
+      ],
+      [
+        "Dysfunctional alpha-2-antiplasmin with preserved antigen",
+        "https://pubmed.ncbi.nlm.nih.gov/2445779/"
+      ]
+    ],
+    "table": [
+      [
+        "Test",
+        "Result",
+        "Reference interval"
+      ],
+      [
+        "α₂-antiplasmin activity",
+        "22%",
+        "80–120%"
+      ],
+      [
+        "α₂-antiplasmin antigen",
+        "98%",
+        "80–120%"
+      ],
+      [
+        "Fibrinogen",
+        "3.1 g/L",
+        "2.0–4.0 g/L"
       ]
     ]
   }

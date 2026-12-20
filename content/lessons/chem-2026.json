@@ -38,6 +38,10 @@
         ]
       },
       {
+        "title": "Follow a carbon atom around the Cori cycle",
+        "body": "Muscle can obtain energy from glucose quickly by breaking a six-carbon molecule into two three-carbon molecules. Conversion of pyruvate to lactate regenerates the NAD⁺ needed to sustain glycolysis. The lactate can enter the circulation. Some tissues oxidize it for energy, while the liver can use its carbon to rebuild glucose through gluconeogenesis.\n\nThis explains an apparent contradiction. A muscle cell cannot directly export glucose from its glycogen in the same way that a liver cell can, yet carbon from muscle may reappear in blood glucose. The carbon travels first as lactate and the liver performs the glucose-producing steps. The recycling requires energy, so it cannot create a net energy supply by running repeatedly. A measured lactate concentration reflects both entry into the blood and removal by tissues. It does not isolate either rate."
+      },
+      {
         "title": "Identify the organ",
         "body": "The liver can release free glucose because it can convert glucose 6-phosphate to glucose. Skeletal muscle stores glycogen too, but its glycogen primarily supports local energy needs. Muscle lacks the glucose 6-phosphatase activity needed to export that store directly as free glucose. Muscle can still supply carbon to the liver as lactate or alanine.\n\nMature red cells lack mitochondria and rely on glycolysis for ATP. Continued cellular glucose consumption after collection can lower the measured concentration. Always consider collection delay before explaining an unexpected isolated low glucose as a disorder of fasting metabolism."
       },
@@ -66,8 +70,20 @@
       [
         "Regulation of hepatic glucose output",
         "https://pmc.ncbi.nlm.nih.gov/articles/PMC4674831/"
+      ],
+      [
+        "Lactate metabolism and the Cori cycle",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5347225/"
       ]
-    ]
+    ],
+    "walkthrough": {
+      "prompt": "During an exercise study, labeled carbon leaves muscle as lactate. Later the label is detected in plasma glucose. Which reactions explain the sequence?",
+      "steps": [
+        "Start at the muscle. Glycolysis produces three-carbon pyruvate that can be converted to lactate.",
+        "Follow lactate in blood to the liver. Two three-carbon precursors can supply the carbon needed to assemble one glucose molecule.",
+        "The liver can release that glucose. The label identifies movement of carbon between tissues, while direct muscle export of glucose would require a different capability."
+      ]
+    }
   },
   {
     "id": "chem-isoenzymes",
@@ -79,6 +95,10 @@
       {
         "title": "Calculate the activity of interest",
         "body": "Isoenzymes catalyze the same chemical reaction but differ in molecular composition and tissue distribution. An activity assay combines contributions from all active forms the method detects. A fractionation result is often a proportion of that total. Read the reporting units before multiplying. A mass concentration and a catalytic activity are different measurements.\n\nIf fractions sum to approximately 100%, multiply a fraction expressed as a decimal by the total activity to estimate its contribution in U/L. A lower percentage can coexist with more absolute activity when the total has risen."
+      },
+      {
+        "title": "Distinguish enzyme activity from tissue of origin",
+        "body": "An enzyme activity result reports how rapidly a reaction proceeds under the conditions of the assay. Distinct molecular forms can catalyze the same reaction. A total activity measurement therefore combines contributions from several forms and often several tissues. An isoenzyme fraction describes the share of that total attributed to one form.\n\nConsider lactate dehydrogenase (LDH). Red cells contain substantial LDH, including forms that can overlap with a pattern associated with other tissues. Cell breakage after collection can increase measured LDH and change the apparent pattern without a corresponding change in the patient. Check specimen integrity before using a fraction to localize injury. In a comparison problem, convert the fraction to an absolute activity and then consider the source of any increase."
       },
       {
         "title": "Recognize overlapping patterns",
@@ -146,7 +166,15 @@
         "AHA/ACC · Chest pain guideline",
         "https://www.heart.org/-/media/phd-files-2/science-news/2/2021/2021-chest-pain-guideline-slide-set-pdf-102821.pdf#page=38"
       ]
-    ]
+    ],
+    "walkthrough": {
+      "prompt": "A visibly hemolyzed sample has total LDH 440 U/L with one fraction at 30%. A closely timed intact sample has total LDH 240 U/L and that fraction at 25%. What does the comparison establish?",
+      "steps": [
+        "Compute each fraction’s activity. The first contributes 440 × 0.30 = 132 U/L and the second 240 × 0.25 = 60 U/L.",
+        "The difference is 72 U/L. Comparing percentages alone would describe a five percentage point change and hide the difference in total activity.",
+        "The first specimen has an additional possible source of enzyme. Its higher activity cannot establish a tissue injury or a rapid improvement between collections."
+      ]
+    }
   },
   {
     "id": "chem-heart",
@@ -180,6 +208,10 @@
             "Concurrent acute illness"
           ]
         ]
+      },
+      {
+        "title": "Identify which part of the heart’s response is being measured",
+        "body": "Troponin and natriuretic peptides answer different questions. Cardiac troponin in blood is a marker of myocardial injury. Natriuretic peptide release increases with cardiac wall stress. A reaction to mechanical load can occur without the rise and fall in troponin expected with an acute injury. Conversely, evidence of injury alone cannot establish the amount of wall stress.\n\nThe precursor proBNP is cleaved into biologically active BNP and an N-terminal fragment, NT-proBNP. The assays recognize different forms and use separate decision limits. Age and renal function can influence concentrations. Obesity can be associated with lower peptide concentrations than expected for the degree of disease. When comparing results, check the analyte name, the method and the context before treating a number as evidence of change."
       },
       {
         "title": "Read the peptide in context",
@@ -219,7 +251,15 @@
         "Mayo Clinic Laboratories · High-sensitivity CRP",
         "https://www.mayocliniclabs.com/test-catalog/Overview/800024"
       ]
-    ]
+    ],
+    "walkthrough": {
+      "prompt": "A referral report lists NT-proBNP 900 pg/mL. A local report the following day lists BNP 320 pg/mL. A worksheet describes a 64% fall. Is that trend valid?",
+      "steps": [
+        "The arithmetic compares 320 with 900, but the two labels identify different molecular products. Equal reporting units do not make the measurements interchangeable.",
+        "Each result needs its own method and clinical decision context. No universal conversion permits this percentage change to be interpreted as a biological fall.",
+        "A meaningful trend would use comparable measurements of the same marker. A separate question about acute injury would require the corresponding troponin evidence."
+      ]
+    }
   },
   {
     "id": "chem-buffer",
@@ -228,6 +268,10 @@
     "objective": "Reconstruct the relationship between pH, carbon dioxide and bicarbonate before classifying an acid–base disorder.",
     "cases": [],
     "sections": [
+      {
+        "title": "Distinguish gas pressure from the amount dissolved",
+        "body": "Tissues generate carbon dioxide (CO₂) as they use nutrients. Blood carries some CO₂ as dissolved gas and much more in the form of bicarbonate. At the lungs, CO₂ leaves blood and is exhaled. If ventilation falls while production stays constant, dissolved CO₂ rises. Its reaction with water yields more hydrogen ions, pushing pH downward.\n\nThe subscript in PaCO₂ identifies a partial pressure in arterial blood. A pressure tells you about the dissolved gas in equilibrium with that blood. It cannot be added directly to a concentration. At 37 °C, multiplying PaCO₂ in mm Hg by approximately 0.03 gives dissolved CO₂ in mmol/L. This puts the two parts of the buffer pair in matching units.\n\nA chemistry result labeled CO₂ generally includes both bicarbonate and dissolved CO₂. A blood gas report may instead give a calculated bicarbonate. A modest numerical difference between these results can make chemical sense. A larger difference deserves attention to the actual specimens and timing before trying to classify the disorder."
+      },
       {
         "title": "Read the ratio",
         "body": "At 37 °C the usual teaching approximation is pH = 6.1 + log₁₀[HCO₃⁻ / (0.03 × PaCO₂)]. Use bicarbonate in mmol/L and PaCO₂ in mm Hg. The factor 0.03 converts gas pressure to an approximate dissolved CO₂ concentration. Inserting a pressure in kPa without changing the coefficient breaks the equation.\n\nAn illustrative bicarbonate of 24 with PaCO₂ of 40 gives a denominator of 1.2. The resulting ratio is 20 and its base-10 logarithm is approximately 1.30. The predicted pH is 7.40. This gives a mental anchor without requiring a logarithm for every comparison.",
@@ -289,8 +333,24 @@
       [
         "Comparing measurements of carbon dioxide content",
         "https://acutecaretesting.org/en/articles/parameters-that-reflect-the-carbon-dioxide-content-of-blood"
+      ],
+      [
+        "Physiology of acid–base balance",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9482868/"
+      ],
+      [
+        "Measured total CO₂ and calculated bicarbonate",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4725444/"
       ]
-    ]
+    ],
+    "walkthrough": {
+      "prompt": "An arterial gas shows PaCO₂ of 50 mm Hg and calculated bicarbonate of 25 mmol/L. Estimate total CO₂ for that specimen, ignoring minor forms. Would a value near 26.5 mmol/L be surprising?",
+      "steps": [
+        "Identify the printed units. Adding 50 and 25 would combine a pressure with a concentration.",
+        "Estimate the dissolved gas. A pressure of 50 mm Hg × 0.03 mmol/L per mm Hg gives about 1.5 mmol/L.",
+        "Add the two concentrations. Total CO₂ is approximately 25 + 1.5 = 26.5 mmol/L. This explains the difference for this specimen. It does not establish agreement with a separate sample collected later."
+      ]
+    }
   },
   {
     "id": "chem-prenatal",
@@ -324,6 +384,10 @@
             "How likely is delivery soon in a suitable patient?"
           ]
         ]
+      },
+      {
+        "title": "Turn screening performance into counts",
+        "body": "A screen divides specimens into groups with different likelihoods of a condition. The reported detection rate asks how many affected pregnancies would receive a positive result. A patient who has a positive result is asking the reverse question. Of all the positive results, how many correspond to affected pregnancies? The answer depends on the frequency of the condition in the screened population.\n\nBuild two rows on paper, affected and unaffected. Apply sensitivity to the first row and the false-positive rate to the second. Only then combine the positive results. With an uncommon condition the unaffected row can be so large that a small fraction of that row accounts for many positive screens. An accurate screen can still need diagnostic confirmation. Keep the population and the specific condition in view. A result for one target does not address every fetal disorder."
       },
       {
         "title": "Interpret a short-term risk result",
@@ -371,6 +435,14 @@
         "SMFM · The fetus at risk for anemia",
         "https://publications.smfm.org/publications/586-society-for-maternal-fetal-medicine-clinical-guideline-8/"
       ]
-    ]
+    ],
+    "walkthrough": {
+      "prompt": "An illustrative screening test detects 90% of affected pregnancies and flags 1% of unaffected pregnancies. Among 10,000 pregnancies, 100 are affected. What fraction of positive screens are true positives?",
+      "steps": [
+        "Among the 100 affected pregnancies, 90 screen positive. The remaining 9,900 are unaffected.",
+        "One percent of 9,900 gives 99 false positives. There are 90 + 99 = 189 positive results in all.",
+        "The requested fraction is 90 ÷ 189, about 48%. The 90% detection rate uses a different denominator. These hypothetical figures illustrate the calculation only."
+      ]
+    }
   }
 ]

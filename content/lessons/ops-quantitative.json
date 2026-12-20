@@ -11,6 +11,10 @@
         "body": "A result in mg/dL reports mass divided by a volume of solution. A result in mmol/L reports an amount of substance divided by a volume of solution. Both are concentrations. A quantity in milligrams alone describes the mass present in a stated portion. Ask what should happen if two equal portions of the same solution are combined. Total mass doubles, but concentration stays fixed.\n\nMolar mass is the conversion between counting entities and weighing them. The same numerical molar mass can be written in g/mol or mg/mmol because both numerator and denominator change by a factor of one thousand. A substance with a molar mass of 150 g/mol contributes 150 mg for every mmol. This observation makes a dimensional check possible before calculating."
       },
       {
+        "title": "Weight concentrations by the volume each represents",
+        "body": "A concentration is an amount or mass divided by a volume. To combine portions with different concentrations, recover the amount in each portion before combining them. Adding two concentration numbers directly would treat the volume as though it stayed fixed while all the solute was added. Taking a simple average gives equal influence to each portion even if their sizes differ.\n\nIn a model where volumes add and no material is lost, multiply each concentration by its own volume. The volume units cancel and leave a mass or amount. Add those quantities, then divide by the total volume. This is a volume-weighted mean. It also explains why a simple mean works when the portions have equal volumes.\n\nThe final concentration should fall between the two starting concentrations and sit closer to the concentration of the larger portion. This check can catch a unit or denominator error before any rounding."
+      },
+      {
         "title": "Normalize the denominator",
         "body": "A litre contains ten decilitres and a thousand millilitres. A mass reported per decilitre corresponds to ten times as much mass per litre at the same concentration. Multiplying both a numerator and its denominator by the same factor leaves the ratio unchanged. That is why 1 µg/mL equals 1 mg/L.",
         "table": [
@@ -79,7 +83,15 @@
         "Units of Measurement - Mayo Clinic Laboratories",
         "https://www.mayocliniclabs.com/order-tests/lis-resources/measurement"
       ]
-    ]
+    ],
+    "walkthrough": {
+      "prompt": "Two fractions contain the same marker. One contains 2.0 mg/L in 250 mL and the other contains 6.0 mg/L in 750 mL. What is the combined concentration if volumes add?",
+      "steps": [
+        "The first fraction contributes 2.0 mg/L × 0.250 L = 0.50 mg. The second contributes 6.0 mg/L × 0.750 L = 4.5 mg.",
+        "The total mass is 5.0 mg in 1.000 L, giving 5.0 mg/L.",
+        "An unweighted average would give 4.0 mg/L. The larger volume came from the more concentrated fraction, so 5.0 mg/L is consistent."
+      ]
+    }
   },
   {
     "id": "ops-curves",
@@ -120,6 +132,10 @@
         ]
       },
       {
+        "title": "Read the errors left by a fitted line",
+        "body": "A calibration line predicts the response expected at each known concentration. The difference between the observed and predicted response is called a residual. With the convention observed minus predicted, a positive residual means the measured signal lies above the line. A negative one means it lies below.\n\nPlotting these differences against concentration can reveal a pattern hidden by a high correlation. If the line consistently predicts too little response at both ends and too much in the middle, the residuals bend across the range. That shape raises concern about the adequacy of a straight line. One isolated discrepancy suggests a different question about the individual point.\n\nResiduals are in response units. To express their effect in concentration units under a linear model, divide by the slope. The sign of the slope matters. The same positive residual corresponds to opposite concentration errors on increasing and decreasing response curves."
+      },
+      {
         "title": "Read the axes",
         "body": "A calibration model links a known concentration x to an expected signal y. In a linear model y = mx + b, the slope m tells how much signal changes for each concentration unit. The intercept b is the expected response at zero concentration. Solve for the unknown with x = (y − b)/m. A direct ratio to a single calibrator only works when the applicable relationship runs through the origin.\n\nBetween two known points, estimate the fraction of the signal interval traversed and apply it to the corresponding concentration interval. Halfway between signals means halfway between concentrations only where a linear model is justified. Even an excellent fit inside the interval offers no guarantee outside it."
       },
@@ -149,7 +165,15 @@
         "Calibration and correlation in chemical analysis",
         "https://pmc.ncbi.nlm.nih.gov/articles/PMC10774644/"
       ]
-    ]
+    ],
+    "walkthrough": {
+      "prompt": "An illustrative calibration gives signal y = 2x + 1 for concentration x in mg/L. Standards at 1, 2 and 3 mg/L give observed signals of 3.2, 4.6 and 7.2. What would a residual review show?",
+      "steps": [
+        "The fitted signals are 3, 5 and 7.",
+        "Observed minus predicted gives +0.2, −0.4 and +0.2 signal units. Their sum is zero, yet each standard misses the line.",
+        "The middle point would read 0.4 ÷ 2 = 0.2 mg/L low. The alternating pattern warrants evaluation. Three observations alone cannot establish the cause."
+      ]
+    }
   },
   {
     "id": "ops-optics",
@@ -190,6 +214,10 @@
         ]
       },
       {
+        "title": "Explain why a small light leak matters at high absorbance",
+        "body": "Stray light reaches the detector without carrying the intended information about the absorbing sample. It can be small compared with the reference beam and still represent a large fraction of the signal behind a strongly absorbing specimen. The detector counts that extra light as though the specimen transmitted it.\n\nAbsorbance is the negative base-ten logarithm of transmittance. Extra detected light raises apparent transmittance and lowers apparent absorbance. As the useful beam approaches zero, a nearly constant unwanted contribution can leave a floor under the detector signal. The measured absorbance then stops rising as quickly as a linear concentration model predicts.\n\nA useful way to see the effect is to compare the extra signal with the useful signal at two concentrations. The same ten unwanted counts hardly matter beside thousands of transmitted counts. They dominate when only a few useful counts remain."
+      },
+      {
         "title": "Turn transmission into absorbance",
         "body": "Fractional transmission T is transmitted intensity divided by reference intensity. Convert percent transmittance to a fraction before taking the negative base-ten logarithm. Transmission of 100%, 10% and 1% corresponds to absorbances of 0, 1 and 2 respectively. Each extra unit of absorbance means that another factor of ten in light intensity has been lost.\n\nIn the Beer–Lambert range, absorbance equals molar absorption coefficient times path length times amount concentration. With a coefficient expressed in L/(mol·cm), use centimetres and mol/L. The resulting absorbance is dimensionless. At a fixed path length and wavelength, doubling concentration doubles absorbance within the linear range."
       },
@@ -227,7 +255,15 @@
         "What is the Stokes Shift? | Spectral School",
         "https://www.edinst.com/resource/what-is-the-stokes-shift/"
       ]
-    ]
+    ],
+    "walkthrough": {
+      "prompt": "A model uses a fixed reference reading of 10,000 counts. A concentrated specimen should transmit 10 counts, but 90 additional stray counts reach the detector. What absorbance does the system infer?",
+      "steps": [
+        "Without interference the transmission fraction is 10 ÷ 10,000 = 0.001 and the absorbance is 3.",
+        "The recorded signal is 100 counts, giving transmission 0.01 and apparent absorbance 2.",
+        "The extra signal is under 1% of the reference yet lowers the apparent absorbance by a full unit because the intended transmitted beam was so weak."
+      ]
+    }
   },
   {
     "id": "ops-electrochemistry",
@@ -268,6 +304,10 @@
         ]
       },
       {
+        "title": "Distinguish sample water from total specimen volume",
+        "body": "Imagine two equal volumes of plasma with different amounts of lipid. In each, the sodium ions are distributed in the water phase. A larger lipid fraction can leave less water in the same total volume. Even if sodium activity in the water is unchanged, the amount of sodium carried in that fixed volume of plasma can differ.\n\nAn indirect ion-selective electrode system measures a diluted specimen and relies on assumptions about the usual water fraction. A substantial departure from that fraction can produce a misleadingly low sodium result. A direct electrode assesses the undiluted specimen and avoids this particular dilution effect. The two methods can therefore disagree without an actual loss of sodium from the water phase.\n\nMeasured osmolality supplies another piece of evidence because it reflects dissolved particles relative to solvent mass. Other solutes can influence it, so a complete interpretation needs more than one comparison. The model below illustrates the direction of error and is not a patient correction formula."
+      },
+      {
         "title": "Count particles in an ideal model",
         "body": "Molality counts moles of solute per kilogram of solvent. Osmolality considers the contribution of dissolved particles. In a simplified ideal exercise, one mmol of a nondissociating solute contributes one milliosmole. One mmol of a salt assumed to separate completely into two ions contributes two milliosmoles. Account for every ion in the formula. Real solutions can depart from ideal particle counting because ions interact.\n\nFor dilute aqueous examples, a depression of approximately 1.86 °C corresponds to 1 Osm/kg. Divide the magnitude of the temperature drop by 1.86 and multiply by 1,000 to obtain mOsm/kg. A more negative freezing temperature indicates a larger depression. A result indexed to solvent mass cannot always be compared directly with a calculation per litre of solution."
       },
@@ -301,7 +341,15 @@
         "PSEUDOHYPONATREMIA IN THE SETTING OF HYPERCHOLESTEROLEMIA",
         "https://pmc.ncbi.nlm.nih.gov/articles/PMC6873867/"
       ]
-    ]
+    ],
+    "walkthrough": {
+      "prompt": "Two hypothetical 100 mL plasma portions contain 90 and 81 mL of water. Sodium concentration per milliliter of water is identical. How do the portions compare?",
+      "steps": [
+        "The second portion contains 81 ÷ 90 = 0.90 times as much water.",
+        "At equal concentration in that water, it carries 90% as much sodium in the same bulk volume.",
+        "A method assuming the first water fraction for both could underestimate the second result. Nothing in the model requires lower sodium concentration within the water itself."
+      ]
+    }
   },
   {
     "id": "ops-separation",
@@ -340,6 +388,10 @@
             "Adequate absolute signals and calibration range"
           ]
         ]
+      },
+      {
+        "title": "Determine whether the internal standard follows the analyte",
+        "body": "An internal standard is a reference compound measured alongside the analyte. A calibration can use analyte peak area divided by internal standard peak area. The reason for that division becomes clear when both signals experience the same proportional change. A common factor then appears in both the numerator and denominator and cancels.\n\nThe cancellation fails when one signal changes disproportionately. If the internal standard loses more response than the analyte, a smaller denominator raises the ratio. A calibration with a positive slope would translate that inflated ratio into an apparently higher concentration. The analyte peak could even be smaller than before while the calculated result rises.\n\nThe ratio does not identify which signal changed or why. Compare the two original areas as well as the normalized result. Retention, identity checks and the laboratory’s acceptance limits remain relevant when interpreting an unusual internal standard response."
       },
       {
         "title": "Quantify separation",
@@ -383,6 +435,14 @@
         "Calibration and correlation in chemical analysis",
         "https://pmc.ncbi.nlm.nih.gov/articles/PMC10774644/"
       ]
-    ]
+    ],
+    "walkthrough": {
+      "prompt": "Two records from the same material show analyte and internal standard areas of 900 and 300, then 720 and 180. Did dividing by the internal standard fully compensate for signal loss?",
+      "steps": [
+        "The initial response ratio is 900 ÷ 300 = 3. The later ratio is 720 ÷ 180 = 4.",
+        "The analyte retained 80% of its signal, while the internal standard retained only 60%.",
+        "The ratio rose by one third despite a smaller analyte peak. Unequal losses survived normalization, so the ratio change alone cannot establish a true concentration increase."
+      ]
+    }
   }
 ]

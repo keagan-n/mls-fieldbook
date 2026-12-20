@@ -13,10 +13,10 @@
       "LY30"
     ],
     "why": [
-      "R ends when the initial amplitude threshold is reached.",
-      "K begins at that threshold.",
-      "MA measures peak firmness rather than elapsed time.",
-      "This describes loss after the peak."
+      "R is the time from the start of the conventional trace to an amplitude of 2 mm. A long wait for that first small clot signal therefore prolongs R.",
+      "K starts once the trace has already reached 2 mm. It describes subsequent clot strengthening, so it misses the initial delay.",
+      "Maximum amplitude describes how firm the clot eventually becomes. A late start does not by itself determine the peak.",
+      "LY30 describes loss of clot amplitude 30 minutes after the maximum. It addresses breakdown after clot formation."
     ],
     "sources": [
       [
@@ -709,10 +709,10 @@
       "0.5 and 600/µL"
     ],
     "why": [
-      "40/20 = 2.0 and 1,500 × 0.20 = 300.",
-      "The ratio is inverted.",
-      "600 is the CD4 T-cell count.",
-      "This reverses both subset assignments."
+      "Both percentages use the same lymphocyte population, so the shared denominator cancels in the ratio. CD4/CD8 = 40 ÷ 20 = 2.0. For the absolute CD8 count, multiply 1,500/µL by 0.20 to get 300/µL.",
+      "The count is right, but 20 ÷ 40 = 0.5 puts CD8 in the numerator. CD4 cells outnumber CD8 cells here.",
+      "The ratio is correct. Multiplying by 0.40 gives the CD4 count, whereas the question asks for CD8.",
+      "This uses CD8/CD4 for the ratio and the CD4 percentage for the absolute count. Both assignments are reversed."
     ],
     "sources": [
       [

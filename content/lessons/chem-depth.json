@@ -7,6 +7,10 @@
     "cases": [],
     "sections": [
       {
+        "title": "Separate the height of a signal from its rate of change",
+        "body": "An enzyme speeds conversion of a starting substance, the substrate, into a product. To measure activity, a laboratory can follow a change in light absorption as the reaction proceeds. A spectrophotometer selects a wavelength and measures how much light reaches its detector through the sample. An absorbing product can make absorbance rise. Loss of an absorbing substrate can make it fall.\n\nAn endpoint method asks how much signal has accumulated under specified conditions. A kinetic method asks how quickly the signal changes. A specimen may start with extra color unrelated to the reaction. If that contribution stays constant and the detector remains in its linear range, subtracting two readings removes the fixed contribution. A background that changes during the interval can still distort the rate.\n\nTime is part of the answer. A change of 0.030 absorbance units in 30 seconds represents twice the rate of the same change over a full minute. Compare equal intervals before using an activity factor."
+      },
+      {
         "title": "Read the units first",
         "body": "A result in U/L describes the capacity of enzymes in a litre of specimen to catalyse a reaction under defined conditions. One unit represents one micromole converted per minute. Protein mass and catalytic activity can move independently. An inhibitor can lower activity even when the amount of protein is unchanged. Angiotensin-converting enzyme activity during ACE inhibitor therapy illustrates this distinction.\n\nConsider temperature, pH, substrate concentration and the reaction chosen before comparing methods. Even for assays labelled in U/L, use the reference interval for the specific procedure. A sudden change after a platform switch deserves scrutiny before a clinical trend is assigned."
       },
@@ -82,7 +86,15 @@
         "Importance of Observing the Progress Curve During Enzyme Assay in an Automated Clinical Chemistry Analyzer: A Case Study",
         "https://pmc.ncbi.nlm.nih.gov/articles/PMC9092719/"
       ]
-    ]
+    ],
+    "walkthrough": {
+      "prompt": "A method follows a product whose absorbance increases with time. At 0, 30 and 60 seconds, sample A reads 0.400, 0.425 and 0.450. Sample B reads 0.100, 0.150 and 0.200. Both traces are within the linear range and have zero blank rate. Which sample has higher activity?",
+      "steps": [
+        "Inspect the increments. Sample A gains 0.025 in each half minute. Sample B gains 0.050 in each half minute. Both traces are linear over these observations.",
+        "Express both rates per minute. A gains 0.050 per minute and B gains 0.100 per minute.",
+        "Under the same assay conditions B has twice the activity. Choosing A based on the highest final absorbance would confuse starting color with reaction speed."
+      ]
+    }
   },
   {
     "id": "chem-nitrogen",
@@ -123,6 +135,10 @@
         ]
       },
       {
+        "title": "Distinguish daily output from the amount in a tube",
+        "body": "Think of a timed urine collection as the record of material leaving a compartment. A small, concentrated collection and a large, dilute collection can contain the same total amount of a substance. Concentration answers how much is present in each unit of fluid. Excretion per day requires the entire volume and the duration. Clearance adds a further question about the plasma concentration that supplied the excreted material.\n\nFor a nitrogen result, name the substance before doing arithmetic. Urinary urea nitrogen measures the nitrogen contained in urea. A measurement of total urinary nitrogen includes additional nitrogen-containing compounds. A nitrogen balance estimate also needs an assessment of intake and losses outside the urine. A calculation can be arithmetically correct and still answer a narrower question than the one asked."
+      },
+      {
         "title": "Separate concentration from clearance",
         "body": "A timed urine concentration alone says little about the amount removed. Multiply it by urine volume in matching units for total excretion. Divide by elapsed minutes to obtain excretion per minute. Divide that rate by the corresponding plasma concentration to obtain the virtual volume cleared each minute.\n\nFor creatinine, the compact equation is U × V / P, with V in mL/min and matching urine and plasma concentration units. Missed urine lowers the measured excretion and generally biases clearance downward. Secretion can make a complete collection overestimate filtration. These errors can oppose one another. A plausible result offers no guarantee of a valid collection."
       },
@@ -160,7 +176,15 @@
         "Mayo Clinic Laboratories · Nitrogen, Total, 24 Hour, Urine",
         "https://www.mayocliniclabs.com/test-catalog/overview/607705"
       ]
-    ]
+    ],
+    "walkthrough": {
+      "prompt": "A complete 24-hour collection has urea nitrogen 600 mg/dL in 1.5 L. Another has 450 mg/dL in 2.0 L over 24 hours. Which collection represents the greater urea nitrogen loss?",
+      "steps": [
+        "Convert both volumes to deciliters because the concentrations are given per deciliter. The volumes are 15 dL and 20 dL.",
+        "The first contains 600 × 15 = 9,000 mg. The second contains 450 × 20 = 9,000 mg. Each represents 9 g of urea nitrogen per day.",
+        "The concentration difference reflects volume. Without a plasma value these are excretion measurements. Without additional inputs they cannot establish whole-body nitrogen balance."
+      ]
+    }
   },
   {
     "id": "chem-water",
@@ -169,6 +193,10 @@
     "objective": "Classify low sodium by tonicity and use simultaneous blood and urine findings to evaluate the water response.",
     "cases": [],
     "sections": [
+      {
+        "title": "Follow the water from plasma to urine",
+        "body": "Dissolved particles are called solutes. When water moves across a membrane toward the side with more effective solute particles, the more concentrated side becomes more dilute. Sodium salts supply many of the effective particles outside cells. In a case with low sodium, a measured low plasma osmolality supports a true excess of water relative to dissolved particles.\n\nThe kidneys adjust how much water leaves the body. Vasopressin, also called antidiuretic hormone, helps the collecting ducts return water to the circulation. A strong effect tends to concentrate urine. When plasma is dilute, suppression of vasopressin normally permits water to leave in dilute urine. Low effective circulation can maintain a water-retaining signal despite dilute plasma.\n\nA dilute urine sample tells you the concentration of the fluid being excreted. To understand the total amount of water excreted, you also need the daily solute load. If very few particles must leave, even dilute urine may carry away relatively little water."
+      },
       {
         "title": "Concentration and content",
         "body": "Sodium is a concentration. A patient with edema can have increased total body sodium yet a low serum concentration when water increases even more. Conversely water deficit can raise the concentration without sodium gain. First determine whether the value reflects a change in plasma water, a change in water distribution or a measurement artifact.\n\nAn indirect ion-selective electrode measures a diluted sample and assumes a typical plasma water fraction. Marked lipid or protein excess can invalidate that assumption. A direct electrode can clarify a low indirect value. Check measured osmolality too, because a second process may coexist."
@@ -232,8 +260,28 @@
       [
         "Diabetes Care · Hyperglycemic crises in adults",
         "https://pmc.ncbi.nlm.nih.gov/articles/PMC11343900/"
+      ],
+      [
+        "NIDDK · Vasopressin and urine concentration",
+        "https://www.niddk.nih.gov/health-information/kidney-disease/diabetes-insipidus"
+      ],
+      [
+        "Renal water excretion and low solute intake",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4947691/"
+      ],
+      [
+        "Water balance and sodium concentration",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9993811/"
       ]
-    ]
+    ],
+    "walkthrough": {
+      "prompt": "Suppose two people produce urine at 75 milliosmoles per kilogram of water (mOsm/kg). One excretes 450 mOsm per day and the other 150 mOsm per day. How different are their daily urine water volumes?",
+      "steps": [
+        "Divide the daily number of particles, expressed in mOsm, by the number carried in each kilogram of urine water. The mOsm units cancel.",
+        "The first calculation gives 450 ÷ 75 = 6 kg of water per day. The second gives 150 ÷ 75 = 2 kg per day.",
+        "One kilogram of water occupies approximately one liter. These examples therefore differ by about 4 liters per day despite equal urine osmolality."
+      ]
+    }
   },
   {
     "id": "chem-minerals",
@@ -272,6 +320,10 @@
             "Thrombocytosis with lower paired plasma potassium"
           ]
         ]
+      },
+      {
+        "title": "Account separately for a shift and a loss",
+        "body": "Serum potassium measures a concentration in extracellular fluid. Whole-body potassium includes a much larger intracellular pool. Draw one arrow between the two compartments for movement across cell membranes, and a second arrow out of the body for losses. The first arrow can change the laboratory concentration without changing the total. The second reduces the total amount available.\n\nIn marked hyperglycemia, glucose in the urine carries water with it and can increase urinary electrolyte losses. At the same time, lack of insulin and the hypertonic extracellular environment can favor movement of potassium out of cells. These effects can occur together. The extracellular concentration at presentation may be normal or high despite substantial loss of potassium from the body. This is why a single serum result cannot be translated directly into the size of the total deficit."
       },
       {
         "title": "Connect magnesium to potassium",
@@ -323,7 +375,15 @@
         "kEDTA Sample Contamination: A Reappraisal.",
         "https://pubmed.ncbi.nlm.nih.gov/31639684/"
       ]
-    ]
+    ],
+    "walkthrough": {
+      "prompt": "An illustrative case has marked hyperglycemia, prolonged polyuria and an initial potassium of 5.4 mmol/L (3.5–5.0). A later nonhemolyzed sample is 3.6 mmol/L as the metabolic disturbance improves. What can the change tell you?",
+      "steps": [
+        "The first value describes extracellular concentration at one time. The history of urinary losses argues against assuming excess total stores from that value.",
+        "Redistribution into cells can lower the circulating concentration rapidly. The fall need not represent an equally rapid new external loss.",
+        "The later value is within the example interval. That still does not prove total stores have recovered. The measured compartment and the body inventory are different quantities."
+      ]
+    }
   },
   {
     "id": "chem-vitamins",
@@ -362,6 +422,10 @@
             "Homocysteine also rises in B12 deficiency"
           ]
         ]
+      },
+      {
+        "title": "Distinguish vitamin supply from a protein’s function",
+        "body": "A vitamin can be needed for a chemical change that makes a protein work. Vitamin K supports modification of specific glutamate residues on several clotting proteins. This helps them bind calcium and participate in reactions on membrane surfaces. A protein may be present yet have reduced functional activity when that modification is impaired. Factors II, VII, IX and X all depend on this process.\n\nA clotting time measures the performance of a group of reactions. It does not measure circulating vitamin K directly. The prothrombin time (PT) can become prolonged early because factor VII has a short circulating half-life. Liver dysfunction, anticoagulants and other causes of reduced factor activity can also prolong the PT. An exam case may provide a pattern across multiple factors to help distinguish a shared biochemical requirement from a single missing protein."
       },
       {
         "title": "Trace the two branches",
@@ -412,8 +476,20 @@
       [
         "Office of Dietary Supplements - Vitamin K",
         "https://ods.od.nih.gov/factsheets/VitaminK-HealthProfessional/"
+      ],
+      [
+        "Clotting factor activity, prothrombin time and vitamin K",
+        "https://www.msdmanuals.com/professional/hepatic-and-biliary-disorders/testing-for-hepatic-and-biliary-disorders/laboratory-tests-of-the-liver-and-gallbladder"
       ]
-    ]
+    ],
+    "walkthrough": {
+      "prompt": "A specimen shows reduced activities of factors II, VII, IX and X, with factor V activity preserved. How could one biochemical problem affect factors on both sides of the usual pathway diagram?",
+      "steps": [
+        "List what the low factors share. All four require vitamin K–dependent modification. Factor V does not share that requirement.",
+        "The common feature crosses the boundaries of the intrinsic and extrinsic pathways. A single isolated factor VII deficiency cannot explain all four results.",
+        "Loss of vitamin K availability or interference with its recycling fits this pattern. The factor results alone cannot distinguish nutritional deficiency, absorption problems and drug effects."
+      ]
+    }
   },
   {
     "id": "chem-trace",
@@ -452,6 +528,10 @@
             "Attributing persistent anemia to iron alone"
           ]
         ]
+      },
+      {
+        "title": "Trace contamination through the measurement",
+        "body": "An analyzer measures the material that reaches it. A metal introduced from the skin surface or a collection device can contribute to the reported signal just as the metal originally in blood does. This matters particularly when the concentration of interest is very small. A repeat measurement from the same tube can be impressively precise and still reflect the same contamination.\n\nDistinguish repeating analysis from obtaining independent evidence. A consistent duplicate examines repeatability. A separately collected specimen can help address an error introduced before analysis. For childhood lead screening, CDC distinguishes a capillary screen from a confirmatory venous result. Interpret the applicable reference value as a population comparison. It does not mark a concentration below which exposure is known to be harmless."
       },
       {
         "title": "Read a reference value correctly",
@@ -511,7 +591,15 @@
         "ATSDR · Mercury exposure biomarkers",
         "https://www.atsdr.cdc.gov/toxprofiles/tp46-c3.pdf#page=62"
       ]
-    ]
+    ],
+    "walkthrough": {
+      "prompt": "A capillary lead result is 6.1 µg/dL and a repeat from the same container is 6.0 µg/dL. A confirmatory venous specimen gives 2.4 µg/dL. What part of the process did the duplicate actually test?",
+      "steps": [
+        "The capillary duplicates differ by only 0.1 µg/dL. That supports consistency of the measurement on the material received.",
+        "Both measurements share the original collection. Any metal introduced during that collection would be present in both aliquots.",
+        "The venous result provides independent collection evidence. The discrepancy is compatible with a collection contribution, although these three numbers alone cannot prove exactly how it arose."
+      ]
+    }
   },
   {
     "id": "chem-markers",
@@ -555,6 +643,10 @@
             "Residual normal tissue and antibodies complicate interpretation"
           ]
         ]
+      },
+      {
+        "title": "Separate a clinical change from a change of measuring system",
+        "body": "Serial testing uses a patient’s earlier result as part of the comparison. Two assays for a protein may recognize different sites on the molecule, respond differently to its molecular forms or rely on different calibration materials. The same unit and a similar reference interval do not guarantee that the two numerical scales agree.\n\nWhen a trend changes at the same time as an analyzer change, two explanations must be separated. The patient may have changed, the measurement system may have changed, or both may have changed. Comparing the same stored material by both methods, when stability and handling are suitable, isolates the method difference for that specimen. One paired result can reveal a plausible discontinuity. It cannot establish a correction factor for every patient or concentration."
       },
       {
         "title": "Explain an unexpected result",
@@ -602,7 +694,15 @@
         "Mayo Clinic Laboratories · Thyroglobulin, Interference Interpretation (Non-Orderable)",
         "https://www.mayocliniclabs.com/test-catalog/overview/610072"
       ]
-    ]
+    ],
+    "walkthrough": {
+      "prompt": "An illustrative marker changes from 40 units on platform A to 60 units on platform B. The laboratory also measures the later sample on A and obtains 42 units. How much of the apparent rise is supported by comparable results?",
+      "steps": [
+        "The original comparison suggests an increase of 20 units, or 50%, but crosses platforms.",
+        "Compare the two A results. The change is 2 units, or 5%. The later specimen alone differs by 18 units between A and B.",
+        "Much of the apparent change is associated with method choice. Deciding whether the smaller change is meaningful still requires information about imprecision, biological variation and clinical context."
+      ]
+    }
   },
   {
     "id": "chem-dynamic",
@@ -643,12 +743,16 @@
         ]
       },
       {
+        "title": "Find the correct point on a response curve",
+        "body": "Read a dynamic test as a question about direction. A stimulation test asks whether the target can increase its output after a signal. A suppression test asks whether output can be turned down. Write the expected direction before reading the results. Then identify the endpoint in the stated protocol. The largest increase, the highest measured concentration and the lowest measured concentration answer different questions.\n\nGrowth hormone (GH) is released in pulses, so a single random value may be difficult to interpret. In an appropriate evaluation, the response to an oral glucose load can assess suppression. The nadir is the lowest observed GH value during the specified sampling interval. The numerical criterion depends on the assay and protocol. Check the glucose response and collection times before deciding that a change in GH represents a valid suppression test."
+      },
+      {
         "title": "Test reserve with stimulation",
         "body": "A synthetic ACTH challenge directly stimulates the adrenal cortex. Compare the appropriate timed cortisol peak with the laboratory’s validated decision limit. The magnitude of the increment alone can mislead when the starting concentration is unusually low or high. Cortisol-binding proteins also affect total cortisol measurements.\n\nAfter cortisol deficiency is established, a markedly high baseline ACTH supports primary adrenal failure. Low or inappropriately normal ACTH points upstream. In primary disease, low aldosterone with increased renin supports additional mineralocorticoid deficiency. Record the baseline ACTH separately from postchallenge samples."
       },
       {
         "title": "Test feedback with suppression",
-        "body": "Dexamethasone supplies a glucocorticoid feedback signal. Persistent cortisol after an appropriate challenge raises concern for hypercortisolism, but inadequate drug exposure or altered binding can mimic an abnormal result. A screening abnormality still requires evaluation before attempting to localize a source.\n\nGrowth hormone secretion occurs in pulses. A single random result is difficult to classify. Age-adjusted IGF-1 reflects more sustained GH action. With elevated or equivocal IGF-1, failure of GH to suppress during documented hyperglycemia can support acromegaly in a suitable clinical setting. Use the specified assay and protocol because decision limits vary."
+        "body": "Dexamethasone supplies a glucocorticoid feedback signal. Persistent cortisol after an appropriate challenge raises concern for hypercortisolism, but inadequate drug exposure or altered binding can mimic an abnormal result. A screening abnormality still requires evaluation before attempting to localize a source.\n\nSome antiseizure drugs accelerate dexamethasone clearance. The pituitary then receives less of the intended signal, so cortisol can remain elevated even if feedback is intact. A question about the usual nighttime cortisol nadir examines another feature of the axis without relying on dexamethasone exposure. Sleep schedule matters for that comparison.\n\nGrowth hormone secretion occurs in pulses. A single random result is difficult to classify. Age-adjusted IGF-1 reflects more sustained GH action. With elevated or equivocal IGF-1, failure of GH to suppress during documented hyperglycemia can support acromegaly in a suitable clinical setting. Use the specified assay and protocol because decision limits vary."
       },
       {
         "title": "Recognize a natural feedback test",
@@ -692,6 +796,14 @@
         "Hypothalamic Amenorrhea Guideline Resources",
         "https://www.endocrine.org/clinical-practice-guidelines/hypothalamic-amenorrhea"
       ]
-    ]
+    ],
+    "walkthrough": {
+      "prompt": "In a teaching protocol, adequate glucose exposure is documented and the stated GH suppression criterion is a nadir below 1.0 µg/L. Results in time order are 3.0, 1.4, 0.8 and 1.2 µg/L. Does the series meet this particular criterion?",
+      "steps": [
+        "Identify the requested direction. Suppression calls for the lowest eligible value, so neither the baseline nor the final tube alone is decisive.",
+        "The nadir is 0.8 µg/L, which is below the supplied 1.0 µg/L limit. The later value of 1.2 does not erase the earlier nadir.",
+        "The series meets the given laboratory criterion. Interpreting the underlying clinical question also requires the other evidence, including the relevant IGF-1 result and assay context."
+      ]
+    }
   }
 ]

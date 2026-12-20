@@ -5,7 +5,7 @@
     "lessonId": "chem-glucose",
     "topic": "Fasting criteria",
     "level": "Foundation",
-    "stem": "An adult without pregnancy has fasting venous glucose 119 mg/dL twice. Which ADA fasting category applies?",
+    "stem": "An adult without pregnancy has fasting venous plasma glucose 119 mg/dL twice. Which ADA fasting category applies?",
     "options": [
       "Impaired fasting glucose",
       "Normal fasting glucose",
@@ -13,10 +13,10 @@
       "Impaired glucose tolerance"
     ],
     "why": [
-      "119 falls within 100–125 mg/dL.",
-      "Normal fasting glucose is below 100 mg/dL.",
-      "The fasting threshold is 126 mg/dL.",
-      "This requires a two-hour challenge value."
+      "Both samples were fasting. For nonpregnant adults, the ADA impaired fasting glucose interval is 100–125 mg/dL. Repeating a result of 119 confirms the same category without moving it past a threshold.",
+      "The normal fasting category is below 100 mg/dL. Both values exceed that boundary.",
+      "The fasting diabetes threshold is 126 mg/dL. Two values below that threshold do not become diagnostic by repetition.",
+      "Impaired glucose tolerance concerns the two-hour result after a 75 g oral glucose load. Two fasting samples do not provide that measurement."
     ],
     "sources": [
       [
@@ -143,10 +143,10 @@
       "Plasma glucose"
     ],
     "why": [
-      "Resolution requires ketones below 0.6 mmol/L.",
-      "7.33 meets the pH threshold of 7.3.",
-      "19 meets the 18 mmol/L threshold.",
-      "165 is below the preferred 200 mg/dL level."
+      "The 2024 consensus requires plasma ketones below 0.6 mmol/L together with either venous pH ≥7.3 or bicarbonate ≥18 mmol/L. Both acid–base criteria are met, but β-hydroxybutyrate remains 1.1 mmol/L. Improved glucose alone cannot establish resolution.",
+      "Venous pH is 7.33, above the required 7.3. It satisfies the acid–base portion but does not offset persistent ketones.",
+      "Bicarbonate is 19 mmol/L, above the 18 mmol/L criterion. This also satisfies the acid–base portion.",
+      "Glucose is 165 mg/dL, below the preferred 200 mg/dL level. The remaining obstacle is ketonemia."
     ],
     "sources": [
       [
@@ -269,10 +269,10 @@
       "31 mmol/L"
     ],
     "why": [
-      "24 + (70 − 40)/10 = 27 mmol/L.",
-      "A rise of 12 suggests a longer renal response.",
-      "The bicarbonate change should be upward.",
-      "Use the increase of 30, not the full 70 mmHg."
+      "Use the change in carbon dioxide pressure. The increase is 70 − 40 = 30 mmHg, or three 10 mmHg increments. At 1 mmol/L per increment, bicarbonate rises by 3 from 24 to 27 mmol/L.",
+      "This adds 12 mmol/L, or 4 per 10 mmHg. That is closer to a chronic renal response than the stated acute rule.",
+      "Subtracting 3 gives 21 mmol/L. The rule calls for bicarbonate to increase as PCO₂ rises.",
+      "Adding 7 treats the full 70 mmHg as a change from zero. The initial 40 mmHg was already present at baseline."
     ],
     "sources": [
       [
@@ -1312,10 +1312,10 @@
       "Cholestatic, R ≈ 0.38"
     ],
     "why": [
-      "8 divided by 3 gives 2.67.",
-      "Raw enzyme values ignore unequal upper limits.",
-      "This omits ALP normalization.",
-      "This reverses the normalized ratio."
+      "Express each result as a multiple of its own upper limit of normal (ULN). ALT is 280 ÷ 35 = 8 times its limit and ALP is 300 ÷ 100 = 3 times its limit. R = 8 ÷ 3 ≈ 2.67, in the supplied mixed range.",
+      "280 ÷ 300 ≈ 0.93 compares raw results. ALP has the larger raw value but the smaller elevation relative to its limit.",
+      "Eight is the ALT multiple alone. The ALP elevation must still be included in the denominator.",
+      "3 ÷ 8 ≈ 0.38 puts ALP above ALT in the fraction. The supplied formula puts ALT first."
     ],
     "sources": [
       [
@@ -1416,10 +1416,10 @@
       "2.40"
     ],
     "why": [
-      "54 × 48/(180 × 8) = 2592/1440 = 1.80.",
-      "This uses ALT without its square root.",
-      "This omits the square root term entirely.",
-      "This substitutes ALT for AST in the numerator."
+      "Take the square root of ALT first. √64 = 8. The numerator is age × AST = 54 × 48 = 2,592. With platelets already in the supplied units, the denominator is 180 × 8 = 1,440. Divide to obtain 1.80.",
+      "Using 64 instead of √64 makes the denominator eight times too large. Dividing 1.80 by 8 gives 0.225.",
+      "2,592 ÷ 180 = 14.4 omits the ALT term. Divide by √64 = 8 to complete the calculation.",
+      "54 × 64 ÷ 1,440 = 2.40 substitutes ALT for AST in the numerator. ALT belongs under the square root in the denominator."
     ],
     "sources": [
       [
@@ -1446,10 +1446,10 @@
       "0.56 g/dL"
     ],
     "why": [
-      "8.4 − 3.0 = 5.4 g/dL.",
-      "This is the total-to-albumin ratio.",
-      "Total already includes albumin.",
-      "This is an albumin-to-globulin ratio."
+      "Total serum protein includes albumin and globulins. Subtract the known albumin portion to isolate the rest. Calculated globulin = 8.4 − 3.0 = 5.4 g/dL.",
+      "Dividing 8.4 by 3.0 gives 2.8. That is a ratio with the units canceled, not the concentration of the remaining protein.",
+      "Adding albumin to total protein counts the same 3.0 g/dL twice. A component cannot exceed this total.",
+      "Dividing albumin by the calculated globulin gives 3.0 ÷ 5.4 ≈ 0.56. That is the albumin-to-globulin ratio."
     ],
     "sources": [
       [
@@ -1546,10 +1546,10 @@
       "Isolated IgA excess"
     ],
     "why": [
-      "9/90 = 0.10, below the interval.",
-      "This would raise the kappa/lambda ratio.",
-      "The ratio lies outside the supplied limits.",
-      "Heavy chain class cannot be inferred."
+      "Put kappa in the numerator and lambda in the denominator. The units cancel, giving 9 ÷ 90 = 0.10. A ratio below 0.26 indicates relatively more lambda. The ratio alone does not establish a diagnosis.",
+      "Kappa excess would increase the numerator and push the ratio up. Reversing the fraction here would give 10 and suggest the wrong chain.",
+      "Both chains are measurable, but their ratio falls below the supplied interval. Detecting both does not imply balance.",
+      "IgA is defined by its heavy chain. A free light chain ratio cannot identify the heavy chain class."
     ],
     "sources": [
       [
@@ -3232,10 +3232,10 @@
       "Urinary riboflavin"
     ],
     "why": [
-      "Much of the circulating active cofactor resides in erythrocytes.",
-      "Plasma is more sensitive to recent intake.",
-      "This represents vitamin B6.",
-      "Riboflavin is vitamin B2."
+      "Thiamin is vitamin B1. Its active diphosphate form is concentrated in erythrocytes. Whole blood retains the cells and measures the form the question asks about.",
+      "Plasma excludes the red cells and unphosphorylated thiamin reflects recent intake more closely. This choice has the right vitamin but misses its intracellular form.",
+      "Pyridoxal phosphate is a coenzyme form of vitamin B6. The word phosphate alone does not identify a B1 assay.",
+      "Riboflavin is vitamin B2. Urine also does not represent the intracellular blood compartment."
     ],
     "sources": [
       [
@@ -3344,10 +3344,10 @@
       "A declining MMA concentration"
     ],
     "why": [
-      "MMA can rise as renal elimination deteriorates.",
-      "The eGFR fell substantially.",
-      "B12 remained nearly stable.",
-      "MMA more than doubled."
+      "Methylmalonic acid (MMA) can rise in B12 deficiency, but impaired renal clearance can also raise it. The fall in eGFR from 85 to 29 gives an alternative explanation. MMA alone cannot distinguish the causes here.",
+      "A lower eGFR indicates reduced filtration. Improved clearance would tend to lower MMA rather than account for its rise.",
+      "B12 changed from 480 to 490 pg/mL, a slight increase. There is no sharp fall to parallel the MMA rise.",
+      "MMA increased from 0.23 to 0.53 µmol/L. The question concerns the reason for the increase."
     ],
     "sources": [
       [
@@ -3785,10 +3785,10 @@
       "A fall under 6.25%"
     ],
     "why": [
-      "The decline exceeds (8 − 0.5)/8 × 100 = 93.75%.",
-      "Zero cannot be assumed.",
-      "The final result is below 0.5 rather than equal to it.",
-      "6.25% bounds the remaining fraction."
+      "Calculate the fall at the reporting boundary first. At 0.5 ng/mL the decrease would be (8.0 − 0.5) ÷ 8.0 × 100 = 93.75%. The actual final value is lower, so the decrease must be greater than 93.75%.",
+      "A 100% decrease requires a final value of zero. A result below the reporting limit does not establish zero.",
+      "Exactly 93.75% would require the final concentration to equal 0.5 ng/mL, which the less-than sign excludes.",
+      "0.5 ÷ 8.0 × 100 = 6.25%. That bounds the fraction remaining. The percentage lost is its complement."
     ],
     "sources": [
       [

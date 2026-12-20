@@ -468,7 +468,7 @@
     "lessonId": "chem-protein",
     "topic": "A reduced electrophoretic band",
     "level": "Application",
-    "stem": "A 36-year-old nonsmoker has emphysema and mildly elevated liver enzymes. Serum electrophoresis repeatedly shows a markedly reduced alpha-1 fraction with preserved albumin. Which serum protein should be quantified first to investigate a unifying cause?",
+    "stem": "A 36-year-old nonsmoker has emphysema and unexplained aminotransferase elevations. Repeat serum electrophoresis shows a selectively reduced fraction between the albumin and alpha-2 regions. Which protein measurement best investigates one cause for both organ findings?",
     "options": [
       "Alpha-1 antitrypsin",
       "Alpha-2 macroglobulin",
@@ -476,7 +476,7 @@
       "Haptoglobin"
     ],
     "why": [
-      "Deficiency of this major alpha-1 protein can cause premature emphysema and hepatic disease.",
+      "That position corresponds to the alpha-1 fraction. Its major protein inhibits proteases in lung tissue. Some inherited variants also accumulate in liver cells, linking early emphysema and liver injury.",
       "Alpha-2 macroglobulin contributes to a different fraction and often increases in nephrotic syndrome.",
       "Ceruloplasmin contributes to the alpha-2 region and is used in copper disorders.",
       "Haptoglobin migrates in the alpha-2 fraction and may fall with intravascular hemolysis."
@@ -806,18 +806,18 @@
     "lessonId": "chem-cardiac",
     "topic": "Inherited coronary risk",
     "level": "Challenge",
-    "stem": "An adult with a family history of premature coronary disease has LDL-C of 86 mg/dL and lipoprotein(a) of 170 nmol/L. A previous laboratory reported lipoprotein(a) of 55 mg/dL. Which conclusion is supported?",
+    "stem": "An adult with a family history of premature coronary disease has LDL-C 86 mg/dL. Two laboratories report lipoprotein(a) in different units. Each uses the risk threshold shown. Which interpretation accounts for both reports?",
     "options": [
-      "Both exceed risk thresholds, but the trend is uncertain",
-      "Only the current value exceeds a risk threshold",
-      "Only the previous value exceeds a risk threshold",
-      "A constant conversion factor proves the level rose"
+      "Both are above threshold. The direction of change is uncertain.",
+      "Only the current result is high after conversion to mass units.",
+      "Only the earlier result is high after conversion to particle units.",
+      "Both are above threshold and the concentration has tripled."
     ],
     "why": [
-      "Both exceed accepted risk thresholds of 125 nmol/L or 50 mg/dL. Variable particle mass precludes a universal conversion for serial change.",
+      "Compare each result with the threshold in its own units. Both are high. Differences in apo(a) size affect the relation between mass and particle count, preventing a reliable trend from these two values.",
       "The prior mass concentration also exceeds 50 mg/dL.",
       "The current particle concentration exceeds 125 nmol/L.",
-      "Differences in apo(a) size make a fixed conversion between particle and mass units unreliable."
+      "The numbers differ by about threefold, but comparing 170 directly with 55 ignores the change in what is being counted."
     ],
     "sources": [
       [
@@ -827,6 +827,23 @@
       [
         "ACC · Lipoprotein(a) measurement and interpretation",
         "https://www.acc.org/latest-in-cardiology/articles/2023/09/19/10/54/an-update-on-lipoprotein-a"
+      ]
+    ],
+    "table": [
+      [
+        "Visit",
+        "Lp(a)",
+        "High-risk threshold"
+      ],
+      [
+        "Earlier",
+        "55 mg/dL",
+        "50 mg/dL"
+      ],
+      [
+        "Current",
+        "170 nmol/L",
+        "125 nmol/L"
       ]
     ]
   },
@@ -1104,23 +1121,27 @@
     "lessonId": "chem-markers",
     "topic": "Breast cancer marker selection",
     "level": "Application",
-    "stem": "A patient with metastatic breast cancer has rising serum CA 27.29. The oncologist needs additional evidence to assess whether a therapy directed against an amplified growth factor receptor gene might help. Which result directly addresses that question?",
+    "stem": "Serum CA 27.29 is rising in a patient with metastatic breast cancer. A tumor board requests evidence of amplification of the gene encoding the HER2 receptor. Which laboratory result directly answers its question?",
     "options": [
-      "Tumor ERBB2 (HER2) copy status",
-      "Serum CA 27.29 on a second platform",
-      "Serum CA-125 concentration",
-      "Serum CEA doubling time"
+      "Tumor ERBB2 copy number by in situ hybridization",
+      "Tumor HER2 protein intensity by immunohistochemistry",
+      "Tumor estrogen receptor staining by immunohistochemistry",
+      "Serum CA 27.29 doubling time on the original method"
     ],
     "why": [
-      "ERBB2 encodes HER2. A tumor assay for amplification directly evaluates the requested genetic change.",
-      "A second circulating marker measurement cannot establish gene copy status in the tumor.",
-      "CA-125 is a circulating marker commonly used in ovarian cancer assessment.",
-      "A CEA trend may describe changes in a circulating marker without identifying ERBB2 amplification."
+      "ERBB2 encodes HER2. In situ hybridization measures copies of the gene in tumor cells, which is the requested endpoint.",
+      "HER2 staining is relevant to treatment assessment, but it measures protein expression. The board specifically requested gene amplification.",
+      "Estrogen receptor staining addresses a different therapeutic target.",
+      "Serial serum markers can help monitor the course of disease. They do not identify a gene amplification in tumor cells."
     ],
     "sources": [
       [
         "NCI · Tumor marker tests in common use",
         "https://www.cancer.gov/about-cancer/diagnosis-staging/diagnosis/tumor-markers-list"
+      ],
+      [
+        "NCI · What a HER2 test measures",
+        "https://www.cancer.gov/publications/dictionaries/cancer-terms/def/her2-test"
       ]
     ]
   },

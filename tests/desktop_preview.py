@@ -215,6 +215,47 @@ def restore(browser, url, backup):
     print("Backup validation, cancel and restore passed.", flush=True)
 
 
+def curriculum(browser, url):
+    """Read every lesson at the minimum desktop width, including the new cases."""
+    ui = Session(browser, url)
+    p = ui.page
+    p.set_viewport_size({"width": 760, "height": 800})
+    ui.click("Library")
+    p.get_by_role("searchbox").wait_for()
+    for lesson in LESSONS:
+        title = lesson["title"]
+        p.get_by_role("searchbox").fill(title)
+        p.locator(".lesson-row").filter(
+            has_text=re.compile("^" + re.escape(title))
+        ).first.click()
+        article = p.locator("article")
+        expect(article.locator("h1")).to_have_text(title)
+        expect(article.locator(".example strong")).to_have_text(
+            lesson["example"]["prompt"]
+        )
+        expect(article.locator(".walkthrough p")).to_have_text(
+            lesson["walkthrough"]["prompt"]
+        )
+        expect(article.locator(".walkthrough li")).to_have_text(
+            lesson["walkthrough"]["steps"]
+        )
+        recall = article.locator("details").filter(has_text="Reveal explanation")
+        assert not recall.evaluate("el => el.open"), title
+        recall.locator("summary").click()
+        expect(recall).to_contain_text(lesson["recall"]["solution"])
+        assert p.evaluate("document.documentElement.scrollWidth <= innerWidth"), title
+        assert article.locator(".walkthrough li").evaluate_all(
+            "items => items.every(el => el.scrollWidth <= el.clientWidth + 1)"
+        ), title
+        ui.click("All lessons")
+    assert ui.profile()["log"] == []
+    ui.close()
+    print(
+        f"All {len(LESSONS)} lessons, worked cases and recall answers passed at 760px.",
+        flush=True,
+    )
+
+
 def lessons(browser, url):
     ui = Session(browser, url)
     p = ui.page
@@ -659,6 +700,10 @@ def topics(browser, url):
     ui.screen("topic-lesson")
     p.locator(".lab-example").scroll_into_view_if_needed()
     ui.screen("topic-example")
+    walkthrough = p.locator("article .walkthrough")
+    assert walkthrough.locator("li").count() >= 3
+    walkthrough.evaluate("el => el.scrollIntoView({block:'center'})")
+    ui.screen("walkthrough")
     p.get_by_text("Reveal explanation", exact=True).click()
     p.locator(".lesson-actions").scroll_into_view_if_needed()
     ui.screen("topic-recall")
@@ -726,7 +771,7 @@ def run(browser, url):
     if not selected or "study" in selected:
         backup = study(browser, url)
         restore(browser, url, backup)
-    for test in [reading, topics, lessons, extensions, drills, timed]:
+    for test in [reading, topics, lessons, extensions, drills, timed, curriculum]:
         if not selected or test.__name__ in selected:
             test(browser, url)
 

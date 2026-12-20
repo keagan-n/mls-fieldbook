@@ -38,7 +38,10 @@ class ReaderGuide(unittest.TestCase):
         self.assertIn(
             "| **Total** | " + " | ".join(f"**{n:,}**" for n in totals) + " |", text
         )
-        self.assertIn(f"{sum('table' in q for q in cases)} cases with tables", text)
+        self.assertIn(
+            f"{sum('table' in q for q in cases)} cases with tables",
+            text.split("## What is included")[-1].split("| Section")[0],
+        )
 
     def test_documentation_links(self):
         sources = [ROOT / "README.md", *ROOT.glob("docs/*.md")]

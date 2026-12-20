@@ -466,12 +466,16 @@
       "Jkb"
     ],
     "why": [
-      "XK supplies Kx and forms a complex with Kell.",
-      "Jk3 belongs to Kidd.",
-      "Fya is a Duffy antigen.",
-      "Jkb belongs to Kidd."
+      "The protein partner is XK. It is linked to Kell by a disulfide bond and carries the Kx antigen. Separate the name of the carrier protein from the name of its antigen.",
+      "Jk3 belongs to the Kidd system. Being a red cell antigen does not put it on XK.",
+      "Fyᵃ is a Duffy antigen. Its carrier is distinct from the Kell–XK complex.",
+      "Jkᵇ, like Jk3, belongs to the Kidd system rather than to XK."
     ],
     "sources": [
+      [
+        "Kell and XK membrane proteins",
+        "https://pubmed.ncbi.nlm.nih.gov/10791880/"
+      ],
       [
         "Kx, a quantitatively minor protein from human erythrocytes, is palmitoylated in vivo.",
         "https://pubmed.ncbi.nlm.nih.gov/9784384/"
@@ -1108,10 +1112,10 @@
       "R₀"
     ],
     "why": [
-      "r″ denotes cdE.",
-      "r′ denotes Cde.",
-      "R₂ includes D.",
-      "R₀ includes D and e."
+      "Read the requested chromosome as c, no D, E. In conventional shorthand the lowercase r indicates D is absent. The double prime identifies the E-bearing form, cdE.",
+      "r′ means Cde. It lacks D but carries C and e instead of c and E.",
+      "R₂ means cDE. It matches c and E but also carries D.",
+      "R₀ means cDe. It carries D and has e where E was requested."
     ],
     "sources": [
       [
@@ -1134,10 +1138,10 @@
       "Anti-E"
     ],
     "why": [
-      "Two cDE haplotypes do not supply e.",
-      "Both carry c.",
-      "Both carry D.",
-      "Both carry E."
+      "Expand both copies first. R₂R₂ is cDE/cDE. Neither chromosome supplies lowercase e, so a positive typing reaction with anti-e contradicts this assignment. E and e are distinct antigens.",
+      "Each cDE chromosome contributes c, so reaction with anti-c is expected.",
+      "The D in both cDE copies predicts a positive anti-D typing result.",
+      "Both chromosomes supply uppercase E. Anti-E reactivity is expected even though anti-e should be negative."
     ],
     "sources": [
       [
@@ -1320,10 +1324,10 @@
       "E+, Fy(a−b+)"
     ],
     "why": [
-      "It presents Fya strongly without E.",
-      "E still confounds a positive.",
-      "Neither proposed antigen is present.",
-      "Only E is tested."
+      "Papain can enhance Rh reactivity and destroy Fyᵃ, so persistent reactivity can reflect anti-E while an additional anti-Fyᵃ remains hidden. Use an untreated cell lacking E and expressing Fyᵃ without Fyᵇ to reduce the chance of missing dosage-dependent anti-Fyᵃ.",
+      "This cell has good Fyᵃ expression, but anti-E could produce a positive result by itself.",
+      "Removing E also removes the interfering reaction, but this cell lacks Fyᵃ as well. A negative would tell little about anti-Fyᵃ.",
+      "An E-positive, Fyᵃ-negative cell can test the anti-E hypothesis. It cannot reveal the added Duffy antibody."
     ],
     "sources": [
       [

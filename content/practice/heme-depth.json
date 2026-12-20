@@ -13,10 +13,10 @@
       "144 fL"
     ],
     "why": [
-      "MCV = 36 × 10 / 4.0 = 90 fL.",
-      "12 × 10 / 4.0 gives MCH in pg.",
-      "12 × 100 / 36 estimates MCHC in g/dL.",
-      "Multiplying hematocrit by RBC concentration omits the volume relationship."
+      "Mean corpuscular volume (MCV) is the average volume per red cell. Divide the packed cell fraction by the number of cells. With hematocrit in percent and RBC in 10¹²/L, MCV = 36 × 10 ÷ 4.0 = 90 fL.",
+      "12 × 10 ÷ 4.0 = 30 gives hemoglobin mass per cell (MCH) in pg. The question asks for volume per cell.",
+      "12 × 100 ÷ 36 ≈ 33 gives hemoglobin concentration in the packed cells (MCHC) in g/dL, a different index.",
+      "36 × 4 = 144 multiplies by the cell count. At a fixed hematocrit, more cells would mean a smaller average volume."
     ],
     "sources": [
       [
@@ -2839,10 +2839,10 @@
       "128"
     ],
     "why": [
-      "3,200 × (16 + 4)/100 = 640 cells/µL.",
-      "Only segmented cells were included.",
-      "This includes metamyelocytes outside the ANC definition.",
-      "This includes bands alone."
+      "Convert the white cell count to 3,200/µL. Segmented neutrophils and bands are listed separately, so add their percentages once. The eligible fraction is (16 + 4) ÷ 100 = 0.20. The ANC is 3,200 × 0.20 = 640/µL.",
+      "3,200 × 0.16 = 512/µL includes only segmented cells and leaves out bands.",
+      "3,200 × 0.25 = 800/µL includes the 5% metamyelocytes as well. This exceeds the laboratory’s stated definition.",
+      "3,200 × 0.04 = 128/µL is the band contribution only. Add the 512 segmented cells per µL."
     ],
     "sources": [
       [
@@ -2895,10 +2895,10 @@
       "19,200/µL, severe"
     ],
     "why": [
-      "24,000 × 0.08 = 1,920/µL.",
-      "The unit conversion loses a factor of ten.",
-      "A percentage requires the actual total leukocyte count.",
-      "Eight percent is 0.08 rather than 0.8."
+      "The percentage refers to all circulating leukocytes. First convert 24 × 10⁹/L to 24,000/µL. The absolute eosinophil count is 24,000 × 0.08 = 1,920/µL, within the supplied moderate range.",
+      "192/µL is tenfold too low. In these units each 1 × 10⁹/L corresponds to 1,000 cells/µL.",
+      "The percentage alone cannot supply a count. At 8%, a count of 8,000/µL would require a total of 100,000 leukocytes/µL.",
+      "This uses 0.8, equivalent to 80%. The stated 8% means eight cells in every hundred."
     ],
     "sources": [
       [
@@ -2973,10 +2973,10 @@
       "ANC of 6.0 × 10⁹/L"
     ],
     "why": [
-      "Both observers find 120 combined cells out of 200. Multiply 0.60 × 5.",
-      "That matches only observer A.",
-      "That matches only observer B.",
-      "A 200-cell count requires division by 200."
+      "Observer A counts 108 + 12 = 120 neutrophils and B counts 96 + 24 = 120. The split differs but the combined fraction is 120 ÷ 200 = 0.60 for both. Multiply 5 × 0.60 to obtain 3.0 × 10⁹/L.",
+      "A counts 12 bands out of 200, giving 0.3 × 10⁹/L. B counts twice as many, giving 0.6 × 10⁹/L.",
+      "B counts 96 segmented cells out of 200, giving 2.4 × 10⁹/L. A counts 108, giving 2.7 × 10⁹/L.",
+      "The 120 cells are a count out of 200, not a percentage. An ANC of 6.0 × 10⁹/L would exceed the entire WBC count."
     ],
     "sources": [
       [
@@ -3025,10 +3025,10 @@
       "90 µL"
     ],
     "why": [
-      "9 × 0.1 = 0.9 mm³, equivalent to 0.9 µL.",
-      "This applies the depth twice.",
-      "Area alone does not account for depth.",
-      "Volume requires multiplication by depth."
+      "The grid gives an area. Multiplying by chamber depth gives volume, 9 mm² × 0.1 mm = 0.9 mm³. Since 1 mm³ equals 1 µL, the grid covers 0.9 µL of suspension.",
+      "Multiplying by 0.1 a second time gives 0.09. The first multiplication already accounted for depth.",
+      "The number 9 describes the area in square millimeters. This volume would require a depth of 1 mm.",
+      "Dividing 9 by 0.1 gives 90. A shallower chamber should hold less fluid at a fixed area, not more."
     ],
     "sources": [
       [
@@ -3620,10 +3620,10 @@
       "0.90 mL"
     ],
     "why": [
-      "Nine blood volumes × 0.30 mL = 2.70 mL.",
-      "This is the combined volume after filling.",
-      "This supplies eight parts of blood.",
-      "This supplies only three parts of blood."
+      "In a 9 to 1 blood-to-citrate ratio, citrate is one part. That part measures 0.30 mL, so the blood portion is 9 × 0.30 = 2.70 mL.",
+      "The final tube volume is ten parts, or 3.00 mL. That includes the citrate already in the tube.",
+      "2.40 ÷ 0.30 = 8 parts of blood. The nine parts apply to blood alone, before adding the citrate volume.",
+      "0.90 ÷ 0.30 = 3 parts of blood per part of citrate. The stated ratio requires nine."
     ],
     "sources": [
       [
@@ -4039,10 +4039,10 @@
       "Activated protein S"
     ],
     "why": [
-      "The variant impairs APC cleavage of factor Va.",
-      "Xa is an important antithrombin target.",
-      "XIIIa stabilizes fibrin by cross-linking it.",
-      "Protein S serves as a cofactor for APC."
+      "Activated protein C normally limits clotting by cleaving activated factor V (Va). Factor V Leiden changes the target, leaving Va less susceptible to this inactivation. The word resistance describes the substrate’s response.",
+      "Xa participates in clotting, but the variant in this question affects factor V. Xa is a major target of antithrombin.",
+      "XIIIa stabilizes fibrin through cross-linking. The abnormality here involves regulation of Va before that stabilization step.",
+      "Protein S helps activated protein C function. A cofactor is different from the resistant substrate that activated protein C normally cleaves."
     ],
     "sources": [
       [

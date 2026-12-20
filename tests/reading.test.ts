@@ -50,6 +50,13 @@ describe('Reading list', () => {
       expect(() => parseProfile(JSON.stringify({ ...ongoing, readingList }))).toThrow()
     }
   })
+  it('finds terms in both the second case and its reasoning', () => {
+    const chapter = lessons.find((l) => l.id === 'chem-acid')!
+    expect(searchLessons(lessons, chapter.walkthrough.prompt)).toContain(chapter)
+    for (const step of chapter.walkthrough.steps) {
+      expect(searchLessons(lessons, step)).toContain(chapter)
+    }
+  })
   it('finds accurate title matches and respects section restrictions', () => {
     expect(searchLessons(lessons, 'acid base disorders')[0].id).toBe(ids[0])
     expect(

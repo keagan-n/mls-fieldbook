@@ -7,6 +7,10 @@
     "cases": [],
     "sections": [
       {
+        "title": "Distinguish two cell populations from a weak reaction",
+        "body": "A reaction grade summarizes how strongly a sample appears to react in a given method. It does not directly report how many antigen sites each cell has or how much antibody is present. A weak-looking result can be especially misleading when the specimen contains more than one red cell population.\n\nIn a mixed-field reaction, a group of red cells visibly agglutinates while another population remains free. If the patient recently received red cells with a different antigen profile, one portion may carry the target and the other may lack it. That pattern differs from a uniformly weak reaction. A transfusion history can help identify which antigen would separate the populations.\n\nRouleaux has a different basis. Abundant plasma proteins can favor red cells arranging themselves in stacks. The appearance can mimic an antibody reaction in a plasma-containing test. When interpreting a report, distinguish the specimen fraction under investigation, the appearance of the cells and the pattern across reagents. No single descriptive word settles the cause."
+      },
+      {
         "title": "Locate the unexpected signal",
         "body": "A forward group tests the patient’s red cells with antibodies of known specificity. A reverse group tests the patient’s plasma with cells of known ABO group. When the two disagree, identify which result is unexpected before naming an explanation. In an ordinary group B adult, anti-B should react in the forward test and A₁ cells should react in the reverse test. Reactivity with B cells is extra information that needs investigation.\n\nPatient plasma contains more than antibodies. High concentrations of large circulating proteins can favor reversible red cell aggregation. With rouleaux, the cells lie against one another in long stacks. This can look like a positive direct agglutination result in reverse typing or a crossmatch. A high total protein makes the mechanism plausible, but the protein measurement alone cannot resolve the group."
       },
@@ -78,7 +82,15 @@
         "ASH Education Program · Serologic evaluation of autoimmune hemolysis",
         "https://pmc.ncbi.nlm.nih.gov/articles/PMC9820620/"
       ]
-    ]
+    ],
+    "walkthrough": {
+      "prompt": "A patient previously confirmed as group A recently received group O red cells. Forward testing now shows agglutinates and many free cells with anti-A, while anti-B is nonreactive. Which cells could account for each part of the anti-A result?",
+      "steps": [
+        "The patient's original group A cells carry A and can agglutinate with anti-A.",
+        "The transfused group O cells lack A and can remain free. Both cell populations lack B, consistent with the anti-B result.",
+        "The observed pattern fits a mixed red cell population. It warrants review of identity, history and the full grouping results before the discrepancy is resolved."
+      ]
+    }
   },
   {
     "id": "blood-rare",
@@ -90,6 +102,10 @@
       {
         "title": "Decide what the pattern can establish",
         "body": "An antibody against a common antigen can react with almost every donor in a panel. An antibody against an uncommon antigen can escape the screen and appear during compatibility testing with a single donor. Neither pattern grades the danger of transfusing incompatible cells. Reaction distribution depends on which targets the selected cells carry.\n\nThe historical term high titer, low avidity, abbreviated HTLA, describes antibodies that can yield weak, variable reactions with many cells while remaining detectable at considerable dilution. The titer records how far the sample can be diluted before the endpoint is lost. The grade describes one reaction. A high endpoint and a weak undiluted reaction can therefore coexist."
+      },
+      {
+        "title": "A negative screen can miss an uncommon target",
+        "body": "An antibody screen tests plasma against a small collection of selected red cells. The result is conditional on those particular cells. An antibody to an antigen present in few donors may have no target in the screen and still react against a particular donor unit. A negative screen and an incompatible indirect antiglobulin crossmatch therefore warrant investigation together.\n\nLuᵃ illustrates the arithmetic. Canadian Blood Services reports that about 92% of units are Luᵃ negative in its donor setting. A small random sample from such a pool can easily contain no positive cells. Actual reagent cells are selected and documented, so their antigen profiles carry more weight than a probability derived from donor frequencies.\n\nFrequency also differs from clinical importance. Most anti-Luᵃ is of limited clinical significance, while the cited guidance identifies an additional selection consideration for sickle cell disease. The pattern alone does not prove the antibody is anti-Luᵃ."
       },
       {
         "title": "Recognize complement-associated antigens",
@@ -175,7 +191,15 @@
         "ABO and Lewis glycan expression · P1PK and globoside, table 4",
         "https://pmc.ncbi.nlm.nih.gov/articles/PMC9860303/"
       ]
-    ]
+    ],
+    "walkthrough": {
+      "prompt": "In a simplified independent random draw from a pool with 92% Luᵃ-negative units, what is the chance that neither of two cells carries Luᵃ?",
+      "steps": [
+        "For each draw the probability of absence is 0.92.",
+        "Both must lack the antigen. Multiply 0.92 × 0.92 = 0.8464, approximately 85%.",
+        "A negative result on both cells would offer no evidence against anti-Luᵃ if both truly lack its target. Review the actual cell profiles before making an exclusion."
+      ]
+    }
   },
   {
     "id": "blood-deferrals",
@@ -187,6 +211,10 @@
       {
         "title": "Define the policy being applied",
         "body": "For US donor eligibility questions using the June 2026 reference date, distinguish federal requirements, FDA recommendations and the implementing blood center’s criteria. A donor history may be acceptable under one criterion while another issue remains unresolved. Qualifying for reassessment after a waiting interval does not by itself establish eligibility.\n\nFor each pertinent event, identify the product being collected, the exact event or last dose, the applicable interval and any documented exception. When two independent intervals apply, calculate each separately. The later endpoint controls the earliest reconsideration on those grounds. Adding the intervals together would count overlapping time twice."
+      },
+      {
+        "title": "Decide whether a restriction follows the person or the product",
+        "body": "A donor can meet one condition for whole blood while failing a condition specific to plateletpheresis. By contrast, a recent allogeneic transfusion can affect eligibility across both donation types. Keep the scope of each rule beside its interval. That prevents a product-specific exception from being applied to the entire donor history.\n\nThe date that matters also depends on the question. In a history with several transfusions, the most recent qualifying transfusion controls the three-month interval under the cited US guidance. For the American Red Cross aspirin criterion, the relevant event is the latest aspirin dose. Two full days means two intervening calendar days without aspirin before platelet donation.\n\nWhen a case includes two independent reasons to wait, the intervals can run concurrently. Adding them end to end would create an unsupported longer deferral. Resolving one reason leaves the other intact, and the underlying reason for a medication may warrant separate review."
       },
       {
         "title": "Identify the event that matters",
@@ -257,7 +285,15 @@
         "21 CFR § 630.10 - General donor eligibility requirements.",
         "https://www.law.cornell.edu/cfr/text/21/630.10"
       ]
-    ]
+    ],
+    "walkthrough": {
+      "prompt": "An applicant received allogeneic plasma four months ago and took aspirin on Friday. A Red Cross appointment falls on Sunday. How do those two facts affect whole blood and plateletpheresis?",
+      "steps": [
+        "Four months have passed since plasma exposure, beyond the specified three-month interval.",
+        "Saturday is the only complete intervening day. Sunday is too early for plateletpheresis under the aspirin criterion.",
+        "Aspirin alone does not impose the same whole blood interval. This comparison addresses only the two stated factors."
+      ]
+    }
   },
   {
     "id": "blood-neonatal",
@@ -269,6 +305,10 @@
       {
         "title": "Start with the recipient and procedure",
         "body": "A request for a baby unit tells you that the recipient is small. It leaves important questions unanswered. A routine small-volume neonatal transfusion, a fetal intrauterine transfusion and a neonatal exchange differ in the volume given relative to the circulating blood volume and in the component specifications that may apply.\n\nRead the prescribed volume in mL or mL/kg. Multiply the weight in kilograms by the ordered mL/kg to obtain the planned volume. If the clinical question is the volume of actual red cells delivered, multiply the volume of the suspension by its fractional hematocrit. These two numbers answer different questions."
+      },
+      {
+        "title": "Follow the parent unit through several small transfusions",
+        "body": "A neonatal order expressed in mL/kg describes a volume for one episode. The inventory record may instead show a larger red cell component divided into smaller portions, each with its own identifier. To connect the clinical record to the donor history, trace each portion to the donation it came from. Two different portion identifiers can lead back to the same source.\n\nThere are three useful totals. Add administered volumes to find cumulative suspension volume. Count administrations to describe how often the infant was transfused. Count distinct donor identities to describe donor exposure. When only donation identifiers are available, a single donor can in principle account for more than one collection. State what the records establish.\n\nThis distinction also limits what can be concluded from the remaining volume. Enough material on paper does not establish that a portion is still within its dating period or that all required modifications apply to it."
       },
       {
         "title": "Count distinct donors",
@@ -346,7 +386,15 @@
         "21 CFR § 610.53 · Component dating and storage",
         "https://www.law.cornell.edu/cfr/text/21/610.53"
       ]
-    ]
+    ],
+    "walkthrough": {
+      "prompt": "A 1.5 kg infant receives two 10 mL/kg transfusions from one donor’s parent unit and a later 12 mL portion from a different donor. The infant’s weight was unchanged for the first two orders. What totals should an audit show?",
+      "steps": [
+        "Each weight-based dose was 1.5 kg × 10 mL/kg = 15 mL.",
+        "The three administrations total 15 + 15 + 12 = 42 mL of suspension.",
+        "The first two portions share one donor. Including the later donor gives two donor exposures across three administrations."
+      ]
+    }
   },
   {
     "id": "blood-phlebotomy",
@@ -358,6 +406,10 @@
       {
         "title": "Identify the treatment objective",
         "body": "A patient referred for therapeutic phlebotomy may have iron overload, excessive red cell mass or another condition for which the prescriber expects benefit. The intended clinical outcome determines which trend matters. A blood center must separately decide whether a collected component qualifies for transfusion.\n\nIn hereditary hemochromatosis, removing red cells removes the iron contained in hemoglobin. Production of replacement cells mobilizes stored iron. Over successive treatments, tissue iron can decline. A falling ferritin trend is useful for following depletion of iron stores. Hemoglobin also matters because iron removal must be balanced against the patient’s capacity to replace red cells."
+      },
+      {
+        "title": "Treat an iron estimate as a range",
+        "body": "Removing whole blood removes iron contained in hemoglobin. Two samples of equal volume need not contain equal amounts of iron because the hemoglobin concentration can differ. The commonly cited estimate of 200–250 mg per 500 mL describes a range. A calculation based only on volume should preserve that uncertainty.\n\nFor a teaching estimate, express a partial collection as a fraction of 500 mL. Multiply both ends of the reference range by the same fraction. This assumes an iron concentration within the reference range for each collection. A history of falling hemoglobin makes a single fixed estimate less secure.\n\nFerritin and hemoglobin provide different information. Ferritin is used to follow stores, whereas hemoglobin describes the concentration of the oxygen-carrying protein in blood. Milligrams estimated to have left the body cannot be subtracted from a serum ferritin concentration. The quantities have different units and represent different biological measurements."
       },
       {
         "title": "Use volume estimates with care",
@@ -423,6 +475,14 @@
         "21 CFR § 606.100 - Standard operating procedures.",
         "https://www.law.cornell.edu/cfr/text/21/606.100"
       ]
-    ]
+    ],
+    "walkthrough": {
+      "prompt": "A retrospective record contains one 500 mL removal and one 250 mL removal. If both fit the reference range above, what cumulative iron removal is plausible?",
+      "steps": [
+        "The 500 mL collection accounts for approximately 200–250 mg.",
+        "The 250 mL collection is half that volume, contributing approximately 100–125 mg.",
+        "Add lower estimates and upper estimates separately. The cumulative range is about 300–375 mg, without implying a predicted ferritin result."
+      ]
+    }
   }
 ]

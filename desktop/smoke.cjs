@@ -26,7 +26,7 @@ app.once('browser-window-created', (_event, win) => {
               assert.deepEqual(backup.readingList, ['chem-acid'])
               assert.deepEqual(backup.session.stream.topics, backup.plan.topics)
               console.log(
-                'Desktop checks passed. Bundled content, isolated renderer, topic selection, recovery, feedback and backup export.',
+                'Desktop checks passed. Bundled content, isolated renderer, topic selection, worked cases, recovery, feedback and backup export.',
               )
               app.exit(0)
             } catch (err) {
@@ -60,6 +60,11 @@ app.once('browser-window-created', (_event, win) => {
       await waitFor(()=>document.querySelector(".feedback"),"feedback")
       await press("Save lesson")
       await waitFor(()=>document.querySelector('.lesson-tools .manage-list'),"saved reading list")
+      await press("Read lesson")
+      await waitFor(()=>document.querySelector("article h1")?.textContent==="Acid–base disorders","linked lesson")
+      await waitFor(()=>document.querySelectorAll("article .walkthrough li").length===3,"three steps")
+      await press("Back to question")
+      await waitFor(()=>document.querySelector(".feedback"),"return to answer")
       await document.fonts.ready
       result.push(document.fonts.check('16px "DM Sans Variable"'))
     }else{

@@ -776,10 +776,10 @@
       "Loss of major response"
     ],
     "why": [
-      "0.045% is below 0.1% but above 0.01%.",
-      "MR4 requires at most 0.01%.",
-      "MR4.5 requires at most 0.0032%.",
-      "The later result crosses the major response boundary downward."
+      "On the International Scale, lower BCR::ABL1 percentages represent deeper molecular responses. The fall from 0.18% to 0.045% crosses the major molecular response boundary of 0.1%, but 0.045% is still above the MR4 boundary of 0.01%.",
+      "MR4 requires 0.01% or less. The latest result is 4.5 times that limit.",
+      "MR4.5 requires 0.0032% or less, an even lower level than MR4. The result does not reach either depth.",
+      "Loss would require moving out of major response. The earlier result was above 0.1% and the latest is below it, so the change is in the opposite direction."
     ],
     "sources": [
       [
@@ -1337,10 +1337,10 @@
       "Three quarters normal and one quarter deficient"
     ],
     "why": [
-      "0.5 × 100 + 0.5 × 10 = 55. A mean can conceal two populations.",
-      "That model gives 10 units.",
-      "25 + 7.5 = 32.5 units.",
-      "75 + 2.5 = 77.5 units."
+      "Equal hemoglobin contributions let each cell receive equal weight. The midpoint of 100 and 10 is 55 units, so equal populations fit. The average does not mean every cell has intermediate activity.",
+      "A population composed entirely of deficient cells would average 10 units, the lower endpoint.",
+      "The normal cells contribute 0.25 × 100 = 25 and the deficient cells contribute 0.75 × 10 = 7.5. Their sum is only 32.5 units.",
+      "The normal cells contribute 75 and the deficient cells contribute 2.5, giving 77.5 units. This weights the average toward normal activity."
     ],
     "sources": [
       [
@@ -1397,10 +1397,10 @@
       "Report 240/µL as the ANC"
     ],
     "why": [
-      "4,000 × 0.24 = 960. The extra 240 was already included.",
-      "The 6% was added twice.",
-      "That estimates segmented cells alone.",
-      "This counts only manual bands."
+      "Convert 4.0 × 10⁹/L to 4,000/µL. The automated 24% already includes bands, so the absolute neutrophil count (ANC) is 4,000 × 0.24 = 960/µL. The duplicate 6% added 240/µL to that result.",
+      "Adding 24% and 6% gives 30%, which explains the erroneous 1,200/µL. The two percentages overlap.",
+      "Subtracting 6 percentage points from 24% removes bands from the automated count altogether. The goal is to count them once.",
+      "4,000 × 0.06 = 240/µL gives the manual band count alone. It misses segmented neutrophils."
     ],
     "sources": [
       [

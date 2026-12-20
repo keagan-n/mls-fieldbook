@@ -11,6 +11,10 @@
         "body": "A viscoelastic assay follows the mechanical behavior of clotting blood over time. On a conventional thromboelastography display, time runs horizontally. The tracing widens as the developing clot transmits more force. It narrows as firmness is lost. Read from left to right. Two traces with the same widest point can have quite different delays before clotting or very different behavior after the peak.\n\nPT and aPTT stop at an early clot endpoint in plasma. A whole-blood mechanical measurement also reflects platelets and their interactions with the fibrin network. The two approaches can disagree for understandable reasons. A prolonged plasma time cannot tell you how wide a trace will eventually become."
       },
       {
+        "title": "Separate a late start from slow growth",
+        "body": "Imagine two traces that both reach a width of 20 mm at minute 12. The first sits near the baseline for ten minutes and then opens rapidly. The second begins opening at minute four and widens slowly. A report containing only the shared endpoint would hide the most useful difference.\n\nOn a conventional trace, mark three landmarks. The first is the 2 mm crossing, which represents the first measurable firmness under this convention. The next is the 20 mm crossing, used to judge early strengthening. The last is the maximum width. Measure the gap between the first two crossings to isolate how rapidly the developing clot gains strength once it has started.\n\nA narrow trace can create a different kind of missing information. If the maximum is only 16 mm, there is no 20 mm crossing to time. Entering a zero for the interval would imply instantaneous growth and would reverse the meaning of the observation."
+      },
+      {
         "title": "Identify the first divergence",
         "body": "For a conventional TEG tracing, R measures the interval from the start to 2 mm amplitude. K measures the additional time from 2 to 20 mm. A prolonged K and shallow alpha angle suggest slow development of firmness. When the trace never reaches 20 mm, K may be unavailable. That missing milestone is itself informative.",
         "table": [
@@ -62,6 +66,10 @@
       [
         "TEG 6s · Heparin neutralization channels",
         "https://pmc.ncbi.nlm.nih.gov/articles/PMC11775113/"
+      ],
+      [
+        "Comparing conventional TEG and ROTEM timing and amplitude measurements",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7083579/"
       ]
     ],
     "example": {
@@ -71,6 +79,14 @@
     "recall": {
       "prompt": "How could clotting start on schedule but the trace remain narrow?",
       "solution": "The initiation threshold can be reached despite impaired platelet contribution or limited fibrin strength. Compare the platelet count and a platelet-inhibited channel."
+    },
+    "walkthrough": {
+      "prompt": "Trace A reaches 2 mm at minute 5 and 20 mm at minute 8. Trace B reaches those widths at minutes 11 and 14. Both peak at 58 mm. Which part of the process differs?",
+      "steps": [
+        "The first measurable endpoint comes six minutes later in B.",
+        "The interval between landmarks is three minutes in each trace. Once initiated, early strengthening takes the same measured time.",
+        "Peak firmness also matches. The visible difference is delayed initiation in B. The timing alone cannot name the cause."
+      ]
     }
   },
   {
@@ -112,6 +128,10 @@
         ]
       },
       {
+        "title": "Separate the amount of an inhibitor from its effect",
+        "body": "Fibrin breakdown depends on the balance between the plasmin available and the inhibitors that limit its action. Alpha-2 antiplasmin binds active plasmin. When too little effective inhibitor is available, a clot that initially formed can break down prematurely.\n\nTwo measurements describe different properties of the inhibitor. An antigen assay asks how much recognizable protein is present. An activity assay asks how much inhibitory effect the specimen can provide. If a person makes less protein but each molecule works normally, both results can be low by similar proportions. If the protein remains recognizable but works poorly, the activity can be much lower than the antigen.\n\nWhen a report gives percentages, check each assay’s reference interval and what its percentage represents. A value of 100% usually refers to a normal reference preparation. It does not mean that all plasmin in the patient has been neutralized. These comparisons suggest mechanisms and require confirmation in context."
+      },
+      {
         "title": "Read discordance carefully",
         "body": "A high broad FDP result with little D-dimer is compatible with considerable fibrinogen breakdown and limited digestion of cross-linked fibrin. Check the assays, sample timing and decision limits. The pattern cannot prove a single disease. Both measurements can rise when widespread clot formation is followed by secondary fibrinolysis.\n\nAvoid subtracting the D-dimer number from the total FDP result to calculate an exact concentration of fibrinogen fragments. Different assays recognize different structures and use different calibrations. Even matching mass units do not establish that their numerical signals are interchangeable."
       },
@@ -140,6 +160,14 @@
       [
         "Haematologica · Interpreting high D-dimer",
         "https://pmc.ncbi.nlm.nih.gov/articles/PMC10985443/"
+      ],
+      [
+        "Antiplasmin deficiency with parallel decreases in activity and antigen",
+        "https://pubmed.ncbi.nlm.nih.gov/3363537/"
+      ],
+      [
+        "Antiplasmin dysfunction with preserved antigen",
+        "https://pubmed.ncbi.nlm.nih.gov/2445779/"
       ]
     ],
     "example": {
@@ -149,6 +177,14 @@
     "recall": {
       "prompt": "Why can a normal clot initiation time coexist with severe loss of alpha-2 antiplasmin activity?",
       "solution": "The missing inhibition matters after plasmin is generated. A clot can form at the expected time and then be broken down too readily."
+    },
+    "walkthrough": {
+      "prompt": "In a family evaluation, one sample has antiplasmin activity 48% and antigen 51%. A second has activity 47% and antigen 101%. Both assays use 80–120% as their reference interval. Is the same explanation equally plausible for both?",
+      "steps": [
+        "Both specimens have reduced inhibitory activity, so an activity result alone would make them look similar.",
+        "In the first specimen, the amount and function fall together. Reduced protein quantity could account for both measurements.",
+        "The second specimen has a normal antigen result despite low activity. Impaired function per molecule deserves consideration before assigning a purely quantitative deficiency."
+      ]
     }
   },
   {
@@ -160,7 +196,11 @@
     "sections": [
       {
         "title": "Confirm the count first",
-        "body": "An automated platelet result can be low because individual platelets disappeared from the counting gate. Inspect for clots, aggregates, platelets attached to leukocytes and platelets too large for the method. Correlate the film with the numerical result and historical counts. A verified alternative count may prevent an erroneous diagnosis in a patient with anticoagulant-dependent clumping.\n\nOnce the decrease is real, determine whether it is isolated. Inspect hemoglobin, white cells, the differential and red cell shapes. Blood loss can itself produce anemia, so consider whether another abnormality has a plausible independent explanation."
+        "body": "An automated platelet result can be low because individual platelets disappeared from the counting gate. Inspect for clots, aggregates, platelets attached to leukocytes and platelets too large for the method. Correlate the film with the numerical result and historical counts. A verified alternative count may prevent an erroneous diagnosis in a patient with anticoagulant-dependent clumping.\n\nTwo errors can coexist in a count from an alternative specimen. Persistent clumps can still hide platelets. Liquid citrate can also dilute the blood. A validated correction factor addresses only the dilution. If the specimen meets the laboratory’s acceptance criteria and the film is free of clumps, multiply the uncorrected count by the stated factor. Check whether the analyzer has already applied it.\n\nOnce the decrease is real, determine whether it is isolated. Inspect hemoglobin, white cells, the differential and red cell shapes. Blood loss can itself produce anemia, so consider whether another abnormality has a plausible independent explanation."
+      },
+      {
+        "title": "How many young platelets are actually circulating?",
+        "body": "Young platelets retain more RNA than older platelets. Some analyzers use a fluorescent signal to identify this group and report its share of all counted platelets as the immature platelet fraction, or IPF. That percentage depends on both the number of young platelets and the size of the entire circulating pool.\n\nTo estimate the absolute immature platelet count, convert the percentage to a decimal and multiply by the total platelet count. The product has the same units as the total. It estimates how many young platelets are in a volume of blood. It cannot directly measure how many the marrow released that day because young platelets can also be lost from circulation.\n\nCompare results from the same method and examine both figures together. A high fraction can reflect a reduced denominator. A falling fraction can accompany an increasing total count. Neither trend by itself demonstrates immune destruction."
       },
       {
         "title": "What immune destruction looks like",
@@ -217,6 +257,14 @@
       [
         "ARUP · Thrombotic Microangiopathies",
         "https://arupconsult.com/content/thrombotic-microangiopathies"
+      ],
+      [
+        "Immature platelet fraction and absolute immature platelet count in thrombocytopenia",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7035018/"
+      ],
+      [
+        "Mayo Clinic Laboratories · Immature platelet fraction",
+        "https://www.mayocliniclabs.com/test-catalog/Overview/622937"
       ]
     ],
     "example": {
@@ -226,6 +274,14 @@
     "recall": {
       "prompt": "Why can an increased immature platelet fraction coexist with low platelets?",
       "solution": "Young platelets can form a larger proportion of the remaining pool even when production cannot keep pace with peripheral loss."
+    },
+    "walkthrough": {
+      "prompt": "On one analyzer a patient’s platelet count rises from 25 to 75 × 10⁹/L. IPF falls from 12% to 6%. Did the circulating number of immature platelets fall by half?",
+      "steps": [
+        "The initial absolute immature count is 25 × 0.12 = 3.0 × 10⁹/L.",
+        "The later value is 75 × 0.06 = 4.5 × 10⁹/L. The fraction halved while the denominator tripled.",
+        "The absolute immature count rose by 50%. This describes a changing platelet population without establishing the reason for the original thrombocytopenia."
+      ]
     }
   },
   {
@@ -267,6 +323,10 @@
         ]
       },
       {
+        "title": "When two percentages overlap",
+        "body": "Think of a CD4 versus CD8 plot drawn only for cells in the CD3-positive T-cell gate. Each event has two measurements. A cell can express CD4 alone, CD8 alone, both markers or neither. The four mutually exclusive regions together account for the entire gate.\n\nNow consider a report that includes every CD4-positive event in the CD4 count and every CD8-positive event in the CD8 count. A double-positive cell enters both counts. A double-negative cell enters neither. The two reported percentages can add to more or less than 100% even with a shared denominator. Some reporting designs instead specify single-positive cells only.\n\nBefore judging a discrepancy, check whether categories overlap and whether both results use the same parent population. If the definitions cannot explain the difference, the event distribution and gate boundaries deserve review. Forcing two percentages to sum to 100% can conceal a genuine additional population."
+      },
+      {
         "title": "Calculate from a CBC",
         "body": "With dual-platform enumeration, multiply total leukocytes by the lymphocyte fraction, then multiply absolute lymphocytes by the subset fraction of all lymphocytes. If the subset percentage is expressed within T cells, include the T-cell fraction as an additional multiplier. Use representative, temporally comparable measurements. A biased CBC or differential can propagate into every reported subset.\n\nCD4-to-CD8 ratios require a common denominator. Divide the absolute CD4 T-cell count by the absolute CD8 T-cell count, or use their percentages if both refer to the same parent population. A ratio can stay constant even as both concentrations fall substantially."
       },
@@ -291,6 +351,14 @@
       [
         "Peripheral blood lymphocyte subset reference study",
         "https://pmc.ncbi.nlm.nih.gov/articles/PMC4275386/"
+      ],
+      [
+        "Double-positive T lymphocytes in adult peripheral blood",
+        "https://pubmed.ncbi.nlm.nih.gov/31612695/"
+      ],
+      [
+        "Human CD3-positive lymphocytes lacking both CD4 and CD8",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC2188194/"
       ]
     ],
     "example": {
@@ -300,6 +368,14 @@
     "recall": {
       "prompt": "What happens to a bead-derived count if half the bead events are mistakenly excluded while all target events remain?",
       "solution": "The observed denominator halves, so the estimated concentration doubles. Review bead gating before assigning a biological explanation."
+    },
+    "walkthrough": {
+      "prompt": "Among 1,000 CD3-positive events, 570 express only CD4, 380 only CD8, 30 both and 20 neither. A report includes double-positive cells in each positive count. How can it show 60% CD4 and 41% CD8?",
+      "steps": [
+        "The four exclusive categories add to 1,000. Their common denominator is the T-cell gate.",
+        "The inclusive CD4 count is 570 + 30 = 600. The inclusive CD8 count is 380 + 30 = 410.",
+        "The 30 shared events are counted twice and the 20 double negatives are omitted. The net excess of 10 events explains the extra percentage point."
+      ]
     }
   },
   {
@@ -341,6 +417,10 @@
         ]
       },
       {
+        "title": "Compare spread and displacement separately",
+        "body": "Imagine marking replicate results along a number line and marking the assigned value with a vertical stroke. The width of the cluster describes imprecision. The distance from its center to the assigned value describes bias. A tight cluster entirely to the right of the stroke is a warning about systematic overestimation, even if every repeat agrees closely.\n\nStandard deviation describes spread in the units of the count. To compare spread at different concentrations, divide the standard deviation by the replicate mean and multiply by 100. This coefficient of variation, or CV, becomes especially sensitive to small changes when the mean approaches zero.\n\nFor percentage bias, use a different denominator. Subtract the assigned value from the replicate mean, divide by the assigned value and multiply by 100. The sign shows whether the method reads high or low. Check these two measures against their own acceptance limits at the concentration being evaluated."
+      },
+      {
         "title": "Quantify residual signal",
         "body": "In an illustrative carryover evaluation, a high specimen is measured three times and a low specimen three times. Call the final high result H3, the first low L1 and the final low L3. The estimate is 100 × (L1 − L3)/(H3 − L3). The numerator estimates residual elevation. The denominator represents the separation between high and low concentrations.\n\nInterpret each channel separately using a prespecified acceptance criterion. A small percentage of an extreme count can matter for a subsequent severely cytopenic specimen. Examine the sequence and method limitations before attributing a change to the patient."
       },
@@ -373,6 +453,14 @@
       [
         "CMS · CLIA calibration verification",
         "https://edit.cms.gov/files/document/clia-brochure-calibration-and-calibration-verification-april-2006.pdf#page=4"
+      ],
+      [
+        "Basics of laboratory statistics",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10349316/"
+      ],
+      [
+        "Imprecision, bias and total error in laboratory measurements",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4310841/"
       ]
     ],
     "example": {
@@ -382,6 +470,14 @@
     "recall": {
       "prompt": "A normal-level control passes after replacement of a critical component. Why might verification still be required?",
       "solution": "One concentration cannot establish acceptable performance across the measuring range. Assess whether the replacement triggers calibration verification under applicable requirements."
+    },
+    "walkthrough": {
+      "prompt": "A platelet material has an assigned count of 50 × 10⁹/L. The replicate mean is 55 with a standard deviation of 1.1 in the same units. The study allows CV up to 4% and absolute percentage bias up to 6%. Does the analyzer meet both criteria?",
+      "steps": [
+        "The CV is 100 × 1.1 ÷ 55 = 2%. Replicate spread meets the criterion.",
+        "The bias is 100 × (55 − 50) ÷ 50 = +10%. This exceeds the allowed magnitude.",
+        "Repeatability passes, but agreement fails. More repeats around the same mean would not remove the systematic displacement."
+      ]
     }
   }
 ]
