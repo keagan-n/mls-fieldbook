@@ -59,13 +59,15 @@ for (const name of ['LICENSE', 'LICENSES.chromium.html']) {
   assert.ok(notice.length > 1000, 'Missing runtime notice ' + name)
 }
 if (mac) {
+  const icon = await readFile(join(app, 'Contents/Resources/electron.icns'))
+  assert.ok(icon.equals(await readFile(join(import.meta.dirname, 'Fieldbook.icns'))), 'Wrong app icon')
   execFileSync('codesign', ['--verify', '--strict', '--deep', app], { stdio: 'inherit' })
   execFileSync(
     'lipo',
     [
+      join(app, 'Contents/MacOS/MLS Fieldbook'),
       '-verify_arch',
       target === 'darwin-arm64' ? 'arm64' : 'x86_64',
-      join(app, 'Contents/MacOS/MLS Fieldbook'),
     ],
     { stdio: 'inherit' },
   )

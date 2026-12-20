@@ -22,8 +22,11 @@ const testing = smoke || fixture
 const platform = process.argv.includes('--windows') ? 'win32' : process.platform
 const arch = process.argv.includes('--x64') ? 'x64' : process.arch
 const mac = platform === 'darwin'
-if (testing && (platform !== process.platform || arch !== process.arch))
-  throw Error('Smoke tests require the host platform')
+// Intel smoke tests can also run on Apple silicon with Rosetta installed.
+const translated = mac && process.arch === 'arm64' && arch === 'x64'
+if (testing && (platform !== process.platform || (arch !== process.arch && !translated)))
+  throw Error('Smoke tests require a compatible host')
+if (testing && translated) execFileSync('/usr/bin/arch', ['-x86_64', '/usr/bin/true'])
 const scratch = await mkdtemp(join(tmpdir(), 'fieldbook-stage-'))
 const source = join(scratch, 'app')
 const out = testing ? await mkdtemp(join(tmpdir(), 'fieldbook-check-')) : join(root, 'release')
