@@ -6,7 +6,7 @@ A React desktop app for ASCP and AMT medical laboratory scientist exam prep. Cho
 
 ## Download and install
 
-Sign in to GitHub with access to this private repository, then choose your computer below. Each download includes the whole app, all lessons and all questions. No terminal, development tools or separate account are needed to study.
+Choose your computer below. The downloads are public and work without a GitHub account. Each download includes the whole app, all lessons and all questions. No terminal, development tools or separate account are needed to study.
 
 | Download | Install |
 | --- | --- |
@@ -16,7 +16,7 @@ Sign in to GitHub with access to this private repository, then choose your compu
 
 On a Mac, [About This Mac](https://support.apple.com/en-us/116943) identifies the chip or Intel processor. The [latest release](https://github.com/keagan-n/mls-fieldbook/releases/latest) also has the version, notes and checksums. GitHub’s green Code menu downloads source files for developers.
 
-These private builds are unsigned on Windows and ad hoc signed without Apple notarization on Mac. [Windows SmartScreen](https://learn.microsoft.com/en-us/windows/apps/package-and-deploy/smartscreen-reputation) or [macOS Gatekeeper](https://support.apple.com/en-us/102445) may warn or block a download. Keep system protections enabled. Only install software from a trusted source.
+These builds are unsigned on Windows and ad hoc signed without Apple notarization on Mac. [Windows SmartScreen](https://learn.microsoft.com/en-us/windows/apps/package-and-deploy/smartscreen-reputation) or [macOS Gatekeeper](https://support.apple.com/en-us/102445) may warn or block a download. Keep system protections enabled. Only install software from a trusted source.
 
 ![MLS Fieldbook section picker with Chemistry, Hematology and Blood banking selected](docs/images/sections.png)
 
@@ -157,4 +157,4 @@ node desktop/verify.mjs
 
 The app stores one learner profile per local OS user in the desktop build. It runs without a server, cloud account, telemetry or sync. Opening a reference or checking for a new release launches the system browser and contacts the linked site. The app never needs Google Drive access.
 
-Keep this repository, study material and downloads private. No open-source license has been granted for the project. The [public release checklist](docs/public-review.md) covers the content, privacy, software and distribution decisions still open. Bundled components retain their licenses in [third-party notices](THIRD_PARTY_NOTICES.txt) and the desktop runtime distribution.
+The project and downloads are public. No open-source license has been granted for the project or its educational content. Keep personal backups, notes and patient information out of GitHub. Read the [review status](docs/public-review.md) for limitations, including clinical validation and content permissions. Bundled components retain their licenses in [third-party notices](THIRD_PARTY_NOTICES.txt) and the desktop runtime distribution.

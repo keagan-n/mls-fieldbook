@@ -20,7 +20,7 @@ The fixture test checks isolated renderer storage, module loading and restricted
 
 The verifier checks the complete contents of `app.asar`, the version, the allowed references and the exact bytes of the renderer and main process. It verifies the Mac signature and CPU type on macOS and checks the executable architecture for a Windows target. Run a separate clean installation test on each supported platform before broader distribution.
 
-## Prepare private downloads
+## Prepare desktop downloads
 
 Close the app before rebuilding. A packaging run replaces only its target folder under `release/`. On Apple silicon the following commands generate both Mac archives and a Windows x64 folder from the same production build. Windows cross-packaging can require additional platform tools for optional icon and executable metadata editing.
 

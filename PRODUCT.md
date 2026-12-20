@@ -1,6 +1,6 @@
 # MLS Fieldbook
 
-MLS Fieldbook is a private, desktop-first exam study tool. The learner chooses sections and can start a long untimed session immediately. Chemistry, Hematology and Blood banking are the initial selection. Any subject or all seven can be selected. An exam date is optional and never gates access.
+MLS Fieldbook is a desktop-first exam study tool. The learner chooses sections and can start a long untimed session immediately. Chemistry, Hematology and Blood banking are the initial selection. Any subject or all seven can be selected. An exam date is optional and never gates access.
 
 ## Main workflow
 
@@ -12,4 +12,4 @@ Keep topic selection optional in Study. Use the same selection for reading order
 
 ## Distribution and data
 
-Build with React, TypeScript and Python. Bundle the content for offline use on macOS and Windows with no developer tooling required at run time. Keep one learner profile per local OS user. Support explicit backup and restore without a cloud account. Keep the project private while content and rights are reviewed.
+Build with React, TypeScript and Python. Bundle the content for offline use on macOS and Windows with no developer tooling required at run time. Keep one learner profile per local OS user. Support explicit backup and restore without a cloud account. Distribute the app through public GitHub Releases. Keep learner files, source documents, private notes and signing credentials out of Git and the packaged app.

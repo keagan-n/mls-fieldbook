@@ -21,3 +21,10 @@ tests/output/
 .ruff_cache/
 *.iconset/
 MLS-Fieldbook-progress*.json
+# Release signing material and automatic profile snapshots
+*.key
+*.p12
+*.pfx
+*.private.pem
+release-signing.pem
+MLS-Fieldbook-backup-*.json
