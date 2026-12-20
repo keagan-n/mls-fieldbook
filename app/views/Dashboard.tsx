@@ -1,15 +1,37 @@
 import { useState } from 'react'
+import { ChosenTopics, LessonPicker, topicCount } from './Topics'
+import { ReadingList } from './ReadingList'
 import { SectionList } from './FocusPlan'
 import bench from '../bench.svg'
-import { areas, lessonsIn, lessonMap } from '../core/library'
+import { areas, lessonsIn, lessonMap, studyBank, caseCount } from '../core/library'
 import { calendarText, defaultPlan } from '../core/plan'
 import { checked, type Session } from '../core/study'
 import { changeSections, suggestedLesson, weakTopics } from '../core/adaptive'
 import { useApp } from '../core/context'
 import { SubjectIcon } from '../components/Common'
-import { Arrow, Book, Calendar, Check, Edit, InfinityIcon, Path, Play } from '../components/Icons'
+import {
+  Arrow,
+  Book,
+  Calendar,
+  Check,
+  Edit,
+  InfinityIcon,
+  Path,
+  Play,
+  Target,
+} from '../components/Icons'
 
-function InProgress({ session: s, edit }: { session: Session; edit: () => void }) {
+function InProgress({
+  session: s,
+  edit,
+  choose,
+  clear,
+}: {
+  session: Session
+  edit: () => void
+  choose: () => void
+  clear: () => void
+}) {
   const { resume, finish, discard, profile, learn } = useApp()
   const areasInSession = s.stream?.subjects ?? []
   const all = areasInSession.length === areas.length
@@ -23,7 +45,7 @@ function InProgress({ session: s, edit }: { session: Session; edit: () => void }
             {active ? (
               <>
                 <InfinityIcon size={19} />
-                Continuous practice
+                {s.title}
               </>
             ) : (
               s.title
@@ -54,31 +76,42 @@ function InProgress({ session: s, edit }: { session: Session; edit: () => void }
         </div>
         <img src={bench} alt="" />
       </section>
-      {active && (
-        <>
-          <div className="row spread section-heading">
-            <h2>Your sections</h2>
-            <button className="text" onClick={edit}>
-              <Edit size={16} />
-              Change sections
-            </button>
-          </div>
-          <div className={'current-sections' + (areasInSession.length > 3 ? ' many' : '')}>
-            {areasInSession.map((a) => (
-              <div key={a}>
-                <SubjectIcon area={a} />
-                {!all && a}
+      {!s.deadline && <ReadingList place="home" />}
+      {s.stream?.topics?.length ? (
+        <ChosenTopics ids={s.stream.topics} edit={choose} clear={clear} paused />
+      ) : (
+        active && (
+          <>
+            <div className="row spread section-heading">
+              <h2>Your sections</h2>
+              <div className="row paused-edits">
+                <button className="text" onClick={choose}>
+                  <Target size={16} />
+                  Choose topics
+                </button>
+                <button className="text" onClick={edit}>
+                  <Edit size={16} />
+                  Change sections
+                </button>
               </div>
-            ))}
-            {all && <strong>All seven sections</strong>}
-          </div>
-          {last && (
-            <button className="text last-read" onClick={() => learn(last.id)}>
-              <Book size={17} />
-              Continue reading · {last.title} <Arrow size={16} />
-            </button>
-          )}
-        </>
+            </div>
+            <div className={'current-sections' + (areasInSession.length > 3 ? ' many' : '')}>
+              {areasInSession.map((a) => (
+                <div key={a}>
+                  <SubjectIcon area={a} />
+                  {!all && a}
+                </div>
+              ))}
+              {all && <strong>All seven sections</strong>}
+            </div>
+            {last && (
+              <button className="text last-read" onClick={() => learn(last.id)}>
+                <Book size={17} />
+                Continue reading · {last.title} <Arrow size={16} />
+              </button>
+            )}
+          </>
+        )
       )}
     </div>
   )
@@ -91,8 +124,20 @@ export function Dashboard() {
   const [draft, setDraft] = useState<string[] | undefined>()
   const subjects = draft ?? active?.stream?.subjects ?? plan.subjects
   const count = subjects.length
-  const lesson = suggestedLesson(profile, subjects)
-  const trouble = weakTopics(profile).find((w) => subjects.includes(w.lesson.area))
+  const [picking, pick] = useState(false)
+  const topics = editing ? [] : (active?.stream?.topics ?? plan.topics)
+  function setTopics(ids: string[]) {
+    const at = Date.now()
+    update((p) => changeSections(p, subjects, at, ids))
+    pick(false)
+  }
+  const picker = picking && (
+    <LessonPicker initial={topics} subjects={subjects} close={() => pick(false)} apply={setTopics} />
+  )
+  const lesson = suggestedLesson(profile, subjects, topics)
+  const trouble = weakTopics(profile).find((w) =>
+    topics.length ? topics.includes(w.lesson.id) : subjects.includes(w.lesson.area),
+  )
   const continuing = lesson && lesson.id === profile.lastLesson && !profile.read.includes(lesson.id)
   function change(next: string[]) {
     if (!editing && next.length) {
@@ -111,23 +156,53 @@ export function Dashboard() {
     setEditing(false)
     setDraft(undefined)
   }
-  if (active && !editing) return <InProgress session={active} edit={() => setEditing(true)} />
+  if (active && !editing)
+    return (
+      <>
+        <InProgress
+          session={active}
+          edit={() => setEditing(true)}
+          choose={() => pick(true)}
+          clear={() => setTopics([])}
+        />
+        {picker}
+      </>
+    )
   return (
     <div className="home">
       <div className="start-layout">
-        <SectionList value={subjects} change={change} />
+        {topics.length ? (
+          <ChosenTopics ids={topics} edit={() => pick(true)} clear={() => setTopics([])} />
+        ) : (
+          <SectionList
+            value={subjects}
+            change={change}
+            choose={editing ? undefined : () => pick(true)}
+          />
+        )}
+        {picker}
         <section className="study-invite">
           <img src={bench} alt="" />
-          <h2>{editing ? 'Update your practice' : 'Study at your pace'}</h2>
+          <h2>
+            {editing
+              ? 'Update your practice'
+              : topics.length
+                ? 'Focused practice'
+                : 'Study at your pace'}
+          </h2>
           <p aria-live="polite">
-            {count
-              ? count +
-                ' ' +
-                (count === 1 ? 'section' : 'sections') +
+            {topics.length
+              ? topicCount(topics.length) +
                 ' · ' +
-                subjects.reduce((n, a) => n + lessonsIn(a).length, 0) +
-                ' lessons'
-              : 'Select at least one section'}
+                caseCount(studyBank.filter((q) => topics.includes(q.lessonId)).length)
+              : count
+                ? count +
+                  ' ' +
+                  (count === 1 ? 'section' : 'sections') +
+                  ' · ' +
+                  subjects.reduce((n, a) => n + lessonsIn(a).length, 0) +
+                  ' lessons'
+                : 'Select at least one section'}
           </p>
           <button className="primary" disabled={!count} onClick={apply}>
             {editing ? (
@@ -167,6 +242,7 @@ export function Dashboard() {
           </small>
         </section>
       </div>
+      {!editing && <ReadingList place="home" />}
       {!editing && (
         <div className="row start-hint">
           <Path size={17} />

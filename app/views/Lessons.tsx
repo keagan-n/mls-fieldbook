@@ -1,12 +1,14 @@
 import { useLayoutEffect, useState } from 'react'
-import { nextLesson, LESSON_RUN } from '../core/adaptive'
+import { ReadingList, SaveLesson } from './ReadingList'
+import { followingLesson, readingProgress } from '../core/reading'
+import { lessonsFor, LESSON_RUN } from '../core/adaptive'
 import { priorities } from '../core/plan'
 import { LabExample } from './LabExample'
 import {
   lessons,
+  lessonMap,
   lessonsIn,
   officialName,
-  normalize,
   studyBank,
   caseCount,
   type Lesson,
@@ -16,28 +18,7 @@ import { DataTable, Sources, SearchBox, SubjectIcon } from '../components/Common
 import { SubjectList } from './Builder'
 import { Arrow, Checked, Check, Right, Left, Book } from '../components/Icons'
 
-// Only the open study pool contributes keywords. Reserved exam material
-// and delayed checks never surface in lesson search.
-const searchText = new Map(
-  lessons.map((l) => [
-    l.id,
-    normalize(
-      [
-        l.title,
-        l.objective,
-        l.area,
-        ...l.sections.map((section) => section.title + ' ' + section.body),
-        l.example.prompt,
-        l.example.solution,
-        l.recall.prompt,
-        l.recall.solution,
-        ...studyBank
-          .filter((q) => q.lessonId === l.id)
-          .flatMap((q) => [q.topic, q.stem, ...q.options, ...q.why]),
-      ].join(' '),
-    ),
-  ]),
-)
+import { searchLessons } from '../core/search'
 
 export function Library({
   area,
@@ -58,16 +39,7 @@ export function Library({
     : [...lessons].sort(
         (a, b) => Number(selections.includes(b.area)) - Number(selections.includes(a.area)),
       )
-  const words = normalize(term).split(' ')
-  const visible = term.trim()
-    ? group
-        .filter((l) => words.every((word) => searchText.get(l.id)!.includes(word)))
-        .sort((a, b) => {
-          const rank = (l: Lesson) =>
-            words.reduce((n, w) => n + Number(normalize(l.title).includes(w)), 0)
-          return rank(b) - rank(a)
-        })
-    : group
+  const visible = searchLessons(group, term)
   return (
     <div className="library">
       <SubjectList
@@ -202,8 +174,17 @@ export function Reader({ lesson: l, back }: { lesson: Lesson; back: () => void }
   }
   const count = studyBank.filter((q) => q.lessonId === l.id).length
   const read = profile.read.includes(l.id)
-  const group = lessonsIn(l.area)
-  const next = nextLesson(l.id, subjects)
+  const chosen = profile.plan?.topics ?? []
+  const focused = chosen.includes(l.id)
+  const listed = profile.readingList?.includes(l.id)
+  const group = listed
+    ? readingProgress(profile).list
+    : focused
+      ? lessonsFor(subjects, chosen)
+      : lessonsIn(l.area)
+  const next = followingLesson(profile, l.id, subjects, chosen)
+  const parent = l.buildsOn ? lessonMap.get(l.buildsOn) : undefined
+  const related = parent ? [parent] : lessons.filter((other) => other.buildsOn === l.id)
   function toggle() {
     update((p) => ({ ...p, read: read ? p.read.filter((id) => id !== l.id) : [...p.read, l.id] }))
   }
@@ -247,7 +228,7 @@ export function Reader({ lesson: l, back }: { lesson: Lesson; back: () => void }
           <Left size={16} />
           All lessons
         </button>
-        <h3>{officialName(l.area)}</h3>
+        <h3>{listed ? 'Reading list' : focused ? 'Your topics' : officialName(l.area)}</h3>
         {group.map((c) => (
           <button
             key={c.id}
@@ -260,10 +241,11 @@ export function Reader({ lesson: l, back }: { lesson: Lesson; back: () => void }
         ))}
       </aside>
       <article>
-        <div className="row spread">
+        <div className="row spread chapter-toolbar">
           <small>
             {officialName(l.area)} · Lesson {group.indexOf(l) + 1} of {group.length}
           </small>
+          <SaveLesson id={l.id} />
           {canPractice ? (
             <button className="text" onClick={practice}>
               Practice this lesson <Arrow size={16} />
@@ -302,6 +284,21 @@ export function Reader({ lesson: l, back }: { lesson: Lesson; back: () => void }
           <summary>References ({l.sources.length})</summary>
           <Sources links={l.sources} />
         </details>
+        {related.length > 0 && (
+          <section className="related-lessons">
+            <h2>{parent ? 'Review the basics' : 'Go deeper'}</h2>
+            {related.map((other) => (
+              <div className="row spread" key={other.id}>
+                <button className="text" onClick={() => learn(other.id)}>
+                  <Book size={16} />
+                  {other.title}
+                  <Right size={16} />
+                </button>
+                <SaveLesson id={other.id} />
+              </div>
+            ))}
+          </section>
+        )}
         <div className="row spread lesson-actions">
           <button aria-pressed={read} onClick={toggle}>
             <Checked size={17} />
@@ -319,8 +316,8 @@ export function Reader({ lesson: l, back }: { lesson: Lesson; back: () => void }
         </div>
         {canPractice && (
           <small>
-            Try {LESSON_RUN} related cases, then continue with the next lesson or return to your selected
-            sections.
+            Try {LESSON_RUN} related cases, then {next ? 'read the next lesson or ' : ''}keep practicing
+            your selected {chosen.length ? 'topics' : 'sections'}.
           </small>
         )}
         <div className="row spread lesson-links">
@@ -339,6 +336,10 @@ export function Reader({ lesson: l, back }: { lesson: Lesson; back: () => void }
           <button className="text" onClick={() => focus(l.area, l.id)}>
             Build a set · {caseCount(count)}
           </button>
+        </div>
+        <div className="reader-list-row row spread">
+          <strong>Reading list</strong>
+          <ReadingList place="reader" currentLesson={l.id} />
         </div>
       </article>
     </div>

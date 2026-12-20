@@ -1,7 +1,8 @@
 import { areas, getCase, lessonMap, lessons, studyBank, type Case, type Lesson } from './library'
-import { defaultPlan, freshCases } from './plan'
+import { defaultPlan, freshCases, inPlan, validTopics } from './plan'
 import { drillById } from './drills'
 import {
+  DAY,
   checked,
   shuffle,
   summarize,
@@ -65,18 +66,23 @@ export function weakTopics(p: Profile) {
   return [...signals.values()].sort((a, b) => b.pressure - a.pressure || b.last - a.last)
 }
 
-export function lessonsFor(subjects: string[]) {
+export function lessonsFor(subjects: string[], topics: string[] = []) {
+  if (topics.length)
+    return topics.map((id) => lessonMap.get(id)!).filter((l) => subjects.includes(l.area))
   return subjects.flatMap((a) => lessons.filter((l) => l.area === a))
 }
-export function nextLesson(id: string, subjects: string[]) {
+export function nextLesson(id: string, subjects: string[], topics: string[] = []) {
   const area = lessonMap.get(id)!.area
-  const group = lessonsFor(subjects.includes(area) ? subjects : [area])
+  const group = lessonsFor(
+    subjects.includes(area) ? subjects : [area],
+    topics.includes(id) ? topics : [],
+  )
   return group[group.findIndex((l) => l.id === id) + 1]
 }
-export function suggestedLesson(p: Profile, subjects: string[]) {
-  const choices = lessonsFor(subjects)
+export function suggestedLesson(p: Profile, subjects: string[], topics: string[] = []) {
+  const choices = lessonsFor(subjects, topics)
   const last = choices.find((l) => l.id === p.lastLesson && !p.read.includes(l.id))
-  const weak = weakTopics(p).find((s) => subjects.includes(s.lesson.area))?.lesson
+  const weak = weakTopics(p).find((s) => choices.includes(s.lesson))?.lesson
   return last ?? weak ?? choices.find((l) => !p.read.includes(l.id)) ?? choices[0]
 }
 const levels = ['Foundation', 'Application', 'Challenge']
@@ -129,7 +135,7 @@ export function choosePractice(p: Profile, stream: Stream, items: Item[], now: n
   const subjects = stream.subjects
   const topic = stream.lessonId
   const pressure = new Map(weakTopics(p).map((s) => [s.lesson.id, s.pressure]))
-  const bank = studyBank.filter((q) => (topic ? q.lessonId === topic : subjects.includes(q.area)))
+  const bank = studyBank.filter((q) => (topic ? q.lessonId === topic : inPlan(q, stream)))
   if (!bank.length) throw Error('Choose at least one available section')
   // Prefer a fresh example within a sitting. A resumed stream can span days,
   // so release previously answered cases again when their review is due.
@@ -148,10 +154,14 @@ export function choosePractice(p: Profile, stream: Stream, items: Item[], now: n
   let reason: Reason | undefined
   // Distinct delayed cases are reserved for cross-day work. Don't present one
   // immediately after an explanation on that topic in this sitting.
+  // A single-topic session cannot interleave other topics. A day away
+  // creates a real gap even if the last question covered the same lesson.
+  const afterBreak = !!log.length && log[log.length - 1].at + DAY <= now
+  const singleTopicReturn = stream.topics?.length === 1 && afterBreak
   const checks =
-    !topic && items.length % 6 === 2
-      ? freshCases({ ...defaultPlan(), subjects }, history, now).filter(
-          (q) => !recentTopics.has(q.lessonId) && !used.has(q.id),
+    !topic && (items.length % 6 === 2 || singleTopicReturn)
+      ? freshCases({ ...defaultPlan(), subjects, topics: stream.topics ?? [] }, history, now).filter(
+          (q) => (afterBreak || !recentTopics.has(q.lessonId)) && !used.has(q.id),
         )
       : []
   // If the learner missed or guessed an answer, try a different case after at
@@ -208,14 +218,19 @@ export function startPractice(p: Profile, subjects: string[], now: number, lesso
   if (p.session && p.session.phase !== 'done') return p
   const chosen = areas.filter((a) => subjects.includes(a))
   if (!chosen.length || (lessonId !== undefined && !lessonMap.has(lessonId))) return p
-  const stream: Stream = { subjects: chosen, ...(lessonId ? { lessonId, lessonStart: 0 } : {}) }
+  const topics = p.plan?.topics.filter((id) => chosen.includes(lessonMap.get(id)!.area)) ?? []
+  const stream: Stream = {
+    subjects: chosen,
+    ...(topics.length ? { topics } : {}),
+    ...(lessonId ? { lessonId, lessonStart: 0 } : {}),
+  }
   const first = choosePractice(p, stream, [], now)
   return {
     ...p,
     session: {
       mode: 'Study',
       stream,
-      title: 'Continuous practice',
+      title: topics.length ? 'Focused practice' : 'Continuous practice',
       items: [first],
       index: 0,
       phase: 'answer',
@@ -232,10 +247,11 @@ export function continuePractice(p: Profile, now: number, lessonId?: string): Pr
   if (s.phase === 'answer' && (!lessonId || s.items[s.index].pick !== undefined)) return p
   if (lessonId !== undefined && !lessonMap.has(lessonId)) return p
   const items = s.items.slice(0, checked(s))
+  const scope = { subjects: s.stream.subjects, topics: s.stream.topics }
   const stream: Stream = lessonId
-    ? { subjects: s.stream.subjects, lessonId, lessonStart: items.length }
+    ? { ...scope, lessonId, lessonStart: items.length }
     : lessonStep(s)?.complete
-      ? { subjects: s.stream.subjects }
+      ? scope
       : s.stream
   const next = choosePractice(p, stream, items, now)
   return {
@@ -243,22 +259,24 @@ export function continuePractice(p: Profile, now: number, lessonId?: string): Pr
     session: { ...s, items: [...items, next], phase: 'answer', index: items.length, stream },
   }
 }
-export function changeSections(p: Profile, subjects: string[], now: number): Profile {
+export function changeSections(
+  p: Profile,
+  subjects: string[],
+  now: number,
+  topics: string[] = [],
+): Profile {
   const selected = areas.filter((a) => subjects.includes(a))
-  if (!selected.length) return p
-  const plan = { ...(p.plan ?? defaultPlan()), subjects: selected, topics: [] }
+  if (!selected.length || !validTopics(selected, topics)) return p
+  const plan = { ...(p.plan ?? defaultPlan()), subjects: selected, topics }
   const s = p.session
   if (!s?.stream || s.phase === 'done') return { ...p, plan }
-  const stream = { subjects: selected }
+  const stream: Stream = { subjects: selected, ...(topics.length ? { topics } : {}) }
+  const title = topics.length ? 'Focused practice' : 'Continuous practice'
   const current = s.items[s.index]
-  if (
-    s.phase === 'answer' &&
-    current.pick === undefined &&
-    !selected.includes(getCase(current.id).area)
-  ) {
+  if (s.phase === 'answer' && current.pick === undefined && !inPlan(getCase(current.id), stream)) {
     const items = s.items.slice(0, s.index)
     const replacement = choosePractice(p, stream, items, now)
-    return { ...p, plan, session: { ...s, stream, items: [...items, replacement] } }
+    return { ...p, plan, session: { ...s, title, stream, items: [...items, replacement] } }
   }
-  return { ...p, plan, session: { ...s, stream } }
+  return { ...p, plan, session: { ...s, title, stream } }
 }

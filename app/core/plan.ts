@@ -28,6 +28,13 @@ export function calendarText(date: string, now: number) {
   if (n === 0) return 'Exam day'
   return n === 1 ? '1 day to go' : n + ' days to go'
 }
+export function validTopics(subjects: string[], topics: string[]) {
+  return (
+    Array.isArray(topics) &&
+    new Set(topics).size === topics.length &&
+    topics.every((t) => subjects.includes(lessonMap.get(t)?.area ?? ''))
+  )
+}
 export function validPlan(p: Plan) {
   return (
     p &&
@@ -44,15 +51,24 @@ export function validPlan(p: Plan) {
     p.subjects.length > 0 &&
     new Set(p.subjects).size === p.subjects.length &&
     p.subjects.every((a) => areas.includes(a)) &&
-    Array.isArray(p.topics) &&
-    new Set(p.topics).size === p.topics.length &&
-    p.topics.every((t) => p.subjects.includes(lessonMap.get(t)?.area || ''))
+    validTopics(p.subjects, p.topics)
   )
 }
-export function inPlan(q: Pick<Case, 'area' | 'lessonId'>, plan: Plan) {
-  if (!plan.subjects.includes(q.area)) return false
-  const specific = plan.topics.filter((id) => lessonMap.get(id)?.area === q.area)
-  return !specific.length || specific.includes(q.lessonId)
+// A topic list is an explicit selection within the remembered sections.
+// Clearing it restores the broader mix without asking for sections again.
+export function inPlan(
+  q: Pick<Case, 'area' | 'lessonId'>,
+  plan: { subjects: string[]; topics?: string[] },
+) {
+  return plan.subjects.includes(q.area) && (!plan.topics?.length || plan.topics.includes(q.lessonId))
+}
+export function focusLabel(plan: Plan) {
+  if (!plan.topics.length)
+    return plan.subjects.length === areas.length ? 'All seven sections' : plan.subjects.join(' · ')
+  const names = plan.topics.map((id) => lessonMap.get(id)!.title)
+  return names.length > 2
+    ? names.slice(0, 2).join(' · ') + ' and ' + (names.length - 2) + ' more'
+    : names.join(' · ')
 }
 export function focusSet(plan: Plan, history: HistoryMap, now: number) {
   const selected = studyBank.filter((q) => inPlan(q, plan))

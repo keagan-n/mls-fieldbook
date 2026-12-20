@@ -1,3 +1,6 @@
+export { default as Books } from 'lucide-react/icons/library-big'
+export { default as MoveUp } from 'lucide-react/icons/arrow-up'
+export { default as MoveDown } from 'lucide-react/icons/arrow-down'
 export { default as Book } from 'lucide-react/icons/book-open'
 export { default as Review } from 'lucide-react/icons/history'
 export { default as Chart } from 'lucide-react/icons/chart-no-axes-column'

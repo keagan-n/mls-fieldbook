@@ -1,0 +1,33 @@
+import { lessons, normalize, studyBank, type Lesson } from './library'
+
+// Only the open study pool contributes keywords. Reserved exam material
+// and delayed checks never surface in lesson search.
+const searchText = new Map(
+  lessons.map((l) => [
+    l.id,
+    normalize(
+      [
+        l.title,
+        l.objective,
+        l.area,
+        ...l.sections.map((section) => section.title + ' ' + section.body),
+        l.example.prompt,
+        l.example.solution,
+        l.recall.prompt,
+        l.recall.solution,
+        ...studyBank
+          .filter((q) => q.lessonId === l.id)
+          .flatMap((q) => [q.topic, q.stem, ...q.options, ...q.why]),
+      ].join(' '),
+    ),
+  ]),
+)
+
+export function searchLessons(group: Lesson[], term: string) {
+  const words = normalize(term).split(' ').filter(Boolean)
+  if (!words.length) return group
+  const titleScore = (l: Lesson) => words.reduce((n, w) => n + Number(normalize(l.title).includes(w)), 0)
+  return group
+    .filter((l) => words.every((word) => searchText.get(l.id)!.includes(word)))
+    .sort((a, b) => titleScore(b) - titleScore(a))
+}

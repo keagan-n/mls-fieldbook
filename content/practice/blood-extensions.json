@@ -1,0 +1,1433 @@
+[
+  {
+    "id": "BEX001",
+    "area": "Blood banking",
+    "lessonId": "blood-mns",
+    "topic": "Glycophorin carriers",
+    "level": "Foundation",
+    "stem": "A donor lacks glycophorin B but expresses conventional glycophorin A. Which pair of antigens can still be expressed together on these cells?",
+    "options": [
+      "M and N",
+      "S and s",
+      "S and U",
+      "N and s"
+    ],
+    "why": [
+      "Both conventional M and N are on glycophorin A and may be coexpressed.",
+      "The S and s determinants depend on glycophorin B.",
+      "Both S and U are associated with the absent carrier.",
+      "N may remain, but s needs glycophorin B."
+    ],
+    "sources": [
+      [
+        "Glycophorins and GYPB variants",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11390614/"
+      ]
+    ]
+  },
+  {
+    "id": "BEX002",
+    "area": "Blood banking",
+    "lessonId": "blood-mns",
+    "topic": "M antigen dosage",
+    "level": "Foundation",
+    "stem": "A weak anti-M reacts by dosage. Which conventional cell is most likely to display the stronger reaction under otherwise identical conditions?",
+    "options": [
+      "M+N− S−s+",
+      "M+N+ S−s+",
+      "M−N+ S+s−",
+      "M+N+ S+s−"
+    ],
+    "why": [
+      "M+N− suggests homozygous M expression in the stated conventional setting.",
+      "The M+N+ cell expresses M alongside N and may react more weakly.",
+      "The cell lacks M. The presence of S does not replace it.",
+      "S homozygosity does not increase the dose of M on this M+N+ cell."
+    ],
+    "sources": [
+      [
+        "Anti-M and antigen dosage",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC2798772/"
+      ],
+      [
+        "Glycophorins and GYPB variants",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11390614/"
+      ]
+    ]
+  },
+  {
+    "id": "BEX003",
+    "area": "Blood banking",
+    "lessonId": "blood-mns",
+    "topic": "Antibody discrimination",
+    "level": "Application",
+    "stem": "An abbreviated panel leaves anti-M and anti-S equally plausible as single explanations. Which additional cell could separate them while avoiding heterozygous expression of the target it carries?",
+    "table": [
+      [
+        "Cell",
+        "M",
+        "N",
+        "S",
+        "s",
+        "Reaction"
+      ],
+      [
+        "1",
+        "+",
+        "−",
+        "+",
+        "−",
+        "2+"
+      ],
+      [
+        "2",
+        "−",
+        "+",
+        "−",
+        "+",
+        "0"
+      ]
+    ],
+    "options": [
+      "M−N+ S+s−",
+      "M+N− S+s−",
+      "M−N+ S−s+",
+      "M+N+ S−s+"
+    ],
+    "why": [
+      "This cell lacks M and expresses S without s. Under the stated model only anti-S would react.",
+      "Both candidate targets are present and either could explain a reaction.",
+      "Neither target is present, so a negative cannot separate the candidates.",
+      "M is present alongside N. A weak dosage-dependent anti-M could be missed."
+    ],
+    "sources": [
+      [
+        "Glycophorins and GYPB variants",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11390614/"
+      ],
+      [
+        "Anti-M and antigen dosage",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC2798772/"
+      ]
+    ]
+  },
+  {
+    "id": "BEX004",
+    "area": "Blood banking",
+    "lessonId": "blood-mns",
+    "topic": "Rare antigen records",
+    "level": "Application",
+    "stem": "A patient has clinically significant anti-U. A regional database lists four ABO-compatible units with the following antigen records. Which record best supports proceeding to compatibility confirmation?",
+    "table": [
+      [
+        "Registry entry",
+        "S",
+        "s",
+        "U"
+      ],
+      [
+        "A",
+        "−",
+        "−",
+        "Unknown"
+      ],
+      [
+        "B",
+        "−",
+        "−",
+        "Variant"
+      ],
+      [
+        "C",
+        "−",
+        "−",
+        "Absent"
+      ],
+      [
+        "D",
+        "+",
+        "−",
+        "Present"
+      ]
+    ],
+    "options": [
+      "Registry entry C",
+      "Registry entry D",
+      "Registry entry B",
+      "Registry entry A"
+    ],
+    "why": [
+      "C has documented absence of U. Compatibility and other requirements still need verification.",
+      "D expressly carries conventional U and is unsuitable for this requirement.",
+      "B carries a U variant. A designation of variant expression cannot be treated as absence.",
+      "A has incomplete records. S−s− alone does not establish absence of U."
+    ],
+    "sources": [
+      [
+        "Anti-U-like in S−s− phenotypes",
+        "https://pubmed.ncbi.nlm.nih.gov/21880045/"
+      ],
+      [
+        "Lifeblood · Phenotyped red cells",
+        "https://www.lifeblood.com.au/health-professionals/products/blood-components/modifications/red-cell-phenotyped"
+      ]
+    ]
+  },
+  {
+    "id": "BEX005",
+    "area": "Blood banking",
+    "lessonId": "blood-mns",
+    "topic": "Anti-M in a specific clinical setting",
+    "level": "Application",
+    "stem": "Two patients have isolated anti-M and otherwise compatible units available by 37 °C IAT. One has sickle cell disease and one does not. Under the cited Canadian Blood Services guidance, which selection is specifically recommended because of sickle cell disease?",
+    "options": [
+      "Select M-negative red cells.",
+      "Select N-negative red cells.",
+      "Select S-negative red cells.",
+      "Select s-negative red cells."
+    ],
+    "why": [
+      "Anti-M in this setting warrants M-negative selection in addition to compatibility requirements.",
+      "N negativity often accompanies strong M expression, the opposite of the needed selection.",
+      "Excluding S changes a glycophorin B determinant and does not exclude M.",
+      "Exclusion of s cannot establish absence of the glycophorin A target."
+    ],
+    "sources": [
+      [
+        "Canadian Blood Services · Anti-M recommendations",
+        "https://professionaleducation.blood.ca/en/transfusion/best-practices/serological-best-practices"
+      ],
+      [
+        "Glycophorins and GYPB variants",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11390614/"
+      ]
+    ]
+  },
+  {
+    "id": "BEX006",
+    "area": "Blood banking",
+    "lessonId": "blood-mns",
+    "topic": "A broad reaction pattern",
+    "level": "Challenge",
+    "stem": "A patient is S−s−U−. The autocontrol is negative and no additional antibodies are assumed. Which specificity best accounts for the selected reference cells?",
+    "table": [
+      [
+        "Cell",
+        "M",
+        "S",
+        "s",
+        "U",
+        "IAT"
+      ],
+      [
+        "1",
+        "+",
+        "+",
+        "−",
+        "+",
+        "2+"
+      ],
+      [
+        "2",
+        "−",
+        "−",
+        "+",
+        "+",
+        "2+"
+      ],
+      [
+        "3",
+        "+",
+        "+",
+        "+",
+        "+",
+        "2+"
+      ],
+      [
+        "4",
+        "+",
+        "−",
+        "−",
+        "−",
+        "0"
+      ],
+      [
+        "5",
+        "−",
+        "−",
+        "−",
+        "−",
+        "0"
+      ]
+    ],
+    "options": [
+      "Anti-U",
+      "Anti-S",
+      "Anti-s",
+      "Anti-M"
+    ],
+    "why": [
+      "All three reactive cells carry U. Both U-negative cells are nonreactive, including one that expresses M.",
+      "Cell 2 lacks S but reacts.",
+      "Cell 1 lacks s but reacts.",
+      "Cell 2 lacks M and reacts, whereas M-positive cell 4 is negative."
+    ],
+    "sources": [
+      [
+        "Anti-U-like in S−s− phenotypes",
+        "https://pubmed.ncbi.nlm.nih.gov/21880045/"
+      ],
+      [
+        "Glycophorins and GYPB variants",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11390614/"
+      ]
+    ]
+  },
+  {
+    "id": "BEX007",
+    "area": "Blood banking",
+    "lessonId": "blood-mns",
+    "topic": "Recognizing a confounded panel",
+    "level": "Challenge",
+    "stem": "A trainee assigns anti-U from this abbreviated table. Assuming all present targets are detectable and multiple antibodies are possible, which alternative fits every reaction equally well?",
+    "table": [
+      [
+        "Cell",
+        "M",
+        "N",
+        "S",
+        "s",
+        "U",
+        "IAT"
+      ],
+      [
+        "1",
+        "+",
+        "−",
+        "+",
+        "−",
+        "+",
+        "2+"
+      ],
+      [
+        "2",
+        "−",
+        "+",
+        "−",
+        "+",
+        "+",
+        "2+"
+      ],
+      [
+        "3",
+        "+",
+        "+",
+        "+",
+        "+",
+        "+",
+        "2+"
+      ],
+      [
+        "4",
+        "+",
+        "−",
+        "−",
+        "−",
+        "−",
+        "0"
+      ]
+    ],
+    "options": [
+      "Anti-S together with anti-s",
+      "Anti-M together with anti-S",
+      "Anti-N together with anti-s",
+      "Anti-M together with anti-N"
+    ],
+    "why": [
+      "Every reactive cell expresses S or s and the negative cell lacks both. Additional evidence is needed before assigning specificity.",
+      "The proposed anti-M would react with cell 4, which is negative.",
+      "Anti-N plus anti-s leaves cell 1 unexplained.",
+      "This combination would also react with the M-positive fourth cell."
+    ],
+    "sources": [
+      [
+        "Glycophorins and GYPB variants",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11390614/"
+      ],
+      [
+        "Anti-U-like in S−s− phenotypes",
+        "https://pubmed.ncbi.nlm.nih.gov/21880045/"
+      ]
+    ]
+  },
+  {
+    "id": "BEX008",
+    "area": "Blood banking",
+    "lessonId": "blood-mns",
+    "topic": "Counting suitable rare units",
+    "level": "Challenge",
+    "stem": "A patient has clinically significant anti-U and a history of anti-K. The registry lists 12 ABO-compatible S−s− donors. Only the listed confirmed antigen data may be used for the preliminary count. How many donors qualify for follow-up without further U or K typing?",
+    "table": [
+      [
+        "U result",
+        "K negative",
+        "K positive"
+      ],
+      [
+        "Absent",
+        "3",
+        "2"
+      ],
+      [
+        "Variant",
+        "4",
+        "0"
+      ],
+      [
+        "Unknown",
+        "2",
+        "1"
+      ]
+    ],
+    "options": [
+      "Three donors",
+      "Five donors",
+      "Seven donors",
+      "Nine donors"
+    ],
+    "why": [
+      "Only three donors have both documented absence of U and absence of K. Final compatibility and availability still require confirmation.",
+      "Counting all five confirmed U-negative donors includes two who express K.",
+      "Counting seven includes four known K-negative donors with variant U. They cannot be assumed U negative.",
+      "The nine K-negative entries include variant and unknown U records. Neither establishes the required absence."
+    ],
+    "sources": [
+      [
+        "Anti-U-like in S−s− phenotypes",
+        "https://pubmed.ncbi.nlm.nih.gov/21880045/"
+      ],
+      [
+        "Lifeblood · Phenotyped red cells",
+        "https://www.lifeblood.com.au/health-professionals/products/blood-components/modifications/red-cell-phenotyped"
+      ]
+    ]
+  },
+  {
+    "id": "BEX009",
+    "area": "Blood banking",
+    "lessonId": "blood-scd",
+    "topic": "Preventive matching",
+    "level": "Foundation",
+    "stem": "A patient with sickle cell disease has no detected alloantibodies. Beyond ABO and D, which set is the focus of the ASH strong recommendation for prophylactic red cell matching?",
+    "options": [
+      "C, E and K",
+      "M, N and S",
+      "Jkᵃ, Jkᵇ and K",
+      "Fyᵃ, Fyᵇ and E"
+    ],
+    "why": [
+      "ASH recommends preventive matching for Rh C and E or the full corresponding pairs, together with K.",
+      "The extended antigen profile includes these markers, but they do not cover the recommended Rh and K combination.",
+      "K is appropriate. The Kidd pair cannot substitute for Rh matching.",
+      "This set includes E but leaves out C and K. Duffy typing adds other information."
+    ],
+    "sources": [
+      [
+        "ASH · Sickle cell transfusion support recommendations",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6988392/"
+      ]
+    ]
+  },
+  {
+    "id": "BEX010",
+    "area": "Blood banking",
+    "lessonId": "blood-scd",
+    "topic": "Recording the phenotype",
+    "level": "Foundation",
+    "stem": "An SCD clinic already records ABO, D, C/c, E/e, K, Duffy and Kidd antigens before first transfusion. Which addition completes the minimum extended red cell profile suggested by ASH?",
+    "options": [
+      "M/N and S/s",
+      "P1 and Luᵃ/Luᵇ",
+      "Leᵃ/Leᵇ and H",
+      "Kpᵃ/Kpᵇ and k"
+    ],
+    "why": [
+      "The ASH minimum extended profile also includes the MNS pairs M/N and S/s.",
+      "P1 and Lutheran data do not document the missing MNS pairs.",
+      "The Lewis system and H do not cover MNS antigens.",
+      "Additional Kell system markers cannot fill the MNS gap."
+    ],
+    "sources": [
+      [
+        "ASH · Sickle cell transfusion support recommendations",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6988392/"
+      ]
+    ]
+  },
+  {
+    "id": "BEX011",
+    "area": "Blood banking",
+    "lessonId": "blood-scd",
+    "topic": "Combining matching requirements",
+    "level": "Application",
+    "stem": "An HbSS recipient lacks C, E and K, and has a history of clinically significant anti-Jkᵇ that is undetectable today. Which unit meets both the stated preventive C, E and K policy and the historical requirement? Assume all other criteria pass.",
+    "table": [
+      [
+        "Unit",
+        "C",
+        "E",
+        "K",
+        "Jkᵇ"
+      ],
+      [
+        "R",
+        "−",
+        "−",
+        "−",
+        "+"
+      ],
+      [
+        "S",
+        "+",
+        "−",
+        "−",
+        "−"
+      ],
+      [
+        "T",
+        "−",
+        "−",
+        "−",
+        "−"
+      ],
+      [
+        "V",
+        "−",
+        "−",
+        "+",
+        "−"
+      ]
+    ],
+    "options": [
+      "Unit T",
+      "Unit R",
+      "Unit S",
+      "Unit V"
+    ],
+    "why": [
+      "T avoids C, E, K and Jkᵇ. The old anti-Jkᵇ remains relevant.",
+      "R meets preventive matching but carries the target of historical anti-Jkᵇ.",
+      "S lacks Jkᵇ but exposes the patient to C.",
+      "V carries K, which the preventive policy excludes."
+    ],
+    "sources": [
+      [
+        "ASH · Sickle cell transfusion support recommendations",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6988392/"
+      ],
+      [
+        "Lifeblood · Phenotyped red cells",
+        "https://www.lifeblood.com.au/health-professionals/products/blood-components/modifications/red-cell-phenotyped"
+      ]
+    ]
+  },
+  {
+    "id": "BEX012",
+    "area": "Blood banking",
+    "lessonId": "blood-scd",
+    "topic": "Interpreted Duffy genotype",
+    "level": "Application",
+    "stem": "A molecular report for a person with SCD attributes the Fy(b−) red cell result solely to the erythroid-silencing ACKR1 GATA variant described by ASH. There is no anti-Fyᵇ history. Which conclusion follows from this finding alone?",
+    "options": [
+      "Fyᵇ-negative selection is unnecessary on this basis.",
+      "Fyᵃ-negative selection is mandatory on this basis.",
+      "All Duffy matching requirements can be discontinued.",
+      "Fyᵇ-positive units must be reserved for this patient."
+    ],
+    "why": [
+      "ASH identifies this specific genotype as lacking the usual risk for anti-Fyᵇ. Other selection requirements remain in force.",
+      "The stated variant does not identify an antibody to Fyᵃ or establish a need to avoid Fyᵃ.",
+      "The exception concerns Fyᵇ and cannot remove a separate documented concern.",
+      "The exception permits the use of suitable units with or without Fyᵇ. It does not require exposure."
+    ],
+    "sources": [
+      [
+        "ASH · Sickle cell transfusion support recommendations",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6988392/"
+      ]
+    ]
+  },
+  {
+    "id": "BEX013",
+    "area": "Blood banking",
+    "lessonId": "blood-scd",
+    "topic": "Phenotype and partial C",
+    "level": "Application",
+    "stem": "C typing is positive in a patient with SCD, but genotyping shows RHCE*CeRN with no conventional RHCE*Ce or *CE allele. Which change directly addresses the risk identified by ASH?",
+    "options": [
+      "Avoid units expressing conventional C.",
+      "Avoid units expressing conventional c.",
+      "Retain C-positive selection based on typing.",
+      "Select units lacking D but expressing C."
+    ],
+    "why": [
+      "This partial C genotype without a conventional C allele is specifically identified for C-negative selection to prevent allo-anti-C.",
+      "Lowercase c is a distinct antigen. Avoiding it does not address the missing C epitopes.",
+      "Routine typing can detect part of C while leaving the patient at risk for anti-C.",
+      "D negativity cannot substitute for C negativity. The proposed units still express C."
+    ],
+    "sources": [
+      [
+        "ASH · Sickle cell transfusion support recommendations",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6988392/"
+      ]
+    ]
+  },
+  {
+    "id": "BEX014",
+    "area": "Blood banking",
+    "lessonId": "blood-scd",
+    "topic": "Falling concentrations",
+    "level": "Challenge",
+    "stem": "A recently transfused person with HbSS produces no endogenous HbA. HbA remains 25% on two measurements. Total hemoglobin falls from 12 to 8 g/dL over the same interval. How does estimated HbA concentration change?",
+    "options": [
+      "It falls by 1 g/dL.",
+      "It falls by 4 g/dL.",
+      "It rises by 1 g/dL.",
+      "It stays at 3 g/dL."
+    ],
+    "why": [
+      "The concentrations are 12 × 0.25 = 3 and 8 × 0.25 = 2 g/dL. The fall is 1 g/dL.",
+      "Four is the decline in total hemoglobin. Only one quarter of each total is HbA.",
+      "The fraction is fixed while the denominator decreases, so the concentration falls.",
+      "A constant percentage does not preserve the initial mass concentration when total hemoglobin changes."
+    ],
+    "sources": [
+      [
+        "ASH · Sickle cell transfusion support recommendations",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6988392/"
+      ],
+      [
+        "Indications for transfusion in sickle cell disease",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC8791131/"
+      ]
+    ]
+  },
+  {
+    "id": "BEX015",
+    "area": "Blood banking",
+    "lessonId": "blood-scd",
+    "topic": "Delayed reaction with negative testing",
+    "level": "Challenge",
+    "stem": "Ten days after transfusion an HbSS recipient reports severe pain and dark urine. Hemoglobin falls well below the pretransfusion value, HbA rapidly disappears, and LDH rises markedly. Bleeding and other causes have been excluded. Both antibody screen and DAT are negative. Which interpretation best fits?",
+    "options": [
+      "Delayed hemolysis with hyperhemolysis",
+      "Uncomplicated vaso-occlusive pain alone",
+      "Isolated failure of marrow production",
+      "Expected persistence of transfused cells"
+    ],
+    "why": [
+      "The paired hemoglobin changes and biochemical evidence fit a delayed reaction with hyperhemolysis. Negative immunohematology tests do not exclude it.",
+      "Pain can mimic a vaso-occlusive episode, but that interpretation alone misses the abrupt HbA loss.",
+      "Reduced production alone fails to explain the rapid disappearance of donor hemoglobin and hemolytic findings.",
+      "An abrupt HbA decline within this interval contradicts ordinary donor cell persistence."
+    ],
+    "sources": [
+      [
+        "ASH · Sickle cell transfusion support recommendations",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6988392/"
+      ],
+      [
+        "Indications for transfusion in sickle cell disease",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC8791131/"
+      ]
+    ]
+  },
+  {
+    "id": "BEX016",
+    "area": "Blood banking",
+    "lessonId": "blood-scd",
+    "topic": "Separating two definitions",
+    "level": "Challenge",
+    "stem": "A transfused patient with HbSS has new anti-E, hemoglobinuria and rising LDH on day 8. No competing cause is found. Which assessment uses the ASH definitions most precisely?",
+    "table": [
+      [
+        "Time",
+        "Hemoglobin (g/dL)",
+        "HbA"
+      ],
+      [
+        "Before",
+        "6.0",
+        "0%"
+      ],
+      [
+        "Immediately after",
+        "10.0",
+        "40%"
+      ],
+      [
+        "Day 8",
+        "7.0",
+        "12%"
+      ]
+    ],
+    "options": [
+      "A delayed reaction without the full hyperhemolysis pattern",
+      "Hyperhemolysis because the posttransfusion peak was lost",
+      "A serologic event without convincing evidence of hemolysis",
+      "A reaction outside the defined delayed hemolysis interval"
+    ],
+    "why": [
+      "New anti-E and hemolysis accompany a significant fall within 21 days. Hemoglobin is still above the initial 6 g/dL, so the full hyperhemolysis definition is not met.",
+      "Hyperhemolysis requires a fall below the pretransfusion baseline, not merely below the peak.",
+      "Hemoglobinuria and increasing LDH with a falling hemoglobin supply evidence of hemolysis.",
+      "Day 8 is within the 21-day interval in the ASH definition."
+    ],
+    "sources": [
+      [
+        "ASH · Sickle cell transfusion support recommendations",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6988392/"
+      ]
+    ]
+  },
+  {
+    "id": "BEX017",
+    "area": "Blood banking",
+    "lessonId": "blood-graft",
+    "topic": "Major ABO direction",
+    "level": "Foundation",
+    "stem": "A group O patient receives a group B hematopoietic graft. Which antibody and target define the major ABO barrier?",
+    "options": [
+      "Recipient anti-B against donor group B erythrocytes",
+      "Donor anti-A against recipient group O erythrocytes",
+      "Recipient anti-A against donor group B erythrocytes",
+      "Donor anti-B against recipient group O erythrocytes"
+    ],
+    "why": [
+      "Recipient anti-B recognizes the donor’s B erythrocyte antigen. That is the major direction.",
+      "Group O erythrocytes lack A. Donor against recipient would also describe the other direction.",
+      "Group B donor red cells lack A, so anti-A is not the relevant barrier.",
+      "A group B donor ordinarily lacks anti-B, and O recipient cells lack B."
+    ],
+    "sources": [
+      [
+        "ABO mismatch and hematopoietic transplantation",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4797460/"
+      ],
+      [
+        "ABO mismatch patterns and delayed hemolysis",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6375375/"
+      ]
+    ]
+  },
+  {
+    "id": "BEX018",
+    "area": "Blood banking",
+    "lessonId": "blood-graft",
+    "topic": "Minor ABO direction",
+    "level": "Foundation",
+    "stem": "Which recipient and hematopoietic graft pairing creates an isolated minor ABO mismatch under ordinary ABO expression?",
+    "options": [
+      "Recipient A, graft O",
+      "Recipient O, graft A",
+      "Recipient A, graft B",
+      "Recipient O, graft O"
+    ],
+    "why": [
+      "The O graft can supply anti-A against the recipient. The A recipient’s anti-B has no ABO target on O donor red cells.",
+      "Recipient anti-A faces A donor cells, making this an isolated major barrier.",
+      "Recipient anti-B and donor anti-A create opposing barriers.",
+      "Both are O and neither expresses A or B on red cells."
+    ],
+    "sources": [
+      [
+        "ABO mismatch and hematopoietic transplantation",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4797460/"
+      ],
+      [
+        "ABO mismatch patterns and delayed hemolysis",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6375375/"
+      ]
+    ]
+  },
+  {
+    "id": "BEX019",
+    "area": "Blood banking",
+    "lessonId": "blood-graft",
+    "topic": "Immediate marrow infusion event",
+    "level": "Application",
+    "stem": "A group O recipient develops hemolysis during infusion of an A marrow graft containing substantial mature red cells. Strong recipient anti-A was documented before infusion. What mechanism best fits the onset?",
+    "options": [
+      "Preexisting recipient antibody attacks graft erythrocytes.",
+      "New donor lymphocytes synthesize anti-A against the graft.",
+      "Residual host cells fail to produce donor erythroid precursors.",
+      "Donor anti-B reacts against the recipient’s O erythrocytes."
+    ],
+    "why": [
+      "An existing antibody and mature target cells are together at infusion. No new antibody response is necessary.",
+      "A donor would ordinarily lack anti-A. A newly generated response also fails to explain immediate onset.",
+      "Failure of erythroid recovery presents as inadequate production over time and does not account for acute cell destruction.",
+      "O erythrocytes do not provide a B target for donor anti-B."
+    ],
+    "sources": [
+      [
+        "Immune-mediated anemia after hematopoietic transplantation",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9043947/"
+      ],
+      [
+        "ABO mismatch and hematopoietic transplantation",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4797460/"
+      ]
+    ]
+  },
+  {
+    "id": "BEX020",
+    "area": "Blood banking",
+    "lessonId": "blood-graft",
+    "topic": "Passenger lymphocyte specificity",
+    "level": "Application",
+    "stem": "A group B recipient of an O hematopoietic graft has a falling hemoglobin and newly positive DAT on day 12. Which finding most specifically supports passenger lymphocyte syndrome in this pairing?",
+    "options": [
+      "New anti-B bound to residual recipient cells",
+      "New anti-A bound to residual recipient cells",
+      "Persistent host anti-A coating donor O cells",
+      "Persistent host anti-B coating donor O cells"
+    ],
+    "why": [
+      "Donor O lymphocytes can produce anti-B against the recipient’s remaining group B erythrocytes. The delay fits antibody production after graft transfer.",
+      "B recipient erythrocytes do not carry A.",
+      "Host anti-A is expected in B plasma but has no A target on group O donor cells.",
+      "Host anti-B would be unexpected and the proposed donor cells lack B."
+    ],
+    "sources": [
+      [
+        "ABO mismatch patterns and delayed hemolysis",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6375375/"
+      ],
+      [
+        "Immune-mediated anemia after hematopoietic transplantation",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9043947/"
+      ]
+    ]
+  },
+  {
+    "id": "BEX021",
+    "area": "Blood banking",
+    "lessonId": "blood-graft",
+    "topic": "Erythroid recovery",
+    "level": "Application",
+    "stem": "Seven weeks after a group O patient received an A graft, donor neutrophil engraftment and platelet recovery are established. Anemia persists with very low reticulocytes, persistent anti-A and almost no marrow erythroid precursors. Which process best fits?",
+    "options": [
+      "Antibody-associated pure red cell aplasia",
+      "Failure of engraftment across all cell lines",
+      "Immediate lysis of red cells during infusion",
+      "Minor mismatch passenger lymphocyte injury"
+    ],
+    "why": [
+      "Persistent recipient antibody can impair donor erythroid development selectively after a major mismatch.",
+      "Neutrophil and platelet recovery argue against global failure.",
+      "An infusion event weeks earlier cannot by itself account for continuing absence of erythroid precursors.",
+      "The O recipient lacks A and B targets. The documented antibody is directed toward donor A."
+    ],
+    "sources": [
+      [
+        "ABO mismatch and hematopoietic transplantation",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4797460/"
+      ],
+      [
+        "Immune-mediated anemia after hematopoietic transplantation",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9043947/"
+      ]
+    ]
+  },
+  {
+    "id": "BEX022",
+    "area": "Blood banking",
+    "lessonId": "blood-graft",
+    "topic": "Two opposing antibodies",
+    "level": "Challenge",
+    "stem": "A group A patient receives a group B graft. The early record describes persistent anti-B. A later eluate from residual recipient red cells contains new anti-A. Which interpretation accounts for both findings?",
+    "options": [
+      "Host anti-B opposes donor cells and donor anti-A opposes host cells.",
+      "Host anti-A opposes donor cells and donor anti-B opposes host cells.",
+      "Both antibodies originated from the original A recipient’s plasma.",
+      "Both antibodies reflect ordinary antibody production by a B donor."
+    ],
+    "why": [
+      "A recipient anti-B can affect B donor cells. B donor lymphocytes can produce anti-A against residual A erythrocytes. This is bidirectional mismatch.",
+      "The proposed targets are reversed. B donor cells lack A, and A recipient cells lack B.",
+      "An A recipient ordinarily produces anti-B but not anti-A.",
+      "A B donor ordinarily produces anti-A but not anti-B."
+    ],
+    "sources": [
+      [
+        "ABO mismatch and hematopoietic transplantation",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4797460/"
+      ],
+      [
+        "ABO mismatch patterns and delayed hemolysis",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6375375/"
+      ]
+    ]
+  },
+  {
+    "id": "BEX023",
+    "area": "Blood banking",
+    "lessonId": "blood-graft",
+    "topic": "Evidence for conversion",
+    "level": "Challenge",
+    "stem": "A center evaluating major ABO mismatch requires two consecutive independent samples without anti-donor antibody, demonstrable donor-type erythrocytes and no evidence of relapse or graft failure. Which record meets all three criteria? Results are listed oldest first.",
+    "table": [
+      [
+        "Record",
+        "Anti-donor antibody",
+        "Donor erythrocytes",
+        "Failure or relapse"
+      ],
+      [
+        "1",
+        "Present, absent",
+        "Present",
+        "No"
+      ],
+      [
+        "2",
+        "Absent, absent",
+        "Present",
+        "No"
+      ],
+      [
+        "3",
+        "Absent, absent",
+        "Absent",
+        "No"
+      ],
+      [
+        "4",
+        "Absent, absent",
+        "Present",
+        "Yes"
+      ]
+    ],
+    "options": [
+      "Record 2",
+      "Record 1",
+      "Record 3",
+      "Record 4"
+    ],
+    "why": [
+      "Record 2 has both required negatives, donor-type red cells and reassuring graft status.",
+      "One negative after a positive fails the consecutive-sample requirement.",
+      "The antibody criterion is met, but donor erythroid recovery is not documented.",
+      "Evidence of graft failure prevents the transition under this policy."
+    ],
+    "sources": [
+      [
+        "ABO mismatch and hematopoietic transplantation",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4797460/"
+      ]
+    ]
+  },
+  {
+    "id": "BEX024",
+    "area": "Blood banking",
+    "lessonId": "blood-graft",
+    "topic": "Tracking antibodies through time",
+    "level": "Challenge",
+    "stem": "A B recipient receives an O stem cell graft. Immediately after infusion, weak plasma anti-B becomes undetectable by day 3. With no intervening plasma exposure, strong anti-B reappears on day 11 alongside hemolysis. Which model best explains the two phases?",
+    "options": [
+      "Passive graft antibody followed by donor lymphocyte production",
+      "Recipient anti-B synthesis followed by elimination of donor O cells",
+      "Continuous passive clearance of the original graft plasma antibody",
+      "Recipient anti-A synthesis followed by delayed attack on O cells"
+    ],
+    "why": [
+      "Graft plasma can supply antibody immediately. Subsequent donor lymphocyte production fits the renewed strong antibody and delayed hemolysis.",
+      "The recipient is B, and O donor erythrocytes lack the B target.",
+      "Clearance of one passive dose cannot readily account for a strong return after disappearance.",
+      "O cells lack A and the reported specificity is anti-B."
+    ],
+    "sources": [
+      [
+        "ABO mismatch patterns and delayed hemolysis",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6375375/"
+      ],
+      [
+        "Immune-mediated anemia after hematopoietic transplantation",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9043947/"
+      ]
+    ]
+  },
+  {
+    "id": "BEX025",
+    "area": "Blood banking",
+    "lessonId": "blood-surveillance",
+    "topic": "Archived definitions",
+    "level": "Foundation",
+    "stem": "A hospital still tracks isolated allergic reactions internally. A reviewer finds those definitions in the January 2026 NHSN hemovigilance protocol archive. What does the archive establish about that module?",
+    "options": [
+      "The definitions remain available for local surveillance.",
+      "Every archived event still requires NHSN submission.",
+      "Only events in the archive count as transfusion reactions.",
+      "Local reaction assessment ended when definitions moved."
+    ],
+    "why": [
+      "Version 3.0 retains these definitions for users who continue broader surveillance. The module no longer requests these archived categories.",
+      "Availability of an archived case definition does not create an NHSN submission obligation.",
+      "The active module also contains reaction categories. The archive is not a comprehensive list.",
+      "A change to data collection does not remove the obligation to assess symptomatic patients."
+    ],
+    "sources": [
+      [
+        "CDC NHSN 2026 · Archived definitions, pp. 23–28",
+        "https://stacks.cdc.gov/view/cdc/257652/cdc_257652_DS1.pdf#page=23"
+      ],
+      [
+        "Lifeblood · Suspected transfusion reactions",
+        "https://www.lifeblood.com.au/health-professionals/clinical-practice/adverse-events/management-of-suspected-reactions"
+      ]
+    ]
+  },
+  {
+    "id": "BEX026",
+    "area": "Blood banking",
+    "lessonId": "blood-surveillance",
+    "topic": "Chills without fever",
+    "level": "Foundation",
+    "stem": "An afebrile patient develops new rigors 90 minutes after transfusion. Serious alternative causes have been investigated. Which statement describes the archived CDC febrile nonhemolytic case definition?",
+    "options": [
+      "Rigors can meet the symptom criterion independently.",
+      "A rise of 1 °C is needed even when rigors occur.",
+      "Rigors qualify only while the component is running.",
+      "An oral temperature above 38 °C remains necessary."
+    ],
+    "why": [
+      "Rigors within four hours of completion supply a separate route to the symptom criterion.",
+      "The temperature increase belongs to the fever route. Rigors do not require it.",
+      "The definition includes the four hours after cessation.",
+      "The alternative symptom route permits classification without reaching the fever threshold."
+    ],
+    "sources": [
+      [
+        "CDC NHSN 2026 · Archived definitions, pp. 23–28",
+        "https://stacks.cdc.gov/view/cdc/257652/cdc_257652_DS1.pdf#page=23"
+      ]
+    ]
+  },
+  {
+    "id": "BEX027",
+    "area": "Blood banking",
+    "lessonId": "blood-surveillance",
+    "topic": "Two temperature conditions",
+    "level": "Application",
+    "stem": "No patient had chills or rigors. All values are oral and were obtained within the archived CDC time window. Which patient meets the temperature route for a febrile nonhemolytic reaction?",
+    "table": [
+      [
+        "Patient",
+        "Before (°C)",
+        "Peak (°C)"
+      ],
+      [
+        "P",
+        "37.0",
+        "38.0"
+      ],
+      [
+        "Q",
+        "36.5",
+        "37.8"
+      ],
+      [
+        "R",
+        "37.7",
+        "38.5"
+      ],
+      [
+        "S",
+        "38.1",
+        "39.0"
+      ]
+    ],
+    "options": [
+      "Patient P",
+      "Patient Q",
+      "Patient R",
+      "Patient S"
+    ],
+    "why": [
+      "P reaches 38.0 °C with a rise of 1.0 °C. Both inclusive limits are met.",
+      "Q rises 1.3 °C but peaks below 38 °C.",
+      "R reaches 38.5 °C with a rise of only 0.8 °C.",
+      "S peaks at 39.0 °C but rises only 0.9 °C above baseline."
+    ],
+    "sources": [
+      [
+        "CDC NHSN 2026 · Archived definitions, pp. 23–28",
+        "https://stacks.cdc.gov/view/cdc/257652/cdc_257652_DS1.pdf#page=23"
+      ]
+    ]
+  },
+  {
+    "id": "BEX028",
+    "area": "Blood banking",
+    "lessonId": "blood-surveillance",
+    "topic": "Single allergic finding",
+    "level": "Application",
+    "stem": "A patient develops isolated conjunctival edema two hours after a platelet transfusion. No additional findings are recorded. Under the archived CDC allergic reaction criteria, which case category fits the clinical findings?",
+    "options": [
+      "Probable allergic reaction",
+      "Definitive allergic reaction",
+      "Outside the allergic time window",
+      "Too few findings for either"
+    ],
+    "why": [
+      "Conjunctival edema is one qualifying manifestation within four hours and meets the probable case definition.",
+      "A definitive case requires at least two different listed findings.",
+      "Two hours is within the four-hour case window.",
+      "One listed manifestation of this type is sufficient for a probable case."
+    ],
+    "sources": [
+      [
+        "CDC NHSN 2026 · Archived definitions, pp. 23–28",
+        "https://stacks.cdc.gov/view/cdc/257652/cdc_257652_DS1.pdf#page=23"
+      ]
+    ]
+  },
+  {
+    "id": "BEX029",
+    "area": "Blood banking",
+    "lessonId": "blood-surveillance",
+    "topic": "Adult hypotension exclusions",
+    "level": "Application",
+    "stem": "During transfusion an adult’s systolic pressure falls from 125 to 72 mm Hg with new hives and bronchospasm. Emergency treatment has already been provided. Why is the archived definitive isolated hypotensive reaction classification premature?",
+    "options": [
+      "Another reaction can explain the pressure change.",
+      "The final systolic pressure is above the cutoff.",
+      "The fall is too small for the adult definition.",
+      "The onset must follow completion of transfusion."
+    ],
+    "why": [
+      "The hypotensive definition requires excluding other reactions. Skin, airway and circulatory findings raise concern for anaphylaxis.",
+      "72 mm Hg is below the upper limit of 80 mm Hg.",
+      "The fall of 125 − 72 = 53 mm Hg exceeds 30 mm Hg.",
+      "Onset during transfusion is included."
+    ],
+    "sources": [
+      [
+        "CDC NHSN 2026 · Archived definitions, pp. 23–28",
+        "https://stacks.cdc.gov/view/cdc/257652/cdc_257652_DS1.pdf#page=23"
+      ],
+      [
+        "Lifeblood · Suspected transfusion reactions",
+        "https://www.lifeblood.com.au/health-professionals/clinical-practice/adverse-events/management-of-suspected-reactions"
+      ]
+    ]
+  },
+  {
+    "id": "BEX030",
+    "area": "Blood banking",
+    "lessonId": "blood-surveillance",
+    "topic": "Pediatric pressure criteria",
+    "level": "Challenge",
+    "stem": "A 9-year-old child weighing 30 kg has a systolic pressure change from 120 to 90 mm Hg during transfusion. Other reactions have been excluded. The archived CDC pediatric rule requires a fall greater than 25%. Which review is correct?",
+    "options": [
+      "The fall equals the cutoff and does not exceed it.",
+      "The fall exceeds the cutoff by five percentage points.",
+      "The child meets the rule because the fall is 30 mm Hg.",
+      "The child must reach the adult endpoint of 80 mm Hg."
+    ],
+    "why": [
+      "The drop is 30 ÷ 120 = 0.25 or 25%. The pediatric threshold is strictly greater than 25%.",
+      "Thirty is a pressure change in mm Hg, not a percentage.",
+      "The adult absolute fall criterion is not the pediatric criterion.",
+      "Applying the adult endpoint ignores the age-specific percentage rule."
+    ],
+    "sources": [
+      [
+        "CDC NHSN 2026 · Archived definitions, pp. 23–28",
+        "https://stacks.cdc.gov/view/cdc/257652/cdc_257652_DS1.pdf#page=23"
+      ]
+    ]
+  },
+  {
+    "id": "BEX031",
+    "area": "Blood banking",
+    "lessonId": "blood-surveillance",
+    "topic": "Case definition versus attribution",
+    "level": "Challenge",
+    "stem": "Hives and itching first occur three hours after a transfusion ends. A records auditor uses the archived CDC allergic criteria, with no competing exposure identified. Which pair correctly separates the case definition from transfusion imputability?",
+    "options": [
+      "Definitive case with possible imputability",
+      "Probable case with definite imputability",
+      "Definitive case with definite imputability",
+      "Probable case with probable imputability"
+    ],
+    "why": [
+      "Both symptoms count within four hours. Onset in the two-to-four-hour interval places attribution in the possible category.",
+      "Two manifestations meet the definitive case definition and the onset is too late for definite attribution.",
+      "The clinical case category fits, but definite attribution requires onset during or within two hours plus no competing risk.",
+      "The count exceeds the single-finding probable case category. The timing also prevents probable attribution."
+    ],
+    "sources": [
+      [
+        "CDC NHSN 2026 · Archived definitions, pp. 23–28",
+        "https://stacks.cdc.gov/view/cdc/257652/cdc_257652_DS1.pdf#page=23"
+      ]
+    ]
+  },
+  {
+    "id": "BEX032",
+    "area": "Blood banking",
+    "lessonId": "blood-surveillance",
+    "topic": "Competing exposures",
+    "level": "Challenge",
+    "stem": "Ten minutes after transfusion ends, a patient develops localized angioedema and a maculopapular rash. A newly started drug could also explain the symptoms. Reviewers judge transfusion the most likely cause. Under the archived CDC allergic framework, which attribution best fits?",
+    "options": [
+      "Probable imputability",
+      "Definite imputability",
+      "Possible imputability",
+      "Excluded imputability"
+    ],
+    "why": [
+      "Early onset plus a competing exposure, with transfusion judged most likely, supports probable attribution.",
+      "The competing drug prevents assigning definite attribution on timing alone.",
+      "Possible would better describe a more likely alternate cause or a later two-to-four-hour onset.",
+      "The review identifies transfusion as the leading explanation, so exclusion is unsupported."
+    ],
+    "sources": [
+      [
+        "CDC NHSN 2026 · Archived definitions, pp. 23–28",
+        "https://stacks.cdc.gov/view/cdc/257652/cdc_257652_DS1.pdf#page=23"
+      ]
+    ]
+  },
+  {
+    "id": "BEX033",
+    "area": "Blood banking",
+    "lessonId": "blood-plasma-exchange",
+    "topic": "Exchange target",
+    "level": "Foundation",
+    "stem": "A clinical note describes removal of an inhibitory circulating antibody while returning the patient’s cellular components and replacing the removed fluid. Which procedure best matches the stated target?",
+    "options": [
+      "Therapeutic plasma exchange",
+      "Automated red cell exchange",
+      "Therapeutic platelet depletion",
+      "Granulocyte collection by apheresis"
+    ],
+    "why": [
+      "The antibody is a plasma target. Plasma exchange removes antibody-containing fluid while returning the cells.",
+      "Red cell exchange targets the erythrocyte population rather than a soluble plasma antibody.",
+      "Platelet depletion targets circulating platelets, which the stated procedure returns.",
+      "Collection of a leukocyte population does not directly address this soluble inhibitor."
+    ],
+    "sources": [
+      [
+        "Principles of separation and plasma exchange kinetics",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3878701/"
+      ]
+    ]
+  },
+  {
+    "id": "BEX034",
+    "area": "Blood banking",
+    "lessonId": "blood-plasma-exchange",
+    "topic": "Hematocrit and plasma fraction",
+    "level": "Foundation",
+    "stem": "Two patients have the same estimated blood volume of 5.0 L. Patient J has hematocrit 30% and patient K has hematocrit 50%. How do their estimated plasma volumes compare?",
+    "options": [
+      "J has 1.0 L more plasma.",
+      "K has 1.0 L more plasma.",
+      "J has 2.0 L more plasma.",
+      "Each has 2.5 L of plasma."
+    ],
+    "why": [
+      "J has 5 × 0.70 = 3.5 L. K has 5 × 0.50 = 2.5 L. The difference is 1.0 L.",
+      "K has the larger red cell compartment and therefore less plasma at equal blood volume.",
+      "The fraction difference is 0.20. Multiplying by 5.0 L gives 1.0 L.",
+      "Only K has a hematocrit of 50% and a plasma volume equal to half the blood volume."
+    ],
+    "sources": [
+      [
+        "Plasma volume and modeled removal",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7480555/"
+      ]
+    ]
+  },
+  {
+    "id": "BEX035",
+    "area": "Blood banking",
+    "lessonId": "blood-plasma-exchange",
+    "topic": "Normalizing the exchanged volume",
+    "level": "Application",
+    "stem": "An exchange summary gives estimated blood volume 4,800 mL, hematocrit 0.375 and cumulative exchanged volume 4.5 L. How many estimated plasma volumes were exchanged?",
+    "options": [
+      "1.50 plasma volumes",
+      "0.94 plasma volumes",
+      "2.50 plasma volumes",
+      "0.67 plasma volumes"
+    ],
+    "why": [
+      "The plasma compartment is 4,800 × 0.625 = 3,000 mL. Dividing 4,500 mL by 3,000 mL gives 1.50.",
+      "4,500 ÷ 4,800 uses whole blood volume as the denominator.",
+      "4,500 ÷ 1,800 uses the red cell volume instead of plasma volume.",
+      "3,000 ÷ 4,500 reverses the ratio requested."
+    ],
+    "sources": [
+      [
+        "Plasma volume and modeled removal",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7480555/"
+      ]
+    ]
+  },
+  {
+    "id": "BEX036",
+    "area": "Blood banking",
+    "lessonId": "blood-plasma-exchange",
+    "topic": "Volume replacement and protein replacement",
+    "level": "Application",
+    "stem": "An exchange model assumes both the inhibitor and its target enzyme must fall in parallel. Why can this model fail when donor plasma replaces removed plasma in immune thrombotic thrombocytopenic purpura?",
+    "options": [
+      "Replacement supplies ADAMTS13.",
+      "Exchange removes inhibitor alone.",
+      "Plasma prevents inhibitor rebound.",
+      "Plasma stops antibody synthesis."
+    ],
+    "why": [
+      "Donor plasma provides the deficient protease while the exchange removes inhibitor-containing plasma.",
+      "Therapeutic plasma exchange removes a mixture of proteins. It does not selectively extract only the inhibitor.",
+      "Redistribution or continued production can increase inhibitor levels after exchange.",
+      "Replacing plasma does not eliminate the cells responsible for antibody production."
+    ],
+    "sources": [
+      [
+        "TTP guidance · Plasma replacement and ADAMTS13",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10615956/"
+      ],
+      [
+        "Principles of separation and plasma exchange kinetics",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3878701/"
+      ]
+    ]
+  },
+  {
+    "id": "BEX037",
+    "area": "Blood banking",
+    "lessonId": "blood-plasma-exchange",
+    "topic": "Distribution and total removal",
+    "level": "Application",
+    "stem": "Two hypothetical proteins each have a total body pool of 100 mg. During an ideal exchange 60% of the intravascular amount is removed without redistribution. Protein A starts 80% intravascular and protein B starts 40% intravascular. Which amounts are removed?",
+    "options": [
+      "A 48 mg and B 24 mg",
+      "A 60 mg and B 60 mg",
+      "A 32 mg and B 16 mg",
+      "A 80 mg and B 40 mg"
+    ],
+    "why": [
+      "A starts with 80 mg in plasma and loses 80 × 0.60 = 48 mg. B loses 40 × 0.60 = 24 mg.",
+      "This treats both total body pools as fully accessible to exchange.",
+      "These are the amounts left within the vascular space, calculated with 40%.",
+      "These are the starting accessible masses before applying the removal fraction."
+    ],
+    "sources": [
+      [
+        "Principles of separation and plasma exchange kinetics",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3878701/"
+      ],
+      [
+        "Plasma exchange and immunoglobulin distribution",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3434331/"
+      ]
+    ]
+  },
+  {
+    "id": "BEX038",
+    "area": "Blood banking",
+    "lessonId": "blood-plasma-exchange",
+    "topic": "Diminishing incremental removal",
+    "level": "Challenge",
+    "stem": "A patient initially has 600 mg of an intravascular target. A model predicts cumulative removal of 63% after one plasma volume and 86% after two. How much additional target leaves specifically during the second volume, assuming no replacement of the target?",
+    "options": [
+      "138 mg",
+      "222 mg",
+      "378 mg",
+      "516 mg"
+    ],
+    "why": [
+      "The second increment removes 86% − 63% = 23% of the original 600 mg, or 138 mg.",
+      "This is the amount left after the first volume, 600 × 0.37.",
+      "The first volume removes 600 × 0.63 = 378 mg.",
+      "This is the cumulative removal for both volumes, 600 × 0.86."
+    ],
+    "sources": [
+      [
+        "Principles of separation and plasma exchange kinetics",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3878701/"
+      ]
+    ]
+  },
+  {
+    "id": "BEX039",
+    "area": "Blood banking",
+    "lessonId": "blood-plasma-exchange",
+    "topic": "Interpreting rebound",
+    "level": "Challenge",
+    "stem": "A patient’s circulating IgG decreases immediately after plasma exchange with IgG-free replacement. Plasma volume stays stable and no immunoglobulin is infused afterward. What explains a subsequent increase even if new synthesis is negligible?",
+    "options": [
+      "Redistribution from the extravascular IgG pool",
+      "Further dilution by target-free replacement fluid",
+      "Concentration by a fall in plasma volume",
+      "Passive IgG delivery in donor replacement plasma"
+    ],
+    "why": [
+      "A substantial fraction of IgG is outside the vascular compartment. Movement back into plasma can raise the measured concentration.",
+      "Further dilution would lower the target concentration and cannot explain the increase.",
+      "The vascular volume was stable, so the concentration did not increase through loss of fluid.",
+      "No immunoglobulin entered with replacement or by subsequent infusion in the described interval."
+    ],
+    "sources": [
+      [
+        "Principles of separation and plasma exchange kinetics",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3878701/"
+      ],
+      [
+        "Plasma exchange and immunoglobulin distribution",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3434331/"
+      ],
+      [
+        "Therapeutic plasma exchange in critical illness",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10164453/"
+      ]
+    ]
+  },
+  {
+    "id": "BEX040",
+    "area": "Blood banking",
+    "lessonId": "blood-plasma-exchange",
+    "topic": "Target present in replacement fluid",
+    "level": "Challenge",
+    "stem": "An idealized one-volume exchange leaves 37% of the starting fluid and 63% replacement fluid in the compartment. A soluble marker starts at 100 U/L and enters continuously at 20 U/L in replacement fluid. Assuming no reaction or redistribution, which final concentration is predicted?",
+    "options": [
+      "49.6 U/L",
+      "37.0 U/L",
+      "57.0 U/L",
+      "70.4 U/L"
+    ],
+    "why": [
+      "Weight each concentration by its final fluid fraction. The result is 0.37 × 100 + 0.63 × 20 = 37 + 12.6 = 49.6 U/L.",
+      "This treats the replacement fluid as marker-free.",
+      "Adding 20 directly counts the entire replacement concentration instead of the fraction retained.",
+      "This reverses the fractions, calculating 0.63 × 100 + 0.37 × 20."
+    ],
+    "sources": [
+      [
+        "Principles of separation and plasma exchange kinetics",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3878701/"
+      ],
+      [
+        "Plasma volume and modeled removal",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7480555/"
+      ]
+    ]
+  }
+]

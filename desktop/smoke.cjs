@@ -22,8 +22,11 @@ app.once('browser-window-created', (_event, win) => {
               assert.equal(backup.log.length, 1)
               assert.equal(backup.session.phase, 'feedback')
               assert.equal(backup.session.stream.subjects.length, 3)
+              assert.deepEqual(backup.plan.topics, ['chem-acid'])
+              assert.deepEqual(backup.readingList, ['chem-acid'])
+              assert.deepEqual(backup.session.stream.topics, backup.plan.topics)
               console.log(
-                'Desktop checks passed. Offline content, isolated renderer, first case, recovery, feedback and real backup export.',
+                'Desktop checks passed. Bundled content, isolated renderer, topic selection, recovery, feedback and backup export.',
               )
               app.exit(0)
             } catch (err) {
@@ -46,18 +49,25 @@ app.once('browser-window-created', (_event, win) => {
     const first=await waitFor(()=>document.querySelector("h1"),"heading")
     const result=[first.textContent,typeof require,(await fetch("/main.cjs")).status,typeof window.fieldbookDesktop?.onCommand,typeof window.ipcRenderer]
     if(${pass}===0){
+      await press("Choose topics")
+      const topic=await waitFor(()=>document.querySelector('dialog input[aria-label="Acid–base disorders"]'),"chemistry topic")
+      topic.click()
+      await press("Use 1 topic")
       await press("Start practice")
       const answer=await waitFor(()=>document.querySelector(".choice"),"answer")
       answer.click()
       await press("Check answer")
       await waitFor(()=>document.querySelector(".feedback"),"feedback")
+      await press("Save lesson")
+      await waitFor(()=>document.querySelector('.lesson-tools .manage-list'),"saved reading list")
       await document.fonts.ready
       result.push(document.fonts.check('16px "DM Sans Variable"'))
     }else{
       await press("Resume practice")
       await waitFor(()=>document.querySelector(".feedback"),"recovered feedback")
+      await waitFor(()=>document.querySelector('.actions .save-lesson[aria-pressed="true"]'),"recovered reading list")
       await press("Save & exit")
-
+      await waitFor(()=>document.querySelector('.topic-cards button')?.textContent.includes('Acid–base disorders'),"saved topic")
     }
     return result
    })()`)

@@ -1,0 +1,418 @@
+[
+  {
+    "id": "heme-separation",
+    "area": "Hematology",
+    "title": "Hemoglobin separation and overlapping peaks",
+    "objective": "Use migration patterns, peak areas and complementary methods to distinguish a measured hemoglobin fraction from a proposed variant identity.",
+    "cases": [],
+    "sections": [
+      {
+        "title": "Read a band as a position",
+        "body": "An amino acid substitution can change a globin chain’s charge and alter the migration of the assembled hemoglobin. Different substitutions can also produce very similar mobility. A band beside the S control on alkaline cellulose acetate identifies a migration region. Several hemoglobins can occupy that region. Ask which alternatives the method can actually separate before using a disease name.\n\nA second separation can change the overlap. Conventional acid citrate agar and alkaline cellulose acetate behave differently because the medium and conditions change the interactions governing migration. Read each plate against its own controls. A variant that moves with A on the acid plate may still be distinct from A on the alkaline plate. A single visible band can contain more than one fraction.",
+        "table": [
+          [
+            "Conventional alkaline region",
+            "Selected candidates",
+            "Useful question on acid citrate agar"
+          ],
+          [
+            "S region",
+            "S, D or G",
+            "Does a distinct S band remain apart from A?"
+          ],
+          [
+            "C region",
+            "C, E, O or A2",
+            "Does the component separate from the A position as C?"
+          ],
+          [
+            "A region",
+            "Adult HbA and possible overlapping variants",
+            "Does a complementary method resolve an additional fraction?"
+          ]
+        ]
+      },
+      {
+        "title": "Read a chromatogram in two dimensions",
+        "body": "In cation exchange HPLC, the time at which material leaves the column helps assign a candidate region. The integrated area estimates how much material the detector saw in that region. Peak height by itself misses the effect of width. For a simplified report with comparable detector responses, divide a peak’s area by the sum of reportable areas and multiply by 100. Clinical systems apply the validated integration and calibration rules for their program.\n\nSuppose HbE and HbA2 share a window. The instrument can measure that window precisely while assigning too much material to HbA2. Reporting the whole area as HbA2 could lead to an incorrect thalassemia interpretation. A validated capillary method that resolves the two fractions can answer the quantity question. Check its own separation limitations before accepting the labels."
+      },
+      {
+        "title": "Investigate a mismatch",
+        "body": "Some HPLC methods overestimate HbA2 in the presence of HbS because modified S fractions enter the integration region. A small A2 elevation in that setting deserves review of the trace, red cell indices, iron status and the platform’s known interference pattern. Avoid converting an isolated flag into a second inherited diagnosis.\n\nAsk what clinical decision depends on the result. If two candidate variants still coincide across both methods, a molecular test directed at the relevant globin genes can resolve a consequential ambiguity. Record unresolved candidates and the method limitation. Repeating a precise separation on the same program usually leaves the same overlap."
+      }
+    ],
+    "sources": [
+      [
+        "Interpreting hemoglobin electrophoresis patterns",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5611952/"
+      ],
+      [
+        "Italian Society of Thalassemia and Haemoglobinopathies · Diagnostic methods",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9501618/"
+      ],
+      [
+        "EMQN · Laboratory diagnosis of hemoglobinopathies",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4666573/"
+      ],
+      [
+        "Comparison of two hemoglobin separation platforms",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5641806/"
+      ],
+      [
+        "Journal of Clinical Pathology · HbA2 measurement with HbS",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC1770250/"
+      ],
+      [
+        "Cation exchange HPLC in hemoglobinopathies",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4921438/"
+      ],
+      [
+        "ARUP · Hemoglobinopathies",
+        "https://arupconsult.com/content/hemoglobinopathies"
+      ]
+    ],
+    "example": {
+      "prompt": "An alkaline preparation has A and an S-region band. The acid preparation has only an A-position band. Both controls pass. In a teaching set restricted to A, S, D and G, what remains possible?",
+      "solution": "D and G can occupy the alkaline S region and then move with A on acid citrate agar. The result argues against S in this model but does not separate D from G. Use a method that distinguishes those candidates."
+    },
+    "recall": {
+      "prompt": "Why can a sharp, reproducible HPLC peak contain two hemoglobins?",
+      "solution": "Two species with similar retention can reach the detector together. Reproducibility measures the combined signal without establishing its composition."
+    },
+    "buildsOn": "heme-globin"
+  },
+  {
+    "id": "heme-membrane",
+    "area": "Hematology",
+    "title": "Red cell membrane mechanics and testing",
+    "objective": "Relate membrane surface loss and altered hydration to osmotic fragility, EMA fluorescence and deformability curves.",
+    "cases": [],
+    "sections": [
+      {
+        "title": "Separate shape from mechanical cause",
+        "body": "A normal biconcave erythrocyte has enough membrane to change shape as it passes through narrow spaces. A cell that loses surface area while retaining much of its volume approaches a sphere. It has little reserve for swelling and is less able to deform in the spleen. This explains how a small membrane defect can lead to shortened survival and compensatory reticulocytosis.\n\nIn hereditary spherocytosis, impaired attachment of the membrane skeleton to the lipid bilayer promotes progressive membrane loss. Proteins involved include ankyrin, band 3, spectrin and protein 4.2. Defects in connections within the skeleton can instead compromise recovery after stretching and favor elliptocytes. Severe hereditary pyropoikilocytosis can produce striking microcytosis, fragments and elliptocytes, with decreased binding of the fluorescent membrane dye discussed below. A protein can participate in more than one interaction, so shape alone cannot name the affected gene."
+      },
+      {
+        "title": "Predict the lysis pattern",
+        "body": "As surrounding fluid becomes more hypotonic, water enters red cells. A spherocyte reaches its volume limit after less swelling. In a saline series that progresses from concentrated to dilute, increased fragility means lysis at a higher sodium chloride concentration than the control. Always identify the horizontal axis before describing a shift.\n\nImmune membrane removal can also produce spherocytes and increased fragility. Review the direct antiglobulin test, hemolysis markers and family history. Fresh osmotic fragility can be within range in mild compensated hereditary disease. An incubation protocol may increase sensitivity, yet no single negative result excludes every membrane disorder.",
+        "table": [
+          [
+            "Measurement",
+            "What changes the signal?",
+            "Interpretive limit"
+          ],
+          [
+            "Osmotic fragility",
+            "Reserve for swelling",
+            "Acquired spherocytes can also lyse early"
+          ],
+          [
+            "Eosin-5-maleimide binding",
+            "Available membrane protein binding sites and cell size",
+            "Other inherited defects can reduce fluorescence"
+          ],
+          [
+            "Osmotic gradient ektacytometry",
+            "Deformation under shear across osmolalities",
+            "The pattern needs method-specific controls and clinical correlation"
+          ]
+        ]
+      },
+      {
+        "title": "Use fluorescence and deformation together",
+        "body": "Eosin-5-maleimide, or EMA, labels membrane proteins, particularly band 3. A reduced fluorescence signal relative to appropriate controls supports a membrane abnormality. The result can be reduced even when the primary defect affects another protein. Cell size matters. Comparing unusually large infant cells with smaller controls may mask a relative reduction. Review control selection before treating a borderline signal as normal.\n\nOsmotic gradient ektacytometry measures how well a red cell population elongates under shear as osmolality changes. The low-osmolality minimum, often labeled Omin, relates to the lysis threshold. A higher Omin supports reduced surface reserve in a typical spherocytic pattern. In dehydrated hereditary stomatocytosis, also called xerocytosis, cells may tolerate more water entry before lysis and show a lower Omin. Hydration alters interpretation even when the cell looks dense."
+      }
+    ],
+    "sources": [
+      [
+        "Haematologica · Comparing tests for hereditary spherocytosis",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3347664/"
+      ],
+      [
+        "Disorders of erythrocyte volume homeostasis",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4435826/"
+      ],
+      [
+        "Diagnostic protocol for hereditary spherocytosis",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC8649336/"
+      ],
+      [
+        "Control cell size and EMA testing in infants",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4488455/"
+      ],
+      [
+        "ASH · Inherited hemolytic anemia",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6245988/"
+      ],
+      [
+        "ARUP · Hemolytic Anemias",
+        "https://arupconsult.com/content/hemolytic-anemias"
+      ],
+      [
+        "Erythrocyte membrane abnormalities and differential diagnosis",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4155395/"
+      ]
+    ],
+    "example": {
+      "prompt": "A control population reaches 50% lysis at 0.44% NaCl and patient cells reach it at 0.55%. Which population has less room to swell?",
+      "solution": "Patient cells reach the same degree of lysis in a less dilute solution. They have increased fragility. The pattern supports reduced surface reserve, but membrane loss can have inherited or acquired causes."
+    },
+    "recall": {
+      "prompt": "Why might two patients with similar MCHC values have opposite osmotic shifts?",
+      "solution": "A dense cell may have lost surface area or lost water. Surface loss limits swelling. Dehydration can leave room to take up more water before rupture."
+    },
+    "buildsOn": "heme-hemolysis"
+  },
+  {
+    "id": "heme-aplasia",
+    "area": "Hematology",
+    "title": "Aplastic anemia and hypocellular marrow",
+    "objective": "Establish a marrow failure pattern, apply explicit severity criteria and identify findings that require a different diagnosis or inherited disease evaluation.",
+    "cases": [],
+    "sections": [
+      {
+        "title": "Recognize failure of production",
+        "body": "Anemia, neutropenia and thrombocytopenia can arise when a small pool of functioning hematopoietic stem and progenitor cells cannot replace circulating cells. A very low absolute reticulocyte count despite substantial anemia strengthens the production hypothesis. A reticulocyte percentage can appear ordinary when the red cell denominator is already small. Review absolute counts, prior results, medications, exposures and blood film findings together.\n\nThe core biopsy answers a question the aspirate differential cannot. How much marrow contains hematopoietic tissue rather than fat? Assess a representative core against the patient’s age. Patchy residual islands can distort the impression from a small sample. A dilute aspirate without particles cannot establish that the tissue itself is empty."
+      },
+      {
+        "title": "Grade confirmed disease systematically",
+        "body": "Use the named scheme in a case. The modified Camitta framework presented here requires marrow cellularity below 25%, or cellularity of 25–50% with less than 30% residual hematopoietic cells, together with at least two of the three peripheral findings below for severe aplastic anemia. These figures use an automated absolute reticulocyte count. Historical manual conventions differ. Confirm that the marrow diagnosis is appropriate before using severity labels.",
+        "table": [
+          [
+            "Peripheral finding",
+            "Severe criterion",
+            "Equivalent count per µL"
+          ],
+          [
+            "Absolute neutrophils",
+            "Below 0.5 × 10⁹/L",
+            "Below 500"
+          ],
+          [
+            "Platelets",
+            "Below 20 × 10⁹/L",
+            "Below 20,000"
+          ],
+          [
+            "Absolute reticulocytes, automated",
+            "Below 60 × 10⁹/L",
+            "Below 60,000"
+          ]
+        ]
+      },
+      {
+        "title": "Check the most consequential boundary",
+        "body": "Very severe disease satisfies severe criteria and has an ANC below 0.2 × 10⁹/L. A strikingly low ANC by itself does not satisfy the whole definition. Conversely, severe disease can meet the platelet and reticulocyte criteria without meeting the severe neutrophil cutoff. Use strict inequalities when that is how the criteria are stated. Profound cytopenias require prompt clinical communication regardless of the eventual classification."
+      },
+      {
+        "title": "Separate competing explanations",
+        "body": "Marked granulocyte dysplasia, abnormal megakaryocyte development and convincing blast clusters favor hypocellular myelodysplasia or another myeloid neoplasm. Mild erythroid atypia in isolation is less discriminating. Integrate chromosome studies and mutation results with morphology. A somatic clone can occur in acquired aplastic anemia, so finding one mutation does not automatically reclassify the marrow.\n\nA small GPI-deficient blood cell population can accompany immune-mediated marrow failure without clinically dominant hemolytic PNH. Investigate inherited causes when age, family findings or the clinical setting warrant it. Pulmonary fibrosis and early graying in a family can point toward a telomere biology disorder. Chromosome breakage studies address Fanconi anemia. An inherited condition can occur without obvious physical anomalies and may affect evaluation of related donors."
+      }
+    ],
+    "sources": [
+      [
+        "Consensus recommendations for severe aplastic anemia",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11331724/"
+      ],
+      [
+        "ASH · Aplastic anemia versus hypocellular myelodysplasia",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6913491/"
+      ],
+      [
+        "Blood Advances · Diagnosing aplastic anemia",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC8270669/"
+      ],
+      [
+        "ASH 2026 · Severe acquired aplastic anemia",
+        "https://www.hematology.org/-/media/hematology/files/clinicians/guidelines/final-aplastic-anemia-visual-summary-0204.pdf#page=1"
+      ],
+      [
+        "Clinical approach to marrow failure",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11292739/"
+      ],
+      [
+        "ARUP · Paroxysmal Nocturnal Hemoglobinuria",
+        "https://arupconsult.com/content/paroxysmal-nocturnal-hemoglobinuria"
+      ]
+    ],
+    "example": {
+      "prompt": "A patient with confirmed aplastic anemia has cellularity 15%, ANC 0.30, platelets 14 and automated absolute reticulocytes 65, all peripheral counts in 10⁹/L. Which grade follows?",
+      "solution": "Marrow cellularity qualifies. ANC and platelets meet severe criteria. Reticulocytes do not. Two findings suffice for severe disease, and the ANC is above the very severe boundary."
+    },
+    "recall": {
+      "prompt": "Why does a small PNH population in a pancytopenic patient require a separate hemolysis assessment?",
+      "solution": "Flow measures the deficient cell population. Evidence of red cell injury and its clinical impact determines whether hemolysis contributes materially to the presentation."
+    },
+    "buildsOn": "heme-marrow"
+  },
+  {
+    "id": "heme-nodal",
+    "area": "Hematology",
+    "title": "Lymph node architecture and lymphoma markers",
+    "objective": "Combine tissue growth pattern, immunophenotype and rearrangement testing to distinguish reactive follicles and major lymphoma patterns.",
+    "cases": [],
+    "sections": [
+      {
+        "title": "Decide what the specimen can show",
+        "body": "A persistent enlarged node may contain a small group of abnormal cells surrounded by many ordinary lymphocytes. A suspension can characterize the cells it recovers, but it loses information about their location. Tissue sections show whether normal compartments persist, follicles crowd together or a diffuse population replaces the architecture. When clinical suspicion remains high after limited sampling, assess whether a larger biopsy is needed.\n\nThis distinction matters in classic Hodgkin lymphoma. Large Hodgkin and Reed–Sternberg cells can be sparse within a mixed inflammatory background. A routine flow result dominated by ordinary T cells and polytypic B cells cannot reliably exclude a process represented by rare large cells. Correlate stains directly with the suspicious cells in tissue."
+      },
+      {
+        "title": "Compare whole follicles",
+        "body": "Reactive germinal centers often vary in size, maintain light and dark zones and contain macrophages with ingested nuclear debris. Follicular lymphoma more often creates crowded, relatively uniform follicles with little polarization, thin mantle zones and fewer tingible body macrophages. These are patterns to integrate, not independent diagnostic thresholds.\n\nCD10 and BCL6 support germinal center differentiation in both reactive and neoplastic cells. In a reactive follicle, the germinal center usually has little BCL2 expression even when surrounding mantle cells stain strongly. In many conventional follicular lymphomas, the neoplastic germinal center cells express BCL2. Confirm where the signal sits. Some follicular lymphomas lack the expected staining or rearrangement.",
+        "table": [
+          [
+            "Tissue finding",
+            "Useful supporting evidence",
+            "Common pitfall"
+          ],
+          [
+            "Crowded unpolarized follicles",
+            "CD10 and BCL6 with abnormal follicular BCL2",
+            "Counting the positive mantle as the center"
+          ],
+          [
+            "Rare atypical large cells in mixed inflammation",
+            "Strong CD30, frequent CD15 and weak PAX5 in the large cells",
+            "Reading reactive background cells as the tumor"
+          ],
+          [
+            "Diffuse medium cells with brisk proliferation",
+            "Germinal center markers, very high Ki-67 and MYC assessment",
+            "Using proliferation alone to diagnose Burkitt lymphoma"
+          ],
+          [
+            "Diffuse sheets of large B cells",
+            "B-lineage markers and appropriate genetic assessment",
+            "Equating protein expression with a rearrangement"
+          ]
+        ]
+      },
+      {
+        "title": "Read the scale and intensity of stains",
+        "body": "A classic Hodgkin pattern can include strong CD30, weak PAX5 compared with surrounding small B cells, variable CD15 and limited or absent CD20 in the abnormal cells. A single positive CD30 stain is insufficient because activated cells and other neoplasms can express it. A very high Ki-67 index describes proliferation. Correlate it with cell size, B-cell markers, BCL2 and genetic findings before proposing a specific aggressive lymphoma."
+      },
+      {
+        "title": "Keep protein and DNA findings distinct",
+        "body": "In an aggressive mature B-cell lymphoma, immunostains can demonstrate abundant MYC and BCL2 proteins. Rearrangement status requires appropriate genetic evidence. Under the WHO fifth edition, the MYC/BCL2-rearranged large or high-grade B-cell category requires both rearrangements. An additional BCL6 rearrangement is possible. MYC and BCL6 rearrangements without BCL2 do not meet that particular definition."
+      }
+    ],
+    "sources": [
+      [
+        "Immunohistochemistry in lymphoma diagnosis",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9057666/"
+      ],
+      [
+        "EHA · Hodgkin lymphoma diagnosis",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC13288861/"
+      ],
+      [
+        "Follicular lymphoma · Diagnostic pathology review",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC8743801/"
+      ],
+      [
+        "WHO fifth edition · Lymphoid neoplasms",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9214472/"
+      ],
+      [
+        "CAP and ASCP · Adult lymphoma workup",
+        "https://www.cap.org/wp-content/uploads/documents/lymphoma_adults_teaching_powerpoint.pdf?download=true#page=15"
+      ]
+    ],
+    "example": {
+      "prompt": "Large B cells strongly express MYC and BCL2. Valid FISH demonstrates a MYC rearrangement and no BCL2 rearrangement. Can both genetic alterations be reported?",
+      "solution": "Only the MYC rearrangement was demonstrated. Describe the immunostains separately and integrate morphology and any further studies before assigning a final category."
+    },
+    "recall": {
+      "prompt": "What internal comparison helps assess weak PAX5 staining in suspected classic Hodgkin lymphoma?",
+      "solution": "Compare the atypical large nuclei with strongly stained background small B-cell nuclei in the same section. The contrast also helps establish that the stain worked."
+    },
+    "buildsOn": "heme-lymphoid"
+  },
+  {
+    "id": "heme-factor-assays",
+    "area": "Hematology",
+    "title": "Factor activity assays and drug interference",
+    "objective": "Determine when a one-stage factor result is interpretable and select an appropriate alternative for discrepant assays or emicizumab exposure.",
+    "cases": [],
+    "sections": [
+      {
+        "title": "Understand what the assay replaces",
+        "body": "In a one-stage factor VIII assay, the patient sample supplies factor VIII to plasma that lacks it but provides the other factors needed for the reaction. An aPTT-based endpoint measures how effectively the sample restores clotting. A calibration curve converts clotting time to activity. Greater activity generally yields a shorter time within the validated range. The method depends on everything else in the mixture allowing the reaction to proceed normally.\n\nA factor IX assay changes the missing factor. A common interfering substance can distort several one-stage assays at once. When multiple intrinsic factor activities appear unexpectedly low, review sample integrity, anticoagulants and inhibitors before diagnosing simultaneous inherited deficiencies."
+      },
+      {
+        "title": "Use dilutions as a diagnostic clue",
+        "body": "A valid series of patient dilutions should behave approximately in parallel with the calibration response. After the instrument accounts for dilution, the activity estimates should agree within method limits. A phospholipid-dependent inhibitor can affect the least diluted sample most strongly and become less influential with dilution. A rising sequence of corrected activities is a warning to investigate.\n\nConfirm whether the worksheet shows raw activity in the diluted material or activity already corrected to the original specimen. Multiplying a corrected result a second time creates a fictional rise. When parallelism fails, the highest or average number cannot automatically be accepted as the true patient activity.",
+        "table": [
+          [
+            "Question",
+            "Potential approach",
+            "Check before interpretation"
+          ],
+          [
+            "Does plasma supply functional VIII?",
+            "One-stage or chromogenic VIII activity",
+            "Current drugs and reagent sensitivity"
+          ],
+          [
+            "Why does a one-stage result vary by dilution?",
+            "Examine parallelism and interfering substances",
+            "Whether values already include dilution correction"
+          ],
+          [
+            "Is endogenous or infused VIII present during emicizumab therapy?",
+            "Validated bovine-reagent chromogenic VIII assay",
+            "Species of assay components"
+          ],
+          [
+            "Is a neutralizing VIII inhibitor present during therapy?",
+            "Validated bovine chromogenic Bethesda assay",
+            "Activity and inhibitor titer use different units"
+          ]
+        ]
+      },
+      {
+        "title": "Compare reaction designs",
+        "body": "A chromogenic VIII method assesses how effectively activated VIII supports IXa in generating Xa. The generated Xa acts on a chromogenic substrate. Within the assay range, more functional VIII generally produces more Xa and more color. This direction differs from a residual-Xa heparin assay. Some mild hemophilia A variants yield discrepant one-stage and chromogenic results even without a circulating inhibitor. A convincing bleeding history deserves follow-up when one method appears ordinary."
+      },
+      {
+        "title": "Account for a factor mimic",
+        "body": "Emicizumab brings activated IX and X together and can shorten aPTT markedly. A routine one-stage VIII activity can appear extremely high without restoration of native factor VIII. Human-reagent chromogenic methods can also respond to the drug. Validated bovine-reagent methods insensitive to emicizumab can address native or infused VIII activity. For an inhibitor question, a bovine chromogenic Bethesda endpoint can avoid false reassurance from a clot-based assay. Drug interference can persist for months after discontinuation."
+      }
+    ],
+    "sources": [
+      [
+        "ARUP · Factor VIII and IX deficiency",
+        "https://arupconsult.com/content/hemophilia"
+      ],
+      [
+        "MASAC · Emicizumab testing considerations",
+        "https://www.hemophilia.org/sites/default/files/document/files/268_Emicizumab.pdf#page=6"
+      ],
+      [
+        "One-stage and chromogenic factor activity assays",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6916414/"
+      ],
+      [
+        "Mild hemophilia · Diagnostic recommendations",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6214819/"
+      ],
+      [
+        "FDA · Hemlibra prescribing information, sections 5.4 and 7.2",
+        "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761083s020lbl.pdf"
+      ],
+      [
+        "International recommendations for acquired hemophilia A",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7327664/"
+      ]
+    ],
+    "example": {
+      "prompt": "An untreated patient’s corrected one-stage VIII activities rise from 12 to 27 to 44 IU/dL across increasing dilutions. A local procedure requires close agreement. Should 44 be reported as the definitive activity?",
+      "solution": "No. The sequence indicates poor agreement. Review the calibration and dilution records, medication history and possible inhibitors. A suitable alternative assay may clarify the discrepancy."
+    },
+    "recall": {
+      "prompt": "Why is a request for “chromogenic VIII” incomplete during emicizumab therapy?",
+      "solution": "The species of the reagents determines whether the drug contributes to the reaction. Verify the assay design and whether the request concerns factor activity or inhibitor titer."
+    },
+    "buildsOn": "heme-coagulation"
+  }
+]

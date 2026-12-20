@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from 'react'
 import { areas, guide, lessonMap } from '../core/library'
 import { decks, drillSet, matchesAnswer, startDrills, type Deck, type Exercise } from '../core/drills'
-import { defaultPlan } from '../core/plan'
+import { defaultPlan, focusLabel } from '../core/plan'
 import { useApp } from '../core/context'
 import { SubjectIcon, Sources } from '../components/Common'
 import {
@@ -31,15 +31,17 @@ export function Tools({ due = false }: { due?: boolean }) {
     const { due: ready, selected } = drillSet(k, area, plan, profile.drills, now)
     if (due && !ready.length) return null
     const Icon = icons[i]
-    const summary = ready.length
-      ? ready.length + ' due'
-      : i === 0
-        ? 'Explain it from memory'
-        : i === 1
-          ? 'Work through the numbers'
-          : 'Recall exam values'
+    const summary = !selected.length
+      ? 'Choose another subject'
+      : ready.length
+        ? ready.length + ' due'
+        : i === 0
+          ? 'Explain it from memory'
+          : i === 1
+            ? 'Work through the numbers'
+            : 'Recall exam values'
     return (
-      <button className="line" key={k} onClick={() => drill(k, selected.length ? area : '')}>
+      <button className="line" key={k} onClick={() => drill(k, area)}>
         <Icon size={19} />
         <span className="grow">
           {k}
@@ -342,19 +344,16 @@ export function Drills({
               {['Focus', '', ...subjectOptions, ...(totalDue ? ['Due'] : [])].map((a) => (
                 <button key={a} aria-pressed={area === a} onClick={() => select(a)}>
                   {a === 'Focus'
-                    ? 'My sections'
+                    ? plan.topics.length
+                      ? 'My topics'
+                      : 'My sections'
                     : a === 'Due'
                       ? 'Due now · ' + totalDue
                       : a || 'All subjects'}
                 </button>
               ))}
             </div>
-            {area === 'Focus' && (
-              <p>
-                {plan.subjects.filter((a) => subjectOptions.includes(a)).join(' · ')}
-                {plan.topics.length ? ' · Filtered by topic' : ''}
-              </p>
-            )}
+            {area === 'Focus' && <p>{focusLabel(plan)}</p>}
             <small>
               {selected.length
                 ? selected.length + ' available · ' + due.length + ' due · ' + unseen.length + ' new'

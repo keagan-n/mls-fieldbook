@@ -1,4 +1,4 @@
-import { validPlan } from './plan'
+import { validPlan, validTopics } from './plan'
 import { drillById } from './drills'
 import { areas, byId, lessonMap, secondsPerCase } from './library'
 import { emptyProfile, reasons, type Profile, type Session, type Item } from './study'
@@ -58,6 +58,7 @@ function validSession(s: Session) {
       !v.subjects.length ||
       !v.subjects.every((a) => areas.includes(a)) ||
       new Set(v.subjects).size !== v.subjects.length ||
+      (v.topics !== undefined && !validTopics(v.subjects, v.topics)) ||
       (s.phase !== 'done' && s.index !== s.items.length - 1)
     )
       return false
@@ -112,6 +113,10 @@ export function parseProfile(raw: string): Profile {
         ))) &&
     Array.isArray(p.read) &&
     p.read.every((id) => lessonMap.has(id)) &&
+    (p.readingList === undefined ||
+      (Array.isArray(p.readingList) &&
+        new Set(p.readingList).size === p.readingList.length &&
+        p.readingList.every((id) => lessonMap.has(id)))) &&
     (p.recallFirst === undefined || typeof p.recallFirst === 'boolean') &&
     (p.reading === undefined ||
       (p.reading &&

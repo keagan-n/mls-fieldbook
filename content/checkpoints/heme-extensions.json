@@ -1,0 +1,338 @@
+[
+  {
+    "id": "HEZ001",
+    "area": "Hematology",
+    "topic": "Reconciling mobility",
+    "lessonId": "heme-separation",
+    "level": "Application",
+    "stem": "The alkaline plate shows one S-region band and no A band. Acid citrate agar shows both an S band and an A-position band. The teaching sample contains exactly two of the listed hemoglobins. Which combination explains the apparent new A-position band?",
+    "options": [
+      "S with D",
+      "A with S",
+      "S with C",
+      "D with G"
+    ],
+    "why": [
+      "Both share the alkaline S region. D moves with A on acid agar while S separates.",
+      "A would have appeared separately on the alkaline plate.",
+      "C occupies another region on the alkaline plate.",
+      "Both would coincide with A on acid agar, leaving no acid S band."
+    ],
+    "sources": [
+      [
+        "Interpreting hemoglobin electrophoresis patterns",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5611952/"
+      ]
+    ]
+  },
+  {
+    "id": "HEZ002",
+    "area": "Hematology",
+    "topic": "Reconstructing overlap",
+    "lessonId": "heme-separation",
+    "level": "Challenge",
+    "stem": "A known two-component HPLC window accounts for 30% of reportable area. A validated resolving method gives an E-to-A2 area ratio of 9 to 1 within that window. Assume comparable responses and no other contributors. Which composition fits?",
+    "options": [
+      "27% E and 3% A2",
+      "29% E and 1% A2",
+      "9% E and 1% A2",
+      "3% E and 27% A2"
+    ],
+    "why": [
+      "Ten equal shares divide 30%. One share is 3% and nine shares are 27%.",
+      "This would produce a 29-to-1 ratio.",
+      "The ratio fits but these two percentages account for only 10% of total area.",
+      "The proposed proportions reverse the identified ratio."
+    ],
+    "sources": [
+      [
+        "Italian Society of Thalassemia and Haemoglobinopathies · Diagnostic methods",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9501618/"
+      ],
+      [
+        "Comparison of two hemoglobin separation platforms",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5641806/"
+      ],
+      [
+        "Cation exchange HPLC in hemoglobinopathies",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4921438/"
+      ]
+    ]
+  },
+  {
+    "id": "HEZ003",
+    "area": "Hematology",
+    "topic": "Comparing mechanisms",
+    "lessonId": "heme-membrane",
+    "level": "Application",
+    "stem": "Two model erythrocytes start with identical membrane area. Cell X loses water without membrane loss. Cell Y sheds membrane with minimal change in volume. Which prediction best differentiates the two?",
+    "options": [
+      "X tolerates more added water than Y",
+      "Y tolerates more added water than X",
+      "The cells have equal swelling capacity",
+      "Both must rupture at the control osmolality"
+    ],
+    "why": [
+      "Dehydration leaves extra swelling capacity. Membrane shedding limits it.",
+      "Less membrane at similar volume reduces reserve.",
+      "Their starting areas matched, but their final area-to-volume ratios differ.",
+      "Changing cell geometry alters the expected osmotic response."
+    ],
+    "sources": [
+      [
+        "ASH · Inherited hemolytic anemia",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6245988/"
+      ],
+      [
+        "Disorders of erythrocyte volume homeostasis",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4435826/"
+      ]
+    ]
+  },
+  {
+    "id": "HEZ004",
+    "area": "Hematology",
+    "topic": "Membrane phenotype discordance",
+    "lessonId": "heme-membrane",
+    "level": "Challenge",
+    "stem": "An infant has familial hemolysis, severe microcytosis, fragments and numerous elliptocytes. EMA fluorescence is reduced even with well-matched controls. Which interpretation best reconciles the findings?",
+    "options": [
+      "Consider hereditary pyropoikilocytosis",
+      "Confirm uncomplicated spherocytosis from EMA",
+      "Exclude a membrane disorder from the cell size",
+      "Report an isolated band 3 deletion from EMA"
+    ],
+    "why": [
+      "A severe elliptocytic membrane disorder can produce fragmentation, very small cells and reduced EMA binding. Review specialized membrane studies.",
+      "Reduced fluorescence can occur in more than one membrane disorder. The dominant film pattern warrants attention.",
+      "Fragmentation and microcytosis can be prominent in a severe membrane phenotype.",
+      "A reduced binding signal does not identify a specific genetic lesion."
+    ],
+    "sources": [
+      [
+        "Erythrocyte membrane abnormalities and differential diagnosis",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4155395/"
+      ],
+      [
+        "Diagnostic protocol for hereditary spherocytosis",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC8649336/"
+      ],
+      [
+        "Control cell size and EMA testing in infants",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4488455/"
+      ]
+    ]
+  },
+  {
+    "id": "HEZ005",
+    "area": "Hematology",
+    "topic": "Related donor evaluation",
+    "lessonId": "heme-aplasia",
+    "level": "Application",
+    "stem": "A patient with apparently acquired marrow failure has a sibling being considered as a stem cell donor. New family records reveal childhood cytopenias in several relatives. What issue now deserves priority?",
+    "options": [
+      "Possible shared inherited marrow failure",
+      "Whether normal appearance excludes familial disease",
+      "Whether the sibling has the same acquired PNH clone",
+      "Whether the patient’s marrow cellularity predicts the sibling’s"
+    ],
+    "why": [
+      "A germline disorder may affect both patient and related donor even without striking external features.",
+      "Physical findings can be subtle or absent and cannot clear a relative alone.",
+      "An acquired clone in one patient does not ordinarily indicate inheritance of that clone.",
+      "Cellularity in one person cannot establish donor suitability in another."
+    ],
+    "sources": [
+      [
+        "Blood Advances · Diagnosing aplastic anemia",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC8270669/"
+      ],
+      [
+        "Clinical approach to marrow failure",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11292739/"
+      ]
+    ]
+  },
+  {
+    "id": "HEZ006",
+    "area": "Hematology",
+    "topic": "Auditing the severity label",
+    "lessonId": "heme-aplasia",
+    "level": "Challenge",
+    "stem": "Each row represents confirmed aplastic anemia with marrow cellularity 15%. Which record qualifies as very severe under the modified criteria with automated absolute reticulocytes?",
+    "options": [
+      "Record C",
+      "Record A",
+      "Record B",
+      "Record D"
+    ],
+    "why": [
+      "ANC of 180 is below 200/µL and platelets of 12,000 are below 20,000/µL. Severe criteria and the very severe ANC criterion are satisfied.",
+      "ANC is very low but the other peripheral criteria are absent.",
+      "ANC exactly 200/µL is not below 200. Severe criteria are met.",
+      "This ANC meets the severe cutoff but is above the very severe boundary."
+    ],
+    "sources": [
+      [
+        "Consensus recommendations for severe aplastic anemia",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11331724/"
+      ],
+      [
+        "ASH 2026 · Severe acquired aplastic anemia",
+        "https://www.hematology.org/-/media/hematology/files/clinicians/guidelines/final-aplastic-anemia-visual-summary-0204.pdf#page=1"
+      ]
+    ],
+    "table": [
+      [
+        "Record",
+        "ANC/µL",
+        "Platelets/µL",
+        "Reticulocytes/µL"
+      ],
+      [
+        "A",
+        "100",
+        "35,000",
+        "80,000"
+      ],
+      [
+        "B",
+        "200",
+        "14,000",
+        "30,000"
+      ],
+      [
+        "C",
+        "180",
+        "12,000",
+        "70,000"
+      ],
+      [
+        "D",
+        "310",
+        "10,000",
+        "22,000"
+      ]
+    ]
+  },
+  {
+    "id": "HEZ007",
+    "area": "Hematology",
+    "topic": "Interpreting exceptions",
+    "lessonId": "heme-nodal",
+    "level": "Application",
+    "stem": "Crowded follicles lack polarization and have thin mantles. Center cells express CD10 and BCL6, but BCL2 is negative with satisfactory controls. Which conclusion best manages the discordance?",
+    "options": [
+      "Continue integrated assessment for follicular lymphoma",
+      "Release a reactive diagnosis from BCL2 negativity alone",
+      "Diagnose follicular lymphoma from CD10 and BCL6 alone",
+      "Treat the result as failed staining despite the controls"
+    ],
+    "why": [
+      "Some variants lack BCL2 expression. Concerning architecture still merits additional evaluation.",
+      "Negative center staining is compatible with reactive tissue but cannot override all other evidence.",
+      "Reactive germinal centers can express both markers.",
+      "A biologically negative result is possible with satisfactory controls."
+    ],
+    "sources": [
+      [
+        "Follicular lymphoma · Diagnostic pathology review",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC8743801/"
+      ],
+      [
+        "Immunohistochemistry in lymphoma diagnosis",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9057666/"
+      ]
+    ]
+  },
+  {
+    "id": "HEZ008",
+    "area": "Hematology",
+    "topic": "Mapping the abnormal population",
+    "lessonId": "heme-nodal",
+    "level": "Challenge",
+    "stem": "A node shows diffuse sheets of large CD20-positive, strongly PAX5-positive cells. CD30 stains only scattered activated cells outside these sheets. Which interpretation should direct the next workup?",
+    "options": [
+      "Characterize the diffuse large B-cell population",
+      "Assign classic Hodgkin lymphoma from the CD30 stain",
+      "Diagnose reactive follicles from scattered activated cells",
+      "Call a MYC/BCL2-rearranged lymphoma from B-lineage stains"
+    ],
+    "why": [
+      "The dominant abnormal cells show B-lineage differentiation. Correlate their morphology and genetics.",
+      "The CD30-positive cells are separate from the atypical sheets.",
+      "The dominant pattern is diffuse architectural replacement.",
+      "The lineage markers do not supply rearrangement evidence."
+    ],
+    "sources": [
+      [
+        "Immunohistochemistry in lymphoma diagnosis",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9057666/"
+      ],
+      [
+        "WHO fifth edition · Lymphoid neoplasms",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9214472/"
+      ]
+    ]
+  },
+  {
+    "id": "HEZ009",
+    "area": "Hematology",
+    "topic": "Medication history window",
+    "lessonId": "heme-factor-assays",
+    "level": "Application",
+    "stem": "An outside record shows the last emicizumab dose ten weeks ago. The current medication list omits it. One-stage VIII appears much higher than an insensitive bovine chromogenic method. Which response is justified?",
+    "options": [
+      "Investigate residual drug interference",
+      "Exclude interference because dosing stopped",
+      "Assume the bovine result measures residual drug",
+      "Use the shorter clot time to confirm genetic recovery"
+    ],
+    "why": [
+      "The prescribing information warns that assay interference may persist for up to six months after the last dose.",
+      "Stopping injections does not immediately eliminate circulating drug.",
+      "The specified bovine method is designed to avoid that contribution.",
+      "A drug-sensitive endpoint cannot establish restoration of inherited factor production."
+    ],
+    "sources": [
+      [
+        "FDA · Hemlibra prescribing information, sections 5.4 and 7.2",
+        "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761083s020lbl.pdf"
+      ],
+      [
+        "ARUP · Factor VIII and IX deficiency",
+        "https://arupconsult.com/content/hemophilia"
+      ]
+    ]
+  },
+  {
+    "id": "HEZ010",
+    "area": "Hematology",
+    "topic": "Opposing Xa signals",
+    "lessonId": "heme-factor-assays",
+    "level": "Challenge",
+    "stem": "One chromogenic method measures generated Xa in a VIII-dependent reaction. A second measures residual Xa after inhibition by heparin with antithrombin. Both raw color signals rise within valid calibration ranges. What changes do the curves imply?",
+    "options": [
+      "Higher VIII activity and lower heparin activity",
+      "Higher VIII activity and higher heparin activity",
+      "Lower VIII activity and lower heparin activity",
+      "Lower VIII activity and higher heparin activity"
+    ],
+    "why": [
+      "More generated Xa indicates stronger cofactor activity. More residual Xa indicates less inhibition.",
+      "Higher heparin activity leaves less residual Xa to generate color.",
+      "Lower VIII activity would decrease Xa generation in the first method.",
+      "Both proposed changes would reduce the raw signals."
+    ],
+    "sources": [
+      [
+        "One-stage and chromogenic factor activity assays",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6916414/"
+      ],
+      [
+        "Anti-Xa heparin monitoring protocol",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC8530446/"
+      ]
+    ]
+  }
+]

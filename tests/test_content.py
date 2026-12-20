@@ -83,7 +83,34 @@ class Curriculum(unittest.TestCase):
                     self.assertGreaterEqual(levels["Application"], 2)
                     self.assertGreaterEqual(levels["Challenge"], 2)
                     self.assertGreaterEqual(n["checkpoint"], 2)
-                    self.assertGreaterEqual(n["amt"], 1)
+                    # The fixed AMT rehearsal covers the original core. Extension
+                    # lessons expand practice without altering the timed forms.
+                    if "buildsOn" in l:
+                        self.assertGreaterEqual(n["study"], 8)
+                        self.assertFalse(l["cases"])
+                    else:
+                        self.assertGreaterEqual(n["amt"], 1)
+
+    def test_extensions_link_to_core_lessons(self):
+        for subject in AREAS[:3]:
+            chapters = [l for l in self.bundle["lessons"] if l["area"] == subject]
+            self.assertGreaterEqual(len(chapters), 30)
+            self.assertGreaterEqual(sum("buildsOn" in l for l in chapters), 5)
+            self.assertGreaterEqual(sum("buildsOn" not in l for l in chapters), 25)
+        core = next(l for l in self.bundle["lessons"] if l["id"] == "chem-acid")
+        child = {**core, "cases": [], "id": "chem-extra", "buildsOn": "chem-acid"}
+        index_lessons([core, child])
+        for fields in [
+            {"buildsOn": "missing"},
+            {"buildsOn": "chem-extra"},
+            {"area": "Hematology"},
+            {"buildsOn": None},
+        ]:
+            with self.assertRaises(ValueError):
+                index_lessons([core, {**child, **fields}])
+        grandchild = {**child, "id": "chem-extra-more", "buildsOn": "chem-extra"}
+        with self.assertRaises(ValueError):
+            index_lessons([core, child, grandchild])
 
     def test_clinical_editorial_checks(self):
         for q in self.bank.values():

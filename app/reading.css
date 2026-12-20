@@ -1,0 +1,264 @@
+.reading-shelf {
+  margin-top: 28px;
+  padding-top: 17px;
+  border-top: 1px solid var(--line);
+}
+.reading-shelf + .start-hint {
+  margin-top: 10px;
+}
+.shelf-label h2 {
+  margin: 0;
+  font-size: 18px;
+  line-height: 1.3;
+  letter-spacing: -0.035em;
+}
+.shelf-label > svg {
+  color: var(--purple);
+}
+.shelf-label small {
+  margin-left: 5px;
+  font-size: 14px;
+  font-weight: 450;
+}
+.shelf-commands,
+.reader-list-buttons {
+  gap: 22px;
+}
+.shelf-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(260px, 100%), 1fr));
+  gap: 12px;
+  margin: 14px 0 18px;
+}
+.shelf-cards button {
+  border-radius: 13px;
+  background: white;
+  border: 1px solid var(--line);
+  padding: 14px;
+  text-align: left;
+  gap: 12px;
+}
+.shelf-cards button:hover {
+  color: var(--purple);
+  background: #faf8ff;
+  border-color: #c4b9ee;
+}
+.shelf-cards .symbol,
+.list-detail .symbol {
+  width: 36px;
+  height: 36px;
+  flex: none;
+  border-radius: 10px;
+}
+.shelf-cards .symbol svg {
+  width: 19px;
+}
+.shelf-cards strong,
+.list-detail strong {
+  display: block;
+  line-height: 1.35;
+  font-size: 15px;
+  font-weight: 620;
+}
+.shelf-cards small,
+.list-detail small {
+  display: block;
+  margin: 0 0 2px;
+  font-size: 13px;
+  font-weight: 480;
+}
+.shelf-commands button,
+.reader-list-buttons button,
+.save-lesson,
+.lesson-tools button.text {
+  white-space: nowrap;
+}
+.lesson-tools {
+  gap: 22px;
+}
+.topic-scroll label:has(input:disabled) {
+  background: #f4f4f9;
+  color: #636074;
+  cursor: default;
+}
+.topic-scroll label input:disabled {
+  cursor: default;
+}
+dialog:has(.list-detail) {
+  width: min(680px, 94%);
+  padding: 26px 30px;
+}
+dialog:has(.list-detail) h2 {
+  margin: 0;
+  letter-spacing: -0.03em;
+}
+.list-detail p {
+  color: var(--muted);
+  margin: 12px 0 15px;
+}
+.list-detail ol {
+  padding: 2px;
+  list-style: none;
+  max-height: min(59vh, 530px);
+  overflow: auto;
+  overscroll-behavior: contain;
+  margin: 0;
+  border-block: 1px solid var(--line);
+}
+.list-detail li {
+  padding: 6px 0;
+  gap: 6px;
+}
+.list-detail li + li {
+  border-top: 1px solid var(--line);
+}
+.list-position {
+  color: var(--muted);
+  min-width: 24px;
+  text-align: center;
+  font-variant-numeric: tabular-nums;
+  font-size: 14px;
+}
+.list-detail button.open-listed {
+  padding: 9px;
+  text-align: left;
+  justify-content: flex-start;
+}
+.list-detail .open-listed small {
+  margin: 3px 0 0;
+}
+.list-edit {
+  gap: 3px;
+}
+.list-edit button {
+  padding: 8px;
+  color: var(--muted);
+}
+.list-edit button:hover {
+  color: var(--purple);
+}
+.list-edit button:disabled {
+  background: none;
+  color: #bbbace;
+}
+.list-footer {
+  padding-top: 20px;
+}
+.list-footer .primary {
+  min-width: 100px;
+  margin: 0;
+}
+.chapter-toolbar,
+.related-lessons .row,
+.reader-list-row {
+  flex-wrap: wrap;
+}
+.chapter-toolbar small {
+  margin-right: auto;
+}
+.chapter-toolbar {
+  gap: 12px 22px;
+}
+button.save-lesson[aria-pressed='true'] {
+  background: none;
+  color: #176454;
+}
+.save-linked {
+  padding: 10px 0;
+  border-top: 1px solid var(--line);
+  font-size: 14px;
+  color: var(--muted);
+}
+.reader-list-row {
+  padding-top: 20px;
+  margin-top: 22px;
+  border-top: 1px solid var(--line);
+}
+.related-lessons .row > button:first-child {
+  text-align: left;
+}
+.continuous .actions .save-lesson {
+  margin-left: auto;
+  margin-right: 12px;
+  flex: none;
+}
+@media (max-width: 740px) {
+  .continuous .actions .save-lesson {
+    margin-right: 2px;
+  }
+  .shelf-label small {
+    display: none;
+  }
+  .shelf-label h2 {
+    font-size: 16px;
+  }
+  .shelf-label,
+  .shelf-commands {
+    gap: 8px;
+  }
+  .shelf-commands button.text {
+    font-size: 13px;
+  }
+  .shelf-head {
+    flex-wrap: wrap;
+  }
+  .lesson-tools {
+    gap: 10px;
+  }
+  .lesson-tools button.text,
+  .lesson-tools .calc summary,
+  .continuous .tools > small {
+    font-size: 13px;
+  }
+  .reading-shelf {
+    margin-top: 22px;
+  }
+  dialog:has(.list-detail) {
+    padding: 20px 16px;
+  }
+  .list-detail .symbol,
+  .list-position {
+    display: none;
+  }
+  .list-edit {
+    gap: 0;
+  }
+  .list-edit button {
+    padding: 7px;
+  }
+  .list-detail button.open-listed {
+    padding-left: 2px;
+    font-size: 14px;
+  }
+  .list-detail .open-listed strong {
+    font-size: 14px;
+  }
+  .chapter-toolbar {
+    gap: 5px 14px;
+  }
+  .chapter-toolbar small {
+    width: 100%;
+  }
+  .workspace .row.tools {
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+  .reader-list-buttons {
+    gap: 13px;
+  }
+}
+@media (max-width: 480px) {
+  .continuous .actions:has(.read-linked) {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    gap: 3px 12px;
+    padding: 8px 0;
+  }
+  .continuous .actions .save-lesson {
+    margin-left: 0;
+  }
+  .continuous .actions .primary {
+    grid-column: 2;
+    grid-row: 1 / span 2;
+  }
+}

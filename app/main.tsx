@@ -4,6 +4,8 @@ import { useEffect, useMemo, useRef, useState } from 'react'
 import '@fontsource-variable/dm-sans/index.css'
 import './style.css'
 import './study.css'
+import './topics.css'
+import './reading.css'
 import { Context, pages, selection, type Page, type Fieldbook } from './core/context'
 import { createSession, summarize, transition, checked, type Session, type Profile } from './core/study'
 import { startPractice, continuePractice } from './core/adaptive'
@@ -325,7 +327,7 @@ function App() {
             ) : page === 'Tools' ? (
               <section className="sub">
                 <h1>Study tools</h1>
-                <p>Practice a skill in your selected sections, or choose a different subject.</p>
+                <p>Practice a skill with your Study selections, or choose another subject.</p>
                 <Tools />
               </section>
             ) : null}

@@ -200,9 +200,10 @@ export function Progress() {
   const { profile, history, showResults, focus, drill, now, learn, continuous, start } = useApp()
   const plan = profile.plan ?? defaultPlan()
   const [expanded, expand] = useState(false)
+  const rank = (id: string, area: string) =>
+    plan.topics.includes(id) ? 2 : Number(plan.subjects.includes(area))
   const weak = weakTopics(profile).sort(
-    (a, b) =>
-      Number(plan.subjects.includes(b.lesson.area)) - Number(plan.subjects.includes(a.lesson.area)),
+    (a, b) => rank(b.lesson.id, b.lesson.area) - rank(a.lesson.id, a.lesson.area),
   )
   const available = freshCases(plan, history, now)
   const checks = Math.min(10, new Set(available.map((c) => c.lessonId)).size)
@@ -232,7 +233,7 @@ export function Progress() {
       {weak.length > 0 && (
         <section className="weak-lessons">
           <h2>What to revisit</h2>
-          <p>Recent misses and unsure answers, with your selected sections first.</p>
+          <p>Recent misses and unsure answers, with your study selections first.</p>
           {(expanded ? weak : weak.slice(0, 5)).map(({ lesson: l, missed, unsure, exercises }) => (
             <div className="row" key={l.id}>
               <SubjectIcon area={l.area} />

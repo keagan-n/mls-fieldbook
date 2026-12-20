@@ -14,7 +14,9 @@ import {
   type Action,
 } from '../core/study'
 import { priorities } from '../core/plan'
-import { continuePractice, lessonStep, nextLesson, LESSON_RUN } from '../core/adaptive'
+import { ReadingList, SaveLesson } from './ReadingList'
+import { followingLesson } from '../core/reading'
+import { continuePractice, lessonStep, LESSON_RUN } from '../core/adaptive'
 
 import { Calc } from '../components/Calculator'
 function Notes({ id }: { id: string }) {
@@ -135,19 +137,21 @@ function Timing({ s }: { s: Session }) {
 function RevisitTopics({ s }: { s: Session }) {
   const { focus, learn, profile } = useApp()
   const important = profile.plan?.subjects ?? priorities
+  const topics = profile.plan?.topics ?? []
   const needs = new Map<string, number>()
   for (const i of s.items) {
     if (i.pick === 0 && !i.unsure) continue
     const { lessonId } = getCase(i.id)
     needs.set(lessonId, (needs.get(lessonId) ?? 0) + 1)
   }
-  const rank = (id: string) => Number(important.includes(lessonMap.get(id)!.area))
+  const rank = (id: string) =>
+    topics.includes(id) ? 2 : Number(important.includes(lessonMap.get(id)!.area))
   const top = [...needs].sort(([a, x], [b, y]) => rank(b) - rank(a) || y - x).slice(0, 3)
   if (!top.length) return null
   return (
     <section className="next-topics">
       <h2>What to revisit</h2>
-      <p>Missed, unsure or unanswered cases, with your focus subjects first.</p>
+      <p>Missed, unsure or unanswered cases, with your study selections first.</p>
       {top.map(([id, n]) => {
         const l = lessonMap.get(id)!
         return (
@@ -298,13 +302,17 @@ export function Results({ s, exit }: { s: Session; exit: () => void }) {
 function QuickFeedback({ item }: { item: Item }) {
   const key = useRef<HTMLDivElement>(null)
   useEffect(() => {
-    const box = key.current?.getBoundingClientRect()
-    if (box && box.bottom > window.innerHeight - 110) {
-      window.scrollBy({
-        top: Math.min(box.top - 80, box.bottom - window.innerHeight + 110),
-        behavior: 'instant',
-      })
-    }
+    // Wait for question navigation to reset the scroll position, then keep
+    // the answer and its explanation clear of the sticky action buttons.
+    const frame = requestAnimationFrame(() => {
+      const box = key.current?.getBoundingClientRect()
+      if (!box) return
+      const toolbar = key.current?.closest('main')?.querySelector('.actions')?.getBoundingClientRect()
+      const bottom = Math.min(window.innerHeight, toolbar?.top ?? Infinity) - 20
+      const offset = Math.min(box.top - 24, box.bottom - bottom)
+      if (offset > 0) window.scrollBy({ top: offset, behavior: 'instant' })
+    })
+    return () => cancelAnimationFrame(frame)
   }, [item.id])
   const q = getCase(item.id),
     choice = item.pick!
@@ -366,7 +374,9 @@ export function Practice({ exit }: { exit: () => void }) {
     feedback = phase === 'feedback',
     timed = !!deadline
   const step = lessonStep(s)
-  const next = step?.complete ? nextLesson(step.id, s.stream!.subjects) : undefined
+  const next = step?.complete
+    ? followingLesson(profile, step.id, s.stream!.subjects, s.stream!.topics)
+    : undefined
   const canAnswer = !!item && !feedback && (timed || item.revealed)
   function send(action: Action) {
     const at = Date.now()
@@ -522,7 +532,16 @@ export function Practice({ exit }: { exit: () => void }) {
                   remaining case
                 </small>
               )}
-              {!(timed && s.target === 'AMT') && <Calc key={item.id} />}
+              {!timed && (
+                <div className="row lesson-tools">
+                  <ReadingList
+                    place="practice"
+                    currentLesson={feedback ? getCase(item.id).lessonId : undefined}
+                  />
+                  <Calc key={item.id} />
+                </div>
+              )}
+              {timed && s.target !== 'AMT' && <Calc key={item.id} />}
             </div>
             <Stem id={item.id} />
             {feedback && !s.stream ? (
@@ -567,6 +586,12 @@ export function Practice({ exit }: { exit: () => void }) {
               ))
             )}
             {feedback && s.stream && <QuickFeedback key={index} item={item} />}
+            {feedback && !timed && !s.stream && (
+              <div className="row spread save-linked">
+                <span>{lessonMap.get(getCase(item.id).lessonId)?.title}</span>
+                <SaveLesson id={getCase(item.id).lessonId} />
+              </div>
+            )}
             {next && (
               <div className="lesson-ready row spread">
                 <div className="grow">
@@ -590,10 +615,16 @@ export function Practice({ exit }: { exit: () => void }) {
                     I’m unsure
                   </label>
                 ) : s.stream ? (
-                  <button className="text read-linked" onClick={() => learn(getCase(item.id).lessonId)}>
-                    <Book size={17} />
-                    Read lesson<span> · {lessonMap.get(getCase(item.id).lessonId)?.title}</span>
-                  </button>
+                  <>
+                    <button
+                      className="text read-linked"
+                      onClick={() => learn(getCase(item.id).lessonId)}
+                    >
+                      <Book size={17} />
+                      Read lesson<span> · {lessonMap.get(getCase(item.id).lessonId)?.title}</span>
+                    </button>
+                    <SaveLesson id={getCase(item.id).lessonId} />
+                  </>
                 ) : (
                   <small>
                     {timed

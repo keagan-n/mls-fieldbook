@@ -18,6 +18,8 @@ Every item should test one defensible best answer under the conditions given. Di
 
 Each file is a UTF-8 JSON array. Use stable case IDs, exact area names and HTTPS references as title and URL pairs. The first row of each optional table contains headings. The first option is the key in source. Keep all four rationales in the same order as their options. The renderer permutes presentation order for each attempt and stores the original option index. Avoid references to answer letters in a rationale. Keep a case ID tied to the same learning task and answer semantics across releases. Plan a profile migration before removing or reusing IDs.
 
+An advanced lesson uses `buildsOn` to point to a core lesson in the same subject and an empty `cases` array. This creates two-way links in the reader and preserves the full mock forms. The three priority subjects have at least eight regular cases and two delayed checks for each advanced lesson. Refresh [the lesson index](lessons.md) with `python3 -m tools.catalog` after editing. Use `npm run check` to validate the generated index and packaged content.
+
 A lesson is a teaching unit. A case is a scored attempt. Recall prompts, calculation exercises and exam range checks have separate histories. Add calculation generators in `app/core/calculations.ts` and reference exercises in `app/core/intervals.ts`. Each exercise needs a corresponding lesson. Add independent test calculations with explicit units and demonstrated rounding.
 
 ## Review checklist

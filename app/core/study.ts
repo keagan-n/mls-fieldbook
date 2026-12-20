@@ -22,7 +22,7 @@ export type Item = {
   elapsed?: number
   reason?: Reason
 }
-export type Stream = { subjects: string[]; lessonId?: string; lessonStart?: number }
+export type Stream = { subjects: string[]; topics?: string[]; lessonId?: string; lessonStart?: number }
 export type Attempt = { id: string; pick: number; at: number; mode: Mode; unsure: boolean }
 export type Session = {
   title: string
@@ -49,6 +49,7 @@ export type Profile = {
   recent: Session[]
   saved: string[]
   read: string[]
+  readingList?: string[]
   lastLesson?: string
   notes: Record<string, Note>
   drills?: DrillAttempt[]

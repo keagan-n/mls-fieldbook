@@ -1,0 +1,427 @@
+[
+  {
+    "id": "chem-gestational",
+    "title": "Glucose testing during and after pregnancy",
+    "area": "Chemistry",
+    "buildsOn": "chem-glucose",
+    "objective": "Choose the correct glucose thresholds from the load, collection time and stage of pregnancy, then explain what the result establishes.",
+    "cases": [],
+    "sections": [
+      {
+        "title": "Start with the order",
+        "body": "A one-hour glucose of 148 mg/dL could trigger a second test or sit comfortably below a diagnostic cutoff. Find the glucose dose before looking at the number. Check whether the patient is pregnant, how far along they are, whether a fast was required and which timed specimens arrived.\n\nThese strategies apply to routine gestational diabetes testing at 24–28 weeks in a patient without known diabetes. Earlier assessment for previously unrecognized diabetes is a different question. Applying the late-pregnancy thresholds in the first trimester can misclassify a result."
+      },
+      {
+        "title": "Separate the screen from the diagnostic series",
+        "body": "In a two-step program, the initial 50 g challenge uses a single one-hour sample. Fasting is unnecessary for that screen. Programs select a threshold, commonly 130, 135 or 140 mg/dL. A positive screen prompts the diagnostic series under that protocol. It contributes no values to the count of abnormal results in the diagnostic series.\n\nDiagnostic oral glucose tolerance tests (OGTTs) use fasting plasma glucose and timed postload samples. Check that the overnight fast lasted at least eight hours. Carbohydrate restriction in the preceding days may elevate a postload result. Standard preparation includes at least 150 g of carbohydrate per day for three days."
+      },
+      {
+        "title": "Count results at or above the threshold",
+        "body": "The table uses venous plasma glucose in mg/dL. With the one-step 75 g strategy, any one value at or above its threshold meets the criterion. A common 100 g protocol requires two qualifying values. Some programs use different limits or act on a single abnormal value. Identify the stated rule before counting.\n\nA missing time point cannot be assumed normal. For a borderline series, decide whether the absent result could change the classification and flag an incomplete test under laboratory policy.",
+        "table": [
+          [
+            "Diagnostic test",
+            "Fasting",
+            "1 h",
+            "2 h",
+            "3 h"
+          ],
+          [
+            "75 g, one step",
+            "92",
+            "180",
+            "153",
+            "No sample"
+          ],
+          [
+            "100 g, Carpenter–Coustan",
+            "95",
+            "180",
+            "155",
+            "140"
+          ],
+          [
+            "100 g, National Diabetes Data Group",
+            "105",
+            "190",
+            "165",
+            "145"
+          ]
+        ]
+      },
+      {
+        "title": "Reset the criteria after delivery",
+        "body": "After gestational diabetes, a fasting 75 g OGTT at 4–12 weeks postpartum evaluates persistent dysglycemia using nonpregnancy criteria. Increased red cell turnover and delivery blood loss can lower A1C and obscure recent hyperglycemia.\n\nThe two-hour result may identify impaired glucose tolerance when the fasting result is normal. In an asymptomatic person without unequivocal hyperglycemia, an isolated diabetes-range result needs confirmation.",
+        "table": [
+          [
+            "Postpartum plasma glucose",
+            "Fasting (mg/dL)",
+            "2 h after 75 g (mg/dL)"
+          ],
+          [
+            "Below prediabetes range",
+            "<100",
+            "<140"
+          ],
+          [
+            "Prediabetes range",
+            "100–125",
+            "140–199"
+          ],
+          [
+            "Diabetes range",
+            "≥126",
+            "≥200"
+          ]
+        ]
+      }
+    ],
+    "example": {
+      "prompt": "A 50 g screen at 26 weeks is positive at 146 mg/dL. The subsequent 100 g results are 94, 180, 154 and 139 mg/dL in order. A program requires two Carpenter–Coustan abnormalities. Does the series meet the rule?",
+      "solution": "Only the one-hour value reaches its threshold. The screen opened the diagnostic pathway and earns no place in the count. There is one qualifying value, so the series falls short of the required two. Report the abnormal time point and follow the local protocol."
+    },
+    "recall": {
+      "prompt": "At 27 weeks and again eight weeks after delivery, how could the same two-hour plasma glucose of 154 mg/dL after 75 g lead to different labels?",
+      "solution": "During the one-step gestational test, 154 reaches the 153 mg/dL threshold. After delivery, 154 falls within the nonpregnant impaired glucose tolerance interval of 140–199 mg/dL. The dose and time match, but the clinical setting changes the decision."
+    },
+    "sources": [
+      [
+        "ADA · Diagnosis and classification of diabetes, 2026",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC12690183/"
+      ],
+      [
+        "ADA · Diabetes in pregnancy and postpartum testing, 2026",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC12690181/"
+      ],
+      [
+        "ARUP Consult · Glucose testing in and after pregnancy",
+        "https://arupconsult.com/content/diabetes-mellitus"
+      ],
+      [
+        "NIDDK · Gestational diabetes testing",
+        "https://www.niddk.nih.gov/health-information/diabetes/overview/what-is-diabetes/gestational/tests-diagnosis"
+      ]
+    ]
+  },
+  {
+    "id": "chem-lipoproteins",
+    "title": "Lipoprotein clearance and inherited lipid patterns",
+    "area": "Chemistry",
+    "buildsOn": "chem-cardiac",
+    "objective": "Trace a triglyceride-rich particle from secretion to clearance and separate impaired lipolysis, remnant retention and LDL accumulation.",
+    "cases": [],
+    "sections": [
+      {
+        "title": "Identify the particle’s origin",
+        "body": "After a meal, intestinal cells package dietary triglycerides into chylomicrons. The liver packages triglycerides into very-low-density lipoproteins (VLDL). Each particle retains its structural apoB protein as its lipid content changes. An apoB-48 signal therefore helps trace an intestinal remnant even after most of its triglyceride has been removed.\n\nVLDL can give rise to intermediate-density lipoprotein (IDL). The liver removes some IDL, and further remodeling converts some to LDL. Chylomicron remnants follow a clearance route back to the liver.",
+        "table": [
+          [
+            "Particle",
+            "Structural protein",
+            "Characteristic fate"
+          ],
+          [
+            "Chylomicron",
+            "ApoB-48",
+            "Intestinal remnant after lipolysis"
+          ],
+          [
+            "VLDL",
+            "ApoB-100",
+            "Hepatic remnant or IDL after lipolysis"
+          ],
+          [
+            "IDL",
+            "ApoB-100",
+            "Hepatic uptake or conversion to LDL"
+          ],
+          [
+            "LDL",
+            "ApoB-100",
+            "Receptor-mediated uptake"
+          ]
+        ]
+      },
+      {
+        "title": "Locate the failed step",
+        "body": "Capillary lipoprotein lipase (LPL) hydrolyzes triglycerides from chylomicrons and VLDL, delivering fatty acids to tissues. ApoC-II activates this enzyme. Loss of either function can leave large triglyceride-rich particles in circulation. Persistent fasting chylomicrons and very high triglycerides raise this possibility. The profile alone cannot identify a particular gene.\n\nOnce lipolysis removes triglyceride, the smaller remnant is relatively enriched in cholesterol. ApoE helps the liver take up these particles. Defective remnant clearance can raise cholesterol and triglycerides together. In contrast, impaired LDL receptor function often produces a striking LDL-C elevation with much less change in triglycerides."
+      },
+      {
+        "title": "Interpret the phenotype before the genotype",
+        "body": "Type III hyperlipoproteinemia, also called dysbetalipoproteinemia, features accumulation of intestinal and hepatic remnants. The APOE ε2/ε2 genotype is common among affected people, yet most people with that genotype never develop the overt lipid pattern. Reversing those conditional probabilities makes the genotype look more predictive than it is.\n\nLook for secondary contributors such as poorly controlled diabetes, kidney disease, medications and alcohol exposure. Severe triglyceride elevation in an adult can reflect a combination of susceptibility and acquired factors."
+      },
+      {
+        "title": "Check what the triglyceride assay detects",
+        "body": "Many enzymatic assays estimate triglycerides from glycerol released by hydrolysis. If a method also detects free glycerol already present in serum, it can overestimate triglycerides. An unexpectedly clear sample with an extreme result warrants investigation. Appearance alone cannot settle the question.\n\nA comparison with a validated glycerol-blanked method can reveal the extra signal. Only subtract values expressed in the same units of triglyceride equivalent. Raw glycerol mass and triglyceride mass are different quantities."
+      }
+    ],
+    "example": {
+      "prompt": "A fasting sample has high cholesterol and triglycerides. Fractionation shows cholesterol-rich remnants carrying both apoB-48 and apoB-100. The largest triglyceride-rich particles do not dominate. Which clearance step deserves attention?",
+      "solution": "Both intestinal and hepatic particles have already lost much of their triglyceride. Retention of the resulting remnants makes apoE-mediated hepatic uptake a stronger lead than a complete loss of lipolysis. Investigate the phenotype and secondary contributors before interpreting genotype."
+    },
+    "recall": {
+      "prompt": "How can two related people with APOE ε2/ε2 have different lipid profiles?",
+      "solution": "The genotype confers susceptibility with incomplete penetrance. Additional genetic, metabolic and environmental factors influence whether a person accumulates enough remnants to display the disorder."
+    },
+    "sources": [
+      [
+        "Triglyceride-rich lipoprotein metabolism in diabetes",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC13236045/"
+      ],
+      [
+        "MedlinePlus Genetics · Lipoprotein lipase",
+        "https://medlineplus.gov/genetics/gene/lpl/"
+      ],
+      [
+        "MedlinePlus Genetics · Familial hypercholesterolemia",
+        "https://medlineplus.gov/genetics/condition/familial-hypercholesterolemia/"
+      ],
+      [
+        "Mayo Clinic Laboratories · APOE and remnant clearance",
+        "https://www.mayocliniclabs.com/test-catalog/overview/35358"
+      ],
+      [
+        "ACC · Hypertriglyceridemia and secondary causes",
+        "https://www.acc.org/latest-in-cardiology/ten-points-to-remember/2021/07/27/21/04/2021-acc-ecdp-hypertriglyceridemia"
+      ],
+      [
+        "Glycerol interference in triglyceride measurement",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC8928288/"
+      ]
+    ]
+  },
+  {
+    "id": "chem-affinity",
+    "title": "Oxygen affinity and the dissociation curve",
+    "area": "Chemistry",
+    "buildsOn": "chem-integrity",
+    "objective": "Predict oxygen binding at a fixed pressure, interpret P50 and decide when an estimated saturation needs independent measurement.",
+    "cases": [],
+    "sections": [
+      {
+        "title": "Read the two axes",
+        "body": "On the oxygen dissociation curve, the horizontal axis is oxygen partial pressure (PO₂). The vertical axis is the percentage of available hemoglobin binding sites occupied by oxygen. P50 is the PO₂ at 50% saturation. Draw a horizontal line across the graph at 50% and read the pressure where it meets each curve.\n\nNormal adult blood has a standard P50 near 26–27 mm Hg. If a sample reaches 50% saturation at only 20 mm Hg, it binds oxygen more avidly. At comparable tissue PO₂ it also retains more oxygen. A high saturation alone cannot establish effective tissue unloading.",
+        "table": [
+          [
+            "Curve",
+            "P50",
+            "Saturation at the same intermediate PO₂"
+          ],
+          [
+            "Shifted left",
+            "Lower",
+            "Higher, greater affinity"
+          ],
+          [
+            "Shifted right",
+            "Higher",
+            "Lower, easier release"
+          ]
+        ]
+      },
+      {
+        "title": "Distinguish a shift from movement along the curve",
+        "body": "As blood flows from lungs toward oxygen-consuming tissue, PO₂ falls. Even on an unchanged curve, saturation declines more sharply on the steep portion than on the upper plateau. A change in pressure alone moves the point along the curve.\n\nA change in affinity alters saturation at a given PO₂. Higher temperature, higher PCO₂, lower pH and higher red cell 2,3-bisphosphoglycerate (2,3-BPG, also called 2,3-DPG) favor a right shift. The opposite changes favor a left shift. When variables pull in opposite directions, the net effect may require measurement. The effects of pH and CO₂ on oxygen affinity are called the Bohr effect."
+      },
+      {
+        "title": "Use a model to test a prediction",
+        "body": "A simple Hill model uses a midpoint of 26 mm Hg and an exponent of 2.7 to illustrate cooperative oxygen binding. The midpoint sets the pressure at half saturation. The exponent controls the steepness of the transition.\n\nKeep PO₂ fixed and lower the midpoint. At a PO₂ of 26 mm Hg, lowering P50 from 26 to 22 mm Hg increases modeled saturation from 50% to about 61%. These illustrative values help explain the curve. An individual specimen can follow a different relationship."
+      },
+      {
+        "title": "Separate the patient’s conditions from standard conditions",
+        "body": "A standard P50 compares samples at pH 7.40, PCO₂ 40 mm Hg and 37 °C with negligible carboxyhemoglobin. An in vivo estimate reflects the patient’s actual conditions. A transient temperature or pH difference can alter the latter while leaving the standardized value near baseline.\n\nPersistent low standard P50 with familial erythrocytosis raises a different question. A high-affinity globin variant or reduced 2,3-BPG can impair unloading and favor increased red cell production. Some variants escape routine electrophoresis. A low P50 alone cannot identify the specific defect."
+      },
+      {
+        "title": "Check how saturation was obtained",
+        "body": "A blood gas instrument may estimate saturation from PO₂ and a model of the curve. That estimate can fail when actual affinity or hemoglobin species differ from the assumptions. Multiwavelength co-oximetry measures several hemoglobin species separately.\n\nFunctional saturation divides oxyhemoglobin by oxyhemoglobin plus deoxyhemoglobin. Fractional oxyhemoglobin uses all measured hemoglobin species in the denominator. Compare matching quantities and check hemoglobin concentration before inferring how much oxygen a volume of blood carries."
+      }
+    ],
+    "example": {
+      "prompt": "Two blood samples both measure 98% saturated at high PO₂. At a lower matched PO₂, sample A is 74% saturated and B is 84%. Hemoglobin concentrations are equal. Which has released a larger fraction of its binding capacity?",
+      "solution": "A fell by 24 percentage points. B fell by 14. A released more oxygen bound to hemoglobin over this interval. B retains more at the same lower pressure, consistent with greater affinity if the curves have comparable shapes."
+    },
+    "recall": {
+      "prompt": "Why might familial erythrocytosis, normal arterial PO₂ and an unremarkable electrophoresis still justify an oxygen-affinity investigation?",
+      "solution": "Arterial PO₂ reflects dissolved oxygen. A high-affinity hemoglobin can load normally and release less in tissues. Some variants migrate with normal hemoglobin, so a low standardized P50 can reveal a functional difference despite a routine separation."
+    },
+    "sources": [
+      [
+        "Acute Care Testing · Interpreting P50",
+        "https://acutecaretesting.org/en/articles/what-is-p50"
+      ],
+      [
+        "Oxygen pressure, saturation and content",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4666443/"
+      ],
+      [
+        "Acute Care Testing · Measured and calculated oxygen saturation",
+        "https://acutecaretesting.org/en/articles/oxygen-saturation-better-measured-than-calculated"
+      ],
+      [
+        "Haematologica · High-affinity hemoglobin and erythrocytosis",
+        "https://haematologica.org/article/view/5359"
+      ],
+      [
+        "Haematologica · Hereditary erythrocytosis and P50",
+        "https://haematologica.org/article/view/haematol.2021.280516"
+      ],
+      [
+        "Oxygen transport to tissues · Hill equation",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5445261/"
+      ]
+    ]
+  },
+  {
+    "id": "chem-newborn",
+    "title": "Newborn bilirubin measurements and trends",
+    "area": "Chemistry",
+    "buildsOn": "chem-hepatic",
+    "objective": "Distinguish screening from serum measurement, calculate a rate of rise and recognize when the direct fraction needs separate attention.",
+    "cases": [],
+    "sections": [
+      {
+        "title": "Put the result on an hour-by-hour timeline",
+        "body": "Record gestational age at birth, age in hours when the sample was taken, bilirubin method and relevant risk factors. The 2022 American Academy of Pediatrics (AAP) guideline used here covers infants born at 35 weeks or later. It accounts for gestational age in the curves. A separate set of curves addresses additional neurotoxicity risks such as hemolysis. Avoid counting gestational age twice.\n\nJaundice in the first 24 hours deserves prompt objective measurement. Skin color alone cannot quantify bilirubin. These exercises focus on laboratory interpretation and supply any threshold needed for comparison."
+      },
+      {
+        "title": "Decide whether the screen needs confirmation",
+        "body": "Transcutaneous bilirubin (TcB) estimates bilirubin from skin measurements. Total serum bilirubin (TSB) is the definitive laboratory value for the AAP threshold comparison. In initial screening before phototherapy, either condition below calls for serum measurement.\n\nUse the total serum concentration for the comparison. Subtracting the direct fraction would answer a different question about how the bilirubin is distributed.",
+        "table": [
+          [
+            "Screening observation",
+            "Reason to obtain TSB"
+          ],
+          [
+            "TcB ≥15 mg/dL",
+            "Absolute screening limit reached"
+          ],
+          [
+            "TcB at or above the relevant threshold, or ≤3 mg/dL below it",
+            "Close enough that screening uncertainty matters"
+          ]
+        ]
+      },
+      {
+        "title": "Calculate the slope and qualify the conclusion",
+        "body": "Subtract the earlier value from the later one and divide by the elapsed hours. Prefer comparable measurements. A rise of at least 0.3 mg/dL per hour in the first 24 hours, or at least 0.2 mg/dL per hour afterward, raises concern for hemolysis. The slope alone cannot distinguish immune destruction from other mechanisms.\n\nA comparison spanning the 24-hour boundary gives an average across two periods. It cannot reveal when the change occurred. Look for an intermediate value before assigning a period-specific rate."
+      },
+      {
+        "title": "Read the fractions and check the specimen",
+        "body": "Persistent jaundice can call for total and direct or conjugated bilirubin. In a child still jaundiced at three weeks, a direct bilirubin above 1 mg/dL merits prompt assessment even if the fraction is below 20% of total. A single abnormal result cannot identify the cause.\n\nDirect-reacting and conjugated bilirubin are method-dependent measurements. Some diazo methods include albumin-bound delta bilirubin in the direct fraction. Protect specimens from light. Photoisomers can change the measured fractions, and gross hemolysis can falsely lower results with some diazo methods."
+      }
+    ],
+    "example": {
+      "prompt": "An infant born at 39 weeks has serum bilirubin of 7.2 mg/dL at 30 hours and 10.2 mg/dL at 42 hours. Does this raise concern for accelerated bilirubin production?",
+      "solution": "The change is 3.0 mg/dL over 12 hours, or 0.25 mg/dL per hour. Both measurements are after 24 hours, so the rise reaches the 0.2 criterion. Hemolysis warrants consideration, with other laboratory and clinical findings needed to determine the cause."
+    },
+    "recall": {
+      "prompt": "Why might a TcB of 13 mg/dL need confirmation in an infant whose applicable threshold is 15.5 mg/dL?",
+      "solution": "The screen is 2.5 mg/dL below the threshold. The proximity criterion alone calls for TSB even though TcB has not reached 15 mg/dL."
+    },
+    "sources": [
+      [
+        "AAP · Hyperbilirubinemia in newborns of at least 35 weeks, 2022",
+        "https://publications.aap.org/pediatrics/article/150/3/e2022058859/188726/Clinical-Practice-Guideline-Revision-Management-of"
+      ],
+      [
+        "AAP · Newborn bilirubin guideline questions",
+        "https://www.aap.org/en/patient-care/hyperbilirubinemia/frequently-asked-questions-about-the-2022-aap-guideline-on-the-management-of-hyperbilirubinemia/"
+      ],
+      [
+        "AAFP · Updated newborn bilirubin guidance",
+        "https://www.aafp.org/afp/2023/0600/practice-guidelines-hyperbilirubinemia-newborns"
+      ],
+      [
+        "Mayo Clinic Laboratories · Neonatal bilirubin",
+        "https://www.mayocliniclabs.com/test-catalog/overview/82133"
+      ],
+      [
+        "Light exposure and direct bilirubin by bilirubin oxidase",
+        "https://pubmed.ncbi.nlm.nih.gov/28656812/"
+      ]
+    ]
+  },
+  {
+    "id": "chem-tubular",
+    "title": "Renal tubular acidosis and urinary ammonium",
+    "area": "Chemistry",
+    "buildsOn": "chem-acid",
+    "objective": "Use paired blood and urine data to distinguish gastrointestinal bicarbonate loss, proximal bicarbonate wasting and impaired renal acid excretion.",
+    "cases": [],
+    "sections": [
+      {
+        "title": "Confirm the blood pattern",
+        "body": "A low serum total CO₂ can reflect metabolic acidosis or adaptation to respiratory alkalosis. Start with the blood gas and history. Once metabolic acidosis is established, calculate the serum anion gap using the laboratory’s convention. Without potassium, subtract chloride and bicarbonate from sodium. Compare with the local interval and check albumin, since low albumin can hide an increased gap.\n\nWhen chloride replaces lost bicarbonate, the gap often stays near baseline. Consider gastrointestinal losses, chloride-rich fluids and renal processes. The classic renal tubular patterns are easiest to interpret when filtration is relatively preserved."
+      },
+      {
+        "title": "Locate the transport problem",
+        "body": "The proximal tubule reclaims filtered bicarbonate. Later nephron segments help excrete acid. Ammonia buffers secreted hydrogen ions, allowing acid to leave as ammonium. Urine pH reflects free hydrogen ion activity. It cannot tell you how much acid left in a buffered form.\n\nPotassium often narrows the differential before urine pH does. Hyperkalemia can reduce ammonium production. In type 4 renal tubular acidosis (RTA), an acidic urine can coexist with limited ammonium excretion.",
+        "table": [
+          [
+            "Pattern",
+            "Potassium",
+            "Clue during metabolic acidosis"
+          ],
+          [
+            "Distal RTA, type 1",
+            "Often low",
+            "Urine pH persistently above 5.5 with low ammonium"
+          ],
+          [
+            "Proximal RTA, type 2",
+            "Often low",
+            "Urine can become acidic after plasma bicarbonate falls"
+          ],
+          [
+            "Type 4 RTA",
+            "Often high",
+            "Low ammonium with impaired aldosterone action"
+          ],
+          [
+            "Intestinal bicarbonate loss",
+            "Often low",
+            "Appropriately increased urine ammonium"
+          ]
+        ]
+      },
+      {
+        "title": "Ask what the urine gap can support",
+        "body": "The urine anion gap is urine Na⁺ + K⁺ − Cl⁻, with all three in mmol/L. If extra ammonium leaves mainly with chloride during acidosis, chloride can exceed measured sodium plus potassium and make the gap negative.\n\nThe gap is a conditional clue. Low urine sodium, substantial urinary ketoanions or advanced kidney disease can undermine interpretation. A negative value is not an ammonium concentration. Favor a direct ammonium measurement when available and interpret it with urine concentration or timed output."
+      },
+      {
+        "title": "Recognize generalized proximal losses",
+        "body": "Glucose in urine despite normal plasma glucose, phosphate wasting and aminoaciduria suggest several proximal transport defects together, as in Fanconi syndrome. Urine can become acidic once plasma bicarbonate falls below the reduced reabsorptive threshold.\n\nFor a completed bicarbonate-loading study, fractional bicarbonate excretion (%) = 100 × (urine bicarbonate × plasma creatinine) ÷ (plasma bicarbonate × urine creatinine). Match units within each blood–urine pair. Under a standard loading protocol, a value above 15% supports proximal wasting. This cutoff does not apply to an arbitrary spot specimen."
+      }
+    ],
+    "example": {
+      "prompt": "A patient has metabolic acidosis, normal albumin and preserved filtration. Serum sodium is 140, chloride 113 and bicarbonate 17 mmol/L. Urine sodium is 40, potassium 25 and chloride 100 mmol/L. The local serum gap interval is 6–12 mmol/L. What do the two gaps suggest?",
+      "solution": "Serum gap = 140 − 113 − 17 = 10 mmol/L. Urine gap = 40 + 25 − 100 = −35 mmol/L. In the appropriate setting this suggests a renal ammonium response to a normal-gap acidosis. Gastrointestinal bicarbonate loss is plausible. The gap alone cannot exclude proximal bicarbonate wasting."
+    },
+    "recall": {
+      "prompt": "A patient has hyperkalemia, low serum bicarbonate, urine pH 5.1 and low urinary ammonium output. Why does the low urine pH fail to rule out type 4 RTA?",
+      "solution": "Low pH shows that free hydrogen ion activity is high in the urine. With little ammonia buffer, the kidney can produce acidic urine while excreting too little total acid as ammonium. Hyperkalemia and reduced aldosterone action fit that mechanism."
+    },
+    "sources": [
+      [
+        "NIDDK · Renal tubular acidosis",
+        "https://www.niddk.nih.gov/health-information/kidney-disease/renal-tubular-acidosis"
+      ],
+      [
+        "Review of normal anion gap metabolic acidosis",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5757610/"
+      ],
+      [
+        "Mayo Clinic Laboratories · Urine ammonium",
+        "https://www.mayocliniclabs.com/test-catalog/overview/606709"
+      ],
+      [
+        "Urine ammonium measurement and limits of indirect estimates",
+        "https://pubmed.ncbi.nlm.nih.gov/23038701/"
+      ],
+      [
+        "Urine anion gap and ammonium in chronic kidney disease",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5967420/"
+      ]
+    ]
+  }
+]

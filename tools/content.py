@@ -141,6 +141,16 @@ def index_lessons(chapters):
         for qid in lesson["cases"]:
             require(qid not in owner, f"{qid} mapped more than once")
             owner[qid] = key
+    for key, lesson in index.items():
+        if "buildsOn" in lesson:
+            parent = lesson["buildsOn"]
+            require(
+                string(parent)
+                and parent in index
+                and "buildsOn" not in index[parent]
+                and index[parent]["area"] == lesson["area"],
+                f"{key} must build on a core lesson in the same subject",
+            )
     return owner, index
 
 

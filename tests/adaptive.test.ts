@@ -156,9 +156,11 @@ describe('Long study sessions', () => {
   })
   it('uses matching lessons across sections and protects a saved stream from invalid input', () => {
     const chapters = lessonsFor(chosen)
-    expect(chapters).toHaveLength(75)
-    expect(nextLesson(chapters[24].id, chosen)?.area).toBe('Hematology')
-    expect(nextLesson(chapters[74].id, chosen)).toBeUndefined()
+    expect(chapters).toHaveLength(lessons.filter((l) => chosen.includes(l.area)).length)
+    expect(chapters.length).toBeGreaterThanOrEqual(75)
+    const lastChem = chapters.filter((l) => l.area === 'Chemistry').at(-1)!
+    expect(nextLesson(lastChem.id, chosen)?.area).toBe('Hematology')
+    expect(nextLesson(chapters.at(-1)!.id, chosen)).toBeUndefined()
     expect(lessonsFor(areas)).toHaveLength(lessons.length)
     const p = startPractice(emptyProfile(), chosen, now)
     for (const stream of [
@@ -176,5 +178,89 @@ describe('Long study sessions', () => {
         drills: [{ id: 'concept-chem-acid', at: now, success: false, unsure: false }],
       })[0].exercises,
     ).toBe(1)
+  })
+})
+
+describe('Optional topic selection', () => {
+  const ids = ['blood-panels', 'chem-acid', 'heme-indices']
+  const focused = (topics = ids) => changeSections(emptyProfile(), chosen, now, topics)
+  it('remembers reading order across sections and stays within the list when resuming', () => {
+    const p = restored(focused())
+    expect(p.plan?.topics).toEqual(ids)
+    expect(lessonsFor(chosen, ids).map((l) => l.id)).toEqual(ids)
+    expect(suggestedLesson({ ...p, lastLesson: 'blood-rh' }, chosen, ids).id).toBe(ids[0])
+    expect(suggestedLesson({ ...p, lastLesson: ids[2] }, chosen, ids).id).toBe(ids[2])
+    expect(nextLesson(ids[0], chosen, ids)?.id).toBe(ids[1])
+    expect(nextLesson(ids[2], chosen, ids)).toBeUndefined()
+  })
+  it('keeps a multi-day session inside the list as cases repeat and reviews become due', () => {
+    for (const topics of [ids, [ids[1]]]) {
+      let p = startPractice(focused(topics), chosen, now)
+      const seen = new Set<string>()
+      for (let i = 0; i < 100; i++) {
+        const q = getCase(active(p).id)
+        expect(['study', 'checkpoint']).toContain(q.pool)
+        expect(topics).toContain(q.lessonId)
+        seen.add(q.lessonId)
+        const at = now + Math.floor(i / 25) * 2 * DAY + i * 3000
+        p = continuePractice(check(p, i % 3, i % 9 === 0, at), at + 100)
+        if (i % 13 === 0) p = restored(p)
+        expect(active(p).id).not.toBe(q.id)
+      }
+      expect(seen).toEqual(new Set(topics))
+      expect(p.log).toHaveLength(100)
+    }
+  })
+  it('offers a fresh delayed check when returning to one topic after a full day', () => {
+    const p = check(startPractice(focused(['chem-acid']), chosen, now))
+    expect(getCase(active(continuePractice(p, now + DAY - 1)).id).pool).toBe('study')
+    const next = continuePractice(restored(p), now + DAY)
+    expect(getCase(active(next).id)).toMatchObject({ pool: 'checkpoint', lessonId: 'chem-acid' })
+    expect(active(next).reason).toBe('Delayed check')
+    const finished = check(next, 0, false, now + DAY)
+    expect(getCase(active(continuePractice(finished, now + DAY + 10)).id).pool).toBe('study')
+    expect(
+      getCase(
+        active(startPractice(transition(p, { type: 'finish' }, now), chosen, now + DAY, 'chem-acid')).id,
+      ).pool,
+    ).toBe('study')
+  })
+  it('allows an explicit three-case detour and then resumes the saved selection', () => {
+    let p = startPractice(focused(), chosen, now, 'blood-rh')
+    for (let i = 0; i < 3; i++) {
+      expect(getCase(active(p).id).lessonId).toBe('blood-rh')
+      p = continuePractice(restored(check(p, 2)), now)
+    }
+    expect(p.session!.stream?.lessonId).toBeUndefined()
+    expect(p.session!.stream?.topics).toEqual(ids)
+    expect(ids).toContain(getCase(active(p).id).lessonId)
+  })
+  it('replaces only untouched questions when narrowing focus and keeps feedback on reset', () => {
+    const p = startPractice(focused([ids[0]]), chosen, now)
+    const v = restored(changeSections(p, chosen, now, [ids[1]]))
+    expect(getCase(active(v).id).lessonId).toBe(ids[1])
+    const picked = transition(v, { type: 'pick', choice: 1 }, now)
+    const changed = restored(changeSections(picked, chosen, now, [ids[2]]))
+    expect(active(changed)).toEqual(active(picked))
+    const next = continuePractice(transition(changed, { type: 'advance' }, now), now)
+    expect(getCase(active(next).id).lessonId).toBe(ids[2])
+    const graded = check(next)
+    const normal = restored(changeSections(graded, chosen, now))
+    expect(normal.plan?.topics).toEqual([])
+    expect(normal.plan?.subjects).toEqual(chosen)
+    expect(normal.session!.stream?.topics).toBeUndefined()
+    expect(normal.session!.phase).toBe('feedback')
+    expect(normal.log).toEqual(graded.log)
+  })
+  it('rejects duplicate, invalid and out-of-section topics in a backup or live edit', () => {
+    const subjects = ['Chemistry']
+    const p = startPractice(emptyProfile(), subjects, now)
+    for (const topics of [['chem-acid', 'chem-acid'], ['invalid-id'], ['blood-rh']]) {
+      expect(changeSections(p, subjects, now, topics)).toBe(p)
+      expect(() =>
+        restored({ ...p, session: { ...p.session!, stream: { subjects, topics } } }),
+      ).toThrow()
+    }
+    expect(restored(p).session?.stream).toEqual({ subjects })
   })
 })

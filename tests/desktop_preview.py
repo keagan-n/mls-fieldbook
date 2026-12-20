@@ -11,12 +11,16 @@ import threading
 from functools import partial
 from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
-from playwright.sync_api import sync_playwright, expect
+
+from playwright.sync_api import expect, sync_playwright
 
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "tests/output"
 OUT.mkdir(exist_ok=True)
 KEY = "mls-fieldbook.profile.v1"
+LESSONS = json.loads((ROOT / "app/generated.json").read_text(encoding="utf-8"))[
+    "lessons"
+]
 
 
 class Handler(SimpleHTTPRequestHandler):
@@ -27,6 +31,7 @@ class Handler(SimpleHTTPRequestHandler):
 class Session:
     def __init__(self, browser, url, clock=False):
         self.errors = []
+        self.mock_clock = clock
         self.page = page = browser.new_page(
             viewport={"width": 1320, "height": 900}, accept_downloads=True
         )
@@ -55,6 +60,11 @@ class Session:
         self.button(label, exact).first.click()
 
     def screen(self, name, full=False):
+        self.page.evaluate("() => document.fonts.ready")
+        if not self.mock_clock:
+            self.page.evaluate(
+                "() => new Promise(done => requestAnimationFrame(() => requestAnimationFrame(done)))"
+            )
         self.page.screenshot(
             path=OUT / f"{name}.png", full_page=full, animations="disabled"
         )
@@ -126,7 +136,7 @@ def study(browser, url):
     click("Save sections")
     expect(p.get_by_text("All seven sections", exact=True)).to_be_visible()
     click("Resume practice")
-    for i in range(2, 17):
+    for _ in range(2, 17):
         p.keyboard.press("a")
         click("Check answer")
         click("Next question")
@@ -183,11 +193,11 @@ def restore(browser, url, backup):
 
     def load(data):
         file.set_input_files(
-            dict(
-                name="MLS-Fieldbook-progress.json",
-                mimeType="application/json",
-                buffer=data,
-            )
+            {
+                "name": "MLS-Fieldbook-progress.json",
+                "mimeType": "application/json",
+                "buffer": data,
+            }
         )
 
     load(b'{"bad":"backup"}')
@@ -217,7 +227,7 @@ def lessons(browser, url):
     def open_lesson(term):
         p.get_by_role("searchbox").fill(term)
         p.locator(".lesson-row").filter(
-            has_text=re.compile("^" + re.escape(term), re.I)
+            has_text=re.compile("^" + re.escape(term), re.IGNORECASE)
         ).first.click()
 
     open_lesson("Acid–base disorders")
@@ -321,7 +331,8 @@ def timed(browser, url):
     click("Custom practice")
     click("Chemistry")
     click("Select all")
-    expect(p.locator(".topic-row[aria-pressed=true]")).to_have_count(25)
+    chemistry = sum(l["area"] == "Chemistry" for l in LESSONS)
+    expect(p.locator(".topic-row[aria-pressed=true]")).to_have_count(chemistry)
     click("Clear selection")
     click("Acid–base disorders", False)
     click("Filtration and electrolytes", False)
@@ -396,12 +407,326 @@ def timed(browser, url):
     )
 
 
+def extensions(browser, url):
+    ui = Session(browser, url)
+    p = ui.page
+    click = ui.click
+    click("Library")
+    fig = p.locator(".lab-example")
+
+    def lesson(lesson_id):
+        title = next(row["title"] for row in LESSONS if row["id"] == lesson_id)
+        p.get_by_role("searchbox").fill(title)
+        p.locator(".lesson-row").filter(has_text=title).first.click()
+        expect(p.locator("article h1")).to_have_text(title)
+        expect(p.locator(".related-lessons")).to_contain_text("Review the basics")
+        fig.scroll_into_view_if_needed()
+
+    def capture(name):
+        fig.evaluate("(el) => el.scrollIntoView({block:'center'})")
+        ui.screen(name)
+        for width in [390, 760, 1024, 1320]:
+            p.set_viewport_size({"width": width, "height": 850})
+            fig.evaluate("(el) => el.scrollIntoView({block:'center'})")
+            assert fig.evaluate("(el) => el.scrollWidth<=el.clientWidth"), (name, width)
+            assert p.evaluate("document.documentElement.scrollWidth<=innerWidth")
+            if width in (390, 760):
+                ui.screen(f"{name}-{width}")
+        p.set_viewport_size({"width": 1320, "height": 900})
+
+    lesson("chem-affinity")
+    expect(fig.locator(".takeaway")).to_contain_text("50% saturation")
+    fig.get_by_label("P₅₀", exact=True).focus()
+    p.keyboard.press("Home")
+    expect(fig.locator(".takeaway")).to_contain_text("higher affinity")
+    click("Show the reference midpoint")
+    expect(fig.locator(".takeaway")).to_contain_text("50% saturation")
+    fig.get_by_label("P₅₀", exact=True).focus()
+    for _ in range(5):
+        p.keyboard.press("ArrowRight")
+    fig.locator("figcaption").click()
+    capture("affinity")
+    p.locator(".related-lessons .save-lesson").click()
+    assert ui.profile()["readingList"] == ["chem-integrity"]
+    p.locator(".related-lessons button").first.click()
+    expect(p.locator(".related-lessons")).to_contain_text("Go deeper")
+    click("All lessons")
+    lesson("heme-separation")
+    click("S")
+    expect(fig.locator(".takeaway")).to_contain_text("Check the acid result")
+    click("D or G")
+    expect(fig.locator(".takeaway")).to_contain_text("Correct")
+    capture("band-patterns")
+    click("Try the other pattern")
+    expect(fig.locator(".takeaway")).to_have_count(0)
+    click("S")
+    expect(fig.locator(".takeaway")).to_contain_text("Correct")
+    click("All lessons")
+    lesson("blood-plasma-exchange")
+    expect(fig.locator(".takeaway")).to_contain_text("37% remains")
+    fig.get_by_role("slider").focus()
+    for _ in range(10):
+        p.keyboard.press("ArrowRight")
+    expect(fig.locator(".takeaway")).to_contain_text("14% remains")
+    fig.locator("figcaption").click()
+    capture("exchange")
+    click("Practice this lesson")
+    expect(p.locator(".tools")).to_contain_text("Blood banking")
+    expect(p.locator(".info")).to_contain_text("Lesson practice")
+    p.keyboard.press("b")
+    click("Check answer")
+    click("Save lesson")
+    assert ui.profile()["readingList"] == ["chem-integrity", "blood-plasma-exchange"]
+    click("Save & exit")
+    click("View list")
+    p.get_by_role("dialog").locator(".open-listed").last.click()
+    expect(p.locator("article h1")).to_contain_text("Plasma exchange")
+    ui.close()
+    print(
+        "Linked lessons, oxygen and exchange models, band interpretation and saving feedback passed.",
+        flush=True,
+    )
+
+
+def reading(browser, url):
+    ui = Session(browser, url)
+    p = ui.page
+    click = ui.click
+    dialog = p.get_by_role("dialog")
+    names = [
+        "Acid–base disorders",
+        "CBC accuracy and red cell indices",
+        "Antibody identification panels",
+        "Quality control",
+    ]
+    ids = ["chem-acid", "heme-indices", "blood-panels", "ops-qc"]
+    search = dialog.get_by_role("searchbox", name="Search lessons")
+
+    def queue(title):
+        search.fill(title)
+        dialog.get_by_role("checkbox", name=title, exact=True).check()
+
+    click("Add lessons")
+    expect(search).to_be_focused()
+    queue(names[3])
+    p.keyboard.press("Escape")
+    assert not ui.profile().get("readingList")
+    click("Add lessons")
+    for title in names[:3]:
+        queue(title)
+    click("Selected · 3")
+    ui.screen("reading-add")
+    ui.sizes("reading-add")
+    click("Add 3 lessons")
+    expect(p.locator(".shelf-cards button")).to_have_count(3)
+    ui.sizes("reading-home")
+    p.set_viewport_size({"width": 1320, "height": 993})
+    ui.screen("reading-home")
+    click("View list")
+    ui.screen("reading-list")
+    ui.sizes("reading-list")
+    click("Move " + names[2] + " up")
+    expect(dialog.locator("li").nth(1)).to_contain_text(names[2])
+    click("Move " + names[2] + " down")
+    click("Done")
+    p.reload(wait_until="networkidle")
+    assert ui.profile()["readingList"] == ids[:3]
+    click("Start practice")
+    p.keyboard.press("c")
+    chosen = ui.profile()["session"]
+    expect(ui.button("Save lesson")).to_have_count(0)
+    click("Reading list · 3")
+    dialog.get_by_role("button", name="Add lessons", exact=True).click()
+    search.fill(names[0])
+    expect(dialog.get_by_role("checkbox", name=names[0], exact=True)).to_be_disabled()
+    queue(names[3])
+    click("Add 1 lesson")
+    assert ui.profile()["session"] == chosen
+    assert ui.profile()["readingList"] == ids
+    click("Reading list · 4")
+    dialog.locator(".open-listed").last.click()
+    expect(p.locator("article h1")).to_have_text(names[3])
+    expect(p.locator(".chapters h3")).to_have_text("Reading list")
+    click("Back to question")
+    assert ui.profile()["session"] == chosen
+    click("Check answer")
+    answered = ui.profile()["session"]
+    assert len(ui.profile()["log"]) == 1
+    p.wait_for_function("""()=>{
+        const key=document.querySelector('.answer-key')?.getBoundingClientRect()
+        const footer=document.querySelector('.workspace .actions')?.getBoundingClientRect()
+        return key && footer && key.top>=0 && key.bottom<=footer.top
+    }""")
+    ui.screen("reading-feedback")
+    click("Reading list · 4")
+    ui.screen("reading-question")
+    click("Remove " + names[3])
+    click("Back to question")
+    assert ui.profile()["readingList"] == ids[:3]
+    assert ui.profile()["session"] == answered
+    if ui.button("Save lesson").count():
+        click("Save lesson")
+        assert len(ui.profile()["readingList"]) == 4
+        click("On reading list")
+    click("Reading list · 3")
+    dialog.locator(".open-listed").first.click()
+    expect(p.locator(".chapters h3")).to_have_text("Reading list")
+    ui.screen("reading-lesson")
+    click("Mark as read")
+    click("Practice this lesson")
+    for i in range(3):
+        p.keyboard.press("a")
+        click("Check answer")
+        if i < 2:
+            click("Next question")
+    click("Next lesson")
+    expect(p.locator("article h1")).to_have_text(names[1])
+    click("Add lessons")
+    queue(names[3])
+    click("Add 1 lesson")
+    expect(p.locator(".chapters h3")).to_have_text("Reading list")
+    assert ui.profile()["readingList"] == ids
+    click("Back to question")
+    click("Save & exit")
+    expect(p.locator(".reading-shelf")).to_contain_text("1 of 4 read")
+    assert len(ui.profile()["log"]) == 4
+    assert len(ui.profile()["session"]["stream"]["subjects"]) == 3
+    click("Progress")
+    with p.expect_download() as data:
+        click("Export progress")
+    backup = json.loads(data.value.path().read_bytes())
+    assert backup["readingList"] == ids
+    ui.close()
+    print(
+        "Reading list, reorder, add from practice, exact question return, lesson sequence and export passed.",
+        flush=True,
+    )
+
+
+def topics(browser, url):
+    ui = Session(browser, url)
+    p = ui.page
+    click = ui.click
+    click("Choose topics")
+    dialog = p.get_by_role("dialog")
+    initial = sum(
+        l["area"] in {"Chemistry", "Hematology", "Blood banking"} for l in LESSONS
+    )
+    expect(dialog.get_by_role("checkbox")).to_have_count(initial)
+    dialog.get_by_role("button", name="Select all", exact=True).click()
+    expect(ui.button(f"Use {initial} topics")).to_be_enabled()
+    click("Clear")
+    expect(ui.button("Use 0 topics")).to_be_disabled()
+    search = p.get_by_role("searchbox", name="Search topics")
+    search.fill("no-topic-like-this")
+    expect(dialog).to_contain_text("No topics match")
+    click("Show all topics")
+    ui.screen("topics")
+    names = [
+        "Acid–base disorders",
+        "CBC accuracy and red cell indices",
+        "Antibody identification panels",
+    ]
+    ids = ["chem-acid", "heme-indices", "blood-panels"]
+    for title in names:
+        search.fill(title)
+        dialog.get_by_role("checkbox", name=title, exact=True).check()
+    click("Selected · 3")
+    expect(dialog.get_by_role("checkbox")).to_have_count(3)
+    ui.screen("topic-picks")
+    ui.sizes("topic-picks")
+    p.set_viewport_size({"width": 760, "height": 560})
+    assert dialog.evaluate("e=>e.scrollWidth<=e.clientWidth")
+    p.set_viewport_size({"width": 1320, "height": 900})
+    click("Use 3 topics")
+    expect(p.locator(".topic-cards button")).to_have_count(3)
+    p.reload(wait_until="networkidle")
+    assert ui.profile()["plan"]["topics"] == ids
+    ui.screen("focused")
+    click("Exams")
+    expect(p.locator(".exams")).to_contain_text("Acid–base disorders")
+    click("Library")
+    click("Study tools")
+    ui.screen("tools")
+    click("Concept recall", False)
+    expect(ui.button("My topics")).to_have_attribute("aria-pressed", "true")
+    expect(p.locator(".setup")).to_contain_text("3 available")
+    click("Back")
+    click("Study")
+    click("Start with a lesson")
+    expect(p.locator("article h1")).to_have_text(names[0])
+    expect(p.locator(".chapters h3")).to_have_text("Your topics")
+    ui.screen("topic-lesson")
+    p.locator(".lab-example").scroll_into_view_if_needed()
+    ui.screen("topic-example")
+    p.get_by_text("Reveal explanation", exact=True).click()
+    p.locator(".lesson-actions").scroll_into_view_if_needed()
+    ui.screen("topic-recall")
+    click("Practice this lesson")
+    for i in range(3):
+        p.keyboard.press("a")
+        if i == 0:
+            p.get_by_text("I’m unsure", exact=True).click()
+        click("Check answer")
+        if i == 0:
+            ui.screen("lesson-feedback")
+            click("Read lesson", False)
+            click("Back to question")
+            expect(p.locator(".feedback")).to_be_visible()
+        if i < 2:
+            click("Next question")
+    click("Next lesson")
+    expect(p.locator("article h1")).to_have_text(names[1])
+    click("Practice this lesson")
+    for i in range(3):
+        p.keyboard.press("b")
+        click("Check answer")
+        if i < 2:
+            click("Next question")
+    click("Next lesson")
+    expect(p.locator("article h1")).to_have_text(names[2])
+    click("Practice this lesson")
+    p.keyboard.press("c")
+    click("Check answer")
+    click("Save & exit")
+    click("Edit topics")
+    click("To revisit", False)
+    expect(dialog.get_by_role("checkbox", name=names[0])).to_be_checked()
+    click("Clear")
+    dialog.get_by_role("checkbox", name=names[0]).check()
+    click("Use 1 topic")
+    click("Resume practice")
+    expect(p.locator(".feedback")).to_be_visible()
+    click("Next question")
+    assert ui.profile()["session"]["stream"]["topics"] == [ids[0]]
+    assert len(ui.profile()["log"]) == 7
+    expect(p.locator(".tools")).to_contain_text("Chemistry")
+    click("Save & exit")
+    click("Use whole sections")
+    assert ui.profile()["plan"]["topics"] == []
+    assert len(ui.profile()["plan"]["subjects"]) == 3
+    click("Finish & review")
+    click("Done reviewing")
+    click("Progress")
+    ui.screen("focus-progress")
+    click("Study")
+    click("Choose topics")
+    click("To revisit", False)
+    expect(dialog.get_by_role("checkbox", name=names[0])).to_be_visible()
+    click("Close")
+    ui.close()
+    print(
+        "Topic selection, saved focus, reading order, in-session edits and section reset passed.",
+        flush=True,
+    )
+
+
 def run(browser, url):
     selected = os.getenv("PW_TEST", "").split()
     if not selected or "study" in selected:
         backup = study(browser, url)
         restore(browser, url, backup)
-    for test in [lessons, drills, timed]:
+    for test in [reading, topics, lessons, extensions, drills, timed]:
         if not selected or test.__name__ in selected:
             test(browser, url)
 

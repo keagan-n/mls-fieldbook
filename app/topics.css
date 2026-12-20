@@ -1,0 +1,271 @@
+/* Optional topic selection stays out of the default study flow. */
+.picker-caption {
+  margin: 5px 0 16px;
+  flex-wrap: wrap;
+  gap: 5px 15px;
+}
+.picker .picker-caption p {
+  margin: 0;
+}
+.picker-caption button.text {
+  font-size: 14px;
+}
+dialog:has(.topic-picker) {
+  width: min(674px, 94%);
+  max-height: 92dvh;
+  padding: 28px 30px 22px;
+}
+dialog:has(.topic-picker) > h2 {
+  margin: 0;
+  font-size: 27px;
+  letter-spacing: -0.035em;
+}
+.topic-picker > p {
+  margin: 6px 0 18px;
+  color: var(--muted);
+  line-height: 1.45;
+}
+.topic-search {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 12px;
+}
+.topic-search .search input {
+  min-width: 0;
+}
+.topic-search select {
+  font-size: 15px;
+  max-width: 175px;
+}
+.topic-tools {
+  margin: 16px 0 11px;
+  flex-wrap: wrap;
+}
+.topic-tools .row {
+  gap: 4px;
+}
+.topic-tools .row button {
+  font-size: 14px;
+  color: var(--muted);
+  padding: 7px 12px;
+  border-radius: 22px;
+}
+.topic-tools .row [aria-pressed='true'] {
+  background: #eee8ff;
+  color: #5333b6;
+}
+.topic-scroll {
+  height: clamp(164px, calc(88dvh - 280px), 415px);
+  overflow: auto;
+  overscroll-behavior: contain;
+  border-block: 1px solid var(--line);
+  scrollbar-color: #c7c4d8 transparent;
+}
+.topic-scroll label,
+.topic-cards button {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 12px;
+  cursor: pointer;
+  justify-content: start;
+  text-align: left;
+  line-height: 1.3;
+}
+.topic-scroll label + label {
+  border-top: 1px solid #efedf6;
+}
+.topic-scroll label:hover,
+.topic-cards button:hover {
+  background: #f8f7fd;
+}
+.topic-scroll label:has(input:checked) {
+  background: #f3efff;
+}
+.topic-scroll input {
+  width: 18px;
+  height: 18px;
+  flex: none;
+  cursor: pointer;
+}
+.topic-scroll .symbol,
+.topic-cards .symbol {
+  width: 38px;
+  height: 38px;
+  border-radius: 10px;
+}
+.topic-scroll strong,
+.topic-cards strong {
+  font-size: 16px;
+  font-weight: 640;
+  letter-spacing: -0.015em;
+}
+.topic-scroll small,
+.topic-cards small,
+.topic-confirm small {
+  color: var(--muted);
+  font-size: 14px;
+  font-weight: 440;
+  margin: 3px 0 0;
+}
+.topic-empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  height: 100%;
+  color: var(--muted);
+  gap: 9px;
+}
+.topic-empty strong {
+  color: #272440;
+}
+.topic-empty p {
+  margin: 0;
+}
+.topic-confirm {
+  padding-top: 18px;
+  gap: 22px;
+}
+.topic-confirm button.primary {
+  margin: 0;
+  min-width: 154px;
+}
+.topic-cards {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 8px;
+  max-height: calc(100dvh - 380px);
+  min-height: 0;
+  overflow-y: auto;
+  scrollbar-color: #c7c4d8 transparent;
+  padding: 4px;
+  margin: -4px;
+}
+.topic-cards button {
+  border: 1px solid #e0deec;
+  background: white;
+  border-radius: 14px;
+  min-width: 0;
+  min-height: 74px;
+  width: 100%;
+}
+.topic-cards button:hover {
+  border-color: #c7b9fb;
+  color: var(--purple);
+}
+.topic-cards button > svg {
+  color: #726e89;
+}
+.picked-topics > p {
+  margin: 8px 0 22px;
+}
+.picked-topics button.clear-topics {
+  margin-top: 17px;
+}
+.hero + .picked-topics {
+  margin-top: 26px;
+}
+.hero + .picked-topics h2 {
+  margin: 0;
+}
+.hero + .picked-topics .topic-cards {
+  grid-template-columns: repeat(auto-fit, minmax(min(390px, 100%), 1fr));
+  max-height: 50vh;
+}
+.paused-edits {
+  gap: 18px;
+  flex-wrap: wrap;
+}
+@media (max-width: 960px) {
+  .picker .picker-caption p {
+    font-size: 14px;
+  }
+  .picker .picker-caption button.text {
+    font-size: 13px;
+  }
+  .picker-caption {
+    margin: 6px 0 12px;
+  }
+  .topic-cards {
+    max-height: clamp(185px, calc(100dvh - 330px), 600px);
+  }
+}
+@media (max-width: 740px) {
+  .picker .picker-caption p {
+    display: none;
+  }
+  .picker .picker-caption button.text {
+    font-size: 14px;
+  }
+  .picked-topics button.text {
+    font-size: 14px;
+  }
+  .topic-cards {
+    max-height: 32vh;
+  }
+  dialog:has(.topic-picker) {
+    padding: 20px 16px 16px;
+  }
+  .topic-picker > p {
+    font-size: 14px;
+  }
+  .topic-search {
+    grid-template-columns: 1fr;
+  }
+  .topic-search select {
+    max-width: none;
+  }
+  .topic-tools .row button {
+    padding: 6px 9px;
+    font-size: 13px;
+  }
+  .topic-tools .text {
+    font-size: 13px;
+  }
+  .topic-scroll {
+    height: clamp(160px, calc(90dvh - 365px), 440px);
+  }
+  .topic-scroll label {
+    gap: 9px;
+    padding: 10px 8px;
+  }
+  .topic-scroll strong {
+    font-size: 15px;
+  }
+  .topic-confirm {
+    gap: 12px;
+  }
+  .topic-confirm small {
+    font-size: 12px;
+  }
+  .topic-confirm button.primary {
+    min-width: auto;
+    padding: 12px;
+    font-size: 14px;
+  }
+  .topic-confirm button.text {
+    font-size: 13px;
+  }
+  .section-heading:has(.paused-edits) {
+    flex-wrap: wrap;
+  }
+}
+@media (max-height: 640px) and (min-width: 741px) {
+  dialog:has(.topic-picker) {
+    padding: 18px 24px 15px;
+  }
+  .topic-picker > p {
+    margin: 6px 0 12px;
+  }
+  .topic-tools {
+    margin: 10px 0;
+  }
+  .topic-confirm {
+    padding-top: 12px;
+  }
+  .topic-cards {
+    max-height: 240px;
+  }
+}

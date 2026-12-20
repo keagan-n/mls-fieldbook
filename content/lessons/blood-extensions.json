@@ -1,0 +1,373 @@
+[
+  {
+    "id": "blood-mns",
+    "area": "Blood banking",
+    "buildsOn": "blood-enzymes",
+    "title": "MNS antibodies and glycophorin variants",
+    "objective": "Use red cell phenotype, reactivity and patient context to distinguish an MNS specificity from the need for specially selected red cells.",
+    "cases": [],
+    "sections": [
+      {
+        "title": "Read two related antigen pairs",
+        "body": "A panel places M, N, S and s beside each other. That arrangement can make the columns look like four versions of one trait. In ordinary expression, M and N are carried on glycophorin A, encoded by GYPA. S and s are carried on glycophorin B, encoded by GYPB. U is also associated with glycophorin B. The genes are closely linked, yet a result in the M column cannot substitute for the S column.\n\nThe distinction becomes useful when an unusual donor lacks both S and s. Loss of glycophorin B can remove both and U together while leaving glycophorin A available for M and N expression. Other GYPB variants leave some U expression. A shorthand S−s− label therefore does not establish the unit’s U status.",
+        "table": [
+          [
+            "Finding",
+            "First inference",
+            "Unresolved question"
+          ],
+          [
+            "M+N+",
+            "Both common glycophorin A determinants present",
+            "How strongly does the antibody react?"
+          ],
+          [
+            "S+s−",
+            "S present and s absent",
+            "Is the antibody directed at S or another antigen?"
+          ],
+          [
+            "S−s−",
+            "Unusual glycophorin B expression",
+            "Is U absent or expressed as a variant?"
+          ]
+        ]
+      },
+      {
+        "title": "Look for cells that separate hypotheses",
+        "body": "A strong reaction with an M+S+ cell supports either specificity if both are still in consideration. An M−S+ cell and an M+S− cell separate them. Look beyond the reactive cells to determine what the negatives actually exclude. Some examples of anti-M react strongly with M+N− cells yet weakly or imperceptibly with M+N+ cells. A negative result on a heterozygous cell may reflect antigen dosage.\n\nA short panel is useful for ranking possibilities. Independent evidence, appropriate exclusions, the patient’s reliable antigen type and the service’s identification criteria still matter. Recent transfusion can make an apparent patient phenotype misleading."
+      },
+      {
+        "title": "Translate the antibody into a component decision",
+        "body": "Anti-M often reacts best below body temperature. Its name alone does not specify a transfusion requirement. Canadian Blood Services describes 37 °C indirect antiglobulin test compatibility as an option in most patients with anti-M and specifically recommends M-negative units for people with sickle cell disease and anti-M. Follow the applicable local policy. IgG anti-M reactive at 37 °C during pregnancy deserves separate obstetric assessment.\n\nFor a clinically significant anti-U, a routine inventory search can return many incompatible units. A normal reaction with control material does not prove that a rare antigen-negative donor has been found. Involve the reference service and confirm appropriate target negativity and compatibility. Previous clinically significant specificity still matters if a later screen becomes weak."
+      }
+    ],
+    "example": {
+      "prompt": "Only M+N− cells react. All of them are s positive. Which negative would weaken anti-s as the sole explanation?",
+      "solution": "A nonreactive M−N+ S−s+ cell carries s without M and offers strong s expression. This helps separate the two candidate antibodies. It does not independently prove anti-M."
+    },
+    "recall": {
+      "prompt": "Can an S−s− donor record alone authorize selection for anti-U?",
+      "solution": "No. Some S−s− cells express variant U. Establish U status and compatibility through the appropriate reference evaluation."
+    },
+    "sources": [
+      [
+        "Glycophorins and GYPB variants",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11390614/"
+      ],
+      [
+        "Anti-U-like in S−s− phenotypes",
+        "https://pubmed.ncbi.nlm.nih.gov/21880045/"
+      ],
+      [
+        "Anti-M and antigen dosage",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC2798772/"
+      ],
+      [
+        "Canadian Blood Services · Anti-M recommendations",
+        "https://professionaleducation.blood.ca/en/transfusion/best-practices/serological-best-practices"
+      ],
+      [
+        "Lifeblood · Phenotyped red cells",
+        "https://www.lifeblood.com.au/health-professionals/products/blood-components/modifications/red-cell-phenotyped"
+      ]
+    ]
+  },
+  {
+    "id": "blood-scd",
+    "area": "Blood banking",
+    "buildsOn": "blood-antigens",
+    "title": "Antigen matching and hyperhemolysis in SCD",
+    "objective": "Distinguish preventive matching from antibody-directed selection and interpret paired total hemoglobin and HbA after transfusion in sickle cell disease.",
+    "cases": [],
+    "sections": [
+      {
+        "title": "Start with the patient’s own antigen record",
+        "body": "The American Society of Hematology suggests obtaining an extended antigen profile early in sickle cell disease (SCD), ideally before the first transfusion. At minimum the suggested profile includes C/c, E/e, K, Jkᵃ/Jkᵇ, Fyᵃ/Fyᵇ, M/N and S/s. A profile describes the patient. It does not mean every unit must match every recorded antigen.\n\nSerologic typing may reflect donor cells after a transfusion in the preceding three months. Genotyping is preferred for an extended profile and can identify variants that routine serology misses. Retrieve prior antibody findings across hospitals. An antibody can decline below detection between encounters and still matter for the next transfusion."
+      },
+      {
+        "title": "Separate prevention from treatment history",
+        "body": "For transfused patients with SCD, ASH recommends prophylactic matching for Rh antigens C and E or their full pairs and for K in addition to ABO and D. Further matching may reduce exposure to other targets. A documented clinically significant alloantibody adds a distinct requirement for units lacking the implicated antigen. These layers apply together.\n\nGenetic detail can change an apparently simple decision. Some partial C genotypes yield C-reactive cells yet lack portions of conventional C. Conversely, the erythroid-silencing ACKR1 GATA variant can produce an Fy(b−) red cell phenotype without the usual risk of making anti-Fyᵇ. Apply the specific interpreted genotype rather than generalizing these exceptions to every weak phenotype.",
+        "table": [
+          [
+            "Record",
+            "What it contributes"
+          ],
+          [
+            "Patient antigen profile",
+            "Which mismatches could occur"
+          ],
+          [
+            "Prior clinically significant antibody",
+            "A specific antigen to avoid"
+          ],
+          [
+            "Current compatible crossmatch",
+            "Compatibility under the test conditions"
+          ],
+          [
+            "Interpreted variant report",
+            "Possible exception to a simple phenotype rule"
+          ]
+        ]
+      },
+      {
+        "title": "Follow two hemoglobin measurements together",
+        "body": "In an HbSS recipient who produces no endogenous HbA, HbA tracks donor contribution after ordinary HbA-containing red cell transfusion. Multiply total hemoglobin in g/dL by HbA as a decimal to estimate its concentration. A changing percentage alone may reflect the denominator.\n\nA significant hemoglobin drop within 21 days, supporting evidence of hemolysis or a characteristic change in hemoglobin fractions, and exclusion of alternative explanations support a delayed hemolytic transfusion reaction. ASH defines hyperhemolysis by a rapid fall below the pretransfusion hemoglobin accompanied by rapid loss of posttransfusion HbA. Loss of recipient cells can accompany destruction of donor cells. A negative direct antiglobulin test or antibody screen does not exclude this complication. Prompt specialist review is essential because further transfusion can aggravate hemolysis."
+      }
+    ],
+    "example": {
+      "prompt": "An HbSS patient starts at 7.0 g/dL, reaches 10.0 g/dL with 30% HbA and then drops rapidly to 5.0 g/dL with 6% HbA. What changed?",
+      "solution": "HbA fell from 10 × 0.30 = 3.0 to 5 × 0.06 = 0.30 g/dL. Total hemoglobin fell below 7.0 g/dL. This raises concern for hyperhemolysis and requires urgent evaluation of hemolysis and alternative causes."
+    },
+    "recall": {
+      "prompt": "Why record Kidd and Duffy even when routine prophylaxis specifies Rh and K?",
+      "solution": "The extended profile helps investigate later antibodies and supports additional matching when indicated. Profiling and routine unit selection answer different questions."
+    },
+    "sources": [
+      [
+        "ASH · Sickle cell transfusion support recommendations",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6988392/"
+      ],
+      [
+        "Indications for transfusion in sickle cell disease",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC8791131/"
+      ],
+      [
+        "Lifeblood · Phenotyped red cells",
+        "https://www.lifeblood.com.au/health-professionals/products/blood-components/modifications/red-cell-phenotyped"
+      ]
+    ]
+  },
+  {
+    "id": "blood-graft",
+    "area": "Blood banking",
+    "buildsOn": "blood-grouping",
+    "title": "ABO transitions after stem cell transplant",
+    "objective": "Determine the direction of an ABO barrier and connect graft infusion, hemolysis and delayed erythroid recovery to the relevant antibody source.",
+    "cases": [],
+    "sections": [
+      {
+        "title": "Keep two ABO records visible",
+        "body": "Allogeneic hematopoietic stem cell transplantation replaces a blood-forming system. HLA compatibility and ABO compatibility are separate questions. Record the original recipient group, graft donor group, transplant phase and interim transfusions before interpreting today’s forward and reverse results. In this discussion donor means the graft donor, which can differ from the donor of an intervening red cell unit.\n\nStart with the antibody direction. If recipient plasma contains an antibody to an antigen on donor red cells, the mismatch is major. If donor plasma or donor B cells provide antibody against residual recipient red cells, the mismatch is minor. Both directions can coexist. The terms describe direction and do not rank clinical severity.",
+        "table": [
+          [
+            "Recipient → graft donor",
+            "Recipient against donor",
+            "Donor against recipient",
+            "Mismatch"
+          ],
+          [
+            "O → B",
+            "Anti-B",
+            "None expected",
+            "Major"
+          ],
+          [
+            "B → O",
+            "None expected",
+            "Anti-B",
+            "Minor"
+          ],
+          [
+            "A → B",
+            "Anti-B",
+            "Anti-A",
+            "Bidirectional"
+          ],
+          [
+            "A → A",
+            "None expected",
+            "None expected",
+            "ABO matched"
+          ]
+        ]
+      },
+      {
+        "title": "Use the timing to locate antibody production",
+        "body": "At infusion the amount of incompatible red cells or plasma carried by a graft matters. For example, recipient anti-A may attack mature A cells within a marrow product. These cells are distinct from the donor progenitors that will later produce erythrocytes.\n\nA second pattern commonly appears around the second week. Donor B lymphocytes transferred with the graft can produce antibody against residual recipient cells. This passenger lymphocyte syndrome can cause a newly positive direct antiglobulin test, a falling hemoglobin concentration and biochemical evidence of hemolysis. An antibody detected immediately after infusion could instead have arrived in donor plasma. Reconstruct the timing and specificity before attributing the source."
+      },
+      {
+        "title": "Recognize selective failure of red cell recovery",
+        "body": "After a major mismatch, surviving recipient plasma cells can continue producing antibody against donor ABO antigens. Donor erythroid precursors may fail to mature while neutrophils and platelets recover. Persistent anemia, very few reticulocytes and marked depletion of marrow erythroid precursors support pure red cell aplasia. Evaluate competing causes. Isolated low hemoglobin cannot distinguish production failure from destruction.\n\nChanging to donor-type support is a separate decision. A transfused unit may temporarily make forward typing look like conversion. Review serial anti-donor antibody results, evidence of donor erythroid recovery, intervening transfusions and graft status against the transplant service’s criteria. There is no single calendar day on which a new ABO label is safe for every patient."
+      }
+    ],
+    "example": {
+      "prompt": "An AB recipient receives an A graft. New anti-B is associated with hemolysis on day 11. Which remaining cells are at risk?",
+      "solution": "The original AB cells carry B. Donor A lymphocytes can produce anti-B. This direction and timing fit a minor mismatch with passenger lymphocyte hemolysis."
+    },
+    "recall": {
+      "prompt": "Why might a normal neutrophil count coexist with ongoing transfusion dependence?",
+      "solution": "Residual recipient ABO antibody can selectively impair erythroid recovery despite successful engraftment in other lineages. Reticulocytes and marrow findings help distinguish this from hemolysis."
+    },
+    "sources": [
+      [
+        "ABO mismatch and hematopoietic transplantation",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4797460/"
+      ],
+      [
+        "ABO mismatch patterns and delayed hemolysis",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6375375/"
+      ],
+      [
+        "Immune-mediated anemia after hematopoietic transplantation",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9043947/"
+      ]
+    ]
+  },
+  {
+    "id": "blood-surveillance",
+    "area": "Blood banking",
+    "buildsOn": "blood-reactions",
+    "title": "Reaction definitions and causal attribution",
+    "objective": "Separate bedside urgency, surveillance case criteria and causal attribution using the archived CDC reaction definitions.",
+    "cases": [],
+    "sections": [
+      {
+        "title": "Use the right definitions for the right purpose",
+        "body": "A patient who develops new symptoms during transfusion needs immediate assessment under the local reaction protocol. Stop the transfusion and summon appropriate clinical help. Never wait for a numerical threshold before responding. The calculations in this lesson apply to retrospective review after the patient is receiving care.\n\nThe January 2026 CDC NHSN hemovigilance protocol version 3.0 retains allergic, febrile nonhemolytic and hypotensive reaction definitions in its archive. These are useful for comparing case records. The protocol no longer requests these categories for routine NHSN module submission. A facility can retain its own surveillance and other reporting obligations."
+      },
+      {
+        "title": "Reconstruct a temperature or pressure change",
+        "body": "Use a baseline measured before transfusion and record when symptoms began relative to the end of transfusion. The archived febrile nonhemolytic definition has two routes. The oral temperature route requires both a final temperature of at least 38 °C and a rise of at least 1 °C. Chills or rigors independently meet the symptom route within the same window. Hemolysis and other serious explanations still require clinical evaluation.\n\nIn adults, the hypotensive definition also requires two numerical findings. Calculate the fall in systolic pressure as baseline minus observed value. Exclude alternative transfusion reactions that present with hypotension. Pediatric criteria differ, so do not carry adult cutoffs into a child’s chart.",
+        "table": [
+          [
+            "Archived pattern",
+            "Onset during transfusion or after cessation",
+            "Decisive observations"
+          ],
+          [
+            "Febrile nonhemolytic",
+            "Within 4 hours",
+            "Both fever criteria or chills or rigors"
+          ],
+          [
+            "Hypotensive in adults",
+            "Within 1 hour",
+            "Systolic fall ≥30 mm Hg to ≤80 mm Hg and other reactions excluded"
+          ],
+          [
+            "Allergic, definitive case",
+            "Within 4 hours",
+            "At least two listed manifestations"
+          ],
+          [
+            "Allergic, probable case",
+            "Within 4 hours",
+            "One qualifying finding such as isolated hives"
+          ]
+        ]
+      },
+      {
+        "title": "Grade evidence separately from harm",
+        "body": "For an allergic event, itching and hives are two distinct listed findings. Repeating the observation of hives in two locations does not create a second type of symptom. Airway or cardiovascular involvement alongside mucocutaneous symptoms raises concern for anaphylaxis. Do not use the count of findings as a severity score.\n\nImputability describes the strength of the link to transfusion. Under the archived allergic criteria, two listed symptoms first appearing three hours after completion can satisfy a definitive case definition yet have only possible imputability. Earlier onset and the absence of plausible drug, food or environmental exposures support a stronger link. A completed review records what occurred, how serious it was and how likely transfusion was to have caused it."
+      }
+    ],
+    "example": {
+      "prompt": "An adult’s systolic pressure changes from 109 to 80 mm Hg during transfusion. Competing reactions have been excluded. Does the archived adult definition fit?",
+      "solution": "109 − 80 = 29 mm Hg. The endpoint meets the absolute limit but the fall is less than 30 mm Hg. This fails the definitive surveillance definition without diminishing clinical urgency."
+    },
+    "recall": {
+      "prompt": "Do hives appearing on both arms count as two manifestations?",
+      "solution": "They represent one manifestation, urticaria. A separate listed finding such as pruritus would change the count."
+    },
+    "sources": [
+      [
+        "CDC NHSN 2026 · Archived definitions, pp. 23–28",
+        "https://stacks.cdc.gov/view/cdc/257652/cdc_257652_DS1.pdf#page=23"
+      ],
+      [
+        "Lifeblood · Suspected transfusion reactions",
+        "https://www.lifeblood.com.au/health-professionals/clinical-practice/adverse-events/management-of-suspected-reactions"
+      ]
+    ]
+  },
+  {
+    "id": "blood-plasma-exchange",
+    "area": "Blood banking",
+    "buildsOn": "blood-exchange",
+    "title": "Plasma exchange kinetics and rebound",
+    "objective": "Estimate the plasma compartment, interpret nonlinear removal and distinguish replacing volume from replacing a missing plasma protein.",
+    "cases": [],
+    "sections": [
+      {
+        "title": "Locate the target before calculating a volume",
+        "body": "Therapeutic plasma exchange removes plasma and returns cellular components with replacement fluid. A red cell exchange instead targets the erythrocyte population. A patient can have a small red cell volume and a large plasma compartment at the same time. Decide which one contains the substance of interest.\n\nWhen estimated whole blood volume is supplied, use plasma volume = blood volume × (1 − hematocrit as a fraction). A blood volume of 5 L with hematocrit 40% contains about 2 L of red cells and 3 L of plasma. One liter is 1,000 mL. An exchanged volume of 4,500 mL in this example represents 4,500 ÷ 3,000 = 1.5 plasma volumes. This approximation describes the compartment and does not prescribe a treatment."
+      },
+      {
+        "title": "Account for mixing during removal",
+        "body": "Assume a well-mixed, constant intravascular volume, target-free replacement and negligible synthesis or redistribution during the interval. Fluid replaced early mixes with plasma still containing target. As the concentration falls, each additional liter removes less of the original material. In this teaching model, the fraction remaining after x plasma volumes is e raised to the power −x.\n\nThe table gives rounded values for mental arithmetic. Apply the remaining fraction to the initial concentration when estimating a postexchange result. To estimate the fraction removed specifically by the second volume, subtract the cumulative amounts. The difference between 86% and 63% is 23 percentage points of the original load.",
+        "table": [
+          [
+            "Plasma volumes",
+            "Original target remaining",
+            "Original target removed"
+          ],
+          [
+            "0",
+            "100%",
+            "0%"
+          ],
+          [
+            "1",
+            "37%",
+            "63%"
+          ],
+          [
+            "1.5",
+            "22%",
+            "78%"
+          ],
+          [
+            "2",
+            "14%",
+            "86%"
+          ],
+          [
+            "3",
+            "5%",
+            "95%"
+          ]
+        ]
+      },
+      {
+        "title": "Explain rebound and replacement",
+        "body": "The measured plasma concentration samples one compartment. IgM is predominantly intravascular, whereas much IgG resides outside the vascular space. An IgG concentration can rise after exchange as material redistributes. Ongoing synthesis also matters. A substantial immediate decline does not establish the same percentage reduction in the whole body pool.\n\nReplacement fluid changes the model. Albumin can replace volume without providing the full range of plasma proteins. In immune thrombotic thrombocytopenic purpura, exchange can remove inhibitory antibodies while replacement plasma supplies ADAMTS13. A target-free decay model cannot predict the final concentration of an enzyme entering with replacement fluid. Identify whether the question asks about the inhibitor, the enzyme or volume balance."
+      }
+    ],
+    "example": {
+      "prompt": "A 4 L blood volume has a hematocrit of 25%. An illustrative exchange removes 3 L and replaces that volume with target-free fluid. The starting marker is 200 units/L. Estimate the immediate concentration.",
+      "solution": "Plasma volume is 4 × 0.75 = 3 L. One plasma volume leaves about 37%, so 200 × 0.37 = 74 units/L. The removed concentration equivalent is 126 units/L."
+    },
+    "recall": {
+      "prompt": "Why can a larger initial plasma decline coexist with a smaller total body reduction?",
+      "solution": "The intravascular compartment may contain only a small share of the total pool. Material outside it can remain available for redistribution."
+    },
+    "sources": [
+      [
+        "Principles of separation and plasma exchange kinetics",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3878701/"
+      ],
+      [
+        "Plasma exchange and immunoglobulin distribution",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3434331/"
+      ],
+      [
+        "Therapeutic plasma exchange in critical illness",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10164453/"
+      ],
+      [
+        "TTP guidance · Plasma replacement and ADAMTS13",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10615956/"
+      ],
+      [
+        "Illustrative kinetics of intravascular removal",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC2535895/"
+      ],
+      [
+        "Plasma volume and modeled removal",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7480555/"
+      ]
+    ]
+  }
+]

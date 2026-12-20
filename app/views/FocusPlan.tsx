@@ -4,12 +4,14 @@ import { areas } from '../core/library'
 import { defaultPlan, validPlan } from '../core/plan'
 import { useApp } from '../core/context'
 import { Modal, SubjectIcon } from '../components/Common'
-import { Check, Cap, Right } from '../components/Icons'
+import { Check, Cap, Right, Target } from '../components/Icons'
 
 export function SectionList({
   value,
   change,
+  choose,
 }: {
+  choose?: () => void
   value: string[]
   change: (sections: string[]) => void
 }) {
@@ -22,7 +24,15 @@ export function SectionList({
           {all ? 'Clear all' : 'Select all'}
         </button>
       </div>
-      <p>We’ll remember your choices.</p>
+      <div className="row spread picker-caption">
+        <p>We’ll remember your choices.</p>
+        {choose && (
+          <button disabled={!value.length} className="text" onClick={choose}>
+            <Target size={16} />
+            Choose topics
+          </button>
+        )}
+      </div>
       <div className="section-options" role="group" aria-label="Sections for practice">
         {areas.map((area) => (
           <label key={area}>

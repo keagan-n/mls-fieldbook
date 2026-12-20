@@ -14,7 +14,7 @@ import {
   type Credential,
 } from '../core/library'
 import { shuffle } from '../core/study'
-import { calendarText, defaultPlan, focusSession, focusSet } from '../core/plan'
+import { calendarText, defaultPlan, focusLabel, focusSession, focusSet } from '../core/plan'
 import { secondsPerCase } from '../core/library'
 import { useApp } from '../core/context'
 import { Modal, Sources } from '../components/Common'
@@ -155,7 +155,7 @@ export function Exams() {
           {amt
             ? 'One dedicated form across nine work areas. No calculator.'
             : 'Three separate forms across all seven sections. An onscreen calculator is available.'}{' '}
-          Your Study selections only affect shorter sets.
+          Shorter sets use the sections or topics you chose in Study.
         </p>
         <button className="primary" onClick={() => showExam()}>
           Choose practice exam <Arrow size={17} />
@@ -163,7 +163,7 @@ export function Exams() {
       </div>
       <div className="panel">
         <h2>Timed set</h2>
-        <p>{plan.subjects.length === areas.length ? 'All seven sections' : plan.subjects.join(' · ')}</p>
+        <p>{focusLabel(plan)}</p>
         <div className="chips">
           {[10, 25, 50, 75, 100].map((n) => (
             <button key={n} aria-pressed={length === n} onClick={() => change(n)}>
@@ -179,7 +179,7 @@ export function Exams() {
         >
           Start {size} cases · {(size * secondsPerCase(plan.target)) / 60} min <Arrow size={17} />
         </button>
-        {size < length && <small>There are {size} distinct practice cases in your sections.</small>}
+        {size < length && <small>There are {size} distinct practice cases in your selection.</small>}
       </div>
       <button className="text" onClick={showGuide}>
         <Cap size={18} />

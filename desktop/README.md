@@ -16,7 +16,7 @@ npm --prefix desktop run package
 node desktop/verify.mjs
 ```
 
-The fixture test checks isolated renderer storage, module loading and restricted paths. The smoke test builds a temporary copy containing the real study content and a separate test script. It starts a session, checks an answer, reloads, resumes and verifies a real backup download to a temporary profile. Both tests delete their temporary workspaces on exit. On Apple silicon with Rosetta already installed, run `npm --prefix desktop run smoke -- --x64` to exercise the Intel app as well. The release packager never appends the test code.
+The fixture test checks isolated renderer storage, module loading and restricted paths. The smoke test builds a temporary copy containing the real study content and a separate test script. It chooses a topic, starts a session, checks an answer, saves the related lesson, reloads, resumes and verifies a real backup download with the reading list and practice selection in a temporary profile. Both tests delete their temporary workspaces on exit. On Apple silicon with Rosetta already installed, run `npm --prefix desktop run smoke -- --x64` to exercise the Intel app as well. The release packager never appends the test code.
 
 The verifier checks the complete contents of `app.asar`, the version, the allowed references and the exact bytes of the renderer and main process. It verifies the Mac signature and CPU type on macOS and checks the executable architecture for a Windows target. Run a separate clean installation test on each supported platform before broader distribution.
 

@@ -21,6 +21,7 @@ export type Lesson = {
   area: string
   title: string
   objective: string
+  buildsOn?: string
   cases: string[]
   sections: { title: string; body: string; table?: string[][] }[]
   sources: Reference[]

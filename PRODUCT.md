@@ -6,7 +6,9 @@ MLS Fieldbook is a private, desktop-first exam study tool. The learner chooses s
 
 A learner can read a lesson, work related cases, move to the next lesson or keep practicing across the current selection. An answer marked unsure earns normal credit. The app uses recent errors and uncertainty to identify topics worth reviewing and vary subsequent questions. Preserve the current question, checked answers and notes when a learner opens a lesson.
 
-Keep advanced choices in Library and Exams. Give timed sessions a running deadline, a review opportunity and feedback after submission. Track distinct first tries, repeats and checks after a gap separately. Never infer a certification score from these measures.
+The reading list belongs to the learner. Let them save a lesson directly from feedback or add several from any subject while studying. Preserve the current question, practice selection and reading history when they reorder the list.
+
+Keep topic selection optional in Study. Use the same selection for reading order, continuous practice, focused study tools and short timed sets. Preserve whole-section choices so one action can return to them. Keep custom set controls in Library and full rehearsals in Exams. Give timed sessions a running deadline, a review opportunity and feedback after submission. Track distinct first tries, repeats and checks after a gap separately. Never infer a certification score from these measures.
 
 ## Distribution and data
 

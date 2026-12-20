@@ -261,17 +261,17 @@ describe('Practice plan and spacing', () => {
       expect(s.due - t).toBe([3, 7, 14, 14, 14][index] * DAY)
     }
   })
-  it('respects the chosen subjects and only restricts the explicit topic in its subject', () => {
-    const plan = { ...defaultPlan(), topics: ['chem-acid'] }
+  it('limits short timed sets to chosen lessons and restores section coverage without filters', () => {
+    const plan = { ...defaultPlan(), topics: ['chem-acid', 'heme-indices'] }
     const selected = focusSet(plan, new Map(), now)
-    expect(selected.selected.every((q) => q.area !== 'Chemistry' || q.lessonId === 'chem-acid')).toBe(
-      true,
-    )
+    expect(selected.selected.every((q) => plan.topics.includes(q.lessonId))).toBe(true)
     const set = focusSession(plan, new Map(), now)
     expect(set).toHaveLength(12)
-    for (const area of plan.subjects) expect(set.filter((q) => q.area === area)).toHaveLength(4)
     expect(set.every((q) => inPlan(q, plan))).toBe(true)
     expect(new Set(set.map((q) => q.id)).size).toBe(12)
+    expect(new Set(set.map((q) => q.lessonId))).toEqual(new Set(plan.topics))
+    const simple = focusSession(defaultPlan(), new Map(), now)
+    for (const area of plan.subjects) expect(simple.filter((q) => q.area === area)).toHaveLength(4)
     const wide = focusSession({ ...defaultPlan(), size: 12 }, new Map(), now)
     expect(new Set(wide.map((q) => q.lessonId)).size).toBe(12)
     expect(areas.length).toBe(7)
@@ -347,6 +347,16 @@ describe('Retrieval practice and arithmetic', () => {
     expect(calc('retic')).toBe(24)
     expect(calc('pool')).toBe(2.19)
     expect(calc('inheritance', 1)).toBe(75)
+  })
+  it('filters each study tool by topic while keeping the broader decks accessible', () => {
+    const plan = { ...defaultPlan(), topics: ['chem-acid', 'heme-indices', 'blood-panels'] }
+    const cards = drillSet('Concept recall', 'Focus', plan, [], now).selected
+    expect(new Set(cards.map((d) => d.lessonId))).toEqual(new Set(plan.topics))
+    for (const deck of decks) {
+      const { group, selected } = drillSet(deck, 'Focus', plan, [], now)
+      expect(selected).toEqual(group.filter((d) => plan.topics.includes(d.lessonId)))
+      expect(drillSet(deck, '', plan, [], now).selected).toEqual(group)
+    }
   })
   it('keeps self-assessment distinct from graded case results', () => {
     const p = defaultPlan()
