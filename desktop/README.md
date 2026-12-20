@@ -34,15 +34,14 @@ ditto -c -k --sequesterRsrc --keepParent "release/MLS Fieldbook-darwin-x64/MLS F
 npm --prefix desktop run windows
 node desktop/verify.mjs win32-x64
 python3 desktop/installer.py
-python3 tools/portable.py
 ```
 
 Windows installer generation requires NSIS 3. Use the `MAKENSIS` environment variable if its compiler is outside your PATH. Some installations also need `NSISDIR`. Setup installs under the current user's LocalAppData and registers shortcuts and uninstall information under that account. Uninstall targets explicitly listed app files, leaving the study profile and exported backups in place.
 
-The Mac builds use local ad hoc signatures and have no Apple notarization. The Windows executable and installer are unsigned. Operating systems may block transferred copies. A single-file offline HTML build provides an alternative. No automatic updater is included.
+The Mac builds use local ad hoc signatures and have no Apple notarization. The Windows executable and installer are unsigned. Operating systems may block transferred copies. The Help menu opens the repository’s latest release. Updates are manual.
 
 ## Bundle boundaries
 
-Packager stages only the manifest, runtime entry point, generated reference list, third-party notices, HTML and regular web assets. It omits original question JSON, source maps, PDFs, research notes, backups and test fixtures. The compiled app contains its study text and answer keys. An ASAR archive provides no confidentiality.
+Packager stages only the manifest, runtime entry point, one-way menu preload, generated reference list, third-party notices, HTML and regular web assets. It omits original question JSON, source maps, PDFs, research notes, backups and test fixtures. The compiled app contains its study text and answer keys. An ASAR archive provides no confidentiality.
 
-The renderer uses [Electron’s custom protocol API](https://www.electronjs.org/docs/latest/api/protocol) with a restricted path list, sandboxing, isolated context, no Node integration and a content security policy. It denies permission requests and prevents in-app navigation and popups. Only exact HTTPS URLs drawn from the compiled case, lesson and exam reference lists can launch the external browser. Following a link contacts that site. See [Electron’s security recommendations](https://www.electronjs.org/docs/latest/tutorial/security).
+The renderer uses [Electron’s custom protocol API](https://www.electronjs.org/docs/latest/api/protocol) with a restricted path list, sandboxing, isolated context, no Node integration and a content security policy. It denies permission requests and prevents in-app navigation and popups. The renderer can open only exact HTTPS URLs drawn from the compiled reference lists. Native menu events expose no Electron or filesystem handles to the renderer. The native Help menu links directly to the repository release page. Following a link contacts that site. See [Electron’s security recommendations](https://www.electronjs.org/docs/latest/tutorial/security).

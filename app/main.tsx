@@ -1,3 +1,4 @@
+import { useDesktopMenu } from './core/desktop'
 import { createRoot } from 'react-dom/client'
 import { useEffect, useMemo, useRef, useState } from 'react'
 import '@fontsource-variable/dm-sans/index.css'
@@ -6,7 +7,7 @@ import './study.css'
 import { Context, pages, selection, type Page, type Fieldbook } from './core/context'
 import { createSession, summarize, transition, checked, type Session, type Profile } from './core/study'
 import { startPractice, continuePractice } from './core/adaptive'
-import { loadProfile, persist } from './core/storage'
+import { download, loadProfile, persist } from './core/storage'
 import { lessonMap, type Credential } from './core/library'
 import { Brand, Modal } from './components/Common'
 import { Cap, Play, Down, Left } from './components/Icons'
@@ -111,6 +112,14 @@ function App() {
     go('Study')
     run(true)
   }
+  useDesktopMenu((command) => {
+    if (document.querySelector('dialog[open]')) return
+    if (command === 'export') download(profile)
+    else if (command === 'preferences') show('goal')
+    else if (command === 'guide') show('guide')
+    else if (command === 'resume') active ? resume() : go('Study')
+    else if (!activity && pages.includes(command)) go(command)
+  })
   function finish() {
     if (!active?.stream) return
     if (
@@ -323,11 +332,6 @@ function App() {
             <footer>
               Independent MLS study tool · Clinical review pending ·{' '}
               {warning ? 'Temporary progress' : 'Progress saved locally'}
-              {location.protocol === 'file:' && (
-                <small>
-                  Portable copy · Export progress before moving this file or changing browsers.
-                </small>
-              )}
             </footer>
           </main>
         </>

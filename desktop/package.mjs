@@ -69,6 +69,7 @@ try {
   }
   await writeFile(join(source, 'links.json'), JSON.stringify([...links]))
   await copyFile(join(import.meta.dirname, 'main.cjs'), join(source, 'main.cjs'))
+  await copyFile(join(import.meta.dirname, 'preload.cjs'), join(source, 'preload.cjs'))
   if (testing)
     await appendFile(
       join(source, 'main.cjs'),
@@ -104,6 +105,10 @@ try {
   })
   const app = join(folder, 'MLS Fieldbook.app')
   if (mac) {
+    // A Mac download contains just the app bundle. Keep runtime notices with it.
+    for (const name of ['LICENSE', 'LICENSES.chromium.html']) {
+      await copyFile(join(folder, name), join(app, 'Contents/Resources', name))
+    }
     execFileSync('codesign', ['--force', '--deep', '--sign', '-', app], {
       stdio: 'inherit',
     })

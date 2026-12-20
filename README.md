@@ -1,23 +1,24 @@
 # MLS Fieldbook
 
-Private, offline study software for medical laboratory scientist candidates preparing for ASCP or AMT. Pick the sections you want to study and keep going for as long as you like. There is no account, daily quota or required study schedule.
+A React desktop app for ASCP and AMT medical laboratory scientist exam prep. Choose your sections and move between lessons and practice at your own pace.
+
+## Download and install
+
+Sign in to GitHub with access to this private repository, then choose your computer below. Each download includes the whole app, all lessons and all questions. No terminal, development tools or separate account are needed to study.
+
+| Download | Install |
+| --- | --- |
+| [**Windows · x64**](https://github.com/keagan-n/mls-fieldbook/releases/latest/download/MLS-Fieldbook-Windows-x64-Setup.exe) | Run Setup. Leave **Run MLS Fieldbook** selected on the last screen. Setup adds a Start menu entry and a desktop shortcut. |
+| [**Mac · Apple silicon**](https://github.com/keagan-n/mls-fieldbook/releases/latest/download/MLS-Fieldbook-Mac-Apple-Silicon.zip) | Open the ZIP, drag **MLS Fieldbook** into Applications and open it. |
+| [**Mac · Intel**](https://github.com/keagan-n/mls-fieldbook/releases/latest/download/MLS-Fieldbook-Mac-Intel.zip) | Open the ZIP, drag **MLS Fieldbook** into Applications and open it. |
+
+On a Mac, [About This Mac](https://support.apple.com/en-us/116943) identifies the chip or Intel processor. The [latest release](https://github.com/keagan-n/mls-fieldbook/releases/latest) also has the version, notes and checksums. GitHub’s green Code menu downloads source files for developers.
+
+These private builds are unsigned on Windows and ad hoc signed without Apple notarization on Mac. [Windows SmartScreen](https://learn.microsoft.com/en-us/windows/apps/package-and-deploy/smartscreen-reputation) or [macOS Gatekeeper](https://support.apple.com/en-us/102445) may warn or block a download. Keep system protections enabled. Only install software from a trusted source.
 
 ![MLS Fieldbook section picker with Chemistry, Hematology and Blood banking selected](docs/images/sections.png)
 
-## Open the app
-
-Download one file from the [private releases](https://github.com/keagan-n/mls-fieldbook/releases). The packaged versions include the study material and runtime. No separate Node.js or Python installation is needed.
-
-| Computer | File | How to open |
-| --- | --- | --- |
-| Windows x64 | `MLS-Fieldbook-Windows-x64-Setup.exe` | Run Setup. It installs for your Windows user and adds Start menu and desktop shortcuts. |
-| Mac with Apple silicon | `MLS-Fieldbook-Mac-Apple-Silicon.zip` | Unzip and move **MLS Fieldbook** into Applications. |
-| Intel Mac | `MLS-Fieldbook-Mac-Intel.zip` | Unzip and move **MLS Fieldbook** into Applications. |
-| Either desktop | `MLS-Fieldbook-Portable.html` | Save the single file to a permanent folder and open it locally in a desktop browser. |
-
-These are private preview builds. Windows Setup is unsigned. The Mac builds have local ad hoc signatures and lack Apple notarization. If your computer blocks a build, use the portable copy on a permitted device. Keep security settings enabled. A release includes a SHA-256 file to check download integrity.
-
-**Keep a backup.** Open **Progress → Export progress** to save a private JSON file. Use **Restore backup** to move to another device, desktop edition or browser. Restore replaces the current profile after confirmation. A portable copy uses the browser's local storage and may lose access to it if you change its path, clear browser data or use a private window. Back up first. Keep notes free of patient or identifiable information.
+**Keep a backup.** Open **Progress → Export progress** to save a private JSON file. Use **Restore backup** to move to another computer. Restore replaces the current profile after confirmation. Keep notes free of patient or identifiable information. To find updates, use **Help → Get the latest desktop release**.
 
 ## Study in one sitting
 
@@ -27,7 +28,7 @@ These are private preview builds. Windows Setup is unsigned. The Mac builds have
 4. Open **Library** to search any lesson, use recall prompts, try calculations and reference ranges or build a custom set. **Progress** shows first attempts, repeats, notes and topics to revisit. You can read or practice any of them directly.
 5. Use **Exams** for a full rehearsal. A timed session keeps running when you leave or close the app. Review flagged questions before submission if there is time. Explanations appear after submission.
 
-In a question, use **A–D** to choose an option and **Enter** to check or advance. **F** toggles a timed flag. **⌘ K** or **Ctrl K** focuses the library search.
+In a question, use **A–D** to choose an option and **Enter** to check or advance. **F** toggles a timed flag. **⌘ K** or **Ctrl K** focuses the library search. Use **⌘** on Mac or **Ctrl** on Windows with **1–4** for the four main pages, **,** for preferences or **Shift S** to export a backup.
 
 ## What is included
 
@@ -61,13 +62,13 @@ npm --prefix desktop run smoke
 node desktop/verify.mjs
 ```
 
-- `npm run dev` starts a local UI preview. `npm run portable` creates the self-contained HTML file. See [desktop packaging and verification](desktop/README.md).
+- `npm run dev` starts a local renderer preview for development. See [desktop packaging and verification](desktop/README.md).
 - `tools/content.py` validates authored JSON under `content/`, joins questions to lessons and builds deterministic exam forms. The generated library stays out of Git. See the [editorial workflow](docs/content.md).
 - `app/core/` contains the TypeScript scheduler, session transitions, calculations, backup validation and library. `app/views/` and `app/components/` implement the React UI. Python runs at build and validation time.
-- `npm run check` runs Python tests, Vitest, strict TypeScript checks and the production build. For end-to-end checks with Python Playwright and Chromium installed, run `python3 tests/desktop_preview.py`. Set `PW_CHANNEL=chrome` to use installed Chrome. Pass `release/MLS-Fieldbook-Portable.html` to repeat against the portable copy.
+- `npm run check` runs Python tests, Vitest, strict TypeScript checks and the production build. For end-to-end checks with Python Playwright and Chromium installed, run `python3 tests/desktop_preview.py`. Set `PW_CHANNEL=chrome` to use installed Chrome. For native menus, persistence and a real download, use the desktop smoke test.
 
 ## Privacy and distribution
 
-The app stores one learner profile per local OS user in the desktop build. It runs without a server, cloud account, telemetry or sync. Opening a reference in a separate browser contacts the linked site. The app never needs Google Drive access.
+The app stores one learner profile per local OS user in the desktop build. It runs without a server, cloud account, telemetry or sync. Opening a reference or checking for a new release launches the system browser and contacts the linked site. The app never needs Google Drive access.
 
 Keep this repository, study material and downloads private. No open-source license has been granted for the project. A public release requires separate content, rights, security and clinical review. Bundled components retain their licenses in [third-party notices](THIRD_PARTY_NOTICES.txt) and the desktop runtime distribution.

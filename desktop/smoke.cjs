@@ -44,7 +44,7 @@ app.once('browser-window-created', (_event, win) => {
      await tick()
     }
     const first=await waitFor(()=>document.querySelector("h1"),"heading")
-    const result=[first.textContent,typeof require,(await fetch("/main.cjs")).status]
+    const result=[first.textContent,typeof require,(await fetch("/main.cjs")).status,typeof window.fieldbookDesktop?.onCommand,typeof window.ipcRenderer]
     if(${pass}===0){
       await press("Start practice")
       const answer=await waitFor(()=>document.querySelector(".choice"),"answer")
@@ -57,20 +57,34 @@ app.once('browser-window-created', (_event, win) => {
       await press("Resume practice")
       await waitFor(()=>document.querySelector(".feedback"),"recovered feedback")
       await press("Save & exit")
-      await press("Progress")
+
     }
     return result
    })()`)
-      const base = [pass === 0 ? 'Choose sections' : 'Continue practice', 'undefined', 403]
+      const base = [
+        pass === 0 ? 'Choose sections' : 'Continue practice',
+        'undefined',
+        403,
+        'function',
+        'undefined',
+      ]
       if (pass === 0) {
         assert.deepEqual(facts, [...base, true])
         pass++
         wc.reload()
       } else {
         assert.deepEqual(facts, base)
-        await wc.executeJavaScript(
-          `[...document.querySelectorAll('button')].find(el=>el.textContent.includes('Export progress')).click()`,
-        )
+        const menu = Menu.getApplicationMenu()
+        const trigger = (id) => menu.getMenuItemById(id).click()
+        trigger('Progress')
+        await wc.executeJavaScript(`(async()=>{
+          for(let i=0;i<100;i++) {
+            if(document.querySelector('h1')?.textContent==='Progress')return
+            await new Promise(resolve=>setTimeout(resolve,40))
+          }
+          throw Error('Desktop navigation command failed')
+        })()`)
+        trigger('export')
       }
     } catch (err) {
       fail(err)

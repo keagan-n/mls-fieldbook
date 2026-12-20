@@ -25,6 +25,7 @@ const out = join(root, 'dist')
 const expected = new Map([
   ['web/index.html', join(out, 'index.html')],
   ['main.cjs', join(import.meta.dirname, 'main.cjs')],
+  ['preload.cjs', join(import.meta.dirname, 'preload.cjs')],
   ['THIRD_PARTY_NOTICES.txt', join(root, 'THIRD_PARTY_NOTICES.txt')],
 ])
 for (const file of await readdir(join(out, 'assets'))) {
@@ -53,6 +54,10 @@ const links = json('links.json')
 assert.ok(links.every((url) => url.startsWith('https://')))
 assert.deepEqual(links.sort(), [...allowed].sort())
 
+for (const name of ['LICENSE', 'LICENSES.chromium.html']) {
+  const notice = await readFile(mac ? join(app, 'Contents/Resources', name) : join(base, name))
+  assert.ok(notice.length > 1000, 'Missing runtime notice ' + name)
+}
 if (mac) {
   execFileSync('codesign', ['--verify', '--strict', '--deep', app], { stdio: 'inherit' })
   execFileSync(

@@ -1,13 +1,12 @@
 """End-to-end checks in fresh, isolated Chromium profiles using a production build.
 
 Run after npm run build with Playwright installed. PW_CHANNEL=chrome uses an
-installed Chrome. Pass a portable .html path to repeat the suite offline.
+installed Chrome. Desktop integration is tested separately in Electron.
 """
 
 import json
 import os
 import re
-import sys
 import threading
 from functools import partial
 from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
@@ -411,16 +410,13 @@ if __name__ == "__main__":
     with sync_playwright() as playwright:
         browser = playwright.chromium.launch(channel=os.getenv("PW_CHANNEL") or None)
         try:
-            if len(sys.argv) > 1:
-                run(browser, Path(sys.argv[1]).resolve().as_uri())
-            else:
-                with ThreadingHTTPServer(
-                    ("127.0.0.1", 0), partial(Handler, directory=str(ROOT / "dist"))
-                ) as server:
-                    threading.Thread(target=server.serve_forever, daemon=True).start()
-                    try:
-                        run(browser, f"http://127.0.0.1:{server.server_port}/")
-                    finally:
-                        server.shutdown()
+            with ThreadingHTTPServer(
+                ("127.0.0.1", 0), partial(Handler, directory=str(ROOT / "dist"))
+            ) as server:
+                threading.Thread(target=server.serve_forever, daemon=True).start()
+                try:
+                    run(browser, f"http://127.0.0.1:{server.server_port}/")
+                finally:
+                    server.shutdown()
         finally:
             browser.close()

@@ -1,4 +1,4 @@
-const { app, BrowserWindow, protocol, session, shell } = require('electron')
+const { app, BrowserWindow, Menu, protocol, session, shell } = require('electron')
 const { readFile } = require('node:fs/promises')
 const { join, extname } = require('node:path')
 const links = new Set(require('./links.json'))
@@ -55,6 +55,88 @@ function external(url) {
     shell.openExternal(url).catch((error) => console.error(error.message))
   }
 }
+function installMenu() {
+  const mac = process.platform === 'darwin'
+  const item = (id, label, accelerator) => ({
+    id,
+    label,
+    ...(accelerator ? { accelerator } : {}),
+    click() {
+      const win = BrowserWindow.getAllWindows()[0]
+      if (win && !win.isDestroyed() && win.webContents.getURL() === home) {
+        win.webContents.send('fieldbook:menu', id)
+      }
+    },
+  })
+  const preferences = item('preferences', 'Exam preferences…', 'CmdOrCtrl+,')
+  const separator = { type: 'separator' }
+  Menu.setApplicationMenu(
+    Menu.buildFromTemplate([
+      ...(mac
+        ? [
+            {
+              label: app.name,
+              submenu: [
+                { role: 'about' },
+                separator,
+                preferences,
+                separator,
+                { role: 'services' },
+                separator,
+                { role: 'hide' },
+                { role: 'hideOthers' },
+                { role: 'unhide' },
+                separator,
+                { role: 'quit' },
+              ],
+            },
+          ]
+        : []),
+      {
+        label: 'File',
+        submenu: [
+          item('resume', 'Return to study', 'CmdOrCtrl+Shift+R'),
+          item('export', 'Export progress…', 'CmdOrCtrl+Shift+S'),
+          ...(!mac ? [separator, preferences] : []),
+          separator,
+          { role: mac ? 'close' : 'quit' },
+        ],
+      },
+      { role: 'editMenu' },
+      {
+        label: 'Go',
+        submenu: ['Study', 'Library', 'Exams', 'Progress'].map((page, index) =>
+          item(page, page, 'CmdOrCtrl+' + (index + 1)),
+        ),
+      },
+      {
+        label: 'View',
+        submenu: [
+          { role: 'resetZoom' },
+          { role: 'zoomIn' },
+          { role: 'zoomOut' },
+          separator,
+          { role: 'togglefullscreen' },
+        ],
+      },
+      { role: 'windowMenu' },
+      {
+        role: 'help',
+        submenu: [
+          item('guide', 'Exam guide'),
+          {
+            label: 'Get the latest desktop release…',
+            click: () =>
+              shell
+                .openExternal('https://github.com/keagan-n/mls-fieldbook/releases/latest')
+                .catch((error) => console.error(error.message)),
+          },
+          ...(!mac ? [separator, { role: 'about' }] : []),
+        ],
+      },
+    ]),
+  )
+}
 function createWindow() {
   const win = new BrowserWindow({
     width: 1320,
@@ -64,6 +146,7 @@ function createWindow() {
     show: false,
     autoHideMenuBar: true,
     webPreferences: {
+      preload: join(__dirname, 'preload.cjs'),
       sandbox: true,
       contextIsolation: true,
       nodeIntegration: false,
@@ -99,6 +182,13 @@ if (!app.requestSingleInstanceLock()) {
     win.focus()
   })
   app.whenReady().then(() => {
+    if (process.platform === 'win32') app.setAppUserModelId('io.github.keagan-n.mls-fieldbook')
+    app.setAboutPanelOptions({
+      applicationName: 'MLS Fieldbook',
+      applicationVersion: app.getVersion(),
+      copyright: 'Independent study software · Clinical review pending',
+    })
+    installMenu()
     protocol.handle('fieldbook', serve)
     session.defaultSession.setPermissionCheckHandler(() => false)
     session.defaultSession.setPermissionRequestHandler((_wc, _permission, reply) => reply(false))

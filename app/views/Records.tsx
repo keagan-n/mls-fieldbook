@@ -154,12 +154,6 @@ function Backup() {
     <div className="backup">
       <h2>Your data</h2>
       <p>Progress and notes stay on this device. Keep your backup private.</p>
-      {location.protocol === 'file:' && (
-        <p>
-          This portable copy uses storage in the current browser. Use Export progress before moving the
-          file, switching browsers or installing the desktop version.
-        </p>
-      )}
       <div className="row">
         <button className="secondary" onClick={() => download(profile)}>
           <Save size={16} />

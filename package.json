@@ -7,7 +7,6 @@
     "content": "python3 tools/content.py",
     "dev": "npm run content && vite",
     "build": "npm run content && tsc --noEmit && vite build --base=./",
-    "portable": "npm run build && python3 tools/portable.py",
     "test": "npm run content && python3 -m unittest discover -s tests && vitest run",
     "typecheck": "tsc --noEmit",
     "check": "npm test && npm run build"
