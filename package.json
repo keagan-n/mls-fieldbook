@@ -1,13 +1,13 @@
 {
   "name": "mls-fieldbook",
-  "version": "0.3.0",
+  "version": "0.4.0",
   "private": true,
   "type": "module",
   "scripts": {
     "content": "python3 tools/content.py",
     "dev": "npm run content && vite",
     "build": "npm run content && tsc --noEmit && vite build --base=./",
-    "test": "npm run content && python3 -m unittest discover -s tests && vitest run",
+    "test": "npm run content && python3 -m unittest discover -s tests && node --test tests/updates.cjs && vitest run",
     "typecheck": "tsc --noEmit",
     "check": "npm test && npm run build"
   },

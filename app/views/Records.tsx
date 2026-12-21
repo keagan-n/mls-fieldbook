@@ -136,6 +136,14 @@ function Backup() {
   const input = useRef<HTMLInputElement>(null)
   const [incoming, read] = useState<Profile>(),
     [error, setError] = useState('')
+  async function showBackups() {
+    const opened = await window.fieldbookDesktop?.updates?.backups().catch(() => false)
+    setError(
+      opened
+        ? ''
+        : 'No update folder opened. Your first automatic backup is saved when you install an update here.',
+    )
+  }
   async function load(file?: File) {
     if (!file) return
     try {
@@ -163,6 +171,11 @@ function Backup() {
           <Upload size={16} />
           Restore backup
         </button>
+        {window.fieldbookDesktop?.updates && (
+          <button className="text" onClick={showBackups}>
+            Open update backups
+          </button>
+        )}
       </div>
       <input
         hidden

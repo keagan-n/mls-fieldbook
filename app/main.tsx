@@ -1,3 +1,4 @@
+import { useDesktopUpdates } from './components/Updates'
 import { useDesktopMenu } from './core/desktop'
 import { createRoot } from 'react-dom/client'
 import { useEffect, useMemo, useRef, useState } from 'react'
@@ -55,6 +56,16 @@ function App() {
   const active = session && session.phase !== 'done' ? session : undefined
   const lesson = lessonMap.get(lessonId || '')
   const deadline = active?.deadline
+  const updates = useDesktopUpdates(
+    profile,
+    warning
+      ? 'Resolve the progress warning before updating.'
+      : deadline
+        ? 'Finish your timed session before updating. The timer is still running.'
+        : running || activity
+          ? 'Return to Study before updating so you can keep your place.'
+          : '',
+  )
   const displayed = report ?? (running && session?.phase === 'done' ? session : undefined)
   const mainPage =
     lesson || libraryPages.includes(page) ? 'Library' : page === 'Review' ? 'Progress' : page
@@ -116,7 +127,8 @@ function App() {
   }
   useDesktopMenu((command) => {
     if (document.querySelector('dialog[open]')) return
-    if (command === 'export') download(profile)
+    if (command === 'updates') updates.check()
+    else if (command === 'export') download(profile)
     else if (command === 'preferences') show('goal')
     else if (command === 'guide') show('guide')
     else if (command === 'resume') active ? resume() : go('Study')
@@ -259,6 +271,7 @@ function App() {
             </div>
           </header>
           <main className="wrap">
+            {page === 'Study' && !lesson && !modal && updates.banner}
             {report && lesson && (
               <button className="text return" onClick={() => openLesson(undefined)}>
                 <Left size={16} />
@@ -334,10 +347,12 @@ function App() {
             <footer>
               Independent MLS study tool · Clinical review pending ·{' '}
               {warning ? 'Temporary progress' : 'Progress saved locally'}
+              {updates.footer}
             </footer>
           </main>
         </>
       )}
+      {updates.dialog}
       {modal === 'guide' && <Guide close={close} />}
       {modal === 'goal' && <Goal close={close} />}
       {modal === 'exam' && <Exam close={close} initial={examTarget} />}

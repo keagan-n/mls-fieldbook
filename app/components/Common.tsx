@@ -78,10 +78,12 @@ export function Modal({
   title,
   children,
   onClose,
+  locked = false,
 }: {
   title: string
   children: ReactNode
   onClose: () => void
+  locked?: boolean
 }) {
   const ref = useRef<HTMLDialogElement>(null)
   useEffect(() => {
@@ -93,18 +95,23 @@ export function Modal({
     <dialog
       ref={ref}
       aria-labelledby="dialog-title"
-      onCancel={onClose}
+      onCancel={(e) => {
+        e.preventDefault()
+        if (!locked) onClose()
+      }}
       onClick={(e) => {
-        if (e.target === ref.current) {
+        if (!locked && e.target === ref.current) {
           const r = ref.current.getBoundingClientRect()
           if (e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom)
             onClose()
         }
       }}
     >
-      <button className="close" aria-label="Close" onClick={onClose}>
-        <X size={19} />
-      </button>
+      {!locked && (
+        <button className="close" aria-label="Close" onClick={onClose}>
+          <X size={19} />
+        </button>
+      )}
       <h2 id="dialog-title">{title}</h2>
       {children}
     </dialog>

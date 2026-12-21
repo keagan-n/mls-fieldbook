@@ -156,6 +156,18 @@ export function loadProfile() {
 export function persist(profile: Profile) {
   localStorage.setItem(key, JSON.stringify(profile))
 }
+// Confirm the exact bytes read by the isolated preload match the last
+// rendered state and can be imported through Progress after a restart.
+export function readyForUpdate(profile: Profile) {
+  try {
+    const raw = localStorage.getItem(key)
+    if (!raw || raw !== JSON.stringify(profile) || new Blob([raw]).size > 6_000_000) return false
+    parseProfile(raw)
+    return true
+  } catch {
+    return false
+  }
+}
 export function download(profile: Profile) {
   const url = URL.createObjectURL(new Blob([JSON.stringify(profile)], { type: 'application/json' }))
   const link = document.createElement('a')

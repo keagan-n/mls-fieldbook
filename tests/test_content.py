@@ -231,6 +231,18 @@ class WindowsInstaller(unittest.TestCase):
             self.assertIn("SetShellVarContext current", script)
             self.assertIn(r'Delete "$INSTDIR\resources\app.asar"', script)
             self.assertNotIn("RMDir /r", script)
+            self.assertIn('"/FIELDUPDATE="', script)
+            self.assertIn("IfSilent 0 reject", script)
+            self.assertIn("WaitForSingleObject", script)
+            self.assertIn(r'Rename "$Previous" "$INSTDIR"', script)
+            self.assertLess(
+                script.index("File /r"), script.index('Rename "$INSTDIR" "$Previous"')
+            )
+            self.assertLess(
+                script.index('Rename "$Stage" "$INSTDIR"'),
+                script.index(r'Delete "$Previous\resources\app.asar"'),
+            )
+
             self.assertNotIn("HKLM", script)
             self.assertNotIn("$APPDATA", script)
             (folder / "bad$name").touch()

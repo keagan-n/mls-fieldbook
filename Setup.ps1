@@ -75,7 +75,7 @@ try {
     Invoke-FieldbookNpm ci '--include=dev'
     Invoke-FieldbookNpm run build
     Invoke-FieldbookNpm '--prefix' desktop ci '--include=dev' '--ignore-scripts'
-    Invoke-FieldbookNpm '--prefix' desktop run package
+    Invoke-FieldbookNpm '--prefix' desktop run package '--' '--local'
     $target = & node.exe -p 'process.arch'
     $app = Join-Path $PSScriptRoot "release\MLS Fieldbook-win32-$target\MLS Fieldbook.exe"
     Write-Host "Built $app"

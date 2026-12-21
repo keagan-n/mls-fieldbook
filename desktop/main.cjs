@@ -3,6 +3,7 @@ const { readFile } = require('node:fs/promises')
 const { join, extname } = require('node:path')
 const links = new Set(require('./links.json'))
 const home = 'fieldbook://study/index.html'
+const updatesEnabled = require('./package.json').fieldbookUpdates === true
 const mime = {
   '.html': 'text/html; charset=utf-8',
   '.js': 'text/javascript',
@@ -124,6 +125,7 @@ function installMenu() {
         role: 'help',
         submenu: [
           item('guide', 'Exam guide'),
+          ...(updatesEnabled ? [item('updates', 'Check for updates…')] : []),
           {
             label: 'Get the latest desktop release…',
             click: () =>
@@ -152,9 +154,11 @@ function createWindow() {
       nodeIntegration: false,
       webSecurity: true,
       devTools: false,
+      additionalArguments: updatesEnabled ? ['--fieldbook-updates'] : [],
     },
   })
   const contents = win.webContents
+  if (updatesEnabled) require('./updates/bind.cjs').bindUpdates(win, home)
   contents.setWindowOpenHandler(({ url }) => {
     external(url)
     return { action: 'deny' }

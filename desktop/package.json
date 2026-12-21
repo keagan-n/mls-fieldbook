@@ -1,6 +1,6 @@
 {
   "name": "mls-fieldbook-desktop",
-  "version": "0.3.0",
+  "version": "0.4.0",
   "private": true,
   "type": "module",
   "scripts": {
@@ -8,7 +8,11 @@
     "test": "node package.mjs --fixture",
     "smoke": "node package.mjs --smoke",
     "windows": "node package.mjs --windows --x64",
-    "intel": "node package.mjs --x64"
+    "intel": "node package.mjs --x64",
+    "test:update": "node test-update.mjs",
+    "sign-release": "node release.mjs sign",
+    "verify-release": "node release.mjs verify",
+    "verify-published": "node verify-published.mjs"
   },
   "devDependencies": {
     "@electron/asar": "4.3.4",

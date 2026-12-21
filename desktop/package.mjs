@@ -22,6 +22,10 @@ const testing = smoke || fixture
 const platform = process.argv.includes('--windows') ? 'win32' : process.platform
 const arch = process.argv.includes('--x64') ? 'x64' : process.arch
 const mac = platform === 'darwin'
+const updates =
+  !testing &&
+  !process.argv.includes('--local') &&
+  ((mac && ['arm64', 'x64'].includes(arch)) || (platform === 'win32' && arch === 'x64'))
 // Intel smoke tests can also run on Apple silicon with Rosetta installed.
 const translated = mac && process.arch === 'arm64' && arch === 'x64'
 if (testing && (platform !== process.platform || (arch !== process.arch && !translated)))
@@ -73,6 +77,19 @@ try {
   await writeFile(join(source, 'links.json'), JSON.stringify([...links]))
   await copyFile(join(import.meta.dirname, 'main.cjs'), join(source, 'main.cjs'))
   await copyFile(join(import.meta.dirname, 'preload.cjs'), join(source, 'preload.cjs'))
+  if (updates) {
+    await mkdir(join(source, 'updates'))
+    for (const file of [
+      'public.pem',
+      'feed.cjs',
+      'controller.cjs',
+      'transport.cjs',
+      'install.cjs',
+      'bind.cjs',
+    ]) {
+      await copyFile(join(import.meta.dirname, 'updates', file), join(source, 'updates', file))
+    }
+  }
   if (testing)
     await appendFile(
       join(source, 'main.cjs'),
@@ -84,6 +101,7 @@ try {
       name: 'mls-fieldbook',
       productName: 'MLS Fieldbook',
       version: config.version,
+      fieldbookUpdates: updates,
       main: 'main.cjs',
     }),
   )
@@ -111,6 +129,28 @@ try {
     // A Mac download contains just the app bundle. Keep runtime notices with it.
     for (const name of ['LICENSE', 'LICENSES.chromium.html']) {
       await copyFile(join(folder, name), join(app, 'Contents/Resources', name))
+    }
+    if (updates) {
+      const helper = join(app, 'Contents/MacOS/Fieldbook Updater')
+      execFileSync(
+        'cc',
+        [
+          '-arch',
+          arch === 'arm64' ? 'arm64' : 'x86_64',
+          '-mmacosx-version-min=12.0',
+          '-fobjc-arc',
+          '-framework',
+          'Foundation',
+          '-Wall',
+          '-Werror',
+          '-O2',
+          '-o',
+          helper,
+          join(import.meta.dirname, 'updates/swap.m'),
+        ],
+        { stdio: 'inherit' },
+      )
+      execFileSync('codesign', ['--force', '--sign', '-', helper], { stdio: 'inherit' })
     }
     execFileSync('codesign', ['--force', '--deep', '--sign', '-', app], {
       stdio: 'inherit',

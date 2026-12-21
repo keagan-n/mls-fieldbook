@@ -12,4 +12,4 @@ Keep topic selection optional in Study. Use the same selection for reading order
 
 ## Distribution and data
 
-Build with React, TypeScript and Python. Bundle the content for offline use on macOS and Windows with no developer tooling required at run time. Keep one learner profile per local OS user. Support explicit backup and restore without a cloud account. Distribute the app through public GitHub Releases. Keep learner files, source documents, private notes and signing credentials out of Git and the packaged app.
+Build with React, TypeScript and Python. Bundle the content for offline use on macOS and Windows with no developer tooling required at run time. Keep one learner profile per local OS user. Support explicit backup and restore without a cloud account. Distribute the app through public GitHub Releases. Release builds should check quietly for signed updates, defer to the learner on when to restart, and save a restorable local backup before handing off to the installer. Keep updates out of live exams. Keep learner files, source documents, private notes and signing credentials out of Git and the packaged app.

@@ -2,7 +2,7 @@
 
 A React desktop app for ASCP and AMT medical laboratory scientist exam prep. Choose your sections and move between lessons and practice at your own pace.
 
-[Get the desktop app](#download-and-install) · [Take the tour](#desktop-tour) · [Browse 140 lessons](docs/lessons.md) · [See the exam coverage](#what-is-included)
+[Get the desktop app](#download-and-install) · [Update an installed copy](#updating-fieldbook) · [Take the tour](#desktop-tour) · [Browse 140 lessons](docs/lessons.md) · [See the exam coverage](#what-is-included)
 
 ## Download and install
 
@@ -14,13 +14,28 @@ Choose your computer below. The downloads are public and work without a GitHub a
 | [**Mac · Apple silicon**](https://github.com/keagan-n/mls-fieldbook/releases/latest/download/MLS-Fieldbook-Mac-Apple-Silicon.zip) | Open the ZIP, drag **MLS Fieldbook** into Applications and open it. |
 | [**Mac · Intel**](https://github.com/keagan-n/mls-fieldbook/releases/latest/download/MLS-Fieldbook-Mac-Intel.zip) | Open the ZIP, drag **MLS Fieldbook** into Applications and open it. |
 
-On a Mac, [About This Mac](https://support.apple.com/en-us/116943) identifies the chip or Intel processor. The [latest release](https://github.com/keagan-n/mls-fieldbook/releases/latest) also has the version, notes and checksums. GitHub’s green Code menu downloads source files for developers.
+Mac downloads require macOS 13 or newer. On a Mac, [About This Mac](https://support.apple.com/en-us/116943) identifies the chip or Intel processor. The [latest release](https://github.com/keagan-n/mls-fieldbook/releases/latest) also has the version, notes and checksums. GitHub’s green Code menu downloads source files for developers.
 
 These builds are unsigned on Windows and ad hoc signed without Apple notarization on Mac. [Windows SmartScreen](https://learn.microsoft.com/en-us/windows/apps/package-and-deploy/smartscreen-reputation) or [macOS Gatekeeper](https://support.apple.com/en-us/102445) may warn or block a download. Keep system protections enabled. Only install software from a trusted source.
 
 ![MLS Fieldbook section picker with Chemistry, Hematology and Blood banking selected](docs/images/sections.png)
 
-**Keep a backup.** Open **Progress → Export progress** to save a private JSON file. Use **Restore backup** to move to another computer. Restore replaces the current profile after confirmation. Keep notes free of patient or identifiable information. To find updates, use **Help → Get the latest desktop release**.
+## Updating Fieldbook
+
+**Upgrading from 0.3.0 or earlier?** Finish any timed session, choose **Progress → Export progress**, then quit Fieldbook. [Download the current app](#download-and-install) once. On Windows, run Setup again under the same account. On Mac, replace the older app in Applications. Reopen Fieldbook and check **Progress**. You can keep your existing profile without uninstalling.
+
+**From 0.4.0 onward**, Fieldbook checks GitHub when you open it. When a release is available, choose **What’s new** on Study to review the changes. **Update and restart** verifies the download, saves a backup and reopens the app. **Later** lets you keep working. Installation waits until a timed session ends.
+
+For a manual check, use **Check for updates** at the bottom of Study or in the **Help** menu. Press **Alt** on Windows to reveal the menu bar. You can still study without a connection.
+
+<details>
+<summary>See an example update and find your backups</summary>
+
+![Example of an available release with the changes, download size, Later and Update and restart controls](docs/images/update.png)
+
+**Progress → Open update backups** opens the folder of automatic snapshots from previous in-app updates. **Export progress** saves a copy wherever you choose. Use **Restore backup** if progress is missing or you move to another computer. Restore replaces your current progress after confirmation. Keep these files private and omit patient information from notes. See [updates and recovery](docs/updates.md) for help.
+
+</details>
 
 ## Desktop tour
 
@@ -143,18 +158,19 @@ Use the [automatic setup scripts](docs/setup.md) to provision missing runtimes l
 npm ci
 npm run check
 npm --prefix desktop ci --ignore-scripts
-npm --prefix desktop run package
+npm --prefix desktop run package -- --local
 npm --prefix desktop run smoke
-node desktop/verify.mjs
+node desktop/verify.mjs --local
 ```
 
 - `npm run dev` starts a local renderer preview for development. See [desktop packaging and verification](desktop/README.md).
+- To prepare the public desktop builds, follow [release packaging](desktop/README.md) and [signing and publication](docs/updates.md#publishing-a-release). Pushing a commit alone leaves installed apps unchanged.
 - `tools/content.py` validates authored JSON under `content/`, joins questions to lessons and builds deterministic exam forms. The generated application library stays out of Git. After editing content, refresh the lesson index with `python3 -m tools.catalog`. See the [editorial workflow](docs/content.md).
 - `app/core/` contains the TypeScript scheduler, session transitions, calculations, backup validation and library. `app/views/` and `app/components/` implement the React UI. Python runs at build and validation time.
-- `npm run check` runs Python tests, Vitest, strict TypeScript checks and the production build. For end-to-end checks with Python Playwright and Chromium installed, run `python3 tests/desktop_preview.py`. Set `PW_CHANNEL=chrome` to use installed Chrome. For native menus, persistence and a real download, use the desktop smoke test.
+- `npm run check` runs Python tests, Node.js updater tests, Vitest, strict TypeScript checks and the production build. For end-to-end checks with Python Playwright and Chromium installed, run `python3 tests/desktop_preview.py`. Set `PW_CHANNEL=chrome` to use installed Chrome. For native menus, persistence and a real download, use the desktop smoke test.
 
 ## Privacy and distribution
 
-The app stores one learner profile per local OS user in the desktop build. It runs without a server, cloud account, telemetry or sync. Opening a reference or checking for a new release launches the system browser and contacts the linked site. The app never needs Google Drive access.
+The app stores one learner profile per local OS user in the desktop build. It runs without a server, cloud account, telemetry or sync. Release builds check GitHub for a small signed release file on startup and periodically while open. The app downloads an installer only on request. These requests expose normal connection information such as your IP address to GitHub. No answers, study history, notes, or backup files are sent. Opening a reference launches the system browser and contacts that site. The app never needs Google Drive access.
 
 The project and downloads are public. No open-source license has been granted for the project or its educational content. Keep personal backups, notes and patient information out of GitHub. Read the [review status](docs/public-review.md) for limitations, including clinical validation and content permissions. Bundled components retain their licenses in [third-party notices](THIRD_PARTY_NOTICES.txt) and the desktop runtime distribution.

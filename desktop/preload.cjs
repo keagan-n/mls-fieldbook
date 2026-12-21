@@ -9,8 +9,27 @@ const commands = new Set([
   'preferences',
   'resume',
   'guide',
+  'updates',
 ])
+const updates = {
+  status: () => ipcRenderer.invoke('fieldbook:updates:status'),
+  check: () => ipcRenderer.invoke('fieldbook:updates:check'),
+  install() {
+    const snapshot = window.localStorage.getItem('mls-fieldbook.profile.v1')
+    return ipcRenderer.invoke('fieldbook:updates:install', snapshot)
+  },
+  cancel: () => ipcRenderer.invoke('fieldbook:updates:cancel'),
+  backups: () => ipcRenderer.invoke('fieldbook:updates:backups'),
+  releases: () => ipcRenderer.invoke('fieldbook:updates:releases'),
+  subscribe(handler) {
+    if (typeof handler !== 'function') throw new TypeError('An update handler is required')
+    const listener = (_event, state) => handler(state)
+    ipcRenderer.on('fieldbook:update-state', listener)
+    return () => ipcRenderer.removeListener('fieldbook:update-state', listener)
+  },
+}
 contextBridge.exposeInMainWorld('fieldbookDesktop', {
+  updates: process.argv.includes('--fieldbook-updates') ? updates : undefined,
   onCommand(handler) {
     if (typeof handler !== 'function') throw new TypeError('A menu handler is required')
     const listener = (_event, command) => {

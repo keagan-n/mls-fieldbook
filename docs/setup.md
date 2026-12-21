@@ -1,6 +1,6 @@
 # Build MLS Fieldbook for your desktop
 
-If you already have a packaged copy of MLS Fieldbook, open it directly. These launchers are for developers rebuilding the desktop app from source.
+If you already have a packaged copy of MLS Fieldbook, open it directly. These launchers are for developers rebuilding the desktop app from source. They build a local copy with the in-app updater disabled so it cannot overwrite your changes. For automatic update checks, [install a published desktop build](../README.md#download-and-install).
 
 ## First run
 

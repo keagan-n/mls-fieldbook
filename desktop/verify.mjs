@@ -6,7 +6,8 @@ import { join, resolve } from 'node:path'
 import config from './package.json' with { type: 'json' }
 
 const root = resolve(import.meta.dirname, '..')
-const target = process.argv[2] ?? process.platform + '-' + process.arch
+const target =
+  process.argv.slice(2).find((arg) => !arg.startsWith('--')) ?? process.platform + '-' + process.arch
 assert.match(target, /^(darwin|win32|linux)-(arm64|x64)$/)
 const base = join(root, 'release', 'MLS Fieldbook-' + target)
 const mac = target.startsWith('darwin-')
@@ -15,10 +16,12 @@ const archive = mac ? join(app, 'Contents/Resources/app.asar') : join(base, 'res
 const packaged = (name) => extractFile(archive, name)
 const json = (name) => JSON.parse(packaged(name).toString('utf8'))
 const manifest = json('package.json')
+const updates = !process.argv.includes('--local') && (mac || target === 'win32-x64')
 assert.deepEqual(manifest, {
   name: 'mls-fieldbook',
   productName: 'MLS Fieldbook',
   version: config.version,
+  fieldbookUpdates: updates,
   main: 'main.cjs',
 })
 const out = join(root, 'dist')
@@ -28,6 +31,18 @@ const expected = new Map([
   ['preload.cjs', join(import.meta.dirname, 'preload.cjs')],
   ['THIRD_PARTY_NOTICES.txt', join(root, 'THIRD_PARTY_NOTICES.txt')],
 ])
+if (updates) {
+  for (const file of [
+    'public.pem',
+    'feed.cjs',
+    'controller.cjs',
+    'transport.cjs',
+    'install.cjs',
+    'bind.cjs',
+  ]) {
+    expected.set('updates/' + file, join(import.meta.dirname, 'updates', file))
+  }
+}
 for (const file of await readdir(join(out, 'assets'))) {
   expected.set('web/assets/' + file, join(out, 'assets', file))
 }
@@ -36,7 +51,14 @@ const names = listPackage(archive, { isPack: false }).map((f) =>
 )
 assert.deepEqual(
   names.sort(),
-  ['package.json', 'links.json', 'web', 'web/assets', ...expected.keys()].sort(),
+  [
+    'package.json',
+    'links.json',
+    'web',
+    'web/assets',
+    ...(updates ? ['updates'] : []),
+    ...expected.keys(),
+  ].sort(),
 )
 for (const [name, path] of expected) {
   assert.ok(packaged(name).equals(await readFile(path)), 'Stale or altered asset ' + name)
@@ -59,6 +81,11 @@ for (const name of ['LICENSE', 'LICENSES.chromium.html']) {
   assert.ok(notice.length > 1000, 'Missing runtime notice ' + name)
 }
 if (mac) {
+  if (updates) {
+    const helper = join(app, 'Contents/MacOS/Fieldbook Updater')
+    execFileSync('lipo', [helper, '-verify_arch', target === 'darwin-arm64' ? 'arm64' : 'x86_64'])
+    execFileSync('codesign', ['--verify', '--strict', helper])
+  }
   const icon = await readFile(join(app, 'Contents/Resources/electron.icns'))
   assert.ok(icon.equals(await readFile(join(import.meta.dirname, 'Fieldbook.icns'))), 'Wrong app icon')
   execFileSync('codesign', ['--verify', '--strict', '--deep', app], { stdio: 'inherit' })

@@ -57,7 +57,7 @@ echo "Building MLS Fieldbook with Node $(node -v) and $(python3 -V)..."
 npm ci --include=dev
 npm run build
 npm --prefix desktop ci --include=dev --ignore-scripts
-npm --prefix desktop run package
+npm --prefix desktop run package -- --local
 target="$root/release/MLS Fieldbook-$(node -p 'process.platform+"-"+process.arch')"
 echo "Built in $target"
 if [[ $system == macos-* ]]; then
