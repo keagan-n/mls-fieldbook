@@ -2,7 +2,7 @@ import { listPackage, extractFile } from '@electron/asar'
 import { strict as assert } from 'node:assert'
 import { execFileSync } from 'node:child_process'
 import { open, readFile, readdir } from 'node:fs/promises'
-import { join, resolve } from 'node:path'
+import { join, normalize, resolve } from 'node:path'
 import config from './package.json' with { type: 'json' }
 
 const root = resolve(import.meta.dirname, '..')
@@ -13,7 +13,8 @@ const base = join(root, 'release', 'MLS Fieldbook-' + target)
 const mac = target.startsWith('darwin-')
 const app = join(base, 'MLS Fieldbook.app')
 const archive = mac ? join(app, 'Contents/Resources/app.asar') : join(base, 'resources/app.asar')
-const packaged = (name) => extractFile(archive, name)
+// ASAR traverses nested directories using the host path separator.
+const packaged = (name) => extractFile(archive, normalize(name))
 const json = (name) => JSON.parse(packaged(name).toString('utf8'))
 const manifest = json('package.json')
 const updates = !process.argv.includes('--local') && (mac || target === 'win32-x64')
