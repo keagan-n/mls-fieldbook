@@ -1,0 +1,327 @@
+@media (min-width: 1170px) {
+  .wrap:has(.builder) {
+    width: min(1190px, 92%);
+  }
+  .builder {
+    gap: 4%;
+    grid-template-columns: 195px minmax(0, 1fr) 285px;
+  }
+}
+@media (max-width: 1080px) {
+  .builder {
+    grid-template-columns: 175px 1fr 245px;
+    gap: 20px;
+  }
+  .builder .subject {
+    font-size: 15px;
+  }
+  .settings {
+    padding: 16px;
+  }
+  .library,
+  .reader {
+    gap: 30px;
+  }
+  .chips button {
+    padding: 7px 11px;
+  }
+  nav {
+    gap: 0;
+  }
+  nav button {
+    padding-inline: 10px;
+  }
+  .hero img {
+    width: 37%;
+  }
+}
+@media (max-width: 970px) {
+  .builder,
+  .library {
+    grid-template-columns: 1fr 244px;
+    gap: 22px;
+  }
+  .library {
+    grid-template-columns: 1fr;
+  }
+  .subjects {
+    grid-column: 1/-1;
+    display: flex;
+    gap: 5px;
+    overflow: auto;
+    position: static;
+    scrollbar-width: thin;
+  }
+  .subjects h3 {
+    display: none;
+  }
+  .subjects button {
+    white-space: nowrap;
+    width: auto;
+  }
+  .reader {
+    grid-template-columns: 185px minmax(0, 1fr);
+  }
+  .hero p {
+    font-size: 16px;
+  }
+  header .wrap {
+    width: 94%;
+  }
+  nav button {
+    padding-inline: 7px;
+    font-size: 14px;
+  }
+  .brand {
+    font-size: 21px;
+  }
+}
+@media (max-width: 850px) {
+  .columns {
+    grid-template-columns: minmax(0, 1.45fr) minmax(255px, 1fr);
+    gap: 24px;
+  }
+  .panel {
+    padding: 18px;
+  }
+  .subject {
+    gap: 11px;
+    font-size: 16px;
+  }
+  .subject progress {
+    width: 14%;
+  }
+  .hero img {
+    width: 33%;
+  }
+  .hero button {
+    padding: 12px 13px;
+  }
+  .guide {
+    padding: 10px;
+    font-size: 13px;
+    gap: 6px;
+  }
+  .guide svg {
+    display: none;
+  }
+}
+@media (max-width: 740px) {
+  .wrap {
+    width: 92%;
+  }
+  header .wrap {
+    flex-wrap: wrap;
+    height: auto;
+    padding-top: 12px;
+    gap: 8px;
+  }
+  nav {
+    order: 3;
+    justify-content: space-between;
+    width: 100%;
+    height: 46px;
+  }
+  nav button {
+    font-size: 13px;
+    padding: 5px;
+    gap: 5px;
+  }
+  .session-bar .wrap {
+    padding-block: 12px;
+    gap: 4px;
+  }
+  .session-bar strong {
+    order: 3;
+    width: 100%;
+    text-align: left;
+    font-size: 14px;
+    margin: 6px;
+  }
+  .hero {
+    margin: 20px 0 26px;
+    padding: 24px 20px;
+    display: block;
+    min-height: 0;
+    position: relative;
+    border-radius: 17px;
+  }
+  .hero img {
+    position: absolute;
+    right: 8px;
+    top: 8px;
+    width: 25%;
+  }
+  .hero h1 {
+    font-size: 30px;
+    max-width: 78%;
+  }
+  .hero p {
+    font-size: 15px;
+    margin-bottom: 18px;
+  }
+  .hero .row,
+  .lesson-actions,
+  .record .row,
+  .resume,
+  .sub > .row {
+    flex-wrap: wrap;
+  }
+  .hero button {
+    padding: 12px 10px;
+    font-size: 14px;
+    gap: 6px;
+    flex: auto;
+  }
+  .hero small {
+    font-size: 13px;
+  }
+  .columns,
+  .builder,
+  .reader,
+  .library {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 20px;
+  }
+  .builder,
+  .reader,
+  .library {
+    margin-top: 16px;
+  }
+  .settings {
+    position: static;
+    max-height: none;
+  }
+  .subject progress {
+    display: none;
+  }
+  .symbol {
+    width: 39px;
+    height: 39px;
+  }
+  .workspace {
+    margin: 14px auto;
+  }
+  .workspace .stem {
+    font-size: 20px;
+  }
+  .workspace .row {
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+  .workspace button {
+    font-size: 14px;
+  }
+  .workspace .info > .grow {
+    display: none;
+  }
+  .workspace .info > span {
+    font-size: 14px;
+  }
+  .workspace .info strong {
+    font-size: 16px;
+  }
+  .workspace .info button {
+    padding: 10px 4px;
+  }
+  .workspace .choice {
+    font-size: 16px;
+    padding: 13px;
+    gap: 11px;
+  }
+  .actions small {
+    max-width: none;
+  }
+  .chapters {
+    display: flex;
+    max-width: 100%;
+    overflow: auto;
+    position: static;
+  }
+  .chapters button {
+    white-space: nowrap;
+  }
+  .chapters h3 {
+    display: none;
+  }
+  .reader article > .row:first-child {
+    flex-wrap: wrap;
+  }
+  .reader h1,
+  .sub h1,
+  .library h1,
+  .topic-list h1 {
+    font-size: 30px;
+  }
+  .control,
+  .example {
+    padding: 14px;
+  }
+  .reader p {
+    font-size: 16px;
+  }
+  .control input {
+    width: 44%;
+  }
+  .record .grow {
+    flex-basis: 100%;
+  }
+  .domain .line {
+    padding-left: 6px;
+  }
+  .key-hint {
+    display: none;
+  }
+  dialog {
+    padding: 24px;
+  }
+}
+@media (max-width: 390px) {
+  .hero img {
+    display: none;
+  }
+  .hero h1 {
+    max-width: 100%;
+  }
+  h2 {
+    font-size: 21px;
+  }
+  nav button {
+    padding: 3px;
+    font-size: 12px;
+  }
+  .brand {
+    font-size: 19px;
+  }
+  .actions .primary {
+    width: 100%;
+  }
+  .info > span:not(.timer) {
+    display: none;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition: none !important;
+  }
+}
+
+.count {
+  height: 50px;
+}
+.count select {
+  font-size: 14px;
+  font-weight: 550;
+  cursor: pointer;
+  padding: 5px;
+  border-color: transparent;
+  color: var(--purple);
+  background-color: transparent;
+  margin-left: auto;
+}
+.choice[aria-pressed='true'] {
+  background: #f2eeff;
+}
+.workspace .choice[aria-pressed='true'] b {
+  color: white;
+}

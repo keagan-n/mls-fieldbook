@@ -14,7 +14,7 @@ function Test-FieldbookNode {
     if ($LASTEXITCODE -ne 0) { return $false }
     $v = [version]$v
     & npm.cmd --version | Out-Null
-    return ($LASTEXITCODE -eq 0 -and (($v.Major -eq 22 -and $v.Minor -ge 13) -or $v.Major -eq 24 -or $v.Major -ge 26))
+    return ($LASTEXITCODE -eq 0 -and (($v.Major -eq 22 -and $v.Minor -ge 18) -or $v.Major -eq 24 -or $v.Major -ge 26))
 }
 function Find-FieldbookPython {
     foreach ($name in 'python3.exe','python.exe') {

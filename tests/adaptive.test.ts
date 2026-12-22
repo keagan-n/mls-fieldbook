@@ -1,7 +1,9 @@
 import { describe, it, expect } from 'vitest'
 import { areas, getCase, studyBank, lessons } from '../app/core/library'
 import { defaultPlan } from '../app/core/plan'
-import { DAY, checked, emptyProfile, transition, type Profile } from '../app/core/study'
+import { DAY } from '../app/core/schedule'
+import { checked, transition } from '../app/core/study'
+import { emptyProfile, type Profile } from '../app/core/profile'
 import {
   changeSections,
   continuePractice,
@@ -12,7 +14,7 @@ import {
   suggestedLesson,
   weakTopics,
 } from '../app/core/adaptive'
-import { parseProfile } from '../app/core/storage'
+import { parseProfile } from '../app/core/validateProfile'
 
 const now = Date.UTC(2026, 11, 20)
 const chosen = defaultPlan().subjects

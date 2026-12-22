@@ -1,0 +1,322 @@
+import { SessionDialogs, type Dialog } from './SessionDialogs'
+import { Context, pages, selection, type Page, type Fieldbook } from './context'
+import { createSession, transition, checked } from '../core/study'
+import { summarize } from '../core/schedule'
+import { type Session } from '../core/profile'
+import { startPractice, continuePractice } from '../core/adaptive'
+import { download } from '../platform/storage'
+import { lessonMap, type Credential } from '../core/library'
+import { Brand } from '../components/Common'
+import { Cap, Play, Down, Left } from '../components/Icons'
+import { useEffect, useMemo, useRef, useState } from 'react'
+import { useProfile } from './useProfile'
+import { useSessionClock } from './useSessionClock'
+import { libraryPages, navTitle } from './navigation'
+import { useDesktopMenu } from '../platform/desktop'
+import type { Deck } from '../core/drills'
+import { useDesktopUpdates } from '../features/updates/Updates'
+import { Exam, Exams, Guide } from '../features/exams/Guide'
+import { Dashboard } from '../features/study/Dashboard'
+import { Goal } from '../features/study/FocusPlan'
+import { Builder } from '../features/practice/Builder'
+import { Practice } from '../features/practice/Practice'
+import { Results } from '../features/practice/Results'
+import { Reader } from '../features/lessons/Reader'
+import { Library } from '../features/lessons/Library'
+import { ReviewQueue } from '../features/progress/ReviewQueue'
+import { Progress } from '../features/progress/Progress'
+import { Drills } from '../features/drills/Drills'
+import { Tools } from '../features/drills/Tools'
+
+export function App() {
+  const { profile, update, warning, restore } = useProfile(() => go('Progress'))
+  const [page, setPage] = useState<Page>('Study'),
+    [running, run] = useState(false)
+  const [modal, show] = useState<Dialog>()
+  const [examTarget, chooseExam] = useState<Credential>('ASCP')
+  const [lessonId, openLesson] = useState<string>(),
+    [lessonArea, pickArea] = useState(''),
+    [term, search] = useState('')
+  const [builder, changeBuilder] = useState(selection())
+  const [report, showResults] = useState<Session>()
+  const [activity, setActivity] = useState<{ deck: Deck; area: string }>()
+  const savedOffset = useRef<number | undefined>(undefined)
+
+  const history = useMemo(() => summarize(profile.log), [profile.log])
+  const { session } = profile
+  const active = session && session.phase !== 'done' ? session : undefined
+  const lesson = lessonMap.get(lessonId || '')
+  const deadline = active?.deadline
+  const { now, setNow } = useSessionClock(deadline, running, (at) => {
+    update((prev) => transition(prev, { type: 'expire' }, at))
+    show(undefined)
+    if (!running) go('Progress')
+  })
+  const updates = useDesktopUpdates(
+    profile,
+    warning
+      ? 'Resolve the progress warning before updating.'
+      : deadline
+        ? 'Finish your timed session before updating. The timer is still running.'
+        : running || activity
+          ? 'Return to Study before updating so you can keep your place.'
+          : '',
+  )
+  const displayed = report ?? (running && session?.phase === 'done' ? session : undefined)
+  const mainPage =
+    lesson || libraryPages.includes(page) ? 'Library' : page === 'Review' ? 'Progress' : page
+  const links: Page[] =
+    mainPage === 'Library' ? libraryPages : mainPage === 'Progress' ? ['Progress', 'Review'] : []
+  useEffect(() => {
+    if (lessonId) return
+    if (
+      (report || activity || page === 'Progress' || page === 'Review') &&
+      savedOffset.current !== undefined
+    ) {
+      window.scrollTo(0, savedOffset.current)
+      savedOffset.current = undefined
+    } else window.scrollTo(0, 0)
+  }, [page, running, report, lessonId, builder.area, displayed?.started, activity])
+  function go(next: Page) {
+    setPage(next)
+    openLesson(undefined)
+    showResults(undefined)
+    savedOffset.current = undefined
+    setActivity(undefined)
+    run(false)
+    show(undefined)
+    setNow(Date.now())
+    window.scrollTo(0, 0)
+  }
+  function resume() {
+    if (!active) return
+    go('Study')
+    run(true)
+  }
+  useDesktopMenu((command) => {
+    if (document.querySelector('dialog[open]')) return
+    if (command === 'updates') updates.check()
+    else if (command === 'export') download(profile)
+    else if (command === 'preferences') show('goal')
+    else if (command === 'guide') show('guide')
+    else if (command === 'resume') {
+      if (active) resume()
+      else go('Study')
+    } else if (!activity && pages.includes(command)) go(command)
+  })
+  function finish() {
+    if (!active?.stream) return
+    if (
+      active.phase === 'answer' &&
+      active.items[active.index].pick !== undefined &&
+      modal !== 'finish'
+    ) {
+      show('finish')
+      return
+    }
+    const at = Date.now()
+    update((prev) => transition(prev, { type: 'finish' }, at))
+    go('Study')
+    run(checked(active) > 0)
+  }
+  const app: Fieldbook = {
+    profile,
+    update,
+    history,
+    now,
+    go,
+    showResults,
+    restore,
+    resume,
+    finish,
+    discard: () => show('discard'),
+    goal: () => show('goal'),
+    showGuide: () => show('guide'),
+    drill: (deck, area = 'Focus') => {
+      if (active?.deadline) {
+        show('resume')
+        return
+      }
+      show(undefined)
+      setActivity({ deck, area })
+    },
+    showExam: (target) => {
+      chooseExam(target ?? profile.plan?.target ?? 'ASCP')
+      show(active ? 'resume' : 'exam')
+    },
+    start: (set, title, mode, adjustOrder) => {
+      if (active) {
+        show('resume')
+        return
+      }
+      if (!set.length) return
+      const next = createSession(set, title, mode, Date.now(), adjustOrder, profile.plan?.target)
+      update((p) => ({ ...p, session: next }))
+      go(page)
+      run(true)
+    },
+    continuous: (subjects, id) => {
+      const at = Date.now()
+      const next = active ? continuePractice(profile, at, id) : startPractice(profile, subjects, at, id)
+      if (next === profile) {
+        show('resume')
+        return
+      }
+      update(next)
+      go('Study')
+      run(true)
+    },
+    focus: (area, id) => {
+      changeBuilder(selection(area, id))
+      go('Practice')
+    },
+    learn: (id) => {
+      if (displayed && !lessonId) {
+        savedOffset.current = window.scrollY
+        showResults(displayed)
+      }
+      if (!lessonId && (activity || page === 'Progress' || page === 'Review'))
+        savedOffset.current = window.scrollY
+      update((p) => ({ ...p, lastLesson: id }))
+      run(false)
+      openLesson(id)
+    },
+    toggleSave: (id) =>
+      update((p) => ({
+        ...p,
+        saved: p.saved.includes(id) ? p.saved.filter((i) => i !== id) : [...p.saved, id],
+      })),
+  }
+  const close = () => show(undefined)
+  const endReview = () => go(page)
+  return (
+    <Context.Provider value={app}>
+      {warning && <div role="alert">{warning}</div>}
+      {displayed && (
+        <div hidden={!!lesson}>
+          <Results key={displayed.started} s={displayed} exit={endReview} />
+        </div>
+      )}
+      {activity && (
+        <div hidden={!!lesson}>
+          <Drills
+            deck={activity.deck}
+            initialArea={activity.area}
+            close={() => setActivity(undefined)}
+          />
+        </div>
+      )}
+      {(displayed || activity) && !lesson ? null : running && session ? (
+        <Practice exit={() => go('Study')} />
+      ) : (
+        <>
+          <header>
+            <div className="wrap row spread">
+              <Brand home={() => go('Study')} />
+              <nav aria-label="Main">
+                {pages.map((name) => (
+                  <button
+                    key={name}
+                    aria-current={mainPage === name ? 'page' : undefined}
+                    onClick={() => go(name)}
+                  >
+                    {name}
+                  </button>
+                ))}
+              </nav>
+              <button className="secondary guide" onClick={app.goal}>
+                <Cap size={18} />
+                {profile.plan?.target ?? 'ASCP'} MLS <Down size={15} />
+              </button>
+            </div>
+          </header>
+          <main className="wrap">
+            {page === 'Study' && !lesson && !modal && updates.banner}
+            {report && lesson && (
+              <button className="text return" onClick={() => openLesson(undefined)}>
+                <Left size={16} />
+                Back to {report.title} results
+              </button>
+            )}
+            {lesson && !report && (activity || page === 'Review' || page === 'Progress') && (
+              <button className="text return" onClick={() => openLesson(undefined)}>
+                <Left size={16} />
+                Back to {activity ? 'exercises' : page === 'Review' ? 'review queue' : 'progress'}
+              </button>
+            )}
+            {active && (page !== 'Study' || lesson) && !activity && !report && (
+              <div className="resume row">
+                <div className="grow">
+                  <strong>{active.title}</strong>
+                  <small>
+                    {active.deadline ? 'Timer running' : 'Saved session'} ·{' '}
+                    {active.stream
+                      ? checked(active) + ' answered'
+                      : active.index === -1
+                        ? 'Review answers'
+                        : 'Case ' + (active.index + 1) + ' of ' + active.items.length}
+                  </small>
+                </div>
+                <button className="primary" onClick={resume}>
+                  <Play size={15} />
+                  {lesson ? 'Back to question' : 'Resume'}
+                </button>
+                {active.stream && checked(active) > 0 ? (
+                  <button onClick={finish}>Finish &amp; review</button>
+                ) : (
+                  <button onClick={app.discard}>Discard</button>
+                )}
+              </div>
+            )}
+            {!lesson && links.length > 0 && (
+              <div className="subnav row">
+                {links.map((p) => (
+                  <button key={p} aria-current={page === p ? 'page' : undefined} onClick={() => go(p)}>
+                    {navTitle(p)}
+                  </button>
+                ))}
+              </div>
+            )}
+            {page === 'Progress' && (
+              <div hidden={!!lesson}>
+                <Progress />
+              </div>
+            )}
+            {page === 'Review' && (
+              <div hidden={!!lesson}>
+                <ReviewQueue />
+              </div>
+            )}
+            {lesson ? (
+              <Reader key={lesson.id} lesson={lesson} back={() => go('Library')} />
+            ) : page === 'Study' ? (
+              <Dashboard />
+            ) : page === 'Practice' ? (
+              <Builder value={builder} change={changeBuilder} />
+            ) : page === 'Library' ? (
+              <Library area={lessonArea} setArea={pickArea} term={term} setTerm={search} />
+            ) : page === 'Exams' ? (
+              <Exams />
+            ) : page === 'Tools' ? (
+              <section className="sub">
+                <h1>Study tools</h1>
+                <p>Practice a skill with your Study selections, or choose another subject.</p>
+                <Tools />
+              </section>
+            ) : null}
+            <footer>
+              Independent MLS study tool · Clinical review pending ·{' '}
+              {warning ? 'Temporary progress' : 'Progress saved locally'}
+              {updates.footer}
+            </footer>
+          </main>
+        </>
+      )}
+      {updates.dialog}
+      {modal === 'guide' && <Guide close={close} />}
+      {modal === 'goal' && <Goal close={close} />}
+      {modal === 'exam' && <Exam close={close} initial={examTarget} />}
+      <SessionDialogs modal={modal} close={close} />
+    </Context.Provider>
+  )
+}

@@ -17,20 +17,13 @@ import {
   breakdown,
   correct,
   createSession,
-  emptyProfile,
   ended,
   formatClock,
   pacing,
-  sample,
-  schedule,
-  summarize,
   transition,
-  DAY,
-  eligible,
-  type Profile,
-  type Session,
-  type Attempt,
 } from '../app/core/study'
+import { emptyProfile, type Profile, type Session, type Attempt } from '../app/core/profile'
+import { sample, schedule, summarize, DAY, eligible } from '../app/core/schedule'
 import {
   defaultPlan,
   daysLeft,
@@ -42,7 +35,7 @@ import {
   freshCases,
   checkpointSet,
 } from '../app/core/plan'
-import { parseProfile } from '../app/core/storage'
+import { parseProfile } from '../app/core/validateProfile'
 import {
   drillHistory,
   drills,
@@ -392,6 +385,8 @@ describe('Defensive backup validation', () => {
     for (const bad of [
       null,
       { ...p, version: 2 },
+      { ...p, session: { ...s, expired: 'false' } },
+      { ...p, session: { ...createSession(bank, 'Test', 'Study', now), phase: 'done', finished: now } },
       { ...p, log: [attempt('unknown')] },
       { ...p, saved: ['unknown'] },
       { ...p, session: { ...s, index: 5 } },

@@ -191,6 +191,8 @@ test('Automatic backups preserve the export bytes and exclude live exams and unr
     null,
     '{}',
     'x'.repeat(6_000_001),
+    JSON.stringify({ ...JSON.parse(progress), notes: [] }),
+    JSON.stringify({ ...JSON.parse(progress), session: { mode: 'Study', phase: 'invalid' } }),
     JSON.stringify({ ...JSON.parse(progress), session: { mode: 'Exam', phase: 'answer' } }),
     JSON.stringify({ ...JSON.parse(progress), session: { mode: 'Timed', phase: 'check' } }),
   ])
@@ -199,6 +201,12 @@ test('Automatic backups preserve the export bytes and exclude live exams and unr
   const path = await backup(profile, '0.4.0', progress)
   assert.equal(await readFile(path, 'utf8'), progress)
   if (process.platform !== 'win32') assert.equal((await stat(path)).mode & 0o077, 0)
+  const saved = JSON.stringify({
+    ...JSON.parse(progress),
+    session: { mode: 'Study', phase: 'answer', items: [{ id: 'A01', order: [2, 1, 0, 3] }] },
+  })
+  const activePath = await backup(profile, '0.3.0', saved)
+  assert.equal(await readFile(activePath, 'utf8'), saved)
   const other = await workspace(t)
   await symlink(profile, backups(other), 'junction')
   await assert.rejects(backup(other, '0.4.0', progress))

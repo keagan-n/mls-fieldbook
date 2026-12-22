@@ -16,7 +16,7 @@ The launcher opens the freshly built app. On Linux without a graphical session, 
 
 ## What the launchers do
 
-1. Check Node, npm and Python. The current dependency graph supports Node 22 from 22.13, Node 24 and Node 26 or newer. Node 24 is the fallback. Python must be at least 3.11. The fallback is Python 3.13.
+1. Check Node, npm and Python. The current dependency graph supports Node 22 from 22.18, Node 24 and Node 26 or newer. Node 24 is the fallback. Python must be at least 3.11. The fallback is Python 3.13.
 2. When needed, download [mise v2026.12.14](https://github.com/jdx/mise/releases/tag/v2026.12.14) from GitHub over HTTPS. Check the executable against the platform-specific SHA-256 digest pinned from [GitHub release metadata](https://api.github.com/repos/jdx/mise/releases/tags/v2026.12.14). Use its [Node verification settings](https://mise.jdx.dev/configuration/settings.html) and [precompiled Python builds](https://mise.jdx.dev/lang/python.html). Keep managed runtimes and mise data under `.fieldbook-tools/`. Existing compatible runtimes are reused. The launchers do not require sudo or edit login profiles.
 3. Run [npm ci](https://docs.npmjs.com/cli/v11/commands/npm-ci/) with dev dependencies, compile the cases and build the [Vite frontend](https://vite.dev/guide/). Install the desktop lockfile with install scripts disabled to avoid a redundant Electron download. Then package for the host platform. npm and Electron can use normal per-user download caches.
 

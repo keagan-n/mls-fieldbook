@@ -1,8 +1,10 @@
 import { lessons, lessonMap } from './library'
 import { skills } from './calculations'
 import { intervals, formatInterval } from './intervals'
-import { inPlan, type Plan } from './plan'
-import { schedule, shuffle, type DrillAttempt } from './study'
+import { inPlan } from './plan'
+import { type Plan } from './profile'
+import { schedule, shuffle } from './schedule'
+import { type DrillAttempt } from './profile'
 
 export const decks = ['Concept recall', 'Calculations', 'Reference ranges'] as const
 export type Deck = (typeof decks)[number]

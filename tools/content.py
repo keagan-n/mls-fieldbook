@@ -61,7 +61,7 @@ def require(ok, label):
         raise ValueError(label)
 
 
-def load(directory):
+def load(directory: str) -> list[dict]:
     result = []
     for path in sorted((ROOT / "content" / directory).glob("*.json")):
         raw = path.read_text(encoding="utf8")
@@ -72,7 +72,7 @@ def load(directory):
     return result
 
 
-def string(s):
+def string(s: object) -> bool:
     return isinstance(s, str) and bool(s.strip())
 
 
@@ -96,7 +96,7 @@ def validate_table(rows, label):
     )
 
 
-def validate_common(obj):
+def validate_common(obj: dict) -> None:
     text_fields(obj, ["id", "area"])
     label = obj["id"]
     require(obj["area"] in AREAS, f"{label} unknown area")
@@ -117,7 +117,7 @@ def validate_common(obj):
         )
 
 
-def index_lessons(chapters):
+def index_lessons(chapters: list[dict]) -> tuple[dict[str, str], dict[str, dict]]:
     owner, index = {}, {}
     for lesson in chapters:
         validate_common(lesson)
@@ -179,7 +179,7 @@ def form_group(item):
     return item.get("formGroup", item["lessonId"])
 
 
-def assemble_forms(items):
+def assemble_forms(items: list[dict]) -> list[list[str]]:
     """Keep a constant task mix while spreading related cases and tables.
 
     Each full form has 30 direct, 40 applied and 30 more complex items.
@@ -271,9 +271,10 @@ def assemble(exam, practice, chapters, checkpoints=(), amt=()):
             ids.add(qid)
             stems.add(stem)
             for key in ("options", "why"):
-                values = q[key]
+                values = q.get(key)
                 require(
-                    len(values) == 4
+                    isinstance(values, list)
+                    and len(values) == 4
                     and all(map(string, values))
                     and len({v.strip() for v in values}) == 4,
                     f"{qid} invalid {key}",
@@ -305,7 +306,7 @@ def assemble(exam, practice, chapters, checkpoints=(), amt=()):
     )
 
 
-def compile_content():
+def compile_content() -> dict:
     return assemble(
         load("questions"),
         load("practice"),

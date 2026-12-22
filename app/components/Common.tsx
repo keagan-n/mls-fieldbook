@@ -1,4 +1,4 @@
-import { useEffect, useRef, type ReactNode } from 'react'
+import { useEffect, useLayoutEffect, useId, useRef, type ReactNode } from 'react'
 import { areas, type Reference } from '../core/library'
 import { icons, X, External, Bookmark, Search } from './Icons'
 
@@ -86,7 +86,8 @@ export function Modal({
   locked?: boolean
 }) {
   const ref = useRef<HTMLDialogElement>(null)
-  useEffect(() => {
+  const titleId = useId()
+  useLayoutEffect(() => {
     const dialog = ref.current!
     dialog.showModal()
     return () => dialog.close()
@@ -94,7 +95,7 @@ export function Modal({
   return (
     <dialog
       ref={ref}
-      aria-labelledby="dialog-title"
+      aria-labelledby={titleId}
       onCancel={(e) => {
         e.preventDefault()
         if (!locked) onClose()
@@ -112,7 +113,7 @@ export function Modal({
           <X size={19} />
         </button>
       )}
-      <h2 id="dialog-title">{title}</h2>
+      <h2 id={titleId}>{title}</h2>
       {children}
     </dialog>
   )

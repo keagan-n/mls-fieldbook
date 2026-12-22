@@ -1,0 +1,14 @@
+app/generated.json
+content/
+**/package-lock.json
+dist/
+release/
+tests/output/
+.fieldbook-tools/
+.local-archive/
+research/
+mockups/
+progress/
+MLS-Fieldbook-progress*.json
+MLS-Fieldbook-backup-*.json
+.venv/

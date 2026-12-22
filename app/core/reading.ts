@@ -1,5 +1,5 @@
 import { lessonMap, type Lesson } from './library'
-import type { Profile } from './study'
+import type { Profile } from './profile'
 import { nextLesson } from './adaptive'
 
 // This ordered list is independent of the current practice selection. Reading,

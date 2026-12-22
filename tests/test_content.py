@@ -205,6 +205,21 @@ class Curriculum(unittest.TestCase):
             with self.assertRaises(ValueError):
                 validate_table(bad, "test")
 
+    def test_choices_require_arrays(self):
+        exam = load("questions")
+        for field in ("options", "why"):
+            for value in ("abcd", dict.fromkeys("abcd")):
+                with (
+                    self.subTest(field=field, value=value),
+                    self.assertRaisesRegex(ValueError, f"invalid {field}"),
+                ):
+                    assemble(
+                        [dict(exam[0], **{field: value}), *exam[1:]],
+                        [],
+                        self.bundle["lessons"],
+                        amt=load("amt"),
+                    )
+
     def test_output_is_portable(self):
         bundle = json.dumps(self.bundle, ensure_ascii=False)
         for private in [

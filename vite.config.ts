@@ -11,7 +11,10 @@ export default defineConfig({
       deny: [
         '**/.env',
         '**/.env.*',
-        '**/*.{crt,pem,key,bundle}',
+        '**/*.{crt,pem,key,bundle,pfx,p12}',
+        '**/progress/**',
+        '**/MLS-Fieldbook-{progress,backup}*.json',
+        '**/.venv/**',
         '**/.git/**',
         '**/.local-archive/**',
         '**/.fieldbook-tools/**',

@@ -14,7 +14,7 @@ case "$(uname -s)-$(uname -m)" in
 esac
 
 node_ok() {
-  node -e 'const [major,minor] = process.versions.node.split(".").map(Number); process.exit((major===22 && minor>=13)||major===24||major>=26 ? 0 : 1)' &&
+  node -e 'const [major,minor] = process.versions.node.split(".").map(Number); process.exit((major===22 && minor>=18)||major===24||major>=26 ? 0 : 1)' &&
     npm --version >/dev/null
 }
 python_ok() { python3 -c 'import sys; sys.exit(sys.version_info < (3,11))'; }

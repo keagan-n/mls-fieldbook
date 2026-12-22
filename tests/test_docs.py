@@ -44,7 +44,11 @@ class ReaderGuide(unittest.TestCase):
         )
 
     def test_documentation_links(self):
-        sources = [ROOT / "README.md", *ROOT.glob("docs/*.md")]
+        sources = [
+            *ROOT.glob("*.md"),
+            ROOT / "desktop/README.md",
+            *ROOT.glob("docs/*.md"),
+        ]
         for source in sources:
             text = source.read_text(encoding="utf-8")
             for target in re.findall(r"\]\(([^)\s]+)\)", text):

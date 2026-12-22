@@ -1,18 +1,9 @@
 import { areas, getCase, lessonMap, lessons, studyBank, type Case, type Lesson } from './library'
 import { defaultPlan, freshCases, inPlan, validTopics } from './plan'
 import { drillById } from './drills'
-import {
-  DAY,
-  checked,
-  shuffle,
-  summarize,
-  type Attempt,
-  type Item,
-  type Profile,
-  type Reason,
-  type Session,
-  type Stream,
-} from './study'
+import { DAY, shuffle, summarize } from './schedule'
+import { checked } from './study'
+import { type Attempt, type Item, type Profile, type Reason, type Session, type Stream } from './profile'
 
 // A lesson visit alone is never evidence of competence. Use the latest attempt on
 // each distinct case. A repeated case cannot swamp evidence from new problems.
@@ -97,6 +88,7 @@ function latestFor(log: Attempt[], field: 'lessonId' | 'area', value: string) {
     const a = log[i]
     if (getCase(a.id)[field] === value) return a
   }
+  return undefined
 }
 function difficulty(log: Attempt[], q: Case) {
   const last = latestFor(log, 'lessonId', q.lessonId) ?? latestFor(log, 'area', q.area)

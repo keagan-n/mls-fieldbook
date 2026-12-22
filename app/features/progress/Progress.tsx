@@ -1,0 +1,179 @@
+import { weakTopics } from '../../core/adaptive'
+import { defaultPlan, freshCases, checkpointSet } from '../../core/plan'
+import { drillHistory, decks, drillById } from '../../core/drills'
+import { useState } from 'react'
+import { areas, lessonsIn, caseCount, cases, getCase } from '../../core/library'
+import { accuracy, correct } from '../../core/study'
+import { useApp } from '../../shell/context'
+import { SubjectIcon } from '../../components/Common'
+import { Arrow, Right } from '../../components/Icons'
+import { Backup } from './Backup'
+
+export function Progress() {
+  const { profile, history, showResults, focus, drill, now, learn, continuous, start } = useApp()
+  const plan = profile.plan ?? defaultPlan()
+  const [expanded, expand] = useState(false)
+  const rank = (id: string, area: string) =>
+    plan.topics.includes(id) ? 2 : Number(plan.subjects.includes(area))
+  const weak = weakTopics(profile).sort(
+    (a, b) => rank(b.lesson.id, b.lesson.area) - rank(a.lesson.id, a.lesson.area),
+  )
+  const available = freshCases(plan, history, now)
+  const checks = Math.min(10, new Set(available.map((c) => c.lessonId)).size)
+  const first = Array.from(history.values()).map((s) => s.first),
+    repeats = profile.log.filter((a) => history.get(a.id)?.first !== a)
+  const fresh = first.filter((a) => getCase(a.id).pool === 'checkpoint')
+  const drills = [...drillHistory(profile.drills)]
+  return (
+    <section className="sub">
+      <h1>Progress</h1>
+      <p>
+        First tries measure new cases. Repeats can reflect familiarity. Neither predicts an exam score.
+      </p>
+      <div className="numbers">
+        {[
+          [first.length + ' / ' + cases.length, 'Cases attempted'],
+          [accuracy(first), 'First try'],
+          [accuracy(repeats), 'Repeat accuracy'],
+          [String(profile.read.length), 'Lessons read'],
+        ].map(([n, name]) => (
+          <div key={name}>
+            <h2>{n}</h2>
+            {name}
+          </div>
+        ))}
+      </div>
+      {weak.length > 0 && (
+        <section className="weak-lessons">
+          <h2>What to revisit</h2>
+          <p>Recent misses and unsure answers, with your study selections first.</p>
+          {(expanded ? weak : weak.slice(0, 5)).map(({ lesson: l, missed, unsure, exercises }) => (
+            <div className="row" key={l.id}>
+              <SubjectIcon area={l.area} />
+              <div className="grow">
+                <strong>{l.title}</strong>
+                <small>
+                  {l.area} ·{' '}
+                  {[
+                    missed && missed + ' missed',
+                    unsure && unsure + ' unsure',
+                    exercises && exercises + ' to retry in Study tools',
+                  ]
+                    .filter(Boolean)
+                    .join(' · ')}
+                </small>
+              </div>
+              <button className="text" onClick={() => learn(l.id)}>
+                Read lesson
+              </button>
+              <button className="secondary" onClick={() => continuous(plan.subjects, l.id)}>
+                Practice <Arrow size={15} />
+              </button>
+            </div>
+          ))}
+          {weak.length > 5 && (
+            <button className="text fresh" aria-expanded={expanded} onClick={() => expand(!expanded)}>
+              {expanded ? 'Show fewer topics' : 'Show all ' + weak.length + ' topics'}
+            </button>
+          )}
+        </section>
+      )}
+      {checks > 0 && (
+        <button
+          className="text fresh"
+          onClick={() => start(checkpointSet(available, checks), 'Delayed check', 'Study')}
+        >
+          Try {caseCount(checks)} on earlier topics <Arrow size={16} />
+        </button>
+      )}
+      <p>
+        <strong>Fresh cases after a gap</strong> ·{' '}
+        {fresh.length
+          ? fresh.filter((a) => a.pick === 0).length +
+            ' of ' +
+            fresh.length +
+            ' correct on the first try.'
+          : 'No delayed checks completed yet.'}
+      </p>
+      {drills.length > 0 && (
+        <>
+          <h2>Study tools</h2>
+          <p>
+            Concept recall is self-rated. Calculations and ranges are checked against the answer key.
+            These exercises stay separate from case scores.
+          </p>
+          {decks.map((k) => {
+            const set = drills.filter(([id]) => drillById.get(id)?.deck === k)
+            const due = set.filter(([, s]) => s.due <= now).length
+            return set.length ? (
+              <button key={k} className="line" onClick={() => drill(k, due ? 'Due' : '')}>
+                <span className="grow">
+                  {k}
+                  <small>
+                    {set.length} tried · {due} due
+                  </small>
+                </span>
+                <span>
+                  {set.filter(([, s]) => s.last.success).length}{' '}
+                  {k === decks[0] ? 'recalled' : 'correct'} last time
+                </span>
+                <Right size={16} />
+              </button>
+            ) : null
+          })}
+        </>
+      )}
+      <h2>First attempts by subject</h2>
+      <p>Open a section to find a topic and practice it.</p>
+      {areas.map((area) => {
+        const set = cases.filter((c) => c.area === area)
+        const attempted = set.flatMap((c) => history.get(c.id)?.first || [])
+        return (
+          <details key={area} className="domain">
+            <summary className="subject">
+              <SubjectIcon area={area} />
+              <span className="grow">
+                {area}
+                <small>
+                  {attempted.length} of {set.length} cases attempted
+                </small>
+              </span>
+              <strong>{accuracy(attempted)}</strong>
+              <Right size={18} />
+            </summary>
+            {lessonsIn(area).map((l) => {
+              const log = set
+                .filter((c) => c.lessonId === l.id)
+                .flatMap((c) => history.get(c.id)?.first || [])
+              return (
+                <button className="line" key={l.id} onClick={() => focus(l.area, l.id)}>
+                  <span className="grow">{l.title}</span>
+                  <small>{log.length} tried</small>
+                  <b>{accuracy(log)}</b>
+                  <Right size={17} />
+                </button>
+              )
+            })}
+          </details>
+        )
+      })}
+      <h2>Recent sessions</h2>
+      {profile.recent.length === 0 && <p>Finish a session to see its results here.</p>}
+      {profile.recent.map((s, i) => (
+        <button key={i} className="line" onClick={() => showResults(s)}>
+          <span className="grow">
+            {s.title}
+            <small>
+              {s.mode} · {new Date(s.finished!).toLocaleString()}
+            </small>
+          </span>
+          <b>
+            {correct(s)} / {s.items.length}
+          </b>
+          <Right size={18} />
+        </button>
+      ))}
+      <Backup />
+    </section>
+  )
+}

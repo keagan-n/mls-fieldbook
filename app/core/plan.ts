@@ -1,14 +1,8 @@
-import { areas, lessonMap, studyBank, checkpoints, type Case, type Credential } from './library'
-import { DAY, sample, shuffle, type HistoryMap } from './study'
+import type { Plan } from './profile'
+import { areas, lessonMap, studyBank, checkpoints, type Case } from './library'
+import { DAY, sample, shuffle, type HistoryMap } from './schedule'
 
 export const priorities = ['Chemistry', 'Hematology', 'Blood banking']
-export type Plan = {
-  examDate: string
-  size: number
-  subjects: string[]
-  topics: string[]
-  target?: Credential
-}
 export function defaultPlan(): Plan {
   return { examDate: '', size: 12, subjects: priorities.slice(), topics: [], target: 'ASCP' }
 }

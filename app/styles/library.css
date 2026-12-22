@@ -1,0 +1,370 @@
+/* Session builder and library */
+.builder,
+.library,
+.reader {
+  display: grid;
+  grid-template-columns: 188px minmax(0, 1fr) 274px;
+  gap: 34px;
+  margin: 42px auto;
+}
+.library,
+.reader {
+  grid-template-columns: 218px minmax(0, 1fr);
+  gap: 62px;
+}
+.reader {
+  max-width: 1080px;
+  grid-template-columns: 230px minmax(0, 1fr);
+}
+.settings,
+.subjects,
+.chapters {
+  position: sticky;
+  top: 20px;
+  align-self: start;
+  max-height: calc(100dvh - 36px);
+  overflow: auto;
+}
+.subjects h3 {
+  margin: 6px 0 21px 12px;
+  font-size: 18px;
+}
+.subjects button,
+.chapters button {
+  justify-content: start;
+  text-align: left;
+  padding: 12px 10px;
+  margin-bottom: 3px;
+  font-size: 15px;
+  font-weight: 520;
+  width: 100%;
+  gap: 10px;
+}
+.subjects button[aria-pressed='true'],
+.chapters button[aria-current] {
+  font-weight: 680;
+  background: #e9e4fc;
+  color: #5032b4;
+}
+.subjects .symbol {
+  width: 19px;
+  height: 19px;
+  background: none;
+}
+.subjects svg {
+  width: 18px;
+}
+.topic-list h1,
+.library h1,
+.sub h1,
+.reader h1,
+.workspace h1 {
+  font-size: 36px;
+  letter-spacing: -0.035em;
+  margin: 0 0 10px;
+}
+.chips {
+  display: flex;
+  gap: 7px;
+  flex-wrap: wrap;
+  margin: 22px 0 18px;
+}
+.chips button {
+  font-size: 14px;
+  background: white;
+  border: 1px solid #dedbea;
+  padding: 8px 14px;
+  border-radius: 30px;
+}
+.chips [aria-pressed='true'] {
+  color: white;
+  background: var(--purple);
+  border-color: var(--purple);
+}
+.chips button:hover:not([aria-pressed='true']) {
+  border-color: #a18cec;
+}
+.search {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  color: var(--muted);
+  background: white;
+  border: 1px solid #dbd9e7;
+  padding: 0 14px;
+  border-radius: 11px;
+}
+.search:focus-within {
+  border-color: #795be3;
+  box-shadow: 0 2px 5px #5b4ba11c;
+}
+.search input {
+  padding: 13px 0;
+  border: none;
+  outline: none;
+  font-weight: 460;
+  flex: 1;
+  color: #29253f;
+  font-size: 15px;
+}
+.search kbd {
+  font: 500 13px 'DM Sans Variable';
+  border-radius: 5px;
+  border: 1px solid var(--line);
+  padding: 2px 6px;
+}
+::placeholder {
+  color: #746f89;
+}
+.count {
+  height: 40px;
+}
+.topic-row {
+  width: 100%;
+  text-align: left;
+  justify-content: start;
+  gap: 14px;
+  padding: 16px 10px;
+  border-radius: 0;
+  border-bottom: 1px solid var(--line);
+  font-size: 16px;
+}
+.topic-row[aria-pressed='true'] {
+  border-color: #e0d8ff;
+  color: #473691;
+}
+.topic-row[disabled] {
+  background: transparent;
+}
+.topic-row > small {
+  margin: 0;
+  white-space: nowrap;
+}
+.box {
+  height: 20px;
+  width: 20px;
+  display: grid;
+  place-items: center;
+  border: 1px solid #bcb6ce;
+  border-radius: 6px;
+  background: white;
+  flex: none;
+}
+[aria-pressed='true'] > .box {
+  background: var(--purple);
+  color: white;
+  border-color: var(--purple);
+}
+.settings {
+  padding: 21px;
+  scrollbar-width: thin;
+}
+.settings h2 {
+  font-size: 22px;
+}
+.setting {
+  margin: 19px 0;
+}
+.setting h3,
+.setting label {
+  font-size: 15px;
+  letter-spacing: 0;
+  font-weight: 650;
+}
+.setting p {
+  font-size: 15px;
+}
+.setting .secondary {
+  border: 1px solid #dedbe9;
+  width: 100%;
+  font-size: 14px;
+  justify-content: start;
+  padding: 11px 12px;
+  margin-top: 8px;
+}
+.setting .secondary[aria-pressed='true'] {
+  border-color: #8063df;
+}
+.picked {
+  margin: 8px 0 0;
+  max-height: 130px;
+  overflow: auto;
+  scrollbar-width: thin;
+}
+.picked button {
+  font-size: 14px;
+  font-weight: 500;
+  width: 100%;
+  text-align: left;
+  justify-content: space-between;
+  text-wrap: pretty;
+  padding: 4px;
+  color: #5c576f;
+}
+.picked button span {
+  font-size: 20px;
+  line-height: 1;
+}
+.stepper {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  margin-top: 8px;
+}
+.stepper input {
+  text-align: center;
+  flex: 1;
+  appearance: textfield;
+  border: 0;
+  font-weight: 650;
+}
+.stepper button:disabled {
+  background: none;
+}
+.stepper input::-webkit-inner-spin-button,
+.stepper input::-webkit-outer-spin-button {
+  appearance: none;
+}
+.settings > small {
+  margin-top: 11px;
+  font-size: 13px;
+}
+.settings .exam-link {
+  margin-top: 12px;
+}
+.library .search {
+  margin: 22px 0 10px;
+}
+.lesson-row small {
+  font-size: 15px;
+  max-width: 68ch;
+}
+.lesson-row > svg.yes {
+  color: var(--success);
+}
+.chapters h3 {
+  margin: 16px 8px;
+}
+.chapters button:not(.text) {
+  justify-content: space-between;
+  font-size: 14px;
+}
+.reader article {
+  max-width: 755px;
+  min-width: 0;
+}
+.reader article > .row:first-child {
+  margin-bottom: 10px;
+}
+.reader p,
+.reader article strong {
+  font-size: 17px;
+  line-height: 1.73;
+  color: #403e54;
+  margin: 14px 0;
+}
+.reader .intro {
+  color: var(--muted);
+  font-size: 19px;
+  line-height: 1.5;
+  margin-bottom: 32px;
+}
+.reader h2 {
+  margin: 34px 0 12px;
+  font-size: 23px;
+}
+.scroll-table {
+  max-width: 100%;
+  overflow: auto;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: white;
+  margin: 20px 0 26px;
+  line-height: 1.5;
+}
+table {
+  border-collapse: collapse;
+  font-size: 15px;
+  width: 100%;
+  text-align: left;
+}
+th,
+td {
+  padding: 12px 16px;
+  vertical-align: top;
+}
+thead {
+  background: #eeeafa;
+  color: #443875;
+}
+th {
+  font-weight: 640;
+}
+tbody tr + tr {
+  border-top: 1px solid var(--line);
+}
+.example,
+.control {
+  background: white;
+  border: 1px solid var(--line);
+  padding: 24px 26px;
+  border-radius: 16px;
+  margin: 30px 0;
+}
+.example {
+  border: 0;
+  background: #eeebfd;
+}
+.example h2 {
+  margin-top: 0;
+  color: #583eba;
+}
+.example p:last-child,
+.control p:last-child {
+  margin-bottom: 0;
+}
+.control figcaption {
+  font-size: 19px;
+  font-weight: 640;
+  letter-spacing: -0.02em;
+}
+.control input {
+  width: 65%;
+  padding: 8px 0;
+}
+.control output {
+  min-width: 75px;
+  text-align: right;
+}
+.control > svg {
+  display: block;
+  margin: 10px 0;
+  width: 100%;
+  font-size: 14px;
+  fill: #514e6a;
+}
+.reveal {
+  border-bottom: 1px solid var(--line);
+  padding: 5px 0;
+}
+.reveal[open] {
+  padding-bottom: 15px;
+}
+.reveal summary {
+  color: #5b41b5;
+  font-weight: 620;
+  padding: 12px 0;
+}
+.reveal summary:after {
+  content: '+';
+  margin-left: auto;
+  font-size: 20px;
+}
+.reveal[open] summary:after {
+  content: '−';
+}
+.lesson-actions {
+  margin: 24px 0;
+}

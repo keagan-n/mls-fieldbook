@@ -152,6 +152,8 @@ The three ASCP practice forms each use 100 cases and 150 minutes. The AMT form u
 
 ## Develop locally
 
+Start with the [contributor guide](CONTRIBUTING.md) for the [architecture](docs/architecture.md), [development environment](docs/development.md) and [test matrix](docs/testing.md).
+
 Use the [automatic setup scripts](docs/setup.md) to provision missing runtimes locally, build and launch. With a compatible Node environment and Python 3.11 or newer already present, run these commands from the repository root.
 
 ```sh
@@ -166,8 +168,8 @@ node desktop/verify.mjs --local
 - `npm run dev` starts a local renderer preview for development. See [desktop packaging and verification](desktop/README.md).
 - To prepare the public desktop builds, follow [release packaging](desktop/README.md) and [signing and publication](docs/updates.md#publishing-a-release). Pushing a commit alone leaves installed apps unchanged.
 - `tools/content.py` validates authored JSON under `content/`, joins questions to lessons and builds deterministic exam forms. The generated application library stays out of Git. After editing content, refresh the lesson index with `python3 -m tools.catalog`. See the [editorial workflow](docs/content.md).
-- `app/core/` contains the TypeScript scheduler, session transitions, calculations, backup validation and library. `app/views/` and `app/components/` implement the React UI. Python runs at build and validation time.
-- `npm run check` runs Python tests, Node.js updater tests, Vitest, strict TypeScript checks and the production build. For end-to-end checks with Python Playwright and Chromium installed, run `python3 tests/desktop_preview.py`. Set `PW_CHANNEL=chrome` to use installed Chrome. For native menus, persistence and a real download, use the desktop smoke test.
+- `app/core/` contains the TypeScript scheduler, session transitions, calculations, backup validation and library. `app/shell/`, `app/features/` and `app/components/` implement the React UI. Python runs at build and validation time.
+- `npm run check` checks formatting and lint, then runs Python tests, Node.js updater tests, Vitest, strict TypeScript checks and the production build. For end-to-end checks with Python Playwright and Chromium installed, run `python3 tests/desktop_preview.py`. Set `PW_CHANNEL=chrome` to use installed Chrome. For native menus, persistence and a real download, use the desktop smoke test.
 
 ## Privacy and distribution
 

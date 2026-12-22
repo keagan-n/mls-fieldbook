@@ -8,8 +8,8 @@ export type Case = {
   topic: string
   stem: string
   amtArea?: string
-  options: string[]
-  why: string[]
+  options: [string, string, string, string]
+  why: [string, string, string, string]
   sources: Reference[]
   pool: 'exam' | 'study' | 'checkpoint' | 'amt'
   level: 'Foundation' | 'Application' | 'Challenge'

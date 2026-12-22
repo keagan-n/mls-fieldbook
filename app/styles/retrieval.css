@@ -1,0 +1,132 @@
+/* Focus and retrieval practice */
+.hero > div {
+  max-width: 60%;
+  flex: 1;
+}
+.hero .row {
+  flex-wrap: wrap;
+}
+.hero img {
+  width: 39%;
+}
+.hero h1 {
+  font-size: clamp(35px, 4.05vw, 48px);
+}
+.hero .preferences {
+  margin-top: 14px;
+  column-gap: 15px;
+  row-gap: 2px;
+}
+.hero .preferences small {
+  margin: 0;
+}
+.hero .preferences button {
+  font-size: 13px;
+  padding: 3px 0;
+  line-height: 1.6;
+}
+.hero .row > .text {
+  margin-left: 3px;
+}
+.hero .preferences button.text {
+  margin: 0;
+}
+button.text:disabled {
+  background: transparent;
+}
+.review-title {
+  margin-top: 22px;
+}
+.drill-tools {
+  padding: 12px 21px;
+}
+.drill-tools .line {
+  font-weight: 650;
+  padding: 12px 0;
+  gap: 14px;
+}
+.drill-tools .line:first-child {
+  border-top: none;
+}
+.drill-tools .line:hover {
+  background: transparent;
+}
+.drill-tools .line svg:first-child {
+  color: var(--purple);
+}
+.drill-tools small {
+  font-size: 13px;
+}
+.drills {
+  max-width: 700px;
+}
+.drills .row:first-child {
+  margin: 0 0 20px;
+}
+.drills .row {
+  flex-wrap: wrap;
+}
+.drills .inputs {
+  margin: 22px 0 10px;
+  gap: 22px;
+  align-items: end;
+}
+.drills .inputs strong {
+  margin-bottom: 10px;
+}
+.drills .inputs b {
+  font-size: 22px;
+  margin-bottom: 8px;
+}
+.drills input[type='number'] {
+  display: block;
+  font-size: 20px;
+  width: 145px;
+  margin-top: 6px;
+}
+.drills .explained {
+  margin: 24px 0;
+  background: white;
+  border: 1px solid var(--line);
+  padding: 26px;
+  border-radius: 20px;
+}
+.drills .explained p,
+.drills .row + .line {
+  margin: 12px 0;
+}
+.drills .adjust {
+  margin-bottom: 20px;
+}
+.drills .drill-tip {
+  margin-top: 26px;
+  font-size: 14px;
+  color: var(--muted);
+}
+.drills .setup {
+  margin: 22px 0;
+}
+.drills .chips {
+  margin: 14px 0;
+}
+.drills .setup h3:not(:first-child) {
+  margin-top: 20px;
+}
+.drills .setup > .primary {
+  margin-top: 22px;
+}
+.drills .line {
+  margin: 16px 0;
+  padding-block: 17px;
+}
+.adjust {
+  display: flex;
+  align-items: center;
+  font-size: 15px;
+  gap: 6px;
+  margin: 20px 0 7px;
+}
+.return,
+.fresh {
+  margin-top: 12px;
+}

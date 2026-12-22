@@ -7,8 +7,9 @@ import {
   removeLesson,
 } from '../app/core/reading'
 import { changeSections, startPractice } from '../app/core/adaptive'
-import { emptyProfile, transition } from '../app/core/study'
-import { parseProfile } from '../app/core/storage'
+import { emptyProfile } from '../app/core/profile'
+import { transition } from '../app/core/study'
+import { parseProfile } from '../app/core/validateProfile'
 import { lessons } from '../app/core/library'
 import { searchLessons } from '../app/core/search'
 

@@ -1,0 +1,226 @@
+/* Cases and history */
+.workspace:focus {
+  outline: 0;
+}
+.session-bar .wrap {
+  gap: 20px;
+}
+.session-bar strong {
+  color: #544e6f;
+  font-weight: 600;
+  text-align: center;
+}
+.workspace .info > span {
+  color: var(--muted);
+}
+.workspace .info .timer {
+  font-weight: 700;
+  color: var(--purple);
+  letter-spacing: 0.02em;
+}
+.workspace .timer.no {
+  color: var(--danger);
+}
+.workspace .info strong {
+  font-size: 18px;
+}
+.workspace progress {
+  margin: 8px 0 12px;
+  height: 8px;
+}
+.tools {
+  align-items: start;
+  position: relative;
+}
+.tools small {
+  font-size: 15px;
+  font-weight: 550;
+}
+.calc summary {
+  margin: 0;
+  font-size: 14px;
+  padding: 4px;
+}
+.calc .row {
+  justify-content: end;
+  flex-wrap: wrap;
+  margin: 12px 0;
+}
+.calc .row input {
+  max-width: 145px;
+}
+.workspace .stem {
+  margin: 14px 0 26px;
+  font-weight: 560;
+  font-size: 24px;
+  line-height: 1.45;
+  letter-spacing: -0.017em;
+  overflow-wrap: anywhere;
+}
+.prompt {
+  margin: 24px 0;
+  padding: 20px 24px 24px;
+  background: #efebfd;
+  border-radius: 16px;
+}
+.prompt p {
+  margin-top: 0;
+}
+.choice {
+  padding: 16px 21px;
+  gap: 16px;
+  font-size: 17px;
+  font-weight: 510;
+  border-radius: 12px;
+}
+.choice b {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 33px;
+  height: 33px;
+  padding: 0;
+  color: #5a42b1;
+  background: #eeeafd;
+  font-size: 16px;
+}
+.choice[aria-pressed='true'] b {
+  background: var(--purple);
+  color: white;
+}
+.choice[aria-pressed='true'] {
+  color: #4c32a6;
+}
+.actions {
+  margin-top: 28px;
+  gap: 18px;
+}
+.actions small {
+  max-width: 60%;
+}
+.key-hint {
+  text-align: right;
+  font-size: 13px;
+  margin: 10px 0;
+}
+.feedback h3 {
+  margin: 18px 0;
+}
+.why {
+  margin-top: 10px;
+  padding: 15px 18px;
+  border: 1px solid var(--line);
+  background: white;
+  border-radius: 12px;
+}
+.why p {
+  margin: 5px 0 0;
+}
+.why.right {
+  background: #e6f6ef;
+  border-color: #b3e3d3;
+}
+.why.right small {
+  color: var(--success);
+}
+.why.wrong {
+  background: #fff0f0;
+  border-color: #f0ccd2;
+}
+.why.wrong small {
+  color: var(--danger);
+}
+.feedback .reveal label {
+  display: block;
+  padding: 6px 0;
+}
+.reveal select,
+textarea {
+  display: block;
+  margin-top: 9px;
+  width: 100%;
+  font-size: 15px;
+  font-weight: 450;
+}
+textarea {
+  min-height: 96px;
+  resize: vertical;
+  padding: 12px;
+  border: 1px solid #d7d3e4;
+}
+.feedback .text {
+  margin-top: 16px;
+}
+.grid button {
+  padding: 12px;
+  min-width: 52px;
+}
+.results > .row {
+  margin-bottom: 24px;
+}
+.results p {
+  margin-bottom: 12px;
+}
+.results h2,
+.sub > h2,
+.backup h2 {
+  margin: 35px 0 12px;
+}
+.result-list:empty:after {
+  content: 'No cases match this filter.';
+  display: block;
+  color: var(--muted);
+  margin: 24px 0;
+}
+.result[open] {
+  border-color: #b9aff1;
+}
+.result[open] summary {
+  padding-bottom: 12px;
+  border-bottom: 1px solid var(--line);
+}
+.result .stem {
+  font-size: 18px;
+}
+.result b {
+  font-size: 14px;
+}
+.result summary:after {
+  content: '+';
+  color: var(--purple);
+}
+.result[open] summary:after {
+  content: '−';
+}
+.results > .primary {
+  margin-top: 24px;
+}
+.record {
+  padding: 19px 0;
+  border-bottom: 1px solid var(--line);
+}
+.record p {
+  overflow-wrap: anywhere;
+  white-space: pre-wrap;
+}
+.domain summary > svg {
+  transition: transform 0.15s;
+}
+.domain[open] summary > svg {
+  transform: rotate(90deg);
+}
+.domain .line {
+  padding: 14px 12px 14px 60px;
+  font-size: 15px;
+  border-top: 0;
+  border-bottom: 1px solid var(--line);
+}
+.sub > .line {
+  padding: 16px 6px;
+}
+.sub > p {
+  max-width: 72ch;
+}
+.backup .row {
+  flex-wrap: wrap;
+}

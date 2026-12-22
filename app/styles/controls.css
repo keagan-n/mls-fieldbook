@@ -1,0 +1,176 @@
+/* Shared controls */
+html {
+  scrollbar-gutter: stable;
+}
+:root {
+  --muted: #666379;
+  --pale: #eee9ff;
+  --success: #08725a;
+  --danger: #a63146;
+  caret-color: var(--purple);
+  scrollbar-color: #cbc7dc transparent;
+}
+h3 {
+  font-size: 18px;
+  letter-spacing: -0.02em;
+  margin: 0;
+}
+.brand:hover {
+  color: inherit;
+  background: none;
+}
+svg {
+  vertical-align: middle;
+}
+summary {
+  list-style: none;
+}
+summary::-webkit-details-marker {
+  display: none;
+}
+select,
+textarea,
+input {
+  font: inherit;
+  border-radius: 9px;
+  min-width: 0;
+}
+input[type='checkbox'] {
+  height: 18px;
+  width: 18px;
+  vertical-align: middle;
+  margin: 0 6px 0 0;
+}
+label {
+  font-weight: 550;
+}
+button,
+summary,
+a {
+  touch-action: manipulation;
+}
+button {
+  line-height: 1.35;
+  transition:
+    background-color 0.13s ease,
+    color 0.13s ease;
+}
+button:disabled {
+  opacity: 1;
+  color: #716e81;
+  background: #f1f0f6;
+  border-color: transparent;
+}
+button:disabled .box {
+  background: #f0eff8;
+}
+button.text {
+  padding: 6px 0;
+  color: var(--purple);
+  font-size: 14px;
+  gap: 5px;
+  justify-content: start;
+}
+.text:hover {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  background: transparent;
+}
+.close {
+  padding: 6px;
+}
+dialog {
+  max-height: 90dvh;
+}
+dialog > h2 {
+  font-size: 25px;
+}
+dialog p {
+  font-size: 15px;
+}
+dialog .primary {
+  width: 100%;
+}
+dialog .row button {
+  width: auto;
+}
+dialog .reveal .row {
+  font-size: 14px;
+  margin: 10px 0;
+}
+dialog::backdrop {
+  background: #211c425c;
+  backdrop-filter: blur(4px);
+}
+body:has(dialog[open]) {
+  overflow: hidden;
+}
+a {
+  overflow-wrap: anywhere;
+}
+.yes {
+  color: var(--success);
+}
+.no {
+  color: var(--danger);
+}
+.panel {
+  padding: 24px;
+}
+.panel > .primary,
+.panel > .secondary {
+  width: 100%;
+}
+.section-title {
+  height: 38px;
+  margin-bottom: 8px;
+}
+.section-title h2 {
+  margin: 0;
+}
+h2.section-title {
+  display: flex;
+  align-items: center;
+}
+.hero small {
+  color: #625989;
+  margin-top: 11px;
+  font-size: 13px;
+}
+.read-tip {
+  display: block;
+  width: 100%;
+  text-align: left;
+}
+.read-tip .row {
+  color: #6548bd;
+  margin-bottom: 15px;
+}
+.read-tip svg {
+  margin: 0;
+}
+.read-tip strong {
+  font-size: 19px;
+}
+.resume {
+  padding: 16px 20px;
+  background: var(--pale);
+  border-radius: 16px;
+}
+.resume ~ .hero {
+  margin-top: 20px;
+}
+.empty {
+  padding: 32px 20px;
+  margin: 22px 0;
+}
+.empty > svg {
+  color: var(--purple);
+  margin-bottom: 10px;
+}
+.empty p {
+  max-width: 58ch;
+}
+.empty .primary {
+  width: auto;
+}

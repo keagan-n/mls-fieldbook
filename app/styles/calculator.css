@@ -1,0 +1,251 @@
+/* Four-function calculator */
+.calculator {
+  position: relative;
+  z-index: 3;
+}
+.calculator .pad {
+  position: absolute;
+  right: 0;
+  top: 100%;
+  width: min(263px, 88vw);
+  border: 1px solid var(--line);
+  background: white;
+  border-radius: 16px;
+  padding: 10px 14px 16px;
+  box-shadow: 0 14px 46px #25235620;
+}
+.calculator .pad .row {
+  margin: 0;
+}
+.pad .row button {
+  padding: 6px 2px;
+}
+.pad output {
+  display: block;
+  font-size: 23px;
+  text-align: right;
+  padding: 6px 10px;
+  background: #f6f4fd;
+  border-radius: 8px;
+  margin: 4px 0 12px;
+  overflow: auto;
+}
+.pad output:focus {
+  outline: 0;
+}
+.pad output small {
+  min-height: 20px;
+}
+.pad .digits {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 6px;
+}
+.pad .digits button {
+  height: 36px;
+  background: #f4f4fa;
+  font-size: 16px;
+}
+.pad .digits button:nth-child(4n) {
+  background: #ece6ff;
+  color: var(--purple);
+}
+.pad .digits button:nth-child(19) {
+  background: var(--purple);
+  color: white;
+}
+.pad .digits button:hover {
+  box-shadow: inset 0 0 0 2px #a898ef;
+}
+.pad > small {
+  font-size: 12px;
+  margin-top: 10px;
+}
+.workspace .scroll-table {
+  margin: 12px 0 18px;
+  max-height: 320px;
+}
+.workspace .scroll-table th,
+.workspace .scroll-table td {
+  padding: 8px 14px;
+}
+.workspace:has(> .scroll-table) .stem {
+  font-size: 21px;
+  margin-bottom: 12px;
+}
+.workspace:has(> .scroll-table) > .choice {
+  padding: 11px 17px;
+  margin: 8px 0;
+  font-size: 16px;
+}
+.scroll-table thead {
+  position: sticky;
+  top: 0;
+}
+@media (max-width: 1080px) {
+  .hero img {
+    width: 34%;
+  }
+  .hero > div {
+    max-width: 66%;
+  }
+  .hero .row button {
+    padding: 12px;
+  }
+  .hero .row .text {
+    padding: 4px 0;
+  }
+  .hero .preferences {
+    column-gap: 12px;
+  }
+}
+@media (max-width: 850px) {
+  .hero h1 {
+    font-size: 35px;
+  }
+  .hero .row button {
+    font-size: 14px;
+  }
+  .hero .row .text {
+    font-size: 13px;
+  }
+  .hero .preferences button.text {
+    font-size: 12px;
+  }
+  .hero .row {
+    gap: 7px;
+  }
+  .hero .preferences {
+    gap: 10px;
+  }
+  .hero img {
+    width: 30%;
+  }
+  .hero > div {
+    max-width: 70%;
+  }
+}
+@media (max-width: 740px) {
+  .hero > div {
+    max-width: none;
+  }
+  .hero img {
+    width: 23%;
+  }
+  .hero h1 {
+    font-size: 28px;
+  }
+  .hero button.text {
+    flex: none;
+  }
+  .hero .preferences {
+    column-gap: 14px;
+    row-gap: 0;
+  }
+  .hero .preferences small {
+    flex-basis: 100%;
+  }
+  .hero .row button:not(.text) {
+    padding: 10px;
+  }
+  .hero p {
+    font-size: 14px;
+    margin-right: 25px;
+  }
+  .drills .inputs {
+    gap: 8px;
+  }
+  .drills input[type='number'] {
+    width: 114px;
+  }
+  .drill-tools {
+    padding: 8px 18px;
+  }
+}
+.exam-tabs {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  padding: 4px;
+  background: #eeecf5;
+  border-radius: 12px;
+  margin: 14px 0;
+}
+.exam-tabs button {
+  flex: 1;
+  font-size: 15px;
+}
+.exam-tabs [aria-pressed='true'] {
+  color: var(--purple);
+  background: white;
+  box-shadow: 0 1px 3px #31235c22;
+}
+.timing {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 14px;
+  border-radius: 16px;
+  padding: 20px;
+  background: var(--pale);
+  margin: 20px 0;
+}
+.timing strong {
+  font-size: 21px;
+}
+.timing small {
+  font-size: 13px;
+}
+.timing > small {
+  grid-column: 1/-1;
+}
+.next-topics > .row {
+  gap: 16px;
+  padding: 13px 0;
+  border-bottom: 1px solid var(--line);
+}
+.next-topics .secondary {
+  font-size: 14px;
+  padding: 9px 12px;
+}
+.next-topics h2 {
+  margin-bottom: 4px;
+}
+.result-heading {
+  margin: 36px 0 12px;
+}
+.result-heading h2 {
+  margin: 0;
+}
+.submit-area {
+  position: sticky;
+  bottom: 0;
+  padding: 16px 0;
+  background: #fafafd;
+  border-top: 1px solid var(--line);
+}
+.tools .pace {
+  font-size: 13px;
+}
+.workspace .info,
+.workspace > .row:has(h1):has([role='timer']) {
+  position: sticky;
+  top: 0;
+  background: #fafafd;
+  z-index: 2;
+  padding: 5px 0;
+}
+@media (max-width: 740px) {
+  .timing {
+    grid-template-columns: 1fr 1fr;
+  }
+  .next-topics .grow {
+    min-width: 100%;
+  }
+  .tools .pace {
+    order: 3;
+    flex-basis: 100%;
+  }
+  .next-topics > .row {
+    gap: 10px;
+  }
+}

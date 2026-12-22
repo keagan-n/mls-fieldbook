@@ -22,11 +22,17 @@ try {
     // Check the stable README link and the versioned in-app download.
     const publicLink = await transport.responseFor(
       feed.latest + '/download/' + name,
-      AbortSignal.timeout(30_000),
+      AbortSignal.timeout(20 * 60 * 1000),
     )
-    publicLink.destroy()
-    if (publicLink.headers['content-length'])
-      assert.equal(Number(publicLink.headers['content-length']), asset.size)
+    const digest = createHash('sha256')
+    let received = 0
+    for await (const chunk of publicLink) {
+      received += chunk.length
+      assert.ok(received <= asset.size, 'Oversized public download ' + name)
+      digest.update(chunk)
+    }
+    assert.equal(received, asset.size)
+    assert.equal(digest.digest('hex'), asset.sha256, 'Wrong public download ' + name)
     await transport.download(destination, manifest, target, new AbortController().signal, () => {})
     await unlink(destination)
     console.log('Verified', name, asset.size, 'bytes', asset.sha256)

@@ -33,15 +33,23 @@ async function backup(profile, version, raw) {
     !Array.isArray(p.recent) ||
     !Array.isArray(p.saved) ||
     !Array.isArray(p.read) ||
-    !p.notes
+    !p.notes ||
+    typeof p.notes !== 'object' ||
+    Array.isArray(p.notes)
   )
     throw Error('Missing progress')
   if (
-    p.session &&
-    p.session.phase !== 'done' &&
-    (p.session.mode !== 'Study' || p.session.deadline !== undefined)
+    p.session !== undefined &&
+    (!p.session ||
+      !['Study', 'Timed', 'Exam'].includes(p.session.mode) ||
+      !Array.isArray(p.session.items) ||
+      !p.session.items.length ||
+      (p.session.phase !== 'done' &&
+        (p.session.mode !== 'Study' ||
+          !['answer', 'feedback'].includes(p.session.phase) ||
+          p.session.deadline !== undefined)))
   )
-    throw Error('Exam in progress')
+    throw Error('Invalid session or exam in progress')
   const folder = backups(profile)
   await mkdir(folder, { recursive: true, mode: 0o700 })
   if (!(await lstat(folder)).isDirectory()) throw Error('Invalid backup directory')
