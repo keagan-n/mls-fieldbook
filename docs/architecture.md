@@ -44,7 +44,12 @@ displayed letters to those indices.
 The desktop uses `fieldbook://study/index.html` and one local profile per OS
 user. The storage key is `mls-fieldbook.profile.v1`. Older exports can omit newer
 optional fields. Parse and validate before replacing state. A read failure
-disables automatic writes and leaves temporary work available for export.
+disables automatic writes. When the only missing records are recognizable local
+case IDs, the app retains the exact saved bytes in a separate recovery state.
+It validates every reference against the proposed library before activation.
+Other invalid data still permits temporary study. Starting fresh requires an
+explicit confirmation and replaces only the profile key. All profile writes
+check for changes since the last successful read or save.
 Changing the origin, OS profile location, IDs or answer semantics requires a
 migration and legacy fixture tests.
 

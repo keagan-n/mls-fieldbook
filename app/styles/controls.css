@@ -203,3 +203,18 @@ body > #root > [role='alert'] {
     transition: none;
   }
 }
+.reconnect h1 {
+  padding-top: 24px;
+}
+.reconnect .transfer-section {
+  margin: 20px 0 12px;
+  padding: 0;
+  border: 0;
+}
+.reconnect > .row {
+  flex-wrap: wrap;
+  column-gap: 20px;
+}
+button.text.no {
+  color: var(--danger);
+}

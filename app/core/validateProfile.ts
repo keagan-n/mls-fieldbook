@@ -1,14 +1,15 @@
 import { validPlan, validTopics } from './plan'
 import { drillById } from './drills'
-import { areas, byId, lessonMap, secondsPerCase } from './library'
+import { areas, byId, lessonMap, secondsPerCase, type Case } from './library'
 import { reasons, type Profile, type Session, type Item } from './profile'
 
 const modes = ['Study', 'Timed', 'Exam']
 const isChoice = (n: unknown) => [0, 1, 2, 3].includes(n as number)
-function validItem(t: Item) {
+type Lookup = (id: string) => Case['pool'] | undefined
+function validItem(t: Item, pool: Lookup) {
   return (
     t &&
-    byId.has(t.id) &&
+    pool(t.id) !== undefined &&
     Array.isArray(t.order) &&
     t.order.length === 4 &&
     t.order.every(isChoice) &&
@@ -20,7 +21,7 @@ function validItem(t: Item) {
     [t.flagged, t.unsure, t.revealed].every((v) => v === undefined || typeof v === 'boolean')
   )
 }
-function validSession(s: Session) {
+function validSession(s: Session, pool: Lookup) {
   if (
     !s ||
     !modes.includes(s.mode) ||
@@ -29,7 +30,7 @@ function validSession(s: Session) {
     !['answer', 'feedback', 'check', 'done'].includes(s.phase) ||
     !Array.isArray(s.items) ||
     !s.items.length ||
-    !s.items.every(validItem) ||
+    !s.items.every((t) => validItem(t, pool)) ||
     (!s.stream && new Set(s.items.map((i) => i.id)).size !== s.items.length) ||
     !Number.isInteger(s.index) ||
     s.index >= s.items.length ||
@@ -69,7 +70,7 @@ function validSession(s: Session) {
         v.lessonStart! > s.items.length)
     )
       return false
-    if (s.items.some((t) => !['study', 'checkpoint'].includes(byId.get(t.id)!.pool))) return false
+    if (s.items.some((t) => !['study', 'checkpoint'].includes(pool(t.id)!))) return false
   }
   if (s.expired !== undefined && typeof s.expired !== 'boolean') return false
   if (s.mode === 'Study' && s.phase === 'done' && s.items.some((item) => item.pick === undefined))
@@ -86,13 +87,38 @@ function validSession(s: Session) {
   if (s.phase === 'feedback' && s.items[s.index].pick === undefined) return false
   return s.phase !== 'done' || Number.isFinite(s.finished)
 }
-export function parseProfile(raw: string): Profile {
+// Replacement previews resolve local IDs only against the proposed library.
+export function parseProfile(raw: string, local: ReadonlyMap<string, Case> = byId): Profile {
   const value: unknown = JSON.parse(raw)
-  if (isProfile(value)) return value
+  const pool: Lookup = (id) =>
+    (typeof id === 'string' && id.startsWith('LX') ? local : byId).get(id)?.pool
+  if (isProfile(value, pool)) return value
   throw Error("This backup doesn't match the installed question bank.")
 }
 
-function isProfile(value: unknown): value is Profile {
+// Check the full shape without exposing an unresolved profile to study or grading.
+export function missingLibrary(raw: string) {
+  const missing = new Set<string>()
+  const pool: Lookup = (id) => {
+    const known = byId.get(id)
+    if (known) return known.pool
+    if (typeof id !== 'string' || !/^LX[0-9a-f]{20}$/.test(id)) return
+    missing.add(id)
+    // Stream membership is checked again against the real pool before activation.
+    return 'study'
+  }
+  const value: unknown = JSON.parse(raw)
+  if (!isProfile(value, pool) || !missing.size) return
+  return {
+    raw,
+    answers: value.log.length,
+    missing: missing.size,
+    deadline: value.session?.phase !== 'done' ? value.session?.deadline : undefined,
+  }
+}
+export type Recovery = NonNullable<ReturnType<typeof missingLibrary>>
+
+function isProfile(value: unknown, pool: Lookup): value is Profile {
   if (!value || typeof value !== 'object' || Array.isArray(value)) return false
   const p = value as Partial<Profile>
   if (
@@ -102,7 +128,7 @@ function isProfile(value: unknown): value is Profile {
     p.log.every(
       (a) =>
         a &&
-        byId.has(a.id) &&
+        pool(a.id) !== undefined &&
         isChoice(a.pick) &&
         Number.isSafeInteger(a.at) &&
         a.at >= 0 &&
@@ -139,13 +165,14 @@ function isProfile(value: unknown): value is Profile {
     typeof p.notes === 'object' &&
     !Array.isArray(p.notes) &&
     Object.entries(p.notes).every(
-      ([id, n]) => byId.has(id) && typeof n?.rule === 'string' && typeof n?.reason === 'string',
+      ([id, n]) =>
+        pool(id) !== undefined && typeof n?.rule === 'string' && typeof n?.reason === 'string',
     ) &&
     Array.isArray(p.saved) &&
-    p.saved.every((id) => byId.has(id)) &&
+    p.saved.every((id) => pool(id) !== undefined) &&
     Array.isArray(p.recent) &&
-    p.recent.every((s) => validSession(s) && s.phase === 'done') &&
-    (p.session === undefined || validSession(p.session))
+    p.recent.every((s) => validSession(s, pool) && s.phase === 'done') &&
+    (p.session === undefined || validSession(p.session, pool))
   )
     return true
   return false

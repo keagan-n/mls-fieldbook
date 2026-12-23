@@ -2,6 +2,8 @@ import { useEffect, useState, type FormEvent } from 'react'
 import { Modal } from '../../components/Common'
 import { Save, Upload } from '../../components/Icons'
 import { prepareLocalLibrary } from '../../core/localLibrary'
+import { parseProfile, type Recovery } from '../../core/validateProfile'
+import { unchanged } from '../../platform/storage'
 import { useApp } from '../../shell/context'
 
 type Result = {
@@ -25,12 +27,12 @@ type Transfer = {
   activate: () => Promise<Result>
 }
 const transfer = (window as Window & { fieldbookTransfer?: Transfer }).fieldbookTransfer
-export function LibraryTransfer() {
+export function LibraryTransfer({ recovery }: { recovery?: Recovery } = {}) {
   const { profile, temporary } = useApp()
   const [status, setStatus] = useState<Result>()
   const [mode, setMode] = useState<'import' | 'export'>()
   const [error, setError] = useState('')
-  const [preview, setPreview] = useState<Result>()
+  const [preview, setPreview] = useState<Result & { checked: string }>()
   const [busy, setBusy] = useState(false)
   const [notice, setNotice] = useState('')
   const timed = !!profile.session?.deadline && profile.session.phase !== 'done'
@@ -41,7 +43,9 @@ export function LibraryTransfer() {
         .then(setStatus)
         .catch(() => setStatus({ error: true }))
   }, [])
-  if (!transfer) return null
+  if (!transfer)
+    return recovery ? <p>Reopen Fieldbook with the library you used to study, then try again.</p> : null
+  if (temporary && !recovery) return null
   const api = transfer
   const saving = mode === 'export'
   function summary(data: Result) {
@@ -65,6 +69,12 @@ export function LibraryTransfer() {
     setBusy(true)
     try {
       if (preview) {
+        if (!unchanged(preview.checked)) {
+          await api.cancel()
+          setPreview(undefined)
+          setError('Your progress changed. Reopen Fieldbook and try again.')
+          return
+        }
         if (!(await api.activate()).ok) throw Error()
         window.location.reload()
         return
@@ -93,8 +103,18 @@ export function LibraryTransfer() {
         close()
       } else {
         if (!result.raw) throw Error()
-        prepareLocalLibrary(result.raw, true)
-        setPreview({ count: result.count, images: result.images, books: result.books })
+        const { records } = prepareLocalLibrary(result.raw, true)
+        const checked = recovery?.raw ?? JSON.stringify(profile)
+        try {
+          parseProfile(checked, records)
+        } catch {
+          await api.cancel()
+          setError(
+            'This library is missing questions used in your progress. Choose the original library or a compatible newer copy.',
+          )
+          return
+        }
+        setPreview({ checked, count: result.count, images: result.images, books: result.books })
       }
     } catch {
       if (!saving) await api.cancel().catch(() => {})
@@ -110,22 +130,24 @@ export function LibraryTransfer() {
   }
   return (
     <section className="backup transfer-section">
-      <h2>Study library</h2>
+      {!recovery && <h2>Study library</h2>}
       <p>
-        {status?.locked || status?.error
-          ? 'The local library could not be opened. Check your system permissions or import a compatible backup.'
-          : status?.count
-            ? status.count +
-              ' local questions · ' +
-              (status.encrypted ? 'Encrypted on this device' : 'Unencrypted on this device')
-            : 'You can study with the included materials or import an encrypted .mlsbooks file.'}
+        {recovery
+          ? 'Import the matching .mlsbooks file to reconnect your saved answers.'
+          : status?.locked || status?.error
+            ? 'The local library could not be opened. Check your system permissions or import a compatible backup.'
+            : status?.count
+              ? status.count +
+                ' local questions · ' +
+                (status.encrypted ? 'Encrypted on this device' : 'Unencrypted on this device')
+              : 'You can study with the included materials or import an encrypted .mlsbooks file.'}
       </p>
       {timed ? (
         <p>Finish your timed session before changing libraries.</p>
       ) : (
         <div className="row">
           <button
-            className="secondary"
+            className={recovery ? 'primary' : 'secondary'}
             onClick={() => {
               setNotice('')
               setMode('import')
@@ -134,7 +156,7 @@ export function LibraryTransfer() {
             <Upload size={16} />
             Import library
           </button>
-          {!!status?.count && (
+          {!recovery && !!status?.count && (
             <button
               onClick={() => {
                 setNotice('')
@@ -168,12 +190,6 @@ export function LibraryTransfer() {
                   Fieldbook will reload with this library and remember it for your computer account. Your
                   progress stays separate. The previous library remains on this device.
                 </p>
-                {temporary && (
-                  <p role="alert">
-                    Automatic saving is off. Export temporary progress before reloading if you want to
-                    keep it.
-                  </p>
-                )}
               </>
             ) : (
               <>

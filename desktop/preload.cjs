@@ -14,8 +14,9 @@ const commands = new Set([
 const updates = {
   status: () => ipcRenderer.invoke('fieldbook:updates:status'),
   check: () => ipcRenderer.invoke('fieldbook:updates:check'),
-  install() {
+  install(expected) {
     const snapshot = window.localStorage.getItem('mls-fieldbook.profile.v1')
+    if (typeof expected !== 'string' || snapshot !== expected) throw Error('Saved progress changed')
     return ipcRenderer.invoke('fieldbook:updates:install', snapshot)
   },
   cancel: () => ipcRenderer.invoke('fieldbook:updates:cancel'),

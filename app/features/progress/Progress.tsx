@@ -1,8 +1,8 @@
 import { weakTopics } from '../../core/adaptive'
 import { defaultPlan, freshCases, checkpointSet } from '../../core/plan'
 import { drillHistory, decks, drillById } from '../../core/drills'
-import { useState } from 'react'
-import { areas, lessonsIn, caseCount, cases, getCase } from '../../core/library'
+import { useRef, useState } from 'react'
+import { areas, lessonsIn, caseCount, cases, getCase, progressCoverage } from '../../core/library'
 import { accuracy, correct } from '../../core/study'
 import { useApp } from '../../shell/context'
 import { SubjectIcon } from '../../components/Common'
@@ -12,6 +12,7 @@ import { Backup } from './Backup'
 
 export function Progress() {
   const { profile, history, showResults, focus, drill, now, learn, continuous, start } = useApp()
+  const data = useRef<HTMLDivElement>(null)
   const plan = profile.plan ?? defaultPlan()
   const [expanded, expand] = useState(false)
   const rank = (id: string, area: string) =>
@@ -21,19 +22,31 @@ export function Progress() {
   )
   const available = freshCases(plan, history, now)
   const checks = Math.min(10, new Set(available.map((c) => c.lessonId)).size)
+  const { overall, subjects } = progressCoverage(history)
   const first = Array.from(history.values()).map((s) => s.first),
     repeats = profile.log.filter((a) => history.get(a.id)?.first !== a)
   const fresh = first.filter((a) => getCase(a.id).pool === 'checkpoint')
   const drills = [...drillHistory(profile.drills)]
   return (
     <section className="sub">
-      <h1>Progress</h1>
+      <div className="row spread">
+        <h1>Progress</h1>
+        <button
+          className="text"
+          onClick={() => {
+            data.current?.focus()
+            data.current?.scrollIntoView({ block: 'start' })
+          }}
+        >
+          Manage data
+        </button>
+      </div>
       <p>
         First tries measure new cases. Repeats can reflect familiarity. Neither predicts an exam score.
       </p>
       <div className="numbers">
         {[
-          [first.length + ' / ' + cases.length, 'Cases attempted'],
+          [overall.attempted + ' / ' + overall.total, 'Cases attempted'],
           [accuracy(first), 'First try'],
           [accuracy(repeats), 'Repeat accuracy'],
           [String(profile.read.length), 'Lessons read'],
@@ -44,6 +57,12 @@ export function Progress() {
           </div>
         ))}
       </div>
+      {overall.earlier > 0 && (
+        <p>
+          Case totals cover your current library. Accuracy also includes {caseCount(overall.earlier)}{' '}
+          from earlier exam versions.
+        </p>
+      )}
       {weak.length > 0 && (
         <section className="weak-lessons">
           <h2>What to revisit</h2>
@@ -127,6 +146,7 @@ export function Progress() {
       <h2>First attempts by subject</h2>
       <p>Open a section to find a topic and practice it.</p>
       {areas.map((area) => {
+        const coverage = subjects.get(area)!
         const set = cases.filter((c) => c.area === area)
         const attempted = set.flatMap((c) => history.get(c.id)?.first || [])
         return (
@@ -136,7 +156,8 @@ export function Progress() {
               <span className="grow">
                 {area}
                 <small>
-                  {attempted.length} of {set.length} cases attempted
+                  {coverage.attempted} of {coverage.total} cases attempted
+                  {coverage.earlier > 0 && ' · ' + coverage.earlier + ' on earlier exams'}
                 </small>
               </span>
               <strong>{accuracy(attempted)}</strong>
@@ -174,8 +195,10 @@ export function Progress() {
           <Right size={18} />
         </button>
       ))}
-      <Backup />
-      <LibraryTransfer />
+      <div ref={data} tabIndex={-1}>
+        <Backup />
+        <LibraryTransfer />
+      </div>
     </section>
   )
 }

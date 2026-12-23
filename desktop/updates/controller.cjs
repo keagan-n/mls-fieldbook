@@ -52,6 +52,12 @@ function createUpdater({
   }
   async function install(raw) {
     if (state.phase !== 'available' || !release) return state
+    // Don't download an installer if this snapshot cannot be backed up.
+    try {
+      installer.validateProgress(raw)
+    } catch {
+      return show('error', { error: 'backup' })
+    }
     request = new AbortController()
     const { signal } = request
     let pkg

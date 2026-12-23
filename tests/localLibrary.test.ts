@@ -1,7 +1,16 @@
 import { describe, it, expect } from 'vitest'
-import { byId, studyBank, amtForm, forms, getCase } from '../app/core/library'
+import {
+  byId,
+  studyBank,
+  checkpoints,
+  amtForm,
+  forms,
+  getCase,
+  progressCoverage,
+} from '../app/core/library'
 import { prepareLocalLibrary, installLocalLibrary } from '../app/core/localLibrary'
 import { emptyProfile } from '../app/core/profile'
+import { summarize } from '../app/core/schedule'
 import { parseProfile } from '../app/core/validateProfile'
 import { createSession, transition } from '../app/core/study'
 
@@ -32,6 +41,31 @@ describe('Private additions to the standard bank', () => {
     }
     expect(byId.has(make(1).id)).toBe(false)
   })
+  it('counts only active exam slots and keeps earlier attempts separate after restore', () => {
+    const old = forms[0][1]
+    const area = getCase(old).area
+    const items = [make(10, old), make(11, amtForm[1])]
+    const total = studyBank.length + checkpoints.length + forms.flat().length + amtForm.length
+    const subjectTotal = [
+      ...studyBank,
+      ...checkpoints,
+      ...forms.flat().map(getCase),
+      ...amtForm.map(getCase),
+    ].filter((q) => q.area === area).length
+    const profile = emptyProfile()
+    const attempt = { id: old, pick: 0, at: 10, mode: 'Exam' as const, unsure: false }
+    profile.log.push(attempt, { ...attempt, at: 20 })
+    const saved = JSON.stringify(profile)
+    installLocalLibrary(JSON.stringify({ ...fixture, items }))
+    const restored = parseProfile(saved)
+    const before = progressCoverage(summarize(restored.log))
+    expect(before.overall).toEqual({ total, attempted: 0, earlier: 1 })
+    expect(before.subjects.get(area)).toEqual({ total: subjectTotal, attempted: 0, earlier: 1 })
+    restored.log.push({ ...attempt, id: items[0].id, at: 30 })
+    const after = progressCoverage(summarize(restored.log))
+    expect(after.overall).toEqual({ total, attempted: 1, earlier: 1 })
+    expect(after.subjects.get(area)).toEqual({ total: subjectTotal, attempted: 1, earlier: 1 })
+  })
   it('keeps legacy IDs, form sizes, area counts, saved answers and the regular review timing', () => {
     const old = fixture.items[1].slot!
     const amt = getCase(amtForm[0]).amtArea
@@ -41,6 +75,10 @@ describe('Private additions to the standard bank', () => {
     expect(amtForm).toHaveLength(210)
     expect(getCase(amtForm[0]).amtArea).toBe(amt)
     expect(forms[0][0]).toBe(make(2).id)
+    // A replacement can only target a slot that also exists at cold startup.
+    const nested = { ...fixture, items: [...fixture.items, make(99, forms[0][0])] }
+    expect(() => prepareLocalLibrary(JSON.stringify(nested), true)).toThrow()
+    expect(() => prepareLocalLibrary(JSON.stringify(fixture), true)).not.toThrow()
     expect(studyBank.some((q) => q.id === make(1).id)).toBe(true)
     expect(studyBank.some((q) => q.id === make(2).id)).toBe(false)
     const start = {

@@ -4,7 +4,8 @@ import { useApp } from '../../shell/context'
 import { Modal } from '../../components/Common'
 import { Save, Upload } from '../../components/Icons'
 import { download } from '../../platform/storage'
-import { parseProfile } from '../../core/validateProfile'
+import { StartFresh } from './StartFresh'
+import { missingLibrary, parseProfile } from '../../core/validateProfile'
 
 export function Backup() {
   const { profile, restore, temporary } = useApp()
@@ -21,14 +22,24 @@ export function Backup() {
   }
   async function load(file?: File) {
     if (!file) return
+    let raw = ''
     try {
       if (file.size > 6_000_000) throw Error()
-      const p = parseProfile(await file.text())
+      raw = await file.text()
+      const p = parseProfile(raw)
       read(p)
       setError('')
     } catch {
+      let needsLibrary = false
+      try {
+        needsLibrary = !!missingLibrary(raw)
+      } catch {
+        /* invalid JSON */
+      }
       setError(
-        'This file could not be verified. Choose an MLS Fieldbook backup for this version. Your progress is unchanged.',
+        needsLibrary
+          ? 'This backup uses local questions. Import the matching study library first, then restore this backup.'
+          : 'This file could not be verified. Choose a Fieldbook progress backup (.json). Your progress is unchanged.',
       )
     }
     if (input.current) input.current.value = ''
@@ -37,9 +48,7 @@ export function Backup() {
     <div className="backup">
       <h2>Your data</h2>
       <p>
-        {temporary
-          ? 'Export progress before closing the app to keep your changes.'
-          : 'Progress and notes stay on this device.'}{' '}
+        {temporary ? 'Changes in this window are temporary.' : 'Progress and notes stay on this device.'}{' '}
         Keep your backup private.
       </p>
       <div className="row">
@@ -56,6 +65,7 @@ export function Backup() {
             Open update backups
           </button>
         )}
+        {!temporary && <StartFresh />}
       </div>
       <input
         hidden

@@ -24,12 +24,14 @@ import { Results } from '../features/practice/Results'
 import { Reader } from '../features/lessons/Reader'
 import { Library } from '../features/lessons/Library'
 import { ReviewQueue } from '../features/progress/ReviewQueue'
+import { LibraryTransfer } from '../features/progress/LibraryTransfer'
+import { StartFresh } from '../features/progress/StartFresh'
 import { Progress } from '../features/progress/Progress'
 import { Drills } from '../features/drills/Drills'
 import { Tools } from '../features/drills/Tools'
 
 export function App() {
-  const { profile, update, warning, restore } = useProfile(() => go('Progress'))
+  const { profile, update, warning, restore, startFresh, recovery } = useProfile(() => go('Progress'))
   const [page, setPage] = useState<Page>('Study'),
     [running, run] = useState(false)
   const [modal, show] = useState<Dialog>()
@@ -55,13 +57,16 @@ export function App() {
   })
   const updates = useDesktopUpdates(
     profile,
-    warning
-      ? 'Resolve the progress warning before updating.'
-      : deadline
-        ? 'Finish your timed session before updating. The timer is still running.'
-        : running || activity
-          ? 'Return to Study before updating so you can keep your place.'
-          : '',
+    recovery?.deadline !== undefined
+      ? 'Reconnect your study library to finish the timed session before updating.'
+      : warning && !recovery
+        ? 'Resolve the progress warning or start fresh before updating.'
+        : deadline
+          ? 'Finish your timed session before updating. The timer is still running.'
+          : running || activity
+            ? 'Return to Study before updating so you can keep your place.'
+            : '',
+    recovery,
   )
   const displayed = report ?? (running && session?.phase === 'done' ? session : undefined)
   const mainPage =
@@ -109,7 +114,8 @@ export function App() {
   useDesktopMenu((command) => {
     if (document.querySelector('dialog[open]')) return
     if (command === 'updates') updates.check()
-    else if (command === 'export') download(profile)
+    else if (command === 'export') download(recovery?.raw ?? profile)
+    else if (recovery) return
     else if (command === 'preferences') show('goal')
     else if (command === 'guide') show('guide')
     else if (command === 'resume') {
@@ -141,6 +147,7 @@ export function App() {
     go,
     showResults,
     restore,
+    startFresh,
     resume,
     finish,
     discard: () => show('discard'),
@@ -200,11 +207,49 @@ export function App() {
         saved: p.saved.includes(id) ? p.saved.filter((i) => i !== id) : [...p.saved, id],
       })),
   }
+  if (recovery)
+    return (
+      <Context.Provider value={app}>
+        <main className="wrap">
+          <section className="sub reconnect">
+            <Brand />
+            {updates.banner}
+            <h1>Reconnect your study library</h1>
+            <p>
+              Your progress is still here. Fieldbook found {recovery.answers} saved{' '}
+              {recovery.answers === 1 ? 'answer' : 'answers'}, but can’t open {recovery.missing} local{' '}
+              {recovery.missing === 1 ? 'question' : 'questions'}.
+            </p>
+            {recovery.deadline !== undefined && (
+              <p role="status">
+                Your timed session keeps its original deadline. Reconnect to resume or record the result.
+              </p>
+            )}
+            <LibraryTransfer recovery={recovery} />
+            <div className="row">
+              <button className="secondary" onClick={() => window.location.reload()}>
+                Try again
+              </button>
+              <StartFresh />
+              <button className="text" onClick={() => download(recovery.raw)}>
+                Export saved progress
+              </button>
+            </div>
+            <footer>{updates.footer}</footer>
+          </section>
+        </main>
+        {updates.dialog}
+      </Context.Provider>
+    )
   const close = () => show(undefined)
   const endReview = () => go(page)
   return (
     <Context.Provider value={app}>
-      {warning && <div role="alert">{warning}</div>}
+      {warning && (
+        <div role="alert">
+          {warning} <StartFresh />
+        </div>
+      )}
       {displayed && (
         <div hidden={!!lesson}>
           <Results key={displayed.started} s={displayed} exit={endReview} />

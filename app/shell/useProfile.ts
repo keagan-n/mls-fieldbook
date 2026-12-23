@@ -1,22 +1,25 @@
-import { useEffect, useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import { loadProfile, persist } from '../platform/storage'
-import type { Profile } from '../core/profile'
+import { emptyProfile, type Profile } from '../core/profile'
 
 export function useProfile(onRestore: () => void) {
   const [initial] = useState(loadProfile)
+  const last = useRef(initial.raw)
   const [profile, update] = useState(initial.profile),
     [warning, warn] = useState(initial.warning)
   useEffect(() => {
     if (warning) return
     try {
-      persist(profile)
+      last.current = persist(profile, last.current)
     } catch {
-      warn('Progress cannot be saved automatically. Export a backup from Progress before closing.')
+      warn(
+        'Automatic saving is paused. Check available space or close other copies of Fieldbook. Changes in this window are temporary.',
+      )
     }
   }, [profile, warning])
   function restore(data: Profile) {
     try {
-      persist(data)
+      last.current = persist(data, last.current)
       update(data)
       warn('')
       onRestore()
@@ -24,5 +27,14 @@ export function useProfile(onRestore: () => void) {
       warn('The backup could not be saved. Current progress is unchanged.')
     }
   }
-  return { profile, update, warning, restore }
+  function startFresh() {
+    try {
+      last.current = persist(emptyProfile(), last.current)
+    } catch {
+      return false
+    }
+    window.location.reload()
+    return true
+  }
+  return { profile, update, warning, restore, startFresh, recovery: initial.recovery }
 }

@@ -21,35 +21,81 @@ const run = promisify(execFile)
 const backups = (profile) => join(profile, 'Update backups')
 const pending = (profile) => join(profile, 'pending-update.json')
 
-// Use exactly the same JSON as a manual export. There is no destination or
-// filename in the IPC payload, and the file is closed and synced before quit.
-async function backup(profile, version, raw) {
-  if (typeof raw !== 'string' || Buffer.byteLength(raw) > 6_000_000)
+// An update can restore access to cases that this release cannot display.
+// Check the stored records without resolving IDs, grading or changing timers.
+const validId = (id) => typeof id === 'string' && id.trim().length > 0
+const choice = (n) => Number.isInteger(n) && n >= 0 && n <= 3
+const mode = (m) => ['Study', 'Timed', 'Exam'].includes(m)
+const validAttempt = (a) =>
+  validId(a?.id) && Number.isSafeInteger(a.at) && a.at >= 0 && typeof a.unsure === 'boolean'
+
+function safeSession(s) {
+  if (
+    !mode(s?.mode) ||
+    typeof s.title !== 'string' ||
+    !Number.isFinite(s.started) ||
+    !Array.isArray(s.items) ||
+    !s.items.length ||
+    !Number.isInteger(s.index) ||
+    s.index < 0 ||
+    s.index >= s.items.length
+  )
+    return false
+  const done = s.phase === 'done'
+  if (done && !Number.isFinite(s.finished)) return false
+  if (s.mode === 'Study') {
+    if (s.deadline !== undefined || (!done && !['answer', 'feedback'].includes(s.phase))) return false
+  } else if (!done || !Number.isFinite(s.deadline)) {
+    // Even a past deadline needs the study engine to commit the result first.
+    return false
+  }
+  // Expired timed sets may have blanks. Every checked study item has a pick.
+  const checked = done ? s.items.length : s.index + Number(s.phase === 'feedback')
+  return s.items.every(
+    (item, i) =>
+      validId(item?.id) &&
+      Array.isArray(item.order) &&
+      item.order.length === 4 &&
+      item.order.every(choice) &&
+      new Set(item.order).size === 4 &&
+      (item.firstPick === undefined || choice(item.firstPick)) &&
+      (item.pick === undefined ? s.mode !== 'Study' || i >= checked : choice(item.pick)),
+  )
+}
+
+function validateProgress(raw) {
+  if (typeof raw !== 'string' || Buffer.byteLength(raw) > 6_000_000 || !raw.isWellFormed())
     throw Error('Missing or oversized progress')
   const p = JSON.parse(raw)
   if (
     p?.version !== 1 ||
     !Array.isArray(p.log) ||
+    !p.log.every((a) => validAttempt(a) && choice(a.pick) && mode(a.mode)) ||
+    (p.drills !== undefined &&
+      (!Array.isArray(p.drills) ||
+        !p.drills.every((a) => validAttempt(a) && typeof a.success === 'boolean'))) ||
     !Array.isArray(p.recent) ||
+    !p.recent.every((s) => s?.phase === 'done' && safeSession(s)) ||
     !Array.isArray(p.saved) ||
+    !p.saved.every(validId) ||
     !Array.isArray(p.read) ||
+    !p.read.every(validId) ||
     !p.notes ||
     typeof p.notes !== 'object' ||
-    Array.isArray(p.notes)
+    Array.isArray(p.notes) ||
+    !Object.entries(p.notes).every(
+      ([id, n]) => validId(id) && typeof n?.reason === 'string' && typeof n.rule === 'string',
+    )
   )
-    throw Error('Missing progress')
-  if (
-    p.session !== undefined &&
-    (!p.session ||
-      !['Study', 'Timed', 'Exam'].includes(p.session.mode) ||
-      !Array.isArray(p.session.items) ||
-      !p.session.items.length ||
-      (p.session.phase !== 'done' &&
-        (p.session.mode !== 'Study' ||
-          !['answer', 'feedback'].includes(p.session.phase) ||
-          p.session.deadline !== undefined)))
-  )
+    throw Error('Invalid progress')
+  if (p.session !== undefined && !safeSession(p.session))
     throw Error('Invalid session or exam in progress')
+}
+
+// Use the original bytes. There is no destination or filename in the IPC
+// payload, and the file is closed and synced before quit.
+async function backup(profile, version, raw) {
+  validateProgress(raw)
   const folder = backups(profile)
   await mkdir(folder, { recursive: true, mode: 0o700 })
   if (!(await lstat(folder)).isDirectory()) throw Error('Invalid backup directory')
@@ -186,4 +232,13 @@ async function cleanWindowsDownloads(profile) {
   }
 }
 
-module.exports = { acknowledge, apply, backup, backups, cleanWindowsDownloads, stage, verifyMac }
+module.exports = {
+  acknowledge,
+  apply,
+  backup,
+  backups,
+  cleanWindowsDownloads,
+  stage,
+  validateProgress,
+  verifyMac,
+}

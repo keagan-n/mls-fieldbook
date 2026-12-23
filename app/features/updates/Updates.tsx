@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react'
 import type { UpdateIssue, UpdateState } from '../../platform/desktop'
-import { readyForUpdate } from '../../platform/storage'
+import type { Recovery } from '../../core/validateProfile'
+import { updateSnapshot } from '../../platform/storage'
 import type { Profile } from '../../core/profile'
 import { Modal } from '../../components/Common'
 import { Checked, External, Save, Again, X } from '../../components/Icons'
@@ -13,7 +14,7 @@ const problems: Record<UpdateIssue, string> = {
   location:
     'Fieldbook needs a writable install location. On a Mac, move MLS Fieldbook to your Applications folder. On Windows, run the installer for this account.',
   backup:
-    'Fieldbook couldn’t save a backup. Check your disk space and choose Export progress on the Progress tab.',
+    'Fieldbook couldn’t save a backup. Check available disk space and try again. Your progress is unchanged.',
   install:
     'The installer couldn’t start. Check disk space and permissions or download the latest release from GitHub.',
   interrupted:
@@ -29,7 +30,7 @@ const titles = {
   installing: 'Preparing to restart',
   error: 'Update unavailable',
 }
-export function useDesktopUpdates(profile: Profile, blocked: string) {
+export function useDesktopUpdates(profile: Profile, blocked: string, recovery?: Recovery) {
   const api = window.fieldbookDesktop?.updates
   const [state, setState] = useState<UpdateState>()
   const [open, show] = useState(false)
@@ -70,16 +71,17 @@ export function useDesktopUpdates(profile: Profile, blocked: string) {
   async function install() {
     if (!api || state?.phase !== 'available' || starting || blocked) return
     show(true)
-    if (!readyForUpdate(profile)) {
+    const snapshot = updateSnapshot(profile, recovery)
+    if (!snapshot) {
       tell(
-        'Your last changes couldn’t be verified. Go to Progress and choose Export progress before updating.',
+        'Your saved progress changed or could not be verified. Close other copies of Fieldbook and reopen the app before updating.',
       )
       return
     }
     start(true)
     tell('')
     try {
-      await api.install()
+      await api.install(snapshot)
     } catch {
       tell('Couldn’t start the update. Close this window and check again.')
     } finally {

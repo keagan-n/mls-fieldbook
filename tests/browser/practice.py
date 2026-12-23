@@ -171,6 +171,14 @@ def recovery(browser, url):
     page.reload()
     expect(warning).to_contain_text("Automatic saving is off")
     assert page.evaluate("key => localStorage.getItem(key)", KEY) == original
+    downloads = []
+    page.on("download", lambda download: downloads.append(download))
+    ui.click("Start fresh")
+    ui.click("Reset progress")
+    expect(warning).to_have_count(0)
+    expect(ui.button("Start practice").first).to_be_visible()
+    assert ui.profile()["log"] == []
+    assert not downloads
     ui.close()
     print(
         "Keyboard focus, protected storage and temporary progress export passed.",

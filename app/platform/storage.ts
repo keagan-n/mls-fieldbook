@@ -1,38 +1,62 @@
 import { emptyProfile, type Profile } from '../core/profile'
-import { parseProfile } from '../core/validateProfile'
+import { missingLibrary, parseProfile, type Recovery } from '../core/validateProfile'
 
 const key = 'mls-fieldbook.profile.v1'
 export const fileName = 'MLS-Fieldbook-progress.json'
 
 export function loadProfile() {
+  let raw: string | null | undefined
+  let recovery: Recovery | undefined
   try {
-    const raw = localStorage.getItem(key)
-    return { profile: raw === null ? emptyProfile() : parseProfile(raw), warning: '' }
+    raw = localStorage.getItem(key)
+    return { raw, profile: raw === null ? emptyProfile() : parseProfile(raw), warning: '', recovery }
   } catch {
+    try {
+      if (raw) recovery = missingLibrary(raw)
+    } catch {
+      // A damaged snapshot must never be treated as a missing library.
+    }
     return {
+      raw,
+      recovery,
       profile: emptyProfile(),
-      warning:
-        'Previous progress could not be read. Automatic saving is off to protect the original. Back up this session from Progress.',
+      warning: 'Previous progress could not be read. Automatic saving is off to protect the original.',
     }
   }
 }
-export function persist(profile: Profile) {
-  localStorage.setItem(key, JSON.stringify(profile))
+
+export function unchanged(expected: string | null | undefined) {
+  return expected !== undefined && localStorage.getItem(key) === expected
 }
-// Confirm the exact bytes read by the isolated preload match the last
-// rendered state and can be imported through Progress after a restart.
-export function readyForUpdate(profile: Profile) {
+
+export function persist(profile: Profile, expected: string | null | undefined) {
+  if (!unchanged(expected)) throw Error('Saved progress changed')
+  const next = JSON.stringify(profile)
+  if (next !== expected) localStorage.setItem(key, next)
+  return next
+}
+
+// Only offer the preload the exact bytes we checked. A recovery snapshot never
+// becomes the editable profile, and a timed attempt must be committed first.
+export function updateSnapshot(profile: Profile, recovery?: Recovery) {
   try {
-    const raw = localStorage.getItem(key)
-    if (!raw || raw !== JSON.stringify(profile) || new Blob([raw]).size > 6_000_000) return false
-    parseProfile(raw)
-    return true
+    const raw = recovery?.raw ?? JSON.stringify(profile)
+    if (!unchanged(raw) || new Blob([raw]).size > 6_000_000) return
+    if (recovery) {
+      const checked = missingLibrary(raw)
+      if (!checked || checked.deadline !== undefined) return
+    } else {
+      const session = parseProfile(raw).session
+      if (session?.deadline !== undefined && session.phase !== 'done') return
+    }
+    return raw
   } catch {
-    return false
+    return
   }
 }
-export function download(profile: Profile) {
-  const url = URL.createObjectURL(new Blob([JSON.stringify(profile)], { type: 'application/json' }))
+export function download(profile: Profile | string) {
+  const raw = typeof profile === 'string' ? profile : JSON.stringify(profile)
+  const url = URL.createObjectURL(new Blob([raw], { type: 'application/json' }))
   const link = document.createElement('a')
   link.href = url
   link.download = fileName

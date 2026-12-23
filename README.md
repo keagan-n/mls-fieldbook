@@ -22,7 +22,7 @@ These builds are unsigned on Windows and ad hoc signed without Apple notarizatio
 
 ## Updating Fieldbook
 
-**Upgrading from 0.3.0 or earlier?** Finish any timed session, choose **Progress → Export progress**, then quit Fieldbook. [Download the current app](#download-and-install) once. On Windows, run Setup again under the same account. On Mac, replace the older app in Applications. Reopen Fieldbook and check **Progress**. You can keep your existing profile without uninstalling.
+**Upgrading from 0.3.0 or earlier?** Finish any timed session and quit Fieldbook. [Download the current app](#download-and-install) once. On Windows, run Setup again under the same account. On Mac, replace the older app in Applications. Reopen Fieldbook and check **Progress**. You can keep your existing profile without uninstalling.
 
 **Standard releases from 0.4.0 onward** check GitHub when you open the app. When a release is available, choose **What’s new** on Study to review the changes. **Update and restart** verifies the download, saves a backup and reopens the app. **Later** lets you keep working. Installation waits until a timed session ends.
 
@@ -34,6 +34,8 @@ For a manual check, use **Check for updates** at the bottom of Study or in the *
 <summary>See an example update and find your backups</summary>
 
 ![Example of an available release with the changes, download size, Later and Update and restart controls](docs/images/update.png)
+
+**Progress → Manage data** lets you keep, restore or reset study progress. Normal updates preserve it automatically. If a local library is unavailable, reconnect it or choose **Start fresh** and confirm **Reset progress**. Resetting leaves the installed library and previous backups in place. No manual export is required.
 
 **Progress → Open update backups** opens the folder of automatic snapshots from previous in-app updates. **Export progress** saves a copy wherever you choose. Use **Restore backup** if progress is missing or you move to another computer. Restore replaces your current progress after confirmation. Keep these files private and omit patient information from notes. See [updates and recovery](docs/updates.md) for help.
 

@@ -58,6 +58,24 @@ export const byId = new Map(cases.map((q) => [q.id, q]))
 export const lessonMap = new Map(lessons.map((l) => [l.id, l]))
 export const studyBank = cases.filter((c) => c.pool === 'study')
 export const checkpoints = cases.filter((c) => c.pool === 'checkpoint')
+// Replaced exam cases remain in the catalog so saved attempts and sessions still resolve.
+export function progressCoverage(history: ReadonlyMap<string, unknown>) {
+  const examIds = new Set([...forms.flat(), ...amtForm])
+  const counts = () => ({ total: 0, attempted: 0, earlier: 0 })
+  const overall = counts()
+  const subjects = new Map(areas.map((area) => [area, counts()]))
+  for (const { id, area, pool } of cases) {
+    const current = pool === 'study' || pool === 'checkpoint' || examIds.has(id)
+    const tried = history.has(id)
+    for (const tally of [overall, subjects.get(area)!]) {
+      if (current) {
+        tally.total++
+        if (tried) tally.attempted++
+      } else if (tried) tally.earlier++
+    }
+  }
+  return { overall, subjects }
+}
 export function getCase(id: string): Case {
   const result = byId.get(id)
   if (!result) throw Error('Unknown case ' + id)

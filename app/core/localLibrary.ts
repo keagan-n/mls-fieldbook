@@ -36,6 +36,7 @@ export function prepareLocalLibrary(raw: string, replacing = false) {
     const original = q.slot ? byId.get(q.slot) : undefined
     if (
       !lesson ||
+      typeof q.id !== 'string' ||
       !/^LX[0-9a-f]{20}$/.test(q.id) ||
       (byId.has(q.id) && !(replacing && byId.get(q.id)?.local)) ||
       records.has(q.id) ||
@@ -50,6 +51,7 @@ export function prepareLocalLibrary(raw: string, replacing = false) {
       q.images?.some((f) => f.label !== 'Case figure') ||
       (q.slot !== undefined &&
         (!original ||
+          original.local ||
           !['exam', 'amt'].includes(original.pool) ||
           original.area !== lesson.area ||
           swaps.has(q.slot)))

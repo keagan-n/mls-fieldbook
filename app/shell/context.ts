@@ -37,6 +37,7 @@ export type Fieldbook = {
   learn: (id: string) => void
   showResults: (s: Session) => void
   toggleSave: (id: string) => void
+  startFresh: () => boolean
   restore: (p: Profile) => void
   drill: (deck: Deck, area?: string) => void
   continuous: (subjects: string[], lessonId?: string) => void

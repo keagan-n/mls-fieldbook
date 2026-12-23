@@ -4,17 +4,24 @@
 
 Download the [desktop app for your computer](../README.md#download-and-install). The public downloads require no GitHub account, Node.js or Python. The first install is subject to normal system security checks. Windows Setup is unsigned and Mac builds use ad hoc signatures without Apple notarization. Keep OS security protections enabled. If a device blocks the app, contact its administrator or wait for an OS-signed release.
 
-**0.3.0 and earlier** need a one-time manual upgrade. Finish any active timer. Open **Progress → Export progress**, keep the file private, quit the app, and install a current release under the same computer account. Run Windows Setup in place or replace the Mac app in Applications. Reopen Fieldbook and check Progress.
+**0.3.0 and earlier** need a one-time manual upgrade. Finish any active timer. Quit the app and install a current release under the same computer account. Run Windows Setup in place or replace the Mac app in Applications. Reopen Fieldbook and check Progress.
 
 **Standard desktop releases from 0.4.0 onward** check GitHub shortly after startup and every six hours while open. Check on demand at the bottom of Study or through **Help → Check for updates**. On Windows, **Alt** reveals the menu. The release prompt appears on Study, away from lessons and questions.
 
 - **What’s new** shows signed release notes and the size of the correct download for your installed app.
 - **Later** keeps your study session open. Use the manual check to bring the offer back, or reopen the app.
-- **Update and restart** downloads the package, verifies it, saves an automatic backup and reopens Fieldbook. Leave it open while it prepares the replacement. You can cancel during the download. Finish an active timer first, even if you used Save & exit.
+- **Update and restart** downloads the package, verifies it, saves an automatic backup and reopens Fieldbook. Leave it open while it prepares the replacement. You can cancel during the download. Finish an active timer first, even if you used Save & exit. No manual export is required.
 
 ### Other installations
 
 A standard Mac ZIP contains **MLS Fieldbook.app** with the updater enabled. **MLS Fieldbook Portable** uses a separate profile and needs manual replacement. The local preview (`--local`) uses the standard profile but has no update checks. Quit all copies and open the standard installation for future updates. A local study library stays on the computer. On a new computer install a compatible library before restoring progress that uses its questions.
+
+## Keep your progress or start fresh
+
+- If an older version shows an empty profile and blocks its own updater, quit it. Install the new standard release over the old copy using the same computer account. Leave the application data folder in place.
+- **Reconnect your study library** means Fieldbook recognized your saved progress but could not open every local question. Try again after restoring access, or choose **Import library** and select your matching .mlsbooks file. The app checks that your saved questions are available before accepting the replacement. An active exam keeps its original deadline.
+- To discard progress, choose **Progress → Manage data → Start fresh** or **Start fresh** on the recovery screen. Confirm **Reset progress**. This clears answers, unfinished sessions, notes, saved cases, drills, reading history and study settings for this profile. It keeps the study library and existing backups. There is no export step.
+- **Cancel** leaves everything in place. A reset has no undo button. You can still restore a compatible earlier backup if you have one.
 
 ## Recovering progress
 
@@ -24,7 +31,7 @@ The app keeps one profile per OS account. Replacing the application under the sa
 2. If you have new work to keep, select **Export progress** first.
 3. Use **Restore backup**, select a matching JSON file, review the answer count and confirm. Restoring replaces the current profile.
 
-On macOS, the default backup folder is `~/Library/Application Support/MLS Fieldbook/Update backups`. On Windows it is `%APPDATA%\MLS Fieldbook\Update backups`. Keep copies private. Use a separate export when changing computers or before a manual update.
+On macOS, the default backup folder is `~/Library/Application Support/MLS Fieldbook/Update backups`. On Windows it is `%APPDATA%\MLS Fieldbook\Update backups`. Keep copies private. Export is optional. Use it to move progress to another computer.
 
 | Problem | What to try |
 | --- | --- |
@@ -32,7 +39,7 @@ On macOS, the default backup folder is `~/Library/Application Support/MLS Fieldb
 | A timer is running | Resume and finish the timed session. Its clock keeps running outside practice. |
 | A download or verification fails | Check free disk space and the connection. Retry from Help. If a failure continues, check the official [release page](https://github.com/keagan-n/mls-fieldbook/releases/latest). |
 | Fieldbook cannot replace itself | Keep the original app name. Use a writable Applications folder on Mac, such as Applications in your home folder. On Windows, use the per-user Setup installer. |
-| Fieldbook reports a save or backup problem | Export progress, check disk space and resolve the warning before updating. In-app installation stops when it cannot verify the backup. |
+| Fieldbook reports a save or backup problem | Check disk space and close other copies of Fieldbook. Reopen the app. Use Start fresh only if you want to discard this profile. In-app installation stops when it cannot verify the backup. |
 | The app didn’t reopen | Open it from Applications or Start. Check the version at the bottom of Study. If needed, reinstall from the release page and restore a saved backup. |
 
 ## Publishing a release

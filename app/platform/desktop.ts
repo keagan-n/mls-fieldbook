@@ -18,7 +18,7 @@ declare global {
       updates?: {
         status: () => Promise<UpdateState>
         check: () => Promise<UpdateState>
-        install: () => Promise<UpdateState>
+        install: (expected: string) => Promise<UpdateState>
         cancel: () => Promise<UpdateState>
         backups: () => Promise<boolean>
         releases: () => Promise<void>

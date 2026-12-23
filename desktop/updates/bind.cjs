@@ -32,7 +32,7 @@ function bindUpdates(win, home) {
   function schedule() {
     // A failed background request never opens a dialog or blocks study.
     const check = () => {
-      if (['idle', 'current', 'error'].includes(updater.status().phase)) void updater.check()
+      if (['idle', 'current', 'updated', 'error'].includes(updater.status().phase)) void updater.check()
     }
     if (updater.status().phase === 'idle') firstCheck = setTimeout(check, 5000)
     repeat = setInterval(check, 6 * 60 * 60 * 1000)
