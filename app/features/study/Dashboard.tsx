@@ -1,4 +1,5 @@
 import { useState } from 'react'
+import { EndLessonDialog } from '../practice/EndLessonDialog'
 import { ChosenTopics, LessonPicker, topicCount } from '../lessons/Topics'
 import { ReadingList } from '../lessons/ReadingList'
 import { SectionList } from './FocusPlan'
@@ -7,7 +8,7 @@ import { areas, lessonsIn, lessonMap, studyBank, caseCount } from '../../core/li
 import { calendarText, defaultPlan } from '../../core/plan'
 import { checked } from '../../core/study'
 import { type Session } from '../../core/profile'
-import { changeSections, suggestedLesson, weakTopics } from '../../core/adaptive'
+import { lessonPracticeExit, changeSections, suggestedLesson, weakTopics } from '../../core/adaptive'
 import { useApp } from '../../shell/context'
 import { SubjectIcon } from '../../components/Common'
 import {
@@ -34,6 +35,8 @@ function InProgress({
   clear: () => void
 }) {
   const { resume, finish, discard, profile, learn } = useApp()
+  const [ending, setEnding] = useState(false)
+  const lessonExit = lessonPracticeExit(s)
   const areasInSession = s.stream?.subjects ?? []
   const all = areasInSession.length === areas.length
   const active = !!s.stream
@@ -66,7 +69,11 @@ function InProgress({
               <Play size={16} />
               Resume practice
             </button>
-            {active && checked(s) > 0 ? (
+            {lessonExit ? (
+              <button className="text" onClick={() => setEnding(true)}>
+                End lesson practice
+              </button>
+            ) : active && checked(s) > 0 ? (
               <button className="text" onClick={finish}>
                 Finish &amp; review
               </button>
@@ -77,6 +84,9 @@ function InProgress({
         </div>
         <img src={bench} alt="" />
       </section>
+      {ending && lessonExit && (
+        <EndLessonDialog cancel={() => setEnding(false)} exit={() => setEnding(false)} />
+      )}
       {!s.deadline && <ReadingList place="home" />}
       {s.stream?.topics?.length ? (
         <ChosenTopics ids={s.stream.topics} edit={choose} clear={clear} paused />

@@ -29,11 +29,13 @@ def study(browser, url):
     assert ui.profile()["plan"]["subjects"] == ["Chemistry"]
     click("Start practice")
     expect(button("Check answer")).to_be_disabled()
+    expect(p.locator("input[type=file]")).to_have_count(0)
     ui.screen("case")
     p.keyboard.press("b")
     p.get_by_text("I’m unsure", exact=True).click()
     click("Save case")
     click("Check answer")
+    expect(p.locator("input[type=file]")).to_have_count(0)
     ui.screen("feedback", True)
     ui.sizes("feedback")
     expect(p.locator(".answer-key")).to_be_visible()
@@ -161,7 +163,7 @@ def recovery(browser, url):
     ui.click("Start practice")
     page.keyboard.press("a")
     ui.click("Check answer")
-    ui.click("Save & exit")
+    ui.click("Pause & exit")
     ui.click("Progress")
     with page.expect_download() as data:
         ui.click("Export progress")
@@ -211,7 +213,7 @@ def drills(browser, url):
         if index == 1:
             click("Keep practicing")
             expect(p.get_by_text("Exercise 1 of 3", exact=True)).to_be_visible()
-            click("Save & exit")
+            click("End exercises")
         else:
             click("Done")
     assert len(ui.profile()["drills"]) == 9
@@ -270,6 +272,7 @@ def timed(browser, url):
     click("Choose practice exam")
     ui.screen("exam")
     click("Start 150-minute exam")
+    expect(p.locator("input[type=file]")).to_have_count(0)
     ui.screen("exam-case")
     expect(button("Next case")).to_be_disabled()
     expect(p.get_by_role("timer")).to_have_text(re.compile(r"02:(30:00|29:[45]\d)"))
@@ -277,6 +280,9 @@ def timed(browser, url):
     p.keyboard.press("a")
     click("Next case")
     click("Save & exit")
+    click("Library")
+    expect(p.locator("input[type=file]")).to_have_count(0)
+    click("Study")
     click("Resume practice")
     expect(p.get_by_text("Case 2 of 100")).to_be_visible()
     p.clock.fast_forward(9010000)

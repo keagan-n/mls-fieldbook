@@ -9,18 +9,21 @@ const root = resolve(import.meta.dirname, '..')
 const target =
   process.argv.slice(2).find((arg) => !arg.startsWith('--')) ?? process.platform + '-' + process.arch
 assert.match(target, /^(darwin|win32|linux)-(arm64|x64)$/)
-const base = join(root, 'release', 'MLS Fieldbook-' + target)
+const portable = process.argv.includes('--portable')
+const product = portable ? 'MLS Fieldbook Portable' : 'MLS Fieldbook'
+const base = join(root, 'release', product + '-' + target)
 const mac = target.startsWith('darwin-')
-const app = join(base, 'MLS Fieldbook.app')
+const app = join(base, product + '.app')
 const archive = mac ? join(app, 'Contents/Resources/app.asar') : join(base, 'resources/app.asar')
 // ASAR traverses nested directories using the host path separator.
 const packaged = (name) => extractFile(archive, normalize(name))
 const json = (name) => JSON.parse(packaged(name).toString('utf8'))
 const manifest = json('package.json')
-const updates = !process.argv.includes('--local') && (mac || target === 'win32-x64')
+const updates = !portable && !process.argv.includes('--local') && (mac || target === 'win32-x64')
 assert.deepEqual(manifest, {
-  name: 'mls-fieldbook',
-  productName: 'MLS Fieldbook',
+  name: portable ? 'mls-fieldbook-portable' : 'mls-fieldbook',
+  productName: product,
+  ...(portable ? { fieldbookPortable: true } : {}),
   version: config.version,
   fieldbookUpdates: updates,
   main: 'main.cjs',
@@ -29,9 +32,20 @@ const out = join(root, 'dist')
 const expected = new Map([
   ['web/index.html', join(out, 'index.html')],
   ['main.cjs', join(import.meta.dirname, 'main.cjs')],
+  ['libraryIPC.cjs', join(import.meta.dirname, 'libraryIPC.cjs')],
   ['preload.cjs', join(import.meta.dirname, 'preload.cjs')],
   ['THIRD_PARTY_NOTICES.txt', join(root, 'THIRD_PARTY_NOTICES.txt')],
 ])
+const libraryFiles = [
+  'portableAccess.cjs',
+  'portableBooks.cjs',
+  ...(portable ? [] : ['bookAccess.cjs', 'privateBooks.cjs', 'transfer.cjs']),
+]
+for (const file of ['renderRegion.cjs', 'draw.mjs', 'studyBase.cjs', 'studyLinks.json', ...libraryFiles])
+  expected.set(file, join(import.meta.dirname, file))
+const pdf = join(root, 'node_modules', 'pdfjs-dist')
+expected.set('PDFJS-LICENSE', join(pdf, 'LICENSE'))
+for (const file of ['pdf.min.mjs', 'pdf.worker.min.mjs']) expected.set(file, join(pdf, 'build', file))
 if (updates) {
   for (const file of [
     'public.pem',
@@ -45,6 +59,10 @@ if (updates) {
   }
 }
 for (const file of await readdir(join(out, 'assets'))) {
+  assert.doesNotMatch(
+    file,
+    /^(?:[a-f0-9]{32}\.webp|bank\.json|catalog\.enc)$|\.(?:mlsbooks|mlsstudy|mlsbase|pdf|br)$/i,
+  )
   expected.set('web/assets/' + file, join(out, 'assets', file))
 }
 const names = listPackage(archive, { isPack: false }).map((f) =>
@@ -93,14 +111,14 @@ if (mac) {
   execFileSync(
     'lipo',
     [
-      join(app, 'Contents/MacOS/MLS Fieldbook'),
+      join(app, 'Contents/MacOS', product),
       '-verify_arch',
       target === 'darwin-arm64' ? 'arm64' : 'x86_64',
     ],
     { stdio: 'inherit' },
   )
 } else if (target.startsWith('win32-')) {
-  const exe = await open(join(base, 'MLS Fieldbook.exe'))
+  const exe = await open(join(base, product + '.exe'))
   try {
     const header = Buffer.alloc(4096)
     await exe.read(header, 0, header.length, 0)

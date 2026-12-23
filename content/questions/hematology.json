@@ -3,7 +3,7 @@
     "id": "H01",
     "area": "Hematology",
     "topic": "Microcytosis",
-    "stem": "An untransfused 12-year-old has mild anemia and no inflammation. Which interpretation fits the index and hemoglobin fractionation?",
+    "stem": "A 12-year-old with mild anemia has no transfusion history or evidence of inflammation. What is the Mentzer index, and which disorder is most likely?",
     "options": [
       "Mentzer index 10.5, β-thalassemia trait",
       "Mentzer index 10.5, α-thalassemia trait",
@@ -50,7 +50,7 @@
     "id": "H02",
     "area": "Hematology",
     "topic": "Globin genetics",
-    "stem": "One parent carries --/αα and the other carries -α/αα. Assuming ordinary segregation and no additional variants, what is the risk per pregnancy of HbH disease and of deletion of all four α genes, respectively?",
+    "stem": "The parents’ α-globin genotypes are --/αα and -α/αα. Assuming normal segregation and no other variants, what are the risks per pregnancy of HbH disease and deletion of all four α-globin genes, respectively?",
     "options": [
       "25% and 0%",
       "50% and 0%",
@@ -75,7 +75,7 @@
     "id": "H03",
     "area": "Hematology",
     "topic": "Molecular testing",
-    "stem": "Familial microcytosis persists despite normal iron studies and normal adult HbA₂. The common α-globin deletion panel is negative. Which study directly investigates a nondeletional α-globin variant missed by this panel?",
+    "stem": "Familial microcytosis persists despite normal iron studies and normal adult HbA₂. Testing for common α-globin deletions is negative. Which study directly tests for a nondeletional α-globin variant?",
     "options": [
       "Sequence HBA1 and HBA2",
       "Sequence HBB",
@@ -100,7 +100,7 @@
     "id": "H04",
     "area": "Hematology",
     "topic": "Hemolysis",
-    "stem": "Spherocytes are present in an anemic patient with no transfusion history or reported family history. Which mechanism has the most direct support?",
+    "stem": "A patient with anemia has spherocytes on the peripheral smear, no prior transfusions and no known family history of anemia. Which mechanism best explains these findings?",
     "options": [
       "Antibody-associated red cell destruction",
       "Inherited membrane instability",
@@ -147,7 +147,7 @@
     "id": "H05",
     "area": "Hematology",
     "topic": "Marrow response",
-    "stem": "Hemoglobin falls after marrow-suppressive therapy. Urine contains hemoglobin without intact RBCs. What best reconciles the findings?",
+    "stem": "Hemoglobin falls after marrow-suppressive therapy. Urine contains hemoglobin but no intact red cells. What explains both the urine findings and the reticulocyte count?",
     "options": [
       "Hemolysis with limited marrow compensation",
       "Isolated hypoproliferation without hemolysis",
@@ -195,7 +195,7 @@
     "id": "H06",
     "area": "Hematology",
     "topic": "Fragment quantitation",
-    "stem": "An adult with thrombocytopenia and biochemical hemolysis has 17 unequivocal fragments among 1,000 red cells. Other shape abnormalities are scant. Which report best reflects the 2021 ICSH interpretation?",
+    "stem": "An adult has thrombocytopenia and biochemical evidence of hemolysis. The smear shows 17 definite red cell fragments per 1,000 red cells and few other shape abnormalities. Under the 2021 ICSH recommendations, how should this finding be reported?",
     "options": [
       "1.7% schistocytes, suspicious for thrombotic microangiopathy",
       "0.17% schistocytes, within the adult interval",
@@ -225,7 +225,7 @@
     "id": "H07",
     "area": "Hematology",
     "topic": "Intrinsic pathway",
-    "stem": "An adult has had three operations without unusual bleeding. A factor assay confirms an isolated severe deficiency. Which deficient factor best reconciles the repeated screen and phenotype?",
+    "stem": "An adult has undergone three operations without abnormal bleeding. Repeat coagulation studies yield the results shown. A factor assay confirms a severe deficiency of a single factor. Which factor is most likely deficient?",
     "options": [
       "XII",
       "VIII",
@@ -268,7 +268,7 @@
     "id": "H08",
     "area": "Hematology",
     "topic": "Extrinsic pathway",
-    "stem": "An asymptomatic adult has isolated PT prolongation on repeat collection. Platelets, fibrinogen and aPTT are normal. Drugs and acquired inhibitors have been excluded. If a single severe factor deficiency explains the screening results, which activity should be low?",
+    "stem": "An asymptomatic adult has a prolonged PT in two separate specimens. Platelet count, fibrinogen and aPTT are normal. Drug effects and acquired inhibitors have been excluded. A severe deficiency of which factor would explain this pattern?",
     "options": [
       "VII",
       "V",
@@ -293,7 +293,7 @@
     "id": "H09",
     "area": "Hematology",
     "topic": "Myeloid neoplasms",
-    "stem": "Persistent left-shifted granulocytosis, basophilia and splenomegaly suggest chronic myeloid leukemia. Marrow chromosome banding failed because no metaphases were available. Which test directly assesses the suspected fusion without requiring metaphases?",
+    "stem": "Persistent left-shifted granulocytosis, basophilia and splenomegaly suggest chronic myeloid leukemia. Marrow chromosome banding failed because no metaphases were available. Which test can directly detect the suspected fusion in this specimen?",
     "options": [
       "Interphase FISH for BCR and ABL1",
       "Conventional chromosome banding of the same failed culture",
@@ -318,7 +318,7 @@
     "id": "H10",
     "area": "Hematology",
     "topic": "Consumptive patterns",
-    "stem": "A critically ill adult develops falling platelets, fragmented red cells, rising LDH and prolongation of both PT and aPTT. Which process can account for the smear and both clotting times without a second disorder?",
+    "stem": "A critically ill adult has a falling platelet count, fragmented red cells, increasing LDH activity and prolonged PT and aPTT. Which disorder accounts for both the blood smear and coagulation findings?",
     "options": [
       "Disseminated intravascular coagulation",
       "Isolated immune thrombocytopenia",
@@ -347,7 +347,7 @@
     "id": "H11",
     "area": "Hematology",
     "topic": "Platelet adhesion",
-    "stem": "A child with mucosal bleeding has giant platelets and thrombocytopenia. In a technically adequate study the ristocetin response is absent but responses to ADP and collagen are preserved. Plasma VWF studies are normal. Which defect fits?",
+    "stem": "A child with mucosal bleeding and thrombocytopenia has giant platelets on the smear. In a technically satisfactory study, platelets respond normally to ADP and collagen but fail to respond to ristocetin. Plasma VWF studies are normal. Which defect is most likely?",
     "options": [
       "Reduced GPIb/IX/V expression",
       "Absent GPIIb/IIIa expression",
@@ -372,7 +372,7 @@
     "id": "H12",
     "area": "Hematology",
     "topic": "Platelet aggregation",
-    "stem": "Lifelong mucosal bleeding accompanies normal platelet morphology and fibrinogen. Aggregation is absent with collagen, ADP and epinephrine but preserved with ristocetin. Which disorder fits?",
+    "stem": "A patient with lifelong mucosal bleeding has normal platelet morphology and fibrinogen concentration. Platelets respond normally to ristocetin but fail to aggregate with collagen, ADP or epinephrine. Which disorder is most likely?",
     "options": [
       "Glanzmann thrombasthenia",
       "Bernard-Soulier syndrome",
@@ -397,7 +397,7 @@
     "id": "H13",
     "area": "Hematology",
     "topic": "Platelet secretion",
-    "stem": "A patient has normal platelet numbers and no relevant medication exposure. Secondary responses to ADP and epinephrine are absent. ATP release is low on two occasions. Which study would most directly distinguish a shortage of dense granules from impaired secretion of existing granules?",
+    "stem": "A patient with a normal platelet count takes no drugs known to affect platelet function. Secondary responses to ADP and epinephrine are absent. ATP release is low on two occasions. Which study distinguishes too few dense granules from impaired secretion?",
     "options": [
       "Whole-mount platelet electron microscopy",
       "Repeat measurement of ATP secretion",
@@ -422,7 +422,7 @@
     "id": "H14",
     "area": "Hematology",
     "topic": "Platelet morphology",
-    "stem": "Two siblings have lifelong nosebleeds and thrombocytopenia. Their blood films show unusually large, pale platelets with few visible granules. GPIb expression and ristocetin-induced agglutination are preserved. Which diagnosis best accounts for all three findings?",
+    "stem": "Two siblings have lifelong nosebleeds and thrombocytopenia. Their smears show unusually large, pale platelets with few visible granules. GPIb expression and ristocetin-induced agglutination are preserved. Which disorder is most likely?",
     "options": [
       "Gray platelet syndrome",
       "Bernard-Soulier syndrome",
@@ -451,7 +451,7 @@
     "id": "H15",
     "area": "Hematology",
     "topic": "VWF interpretation",
-    "stem": "Which activity-to-antigen ratio and interpretation fit this reproducible baseline von Willebrand factor pattern before subtyping?",
+    "stem": "What is the von Willebrand factor (VWF) activity-to-antigen ratio on repeat testing at baseline, and what does it suggest?",
     "options": [
       "Ratio 0.30, disproportionate functional loss",
       "Ratio 0.30, proportional quantitative loss",
@@ -490,7 +490,7 @@
     "id": "H16",
     "area": "Hematology",
     "topic": "VWF subtyping",
-    "stem": "A patient has reduced VWF activity relative to antigen, loss of large multimers and enhanced low-dose ristocetin responsiveness. Which pair remains difficult to separate with these data?",
+    "stem": "VWF activity is low relative to VWF antigen. Large multimers are absent, and the response to low-dose ristocetin is enhanced. Which two disorders can produce this pattern?",
     "options": [
       "Type 2B and platelet-type VWD",
       "Type 1 and type 3",
@@ -515,7 +515,7 @@
     "id": "H17",
     "area": "Hematology",
     "topic": "Factor stabilization",
-    "stem": "Markedly low FVIII coexists with appreciable VWF antigen and near-proportional platelet-binding activity. Which assay specifically tests a VWF-mediated mimic of hemophilia A?",
+    "stem": "Factor VIII activity is markedly reduced. VWF antigen is readily detectable, and VWF platelet-binding activity is nearly proportional to the antigen level. Which assay detects a VWF defect that can mimic hemophilia A?",
     "options": [
       "VWF binding to FVIII",
       "Low-dose ristocetin testing",
@@ -540,7 +540,7 @@
     "id": "H18",
     "area": "Hematology",
     "topic": "Preanalytical context",
-    "stem": "A patient with lifelong heavy menstrual bleeding has normal VWF results during febrile inflammation. Earlier values were borderline low. Which interpretation is defensible?",
+    "stem": "A patient with lifelong heavy menstrual bleeding had borderline low VWF levels. Repeat VWF results during a febrile illness are normal. How should the discrepancy be evaluated?",
     "options": [
       "Repeat VWF studies after recovery to assess baseline activity.",
       "Use the febrile sample to rule out mild quantitative deficiency.",
@@ -565,7 +565,7 @@
     "id": "H19",
     "area": "Hematology",
     "topic": "Clinical probability",
-    "stem": "There is no thrombosis, skin necrosis or acute systemic reaction. Infection is a possible but unproven alternative. What is the 4Ts score?",
+    "stem": "A patient receiving heparin has no thrombosis, skin necrosis or acute systemic reaction. Infection is a possible but unconfirmed cause of thrombocytopenia. What are the 4Ts score and corresponding probability of HIT?",
     "options": [
       "5, intermediate",
       "4, intermediate",
@@ -608,7 +608,7 @@
     "id": "H20",
     "area": "Hematology",
     "topic": "Antibody function",
-    "stem": "A postoperative patient has intermediate HIT probability and weakly positive PF4–heparin IgG immunoassay. Which follow-up directly tests whether the antibodies activate donor platelets?",
+    "stem": "A postoperative patient has an intermediate probability of heparin-induced thrombocytopenia and a weakly positive PF4–heparin IgG immunoassay. Which test determines whether the antibodies activate donor platelets?",
     "options": [
       "Serotonin release assay",
       "Repeat PF4 IgG ELISA",
@@ -633,7 +633,7 @@
     "id": "H21",
     "area": "Hematology",
     "topic": "Consumption scoring",
-    "stem": "Apply the classic ISTH overt DIC scoring system with qualitative fibrin marker categories. What is the result for this septic patient?",
+    "stem": "Using the classic ISTH criteria and the fibrin marker category shown, what score does this patient with sepsis receive, and does it indicate overt DIC?",
     "options": [
       "5, compatible with overt DIC",
       "4, below threshold",
@@ -684,7 +684,7 @@
     "id": "H22",
     "area": "Hematology",
     "topic": "Microangiopathy",
-    "stem": "An adult with schistocytes and thrombocytopenia has renal injury and recent diarrhea. Pretreatment plasma ADAMTS13 activity is 3% with a neutralizing inhibitor. Which diagnosis best fits?",
+    "stem": "An adult with recent diarrhea has renal injury, thrombocytopenia and schistocytes on the smear. Pretreatment plasma shows 3% ADAMTS13 activity and a neutralizing inhibitor. Which diagnosis is most likely?",
     "options": [
       "Immune-mediated TTP",
       "Congenital TTP",
@@ -709,7 +709,7 @@
     "id": "H23",
     "area": "Hematology",
     "topic": "Specimen timing",
-    "stem": "A patient with suspected TTP is about to receive plasma exchange. The laboratory needs an ADAMTS13 activity result representative of the presenting illness, with reflex inhibitor testing. Which collection plan is best?",
+    "stem": "A patient with suspected TTP is about to start plasma exchange. When should the specimen be collected for baseline ADAMTS13 activity with reflex inhibitor testing?",
     "options": [
       "Draw plasma immediately before the first exchange and send promptly.",
       "Collect after the first exchange to reduce antibody interference.",
@@ -759,7 +759,7 @@
     "id": "H25",
     "area": "Hematology",
     "topic": "Assay interference",
-    "stem": "A clot-based lupus anticoagulant panel becomes positive after anticoagulation starts. Solid-phase anticardiolipin and anti-β₂GPI assays are negative. Which conclusion is safest?",
+    "stem": "A patient tests positive for lupus anticoagulant by a clot-based panel after starting anticoagulant therapy. Solid-phase assays for anticardiolipin and anti-β₂GPI antibodies are negative. How should the laboratory evaluate these results?",
     "options": [
       "Check anticoagulant exposure and assay susceptibility before interpreting.",
       "Use negative solid-phase results to exclude lupus anticoagulant.",
@@ -784,7 +784,7 @@
     "id": "H26",
     "area": "Hematology",
     "topic": "Erythrocytosis",
-    "stem": "Sustained erythrocytosis and low erythropoietin prompt evaluation for polycythemia vera. A targeted JAK2 V617F assay is negative. Which focused reflex addresses a recognized alternative driver in this phenotype?",
+    "stem": "A patient with suspected polycythemia vera has persistent erythrocytosis, low erythropoietin and a negative JAK2 V617F test. Which targeted test could detect another mutation associated with this disorder?",
     "options": [
       "JAK2 exon 12 testing",
       "CALR",
@@ -809,7 +809,7 @@
     "id": "H27",
     "area": "Hematology",
     "topic": "Clonal thrombocytosis",
-    "stem": "Persistent thrombocytosis with atypical megakaryocytes remains unexplained. BCR::ABL1, JAK2 V617F, CALR and MPL testing is negative. Which additional study is most likely to identify another somatic variant supporting clonality?",
+    "stem": "A patient has unexplained persistent thrombocytosis and atypical megakaryocytes. Tests for BCR::ABL1, JAK2 V617F, CALR and MPL are negative. Which study could identify another somatic variant supporting clonality?",
     "options": [
       "Expanded myeloid sequencing panel",
       "A second assay restricted to JAK2 V617F",
@@ -834,7 +834,7 @@
     "id": "H28",
     "area": "Hematology",
     "topic": "Marrow fibrosis",
-    "stem": "A patient previously diagnosed with essential thrombocythemia develops splenomegaly and anemia. The aspirate is scant. Which specimen and stain combination directly grades suspected marrow fibrosis?",
+    "stem": "A patient with essential thrombocythemia develops splenomegaly and anemia. The marrow aspirate is scant. Which specimen and stains are best for grading marrow fibrosis?",
     "options": [
       "Core biopsy with reticulin and trichrome",
       "Aspirate with iron stain",
@@ -859,7 +859,7 @@
     "id": "H29",
     "area": "Hematology",
     "topic": "Driver specificity",
-    "stem": "A patient with JAK2 V617F has high platelets, mild erythrocytosis and splenomegaly. Which interpretation belongs in a report before marrow morphology is available?",
+    "stem": "A patient with a JAK2 V617F mutation has thrombocytosis, mild erythrocytosis and splenomegaly. Which interpretation is justified pending review of marrow morphology?",
     "options": [
       "A shared driver supports a myeloproliferative process pending classification.",
       "The mutation establishes polycythemia vera despite the platelet predominance.",
@@ -884,7 +884,7 @@
     "id": "H30",
     "area": "Hematology",
     "topic": "Clonal B-cell count",
-    "stem": "An asymptomatic adult has stable findings over six months. There is no adenopathy, organomegaly, other tissue disease or cytopenia. Which classification and clonal count fit?",
+    "stem": "An asymptomatic adult has had these findings for six months without lymphadenopathy, organomegaly, other tissue involvement or cytopenia. Which classification and absolute clonal B-cell count are correct?",
     "options": [
       "Monoclonal B-cell lymphocytosis at 3.6 × 10⁹/L",
       "CLL at 8 × 10⁹/L",
@@ -892,7 +892,7 @@
       "Reactive lymphocytosis without a clone"
     ],
     "why": [
-      "8 × 0.45 = 3.6. The clone is below five without tissue involvement.",
+      "The clonal B-cell count is 8 × 0.45 = 3.6 × 10⁹/L. It is below the CLL threshold of 5 × 10⁹/L, and there is no tissue involvement or cytopenia.",
       "Total lymphocytes include nonclonal populations.",
       "The count fits but tissue involvement is absent.",
       "Flow has detected a discrete clonal population."
@@ -923,7 +923,7 @@
     "id": "H31",
     "area": "Hematology",
     "topic": "Lymphoid tissue",
-    "stem": "A CLL-phenotype blood clone measures 2 × 10⁹/L (2,000/µL) in an adult with progressive adenopathy. Cytopenias are absent. Which approach best distinguishes SLL from incidental monoclonal B-cell lymphocytosis?",
+    "stem": "An adult with progressive lymphadenopathy has 2 × 10⁹/L (2,000/µL) circulating clonal B cells with a CLL phenotype and no cytopenias. Which study best distinguishes small lymphocytic lymphoma from incidental monoclonal B-cell lymphocytosis?",
     "options": [
       "Excisional or core biopsy of an enlarged node",
       "Repeat peripheral blood clone quantitation",
@@ -949,7 +949,7 @@
     "id": "H32",
     "area": "Hematology",
     "topic": "Mature B-cell neoplasms",
-    "stem": "Blood contains a CD5-positive clonal B-cell population with atypical CD23 expression. Which finding most strongly redirects a provisional CLL workup toward mantle cell lymphoma?",
+    "stem": "Circulating clonal CD5-positive B cells show atypical CD23 expression. Which finding most strongly favors mantle cell lymphoma over CLL?",
     "options": [
       "IGH::CCND1 by directed FISH",
       "Kappa light chain restriction",
@@ -974,7 +974,7 @@
     "id": "H33",
     "area": "Hematology",
     "topic": "Molecular prognosis",
-    "stem": "A CLL report documents light-chain restriction and a normal 17p FISH result. The clinician requests direct assessment of somatic hypermutation of the clonal immunoglobulin variable region. Which study answers that question?",
+    "stem": "A patient with CLL has light-chain restriction and a normal 17p FISH result. Which test directly assesses somatic hypermutation of the clonal immunoglobulin variable region?",
     "options": [
       "IGHV sequence analysis",
       "Repeat 17p FISH",
@@ -999,7 +999,7 @@
     "id": "H34",
     "area": "Hematology",
     "topic": "AML genetics",
-    "stem": "Marrow contains 42% myeloid blasts. Cytogenetics detects inv(16)(p13.1q22), but the molecular requisition lists RUNX1::RUNX1T1. Which target best matches the chromosome finding?",
+    "stem": "Marrow contains 42% myeloid blasts. Cytogenetic analysis shows inv(16)(p13.1q22), but the molecular test request lists RUNX1::RUNX1T1. Which fusion corresponds to the inversion?",
     "options": [
       "CBFB::MYH11",
       "RUNX1::RUNX1T1",
@@ -1024,7 +1024,7 @@
     "id": "H35",
     "area": "Hematology",
     "topic": "Residual disease",
-    "stem": "An AML patient had t(8;21) at diagnosis. After therapy, few blasts remain by morphology. Which approach specifically quantifies the original fusion transcript at low levels?",
+    "stem": "A patient with AML had t(8;21) at diagnosis. After therapy, few blasts are visible in the marrow. Which test can quantify low levels of the original fusion transcript?",
     "options": [
       "Quantitative RT-PCR for RUNX1::RUNX1T1",
       "Quantitative RT-PCR for CBFB::MYH11",
@@ -1053,7 +1053,7 @@
     "id": "H36",
     "area": "Hematology",
     "topic": "Promyelocytic differentiation",
-    "stem": "A marrow with abnormal promyelocytes shows t(15;17), but the automated report labels it AML with BCR::ABL1. Which fusion best fits the chromosome finding and warrants urgent confirmation?",
+    "stem": "A marrow specimen with abnormal promyelocytes shows t(15;17), but the automated report lists AML with BCR::ABL1. Based on the translocation, which fusion requires urgent confirmation?",
     "options": [
       "PML::RARA",
       "BCR::ABL1",
@@ -1082,7 +1082,7 @@
     "id": "H37",
     "area": "Hematology",
     "topic": "Cryptic rearrangements",
-    "stem": "A child with B-ALL has an apparently normal karyotype. A cryptic ETV6::RUNX1 rearrangement remains suspected. Which test directly addresses the unresolved cytogenetic question?",
+    "stem": "A child with B-ALL has an apparently normal karyotype. Which test can detect a suspected cryptic ETV6::RUNX1 rearrangement?",
     "options": [
       "Interphase FISH with ETV6 and RUNX1 probes",
       "Repeat the same banded karyotype",
@@ -1107,7 +1107,7 @@
     "id": "H38",
     "area": "Hematology",
     "topic": "Genomic methods",
-    "stem": "An ALL specimen fails metaphase analysis. A copy-number microarray detects a focal deletion but no other changes. What important limitation belongs in the interpretation?",
+    "stem": "Metaphase analysis of an ALL specimen fails. A copy-number microarray detects only a focal deletion. Which limitation of the microarray should the report address?",
     "options": [
       "A balanced exchange can leave copy number unchanged.",
       "The focal loss establishes the identity of a fusion partner.",
@@ -1132,7 +1132,7 @@
     "id": "H39",
     "area": "Hematology",
     "topic": "Specimen selection",
-    "stem": "A newly diagnosed B-ALL patient has 76% marrow lymphoblasts but virtually none in blood. A cellular sequencing panel is validated on marrow aspirate or peripheral blood with at least 10% blasts. Which specimen is most likely to characterize the presenting clone?",
+    "stem": "A patient with newly diagnosed B-ALL has 76% marrow lymphoblasts and almost none in peripheral blood. A sequencing panel is validated for marrow aspirate or peripheral blood with at least 10% blasts. Which specimen is best for characterizing the leukemic clone?",
     "options": [
       "Representative diagnostic marrow aspirate",
       "Large-volume peripheral blood sample at diagnosis",
@@ -1182,7 +1182,7 @@
     "id": "H41",
     "area": "Hematology",
     "topic": "Plasma cell screening",
-    "stem": "Patients with suspected monoclonal gammopathy may undergo serum protein electrophoresis despite a normal free light-chain ratio. Which finding could explain a discrete electrophoretic peak in that setting?",
+    "stem": "A patient with suspected monoclonal gammopathy has a normal free light-chain ratio. What could explain a discrete peak on serum protein electrophoresis?",
     "options": [
       "Intact monoclonal IgG with little excess free light chain",
       "Proportional polyclonal increases across many immunoglobulins",
@@ -1207,7 +1207,7 @@
     "id": "H42",
     "area": "Hematology",
     "topic": "Low-abundance proteins",
-    "stem": "Clinical findings suggest AL amyloidosis but routine serum electrophoresis has no discrete spike. Which expansion best addresses small circulating and urinary monoclonal proteins?",
+    "stem": "Clinical findings suggest AL amyloidosis, but routine serum protein electrophoresis shows no discrete spike. Which additional studies best detect small amounts of monoclonal protein in serum and urine?",
     "options": [
       "Serum and urine immunofixation, urine electrophoresis and serum free light chains",
       "Serum total protein, albumin and calculated globulin",
@@ -1232,7 +1232,7 @@
     "id": "H43",
     "area": "Hematology",
     "topic": "Lipemic interference",
-    "stem": "Marked lipemia is visible. Cell counts agree with the smear and red cell clumps are absent. Which derived result and mechanism warrant investigation?",
+    "stem": "A specimen is markedly lipemic. The cell counts agree with the blood smear, which shows no red cell clumps. What is the calculated MCHC, and what best explains the result?",
     "options": [
       "MCHC 46.2 g/dL, turbidity inflating Hb",
       "MCHC 21.7 g/dL, falsely low Hb",
@@ -1296,7 +1296,7 @@
     "id": "H45",
     "area": "Hematology",
     "topic": "Index reconstruction",
-    "stem": "Extreme hyperglycemia has distorted the automated red cell volume. What recalculated MCV and MCHC fit the validated measurements?",
+    "stem": "Severe hyperglycemia has affected the automated red cell volume measurement. What are the corrected MCV and MCHC based on the validated results shown?",
     "options": [
       "80 fL and 33.3 g/dL",
       "80 fL and 26.7 g/dL",
@@ -1339,7 +1339,7 @@
     "id": "H46",
     "area": "Hematology",
     "topic": "Cold agglutination",
-    "stem": "A specimen arrives after transport in winter. The smear shows red cell clusters. Which verification best targets the suspected interference?",
+    "stem": "A smear from a specimen transported in cold weather shows red cell clumps. How can the laboratory verify the suspected CBC interference?",
     "options": [
       "Warm per protocol, rerun promptly and examine a fresh film.",
       "Replace lipemic plasma, then correct only the photometric Hb.",
@@ -1391,7 +1391,7 @@
     "id": "H47",
     "area": "Hematology",
     "topic": "Platelet verification",
-    "stem": "An EDTA smear shows platelet clumps. A properly filled citrate specimen gives 143 × 10⁹/L (143,000/µL) with no residual clumps. Using the laboratory’s validated 1.1 dilution correction, what value is reported to the nearest integer?",
+    "stem": "An EDTA specimen shows platelet clumps on the smear. A properly filled citrate specimen has no clumps and a platelet count of 143 × 10⁹/L (143,000/µL). Using the laboratory’s validated dilution correction factor of 1.1, what count should be reported in 10⁹/L? Round to the nearest whole number.",
     "options": [
       "157 × 10⁹/L",
       "130 × 10⁹/L",
@@ -1417,7 +1417,7 @@
     "id": "H48",
     "area": "Hematology",
     "topic": "Analyzer flags",
-    "stem": "A room-temperature specimen develops visible precipitate and unexpectedly high automated white cell and platelet counts. The precipitate dissolves at 37°C and counts normalize. Which explanation fits?",
+    "stem": "At room temperature, a visible precipitate forms and automated WBC and platelet counts are unexpectedly high. At 37°C the precipitate dissolves and both counts normalize. What explains the initial counts?",
     "options": [
       "Cryoprotein particles registered in both count channels.",
       "Cold red cell aggregates increased mean cell volume.",
@@ -1442,9 +1442,9 @@
     "id": "H49",
     "area": "Hematology",
     "topic": "Cross-channel interference",
-    "stem": "The EDTA analyzer reports low platelets and leukocytosis. A film shows numerous platelet aggregates but few leukocytes. A clump-free alternate sample normalizes both results after dilution adjustment. Why?",
+    "stem": "An automated CBC on an EDTA specimen shows thrombocytopenia and leukocytosis. The blood smear shows numerous platelet aggregates and few leukocytes. Both counts are normal in a clump-free alternative specimen after correction for dilution. What explains the original results?",
     "options": [
-      "Platelet clusters escaped platelet counting and entered the WBC gate.",
+      "The analyzer counted platelet aggregates as leukocytes and missed the individual platelets.",
       "A red cell agglutinin reduced RBC count and increased MCV.",
       "An acute leukocyte increase caused the platelet consumption.",
       "Citrate dilution lowered both counts proportionally."
@@ -1467,16 +1467,16 @@
     "id": "H50",
     "area": "Hematology",
     "topic": "Iron restriction",
-    "stem": "An anemic patient has active inflammatory arthritis. Which mechanism best explains this combination?",
+    "stem": "Which mechanism best explains the anemia in this patient with active inflammatory arthritis?",
     "options": [
       "Iron sequestration limiting erythropoiesis",
       "Isolated severe absolute iron depletion",
       "Unrestricted iron delivery to marrow",
-      "Complete loss of iron stores proven by low serum iron"
+      "Complete depletion of iron stores indicated by the low serum iron"
     ],
     "why": [
       "Iron can be stored but unavailable during inflammation. Low binding capacity and normal receptor support this pattern.",
-      "Usually raises TIBC and soluble receptor while lowering ferritin.",
+      "Severe iron depletion usually increases TIBC and soluble transferrin receptor while lowering ferritin.",
       "Low circulating iron with anemia argues against ample available iron.",
       "Inflammatory restriction also lowers serum iron, so storage depletion is unproven."
     ],
@@ -1518,7 +1518,7 @@
     "id": "H51",
     "area": "Hematology",
     "topic": "Mixed anemia",
-    "stem": "A patient with chronic inflammatory disease develops microcytosis during a flare. Ferritin is equivocal, serum iron is low and there is no evidence of hemolysis. Which combination most strongly supports an additional absolute iron deficiency?",
+    "stem": "A patient develops microcytosis during a flare of chronic inflammatory disease. Ferritin is equivocal, serum iron is low and there is no evidence of hemolysis. Which results most strongly suggest coexisting absolute iron deficiency?",
     "options": [
       "High soluble transferrin receptor and high TIBC",
       "Normal soluble transferrin receptor and low TIBC",
@@ -1547,7 +1547,7 @@
     "id": "H52",
     "area": "Hematology",
     "topic": "Megaloblastic anemia",
-    "stem": "A patient with macro-ovalocytes and hypersegmented neutrophils has high homocysteine, borderline vitamin B12 and normal renal function. Which paired result on repeat testing most favors impaired B12-dependent metabolism over isolated folate deficiency?",
+    "stem": "A patient with macro-ovalocytes and hypersegmented neutrophils has elevated homocysteine, borderline vitamin B12 and normal renal function. Which repeat results most strongly favor impaired B12-dependent metabolism over isolated folate deficiency?",
     "options": [
       "Elevated methylmalonic acid and elevated homocysteine",
       "Normal methylmalonic acid and elevated homocysteine",
@@ -1576,7 +1576,7 @@
     "id": "H53",
     "area": "Hematology",
     "topic": "Pernicious anemia",
-    "stem": "An adult with macrocytic anemia, normal renal function, low B12 and high methylmalonic acid is being evaluated for pernicious anemia. Which positive test most specifically supports that cause?",
+    "stem": "An adult with macrocytic anemia has normal renal function, low vitamin B12 and elevated methylmalonic acid. Which positive test is most specific for pernicious anemia?",
     "options": [
       "Intrinsic factor blocking antibody",
       "Repeat methylmalonic acid",
@@ -1605,7 +1605,7 @@
     "id": "H54",
     "area": "Hematology",
     "topic": "Clone quantitation",
-    "stem": "After several red cell transfusions, validated PNH flow cytometry detects GPI deficiency in 42% of granulocytes and 6% of erythrocytes. Which reporting approach best accounts for the discrepancy?",
+    "stem": "After several red cell transfusions, validated PNH flow cytometry shows GPI deficiency in 42% of granulocytes and 6% of erythrocytes. How should the laboratory report these findings?",
     "options": [
       "Report both fractions and use granulocytes to estimate clone size.",
       "Report a pooled clone size of 24% across both lineages.",
@@ -1655,7 +1655,7 @@
     "id": "H56",
     "area": "Hematology",
     "topic": "Complement-mediated hemolysis",
-    "stem": "A child with abrupt postinfectious hemoglobinuria has biochemical hemolysis and a C3-only DAT. The consultant suspects paroxysmal cold hemoglobinuria. Which test specifically addresses this hypothesis?",
+    "stem": "A child develops sudden hemoglobinuria after an infection. Laboratory findings indicate hemolysis, and the DAT is positive only for C3. Which test specifically evaluates suspected paroxysmal cold hemoglobinuria?",
     "options": [
       "Donath–Landsteiner test",
       "Repeat polyspecific DAT",
@@ -1680,7 +1680,7 @@
     "id": "H57",
     "area": "Hematology",
     "topic": "Membrane defects",
-    "stem": "A parent and child both have persistent elliptocytes. Their red cells deform abnormally under shear. Which additional study would most directly show a quantitative difference in a red cell skeletal protein?",
+    "stem": "A parent and child have persistent elliptocytes. Their red cells deform abnormally under shear. Which study most directly detects a quantitative difference in a red cell skeletal protein?",
     "options": [
       "SDS-PAGE of spectrin and protein 4.1",
       "Direct antiglobulin testing for IgG and C3",
@@ -1706,7 +1706,7 @@
     "id": "H58",
     "area": "Hematology",
     "topic": "Sickle screening",
-    "stem": "An untransfused adult with no prior hemoglobin analysis has a positive HbS solubility screen. Which next study best distinguishes carrier and disease patterns?",
+    "stem": "An adult with no prior transfusions or hemoglobin analysis has a positive HbS solubility screen. Which study best distinguishes sickle cell trait from sickle cell disease?",
     "options": [
       "Quantitative hemoglobin fractionation with appropriate confirmation",
       "Duplicate solubility testing on an independent sample",
@@ -1732,7 +1732,7 @@
     "id": "H59",
     "area": "Hematology",
     "topic": "Transfusion interference",
-    "stem": "An adult previously documented to have β⁰/β⁰ thalassemia now shows a substantial HbA fraction ten days after multiple red cell transfusions. Which interpretation best reconciles these results?",
+    "stem": "An adult with a documented β⁰/β⁰ thalassemia genotype has a substantial HbA fraction ten days after several red cell transfusions. What is the most likely source of the HbA?",
     "options": [
       "Transfused erythrocytes contribute measurable HbA.",
       "Increased endogenous HbF production generates HbA.",
@@ -1761,7 +1761,7 @@
     "id": "H60",
     "area": "Hematology",
     "topic": "Variant identification",
-    "stem": "Two related patients share an electrophoretic band in a common variant position but show discordant clinical phenotypes. A rare comigrating variant is suspected. Which strategy best establishes identity?",
+    "stem": "Two relatives have different clinical findings but identical hemoglobin band positions on electrophoresis. A rare variant with similar mobility is suspected. Which study can identify the variants?",
     "options": [
       "Molecular characterization of the relevant globin genes",
       "Assignment by migration position on the original gel",

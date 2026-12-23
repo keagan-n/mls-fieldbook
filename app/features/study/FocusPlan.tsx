@@ -1,3 +1,4 @@
+import { Guide } from '../exams/Guide'
 import { useState } from 'react'
 import { ExamSwitch } from '../../components/ExamSwitch'
 import { areas } from '../../core/library'
@@ -15,6 +16,7 @@ export function SectionList({
   value: string[]
   change: (sections: string[]) => void
 }) {
+  const { temporary } = useApp()
   const all = value.length === areas.length
   return (
     <section className="picker">
@@ -25,7 +27,9 @@ export function SectionList({
         </button>
       </div>
       <div className="row spread picker-caption">
-        <p>We’ll remember your choices.</p>
+        <p>
+          {temporary ? 'Your choices apply until you close the app.' : 'We’ll remember your choices.'}
+        </p>
         {choose && (
           <button disabled={!value.length} className="text" onClick={choose}>
             <Target size={16} />
@@ -53,9 +57,11 @@ export function SectionList({
 }
 
 export function Goal({ close }: { close: () => void }) {
-  const { profile, update, showGuide } = useApp()
+  const { profile, update } = useApp()
+  const [guide, setGuide] = useState(false)
   const [plan, set] = useState(profile.plan ?? defaultPlan())
   const [recall, toggle] = useState(!!profile.recallFirst)
+  if (guide) return <Guide initial={plan.target} close={() => setGuide(false)} />
   return (
     <Modal title="Your exam" onClose={close}>
       <ExamSwitch value={plan.target ?? 'ASCP'} set={(target) => set({ ...plan, target })} />
@@ -91,7 +97,7 @@ export function Goal({ close }: { close: () => void }) {
       >
         Save preferences <Check size={17} />
       </button>
-      <button className="text guide-link" onClick={showGuide}>
+      <button className="text guide-link" onClick={() => setGuide(true)}>
         <Cap size={17} />
         View exam guide <Right size={15} />
       </button>

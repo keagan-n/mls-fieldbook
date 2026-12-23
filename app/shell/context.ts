@@ -25,6 +25,7 @@ export const selection = (area = '', topic = ''): Selection => ({
 })
 export const pages: Page[] = ['Study', 'Library', 'Exams', 'Progress']
 export type Fieldbook = {
+  temporary: boolean
   profile: Profile
   update: Dispatch<SetStateAction<Profile>>
   history: HistoryMap

@@ -5,7 +5,7 @@
     "topic": "Time versus strength",
     "lessonId": "heme-viscoelastic",
     "level": "Challenge",
-    "stem": "Using the supplied TEG intervals, which sample has an isolated peak firmness deficit with initial clotting and propagation within range?",
+    "stem": "Using the TEG reference intervals shown, which specimen has reduced maximum clot strength with normal clot initiation and propagation?",
     "options": [
       "Sample B",
       "Sample A",
@@ -67,7 +67,7 @@
     "topic": "Opposite conventions",
     "lessonId": "heme-viscoelastic",
     "level": "Challenge",
-    "stem": "A teaching device reports 88% of peak firmness remaining 30 minutes after peak. A second display reports percent lost at the same time on the same trace. Peak was 50 mm. Which pair reconciles both?",
+    "stem": "A trace reaches a maximum amplitude of 50 mm. After 30 minutes, 88% of the peak amplitude remains. What is the amplitude at that time, and what percentage of the peak has been lost?",
     "options": [
       "44 mm remaining and 12% lost",
       "44 mm remaining and 88% lost",
@@ -97,7 +97,7 @@
     "topic": "Site of inhibition",
     "lessonId": "heme-fibrinolysis",
     "level": "Challenge",
-    "stem": "A specialty report finds preserved suppression of plasminogen activator activity but markedly reduced neutralization of plasmin added directly. Which deficiency best fits these observations?",
+    "stem": "A patient’s plasma inhibits plasminogen activator activity normally but has a markedly reduced ability to neutralize added plasmin. Which deficiency best explains these results?",
     "options": [
       "Alpha-2 antiplasmin",
       "PAI-1",
@@ -127,7 +127,7 @@
     "topic": "Concurrent processes",
     "lessonId": "heme-fibrinolysis",
     "level": "Challenge",
-    "stem": "After major tissue injury a patient has high FDP, markedly elevated D-dimer, falling platelets and prolonged PT. Why does isolated fibrinogen digestion fail to explain the whole pattern?",
+    "stem": "After major tissue injury, a patient has increased fibrin degradation products, markedly elevated D-dimer, a falling platelet count and prolonged PT. Why is fibrinogen breakdown alone insufficient to explain these findings?",
     "options": [
       "Linked D regions require previous fibrin stabilization",
       "Any FDP increase requires an established venous thrombus",
@@ -161,7 +161,7 @@
     "topic": "Exposure timeline",
     "lessonId": "heme-itp",
     "level": "Challenge",
-    "stem": "A patient with remote ITP in remission develops a platelet decline from 255 to 92 × 10⁹/L on day seven of heparin exposure and a new venous thrombosis. What deserves immediate evaluation?",
+    "stem": "On day 7 of heparin therapy, the platelet count of a patient with ITP in remission falls from 255 to 92 × 10⁹/L. The patient also develops a new venous thrombosis. Which explanation warrants immediate evaluation?",
     "options": [
       "Heparin-induced thrombocytopenia",
       "Automatic classification as recurrent ITP",
@@ -191,7 +191,7 @@
     "topic": "Changing differential",
     "lessonId": "heme-itp",
     "level": "Challenge",
-    "stem": "A suspected ITP patient initially had isolated thrombocytopenia. Which new finding most urgently changes the evaluation toward a thrombotic microangiopathy?",
+    "stem": "A patient being evaluated for ITP initially had isolated thrombocytopenia. Which new finding most strongly suggests thrombotic microangiopathy?",
     "options": [
       "Anemia with fragments and rising LDH",
       "A larger fraction of immature platelets",
@@ -202,7 +202,7 @@
       "Red cell fragmentation and hemolysis now accompany thrombocytopenia and demand urgent assessment.",
       "Increased turnover occurs in multiple causes of thrombocytopenia.",
       "Limited sensitivity leaves ITP possible without implying microangiopathy.",
-      "Both conditions can have ordinary screening times."
+      "PT and aPTT can be normal in both conditions."
     ],
     "sources": [
       [
@@ -221,7 +221,7 @@
     "topic": "Denominator reconciliation",
     "lessonId": "heme-subsets",
     "level": "Challenge",
-    "stem": "Two laboratories analyze the same 2,500 lymphocytes/µL. Laboratory A gives CD4 T cells as 30% of lymphocytes. Laboratory B gives 50% of T cells, which are 60% of lymphocytes. How do absolute counts compare?",
+    "stem": "Two laboratories evaluate a sample with 2,500 lymphocytes/µL. Laboratory A reports CD4 T cells as 30% of lymphocytes. Laboratory B reports CD4 T cells as 50% of T cells, which account for 60% of lymphocytes. How do the absolute CD4 T-cell counts compare?",
     "options": [
       "Both yield 750/µL",
       "B exceeds A by 500/µL",
@@ -251,7 +251,7 @@
     "topic": "Parallel methods",
     "lessonId": "heme-subsets",
     "level": "Challenge",
-    "stem": "A CBC result used for dual-platform enumeration is revised upward by 25% because of a dilution-factor error. Differential and subset fractions were correct. A separate bead-based result used no CBC input. What changes?",
+    "stem": "The CBC count used for dual-platform enumeration is revised upward by 25% to correct a dilution error. The differential and subset percentages are correct. A separate bead-based count was obtained independently of the CBC. How does the correction affect the two results?",
     "options": [
       "Only the dual-platform count rises 25%",
       "Both rise 25%",
@@ -277,7 +277,7 @@
     "topic": "Verification gap",
     "lessonId": "heme-analyzer",
     "level": "Challenge",
-    "stem": "An unmodified FDA-cleared nonwaived CBC system has verified precision, accuracy near the middle of the range and appropriate population intervals. No evidence supports measurements near the claimed low and high limits. Which gap remains?",
+    "stem": "A laboratory has verified precision, accuracy near the midpoint and population reference intervals for an unmodified FDA-cleared nonwaived CBC system. It has no data near the claimed lower and upper measurement limits. Which performance characteristic still requires verification?",
     "options": [
       "Verification of reportable range",
       "A new reference interval for every reagent lot",
@@ -288,7 +288,7 @@
       "Evidence near one concentration cannot support every claimed reportable value.",
       "Population suitability was addressed and is a different question.",
       "The missing evidence concerns measurement performance.",
-      "Two ordinary values would leave the extremes unexamined."
+      "Results at two normal concentrations provide no evidence of performance at either limit."
     ],
     "sources": [
       [
@@ -307,7 +307,7 @@
     "topic": "Order-dependent error",
     "lessonId": "heme-analyzer",
     "level": "Challenge",
-    "stem": "A markedly thrombocytotic specimen precedes a severely thrombocytopenic sample. The latter’s first count is high relative to its repeats, but controls pass and no clumps are seen. What comparison best investigates the order effect?",
+    "stem": "A specimen with a very high platelet count is followed by one from a patient with severe thrombocytopenia. The initial platelet count on the second specimen is higher than subsequent counts. Controls are acceptable, and no clumps are present. Which comparison would best evaluate the effect of sample order?",
     "options": [
       "A defined high-to-low carryover series",
       "A single series of low controls alone",

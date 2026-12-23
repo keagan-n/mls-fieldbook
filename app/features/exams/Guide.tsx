@@ -42,9 +42,9 @@ function Distribution({ amt }: { amt: boolean }) {
     </details>
   )
 }
-export function Guide({ close }: { close: () => void }) {
+export function Guide({ close, initial }: { close: () => void; initial?: Credential }) {
   const { showExam, profile } = useApp()
-  const [target, choose] = useState<Credential>(profile.plan?.target ?? 'ASCP')
+  const [target, choose] = useState<Credential>(initial ?? profile.plan?.target ?? 'ASCP')
   const amt = target === 'AMT'
   return (
     <Modal title="MLS exam guide" onClose={close}>
@@ -194,65 +194,72 @@ export function Exam({ close, initial }: { close: () => void; initial: Credentia
   }
   return (
     <Modal title="Timed practice exam" onClose={close}>
-      <ExamSwitch
-        value={target}
-        set={(c) => {
-          set(c)
-          select(0)
-        }}
-      />
-      <p className="row">
-        <Clock size={18} />
-        {amt ? '210 cases · 3 hours 30 minutes' : '100 cases · 2 hours 30 minutes'}
-      </p>
-      <p>
-        Answer each case before advancing. Flag answers for a final review. You’ll see explanations after
-        you submit.
-      </p>
-      {sets.map((form, i) => (
-        <button key={i} className="choice" aria-pressed={i === index} onClick={() => select(i)}>
-          <span className="grow">
-            {title(i)}
+      <div className="exam-options">
+        <ExamSwitch
+          value={target}
+          set={(c) => {
+            set(c)
+            select(0)
+          }}
+        />
+        <p className="row">
+          <Clock size={18} />
+          {amt ? '210 cases · 3 hours 30 minutes' : '100 cases · 2 hours 30 minutes'}
+        </p>
+        <p>
+          Answer each case before advancing. Flag answers for a final review. You’ll see explanations
+          after you submit.
+        </p>
+        {sets.map((form, i) => (
+          <button key={i} className="choice" aria-pressed={i === index} onClick={() => select(i)}>
+            <span className="grow">
+              {title(i)}
+              <small>
+                {unseen[i]} of {form.length} cases unseen
+              </small>
+            </span>
+            {index === i && <Check size={17} />}
+          </button>
+        ))}
+        {amt ? (
+          <>
+            <Distribution amt />
+            <p>
+              This set follows AMT’s nine work areas and one-minute average pace. The calculator is off.
+              Navigation follows Fieldbook’s practice format.
+            </p>
+          </>
+        ) : (
+          <>
+            <label className="adjust">
+              <input type="checkbox" checked={adjust} onChange={(e) => setAdjust(e.target.checked)} />
+              Adjust question order as I answer
+            </label>
             <small>
-              {unseen[i]} of {form.length} cases unseen
+              {adjust
+                ? 'When available, a correct answer brings forward a harder case and a miss brings forward an easier one.'
+                : 'Cases appear in random order.'}{' '}
+              The same 100 cases stay in the set. Difficulty is estimated. This does not reproduce ASCP
+              scoring.
             </small>
-          </span>
-          {index === i && <Check size={17} />}
-        </button>
-      ))}
-      {amt ? (
-        <>
-          <Distribution amt />
-          <p>
-            This set follows AMT’s nine work areas and one-minute average pace. The calculator is off.
-            Navigation follows Fieldbook’s practice format.
-          </p>
-        </>
-      ) : (
-        <>
-          <label className="adjust">
-            <input type="checkbox" checked={adjust} onChange={(e) => setAdjust(e.target.checked)} />
-            Adjust question order as I answer
-          </label>
-          <small>
-            {adjust
-              ? 'When available, a correct answer brings forward a harder case and a miss brings forward an easier one.'
-              : 'Cases appear in random order.'}{' '}
-            The same 100 cases stay in the set. Difficulty is estimated. This does not reproduce ASCP
-            scoring.
-          </small>
-        </>
-      )}
-      <p>
-        <strong>The timer keeps running even if you leave or close the app.</strong>
-      </p>
-      <button
-        className="primary"
-        disabled={!sets[index]?.length}
-        onClick={() => start(shuffle(sets[index]).map(getCase), title(index), 'Exam', !amt && adjust)}
-      >
-        Start {minutes}-minute exam <Arrow size={18} />
-      </button>
+          </>
+        )}
+      </div>
+      <div className="exam-confirm">
+        <p>The timer keeps running even if you leave or close the app.</p>
+        <div className="row spread">
+          <button onClick={close}>Cancel</button>
+          <button
+            className="primary"
+            disabled={!sets[index]?.length}
+            onClick={() =>
+              start(shuffle(sets[index]).map(getCase), title(index), 'Exam', !amt && adjust)
+            }
+          >
+            Start {minutes}-minute exam <Arrow size={18} />
+          </button>
+        </div>
+      </div>
     </Modal>
   )
 }

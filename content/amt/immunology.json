@@ -5,7 +5,7 @@
     "lessonId": "immune-antibodies",
     "topic": "T-cell help and antibody production",
     "level": "Application",
-    "stem": "A child has circulating B cells, abundant IgM and very little IgG or IgA. Activated helper T cells lack functional CD40 ligand. Which B-cell process most directly explains the imbalance?",
+    "stem": "A child has circulating B cells, abundant IgM and very little IgG or IgA. Activated helper T cells lack functional CD40 ligand. Which B-cell function is impaired?",
     "options": [
       "Impaired heavy-chain class switching",
       "Failure of initial IgM production",
@@ -74,7 +74,7 @@
     "lessonId": "immune-signals",
     "topic": "Qualitative pregnancy results",
     "level": "Application",
-    "stem": "A patient obtains two valid urine pregnancy results with the same qualitative test. The first is negative several days before the expected period and the second is positive just after it. Which interpretation best fits a normally progressing early pregnancy?",
+    "stem": "A patient obtains two valid urine pregnancy results with the same qualitative test. The first is negative several days before the expected period and the second is positive just after it. What accounts for the change in test results in a normally progressing early pregnancy?",
     "options": [
       "Urinary hCG rose into the detectable range.",
       "The second result shows that hCG doubled.",
@@ -178,7 +178,7 @@
     "lessonId": "immune-timing",
     "topic": "Prenatal rubella immunity",
     "level": "Application",
-    "stem": "A prenatal report needs evidence of rubella immunity in an asymptomatic patient without a known exposure. The record contains a negative rubella IgM result and no vaccination history. Which information would address the clinical question most directly?",
+    "stem": "A prenatal report needs evidence of rubella immunity in an asymptomatic patient without a known exposure. The record contains a negative rubella IgM result and no vaccination history. Which result would establish the patient’s rubella immune status?",
     "options": [
       "Rubella IgG by the laboratory’s immunity criteria",
       "A second negative IgM result later in pregnancy",

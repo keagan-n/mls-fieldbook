@@ -151,9 +151,32 @@ textarea {
 .feedback .text {
   margin-top: 16px;
 }
+.workspace .grid {
+  display: grid;
+  grid-template-columns: repeat(10, minmax(0, 1fr));
+  gap: 8px;
+}
 .grid button {
-  padding: 12px;
-  min-width: 52px;
+  padding: 12px 8px;
+  min-height: 48px;
+  position: relative;
+}
+.grid button svg {
+  position: absolute;
+  top: 4px;
+  right: 4px;
+  width: 11px;
+  height: 11px;
+}
+@media (max-width: 740px) {
+  .workspace .grid {
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 6px;
+  }
+  .grid button svg {
+    right: 2px;
+    top: 3px;
+  }
 }
 .results > .row {
   margin-bottom: 24px;
@@ -163,19 +186,27 @@ textarea {
 }
 .results h2,
 .sub > h2,
-.backup h2 {
+.backup > h2 {
   margin: 35px 0 12px;
 }
-.result-list:empty:after {
-  content: 'No cases match this filter.';
-  display: block;
-  color: var(--muted);
-  margin: 24px 0;
+.no-results {
+  margin-block: 24px;
+  flex-wrap: wrap;
+}
+.no-results p {
+  margin: 0;
+}
+.results > .reveal > .row {
+  padding-block: 9px;
+  border-bottom: 1px solid var(--line);
+}
+.results > .reveal strong {
+  white-space: nowrap;
 }
 .result[open] {
   border-color: #b9aff1;
 }
-.result[open] summary {
+.result[open] > summary {
   padding-bottom: 12px;
   border-bottom: 1px solid var(--line);
 }
@@ -185,11 +216,11 @@ textarea {
 .result b {
   font-size: 14px;
 }
-.result summary:after {
+.result > summary:after {
   content: '+';
   color: var(--purple);
 }
-.result[open] summary:after {
+.result[open] > summary:after {
   content: '−';
 }
 .results > .primary {
@@ -223,4 +254,131 @@ textarea {
 }
 .backup .row {
   flex-wrap: wrap;
+}
+
+.study-figures {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  gap: 12px;
+  margin: 16px 0;
+}
+.study-figures figure {
+  flex: 1 1 240px;
+  margin: 0;
+  text-align: center;
+}
+.study-figures img {
+  display: block;
+  max-width: 100%;
+  max-height: 52vh;
+  object-fit: contain;
+  margin: auto;
+}
+.study-figures figcaption {
+  font-size: 0.9rem;
+  color: var(--muted);
+  margin-top: 6px;
+}
+
+.study-figure {
+  width: 100%;
+  display: block;
+  padding: 0;
+  background: transparent;
+  cursor: zoom-in;
+}
+.study-figures figure:has([aria-pressed='true']) {
+  flex-basis: 100%;
+  overflow: auto;
+}
+.study-figure[aria-pressed='true'] {
+  cursor: zoom-out;
+  width: max-content;
+  min-width: 100%;
+  max-width: none;
+}
+.study-figure[aria-pressed='true'] img {
+  max-width: none;
+  max-height: none;
+}
+
+.transfer-section {
+  padding-bottom: 24px;
+}
+.transfer-form {
+  display: grid;
+  gap: 15px;
+}
+.transfer-form p,
+.transfer-form .row {
+  margin: 0;
+}
+.transfer-form label {
+  font-size: 15px;
+  font-weight: 600;
+}
+.transfer-form input[type='password'] {
+  display: block;
+  width: 100%;
+  min-height: 44px;
+  margin-top: 6px;
+  background: white;
+  border: 1px solid #bcb6d2;
+  border-radius: 10px;
+  padding: 8px 12px;
+  font: inherit;
+}
+.transfer-form label.row {
+  align-items: flex-start;
+  font-weight: 500;
+  flex-wrap: nowrap;
+}
+.transfer-form label.row input {
+  flex: none;
+}
+.transfer-form small {
+  line-height: 1.5;
+}
+.transfer-form [role='alert'] {
+  color: #963429;
+}
+.transfer-form div.row {
+  justify-content: flex-end;
+  flex-wrap: wrap;
+  margin-top: 6px;
+}
+
+.transfer-section dialog {
+  width: min(510px, 94vw);
+  padding: 26px 28px;
+}
+.transfer-section dialog > h2 {
+  padding-right: 36px;
+  margin: 0 0 12px;
+}
+.transfer-section dialog .transfer-form > div.row {
+  position: sticky;
+  bottom: -26px;
+  background: white;
+  padding: 10px 0 2px;
+}
+@media (max-height: 700px) {
+  .transfer-section dialog {
+    padding: 18px 24px;
+  }
+  .transfer-section dialog > h2 {
+    margin-bottom: 8px;
+    font-size: 22px;
+  }
+  .transfer-form {
+    gap: 10px;
+  }
+  .transfer-form p,
+  .transfer-form label {
+    line-height: 1.38;
+  }
+  .transfer-section dialog .transfer-form > div.row {
+    bottom: -18px;
+  }
 }

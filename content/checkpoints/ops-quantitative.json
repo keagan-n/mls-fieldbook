@@ -61,7 +61,7 @@
     "lessonId": "ops-curves",
     "topic": "Concordance across dilutions",
     "level": "Challenge",
-    "stem": "Two independently reported portions share the linear model y = 3x + 6. A policy allows an absolute difference up to 5 mg/L after correction. Which conclusion follows?",
+    "stem": "Two independently reported portions share the linear model y = 3x + 6. A policy allows an absolute difference up to 5 mg/L after correction. How does the difference between the corrected results compare with the allowable limit?",
     "table": [
       [
         "Portion",
@@ -134,7 +134,7 @@
     "lessonId": "ops-electrochemistry",
     "topic": "Independent sensor comparison",
     "level": "Challenge",
-    "stem": "An ideal monovalent cation electrode rises by 17.8 mV at 25 °C while measured osmolality remains unchanged. Use a slope of 59.16 mV per decade. Which conclusion fits?",
+    "stem": "An ideal monovalent cation electrode rises by 17.8 mV at 25 °C while measured osmolality remains unchanged. Use a slope of 59.16 mV per decade. How did the activity of the measured ion change relative to osmolality?",
     "options": [
       "Target activity doubled at similar osmolality",
       "Target activity rose 30% with fixed particle effect",

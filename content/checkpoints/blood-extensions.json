@@ -5,12 +5,12 @@
     "lessonId": "blood-mns",
     "topic": "Genotype and donor labeling",
     "level": "Application",
-    "stem": "Two donors both type S−s−. One has a confirmed biallelic GYPB deletion and the other has documented residual variant glycophorin B with weak U expression. Why should a rare donor registry retain the distinction?",
+    "stem": "Two donors type S−s−. One has a confirmed biallelic GYPB deletion. The other has residual variant glycophorin B with weak U expression. Why should the rare donor registry distinguish these phenotypes?",
     "options": [
       "Only the deletion record establishes absence of U here.",
       "Both records establish an identical U-negative phenotype.",
       "The deletion establishes loss of both M and N as well.",
-      "Residual glycophorin B guarantees ordinary S expression."
+      "Residual glycophorin B guarantees normal S antigen expression."
     ],
     "why": [
       "Loss of both GYPB copies removes the carrier. The second record documents some U expression, which may affect selection.",
@@ -35,7 +35,7 @@
     "lessonId": "blood-mns",
     "topic": "Separating independent reactivities",
     "level": "Challenge",
-    "stem": "A patient has reliable M−N+ S−s+ typing. A cold antibody shows M dosage. Assuming one additional specificity and adequate antigen expression, which second antibody best fits the 37 °C IAT column?",
+    "stem": "A patient types M−N+ S−s+, and a cold antibody shows M dosage. Assuming adequate antigen expression and one additional specificity, which antibody best explains the IAT reactions at 37 °C?",
     "table": [
       [
         "Cell",
@@ -125,7 +125,7 @@
     "lessonId": "blood-scd",
     "topic": "Conflicting antigen records",
     "level": "Application",
-    "stem": "A child with SCD has a pretransfusion genotype predicting E negativity and a reliable matching pretransfusion phenotype. Four weeks after E-positive emergency transfusion, E typing shows two cell populations. No transplant has occurred. Which explanation should guide reconciliation?",
+    "stem": "A child with sickle cell disease was E negative by both genotyping and phenotyping before transfusion. Four weeks after an emergency transfusion of E-positive red cells, E typing reveals two cell populations. There is no transplant history. What explains the mixed-field reaction?",
     "options": [
       "Transfused cells can contribute the E-positive fraction.",
       "Transfusion has converted the child’s inherited E status.",
@@ -151,7 +151,7 @@
     "lessonId": "blood-scd",
     "topic": "Recognizing a denominator effect",
     "level": "Challenge",
-    "stem": "A patient with HbSS received HbA-containing red cells. A reviewer points to a fall in HbA percentage as proof that nearly half of the initial donor hemoglobin concentration has disappeared. What conclusion follows from the two records?",
+    "stem": "A patient with HbSS received red cells containing HbA. A reviewer concludes from the decrease in HbA percentage that the HbA concentration has fallen by nearly half. What do the two sets of results show about the actual HbA concentration?",
     "table": [
       [
         "Time",
@@ -194,7 +194,7 @@
     "lessonId": "blood-graft",
     "topic": "HLA and ABO independence",
     "level": "Application",
-    "stem": "A transplant candidate and a sibling are HLA matched. The candidate is O and the graft donor is AB. Which inference should remain in the pretransplant assessment?",
+    "stem": "A group O transplant candidate and a group AB sibling donor are HLA matched. Which ABO incompatibility is relevant to the pretransplant assessment?",
     "options": [
       "Both host anti-A and anti-B face donor erythrocytes.",
       "The HLA match removes the ABO antibody barrier.",
@@ -224,7 +224,7 @@
     "lessonId": "blood-graft",
     "topic": "Production versus destruction",
     "level": "Challenge",
-    "stem": "After A-to-O transplantation, meaning an A graft in an O recipient, the team considers persistent anti-A suppression of donor erythropoiesis. Which follow-up pattern most strongly supports the hypothesis?",
+    "stem": "A group O recipient receives a group A graft. Which follow-up findings most strongly suggest that persistent anti-A is suppressing donor erythropoiesis?",
     "options": [
       "Selective erythroid depletion with low reticulocytes and persistent anti-A",
       "Marked reticulocytosis with hemoglobinuria and a new RBC alloantibody",
@@ -254,7 +254,7 @@
     "lessonId": "blood-surveillance",
     "topic": "Uncertain onset time",
     "level": "Application",
-    "stem": "An adult transfusion ended at 14:00. The patient had a documented systolic fall from 122 to 78 mm Hg, and other transfusion reactions were excluded. A note entered at 15:40 says only “pressure fell after completion.” Which missing detail controls the archived definitive hypotensive case classification?",
+    "stem": "An adult’s transfusion ends at 14:00. Systolic pressure falls from 122 to 78 mm Hg, and other transfusion reactions are excluded. A note entered at 15:40 states only that the pressure fell after transfusion. What additional information is needed to apply the archived CDC definition of a definitive hypotensive transfusion reaction?",
     "options": [
       "When the pressure first fell to the qualifying range",
       "Whether hemoglobin increased after transfusion",
@@ -280,7 +280,7 @@
     "lessonId": "blood-surveillance",
     "topic": "Independent surveillance windows",
     "level": "Challenge",
-    "stem": "Two adults each develop a single new finding 2.5 hours after transfusion ends. Patient A has rigors. Patient B has a systolic pressure fall from 134 to 70 mm Hg. Alternative reactions have been excluded. Which meets the timing and symptom criteria for the respective archived definitive CDC category?",
+    "stem": "Two adults each develop one new finding 2.5 hours after transfusion ends. Patient A has rigors. Patient B’s systolic pressure falls from 134 to 70 mm Hg. Other reactions have been excluded. Under the archived CDC definitions, which patient meets the timing and symptom criteria for a definitive reaction of the corresponding type?",
     "options": [
       "A only, for a febrile nonhemolytic reaction",
       "B only, for a hypotensive transfusion reaction",
@@ -306,7 +306,7 @@
     "lessonId": "blood-plasma-exchange",
     "topic": "Uncertain compartment estimate",
     "level": "Application",
-    "stem": "A review discovers that a recorded hematocrit of 50% was used instead of the actual 40%. Estimated blood volume was correctly recorded as 5 L and exchanged volume as 3 L. How does correction change the reported number of plasma volumes?",
+    "stem": "A patient’s hematocrit was entered as 50% instead of 40%. The estimated blood volume of 5 L and exchange volume of 3 L were recorded correctly. How does correcting the hematocrit change the number of plasma volumes exchanged?",
     "options": [
       "It decreases from 1.2 to 1.0.",
       "It increases from 1.0 to 1.2.",
@@ -332,7 +332,7 @@
     "lessonId": "blood-plasma-exchange",
     "topic": "Rebound between exchanges",
     "level": "Challenge",
-    "stem": "A teaching model leaves 37% of intravascular target after each one-volume exchange. The marker starts at 200 mg/L. Between exchanges, redistribution raises the concentration by 26 mg/L above the first postexchange value. What concentration is expected immediately after the second exchange?",
+    "stem": "In a model, 37% of an intravascular marker remains after each one-volume exchange. The initial concentration is 200 mg/L. Redistribution raises the concentration by 26 mg/L between exchanges. What is the concentration immediately after the second exchange?",
     "options": [
       "37.0 mg/L",
       "27.4 mg/L",

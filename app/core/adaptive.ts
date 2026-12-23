@@ -1,8 +1,9 @@
+import { curriculumOrder } from './topicGroups'
 import { areas, getCase, lessonMap, lessons, studyBank, type Case, type Lesson } from './library'
 import { defaultPlan, freshCases, inPlan, validTopics } from './plan'
 import { drillById } from './drills'
 import { DAY, shuffle, summarize } from './schedule'
-import { checked } from './study'
+import { checked, transition } from './study'
 import { type Attempt, type Item, type Profile, type Reason, type Session, type Stream } from './profile'
 
 // A lesson visit alone is never evidence of competence. Use the latest attempt on
@@ -60,7 +61,7 @@ export function weakTopics(p: Profile) {
 export function lessonsFor(subjects: string[], topics: string[] = []) {
   if (topics.length)
     return topics.map((id) => lessonMap.get(id)!).filter((l) => subjects.includes(l.area))
-  return subjects.flatMap((a) => lessons.filter((l) => l.area === a))
+  return subjects.flatMap((a) => curriculumOrder(lessons.filter((l) => l.area === a)))
 }
 export function nextLesson(id: string, subjects: string[], topics: string[] = []) {
   const area = lessonMap.get(id)!.area
@@ -200,6 +201,7 @@ export function choosePractice(p: Profile, stream: Stream, items: Item[], now: n
     (seenTopics.get(id) ?? 0) - (items.length % 2 ? Math.min(3, (pressure.get(id) ?? 0) * 2) : 0)
   const ordered = shuffle([...new Set(pool.map((q) => q.lessonId))]).sort((a, b) => rank(a) - rank(b))
   pool = pool.filter((q) => q.lessonId === ordered[0])
+  if (reason !== 'Delayed check') pool = prefer(pool, (q) => !!q.local)
   const target = difficulty(log, pool[0])
   const delta = (q: Case) => Math.abs(levels.indexOf(q.level) - target)
   const q = shuffle(pool).sort((a, b) => delta(a) - delta(b))[0]
@@ -245,12 +247,37 @@ export function continuePractice(p: Profile, now: number, lessonId?: string): Pr
     : lessonStep(s)?.complete
       ? scope
       : s.stream
+  return appendQuestion(p, s, stream, items, now)
+}
+
+function appendQuestion(p: Profile, s: Session, stream: Stream, items: Item[], now: number): Profile {
   const next = choosePractice(p, stream, items, now)
   return {
     ...p,
     session: { ...s, items: [...items, next], phase: 'answer', index: items.length, stream },
   }
 }
+
+export function lessonPracticeExit(s: Session) {
+  if (!s.stream?.lessonId || s.mode !== 'Study' || (s.phase !== 'answer' && s.phase !== 'feedback'))
+    return
+  // Moving between lessons also advances lessonStart. Only regular practice
+  // before the detour needs a replacement question when the learner returns.
+  const start = s.stream.lessonStart ?? 0
+  return s.items.some((item, i) => i < start && item.reason !== 'Lesson practice') ? 'pause' : 'finish'
+}
+
+export function endLessonPractice(p: Profile, now: number): Profile {
+  const s = p.session
+  if (!s?.stream) return p
+  const exit = lessonPracticeExit(s)
+  if (!exit) return p
+  const { subjects, topics } = s.stream
+  const stream = { subjects, topics }
+  if (exit === 'finish') return transition({ ...p, session: { ...s, stream } }, { type: 'finish' }, now)
+  return appendQuestion(p, s, stream, s.items.slice(0, checked(s)), now)
+}
+
 export function changeSections(
   p: Profile,
   subjects: string[],

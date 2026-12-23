@@ -269,3 +269,99 @@ dialog:has(.topic-picker) > h2 {
     max-height: 240px;
   }
 }
+
+.topic-scroll .subject-group {
+  margin-top: 12px;
+}
+.topic-scroll .subject-group:first-child {
+  margin-top: 0;
+}
+.topic-scroll .subject-heading {
+  font-size: 17px;
+  padding: 7px 10px;
+  border-radius: 8px;
+}
+.topic-scroll .subject-heading .symbol {
+  width: 30px;
+  height: 30px;
+}
+.topic-scroll .group-title {
+  padding: 8px 12px 5px;
+  gap: 10px;
+}
+.topic-scroll .group-title h3 {
+  font-size: 14px;
+}
+.topic-scroll .group-pick {
+  flex: none;
+  font-size: 13px;
+}
+.topic-scroll label {
+  padding: 10px 12px;
+  gap: 12px;
+  min-height: 51px;
+}
+.topic-scroll label strong {
+  font-size: 15px;
+  font-weight: 590;
+}
+.topic-scroll label .grow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+.topic-scroll label small {
+  flex: none;
+  margin: 0;
+  font-size: 13px;
+  text-align: right;
+}
+.topic-scroll {
+  padding: 4px 0;
+}
+.topic-scroll label:has(input:focus-visible) {
+  outline: 2px solid #316dbf;
+  outline-offset: -2px;
+}
+.topic-confirm {
+  gap: 14px;
+}
+@media (max-width: 740px) {
+  .topic-scroll label .grow {
+    display: block;
+  }
+  .topic-scroll label small {
+    text-align: left;
+  }
+  .topic-confirm {
+    flex-wrap: wrap;
+    gap: 6px 12px;
+  }
+  .topic-confirm .grow {
+    flex: 1 0 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+  .topic-confirm .primary {
+    margin-left: auto;
+  }
+  .topic-confirm button:not(.primary) {
+    padding: 7px 4px;
+  }
+  .topic-tools .text {
+    min-height: 32px;
+  }
+  .topic-scroll .group-title {
+    padding: 6px;
+  }
+}
+
+.topic-position {
+  color: var(--purple);
+  min-width: 2ch;
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+  font-weight: 650;
+}

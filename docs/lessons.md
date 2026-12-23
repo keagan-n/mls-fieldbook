@@ -12,36 +12,36 @@ In **Library → Lessons**, search for a title or keyword. Use **Study → Add l
 
 | Lesson | What you’ll learn | Cases |
 | --- | --- | ---: |
-| Glucose and ketones | Distinguish a change in glycemia from changes in specimen stability, cell age and ketone chemistry. | 11 |
-| Acid–base disorders | Use expected compensation and changes in the anion gap to identify simultaneous disorders. | 11 |
-| Filtration and electrolytes | Identify when body size, marker production or specimen composition changes the meaning of a reported concentration. | 11 |
-| Lipids and cardiac injury | Separate cholesterol cargo, particle burden and evidence of myocardial injury when interpreting a cardiovascular panel. | 11 |
-| Calcium and adrenal testing | Use feedback, collection conditions and medication history to recognize misleading endocrine measurements. | 11 |
-| Pituitary feedback and assays | Distinguish a disrupted endocrine feedback loop from interference in a hormone assay. | 11 |
-| Liver and pancreatic injury | Distinguish enzyme release, impaired secretion and loss of synthesis by combining results with their time course. | 11 |
-| Protein patterns and biomarkers | Select complementary measurements when total protein, iron stores or a single biomarker leaves the mechanism uncertain. | 11 |
-| Toxicology and analytical limits | Relate a toxicology result to the exposure timeline, the chemical measured and the limitations of the assay. | 11 |
-| Therapeutic drug monitoring | Interpret drug concentrations by matching dose timing, specimen matrix, binding and the exposure metric to the clinical question. | 11 |
-| Amino acids and heme synthesis | Use substrate accumulation, pathway position and specimen choice to distinguish metabolic defects. | 11 |
-| Specimen integrity and blood gases | Predict whether a preanalytical error changes the specimen itself, the instrument response or both. | 11 |
-| Glucose storage and fasting | Distinguish glucose breakdown, storage and new production from the organ and time course in the case. | 6 |
-| Enzyme fractions and tissue sources | Interpret total activity, fractional distribution and absolute isoenzyme activity together. | 6 |
-| Cardiac stress, injury and inflammation | Choose a biomarker for the clinical question and recognize when the context changes its meaning. | 6 |
-| Blood gas consistency and buffering | Reconstruct the relationship between pH, carbon dioxide and bicarbonate before classifying an acid–base disorder. | 6 |
-| Prenatal biochemical markers | Match the specimen and timing to the purpose of a fetal assessment, and separate historical methods from current practice. | 6 |
-| Enzyme activity and optical signals | Translate a changing optical signal into catalytic activity and distinguish analytical failure from genuine tissue injury. | 6 |
-| Urea, urate and clearance | Distinguish production, filtration and tubular handling when nitrogenous waste products change together or diverge. | 6 |
-| Tonicity and sodium disorders | Classify low sodium by tonicity and use simultaneous blood and urine findings to evaluate the water response. | 6 |
-| Potassium, magnesium and phosphate | Distinguish shifts between compartments, true mineral loss, cellular release and changes introduced after collection. | 6 |
-| Vitamin status and functional markers | Select a vitamin marker that reflects the relevant compartment and connect biochemical effects to deficiency patterns. | 6 |
-| Trace elements and metal exposure | Match the chemical form, specimen and time window to a nutritional or environmental exposure question. | 6 |
-| Tumour markers and serial change | Determine when a circulating marker can support classification or longitudinal assessment and when biology or assay design limits the inference. | 6 |
-| Endocrine stimulation and suppression | Use the direction of a physiologic challenge and paired hormone results to localize a suspected endocrine disorder. | 6 |
-| Glucose testing during and after pregnancy | Choose the correct glucose thresholds from the load, collection time and stage of pregnancy, then explain what the result establishes. *Builds on Glucose and ketones.* | 8 |
-| Lipoprotein clearance and inherited lipid patterns | Trace a triglyceride-rich particle from secretion to clearance and separate impaired lipolysis, remnant retention and LDL accumulation. *Builds on Lipids and cardiac injury.* | 8 |
-| Oxygen affinity and the dissociation curve | Predict oxygen binding at a fixed pressure, interpret P50 and decide when an estimated saturation needs independent measurement. *Builds on Specimen integrity and blood gases.* | 8 |
-| Newborn bilirubin measurements and trends | Distinguish screening from serum measurement, calculate a rate of rise and recognize when the direct fraction needs separate attention. *Builds on Liver and pancreatic injury.* | 8 |
-| Renal tubular acidosis and urinary ammonium | Use paired blood and urine data to distinguish gastrointestinal bicarbonate loss, proximal bicarbonate wasting and impaired renal acid excretion. *Builds on Acid–base disorders.* | 8 |
+| Glucose and ketones | Interpret glucose, HbA1c and ketone results in light of specimen handling, red cell survival and the substances each assay measures. | 11 |
+| Acid–base disorders | Use the anion gap and the expected respiratory response to identify mixed acid–base disorders. | 11 |
+| Filtration and electrolytes | Explain how body surface area and marker production affect estimated GFR and how the plasma water fraction affects sodium measurements. | 11 |
+| Lipids and cardiac injury | Compare cholesterol concentration with lipoprotein particle number and interpret serial troponin measurements for evidence of myocardial injury. | 11 |
+| Calcium and adrenal testing | Interpret calcium in relation to PTH, albumin and pH, and assess how medications and sampling conditions affect adrenal tests. | 11 |
+| Pituitary feedback and assays | Interpret pituitary hormones alongside their target hormones and recognize assay interference that can mimic a feedback disorder. | 11 |
+| Liver and pancreatic injury | Use enzyme activities, bilirubin fractions and their time course to distinguish injury, impaired bile flow and reduced hepatic synthesis. | 11 |
+| Protein patterns and biomarkers | Interpret a protein peak alongside other serum proteins and use additional markers when inflammation or kidney disease complicates interpretation. | 11 |
+| Toxicology and analytical limits | Interpret toxicology findings using the time since exposure, the compounds the assay detects and potential sources of interference. | 11 |
+| Therapeutic drug monitoring | Compare drug concentrations using the actual dose and collection times, specimen type, protein binding and the intended measure of exposure. | 11 |
+| Amino acids and heme synthesis | Identify a possible metabolic block from the compounds that accumulate, the products that fall and the type of specimen tested. | 11 |
+| Specimen integrity and blood gases | Use specimen type, timing and paired results to identify changes caused by cell metabolism, clotting, contamination or assay interference. | 11 |
+| Glucose storage and fasting | Identify the pathway that supplies ATP, stores glucose or maintains blood glucose during fasting. | 6 |
+| Enzyme fractions and tissue sources | Calculate the activity of each isoenzyme from its percentage of the total and assess which tissues could contribute to the result. | 6 |
+| Cardiac stress, injury and inflammation | Use cardiac markers to distinguish myocardial injury, ventricular wall stress and inflammation. | 6 |
+| Blood gas consistency and buffering | Use the relationship between bicarbonate and dissolved CO₂ to check whether a blood gas report is internally consistent. | 6 |
+| Prenatal biochemical markers | Interpret prenatal markers in relation to gestational age, specimen type and the purpose of the test. | 6 |
+| Enzyme activity and optical signals | Calculate enzyme activity from the rate of change in absorbance and identify sources of misleading activity results. | 6 |
+| Urea, urate and clearance | Calculate urinary excretion and clearance, then explain how production and renal handling affect urea and urate concentrations. | 6 |
+| Tonicity and sodium disorders | Determine whether a low sodium result reflects hypotonicity and use paired blood and urine findings to assess water excretion. | 6 |
+| Potassium, magnesium and phosphate | Distinguish shifts in potassium, magnesium and phosphate between compartments from losses, cell breakdown and specimen effects. | 6 |
+| Vitamin status and functional markers | Select a marker of vitamin status and relate the result to the metabolic pathway affected by deficiency. | 6 |
+| Trace elements and metal exposure | Select a specimen and interpret a trace element result in relation to the chemical form and timing of exposure. | 6 |
+| Tumour markers and serial change | Assess whether a tumor marker is suitable for screening, classification or monitoring, and determine whether serial results are comparable. | 6 |
+| Endocrine stimulation and suppression | Interpret stimulation and suppression tests using the expected hormone response, sampling times and the laboratory’s decision limits. | 6 |
+| Glucose testing during and after pregnancy | Interpret glucose results during and after pregnancy using the glucose dose, collection times and criteria for the ordered test. *Builds on Glucose and ketones.* | 8 |
+| Lipoprotein clearance and inherited lipid patterns | Use the types of lipoproteins that accumulate to distinguish impaired triglyceride breakdown, reduced remnant clearance and LDL accumulation. *Builds on Lipids and cardiac injury.* | 8 |
+| Oxygen affinity and the dissociation curve | Use P50 to predict oxygen affinity and distinguish measured saturation from a value estimated from oxygen pressure. *Builds on Specimen integrity and blood gases.* | 8 |
+| Newborn bilirubin measurements and trends | Select the appropriate bilirubin result for an infant’s age, calculate the rate of rise and assess the direct fraction separately. *Builds on Liver and pancreatic injury.* | 8 |
+| Renal tubular acidosis and urinary ammonium | Use paired blood and urine results to distinguish intestinal bicarbonate loss, proximal bicarbonate wasting and impaired renal acid excretion. *Builds on Acid–base disorders.* | 8 |
 
 [Back to the index](#lesson-index)
 
@@ -90,36 +90,36 @@ In **Library → Lessons**, search for a title or keyword. Use **Study → Add l
 
 | Lesson | What you’ll learn | Cases |
 | --- | --- | ---: |
-| ABO and D discrepancies | Locate an unexpected reaction in the correct specimen fraction and distinguish donor labeling from recipient testing. | 11 |
-| Compatibility and emergency release | Select a compatible component by mapping donor and recipient antigens and antibodies in the direction of exposure. | 11 |
-| Antibody identification panels | Build a panel investigation that separates correlated antigens and tests competing antibody explanations. | 12 |
-| Adsorption and drug interference | Explain what each serologic modification removes and which antibodies might become harder to detect. | 12 |
-| Kidd, Duffy and Kell systems | Connect the molecular role of a membrane protein with unexpected blood group results. | 11 |
-| Fetal risk and Rh immune globulin | Identify pregnancies at risk of alloimmune anemia and distinguish antibody assessment from prophylaxis calculations. | 12 |
-| Donor eligibility and intervals | Apply the appropriate US donor criteria to the collection type and verify all timing restrictions independently. | 11 |
-| Storage and expiration | Determine the limiting expiration from the original collection, processing history and specified storage conditions. | 11 |
-| Products and modifications | Match the missing physiologic function or specific transfusion hazard to the component or processing step that addresses it. | 12 |
-| Hemolytic and pulmonary reactions | Use timing, compatibility testing and cardiopulmonary findings to distinguish reactions with overlapping symptoms. | 12 |
-| Platelet compatibility and recovery | Interpret posttransfusion platelet counts while accounting for dose, timing and the direction of antigen incompatibility. | 11 |
-| Rouleaux and reaction grading | Distinguish protein-mediated stacking, antibody agglutination and mixed populations using the specimen, reaction phase and control results. | 6 |
-| HTLA, Lutheran and P1PK antibodies | Use the distribution of reactive cells, plasma inhibition and antigen pathways to distinguish common serologic patterns from rare incompatibility. | 6 |
-| Donor deferrals and overlapping intervals | Identify the relevant US donor policy, select the event that starts the clock and reconcile simultaneous restrictions. | 6 |
-| Neonatal aliquots and special components | Match the requested neonatal or fetal component features to the separate risks of volume, antibody incompatibility, CMV and viable donor lymphocytes. | 6 |
-| Therapeutic phlebotomy and donation | Distinguish the treatment objective from donor eligibility and apply US rules for frequent collections and disease labeling. | 6 |
-| Rh haplotypes and inheritance | Infer possible Rh haplotypes from serology and use family information to distinguish arrangements with the same phenotype. | 6 |
-| H substance and Lewis phenotypes | Trace carbohydrate precursor use to explain apparent group O results and the relation between Lewis antigens and secretor status. | 6 |
-| Enzyme panels and dosage | Use paired reaction phases and antigen density to separate candidate antibodies without overinterpreting an enzyme panel. | 6 |
-| Antiglobulin test controls | Identify which material carries antibody at each stage and decide whether a negative antiglobulin result is valid. | 6 |
-| Warm and cold immune hemolysis | Integrate hemolysis markers, DAT specificity, eluate findings and temperature dependence before attributing red cell loss to an autoantibody. | 6 |
-| Component quality control | Apply US component-specific quality rules by identifying the product, measured quantity, sampling interval and statistic. | 6 |
-| Transport and traceability | Distinguish shipping from storage and verify that a component’s label supports its identity, timing and intended use. | 6 |
-| Red cell response and transfusion thresholds | Use the specified guideline population, units and observed response to distinguish a transfusion consideration from a mandatory order. | 6 |
-| Red cell exchange calculations | Calculate the fraction of patient cells remaining and net red cell volume change while keeping these outcomes distinct. | 6 |
-| MNS antibodies and glycophorin variants | Use red cell phenotype, reactivity and patient context to distinguish an MNS specificity from the need for specially selected red cells. *Builds on Enzyme panels and dosage.* | 8 |
-| Antigen matching and hyperhemolysis in SCD | Distinguish preventive matching from antibody-directed selection and interpret paired total hemoglobin and HbA after transfusion in sickle cell disease. *Builds on Kidd, Duffy and Kell systems.* | 8 |
-| ABO transitions after stem cell transplant | Determine the direction of an ABO barrier and connect graft infusion, hemolysis and delayed erythroid recovery to the relevant antibody source. *Builds on ABO and D discrepancies.* | 8 |
-| Reaction definitions and causal attribution | Separate bedside urgency, surveillance case criteria and causal attribution using the archived CDC reaction definitions. *Builds on Hemolytic and pulmonary reactions.* | 8 |
-| Plasma exchange kinetics and rebound | Estimate the plasma compartment, interpret nonlinear removal and distinguish replacing volume from replacing a missing plasma protein. *Builds on Red cell exchange calculations.* | 8 |
+| ABO and D discrepancies | Use forward and reverse typing to identify the unexpected reaction. Distinguish US donor labeling requirements from recipient testing. | 11 |
+| Compatibility and emergency release | Identify which donor or recipient antibodies could react with the red cells present in a transfusion. Apply this distinction to red cell and plasma compatibility. | 11 |
+| Antibody identification panels | Compare antigen profiles and reactions to distinguish antibodies that produce similar panel patterns. | 12 |
+| Adsorption and drug interference | Explain how treatment of plasma or reagent cells can reduce interference and which antibodies each method may obscure. | 12 |
+| Kidd, Duffy and Kell systems | Relate the structure and expression of red cell membrane proteins to unexpected Kidd, Duffy and Kell typing results. | 11 |
+| Fetal risk and Rh immune globulin | Assess whether a maternal antibody can affect fetal red cells and distinguish this assessment from calculations for RhIg prophylaxis. | 12 |
+| Donor eligibility and intervals | Apply US donor eligibility criteria to the proposed collection and check each applicable donation interval. | 11 |
+| Storage and expiration | Determine when a component expires from its collection date, processing history and storage conditions. | 11 |
+| Products and modifications | Match each component to the function it replaces and each modification to the transfusion risk it reduces. | 12 |
+| Hemolytic and pulmonary reactions | Compare the onset of symptoms, compatibility results and cardiopulmonary findings to distinguish transfusion reactions with similar presentations. | 12 |
+| Platelet compatibility and recovery | Interpret the platelet increment in light of the dose, sampling time and possible incompatibilities between donor and recipient. | 11 |
+| Rouleaux and reaction grading | Use the reaction pattern, specimen and controls to distinguish rouleaux, antibody-mediated agglutination and a mixture of red cell populations. | 6 |
+| HTLA, Lutheran and P1PK antibodies | Use screening and panel reactions, inhibition results and antigen expression to explain why an antibody may react with nearly every donor or with just one. | 6 |
+| Donor deferrals and overlapping intervals | Identify the US rule for each donor history event and determine when all applicable deferral periods have ended. | 6 |
+| Neonatal aliquots and special components | Calculate the volume a neonate receives and explain how maternal antibodies, CMV risk and viable donor lymphocytes affect fetal and neonatal component selection. | 6 |
+| Therapeutic phlebotomy and donation | Distinguish the purpose of therapeutic phlebotomy from eligibility to donate blood. Apply US rules for collection frequency and disease labeling. | 6 |
+| Rh haplotypes and inheritance | Infer possible Rh haplotypes from the C, c, D, E and e reactions. Use family typing to distinguish genotypes that produce the same phenotype. | 6 |
+| H substance and Lewis phenotypes | Explain how H substance affects ABO expression and why a patient’s Lewis phenotype may leave secretor status uncertain. | 6 |
+| Enzyme panels and dosage | Compare reactions before and after enzyme treatment and account for dosage when distinguishing antibody specificities. | 6 |
+| Antiglobulin test controls | Identify whether the test detects antibody in plasma or on red cells and determine whether a negative antiglobulin result is valid. | 6 |
+| Warm and cold immune hemolysis | Use the DAT, eluate and temperature range of reactivity to assess whether an autoantibody explains the evidence of hemolysis. | 6 |
+| Component quality control | Identify the US quality control requirements for each component and determine whether the rule applies to an individual unit, a percentage of units or a mean. | 6 |
+| Transport and traceability | Evaluate each component’s temperature record during transport and storage. Use the label to verify identity, expiration and recipient restrictions. | 6 |
+| Red cell response and transfusion thresholds | Match a transfusion threshold to the patient population and interpret the hemoglobin response after checking the units and clinical context. | 6 |
+| Red cell exchange calculations | Calculate the fraction of original red cells remaining after an exchange and the net change in red cell volume. | 6 |
+| MNS antibodies and glycophorin variants | Identify likely MNS antibodies from the phenotype and reaction pattern. Explain how the clinical setting affects red cell selection. *Builds on Enzyme panels and dosage.* | 8 |
+| Antigen matching and hyperhemolysis in SCD | Distinguish prophylactic antigen matching from selection based on antibody history. Interpret changes in total hemoglobin and HbA after transfusion in sickle cell disease. *Builds on Kidd, Duffy and Kell systems.* | 8 |
+| ABO transitions after stem cell transplant | Identify which ABO antibodies can react with donor or recipient cells and relate the timing of hemolysis or delayed red cell recovery to the source of those antibodies. *Builds on ABO and D discrepancies.* | 8 |
+| Reaction definitions and causal attribution | Apply archived CDC surveillance definitions to the recorded findings and assess separately how likely the transfusion was to have caused the reaction. *Builds on Hemolytic and pulmonary reactions.* | 8 |
+| Plasma exchange kinetics and rebound | Estimate plasma volume and the fraction of a circulating substance removed by exchange. Explain how replacement fluid and redistribution affect the final concentration. *Builds on Red cell exchange calculations.* | 8 |
 
 [Back to the index](#lesson-index)
 

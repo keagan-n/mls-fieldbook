@@ -22,7 +22,7 @@ export function Drills({
   initialArea: string
   close: () => void
 }) {
-  const { profile, update, now, learn } = useApp()
+  const { profile, update, now, learn, temporary } = useApp()
   const plan = profile.plan ?? defaultPlan()
   const [area, select] = useState(initialArea)
   const [limit, size] = useState(6)
@@ -52,7 +52,7 @@ export function Drills({
       <div className="row spread">
         <button className="text" onClick={close}>
           <Left size={18} />
-          {set.length && card ? 'Save & exit' : 'Back'}
+          {set.length && card ? 'End exercises' : 'Back'}
         </button>
         <small>
           {set.length && card ? 'Exercise ' + (index + 1) + ' of ' + set.length : 'Untimed practice'}
@@ -70,11 +70,14 @@ export function Drills({
             last={index === set.length - 1}
           />
           <small className="drill-tip">
-            Each answer is saved. Exercises return under Progress → Review & notes when due.
+            {temporary
+              ? 'Answers are temporary. Export your progress before closing.'
+              : 'Checked answers are saved. Ending exercises closes this set.'}
           </small>
         </>
       ) : set.length ? (
         <>
+          <p>{deck}</p>
           <h1>
             {results.filter((x) => x.success).length} of {results.length}{' '}
             {concept ? 'recalled' : 'correct'}
@@ -83,7 +86,7 @@ export function Drills({
             {concept ? 'Based on your self-assessment. ' : ''}
             {revisit.length
               ? revisit.length + ' to revisit. Try the related lessons or keep practicing.'
-              : 'Your answers are saved. Keep going with another set when you’re ready.'}
+              : 'You’ve finished this set. Start another when you’re ready.'}
           </p>
           {[...topics].map((id) => (
             <button key={id} className="line" onClick={() => learn(id)}>
@@ -137,13 +140,21 @@ export function Drills({
                 </button>
               ))}
             </div>
-            {area === 'Focus' && <p>{focusLabel(plan)}</p>}
+            {area === 'Focus' && selected.length > 0 && (
+              <p>
+                {focusLabel({
+                  ...plan,
+                  subjects: plan.subjects.filter((a) => selected.some((d) => d.area === a)),
+                  topics: plan.topics.filter((id) => selected.some((d) => d.lessonId === id)),
+                })}
+              </p>
+            )}
             <small>
               {selected.length
                 ? selected.length + ' available · ' + due.length + ' due · ' + unseen.length + ' new'
                 : 'No exercises in this selection. Choose another subject.'}
             </small>
-            <h3>Set length</h3>
+            <h3>Maximum exercises</h3>
             <div className="chips">
               {[3, 6, 10, 15, 25].map((n) => (
                 <button key={n} aria-pressed={limit === n} onClick={() => size(n)}>

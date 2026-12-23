@@ -4,7 +4,7 @@
     "area": "Immunology",
     "topic": "Mixed pathways",
     "lessonId": "immune-presentation",
-    "stem": "A macrophage displays a peptide from protein P on class I and a different peptide from the same protein on class II. Which conclusion is supported by the display results alone?",
+    "stem": "A macrophage displays a peptide from protein P on class I and a different peptide from the same protein on class II. What do these findings show about T-cell recognition of protein P?",
     "options": [
       "Different T-cell subsets can recognize the two peptide complexes",
       "Both complexes are restricted to CD4 T cells of one clone",
@@ -38,7 +38,7 @@
     "area": "Immunology",
     "topic": "Class change without a new target",
     "lessonId": "immune-antibodies",
-    "stem": "A laboratory compares two antibodies from related cells. They bind the same epitope with identical monovalent affinity. One has a gamma constant region and the other alpha. What can still differ?",
+    "stem": "A laboratory compares two antibodies from related cells. They bind the same epitope with identical monovalent affinity. One has a gamma constant region and the other alpha. Which properties can differ between these antibodies?",
     "options": [
       "Effector interactions and tissue transport",
       "The measured strength of one binding site",
@@ -119,7 +119,7 @@
     "area": "Immunology",
     "topic": "Evidence limits",
     "lessonId": "immune-hypersensitivity",
-    "stem": "An adverse event registry lists immediate swelling in A and a rash seven days after medication exposure in B. Neither has mechanistic testing. Which coding advice is justified?",
+    "stem": "An adverse event registry lists immediate swelling in A and a rash seven days after medication exposure in B. Neither has mechanistic testing. How should the registry use the time of onset to classify these reactions?",
     "options": [
       "Use timing to prioritize mechanisms while seeking evidence of cause",
       "Assign IgE dependence to A and cellular injury to B definitively",
@@ -149,7 +149,7 @@
     "area": "Immunology",
     "topic": "Differential localization",
     "lessonId": "immune-scid",
-    "stem": "Three infants have very low T cells. The service is considering ADA, RAG1 and JAK3 among other possibilities. Which assignment best fits the usual patterns in the table?",
+    "stem": "Three infants have very low T cells. The service is considering ADA, RAG1 and JAK3 among other possibilities. Which gene is most likely affected in each patient?",
     "table": [
       [
         "Infant",

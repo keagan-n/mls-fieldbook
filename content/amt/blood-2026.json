@@ -4,7 +4,7 @@
     "area": "Blood banking",
     "topic": "Family inference",
     "lessonId": "blood-grouping",
-    "stem": "An adult with group B red cells has one biological parent of group O. Under ordinary ABO inheritance, which genotype must the adult have?",
+    "stem": "A group B adult has a biological parent who is group O. Assuming standard ABO inheritance, what is the adult’s genotype?",
     "options": [
       "BO",
       "BB",
@@ -30,7 +30,7 @@
     "area": "Blood banking",
     "topic": "Analyzing a missing reaction",
     "lessonId": "blood-grouping",
-    "stem": "Identity checks pass for an adult with these results. Which expected plasma finding is missing?",
+    "stem": "The adult patient’s identity and the specimen ID are confirmed. Which expected reaction is missing on reverse typing?",
     "table": [
       [
         "Test",
@@ -78,7 +78,7 @@
     "area": "Blood banking",
     "topic": "Terminal sugars",
     "lessonId": "blood-carbohydrates",
-    "stem": "Two transferases modify H substance. Which terminal sugars distinguish the A product from the B product, in that order?",
+    "stem": "Which sugars do the A and B transferases add to H substance, respectively?",
     "options": [
       "N-acetylgalactosamine and galactose",
       "Galactose and N-acetylgalactosamine",
@@ -108,7 +108,7 @@
     "area": "Blood banking",
     "topic": "Reading an Rh pedigree",
     "lessonId": "blood-rh",
-    "stem": "A D-negative child expresses both C and c and both E and e. One inherited haplotype is known to be Cde. Which haplotype did the other parent transmit under standard Rh notation?",
+    "stem": "A D-negative child expresses C, c, E and e. One parent contributed Cde. Which Rh haplotype did the other parent contribute?",
     "options": [
       "r″ (cdE)",
       "r (cde)",
@@ -134,7 +134,7 @@
     "area": "Blood banking",
     "topic": "Weak D validity",
     "lessonId": "blood-rh",
-    "stem": "A donor’s Erytype S anti-D test is initially negative. The laboratory then obtains the results shown. How should the antiglobulin-phase weak D result be classified?",
+    "stem": "A donor’s red cells initially do not react with Erytype S anti-D. How should the weak D result at the antiglobulin phase be interpreted?",
     "table": [
       [
         "Test",
@@ -186,7 +186,7 @@
     "area": "Blood banking",
     "topic": "HTLA pattern",
     "lessonId": "blood-rare",
-    "stem": "A reference laboratory reports weak variable IAT reactions across nearly all cells, with activity persisting at high dilutions. Which specificity belongs to the traditional HTLA group?",
+    "stem": "Weak, variable IAT reactions with nearly all panel cells persist at high dilutions. Which specificity belongs to the traditional HTLA group?",
     "options": [
       "Anti-Knᵃ",
       "Anti-K",
@@ -212,7 +212,7 @@
     "area": "Blood banking",
     "topic": "Lewis localization",
     "lessonId": "blood-carbohydrates",
-    "stem": "A patient lacks Lewis antigens on red cells but has secretory H activity. In the simple adult expression model, which isolated loss explains the combination?",
+    "stem": "An adult lacks Lewis antigens on red cells but secretes H substance. Under the standard Lewis model, loss of which function explains this pattern?",
     "options": [
       "FUT3 function",
       "FUT2 function",
@@ -242,7 +242,7 @@
     "area": "Blood banking",
     "topic": "MNS interpretation",
     "lessonId": "blood-panels",
-    "stem": "Which antibody explains the selected-cell pattern and can arise without prior transfusion or pregnancy? Assume one candidate and adequate target expression.",
+    "stem": "Assume one antibody and adequate antigen expression on the selected cells. Which antibody fits the reactions and can arise without prior transfusion or pregnancy?",
     "table": [
       [
         "Cell",
@@ -314,7 +314,7 @@
     "area": "Blood banking",
     "topic": "Modified cell inference",
     "lessonId": "blood-enzymes",
-    "stem": "A laboratory compares results with untreated and papain-treated cells. Which finding is most consistent with an isolated anti-Fyb?",
+    "stem": "Which pattern with untreated and papain-treated cells best fits anti-Fyb alone?",
     "table": [
       [
         "Pattern",
@@ -381,7 +381,7 @@
     "area": "Blood banking",
     "topic": "Kidd donor choice",
     "lessonId": "blood-antigens",
-    "stem": "A patient has a historical anti-Jka and no other antibodies. Which common Kidd phenotype lacks the target yet still expresses Jk3?",
+    "stem": "A patient has a history of anti-Jka and no other antibodies. Which common Kidd phenotype lacks Jka but expresses Jk3?",
     "options": [
       "Jk(a−b+)",
       "Jk(a+b−)",
@@ -411,7 +411,7 @@
     "area": "Blood banking",
     "topic": "Conditional antigen yield",
     "lessonId": "blood-antigens",
-    "stem": "A blood center has 80 ABO-compatible units. A quarter are E negative. Among the E-negative units, half lack Fya. The service already has six eligible units set aside from that same inventory. How many other double-negative units remain?",
+    "stem": "Of 80 ABO-compatible units, one quarter lack E. Half of those also lack Fya. Six units lacking both antigens are reserved. How many unreserved units lack both E and Fya?",
     "options": [
       "Four units",
       "Six units",
@@ -437,7 +437,7 @@
     "area": "Blood banking",
     "topic": "Column readout",
     "lessonId": "blood-rouleaux",
-    "stem": "An IH-Card antiglobulin well shows most aggregates in the upper half of the gel. They extend into the column without forming a single surface line. No separate population of free cells is visible. Which reaction grade fits?",
+    "stem": "In an IH-Card antiglobulin well, most aggregates lie in the upper half of the gel. They extend into the column without forming a single surface line. No separate population of free cells is present. What is the reaction grade?",
     "options": [
       "3+",
       "1+",
@@ -463,7 +463,7 @@
     "area": "Blood banking",
     "topic": "Compatibility discrepancy",
     "lessonId": "blood-rouleaux",
-    "stem": "An adult’s reverse typing and immediate-spin crossmatches against several ABO-compatible units show extra clumping. The clumps disperse when the surrounding plasma is replaced under a validated procedure. What would most strongly support the same mechanism?",
+    "stem": "An adult’s plasma shows unexpected clumping in reverse typing and in immediate-spin crossmatches with several ABO-compatible units. The clumps disperse after validated plasma replacement. Which additional finding best supports the suspected cause?",
     "options": [
       "A marked circulating paraprotein",
       "A selective IgG eluate pattern",
@@ -497,7 +497,7 @@
     "area": "Blood banking",
     "topic": "Compatibility test limits",
     "lessonId": "blood-compatibility",
-    "stem": "An immediate-spin crossmatch is nonreactive for a patient with newly identified IgG anti-Fya. Why is the result insufficient as the sole compatibility test?",
+    "stem": "A patient with newly identified IgG anti-Fya has a nonreactive immediate-spin crossmatch. Why is this test alone insufficient to establish compatibility?",
     "options": [
       "It primarily checks for ABO incompatibility",
       "It proves a historical antibody has disappeared",
@@ -527,7 +527,7 @@
     "area": "Blood banking",
     "topic": "Thermal interference",
     "lessonId": "blood-aiha",
-    "stem": "Which pattern most supports a cold autoantibody contribution to a compatibility problem rather than a donor-restricted alloantibody?",
+    "stem": "Which pattern favors a cold autoantibody over an alloantibody reactive only with donor cells?",
     "options": [
       "Broad cold reactions including self that weaken on warming",
       "A single incompatible donor with a negative autocontrol",
@@ -557,7 +557,7 @@
     "area": "Blood banking",
     "topic": "Direct versus indirect testing",
     "lessonId": "blood-ahg",
-    "stem": "The patient’s washed red cells give a positive anti-IgG DAT. An indirect antibody screen with two reagent cells is negative. Which statement fits both findings?",
+    "stem": "A patient’s washed red cells have a positive anti-IgG DAT, but the plasma antibody screen with two reagent cells is negative. How can both results be valid?",
     "options": [
       "Patient cells carry IgG despite a nonreactive plasma screen",
       "Screening cells are coated with the patient’s antibody in vivo",
@@ -583,7 +583,7 @@
     "area": "Blood banking",
     "topic": "Eluate pattern",
     "lessonId": "blood-aiha",
-    "stem": "Eight days after one red cell transfusion, a patient develops a falling hemoglobin, rising indirect bilirubin and a new IgG-positive DAT. An eluate contains anti-E. Which pair of records best supports alloantibody binding specifically to transfused cells?",
+    "stem": "Eight days after a single red cell transfusion, hemoglobin falls and indirect bilirubin rises. The DAT is now positive for IgG, and the eluate contains anti-E. Which typing results most strongly support anti-E binding to transfused cells?",
     "options": [
       "Pretransfusion recipient E−, donor E+",
       "Pretransfusion recipient E−, donor E−",
@@ -613,7 +613,7 @@
     "area": "Blood banking",
     "topic": "Treatment-related panel limits",
     "lessonId": "blood-interference",
-    "stem": "After anti-CD38 therapy, a service obtains a negative screen using a validated conventional DTT-treated panel. Which clinically significant antibody could still be missed because of that treatment?",
+    "stem": "After anti-CD38 therapy, a patient’s antibody screen is negative with a validated panel of conventional DTT-treated cells. Which clinically significant antibody could DTT mask?",
     "options": [
       "IgG anti-K",
       "IgG anti-D",
@@ -643,7 +643,7 @@
     "area": "Blood banking",
     "topic": "Immunoglobulin class",
     "lessonId": "blood-panels",
-    "stem": "A reference service evaluates anti-M in pregnancy. In its validated class-discrimination study, IgM reactivity is eliminated and IgG preserved. Anti-M remains reactive at 37 °C. What is the strongest inference?",
+    "stem": "A pregnant patient’s anti-M remains reactive at 37 °C after validated treatment eliminates IgM reactivity and preserves IgG. What does this suggest about the significance of anti-M in pregnancy?",
     "options": [
       "An IgG component warrants pregnancy assessment",
       "The antibody can be assigned exclusively to IgM",
@@ -673,7 +673,7 @@
     "area": "Blood banking",
     "topic": "Supplemental RhIG",
     "lessonId": "blood-pregnancy",
-    "stem": "A D-negative unsensitized mother has already received one 300-microgram syringe after delivery of a D-positive infant. The final measured exposure is 36 mL of D-positive packed cells. Under the RhoGAM label use 20 micrograms per mL rounded up to complete 300-microgram syringes. How much additional RhIG does that rule indicate?",
+    "stem": "An unsensitized D-negative mother received 300 µg of RhIG after delivering a D-positive infant. Measured exposure was 36 mL of D-positive packed red cells. The RhoGAM label specifies 20 µg per mL, rounded up to whole 300 µg syringes. What additional dose does this calculation indicate?",
     "options": [
       "600 micrograms more",
       "420 micrograms more",
@@ -699,7 +699,7 @@
     "area": "Blood banking",
     "topic": "Fetal stain interpretation",
     "lessonId": "blood-pregnancy",
-    "stem": "A D-negative mother has delivered a strongly D-positive infant. She has a documented maternal F-cell population and no recent transfusions. Two validated estimates on the same postpartum sample disagree. D typing is unequivocal and interference from Rh immune globulin has been excluded. What best explains the difference?",
+    "stem": "A D-negative mother with a documented F-cell population and no recent transfusions delivers a strongly D-positive infant. Two validated methods give different estimates on the same postpartum specimen. D typing is unequivocal and Rh immune globulin interference is excluded. What best explains the difference?",
     "options": [
       "Maternal F cells contribute to the acid-elution count",
       "Maternal F cells contribute to the D-positive count",
@@ -743,7 +743,7 @@
     "area": "Blood banking",
     "topic": "Crossmatch selection",
     "lessonId": "blood-compatibility",
-    "stem": "A recipient is group A, D positive with historical anti-E and current anti-Fya. Which unit can proceed to full compatibility testing under a policy honoring both antibodies and standard ABO compatibility?",
+    "stem": "A group A, D-positive recipient has anti-Fya and a history of anti-E. Which ABO-compatible unit meets both antigen requirements for full compatibility testing?",
     "table": [
       [
         "Unit",
@@ -809,7 +809,7 @@
     "area": "Blood banking",
     "topic": "Preservative review",
     "lessonId": "blood-dating",
-    "stem": "Two otherwise unmodified US red cell units were collected on the same date. One uses CPD and one uses CPDA-1, without additive solution. On day 25 at 4 °C, which is within default dating?",
+    "stem": "Two unmodified US red cell units, one in CPD and one in CPDA-1, were collected on the same day. Both are stored at 4 °C without additive solution. Which units remain within the standard dating period on day 25?",
     "options": [
       "CPDA-1 alone",
       "CPD alone",
@@ -835,7 +835,7 @@
     "area": "Blood banking",
     "topic": "Cold chain reconciliation",
     "lessonId": "blood-shipping",
-    "stem": "A US liquid red cell shipment stayed between 3 and 9 °C. A receiving refrigerator is running at 9 °C. Which statement best describes the two records under standard requirements?",
+    "stem": "A US shipment of liquid red cells stayed between 3 and 9 °C in transit. The receiving refrigerator is at 9 °C. How do these temperatures compare with transport and storage limits?",
     "options": [
       "Shipment acceptable, refrigerator too warm",
       "Shipment too warm, refrigerator acceptable",
@@ -865,7 +865,7 @@
     "area": "Blood banking",
     "topic": "Stock rotation",
     "lessonId": "blood-qc",
-    "stem": "Two lots of undated blood bank supplies meet all storage and acceptance requirements. One arrived in March and the other in May. Under 21 CFR 606.65 what determines which to use first?",
+    "stem": "Two lots of undated blood bank supplies meet all acceptance and storage requirements. One arrived in March and the other in May. Under 21 CFR 606.65, which rule governs the order of use?",
     "options": [
       "Oldest stock first",
       "Newest stock first",
@@ -891,7 +891,7 @@
     "area": "Blood banking",
     "topic": "Hemolysis location",
     "lessonId": "blood-reactions",
-    "stem": "A transfusion is stopped for suspected acute hemolysis. Compatibility testing agrees with the records, the DAT is negative, and plasma discoloration appears only after the component traverses a malfunctioning warmer. Which investigation has priority alongside the usual reaction workup?",
+    "stem": "A transfusion is stopped for suspected acute hemolysis. Compatibility results agree with the records and the DAT is negative. Plasma discoloration appears only after the component passes through a malfunctioning warmer. Alongside the routine reaction workup, which cause warrants investigation first?",
     "options": [
       "Thermal injury in the administration system",
       "Delayed alloimmunization to Kidd antigens",
@@ -921,7 +921,7 @@
     "area": "Blood banking",
     "topic": "Cellular component protection",
     "lessonId": "blood-components",
-    "stem": "A service has selected ABO-compatible, crossmatch-compatible conventional irradiated red cells from a relative. Which donor population is the specific target of the irradiation requirement?",
+    "stem": "A patient receives conventional irradiated red cells from a relative. The unit is ABO compatible and crossmatch compatible. Which donor cells does irradiation target?",
     "options": [
       "Proliferating donor T cells",
       "Donor red cells bearing ABO antigens",
@@ -947,7 +947,7 @@
     "area": "Blood banking",
     "topic": "Reserved infant supply",
     "lessonId": "blood-neonatal",
-    "stem": "An infant has two scheduled red cell orders of 18 mL each. A single assigned donation supplies four sealed portions as shown. Each order must be covered by portions still available that day. How much additional suspension from another donor is needed?",
+    "stem": "An infant needs 18 mL of red cells today and 18 mL tomorrow. The four sealed portions shown come from one donation. Each must be available on the day of use. How much additional volume is needed from another donor?",
     "options": [
       "0 mL",
       "6 mL",
@@ -1000,7 +1000,7 @@
     "area": "Blood banking",
     "topic": "Collection history",
     "lessonId": "blood-donation",
-    "stem": "During US donor screening in June 2026, a healthy candidate reports giving birth five weeks earlier. No other restrictions are identified. Which part of the standard federal medical history assessment applies?",
+    "stem": "At US donor screening in June 2026, a healthy candidate reports giving birth five weeks ago. No other restrictions apply. Which federal medical history criterion is relevant?",
     "options": [
       "Pregnancy within the preceding six weeks",
       "A three-month interval for any prior pregnancy",
@@ -1026,7 +1026,7 @@
     "area": "Blood banking",
     "topic": "Medication purpose",
     "lessonId": "blood-deferrals",
-    "stem": "A US donor record mentions antiretroviral medication, with the last dose four months ago. To classify this medication history under the FDA’s May 2023 individual risk guidance, which two missing details most directly determine the applicable deferral category?",
+    "stem": "A US donor last took antiretroviral medication four months ago. Under the FDA’s May 2023 individual risk guidance, which two details determine the deferral category?",
     "options": [
       "Reason for use and route of administration",
       "Course duration and total number of doses",
@@ -1056,7 +1056,7 @@
     "area": "Blood banking",
     "topic": "Interpreting treatment records",
     "lessonId": "blood-phlebotomy",
-    "stem": "A patient undergoing therapeutic phlebotomy for hereditary iron overload has the trends shown. Which conclusion best uses both measurements?",
+    "stem": "A patient with hereditary iron overload is undergoing therapeutic phlebotomy. What do the ferritin and hemoglobin trends indicate about the response?",
     "table": [
       [
         "Test",
@@ -1103,7 +1103,7 @@
     "area": "Blood banking",
     "topic": "Delayed reaction file",
     "lessonId": "blood-reactions",
-    "stem": "A previously transfused adult develops jaundice eight days after receiving RBCs. The pretransfusion antibody screen was negative. Which follow-up pattern most strongly supports delayed immune hemolysis?",
+    "stem": "A previously transfused adult develops jaundice eight days after an RBC transfusion. The pretransfusion antibody screen was negative. Which findings most strongly support delayed immune hemolysis?",
     "options": [
       "Hemoglobin decline with new donor-directed IgG",
       "Stable hemoglobin with isolated thrombocytopenia",
@@ -1137,7 +1137,7 @@
     "area": "Blood banking",
     "topic": "Posttransfusion platelet loss",
     "lessonId": "blood-platelets",
-    "stem": "Seven days after transfusion a patient develops extensive purpura and severe isolated thrombocytopenia. The investigation supports post-transfusion purpura. Which alloantibody is most often implicated?",
+    "stem": "Seven days after transfusion, a patient develops extensive purpura and severe isolated thrombocytopenia. The investigation supports post-transfusion purpura. Which alloantibody is most often implicated?",
     "options": [
       "Anti-HPA-1a",
       "Anti-HPA-1b",
@@ -1175,7 +1175,7 @@
     "area": "Blood banking",
     "topic": "Red cell balance",
     "lessonId": "blood-exchange",
-    "stem": "During a red cell exchange for sickle cell disease the patient’s blood volume stays at 4 L. Hematocrit rises from 25% to 30% despite a decline in HbS. What is the net change in red cell volume?",
+    "stem": "During red cell exchange for sickle cell disease, a patient’s blood volume remains at 4 L. Hematocrit rises from 25% to 30% while HbS decreases. What is the net change in red cell volume?",
     "options": [
       "Gain of 200 mL",
       "Loss of 200 mL",
@@ -1201,7 +1201,7 @@
     "area": "Blood banking",
     "topic": "Interpreting a small increment",
     "lessonId": "blood-pbm",
-    "stem": "Two adults each receive one red cell unit. A reviewer expects an increase of about 10 g/L in a 70 kg nonbleeding adult. Which finding most limits applying this estimate to patient B?",
+    "stem": "Each patient receives one red cell unit. In a 70 kg adult without bleeding, the expected hemoglobin rise is about 10 g/L. Which finding limits use of this estimate for patient B?",
     "options": [
       "B is losing red cells during the observation period",
       "B started with less hemoglobin per unit volume",
@@ -1254,7 +1254,7 @@
     "area": "Blood banking",
     "topic": "CMV risk recognition",
     "lessonId": "blood-neonatal",
-    "stem": "Which record matches the specific premature-infant group highlighted for transfusion-transmitted CMV risk in the US Circular of Information?",
+    "stem": "Which premature infant does the US Circular of Information identify as being at risk for transfusion-transmitted CMV?",
     "options": [
       "Preterm, 950 g at birth, CMV-seronegative mother",
       "Preterm, 950 g at birth, CMV-seropositive mother",
@@ -1280,7 +1280,7 @@
     "area": "Blood banking",
     "topic": "Processing deadline",
     "lessonId": "blood-dating",
-    "stem": "A refrigerated red cell unit has six days left on its original label. An open-system wash record shows entry into the bag at 09:00 Tuesday, completion at 10:00 and relabeling at 11:00. Storage stays at 1–6 °C. Under default US dating, which expiry applies?",
+    "stem": "A red cell unit with six days of shelf life remaining is opened for washing at 09:00 Tuesday. Washing ends at 10:00 and the unit is relabeled at 11:00. It remains at 1–6 °C. Under standard US dating rules, when does it expire?",
     "options": [
       "09:00 Wednesday",
       "10:00 Wednesday",
@@ -1310,7 +1310,7 @@
     "area": "Blood banking",
     "topic": "Independent eligibility criteria",
     "lessonId": "blood-donation",
-    "stem": "A male allogeneic whole blood donor presents nine weeks after a single whole blood donation. He weighs 60 kg and has a regular pulse of 78/min, oral temperature 37.2 °C and hemoglobin 12.8 g/dL. Only hemoglobin is used for his red cell assessment. Which routine US criterion prevents collection?",
+    "stem": "A male allogeneic whole blood donor returns nine weeks after a single whole blood donation. He weighs 60 kg and has a regular pulse of 78/min, oral temperature of 37.2 °C and hemoglobin of 12.8 g/dL. Hemoglobin alone is used to assess red cell status. Which routine US criterion prevents collection?",
     "options": [
       "Hemoglobin value",
       "Time since donation",

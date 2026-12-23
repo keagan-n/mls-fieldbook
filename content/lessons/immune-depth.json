@@ -7,11 +7,11 @@
     "cases": [],
     "sections": [
       {
-        "title": "Who sees the antigen?",
-        "body": "A B cell and a T cell can contribute to the same antibody response while seeing different parts of the original protein. A surface immunoglobulin on the B cell can bind a folded structure. In contrast, a conventional helper T cell recognizes a peptide in the groove of a major histocompatibility complex molecule. In humans these display molecules are called human leukocyte antigens, or HLA.\n\nThat difference matters when a case describes a preserved ability to bind a protein but an impaired response from helper T cells. Recognition at the B-cell surface may be intact. Work forward from that finding and ask whether the cell can process material and display a suitable peptide. Finding a normal number of helper cells would not answer that second question."
+        "title": "How B cells and T cells recognize antigens",
+        "body": "B cells and T cells can recognize different parts of the same protein during an antibody response. A surface immunoglobulin on the B cell can bind a folded structure. In contrast, a conventional helper T cell recognizes a peptide in the groove of a major histocompatibility complex molecule. In humans these display molecules are called human leukocyte antigens, or HLA.\n\nThat difference matters when a case describes a preserved ability to bind a protein but an impaired response from helper T cells. Recognition at the B-cell surface may be intact. Work forward from that finding and ask whether the cell can process material and display a suitable peptide. Finding a normal number of helper cells would not answer that second question."
       },
       {
-        "title": "How a T cell learns which display molecule to recognize",
+        "title": "T-cell selection and MHC recognition",
         "body": "The thymus is where immature T cells develop. Early in development many carry both CD4 and CD8, two surface proteins that help a T-cell receptor interact with a peptide and its display molecule. These display molecules belong to the major histocompatibility complex (MHC). In humans they are also called HLA molecules.\n\nDuring positive selection, a developing T cell needs enough recognition of the body’s own peptide–MHC complexes to receive a survival signal. Cells unable to recognize the available display molecules die. Recognition of class I generally leads toward the CD8 lineage. Recognition of class II generally leads toward the CD4 lineage.\n\nAnother selection process protects the body from excessive self-reactivity. Many cells that recognize self targets too strongly are removed by negative selection. Some develop into regulatory T cells that help restrain immune responses. The surviving population can recognize peptides on the body’s own display molecules while limiting the risk of attacking healthy tissue."
       },
       {
@@ -51,7 +51,7 @@
       }
     ],
     "example": {
-      "prompt": "A B cell binds a protein normally and breaks it into fragments. Its class II grooves retain CLIP. Which interaction is most directly affected?",
+      "prompt": "A B cell binds a protein normally and breaks it into fragments. Its class II grooves retain CLIP. Which interaction between the B cell and a helper T cell is impaired?",
       "solution": "Replacement of CLIP with processed peptide is impaired. Fewer relevant class II complexes are available for the matching CD4 T cell. Early binding by surface immunoglobulin remains possible."
     },
     "recall": {
@@ -85,7 +85,7 @@
       ]
     ],
     "walkthrough": {
-      "prompt": "Three developing T cells encounter self peptides in the thymus. Cell A has no detectable interaction with the available MHC molecules. Cell B has a suitable intermediate interaction with class II. Cell C binds a self peptide–MHC complex very strongly. Which is the best candidate to become an ordinary CD4 helper T cell?",
+      "prompt": "Three developing T cells encounter self peptides in the thymus. Cell A has no detectable interaction with the available MHC molecules. Cell B has a suitable intermediate interaction with class II. Cell C binds a self peptide–MHC complex very strongly. Which is the best candidate to become a conventional CD4 helper T cell?",
       "steps": [
         "Cell A lacks the recognition needed for positive selection. Failure to recognize self MHC would also make it unable to use that display system later.",
         "Cell B receives an appropriate survival signal through class II. This supports development along the CD4 helper pathway.",
@@ -101,12 +101,12 @@
     "cases": [],
     "sections": [
       {
-        "title": "Read the molecule from the tips inward",
-        "body": "An ordinary IgG molecule has two matching heavy chains and two matching light chains. At each tip a variable region from a heavy chain pairs with a variable region from a light chain to form an antigen-binding site. An isolated Fab fragment retains one of those sites. The Fc region comes from the constant portions of the heavy chains and contributes to interactions with immune effector systems.\n\nThe heavy-chain constant region identifies the immunoglobulin class. This leads to two separate questions when comparing antibodies. Do they recognize the same target? Can they recruit the same effector mechanisms? An experiment can preserve one property while changing the other."
+        "title": "Antibody structure and binding sites",
+        "body": "An IgG molecule has two matching heavy chains and two matching light chains. At each tip a variable region from a heavy chain pairs with a variable region from a light chain to form an antigen-binding site. An isolated Fab fragment retains one of those sites. The Fc region comes from the constant portions of the heavy chains and contributes to interactions with immune effector systems.\n\nThe heavy-chain constant region identifies the immunoglobulin class. This leads to two separate questions when comparing antibodies. Do they recognize the same target? Can they recruit the same effector mechanisms? An experiment can preserve one property while changing the other."
       },
       {
-        "title": "What an antibody population looks like on a protein report",
-        "body": "A clone is a family of cells descended from one original cell. Plasma cells from a single clone usually secrete antibodies with the same heavy-chain class and one light-chain type, either kappa or lambda. Many different clones contribute to an ordinary immune response. Even when they all produce IgG, their antibodies can differ in the variable regions that recognize targets.\n\nSerum protein electrophoresis separates proteins according to how they move in an electric field. Many slightly different antibodies spread across a region of the tracing. A rise from many clones is called polyclonal and often looks broad. A large amount of one antibody can produce a narrow peak called a monoclonal spike.\n\nImmunofixation adds information about identity. A restricted band appearing at the same position for one heavy chain and one light chain supports a particular antibody type. The shape and location of the bands matter because healthy serum also contains both heavy and light chains."
+        "title": "Antibody patterns on serum protein electrophoresis",
+        "body": "A clone is a family of cells descended from one original cell. Plasma cells from a single clone usually secrete antibodies with the same heavy-chain class and one light-chain type, either kappa or lambda. Many different clones contribute to a typical immune response. Even when they all produce IgG, their antibodies can differ in the variable regions that recognize targets.\n\nSerum protein electrophoresis separates proteins according to how they move in an electric field. Many slightly different antibodies spread across a region of the tracing. A rise from many clones is called polyclonal and often looks broad. A large amount of one antibody can produce a narrow peak called a monoclonal spike.\n\nImmunofixation adds information about identity. A restricted band appearing at the same position for one heavy chain and one light chain supports a particular antibody type. The shape and location of the bands matter because healthy serum also contains both heavy and light chains."
       },
       {
         "title": "Consider the compartment",
@@ -144,7 +144,7 @@
       }
     ],
     "example": {
-      "prompt": "Two antibodies from one lineage have identical variable sequences. One carries a mu heavy-chain constant region and the other carries gamma. What changed?",
+      "prompt": "Two antibodies from one lineage have identical variable sequences. One carries a mu heavy-chain constant region and the other carries gamma. Which part of the antibody changed, and how does that affect antigen recognition?",
       "solution": "The class changed from IgM to IgG. This supports switching. The constant-region change alone supplies no evidence that the binding site gained affinity."
     },
     "recall": {
@@ -202,11 +202,11 @@
     "cases": [],
     "sections": [
       {
-        "title": "Separate one contact from the whole interaction",
+        "title": "Affinity and avidity",
         "body": "Suppose two antibodies recognize the same repeating surface structure. The first binds more tightly when only one contact is allowed. The second stays associated longer with an intact surface. Both findings can be valid because the experiments ask different questions.\n\nAffinity describes one binding site interacting with its corresponding target. Avidity describes the combined strength of an interaction that can involve several sites. A second contact can keep an antibody near the target even if the first contact breaks. A freed arm may then find a nearby site again. The arrangement of the target matters alongside the structure of the antibody."
       },
       {
-        "title": "Why the word free matters in an occupancy calculation",
+        "title": "Why binding calculations use free ligand",
         "body": "A ligand is a molecule that can attach to a binding site. Imagine a soluble antigen with one relevant attachment point and a population of independent antibody sites. At any instant some antigen molecules are bound and the rest are free. Total antigen concentration is the sum of those two concentrations.\n\nThe occupancy equation uses free antigen because those molecules remain available to bind empty sites. If almost all antigen remains free, the total concentration can be a close approximation. When many molecules are already attached, substituting total antigen makes the available pool look larger than it is and overestimates occupancy.\n\nA second distinction concerns the denominator. The fraction of antibody sites occupied uses all available sites as its denominator. The fraction of antigen captured uses all antigen molecules. The same number of complexes appears in both numerators. The two percentages agree only in special cases."
       },
       {
@@ -288,11 +288,11 @@
     "cases": [],
     "sections": [
       {
-        "title": "Start with the observed injury",
+        "title": "Timing and pattern of tissue injury",
         "body": "Hives immediately after a medication and a blistering rash several days later can both be labeled allergy in a chart. The label alone tells you little about the effector pathway. Reconstruct the sequence of exposure, symptoms and diagnostic findings. Then identify what actually caused the injury.\n\nThe traditional Gell and Coombs scheme describes four mechanisms. Clinical syndromes can involve more than one. Use the scheme to explain the strongest mechanistic evidence in the case. Time of onset helps, but the clock alone cannot demonstrate the presence of any particular antibody."
       },
       {
-        "title": "When an antibody changes what a cell does",
+        "title": "How antibodies alter cell function",
         "body": "A receptor is a protein that receives a signal. An antibody binding a receptor on a cell surface can imitate the normal signal, prevent that signal from arriving or reduce the number of available receptors. In the four-type hypersensitivity framework, these effects belong with type II because the antibody recognizes a target attached to a particular cell.\n\nIn Graves disease, stimulating antibodies bind the receptor for thyroid-stimulating hormone (TSH) on thyroid cells. The thyroid releases more hormone. The pituitary detects the rising hormone level and reduces TSH secretion through negative feedback. Antibody-driven stimulation can continue despite that fall in TSH.\n\nAt the junction between a nerve and muscle, acetylcholine normally binds receptors on the muscle. In one form of myasthenia gravis, antibodies reduce the number or function of these receptors. Complement-mediated injury can contribute as well. The muscle receives a weaker signal, which helps explain weakness that worsens with repeated use."
       },
       {
@@ -382,11 +382,11 @@
     "cases": [],
     "sections": [
       {
-        "title": "Read a newborn screen at the correct level",
+        "title": "What the newborn screen measures",
         "body": "T-cell receptor excision circles, abbreviated TRECs, are small pieces of circular DNA produced during rearrangement of T-cell receptor genes. Their presence in newborn blood provides evidence of newly produced T cells. A very low result raises concern that too few new T cells are entering circulation.\n\nAn abnormal screen demands prompt follow-up under the relevant newborn screening program. It does not identify one particular gene. Severe combined immunodeficiency, or SCID, includes several genetic disorders with marked impairment of T-cell development or function. Other causes of T-cell lymphopenia can also produce abnormal screens."
       },
       {
-        "title": "How a rising T-cell percentage can hide a falling count",
+        "title": "Why an increasing T-cell percentage can mask a falling count",
         "body": "A white cell differential and a lymphocyte subset report use different starting populations. In a blood count, the lymphocyte percentage describes a share of all white cells. In a typical subset report, the CD3-positive percentage describes a share of the lymphocytes. CD3 is a marker used to identify T cells. Always check which population the report uses as its denominator.\n\nTo estimate an absolute T-cell count from these percentages, first find the number of lymphocytes per microliter. Then take the fraction of those lymphocytes that carry CD3. Multiplying the white cell count directly by the T-cell percentage would count some cells outside the lymphocyte population.\n\nA change in other lymphocyte groups can make the T-cell percentage rise even as T-cell numbers fall. In an infant with a low newborn screening result, the absolute number and the expected range for age carry more information about the size of the T-cell population."
       },
       {

@@ -35,7 +35,7 @@
     "lessonId": "urine-sediment",
     "topic": "Broad cast morphology",
     "level": "Challenge",
-    "stem": "A patient with severely reduced kidney function has broad, homogeneous, highly refractile urinary casts with blunt ends and transverse cracks. There are no embedded cells or droplets. Which interpretation best fits?",
+    "stem": "A patient with severely reduced kidney function has broad, homogeneous, highly refractile urinary casts with blunt ends and transverse cracks. There are no embedded cells or droplets. Which type of cast is present, and what does it suggest?",
     "options": [
       "Waxy casts associated with advanced renal disease",
       "Hyaline casts after uncomplicated exercise",
@@ -61,7 +61,7 @@
     "lessonId": "urine-serous",
     "topic": "Discordant effusion classification",
     "level": "Challenge",
-    "stem": "A patient receiving diuretics for heart failure has a pleural protein ratio just above 0.5 but otherwise meets no Light criterion. The laboratory uses a serum minus pleural albumin gradient above 1.2 g/dL as supporting evidence of a misclassified transudate. What follows?",
+    "stem": "A patient receiving diuretics for heart failure has a pleural protein ratio just above 0.5 but otherwise meets no Light criterion. The laboratory uses a serum minus pleural albumin gradient above 1.2 g/dL as supporting evidence of a misclassified transudate. What is the albumin gradient, and how does it affect interpretation of the effusion?",
     "options": [
       "Gradient 1.6 g/dL, supports a cardiac transudate",
       "Gradient 1.6 g/dL, excludes a cardiac contribution",
@@ -101,7 +101,7 @@
     "lessonId": "urine-csf",
     "topic": "CSF blood pigment",
     "level": "Challenge",
-    "stem": "CSF obtained two days after a sudden severe headache has xanthochromic supernatant, persistent erythrocytes across tubes, ordinary protein and normal serum bilirubin. What is the strongest inference about a proposed traumatic collection?",
+    "stem": "CSF obtained two days after a sudden severe headache has xanthochromic supernatant, persistent erythrocytes across tubes, normal CSF protein and serum bilirubin. How well does blood introduced during collection explain the findings?",
     "options": [
       "Blood present before collection deserves urgent consideration",
       "Any erythrocytes introduced during collection immediately produce bilirubin",
@@ -111,7 +111,7 @@
     "why": [
       "Pigment formation after hemorrhage can persist for days. The profile weakens a fresh traumatic explanation without establishing a unique cause.",
       "Fresh blood contamination does not immediately generate this bilirubin pattern.",
-      "An ordinary protein result cannot exclude earlier hemorrhage.",
+      "A normal CSF protein concentration cannot exclude earlier hemorrhage.",
       "Marked systemic hyperbilirubinemia would support this alternative and is absent."
     ],
     "sources": [
@@ -127,7 +127,7 @@
     "lessonId": "urine-special",
     "topic": "Occult blood chemistry",
     "level": "Challenge",
-    "stem": "A training comparison shows that a reducing substance suppresses the color of a guaiac stool assay while an immunochemical assay still detects human hemoglobin in the same material. Which exposure and mechanism fit?",
+    "stem": "A training comparison shows that a reducing substance suppresses the color of a guaiac stool assay while an immunochemical assay still detects human hemoglobin in the same material. Which substance and mechanism explain the difference between the two assays?",
     "options": [
       "Vitamin C suppressing the oxidation reaction",
       "Dietary plant peroxidase consuming human globin",

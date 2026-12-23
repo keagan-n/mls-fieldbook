@@ -39,3 +39,22 @@ contextBridge.exposeInMainWorld('fieldbookDesktop', {
     return () => ipcRenderer.removeListener('fieldbook:menu', listener)
   },
 })
+
+contextBridge.exposeInMainWorld('fieldbookLibrary', {
+  bank: () => ipcRenderer.invoke('fieldbook:library:bank'),
+  image: (id) =>
+    typeof id === 'string' && /^[a-f0-9]{32}$/.test(id)
+      ? ipcRenderer.invoke('fieldbook:library:image', id)
+      : Promise.resolve(null),
+})
+
+if (process.argv.includes('--library-transfer')) {
+  contextBridge.exposeInMainWorld('fieldbookTransfer', {
+    status: () => ipcRenderer.invoke('fieldbook:library:transfer', { op: 'status' }),
+    inspect: (password) => ipcRenderer.invoke('fieldbook:library:transfer', { op: 'import', password }),
+    save: (password, includeBooks) =>
+      ipcRenderer.invoke('fieldbook:library:transfer', { op: 'export', password, includeBooks }),
+    activate: () => ipcRenderer.invoke('fieldbook:library:transfer', { op: 'activate' }),
+    cancel: () => ipcRenderer.invoke('fieldbook:library:transfer', { op: 'cancel' }),
+  })
+}

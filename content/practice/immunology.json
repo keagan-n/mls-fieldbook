@@ -296,7 +296,7 @@
     "area": "Immunology",
     "lessonId": "immune-rheumatic",
     "topic": "Lupus classification domains",
-    "stem": "An eligible patient has no better explanation for the findings below. No other features score. What total follows from the 2019 EULAR/ACR lupus classification rules?",
+    "stem": "An eligible patient has no better explanation for the findings below. No other features score. What is the patient’s score under the 2019 EULAR/ACR classification criteria for lupus?",
     "table": [
       [
         "Finding",
@@ -347,7 +347,7 @@
     "area": "Immunology",
     "lessonId": "immune-rheumatic",
     "topic": "Systemic sclerosis scoring",
-    "stem": "An eligible patient has the features below, without proximal hand thickening or a better explanation. Which score follows from the additive ACR/EULAR systemic sclerosis criteria?",
+    "stem": "An eligible patient has the features below, without proximal hand thickening or a better explanation. What is the patient’s score under the ACR/EULAR classification criteria for systemic sclerosis?",
     "table": [
       [
         "Feature",
@@ -501,7 +501,7 @@
     "why": [
       "The autoantibody domain is capped at 2. Add 1 for IgG above the limit, 1 for compatible histology and 2 for excluding viral hepatitis.",
       "Scoring ANA and smooth muscle antibody separately exceeds the two-point antibody cap.",
-      "IgG is below the higher 1.10-fold cutoff and histology is compatible rather than typical. Neither supplies an extra point.",
+      "IgG is below the higher 1.10-fold cutoff and histology is compatible rather tha typical. Neither supplies an extra point.",
       "IgG above the upper limit earns one point even when it does not exceed 1.10 times that limit."
     ],
     "sources": [
@@ -630,7 +630,7 @@
     "area": "Immunology",
     "lessonId": "immune-signals",
     "topic": "Immunoassay recovery",
-    "stem": "A laboratory checks dilution behavior in a quantitative serum hCG method. The values shown are raw instrument readings. The protocol accepts corrected recoveries of 90–110% relative to neat serum. Which conclusion follows?",
+    "stem": "A laboratory checks dilution behavior in a quantitative serum hCG method. The values shown are raw instrument readings. The protocol accepts corrected recoveries of 90–110% relative to neat serum. Which dilutions meet the recovery criterion?",
     "table": [
       [
         "Preparation",

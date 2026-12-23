@@ -74,6 +74,7 @@ def lessons(browser, url):
         click("Check answer")
         if i < 2:
             click("Next question")
+    expect(ui.button("Continue practice")).to_be_enabled()
     ui.screen("next-lesson", True)
     click("Next lesson")
     expect(p.locator("article h1")).to_contain_text("Filtration")
@@ -189,3 +190,125 @@ def extensions(browser, url):
         "Linked lessons, oxygen and exchange models, band interpretation and saving feedback passed.",
         flush=True,
     )
+
+
+def lesson_exit(browser, url):
+    """Exercise grouped selection, reader detours and cancellation without losing work."""
+    ui = Session(browser, url)
+    page, click = ui.page, ui.click
+    page.set_viewport_size({"width": 760, "height": 650})
+    click("Choose topics")
+    modal = page.get_by_role("dialog")
+    expect(modal.locator(".subject-group")).to_have_count(3)
+    click("Select Glucose and metabolism")
+    expect(ui.button("Use 4 topics")).to_be_enabled()
+    click("Deselect Glucose and metabolism")
+    click("Select Red cells and anemia")
+    click("Cancel")
+    assert not (ui.profile().get("plan") or {}).get("topics")
+    click("Library")
+    expect(page.locator(".subject-group")).to_have_count(7)
+    expect(page.locator(".topic-group")).to_have_count(33)
+    expect(page.locator(".lesson-row")).to_have_count(len(LESSONS))
+    head = page.locator(".subject-heading").first
+    head.click()
+    expect(head).to_have_attribute("aria-expanded", "false")
+    head.click()
+    page.get_by_role("searchbox").fill("Red cell shapes")
+    page.locator(".lesson-row").first.click()
+    page.evaluate("window.scrollTo(0, 1000)")
+    expect(ui.button("Exit lesson")).to_be_in_viewport()
+    page.keyboard.press("Escape")
+    expect(page.get_by_role("searchbox")).to_have_value("Red cell shapes")
+    assert not ui.profile()["read"]
+    page.locator(".lesson-row").first.click()
+    click("Practice this lesson")
+    page.keyboard.press("a")
+    chosen = ui.profile()["session"]
+    page.keyboard.press("Escape")
+    expect(modal).to_contain_text("unchecked choice")
+    page.keyboard.press("Escape")
+    expect(modal).not_to_be_visible()
+    assert ui.profile()["session"] == chosen
+    click("Check answer")
+    click("Read lesson", False)
+    page.keyboard.press("Escape")
+    expect(page.locator(".feedback")).to_be_visible()
+    click("Next question")
+    click("End lesson practice")
+    click("Keep practicing")
+    click("Save & exit")
+    click("End lesson practice")
+    modal.get_by_role("button", name="End lesson practice", exact=True).click()
+    expect(ui.button("Start practice")).to_be_visible()
+    assert len(ui.profile()["log"]) == 1
+    click("Start practice")
+    click("Save & exit")
+    paused = ui.profile()["session"]
+    click("Library")
+    page.locator(".lesson-row").first.click()
+    click("Exit lesson")
+    expect(page.locator(".library")).to_be_visible()
+    assert ui.profile()["session"] == paused
+    page.reload(wait_until="networkidle")
+    assert ui.profile()["session"] == paused
+    ui.close()
+    print(
+        "Lesson groups, exit, cancellation, checked history and paused sessions passed.",
+        flush=True,
+    )
+
+
+def library_transfer(browser, url):
+    """Exercise both local library dialogs with a disposable native bridge."""
+    ui = Session(browser, url)
+    page = ui.page
+    page.set_viewport_size({"width": 760, "height": 630})
+    ui.click("Progress")
+    expect(ui.button("Import library")).to_have_count(0)
+    page.add_init_script("""(() => {
+      const raw=JSON.stringify({version:1,items:[{
+        id:'LX'+'9'.repeat(20),lessonId:'chem-glucose',stem:'Sample?',
+        options:['A','B','C','D'],explanation:'Sample answer.'
+      }],figures:{}})
+      window.fieldbookTransfer={
+        status:async()=>({count:2,legacy:true}),
+        inspect:async pw=>pw==='bad-password'?{error:true}:{raw,count:1,books:0,images:0},
+        cancel:async()=>({ok:true}),
+        activate:async()=>{sessionStorage.setItem('ready','yes');return {ok:true}},
+        save:async (_,includeBooks)=>({ok:true,count:2,images:1,books:includeBooks?3:0})
+      }
+    })()""")
+    page.reload(wait_until="networkidle")
+    ui.click("Progress")
+    ui.click("Export library")
+    popup = page.get_by_role("dialog")
+    expect(popup.get_by_role("checkbox")).not_to_be_checked()
+    ui.screen("transfer-export")
+    popup.get_by_label("New password").fill("sample test password")
+    popup.get_by_label("Confirm password").fill("mismatch sample")
+    ui.click("Choose save location")
+    expect(popup.get_by_role("alert")).to_contain_text("do not match")
+    popup.get_by_label("Confirm password").fill("sample test password")
+    ui.click("Choose save location")
+    expect(page.get_by_text("Encrypted library exported.", exact=False)).to_be_visible()
+    ui.click("Import library")
+    ui.screen("transfer-import")
+    popup.get_by_label("Library password").fill("bad-password")
+    ui.click("Choose library file")
+    expect(popup.get_by_role("alert")).to_contain_text("Import failed")
+    popup.get_by_label("Library password").fill("sample test password")
+    ui.click("Choose library file")
+    expect(popup).to_contain_text("Use this library?")
+    ui.screen("transfer-preview")
+    ui.click("Cancel")
+    assert not page.evaluate("sessionStorage.getItem('ready')")
+    ui.click("Import library")
+    popup.get_by_label("Library password").fill("sample test password")
+    ui.click("Choose library file")
+    ui.click("Use library and reload")
+    ui.button("Start practice").first.wait_for()
+    assert page.evaluate("sessionStorage.getItem('ready')") == "yes"
+    assert "sample test password" not in page.evaluate("JSON.stringify(localStorage)")
+    ui.close()
+    print("Library import, cancel, failure, activation and export passed.", flush=True)

@@ -1,5 +1,5 @@
 import { createRoot } from 'react-dom/client'
-import { App } from './shell/App'
+import { loadLocalLibrary } from './platform/localLibrary'
 import '@fontsource-variable/dm-sans/index.css'
 import './styles/base.css'
 import './styles/controls.css'
@@ -12,4 +12,9 @@ import './styles/study.css'
 import './styles/topics.css'
 import './styles/reading.css'
 
-createRoot(document.getElementById('root')!).render(<App />)
+async function mount() {
+  await loadLocalLibrary()
+  const { App } = await import('./shell/App')
+  createRoot(document.getElementById('root')!).render(<App />)
+}
+void mount()

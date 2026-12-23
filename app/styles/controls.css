@@ -174,3 +174,32 @@ h2.section-title {
 .empty .primary {
   width: auto;
 }
+
+button.text:disabled,
+button.text:disabled:hover {
+  color: #746f82;
+  text-decoration: none;
+  background: transparent;
+}
+dialog .close {
+  display: grid;
+  place-items: center;
+  height: 36px;
+  width: 36px;
+}
+dialog .row:has(> .primary) {
+  flex-wrap: wrap;
+}
+dialog .topic-confirm.row {
+  justify-content: flex-end;
+}
+body > #root > [role='alert'] {
+  text-align: left;
+  padding: 14px max(5%, calc((100vw - 1120px) / 2));
+  line-height: 1.5;
+}
+@media (prefers-reduced-motion: reduce) {
+  button {
+    transition: none;
+  }
+}

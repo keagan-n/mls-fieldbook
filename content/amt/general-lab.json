@@ -135,7 +135,7 @@
     "lessonId": "ops-identity",
     "topic": "Timed test request",
     "level": "Application",
-    "stem": "A two-hour glucose tolerance order and specimen share verified patient identifiers. The clinic recorded the challenge time, but the collection time is absent. Which information most directly establishes whether the sample represents the requested time point?",
+    "stem": "The time of the glucose challenge is recorded. Which time in the laboratory record determines whether a specimen was collected at the requested two-hour interval?",
     "options": [
       "The documented time of blood collection",
       "The time of arrival in central receiving",
@@ -143,7 +143,7 @@
       "The time the final report was released"
     ],
     "why": [
-      "The interval runs from the challenge to specimen collection. Seek the actual documented collection time under policy.",
+      "The two-hour interval runs from the glucose challenge to blood collection. Transport and analysis occur later.",
       "Transport can add an unknown delay.",
       "The testing time includes both transport and processing delays.",
       "Release can occur much later than collection."
@@ -382,7 +382,7 @@
     "lessonId": "ops-collection",
     "topic": "Venous tube sequence",
     "level": "Foundation",
-    "stem": "Only serum with clot activator, heparin and EDTA tubes are required for a routine evacuated venous collection. Which sequence follows their usual relative order?",
+    "stem": "Only serum with clot activator, heparin and EDTA tubes are required for a routine evacuated venous collection. In what order should these three tubes be collected?",
     "options": [
       "Serum, heparin, EDTA",
       "Serum, EDTA, heparin",
@@ -564,7 +564,7 @@
     "lessonId": "ops-safety",
     "topic": "Chemical storage information",
     "level": "Foundation",
-    "stem": "The receiving section needs the manufacturer’s recommended conditions for storing a chemical reagent. Which SDS section most directly answers this question?",
+    "stem": "The receiving section needs the manufacturer’s recommended conditions for storing a chemical reagent. Which section of the safety data sheet lists storage conditions?",
     "options": [
       "Section 7",
       "Section 4",
@@ -616,7 +616,7 @@
     "lessonId": "ops-waiver",
     "topic": "Patient population limits",
     "level": "Application",
-    "stem": "A waived meter is authorized for use at hematocrits from 25% through 55%. The site holds only a Certificate of Waiver. A patient’s current hematocrit is 21%. What is the best interpretation?",
+    "stem": "A waived meter is authorized for use at hematocrits from 25% through 55%. The site holds only a Certificate of Waiver. A patient’s current hematocrit is 21%. How does the patient’s hematocrit affect use of this meter?",
     "options": [
       "The specimen is outside the authorized use",
       "The low hematocrit changes only the units",
@@ -1018,7 +1018,7 @@
     "lessonId": "ops-management",
     "topic": "Assessing an identification change",
     "level": "Application",
-    "stem": "A laboratory introduces a new two-identifier policy. Which observation most directly measures whether staff apply it during collections?",
+    "stem": "A laboratory introduces a new two-identifier policy. Which measure would show whether staff use two identifiers during specimen collection?",
     "options": [
       "Fraction of observed collections with both checks",
       "Percentage of staff attending the launch session",
@@ -1100,7 +1100,7 @@
     "lessonId": "ops-curves",
     "topic": "Dilution factor and release limit",
     "level": "Application",
-    "stem": "The validated measuring interval is 5–100 mg/L. A specimen measured after a validated fourfold dilution gives 80 mg/L. The instrument does not adjust for dilution. What original concentration follows if the laboratory permits reporting that dilution?",
+    "stem": "The validated measuring interval is 5–100 mg/L. A specimen measured after a validated fourfold dilution gives 80 mg/L. The instrument does not adjust for dilution. If this dilution is within the laboratory’s reporting policy, what was the original concentration?",
     "options": [
       "320 mg/L",
       "80 mg/L",
@@ -1126,7 +1126,7 @@
     "lessonId": "ops-optics",
     "topic": "Detector geometry",
     "level": "Foundation",
-    "stem": "A particle-measuring instrument places its detector perpendicular to the incident beam. It measures elastic scattering at the original wavelength. Which optical method fits?",
+    "stem": "A particle-measuring instrument places its detector perpendicular to the incident beam. It measures elastic scattering at the original wavelength. Which optical method measures light in this way?",
     "options": [
       "Nephelometry",
       "Direct turbidimetry",

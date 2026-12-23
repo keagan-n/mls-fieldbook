@@ -4,11 +4,11 @@
     "area": "Chemistry",
     "lessonId": "chem-glucose",
     "topic": "Glucose challenge",
-    "stem": "An asymptomatic nonpregnant adult completes valid 75 g oral glucose challenges on separate days. Using ADA criteria, what classification do the paired results support?",
+    "stem": "An asymptomatic, nonpregnant adult completes two 75-g oral glucose tolerance tests on separate days. How should these results be classified by ADA criteria?",
     "options": [
       "Diabetes confirmed by the two-hour measurements",
       "Impaired glucose tolerance only",
-      "Diabetes remains unconfirmed until fasting glucose reaches 126",
+      "Diabetes remains unconfirmed until fasting glucose reaches 126 mg/dL",
       "Normal tolerance because each glucose falls after one hour"
     ],
     "why": [
@@ -51,7 +51,7 @@
     "area": "Chemistry",
     "lessonId": "chem-glucose",
     "topic": "Diagnostic confirmation",
-    "stem": "A nonpregnant adult with polyuria, polydipsia and unexplained weight loss has random venous plasma glucose 224 mg/dL. Laboratory HbA1c is 6.3%. Which interpretation follows ADA diagnostic criteria?",
+    "stem": "A nonpregnant adult with polyuria, polydipsia and unexplained weight loss has a random venous plasma glucose of 224 mg/dL. Laboratory HbA1c is 6.3%. Which interpretation follows ADA diagnostic criteria?",
     "options": [
       "Symptoms and random glucose meet criteria.",
       "Only prediabetes is supported because HbA1c is below 6.5%.",
@@ -76,7 +76,7 @@
     "area": "Chemistry",
     "lessonId": "chem-glucose",
     "topic": "Iron and glycation",
-    "stem": "HbA1c and fructosamine both decline following correction of severe iron deficiency. Serial glucose profiles remain essentially unchanged. Which interpretation best addresses both markers?",
+    "stem": "HbA1c and fructosamine both decline following correction of severe iron deficiency. Serial glucose profiles remain essentially unchanged. Why might both markers decline despite stable glucose concentrations?",
     "options": [
       "Iron status can influence both measurements despite unchanged glucose.",
       "The fructosamine change establishes improved glucose control.",
@@ -101,7 +101,7 @@
     "area": "Chemistry",
     "lessonId": "chem-glucose",
     "topic": "Ketone criteria",
-    "stem": "An adult with established diabetes taking an SGLT2 inhibitor has nausea after restricted food intake. Under the 2024 adult consensus, which classification is supported by the panel?",
+    "stem": "An adult with established diabetes taking an SGLT2 inhibitor has nausea after restricted food intake. How should these findings be classified under the 2024 adult consensus criteria?",
     "options": [
       "Euglycemic diabetic ketoacidosis",
       "Ketosis without metabolic acidosis",
@@ -148,7 +148,7 @@
     "area": "Chemistry",
     "lessonId": "chem-glucose",
     "topic": "Insulin source",
-    "stem": "During laboratory-confirmed hypoglycemia, insulin is markedly increased and C-peptide suppressed. The insulin method detects the insulin preparation under investigation. Renal function is normal. Which source best explains this pairing?",
+    "stem": "During laboratory-confirmed hypoglycemia, insulin is markedly increased and C-peptide suppressed. The insulin method detects the insulin preparation under investigation. Renal function is normal. What is the most likely source of the excess insulin?",
     "options": [
       "Administered insulin",
       "Insulin-secreting islet tumor",
@@ -173,7 +173,7 @@
     "area": "Chemistry",
     "lessonId": "chem-acid",
     "topic": "Respiratory adaptation",
-    "stem": "PaCO₂ rises from a documented baseline of 40 to 60 mm Hg and stays elevated for a week. Baseline bicarbonate was 24 mmol/L. Use increases of 1 acutely and 3.5 chronically per 10 mm Hg. Which follow-up bicarbonate most closely fits uncomplicated adaptation?",
+    "stem": "PaCO₂ rises from 40 to 60 mm Hg and remains elevated for a week. Baseline bicarbonate was 24 mmol/L. For each 10 mm Hg rise in PaCO₂, assume bicarbonate rises by 1 mmol/L acutely and 3.5 mmol/L chronically. What bicarbonate concentration is expected after one week of uncomplicated compensation?",
     "options": [
       "31 mmol/L",
       "26 mmol/L",
@@ -198,7 +198,7 @@
     "area": "Chemistry",
     "lessonId": "chem-acid",
     "topic": "Chloride-responsive alkalosis",
-    "stem": "An adult has alkalemia with high bicarbonate and uncertain medication history. Kidney function is preserved. Which historical clue best fits the spot urine pattern before any replacement fluids?",
+    "stem": "An adult has alkalemia with high bicarbonate and uncertain medication history. Kidney function is preserved. Which history would explain these spot urine results obtained before fluid replacement?",
     "options": [
       "Prolonged gastric fluid losses",
       "Active loop diuretic effect at sampling",
@@ -245,7 +245,7 @@
     "area": "Chemistry",
     "lessonId": "chem-acid",
     "topic": "Urinary ammonium estimate",
-    "stem": "A patient with normal-gap metabolic acidosis has preserved filtration, adequate distal sodium delivery and no important unmeasured urinary organic anions. Which calculation and mechanism best fit?",
+    "stem": "A patient with normal-gap metabolic acidosis has preserved filtration, adequate distal sodium delivery and no important unmeasured urinary organic anions. What is the urine anion gap, and what does it suggest about ammonium excretion?",
     "options": [
       "−34 mmol/L, compatible with increased ammonium chloride excretion",
       "−34 mmol/L, indicating impaired ammonium excretion",
@@ -288,7 +288,7 @@
     "area": "Chemistry",
     "lessonId": "chem-acid",
     "topic": "Combined bicarbonate losses",
-    "stem": "After several days of diarrhea, a new high-gap process develops. Assume normal albumin. Using the patient’s baseline, which interpretation best fits the change?",
+    "stem": "After several days of diarrhea, a new high-gap process develops. Assume normal albumin. How do the changes in bicarbonate and anion gap from baseline help identify the acid–base disorders present?",
     "options": [
       "A second normal-gap acidosis accompanies the gap increase.",
       "Isolated high-gap acidosis accounts for the entire fall.",
@@ -335,7 +335,7 @@
     "area": "Chemistry",
     "lessonId": "chem-acid",
     "topic": "Internal consistency",
-    "stem": "Two entries were transcribed from different blood gas printouts. Use pH = 6.10 + log₁₀[HCO₃⁻ ÷ (0.03 × PaCO₂)]. Which row requires a transcription or pairing check before physiologic interpretation?",
+    "stem": "Two entries were transcribed from different blood gas printouts. Use pH = 6.10 + log₁₀[HCO₃⁻ ÷ (0.03 × PaCO₂)]. Which row contains values that are inconsistent with the equation?",
     "options": [
       "Only row B",
       "Only row A",
@@ -380,7 +380,7 @@
     "area": "Chemistry",
     "lessonId": "chem-kidney",
     "topic": "CKD classification",
-    "stem": "Three outpatient evaluations over five months show stable kidney function. Which pair captures both the filtration and albumin categories under the NKF classification?",
+    "stem": "Three outpatient evaluations over five months show stable kidney function. What are the patient’s NKF categories for GFR and albuminuria?",
     "options": [
       "G3b and A2",
       "G3a and A2",
@@ -425,7 +425,7 @@
     "area": "Chemistry",
     "lessonId": "chem-kidney",
     "topic": "Nonsteady filtration markers",
-    "stem": "Creatinine doubles over 18 hours after sustained hypotension. A report automatically prints eGFR 46 mL/min/1.73 m². Why should the value be qualified?",
+    "stem": "Creatinine doubles over 18 hours after sustained hypotension. The laboratory automatically reports an eGFR of 46 mL/min/1.73 m². Why may this estimate be unreliable?",
     "options": [
       "The marker has not equilibrated to the changing filtration rate.",
       "The current value establishes chronic G3a disease.",
@@ -450,7 +450,7 @@
     "area": "Chemistry",
     "lessonId": "chem-kidney",
     "topic": "Cystatin C confounding",
-    "stem": "After starting high-dose glucocorticoids, an adult has rising cystatin C but stable creatinine and urine output. Which limitation should be investigated before attributing the entire difference to filtration loss?",
+    "stem": "After starting high-dose glucocorticoids, an adult has rising cystatin C but stable creatinine and urine output. How could the medication affect the relationship between cystatin C and GFR?",
     "options": [
       "Steroids can increase cystatin C independently of GFR.",
       "Steroids necessarily lower cystatin C.",
@@ -522,7 +522,7 @@
     "area": "Chemistry",
     "lessonId": "chem-kidney",
     "topic": "Spurious osmolality gap",
-    "stem": "Two paired sodium results differ markedly in a lipemic specimen. All other formula terms sum to 14 mOsm/kg. Using measured osmolality minus (2 × sodium + 14), what explains the apparent gap?",
+    "stem": "Two methods give markedly different sodium results for the same lipemic specimen. All other formula terms sum to 14 mOsm/kg. Using measured osmolality minus (2 × sodium + 14), what explains the apparent gap?",
     "options": [
       "Indirect ISE inflates the gap by 26 mOsm/kg.",
       "An unmeasured osmole of 13 mOsm/kg is required.",
@@ -569,7 +569,7 @@
     "area": "Chemistry",
     "lessonId": "chem-cardiac",
     "topic": "Troponin decision limits",
-    "stem": "Two adults have identical single hs-cTnI values. The service has validated sex-specific upper limits. Which interpretation is valid before serial testing?",
+    "stem": "Two adults have identical initial hs-cTnI results. The laboratory has validated sex-specific upper reference limits. How do the initial values compare with these limits?",
     "options": [
       "Only patient A exceeds the applicable injury threshold.",
       "Both meet myocardial infarction criteria.",
@@ -611,7 +611,7 @@
     "area": "Chemistry",
     "lessonId": "chem-cardiac",
     "topic": "Early cardiac sampling",
-    "stem": "Chest pressure began 35 minutes before collection. The hs-cTn result is below the quantitation limit. The validated single-sample pathway requires symptom onset more than two hours before testing. What limits use of the pathway?",
+    "stem": "Chest pressure began 35 minutes before collection. The hs-cTn result is below the quantitation limit. The validated single-sample pathway requires symptom onset more than two hours before testing. Why is the single-sample pathway unsuitable in this case?",
     "options": [
       "Insufficient time may have elapsed for troponin release to be detectable.",
       "Below quantitation guarantees no analyte is present.",
@@ -636,7 +636,7 @@
     "area": "Chemistry",
     "lessonId": "chem-cardiac",
     "topic": "Comparing troponin methods",
-    "stem": "A laboratory transitions to a different manufacturer’s hs-cTnI assay between two samples. Both report ng/L. A software rule automatically applies the old assay’s absolute delta threshold. What must be verified first?",
+    "stem": "Between two specimen collections, the laboratory switches to another manufacturer’s hs-cTnI assay. Both assays report results in ng/L. A software rule automatically applies the old assay’s absolute delta threshold. What must be verified first?",
     "options": [
       "Comparability and validation of the delta across the method transition",
       "That both results exceed the higher 99th percentile",
@@ -661,7 +661,7 @@
     "area": "Chemistry",
     "lessonId": "chem-cardiac",
     "topic": "Fasting triglycerides",
-    "stem": "A clinic is evaluating persistent triglyceride elevation. The first result followed lunch. Two subsequent fasting samples, three weeks apart, were obtained after twelve weeks of stable therapy and lifestyle intervention. What remains supported by the fasting results?",
+    "stem": "A clinic is evaluating persistent triglyceride elevation. The first result followed lunch. Two subsequent fasting samples, three weeks apart, were obtained after twelve weeks of stable therapy and lifestyle intervention. How should the triglyceride elevation be classified from the fasting results?",
     "options": [
       "Persistent severe hypertriglyceridemia",
       "Only the nonfasting result is severe.",
@@ -712,9 +712,9 @@
       "Increases by approximately 29%"
     ],
     "why": [
-      "With constant cargo the ratio of new to old cargo per particle is 140 ÷ 100 = 1.40.",
+      "Non-HDL cholesterol is unchanged. Dividing that amount among fewer particles increases the cholesterol per particle by a factor of 140 ÷ 100 = 1.40, or 40%.",
       "That is the relative decline in apoB itself, not the reciprocal cargo ratio.",
-      "Equal total cargo distributed over fewer particles raises the average.",
+      "If the amount of cholesterol stays constant while particle number falls, each particle carries more cholesterol on average.",
       "The original particle count is the numerator in the reciprocal comparison. Use 140 ÷ 100, not 40 ÷ 140."
     ],
     "sources": [
@@ -729,7 +729,7 @@
     "area": "Chemistry",
     "lessonId": "chem-calcium",
     "topic": "Calcium clearance",
-    "stem": "A young adult with lifelong mild hypercalcemia has nonsuppressed PTH and preserved filtration. No thiazide exposure or vitamin D deficiency is present. Use (urine Ca × serum creatinine)/(serum Ca × urine creatinine). Which pattern merits investigation?",
+    "stem": "A young adult with lifelong mild hypercalcemia has nonsuppressed PTH and preserved filtration. No thiazide exposure or vitamin D deficiency is present. Use (urine Ca × serum creatinine)/(serum Ca × urine creatinine). What is the calcium-to-creatinine clearance ratio, and which disorder does it suggest?",
     "options": [
       "0.005, favoring familial hypocalciuria",
       "A ratio near 0.05 favoring primary hyperparathyroidism",
@@ -775,7 +775,7 @@
     "area": "Chemistry",
     "lessonId": "chem-calcium",
     "topic": "Low total calcium",
-    "stem": "A patient with severe hypoalbuminemia has low total calcium. The ionized measurement is properly collected at the patient's actual pH. What does the pattern support?",
+    "stem": "A patient with severe hypoalbuminemia has low total calcium. Ionized calcium was measured at the patient’s actual pH in a correctly collected specimen. How does the albumin concentration help explain the calcium results?",
     "options": [
       "Reduced protein-bound calcium with preserved ionized calcium",
       "Confirmed ionized hypocalcemia requiring a higher corrected total",
@@ -822,7 +822,7 @@
     "area": "Chemistry",
     "lessonId": "chem-calcium",
     "topic": "Adrenal localization",
-    "stem": "A validated stimulation study confirms cortisol deficiency. Pretreatment ACTH is 154 pg/mL with an upper reference limit of 60. Which localization and additional assessment best fit?",
+    "stem": "A validated stimulation study confirms cortisol deficiency. Pretreatment ACTH is 154 pg/mL (upper reference limit 60 pg/mL). Which interpretation and follow-up assessment are most appropriate?",
     "options": [
       "Primary adrenal insufficiency, assess renin and aldosterone",
       "Pituitary failure, assess autonomous cortisol secretion",
@@ -847,7 +847,7 @@
     "area": "Chemistry",
     "lessonId": "chem-calcium",
     "topic": "Cortisol screening in pregnancy",
-    "stem": "A pregnant patient has progressive features concerning for pathologic cortisol excess. Which initial method does the Endocrine Society favor in this setting, with pregnancy-specific interpretation?",
+    "stem": "A pregnant patient has progressive features concerning for pathologic cortisol excess. Which initial test does the Endocrine Society recommend during pregnancy, using pregnancy-specific interpretation?",
     "options": [
       "Two 24-hour urinary free cortisol tests",
       "Overnight low-dose dexamethasone suppression",
@@ -872,7 +872,7 @@
     "area": "Chemistry",
     "lessonId": "chem-calcium",
     "topic": "Metanephrine strategy",
-    "stem": "A symptomatic outpatient cannot tolerate supine phlebotomy, but a complete timed urine collection is feasible. Which alternative preserves an accepted initial biochemical approach to suspected pheochromocytoma?",
+    "stem": "A symptomatic outpatient cannot tolerate supine phlebotomy, but a complete timed urine collection is feasible. Which alternative is an accepted initial test for suspected pheochromocytoma?",
     "options": [
       "Twenty-four-hour urinary fractionated metanephrines",
       "Spot urinary total catecholamines after exertion",
@@ -897,7 +897,7 @@
     "area": "Chemistry",
     "lessonId": "chem-pituitary",
     "topic": "Thyroid feedback",
-    "stem": "An ambulatory adult without pituitary disease has elevated TSH on two occasions but free T4 remains within range. Acute illness and assay interference have been excluded. Which biochemical category fits?",
+    "stem": "An ambulatory adult without pituitary disease has elevated TSH on two occasions but free T4 remains within range. Acute illness and assay interference have been excluded. Which thyroid disorder is most consistent with these findings?",
     "options": [
       "Subclinical hypothyroidism",
       "Overt primary hypothyroidism",
@@ -922,7 +922,7 @@
     "area": "Chemistry",
     "lessonId": "chem-pituitary",
     "topic": "Antibody interference",
-    "stem": "A clinically euthyroid patient has discordant TSH results. Biotin exposure is excluded. What best explains the laboratory experiment?",
+    "stem": "A clinically euthyroid patient has discordant TSH results. Biotin exposure is excluded. What explains the difference between the TSH assays?",
     "options": [
       "Method-dependent antibody interference in assay A",
       "A transient fall in physiologic TSH secretion",
@@ -964,7 +964,7 @@
     "area": "Chemistry",
     "lessonId": "chem-pituitary",
     "topic": "Binding protein effects",
-    "stem": "A symptomatic man has repeatedly borderline-low morning total testosterone and substantially reduced SHBG. What measurement best separates altered binding from true reduction in available free hormone?",
+    "stem": "A symptomatic man has repeatedly borderline-low morning total testosterone and substantially reduced SHBG. Which measurement would determine whether free testosterone is also low?",
     "options": [
       "Free testosterone by equilibrium dialysis or a validated calculation",
       "Repeat total testosterone without assessing binding",
@@ -989,7 +989,7 @@
     "area": "Chemistry",
     "lessonId": "chem-pituitary",
     "topic": "Secondary gonadal dysfunction",
-    "stem": "A patient has unequivocally low morning testosterone confirmed twice and normal SHBG. Both gonadotropins are near the lower limits of normal. Why is a reference-range LH potentially abnormal here?",
+    "stem": "A patient has unequivocally low morning testosterone confirmed twice and normal SHBG. Both gonadotropins are near the lower limits of normal. Why is an LH concentration within the reference interval unexpected in this patient?",
     "options": [
       "The expected compensatory increase is missing, suggesting central dysfunction.",
       "The concentration proves primary Leydig cell failure.",
@@ -1014,7 +1014,7 @@
     "area": "Chemistry",
     "lessonId": "chem-pituitary",
     "topic": "Prolactin differential",
-    "stem": "A patient with galactorrhea has a moderate prolactin elevation and normal renal function. No dopamine antagonist is used. Which additional laboratory pattern suggests a recognized secondary explanation before a prolactinoma is assumed?",
+    "stem": "A patient with galactorrhea has a moderate prolactin elevation and normal renal function. No dopamine antagonist is used. Which additional results suggest a secondary cause of hyperprolactinemia?",
     "options": [
       "High TSH and low free T4",
       "Suppressed TSH with high free T4",
@@ -1043,7 +1043,7 @@
     "area": "Chemistry",
     "lessonId": "chem-hepatic",
     "topic": "Biliary localization",
-    "stem": "A patient with jaundice has a markedly cholestatic enzyme profile. A hepatobiliary source is supported by high GGT. Which investigation most directly distinguishes a dilated extrahepatic biliary tree from a nondilated pattern?",
+    "stem": "A patient with jaundice has a markedly cholestatic enzyme profile. A hepatobiliary source is supported by high GGT. Which study would show whether the extrahepatic bile ducts are dilated?",
     "options": [
       "Abdominal ultrasound",
       "Repeat GGT activity",
@@ -1068,7 +1068,7 @@
     "area": "Chemistry",
     "lessonId": "chem-hepatic",
     "topic": "Aminotransferase source",
-    "stem": "An athlete has marked muscle soreness after unusually strenuous exercise. Which limitation matters most when interpreting the AST-to-ALT ratio?",
+    "stem": "An athlete has marked muscle soreness after unusually strenuous exercise. How could the recent exercise affect interpretation of the AST-to-ALT ratio?",
     "options": [
       "Skeletal muscle can contribute substantially to AST.",
       "A ratio above two establishes alcohol-associated hepatitis.",
@@ -1125,7 +1125,7 @@
     "area": "Chemistry",
     "lessonId": "chem-hepatic",
     "topic": "Bilirubin conjugation",
-    "stem": "Recurrent mild isolated unconjugated hyperbilirubinemia is documented with stable hemoglobin, normal LDH and reticulocytes, and no biochemical evidence of hemolysis. Which molecular target addresses an inherited conjugation disorder?",
+    "stem": "Recurrent mild isolated unconjugated hyperbilirubinemia is documented with stable hemoglobin, normal LDH and reticulocytes, and no biochemical evidence of hemolysis. Which gene is associated with an inherited defect in bilirubin conjugation?",
     "options": [
       "UGT1A1",
       "HBA1 and HBA2",
@@ -1154,7 +1154,7 @@
     "area": "Chemistry",
     "lessonId": "chem-hepatic",
     "topic": "Pancreatic imaging",
-    "stem": "An adult has characteristic acute pancreatic pain, normal amylase and lipase 1.4 times its upper limit. Imaging demonstrates characteristic acute pancreatitis. How do these observations count toward diagnostic criteria?",
+    "stem": "An adult has pain typical of acute pancreatitis, normal amylase and lipase 1.4 times the upper reference limit. Imaging is consistent with acute pancreatitis. Which diagnostic criteria are met?",
     "options": [
       "Pain and imaging fulfill two independent categories.",
       "Only one criterion counts because imaging requires high lipase.",
@@ -1179,7 +1179,7 @@
     "area": "Chemistry",
     "lessonId": "chem-hepatic",
     "topic": "Lipase kinetics",
-    "stem": "An initial lipase result was normal 90 minutes after characteristic pain began. A sample the next morning measured five times the upper limit. Both runs passed QC. Which explanation best reconciles the timing?",
+    "stem": "An initial lipase result was normal 90 minutes after characteristic pain began. The next morning, lipase was five times the upper reference limit. Quality control was acceptable on both runs. Why might the initial result have been normal?",
     "options": [
       "The initial draw preceded the usual measurable enzyme rise.",
       "The later high value must be an analytical error.",
@@ -1229,7 +1229,7 @@
     "area": "Chemistry",
     "lessonId": "chem-protein",
     "topic": "Monoclonal gammopathy",
-    "stem": "A clinician equates a small IgG monoclonal component with active multiple myeloma. Which missing distinction is central to assessing the significance of the band?",
+    "stem": "Serum electrophoresis shows a small monoclonal IgG component. What additional findings are needed to assess whether the patient has active multiple myeloma?",
     "options": [
       "Clonal marrow burden and myeloma-defining findings",
       "Whether the peak lies in beta or gamma alone",
@@ -1254,7 +1254,7 @@
     "area": "Chemistry",
     "lessonId": "chem-protein",
     "topic": "Total versus restricted protein",
-    "stem": "The same method quantifies a confirmed IgG monoclonal peak and the entire gamma region over time. The peak is completely contained within that region. How did the remaining gamma protein change?",
+    "stem": "The same method quantifies a confirmed IgG monoclonal peak and the entire gamma region over time. The peak is completely contained within that region. How did the concentration of gamma proteins outside the monoclonal peak change?",
     "options": [
       "It fell by 0.7 g/dL.",
       "It fell by 0.1 g/dL.",
@@ -1296,7 +1296,7 @@
     "area": "Chemistry",
     "lessonId": "chem-protein",
     "topic": "Iron binding capacity",
-    "stem": "Two microcytic patients have identical serum iron but different storage and transport profiles. Which pairing of calculated transferrin saturation and interpretation fits?",
+    "stem": "Two patients with microcytosis have the same serum iron concentration. What is each patient’s transferrin saturation, and which patient has stronger evidence of depleted iron stores?",
     "options": [
       "A 8% and B 20%, with stronger evidence for absolute depletion in A",
       "A 20% and B 8%, with stronger depletion in B",
@@ -1377,7 +1377,7 @@
     "area": "Chemistry",
     "lessonId": "chem-toxicology",
     "topic": "Ketosis and osmolality",
-    "stem": "After ingestion of an unidentified solvent, an adult has a large osmolality gap, positive serum ketones, normal glucose, pH 7.39, bicarbonate 24 mmol/L and an anion gap of 10 mmol/L. Which candidate classically produces ketosis without substantial metabolic acidosis?",
+    "stem": "After ingestion of an unidentified solvent, an adult has a large osmolality gap, positive serum ketones, normal glucose, pH 7.39, bicarbonate 24 mmol/L and an anion gap of 10 mmol/L. Which solvent typically causes ketosis without substantial metabolic acidosis?",
     "options": [
       "Isopropanol",
       "Ethylene glycol as the source of the ketones",
@@ -1402,7 +1402,7 @@
     "area": "Chemistry",
     "lessonId": "chem-toxicology",
     "topic": "Infusion-associated osmoles",
-    "stem": "A hospitalized patient develops a large osmolality gap after prolonged infusion of a medication formulated with propylene glycol. Ethanol, methanol and ethylene glycol assays are negative. What should the laboratory check before calling the gap unexplained?",
+    "stem": "A hospitalized patient develops a large osmolality gap after prolonged infusion of a medication formulated with propylene glycol. Ethanol, methanol and ethylene glycol assays are negative. What should the laboratory verify before concluding that the gap is unexplained?",
     "options": [
       "Whether the analytical panel separately measures propylene glycol",
       "Whether a negative ethylene glycol assay excludes every glycol",
@@ -1427,7 +1427,7 @@
     "area": "Chemistry",
     "lessonId": "chem-toxicology",
     "topic": "Salicylate distribution",
-    "stem": "An emergency service requests interpretation of the trend below. Why is the declining serum concentration insufficient reassurance in this case?",
+    "stem": "Why might confusion worsen as the serum salicylate concentration falls?",
     "options": [
       "Acidemia favors CNS penetration.",
       "Serum decline guarantees a parallel decline in CNS exposure.",
@@ -1474,7 +1474,7 @@
     "area": "Chemistry",
     "lessonId": "chem-toxicology",
     "topic": "CO exposure comparison",
-    "stem": "Two workers from one exposure have blood carboxyhemoglobin measured. One was sampled immediately and one after prolonged oxygen administration. Why should the higher laboratory result alone not determine who was more severely affected?",
+    "stem": "Two workers share a carbon monoxide exposure. One has carboxyhemoglobin measured immediately and the other after prolonged oxygen administration. Why is it difficult to compare the severity of exposure from these results alone?",
     "options": [
       "Elimination time and imperfect clinical correlation",
       "Venous blood cannot measure carboxyhemoglobin.",
@@ -1499,7 +1499,7 @@
     "area": "Chemistry",
     "lessonId": "chem-toxicology",
     "topic": "Presumptive screening",
-    "stem": "An amphetamine immunoassay is repeatedly reactive. A definitive assay on the same urine finds neither amphetamine nor methamphetamine above its lower reporting limits. Controls pass. Which report is most defensible?",
+    "stem": "An amphetamine immunoassay is repeatedly reactive. A definitive assay on the same urine finds neither amphetamine nor methamphetamine above its lower reporting limits. Controls pass. How should the screen and confirmatory results be reported together?",
     "options": [
       "Describe a reactive screen with the specified targets unconfirmed.",
       "Report confirmed amphetamine because the screen was repeatedly reactive.",
@@ -1524,7 +1524,7 @@
     "area": "Chemistry",
     "lessonId": "chem-tdm",
     "topic": "Distribution phase",
-    "stem": "A digoxin sample is collected 75 minutes after an oral dose for routine monitoring. The service uses Mayo’s DIG serum procedure. What is the principal interpretive concern before comparing with its routine interval?",
+    "stem": "A digoxin sample is collected 75 minutes after an oral dose for routine monitoring. The service uses Mayo’s DIG serum procedure. How does the collection time affect comparison with the routine reference interval?",
     "options": [
       "Collection before the 6–8 hour window",
       "This is necessarily a trough because absorption has started.",
@@ -1549,7 +1549,7 @@
     "area": "Chemistry",
     "lessonId": "chem-tdm",
     "topic": "Approach to steady state",
-    "stem": "A stable patient starts a drug with first-order elimination, no loading dose and a 30-hour half-life. The laboratory’s routine comparison begins after five half-lives. A pre-dose sample arrives after 72 hours. How should its timing be classified?",
+    "stem": "A stable patient starts a drug with first-order elimination, no loading dose and a 30-hour half-life. The laboratory’s routine comparison begins after five half-lives. A pre-dose sample arrives after 72 hours. How does collection at 72 hours compare with the laboratory’s timing requirement?",
     "options": [
       "A trough about 78 hours too early",
       "A steady-state trough because collection preceded a dose",
@@ -1574,7 +1574,7 @@
     "area": "Chemistry",
     "lessonId": "chem-tdm",
     "topic": "Tacrolimus method transition",
-    "stem": "Paired aliquots of one trough yield the results below. The performing laboratory documents that LC-MS/MS can average about 30% lower than immunoassay. What should accompany serial interpretation?",
+    "stem": "Two methods measure tacrolimus in aliquots of the same trough specimen. The laboratory reports that LC-MS/MS results average about 30% lower than immunoassay results. How could a change in methods affect interpretation of serial concentrations?",
     "options": [
       "A method change could explain the apparent fall without a pharmacokinetic change.",
       "The patient cleared 30% of the drug between draws.",
@@ -1613,7 +1613,7 @@
     "area": "Chemistry",
     "lessonId": "chem-tdm",
     "topic": "Antimicrobial exposure",
-    "stem": "An automated susceptibility method reports a vancomycin MIC of 0.5 mg/L in serious MRSA infection. An analyst halves the consensus AUC target solely on that basis. What assumption needs review?",
+    "stem": "An automated susceptibility method reports a vancomycin MIC of 0.5 mg/L in serious MRSA infection. An analyst halves the consensus AUC target solely on that basis. Which assumption about the MIC underlies the consensus AUC target?",
     "options": [
       "The target assumes broth microdilution MIC 1 mg/L.",
       "The 24-hour AUC should be divided by the dosing frequency.",
@@ -1638,7 +1638,7 @@
     "area": "Chemistry",
     "lessonId": "chem-tdm",
     "topic": "Phenytoin binding shift",
-    "stem": "Albumin falls during hospitalization. Which conclusion follows from the two directly measured trough pairs, using the laboratory’s free target of 1–2 µg/mL?",
+    "stem": "Albumin falls during hospitalization. The laboratory’s target for free drug at trough is 1–2 µg/mL. How have the measured total and free trough concentrations changed?",
     "options": [
       "Free concentration rose above target despite an unchanged total.",
       "Unchanged total demonstrates unchanged active drug.",
@@ -1685,12 +1685,12 @@
     "area": "Chemistry",
     "lessonId": "chem-pathways",
     "topic": "Tyrosine pathway",
-    "stem": "A newborn has high tyrosine, which can be transient. A specific follow-up shows markedly increased succinylacetone. Which interpretation best integrates the second finding?",
+    "stem": "A newborn has elevated tyrosine, which can be transient. Follow-up testing shows markedly elevated succinylacetone. Which disorder should be investigated?",
     "options": [
-      "Investigate tyrosinemia type I.",
-      "Assume benign transient tyrosinemia.",
-      "Assign phenylalanine hydroxylase deficiency.",
-      "Classify a branched-chain oxidation defect."
+      "Tyrosinemia type I",
+      "Transient neonatal tyrosinemia",
+      "Phenylalanine hydroxylase deficiency",
+      "A defect in branched-chain amino acid oxidation"
     ],
     "why": [
       "Succinylacetone is a discriminating marker for the type I pathway defect. Tyrosine alone is less specific.",
@@ -1735,7 +1735,7 @@
     "area": "Chemistry",
     "lessonId": "chem-pathways",
     "topic": "Intermittent porphyria",
-    "stem": "A person with recurrent unexplained neurovisceral attacks has normal urine PBG when well. How should the timing affect assessment for intermittent acute hepatic porphyria?",
+    "stem": "A person with recurrent unexplained neurovisceral attacks has normal urine PBG when well. How should the timing of this specimen affect further assessment for an acute hepatic porphyria?",
     "options": [
       "Repeat appropriate precursor testing during symptoms.",
       "Exclude all acute porphyrias from the asymptomatic sample.",
@@ -1743,7 +1743,7 @@
       "Repeat the same asymptomatic aliquot after extended storage."
     ],
     "why": [
-      "PBG excretion may be less prominent between attacks. A symptomatic specimen addresses the temporal limitation.",
+      "Urinary PBG may fall between attacks. A specimen collected during symptoms is more informative when evaluating an intermittent disorder.",
       "The timing reduces the value of that negative result.",
       "That marker is more relevant to selected cutaneous protoporphyrias.",
       "Reanalysis cannot reproduce metabolic activity during symptoms."
@@ -1799,12 +1799,12 @@
     "area": "Chemistry",
     "lessonId": "chem-pathways",
     "topic": "Photosensitivity mimics",
-    "stem": "A patient has bullous lesions resembling porphyria cutanea tarda. Repeated properly handled plasma and urine porphyrin studies remain normal during active lesions. What explanation should be considered?",
+    "stem": "A patient has bullous lesions resembling porphyria cutanea tarda. Repeated properly handled plasma and urine porphyrin studies remain normal during active lesions. How should the normal porphyrin results affect interpretation of the skin findings?",
     "options": [
-      "Biochemically silent pseudoporphyria",
-      "Biochemically confirmed porphyria cutanea tarda",
-      "Acute intermittent porphyria proven by the bullae",
-      "A requirement to collect only between episodes"
+      "Pseudoporphyria could explain the skin findings.",
+      "The results confirm porphyria cutanea tarda.",
+      "The bullae establish acute intermittent porphyria.",
+      "Porphyrin testing is valid only between episodes."
     ],
     "why": [
       "Clinical appearance can overlap despite normal porphyrin measurements.",
@@ -1824,7 +1824,7 @@
     "area": "Chemistry",
     "lessonId": "chem-integrity",
     "topic": "Anticoagulant dilution",
-    "stem": "Two blood gas syringes each contain the same small volume of excess liquid heparin and the same volume of whole blood. The hematocrits are 30% and 60%. Ignoring ion binding and exchange with cells, which sodium dilution effect is expected from sodium-free diluent?",
+    "stem": "Two blood gas syringes each contain the same small volume of excess liquid heparin and the same volume of whole blood. The hematocrits are 30% and 60%. If the liquid heparin contains no sodium, which specimen will show the greater dilution of plasma sodium? Ignore ion binding and exchange with cells.",
     "options": [
       "Greater decrease at 60% hematocrit",
       "Greater decrease at 30% hematocrit",
@@ -1853,12 +1853,12 @@
     "area": "Chemistry",
     "lessonId": "chem-integrity",
     "topic": "Sample source",
-    "stem": "A ventilated patient has an unexpected fall in reported arterial oxygen tension. A collection audit reveals the second specimen came from a peripheral vein. What interpretation is defensible?",
+    "stem": "A ventilated patient has an unexpected fall in reported arterial oxygen tension. A collection audit reveals the second specimen came from a peripheral vein. What can the second result establish about the patient’s arterial oxygen tension?",
     "options": [
-      "The second tension cannot establish an arterial oxygen decline.",
-      "Apply the venous-to-arterial pH difference to oxygen tension.",
-      "A normal venous pH makes oxygen tensions interchangeable.",
-      "Use the ratio of the two tensions as a measure of worsening lung function."
+      "The venous result cannot establish a fall in arterial PO₂.",
+      "The pH difference can be used to correct the venous PO₂.",
+      "The similar pH values make the PO₂ results interchangeable.",
+      "The ratio of PO₂ values measures the decline in lung function."
     ],
     "why": [
       "Peripheral venous oxygen reflects tissue extraction and cannot substitute for arterial oxygen tension.",
@@ -1925,7 +1925,7 @@
     "area": "Chemistry",
     "lessonId": "chem-integrity",
     "topic": "Gas specimen acceptance",
-    "stem": "An arterial syringe contains a visible fibrin clot despite correct labeling and an elapsed collection time of only three minutes. Which laboratory response best preserves analytical validity?",
+    "stem": "An arterial syringe contains a visible fibrin clot despite correct labeling and an elapsed collection time of only three minutes. How should the laboratory handle this specimen?",
     "options": [
       "Reject the compromised sample and request urgent recollection under procedure.",
       "Remove only the visible fibrin and accept the remainder.",
@@ -1950,7 +1950,7 @@
     "area": "Chemistry",
     "lessonId": "chem-integrity",
     "topic": "Ionized calcium collection",
-    "stem": "Plain heparin and electrolyte-balanced heparin specimens have comparable pH, collection time and fill volume. Only the plain heparin specimen shows depressed ionized calcium. What collection mechanism should be explored?",
+    "stem": "Plain heparin and electrolyte-balanced heparin specimens have comparable pH, collection time and fill volume. Only the plain heparin specimen shows depressed ionized calcium. What effect of the anticoagulant could explain the lower ionized calcium?",
     "options": [
       "Binding of calcium by excess unbalanced heparin",
       "A sudden fall in the patient's albumin between aliquots",

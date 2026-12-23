@@ -5,7 +5,7 @@
     "lessonId": "ops-units",
     "topic": "Prefix cancellation",
     "level": "Foundation",
-    "stem": "The analyzer displays a drug concentration of 4.6 µg/mL. The chart uses mg/L. What should appear?",
+    "stem": "The analyzer displays a drug concentration of 4.6 µg/mL. The chart uses mg/L. What concentration should appear in the chart?",
     "options": [
       "4.6 mg/L",
       "0.0046 mg/L",
@@ -418,7 +418,7 @@
     "lessonId": "ops-curves",
     "topic": "Intercept bias",
     "level": "Challenge",
-    "stem": "A fourfold diluted portion gives raw y = 0.50. The validated relation is y = 0.02x + 0.10. Software multiplies raw signal by four before subtracting the intercept. What error results?",
+    "stem": "A fourfold diluted portion gives raw y = 0.50. The validated relation is y = 0.02x + 0.10. Software multiplies raw signal by four before subtracting the intercept. How does this calculation affect the reported concentration?",
     "options": [
       "15 units high",
       "5 units high",
@@ -448,7 +448,7 @@
     "lessonId": "ops-optics",
     "topic": "Optical geometry",
     "level": "Foundation",
-    "stem": "An optical detector records light redirected through 90° at the same wavelength as the incident beam. What principle best fits?",
+    "stem": "An optical detector records light redirected through 90° at the same wavelength as the incident beam. Which optical method uses this detector arrangement?",
     "options": [
       "Nephelometry",
       "Turbidimetry",
@@ -526,7 +526,7 @@
     "lessonId": "ops-optics",
     "topic": "Molar absorption coefficient",
     "level": "Application",
-    "stem": "An optical path is 5 mm. A compound with absorption coefficient 12,000 L/(mol·cm) yields absorbance 0.30. What is its concentration?",
+    "stem": "An optical path is 5 mm. A compound with absorption coefficient 12,000 L/(mol·cm) yields absorbance 0.30. What is the concentration in µmol/L?",
     "options": [
       "50 µmol/L",
       "25 µmol/L",
@@ -791,7 +791,7 @@
     "lessonId": "ops-electrochemistry",
     "topic": "Selective versus collective response",
     "level": "Challenge",
-    "stem": "Two ideal solutions have equal sodium activity coefficients and identical solvent masses. Assume complete dissociation and effectively equal volumes. Which comparison follows?",
+    "stem": "Two ideal solutions have equal sodium activity coefficients and identical solvent masses. Assume complete dissociation and effectively equal volumes. How do the two solutions compare in osmolality and sodium activity?",
     "table": [
       [
         "Solute per kg water",
@@ -963,7 +963,7 @@
     "lessonId": "ops-separation",
     "topic": "Transition consistency",
     "level": "Challenge",
-    "stem": "A policy accepts qualifier/quantifier area ratios within 20% relative of 0.50 inclusive. Retention times all match. Which record fails?",
+    "stem": "A policy accepts qualifier/quantifier area ratios within 20% relative of 0.50 inclusive. Retention times all match. Which record falls outside the permitted ion ratio?",
     "table": [
       [
         "Record",

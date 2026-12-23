@@ -9,7 +9,13 @@ import threading
 from functools import partial
 from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 
-from browser.lessons import curriculum, extensions, lessons
+from browser.lessons import (
+    curriculum,
+    extensions,
+    lesson_exit,
+    lessons,
+    library_transfer,
+)
 from browser.practice import drills, recovery, study, timed
 from browser.selection import reading, topics
 from browser.session import ROOT
@@ -29,6 +35,8 @@ def scenarios():
         reading,
         topics,
         lessons,
+        lesson_exit,
+        library_transfer,
         extensions,
         drills,
         timed,

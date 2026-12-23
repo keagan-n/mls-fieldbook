@@ -3,12 +3,12 @@
     "id": "chem-fuels",
     "title": "Glucose storage and fasting",
     "area": "Chemistry",
-    "objective": "Distinguish glucose breakdown, storage and new production from the organ and time course in the case.",
+    "objective": "Identify the pathway that supplies ATP, stores glucose or maintains blood glucose during fasting.",
     "cases": [],
     "sections": [
       {
-        "title": "Start with the carbon source",
-        "body": "The phrase “break down sugar” can hide several different processes. Glycolysis takes glucose toward pyruvate, generating ATP in the cytosol. Glycogenesis puts glucose units into glycogen. Glycogenolysis frees those units from an existing store. Gluconeogenesis produces glucose from precursors such as lactate, glycerol and glucogenic amino acids.\n\nAsk whether the product in the question is ATP, stored carbohydrate or free glucose in the circulation. A cell using glucose rapidly may be producing lactate even as the liver converts that lactate back to glucose. These are simultaneous fluxes in different compartments.",
+        "title": "Four pathways of glucose metabolism",
+        "body": "Glycolysis converts glucose to pyruvate and generates ATP in the cytosol. Glycogenesis stores glucose as glycogen. Glycogenolysis breaks down that stored glycogen. Gluconeogenesis produces glucose from precursors such as lactate, glycerol and glucogenic amino acids.\n\nDifferent tissues can use these pathways at the same time. During exercise, muscle can generate ATP by glycolysis and release lactate. The liver can use that lactate to make glucose and return it to the circulation.",
         "table": [
           [
             "Process",
@@ -51,11 +51,11 @@
       }
     ],
     "example": {
-      "prompt": "A person maintains glucose during a prolonged fast despite little hepatic glycogen. Labeled glycerol appears in circulating glucose. Which route explains the label?",
-      "solution": "Glycerol carbon entered new glucose through gluconeogenesis. Releasing preexisting glycogen cannot account for newly incorporated glycerol carbon. The observation identifies a route, but it does not quantify all sources of glucose."
+      "prompt": "During a prolonged fast, blood glucose remains stable even as liver glycogen stores decline. Carbon from labeled glycerol appears in blood glucose. Which pathway accounts for the label?",
+      "solution": "Gluconeogenesis converts glycerol into glucose. Breakdown of existing glycogen cannot explain the appearance of newly labeled carbon. The tracer identifies one source of blood glucose but cannot establish the proportion supplied by each pathway."
     },
     "recall": {
-      "prompt": "How can a muscle contribute carbon to circulating glucose without releasing glucose from its glycogen directly?",
+      "prompt": "How can muscle glycogen contribute carbon to blood glucose if muscle cannot release glucose directly from its glycogen stores?",
       "solution": "Muscle can supply lactate or alanine. The liver converts these precursors to glucose and has the enzyme activity needed to release it."
     },
     "sources": [
@@ -89,11 +89,11 @@
     "id": "chem-isoenzymes",
     "title": "Enzyme fractions and tissue sources",
     "area": "Chemistry",
-    "objective": "Interpret total activity, fractional distribution and absolute isoenzyme activity together.",
+    "objective": "Calculate the activity of each isoenzyme from its percentage of the total and assess which tissues could contribute to the result.",
     "cases": [],
     "sections": [
       {
-        "title": "Calculate the activity of interest",
+        "title": "Calculate absolute isoenzyme activity",
         "body": "Isoenzymes catalyze the same chemical reaction but differ in molecular composition and tissue distribution. An activity assay combines contributions from all active forms the method detects. A fractionation result is often a proportion of that total. Read the reporting units before multiplying. A mass concentration and a catalytic activity are different measurements.\n\nIf fractions sum to approximately 100%, multiply a fraction expressed as a decimal by the total activity to estimate its contribution in U/L. A lower percentage can coexist with more absolute activity when the total has risen."
       },
       {
@@ -137,13 +137,13 @@
         ]
       },
       {
-        "title": "Challenge the apparent localization",
-        "body": "When an LD result appears to suggest a tissue source, inspect the specimen quality information. Red cells contain considerable LD activity. Hemolysis in the tube can introduce actual enzyme and alter the distribution of fractions. Repeating the same aliquot can reproduce the interference.\n\nAn alkaline phosphatase result requires clinical context as well. Elevation during bone growth may be physiologic. Separate liver, bone and other fractions can help when two processes coexist. Compare absolute fraction activities with the appropriate method and age intervals. Avoid assigning disease solely from a high percentage of a fraction."
+        "title": "How hemolysis affects LD isoenzymes",
+        "body": "Red cells contain large amounts of lactate dehydrogenase (LD). If they rupture after collection, they release enzyme into the specimen. This can increase total LD activity and change the relative proportions of the isoenzymes. Repeating the measurement on the same sample may reproduce both changes.\n\nAn alkaline phosphatase result requires clinical context as well. Elevation during bone growth may be physiologic. Separate liver, bone and other fractions can help when two processes coexist. Compare absolute fraction activities with the appropriate method and age intervals. Avoid assigning disease solely from a high percentage of a fraction."
       }
     ],
     "example": {
       "prompt": "Total ALP rose from 150 to 300 U/L. The liver fraction fell from 60% to 40%. Did liver-associated activity decrease?",
-      "solution": "It rose from 150 × 0.60 = 90 U/L to 300 × 0.40 = 120 U/L. The proportional contribution fell because other activity increased even more. Check the absolute activity against the assay’s interval."
+      "solution": "Liver ALP activity rose from 150 × 0.60 = 90 U/L to 300 × 0.40 = 120 U/L. Its percentage fell because the other fractions increased by more. Compare the activity in U/L with the method’s reference interval."
     },
     "recall": {
       "prompt": "Why might a rise in both potassium and LD in a visibly hemolyzed tube be more informative than a second identical LD result?",
@@ -168,7 +168,7 @@
       ]
     ],
     "walkthrough": {
-      "prompt": "A visibly hemolyzed sample has total LDH 440 U/L with one fraction at 30%. A closely timed intact sample has total LDH 240 U/L and that fraction at 25%. What does the comparison establish?",
+      "prompt": "A hemolyzed specimen has total LD activity of 440 U/L. One isoenzyme accounts for 30% of the total. In a nonhemolyzed specimen collected shortly afterward, total LD is 240 U/L and the same isoenzyme accounts for 25%. How much did its activity change, and how might hemolysis affect the comparison?",
       "steps": [
         "Compute each fraction’s activity. The first contributes 440 × 0.30 = 132 U/L and the second 240 × 0.25 = 60 U/L.",
         "The difference is 72 U/L. Comparing percentages alone would describe a five percentage point change and hide the difference in total activity.",
@@ -180,12 +180,12 @@
     "id": "chem-heart",
     "title": "Cardiac stress, injury and inflammation",
     "area": "Chemistry",
-    "objective": "Choose a biomarker for the clinical question and recognize when the context changes its meaning.",
+    "objective": "Use cardiac markers to distinguish myocardial injury, ventricular wall stress and inflammation.",
     "cases": [],
     "sections": [
       {
         "title": "Separate injury from wall stress",
-        "body": "A dyspneic patient can have several abnormal cardiac markers for different reasons. Cardiac troponin I or T assesses myocardial injury. A rise or fall with at least one value above the assay’s applicable 99th percentile supports acute injury. Evidence of ischemia is also needed to classify an acute myocardial infarction.\n\nBNP and NT-proBNP are related peptides released in response to cardiac wall stress. They support evaluation for heart failure in the appropriate setting. They cannot identify the cause of a troponin change by themselves.",
+        "body": "A patient with dyspnea may have elevations of both cardiac troponin and a natriuretic peptide. Cardiac troponin I or T provides evidence of myocardial injury. A rise or fall with at least one value above the assay’s applicable 99th percentile supports acute injury. Evidence of ischemia is also needed to classify an acute myocardial infarction.\n\nBNP and NT-proBNP are related peptides released in response to cardiac wall stress. They support evaluation for heart failure in the appropriate setting. They cannot identify the cause of a troponin change by themselves.",
         "table": [
           [
             "Clinical question",
@@ -210,11 +210,11 @@
         ]
       },
       {
-        "title": "Identify which part of the heart’s response is being measured",
+        "title": "What each cardiac marker measures",
         "body": "Troponin and natriuretic peptides answer different questions. Cardiac troponin in blood is a marker of myocardial injury. Natriuretic peptide release increases with cardiac wall stress. A reaction to mechanical load can occur without the rise and fall in troponin expected with an acute injury. Conversely, evidence of injury alone cannot establish the amount of wall stress.\n\nThe precursor proBNP is cleaved into biologically active BNP and an N-terminal fragment, NT-proBNP. The assays recognize different forms and use separate decision limits. Age and renal function can influence concentrations. Obesity can be associated with lower peptide concentrations than expected for the degree of disease. When comparing results, check the analyte name, the method and the context before treating a number as evidence of change."
       },
       {
-        "title": "Read the peptide in context",
+        "title": "Interpreting BNP and NT-proBNP",
         "body": "Processing of proBNP yields biologically active BNP and the N-terminal fragment. Different assays measure different targets. Although two labs may report both in pg/mL, the values and decision limits are not interchangeable.\n\nAdvanced kidney disease, increasing age and atrial fibrillation can raise natriuretic peptide levels. Obesity can produce lower concentrations than expected even in heart failure. An isolated value therefore changes the weight of a hypothesis without proving or excluding the disease in every patient. A serial comparison is most interpretable with the same analyte and a consistent method."
       },
       {
@@ -223,8 +223,8 @@
       }
     ],
     "example": {
-      "prompt": "A patient with advanced kidney disease has a stable high troponin on repeat testing. NT-proBNP is elevated. Is there enough information to call acute infarction?",
-      "solution": "No. A stable elevation lacks the described rise or fall supporting acute injury. NT-proBNP can reflect wall stress and reduced renal function. Neither supplies the missing evidence of acute ischemia."
+      "prompt": "A patient with advanced kidney disease has persistently elevated troponin with little change on serial testing. NT-proBNP is also elevated. Do these results establish acute myocardial infarction?",
+      "solution": "No. A stable troponin concentration lacks the rise or fall expected with acute myocardial injury. NT-proBNP may be elevated with cardiac wall stress or reduced kidney function. The results also provide no evidence of ischemia."
     },
     "recall": {
       "prompt": "Why can an acute inflammatory illness make an analytically accurate hs-CRP result unsuitable for a cardiovascular risk assessment?",
@@ -265,16 +265,16 @@
     "id": "chem-buffer",
     "title": "Blood gas consistency and buffering",
     "area": "Chemistry",
-    "objective": "Reconstruct the relationship between pH, carbon dioxide and bicarbonate before classifying an acid–base disorder.",
+    "objective": "Use the relationship between bicarbonate and dissolved CO₂ to check whether a blood gas report is internally consistent.",
     "cases": [],
     "sections": [
       {
         "title": "Distinguish gas pressure from the amount dissolved",
-        "body": "Tissues generate carbon dioxide (CO₂) as they use nutrients. Blood carries some CO₂ as dissolved gas and much more in the form of bicarbonate. At the lungs, CO₂ leaves blood and is exhaled. If ventilation falls while production stays constant, dissolved CO₂ rises. Its reaction with water yields more hydrogen ions, pushing pH downward.\n\nThe subscript in PaCO₂ identifies a partial pressure in arterial blood. A pressure tells you about the dissolved gas in equilibrium with that blood. It cannot be added directly to a concentration. At 37 °C, multiplying PaCO₂ in mm Hg by approximately 0.03 gives dissolved CO₂ in mmol/L. This puts the two parts of the buffer pair in matching units.\n\nA chemistry result labeled CO₂ generally includes both bicarbonate and dissolved CO₂. A blood gas report may instead give a calculated bicarbonate. A modest numerical difference between these results can make chemical sense. A larger difference deserves attention to the actual specimens and timing before trying to classify the disorder."
+        "body": "Tissues generate carbon dioxide (CO₂) as they use nutrients. Blood carries some CO₂ as dissolved gas and much more in the form of bicarbonate. At the lungs, CO₂ leaves blood and is exhaled. If ventilation falls while production stays constant, dissolved CO₂ rises. Its reaction with water yields more hydrogen ions, pushing pH downward.\n\nThe subscript in PaCO₂ identifies a partial pressure in arterial blood. A pressure tells you about the dissolved gas in equilibrium with that blood. It cannot be added directly to a concentration. At 37 °C, multiplying PaCO₂ in mm Hg by approximately 0.03 gives dissolved CO₂ in mmol/L. This puts the two parts of the buffer pair in matching units.\n\nA chemistry result labeled CO₂ generally includes both bicarbonate and dissolved CO₂. A blood gas report may instead give a calculated bicarbonate. A modest numerical difference between these results can make chemical sense. If the difference is larger than expected, compare specimen types and collection times before classifying the acid–base disorder."
       },
       {
-        "title": "Read the ratio",
-        "body": "At 37 °C the usual teaching approximation is pH = 6.1 + log₁₀[HCO₃⁻ / (0.03 × PaCO₂)]. Use bicarbonate in mmol/L and PaCO₂ in mm Hg. The factor 0.03 converts gas pressure to an approximate dissolved CO₂ concentration. Inserting a pressure in kPa without changing the coefficient breaks the equation.\n\nAn illustrative bicarbonate of 24 with PaCO₂ of 40 gives a denominator of 1.2. The resulting ratio is 20 and its base-10 logarithm is approximately 1.30. The predicted pH is 7.40. This gives a mental anchor without requiring a logarithm for every comparison.",
+        "title": "How the bicarbonate-to-CO₂ ratio determines pH",
+        "body": "At 37 °C the usual teaching approximation is pH = 6.1 + log₁₀[HCO₃⁻ / (0.03 × PaCO₂)]. Use bicarbonate in mmol/L and PaCO₂ in mm Hg. The factor 0.03 converts gas pressure to an approximate dissolved CO₂ concentration. A pressure in kPa requires a different coefficient or conversion to mm Hg.\n\nFor example, when PaCO₂ is 40 mm Hg, dissolved CO₂ is approximately 0.03 × 40 = 1.2 mmol/L. At a bicarbonate concentration of 24 mmol/L, the ratio is 24 ÷ 1.2 = 20. Since log₁₀(20) ≈ 1.30, the predicted pH is 6.1 + 1.30 = 7.40.",
         "table": [
           [
             "HCO₃⁻ (mmol/L)",
@@ -313,7 +313,7 @@
         "body": "Halving the numerator or doubling the denominator halves the ratio. Either change lowers pH by about 0.30. Conversely, doubling the ratio raises pH by about 0.30. Changing numerator and denominator in the same proportion can leave pH nearly unchanged even when both components are abnormal.\n\nAfter checking mathematical consistency, compare the PaCO₂ with the expected physiologic response. Normal pH alone cannot distinguish appropriate compensation from two primary processes acting in opposite directions."
       },
       {
-        "title": "Compare methods thoughtfully",
+        "title": "Measured total CO₂ and calculated bicarbonate",
         "body": "A blood gas analyzer typically measures pH and PCO₂ and calculates actual bicarbonate. A chemistry panel usually measures total CO₂, which includes bicarbonate and dissolved CO₂. Closely timed results should be reasonably similar, but exact identity is not expected.\n\nA major discrepancy warrants review of the sample source, collection times, handling, units and calculation. A specimen exposed to air can lose CO₂. Two calculated quantities derived from the same measured pair are not independent confirmation."
       }
     ],
@@ -344,7 +344,7 @@
       ]
     ],
     "walkthrough": {
-      "prompt": "An arterial gas shows PaCO₂ of 50 mm Hg and calculated bicarbonate of 25 mmol/L. Estimate total CO₂ for that specimen, ignoring minor forms. Would a value near 26.5 mmol/L be surprising?",
+      "prompt": "An arterial specimen has a PaCO₂ of 50 mm Hg and a calculated bicarbonate of 25 mmol/L. Ignoring minor forms of CO₂, what total CO₂ concentration would you expect?",
       "steps": [
         "Identify the printed units. Adding 50 and 25 would combine a pressure with a concentration.",
         "Estimate the dissolved gas. A pressure of 50 mm Hg × 0.03 mmol/L per mm Hg gives about 1.5 mmol/L.",
@@ -356,7 +356,7 @@
     "id": "chem-prenatal",
     "title": "Prenatal biochemical markers",
     "area": "Chemistry",
-    "objective": "Match the specimen and timing to the purpose of a fetal assessment, and separate historical methods from current practice.",
+    "objective": "Interpret prenatal markers in relation to gestational age, specimen type and the purpose of the test.",
     "cases": [],
     "sections": [
       {
@@ -386,8 +386,8 @@
         ]
       },
       {
-        "title": "Turn screening performance into counts",
-        "body": "A screen divides specimens into groups with different likelihoods of a condition. The reported detection rate asks how many affected pregnancies would receive a positive result. A patient who has a positive result is asking the reverse question. Of all the positive results, how many correspond to affected pregnancies? The answer depends on the frequency of the condition in the screened population.\n\nBuild two rows on paper, affected and unaffected. Apply sensitivity to the first row and the false-positive rate to the second. Only then combine the positive results. With an uncommon condition the unaffected row can be so large that a small fraction of that row accounts for many positive screens. An accurate screen can still need diagnostic confirmation. Keep the population and the specific condition in view. A result for one target does not address every fetal disorder."
+        "title": "Detection rate and positive predictive value",
+        "body": "The detection rate is the proportion of affected pregnancies with a positive screen. Positive predictive value answers a different question. Among pregnancies with a positive screen, what proportion are affected? This proportion depends on how common the condition is in the screened population.\n\nBuild two rows on paper, affected and unaffected. Apply sensitivity to the first row and the false-positive rate to the second. Only then combine the positive results. With an uncommon condition the unaffected row can be so large that a small fraction of that row accounts for many positive screens. An accurate screen can still need diagnostic confirmation. Keep the population and the specific condition in view. A result for one target does not address every fetal disorder."
       },
       {
         "title": "Interpret a short-term risk result",
@@ -399,7 +399,7 @@
       }
     ],
     "example": {
-      "prompt": "An AFP concentration of 72 units is divided by a median of 30 units. Dating is corrected and the applicable median becomes 40. How should the unadjusted MoM change?",
+      "prompt": "Maternal serum AFP is 72 units. After the gestational age is corrected, the applicable median changes from 30 to 40 units. How does this change the unadjusted multiple of the median (MoM)?",
       "solution": "The original comparison was 72 / 30 = 2.4 MoM. The updated comparison is 72 / 40 = 1.8 MoM. The measured concentration stayed fixed. The change reflects a different expected value. A laboratory must apply its validated adjustments and screening rules."
     },
     "recall": {

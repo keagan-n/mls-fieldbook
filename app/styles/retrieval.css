@@ -60,7 +60,7 @@ button.text:disabled {
 .drills {
   max-width: 700px;
 }
-.drills .row:first-child {
+.drills > .row:first-child {
   margin: 0 0 20px;
 }
 .drills .row {

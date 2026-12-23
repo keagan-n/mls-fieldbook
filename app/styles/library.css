@@ -255,9 +255,6 @@
   max-width: 755px;
   min-width: 0;
 }
-.reader article > .row:first-child {
-  margin-bottom: 10px;
-}
 .reader p,
 .reader article strong {
   font-size: 17px;
@@ -367,4 +364,140 @@ tbody tr + tr {
 }
 .lesson-actions {
   margin: 24px 0;
+}
+
+/* One subject heading per section, shared by the catalog, picker and builder. */
+.subject-group {
+  margin-top: 24px;
+}
+.subject-group h2 {
+  margin: 0;
+}
+button.subject-heading {
+  width: 100%;
+  text-align: left;
+  font-size: 19px;
+  font-weight: 700;
+  letter-spacing: -0.025em;
+  padding: 10px 12px;
+  gap: 12px;
+  border-radius: 12px;
+  background: #f1f0f7;
+}
+button.subject-heading:hover {
+  background: var(--pale);
+}
+.subject-heading small {
+  margin: 0;
+  font-size: 14px;
+}
+.subject-heading .symbol {
+  height: 34px;
+  width: 34px;
+  border-radius: 10px;
+}
+.subject-heading .symbol svg {
+  width: 19px;
+}
+.group-title {
+  padding: 22px 12px 9px;
+  border-bottom: 1px solid var(--line);
+}
+.group-title h3,
+.chapters h4 {
+  font-size: 15px;
+  font-weight: 680;
+  letter-spacing: -0.01em;
+  color: #534487;
+}
+.topic-group .lesson-row {
+  padding: 15px 12px;
+}
+.topic-group .topic-row {
+  padding: 14px 12px;
+}
+.topic-group .grow {
+  min-width: 0;
+}
+.topic-group .lesson-row > .has-figures {
+  color: var(--purple);
+}
+.topic-group .lesson-row small {
+  font-size: 14px;
+  line-height: 1.5;
+  margin-top: 4px;
+}
+.topic-group .topic-row small {
+  margin: 0;
+  flex: none;
+}
+.topic-list .count {
+  height: auto;
+  min-height: 44px;
+  flex-wrap: wrap;
+}
+.topic-list .subject-group {
+  margin-top: 10px;
+}
+.topic-list .subject-heading {
+  font-size: 17px;
+}
+.topic-list .group-title {
+  padding: 18px 8px 8px;
+}
+.topic-list .topic-row {
+  font-size: 15px;
+  gap: 10px;
+}
+.subjects,
+.chapters,
+.settings {
+  scrollbar-width: thin;
+}
+.subjects button:focus-visible,
+.chapters button:focus-visible,
+.topic-scroll button:focus-visible,
+.topic-cards button:focus-visible {
+  outline-offset: -3px;
+}
+.subjects button[aria-pressed='true'] {
+  box-shadow: inset 0 0 0 1px #d8ccfa;
+}
+.search input:focus-visible {
+  outline: none;
+}
+.search:focus-within {
+  border-color: var(--purple);
+  box-shadow: none;
+  outline: 2px solid #7053ce;
+  outline-offset: -1px;
+}
+@media (max-width: 1130px) and (min-width: 741px) {
+  .topic-list > .chips {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 6px;
+  }
+  .topic-list > .chips button {
+    padding: 8px 5px;
+    font-size: 14px;
+  }
+}
+@media (max-width: 740px) {
+  .subject-heading small {
+    font-size: 13px;
+  }
+  .library .subject-group,
+  .topic-list .subject-group {
+    margin-top: 14px;
+  }
+  .topic-group .lesson-row {
+    padding: 12px 6px;
+  }
+  .topic-group .lesson-row small {
+    font-size: 14px;
+  }
+  .subject-heading {
+    gap: 8px;
+  }
 }

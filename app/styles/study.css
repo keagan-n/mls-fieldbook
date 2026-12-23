@@ -21,7 +21,7 @@ header:not(.session-bar) .wrap {
 }
 .home {
   max-width: 1040px;
-  margin: clamp(36px, 6.5vh, 76px) auto 14px;
+  margin: clamp(28px, 5vh, 64px) auto 10px;
 }
 .start-layout {
   display: grid;
@@ -852,28 +852,6 @@ footer {
 .lab-example .text svg {
   fill: none;
 }
-@media (min-width: 741px) {
-  .resume:has(+ .reader),
-  button.return:has(+ .reader) {
-    position: sticky;
-    top: 0;
-    z-index: 3;
-    box-shadow: 0 1px 4px #26204410;
-  }
-  button.return:has(+ .reader) {
-    background: #fafafd;
-    width: 100%;
-    padding-block: 15px;
-  }
-  .resume + .reader .chapters {
-    top: 101px;
-    max-height: calc(100dvh - 130px);
-  }
-  .return + .reader .chapters {
-    top: 62px;
-    max-height: calc(100dvh - 80px);
-  }
-}
 @media (max-width: 740px) {
   .continuous .read-linked span {
     display: none;
@@ -954,5 +932,77 @@ footer {
   }
   .control.concept-plot .model-curve {
     font-size: 18px;
+  }
+}
+
+html:has(.workspace .submit-area) {
+  scroll-padding-block: 86px 108px;
+}
+html:has(.continuous) {
+  scroll-padding-block: 72px 132px;
+}
+html:has(.workspace .submit-area) .grid button,
+.continuous .feedback :is(input, select, textarea, summary, button) {
+  scroll-margin-block: 16px;
+}
+.session-buttons .end-lesson {
+  color: #57536d;
+}
+.session-buttons .end-lesson:hover {
+  color: var(--purple);
+}
+.session-buttons {
+  gap: 18px;
+}
+@media (max-width: 1050px) {
+  .session-bar:has(.end-lesson) .wrap {
+    height: auto;
+    min-height: 74px;
+    flex-wrap: wrap;
+    padding-block: 12px;
+  }
+  .session-bar:has(.end-lesson) .wrap > strong {
+    order: 3;
+    width: 100%;
+    font-size: 14px;
+    color: var(--muted);
+    text-align: left;
+  }
+  .session-buttons {
+    gap: 12px;
+  }
+}
+@media (max-width: 740px) {
+  .session-buttons:has(.end-lesson) {
+    order: 4;
+    width: 100%;
+    justify-content: space-between;
+    gap: 8px;
+  }
+  .session-bar:has(.end-lesson) .wrap > strong {
+    width: auto;
+    max-width: 55%;
+    margin: 0;
+  }
+  .session-buttons .text {
+    font-size: 13px;
+  }
+  html:has(.continuous) {
+    scroll-padding-bottom: 166px;
+  }
+}
+@media (max-height: 760px) {
+  .sub.exams,
+  .exams.sub {
+    margin-top: 24px;
+  }
+  .exams .panel {
+    margin: 16px 0;
+    padding: 18px 22px;
+  }
+}
+@media (min-width: 1040px) {
+  .wrap:has(.home) footer {
+    padding: 24px 0;
   }
 }

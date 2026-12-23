@@ -4,7 +4,7 @@
     "area": "Blood banking",
     "topic": "Microscopic clue",
     "lessonId": "blood-rouleaux",
-    "stem": "An adult with markedly increased serum proteins shows orderly chains of red cells resembling stacks of coins during reverse typing. Which term best describes the appearance?",
+    "stem": "An adult has markedly elevated serum protein levels. During reverse typing, the red cells form chains resembling stacks of coins. What is this finding called?",
     "options": [
       "Rouleaux",
       "Spherocytosis",
@@ -30,7 +30,7 @@
     "area": "Blood banking",
     "topic": "Relevant matrix",
     "lessonId": "blood-rouleaux",
-    "stem": "Which material most directly accounts for rouleaux in a plasma crossmatch from a patient with a large paraprotein peak?",
+    "stem": "A patient with a large paraprotein peak shows rouleaux during a plasma crossmatch. Which plasma constituents account for this finding?",
     "options": [
       "Circulating macromolecules",
       "Donor membrane antigens",
@@ -60,7 +60,7 @@
     "area": "Blood banking",
     "topic": "Persistent reaction",
     "lessonId": "blood-rouleaux",
-    "stem": "A specimen appears to react with all three reverse test cells. Which ABO group fits the resolved plasma pattern and forward results?",
+    "stem": "A specimen initially reacts with all three reverse typing cells. Which ABO group is consistent with the forward typing and the resolved reverse typing results?",
     "table": [
       [
         "Test",
@@ -122,7 +122,7 @@
     "area": "Blood banking",
     "topic": "Gel grading",
     "lessonId": "blood-rouleaux",
-    "stem": "The specified IH-Card shows agglutinated cells distributed through the gel column without a separate bottom button. Which grade best matches this description?",
+    "stem": "In an IH-Card, agglutinated red cells are distributed throughout the gel column with no separate button at the bottom. What is the reaction grade?",
     "options": [
       "2+",
       "0",
@@ -148,7 +148,7 @@
     "area": "Blood banking",
     "topic": "Unresolved reactivity",
     "lessonId": "blood-rouleaux",
-    "stem": "A group B adult with high serum protein has the results below. Why should the technologist keep investigating after the protein effect is assessed?",
+    "stem": "A group B adult has elevated serum protein levels. Which finding still requires investigation after accounting for the protein effect?",
     "table": [
       [
         "Reverse cell",
@@ -178,7 +178,7 @@
       "Protein removal concealed the forward group"
     ],
     "why": [
-      "Anti-B is unexpected in an ordinary group B recipient. Recheck identity and examine additional specificities.",
+      "Anti-B is unexpected in a typical group B recipient. Recheck identity and examine additional specificities.",
       "A₁-cell reactivity is expected with group B plasma.",
       "O-cell testing does not assign the patient’s group.",
       "The comparison shown involves plasma tests, not forward typing."
@@ -204,7 +204,7 @@
     "area": "Blood banking",
     "topic": "Mixed populations",
     "lessonId": "blood-rouleaux",
-    "stem": "A group A patient received group O red cells yesterday. An anti-A column now contains a distinct population of free cells below agglutinated cells. The reverse group is as expected. What best explains the forward result?",
+    "stem": "A group A patient received group O red cells yesterday. The anti-A column now shows a distinct layer of free cells below the agglutinates. Reverse typing is consistent with group A. What explains the forward typing result?",
     "options": [
       "Coexisting A-positive and A-negative cells",
       "Newly produced anti-A in patient plasma",
@@ -238,7 +238,7 @@
     "area": "Blood banking",
     "topic": "Glycan systems",
     "lessonId": "blood-rare",
-    "stem": "A report distinguishes P antigen from Pᵏ. Which system contains the P antigen also called globoside?",
+    "stem": "To which blood group system does the P antigen (globoside) belong?",
     "options": [
       "GLOB",
       "P1PK",
@@ -272,7 +272,7 @@
     "area": "Blood banking",
     "topic": "HTLA terminology",
     "lessonId": "blood-rare",
-    "stem": "A weak red cell antibody remains detectable through many serial dilutions. Which observation describes its titer?",
+    "stem": "A weak red cell antibody remains detectable through several serial dilutions. Which dilution determines the titer?",
     "options": [
       "Last reactive dilution",
       "Reaction grade in neat plasma",
@@ -302,7 +302,7 @@
     "area": "Blood banking",
     "topic": "Antigen pathway",
     "lessonId": "blood-rare",
-    "stem": "A phenotype study shows that Pᵏ is made but cannot be converted to P. Which gene’s product normally performs the missing conversion?",
+    "stem": "A patient’s red cells express Pᵏ but cannot convert it to P. Which gene encodes the enzyme responsible for this conversion?",
     "table": [
       [
         "Antigen",
@@ -350,7 +350,7 @@
     "area": "Blood banking",
     "topic": "Screen escape",
     "lessonId": "blood-rare",
-    "stem": "A nonreactive screen is followed by a single incompatible donor unit. All screening cells lack Luᵃ. Which specificity best fits the selected-cell results shown?",
+    "stem": "The antibody screen is negative, but one donor unit is incompatible. All screening cells lack Luᵃ. Which antibody best explains the selected-cell reactions?",
     "table": [
       [
         "Cell",
@@ -422,7 +422,7 @@
     "area": "Blood banking",
     "topic": "Masked antibody",
     "lessonId": "blood-rare",
-    "stem": "Weak reactivity persists in a matched dilution control but disappears on most cells after a reference laboratory inhibits a suspected anti-Ch. Which specificity requires investigation in the remaining pattern?",
+    "stem": "After inhibition of suspected anti-Ch, most panel cells become nonreactive. Weak reactions persist in a matched dilution control. Which additional antibody should be investigated based on the remaining reactions?",
     "table": [
       [
         "Cell",
@@ -493,7 +493,7 @@
     "area": "Blood banking",
     "topic": "Rare compatibility",
     "lessonId": "blood-rare",
-    "stem": "A patient with confirmed anti-PP1Pᵏ has a rare donor search underway. Which phenotype lacks all implicated targets?",
+    "stem": "A rare donor search is underway for a patient with confirmed anti-PP1Pᵏ. Which donor lacks all the target antigens?",
     "table": [
       [
         "Donor",
@@ -555,7 +555,7 @@
     "area": "Blood banking",
     "topic": "Starting the clock",
     "lessonId": "blood-deferrals",
-    "stem": "A US donor received allogeneic plasma during surgery and red cells three days later. Under the FDA guidance used in June 2026, where does the transfusion deferral begin?",
+    "stem": "A US donor received allogeneic plasma during surgery and red cells three days later. Under the FDA guidance in effect in June 2026, which event starts the deferral period?",
     "options": [
       "Latest component transfusion",
       "Admission for surgery",
@@ -581,7 +581,7 @@
     "area": "Blood banking",
     "topic": "Medication and product",
     "lessonId": "blood-deferrals",
-    "stem": "Under published American Red Cross criteria, aspirin taken yesterday by an otherwise eligible donor affects which proposed collection specifically?",
+    "stem": "An otherwise eligible donor took aspirin yesterday. Under American Red Cross criteria, which type of donation is affected?",
     "options": [
       "Plateletpheresis",
       "Whole blood only",
@@ -607,7 +607,7 @@
     "area": "Blood banking",
     "topic": "Body art assessment",
     "lessonId": "blood-deferrals",
-    "stem": "Each candidate received a tattoo six weeks ago. Which history meets the FDA tattoo exception under June 2026 US guidance?",
+    "stem": "All four prospective donors received tattoos six weeks ago. Which donor meets the FDA exception for tattoos under the US guidance in effect in June 2026?",
     "table": [
       [
         "Donor",
@@ -665,7 +665,7 @@
     "area": "Blood banking",
     "topic": "Prevention medication",
     "lessonId": "blood-deferrals",
-    "stem": "Two US donors last used HIV prevention medication nine months ago. A used oral medication and B received a long-acting injection. Under the June 2026 FDA recommendations, whose medication interval remains open?",
+    "stem": "Two US donors last used medication for HIV prevention nine months ago. Donor A took oral medication and donor B received a long-acting injection. Under FDA recommendations in effect in June 2026, which donor is still within the deferral period?",
     "options": [
       "B alone",
       "A alone",
@@ -691,7 +691,7 @@
     "area": "Blood banking",
     "topic": "Overlapping histories",
     "lessonId": "blood-deferrals",
-    "stem": "On June 15, 2026 a US donor reports the events below. Which event still independently warrants deferral under FDA individual risk guidance?",
+    "stem": "A US donor reports the events shown at a visit on June 15, 2026. Which event alone still warrants deferral under FDA individual risk guidance?",
     "table": [
       [
         "Date in 2026",
@@ -739,7 +739,7 @@
     "area": "Blood banking",
     "topic": "Route history",
     "lessonId": "blood-deferrals",
-    "stem": "A donor last received injected HIV prevention medication on August 1, 2024 and last used oral prevention medication on March 1, 2026. Under FDA guidance current in June 2026, when have both intervals elapsed?",
+    "stem": "A donor last received injectable HIV prevention medication on August 1, 2024, and last took oral prevention medication on March 1, 2026. Under FDA guidance in effect in June 2026, when will both deferral periods have elapsed?",
     "options": [
       "August 1, 2026",
       "June 1, 2026",
@@ -765,7 +765,7 @@
     "area": "Blood banking",
     "topic": "Aliquot identity",
     "lessonId": "blood-neonatal",
-    "stem": "Four small red cell portions have different aliquot numbers but share a single parent donation. How many donor exposures by distinct donor are represented?",
+    "stem": "Four red cell aliquots have different identification numbers but come from the same donation. How many distinct donors has the recipient been exposed to?",
     "options": [
       "One",
       "Two",
@@ -791,7 +791,7 @@
     "area": "Blood banking",
     "topic": "Risk reduction",
     "lessonId": "blood-neonatal",
-    "stem": "A neonatal RBC label says leukocyte reduced. Which additional statement requires separate donor test documentation?",
+    "stem": "A neonatal red cell unit is labeled leukocyte reduced. Which additional claim requires documentation of a separate donor test?",
     "options": [
       "Donor CMV seronegative",
       "Residual leukocytes reduced",
@@ -821,7 +821,7 @@
     "area": "Blood banking",
     "topic": "Small-volume order",
     "lessonId": "blood-neonatal",
-    "stem": "An infant weighs 1.8 kg. The prescribed red cell suspension is 15 mL/kg. Which labeled aliquot supplies the exact ordered volume?",
+    "stem": "An infant weighs 1.8 kg. The prescribed volume of red cell suspension is 15 mL/kg. Which aliquot contains the exact volume ordered?",
     "options": [
       "27 mL",
       "15 mL",
@@ -847,7 +847,7 @@
     "area": "Blood banking",
     "topic": "Different safeguards",
     "lessonId": "blood-neonatal",
-    "stem": "A neonatal order specifies conventional irradiated RBCs from a CMV-seronegative donor. The assigned unit is leukoreduced and donor CMV testing is negative, but irradiation is undocumented. Which issue remains unresolved?",
+    "stem": "A neonatal order specifies irradiated red cells from a CMV-seronegative donor. The unit is leukoreduced and the donor tested negative for CMV, but irradiation is undocumented. Which risk remains unaddressed?",
     "options": [
       "Risk of donor T-cell proliferation",
       "Donor CMV antibody status",
@@ -877,7 +877,7 @@
     "area": "Blood banking",
     "topic": "Maternal antibody selection",
     "lessonId": "blood-neonatal",
-    "stem": "An intrauterine transfusion order requires D-negative group O RBCs lacking the maternal anti-c target, HbS-negative and irradiated. Which candidate satisfies every listed requirement before final compatibility checks?",
+    "stem": "An intrauterine transfusion requires irradiated group O, D-negative red cells that lack the antigen targeted by maternal anti-c and test negative for HbS. Which unit meets all requirements before final compatibility testing?",
     "table": [
       [
         "Unit",
@@ -944,7 +944,7 @@
     "area": "Blood banking",
     "topic": "Cell volume",
     "lessonId": "blood-neonatal",
-    "stem": "A neonatal service compares two prescribed suspensions. Using the measured hematocrits, which delivers more actual erythrocyte volume?",
+    "stem": "Based on the measured hematocrits, which prescribed neonatal suspension contains the greater volume of red cells, and by how much?",
     "table": [
       [
         "Suspension",
@@ -1055,7 +1055,7 @@
     "area": "Blood banking",
     "topic": "Short collection",
     "lessonId": "blood-phlebotomy",
-    "stem": "A teaching model estimates 225 mg of iron per 500 mL whole blood removed. A procedure ends after 400 mL. Assuming unchanged hemoglobin concentration, what is the estimated iron removal?",
+    "stem": "Assume that 500 mL of whole blood contains 225 mg of iron. If the hemoglobin concentration is constant, how much iron is removed in 400 mL?",
     "options": [
       "180 mg",
       "225 mg",
@@ -1081,7 +1081,7 @@
     "area": "Blood banking",
     "topic": "Separate decisions",
     "lessonId": "blood-phlebotomy",
-    "stem": "A patient has a valid therapeutic phlebotomy order. A component intended for allogeneic use has an unresolved release-testing discrepancy. What is appropriate under US requirements?",
+    "stem": "A therapeutic phlebotomy order is valid, but a component intended for allogeneic use has an unresolved discrepancy in release testing. Under US requirements, how should the component be handled?",
     "options": [
       "Hold pending investigation",
       "Release under the prescription",
@@ -1111,7 +1111,7 @@
     "area": "Blood banking",
     "topic": "Label exception",
     "lessonId": "blood-phlebotomy",
-    "stem": "A US center reviews a program for frequent therapeutic collections in hereditary hemochromatosis. Which case meets the disease-label exception in 21 CFR 630.15? Assume a prescription from the treating provider unless stated otherwise.",
+    "stem": "A US center performs frequent therapeutic collections for hereditary hemochromatosis. Assume each patient has a prescription from the treating provider unless otherwise stated. Which case meets the disease-labeling exception in 21 CFR 630.15?",
     "options": [
       "Eligible donor at a center offering free phlebotomy to all with this condition",
       "Eligible donor whose charge alone is waived at a center billing others with this condition",
@@ -1137,7 +1137,7 @@
     "area": "Blood banking",
     "topic": "Endpoint comparison",
     "lessonId": "blood-phlebotomy",
-    "stem": "Which interpretation best separates the two clinical objectives shown? The polycythemia vera service uses the lower hematocrit target from CYTO-PV.",
+    "stem": "The polycythemia vera service uses the lower hematocrit target from CYTO-PV. How do the results for these two patients compare with their respective treatment goals?",
     "table": [
       [
         "Patient",

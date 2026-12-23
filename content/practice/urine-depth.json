@@ -103,7 +103,7 @@
     "stem": "Which finding in a patient producing 5 L/day most strongly supports excess urinary solute as an important driver?",
     "options": [
       "Osmolality 480 mOsm/kg with marked glycosuria",
-      "Osmolality 90 mOsm/kg with ordinary glucose",
+      "Osmolality 90 mOsm/kg with normal glucose",
       "Osmolality 110 mOsm/kg after excessive water intake",
       "Osmolality 100 mOsm/kg during impaired vasopressin action"
     ],
@@ -178,11 +178,11 @@
     "topic": "Competing definitions",
     "lessonId": "urine-polyuria",
     "level": "Challenge",
-    "stem": "A patient excretes an unusually large urea load. Why might ordinary free water clearance and electrolyte-free water clearance differ substantially?",
+    "stem": "A patient excretes an unusually large urea load. Why might conventional free water clearance and electrolyte-free water clearance differ substantially?",
     "options": [
       "Urea contributes to measured osmolality",
       "Urea contributes directly to urine sodium",
-      "Ordinary clearance excludes all nonelectrolytes",
+      "Conventional free water clearance excludes all nonelectrolytes",
       "Electrolyte clearance ignores urine flow"
     ],
     "why": [
@@ -312,7 +312,7 @@
     "topic": "Generalized dysfunction",
     "lessonId": "urine-tubules",
     "level": "Application",
-    "stem": "A patient receiving a glucose transport inhibitor has glycosuria with ordinary blood glucose. What additional finding most strengthens concern for a broad proximal defect?",
+    "stem": "A patient receiving a glucose transport inhibitor has glycosuria with normal blood glucose. What additional finding most strengthens concern for a broad proximal defect?",
     "options": [
       "Aminoaciduria with phosphate wasting",
       "A higher urine glucose concentration alone",
@@ -342,7 +342,7 @@
     "topic": "Paired solute calculation",
     "lessonId": "urine-tubules",
     "level": "Challenge",
-    "stem": "Which estimate of phosphate excretion follows after aligning the units in this pair?",
+    "stem": "After converting the paired results to comparable units, what is the fractional excretion of phosphate?",
     "options": [
       "10%",
       "1%",
@@ -449,7 +449,7 @@
     "topic": "Acidic stone risk",
     "lessonId": "urine-stones",
     "level": "Foundation",
-    "stem": "A patient repeatedly produces urine at pH 5.0 despite ordinary daily uric acid output. Which chemical species becomes less soluble in this environment?",
+    "stem": "A patient repeatedly produces urine at pH 5.0 despite normal daily uric acid excretion. Which chemical species becomes less soluble in this environment?",
     "options": [
       "Undissociated uric acid",
       "Calcium phosphate",
@@ -535,7 +535,7 @@
     "topic": "Competing stone risks",
     "lessonId": "urine-stones",
     "level": "Challenge",
-    "stem": "A patient with calcium phosphate stones has the following paired profiles. Which statement best reconciles the results?",
+    "stem": "Why did calcium phosphate supersaturation rise despite the increase in urinary citrate?",
     "options": [
       "Higher pH may offset the citrate benefit",
       "Citrate elevation rules out increased risk",
@@ -700,7 +700,7 @@
     "topic": "Acid-sensitive proteins",
     "lessonId": "urine-protein",
     "level": "Application",
-    "stem": "Urine beta-2 microglobulin is unexpectedly low despite other evidence of proximal dysfunction. The specimen remained at pH 5.1. Which limitation applies?",
+    "stem": "Urine beta-2 microglobulin is unexpectedly low despite other evidence of proximal dysfunction. The specimen remained at pH 5.1. How might the urine pH affect the measured concentration?",
     "options": [
       "Acid degradation can lower recovery",
       "Acidity proves complete tubular uptake",
@@ -824,7 +824,7 @@
     "topic": "Mixed renal findings",
     "lessonId": "urine-protein",
     "level": "Challenge",
-    "stem": "A patient has heavy albumin loss, dysmorphic urinary RBCs and RBC casts. A small amount of low molecular weight protein is also elevated. What is the strongest localization?",
+    "stem": "A patient has heavy albumin loss, dysmorphic urinary RBCs and RBC casts. A small amount of low molecular weight protein is also elevated. Where is the main site of injury?",
     "options": [
       "Glomerular injury with possible tubular involvement",
       "Pure postural proteinuria without kidney disease",
@@ -884,7 +884,7 @@
     "topic": "Band matching",
     "lessonId": "urine-barrier",
     "level": "Foundation",
-    "stem": "Paired serum and CSF have identical oligoclonal IgG bands with no extra CSF bands. Which interpretation fits this pattern?",
+    "stem": "Paired serum and CSF have identical oligoclonal IgG bands with no extra CSF bands. What is the likely source of the CSF bands?",
     "options": [
       "Systemic bands reflected in CSF",
       "Exclusive local synthesis",
@@ -944,7 +944,7 @@
     "topic": "Unique band counts",
     "lessonId": "urine-barrier",
     "level": "Application",
-    "stem": "A method requires at least two CSF-restricted bands for positivity. Band letters denote matching positions. What interpretation follows?",
+    "stem": "A method requires at least two CSF-restricted bands for positivity. Band letters denote matching positions. How many bands are unique to CSF, and does the sample meet the criterion for positivity?",
     "options": [
       "Positive, with two unique CSF bands",
       "Negative, with one unique CSF band",
@@ -988,7 +988,7 @@
     "topic": "Scaled quotient",
     "lessonId": "urine-barrier",
     "level": "Challenge",
-    "stem": "The laboratory displays QAlb multiplied by 1,000 and reports QIgG unscaled. Which interpretation follows using a local upper index limit of 0.70?",
+    "stem": "The laboratory displays QAlb multiplied by 1,000 and reports QIgG unscaled. What is the IgG index, and how does it compare with the laboratory’s upper limit of 0.70?",
     "options": [
       "Index 0.60, within limit",
       "Index 0.0006, within limit",

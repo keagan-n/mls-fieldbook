@@ -7,11 +7,11 @@
     "cases": [],
     "sections": [
       {
-        "title": "Start with a measured interval",
-        "body": "Frequent small voids can occur with an ordinary daily volume. Before investigating polyuria, establish how much urine accumulated over a known period. Review collection completeness and the timing of fluid intake, diuretics, glucose changes and nutritional support. A concentration from one void cannot establish daily water excretion.\n\nUrine osmolality describes the number of dissolved particles per kilogram of water. The collecting duct responds to vasopressin by increasing water permeability. Water can then leave the tubule along an osmotic gradient established in the medulla. Concentrating urine depends on the hormone signal, collecting duct responsiveness and the medullary gradient. A dilute result alone cannot identify which part is responsible."
+        "title": "Urinary frequency and daily urine volume",
+        "body": "A patient who urinates frequently may still produce a normal volume of urine over 24 hours. Before investigating polyuria, establish how much urine accumulated over a known period. Review collection completeness and the timing of fluid intake, diuretics, glucose changes and nutritional support. A concentration from one void cannot establish daily water excretion.\n\nUrine osmolality describes the number of dissolved particles per kilogram of water. The collecting duct responds to vasopressin by increasing water permeability. Water can then leave the tubule along an osmotic gradient established in the medulla. Concentrating urine depends on the hormone signal, collecting duct responsiveness and the medullary gradient. A dilute result alone cannot identify which part is responsible."
       },
       {
-        "title": "When concentrated urine carries away excess water",
+        "title": "Water loss in concentrated urine",
         "body": "Osmolality counts dissolved particles in a kilogram of water. Urea, a product of protein breakdown, contributes to that count. A large amount of urea entering urine can hold water in the tubule and increase urine flow. The result can be a large volume of urine whose measured osmolality exceeds that of plasma.\n\nTo reason about blood sodium, ask how much water leaves relative to sodium and potassium. The amounts of these two ions in the body relative to body water help determine plasma sodium. Urea crosses most cell membranes readily and has less sustained effect on water distribution between cells and their surroundings.\n\nA common estimate of electrolyte-free water clearance multiplies urine flow by one minus the ratio of urine sodium plus urine potassium to plasma sodium. A positive answer means water is leaving in excess of those electrolytes. Predicting the actual change in plasma sodium also requires intake and other losses."
       },
       {
@@ -77,7 +77,7 @@
       ]
     ],
     "example": {
-      "prompt": "Urine flow is 5 mL/min, urine osmolality 180 mOsm/kg and plasma osmolality 300 mOsm/kg. What portion represents free water?",
+      "prompt": "Urine flow is 5 mL/min, urine osmolality 180 mOsm/kg and plasma osmolality 300 mOsm/kg. What is the free water clearance in mL/min?",
       "solution": "Osmolar clearance is 180 × 5/300 = 3 mL/min. The difference is 5 − 3 = 2 mL/min of free water. Positive clearance fits dilute urine."
     },
     "recall": {
@@ -101,11 +101,11 @@
     "cases": [],
     "sections": [
       {
-        "title": "Follow the filtered load",
+        "title": "Filtered load and tubular transport",
         "body": "The amount of a substance filtered per unit time equals the filtration rate multiplied by its filterable plasma concentration. The excreted amount equals urine concentration multiplied by flow. If secretion is negligible, the difference represents net reabsorption. Convert concentrations per deciliter before multiplying by milliliters per minute.\n\nThe proximal tubule reclaims much of the filtered phosphate, glucose, bicarbonate and amino acids. It also takes up filtered small proteins. Failure at several of these tasks can produce a recognizable pattern even before a dramatic change in serum creatinine. Glomerular filtration and tubular transport describe separate functions."
       },
       {
-        "title": "Why acidic urine can accompany bicarbonate loss",
+        "title": "Why urine can be acidic despite bicarbonate loss",
         "body": "Bicarbonate is a base that helps buffer acid in blood. The kidneys filter bicarbonate and normally return most of it to the blood in the proximal tubule. When this early segment loses some of its capacity, the plasma concentration at which bicarbonate spills into urine falls. This concentration is called the renal threshold.\n\nInitially, the filtered amount exceeds the reduced capacity. Bicarbonate escapes into urine, where it can raise the pH. Over time the plasma bicarbonate concentration falls. Less bicarbonate is now filtered each minute, eventually allowing the remaining transport capacity to recover most of what arrives.\n\nIf the distal tubule can still secrete acid, the urine can now become quite acidic while blood bicarbonate remains low. The word proximal tells you where the transport problem lies. The urine pH reflects what leaves the entire nephron after both early and late segments have acted."
       },
       {
@@ -141,7 +141,7 @@
       },
       {
         "title": "Recognize a shared transport problem",
-        "body": "Isolated phosphate wasting can reflect hormonal regulation of phosphate transport. A broader pattern of phosphaturia, glycosuria with ordinary blood glucose, aminoaciduria and low molecular weight proteinuria suggests generalized proximal tubule dysfunction, often called Fanconi syndrome. Bicarbonate loss may add a normal anion gap metabolic acidosis.\n\nAvoid assigning a syndrome from one result. A glucose transport inhibitor can cause glycosuria by design. Low phosphate can result from redistribution without urinary wasting. Look for measurements that make one explanation account for several independent findings."
+        "body": "Isolated phosphate wasting can reflect hormonal regulation of phosphate transport. A broader pattern of phosphaturia, glycosuria with normal blood glucose, aminoaciduria and low molecular weight proteinuria suggests generalized proximal tubule dysfunction, often called Fanconi syndrome. Bicarbonate loss may add a normal anion gap metabolic acidosis.\n\nAvoid assigning a syndrome from one result. A glucose transport inhibitor can cause glycosuria by design. Low phosphate can result from redistribution without urinary wasting. Look for measurements that make one explanation account for several independent findings."
       }
     ],
     "sources": [
@@ -175,7 +175,7 @@
       ]
     ],
     "example": {
-      "prompt": "Urine phosphate is 30 mg/dL and urine creatinine 75 mg/dL. Plasma phosphate is 2 mg/dL and creatinine 0.8 mg/dL. Calculate both fractions.",
+      "prompt": "Urine phosphate is 30 mg/dL and urine creatinine 75 mg/dL. Plasma phosphate is 2 mg/dL and creatinine 0.8 mg/dL. What percentages of filtered phosphate are excreted and reabsorbed?",
       "solution": "Fractional excretion = 30 × 0.8 / (2 × 75) × 100 = 16%. Estimated tubular reabsorption is 100 − 16 = 84%. In hypophosphatemia, assess whether the kidney is conserving enough phosphate."
     },
     "recall": {
@@ -199,11 +199,11 @@
     "cases": [],
     "sections": [
       {
-        "title": "From solute to crystal",
+        "title": "Supersaturation and crystal formation",
         "body": "Supersaturation describes the driving force for a particular salt to crystallize. The relevant ions, their chemical activity, urine pH and complex formation all matter. A supersaturation ratio above one indicates thermodynamic potential for that phase to form. Formation of a retained stone depends on additional events including nucleation, crystal growth and inhibition.\n\nA crystal from one void supplies a clue about that specimen. It cannot reconstruct a day of excretion or establish the composition of a retained stone. Integrate any reliable stone analysis with the history and a representative metabolic profile."
       },
       {
-        "title": "How intestinal fat absorption changes urinary oxalate",
+        "title": "Fat absorption and urinary oxalate",
         "body": "Calcium and oxalate can join in the intestine or in urine. The location matters. When these ions form poorly soluble calcium oxalate in the gut, less oxalate remains available for absorption. When they combine in urine, the resulting crystals can contribute to a stone.\n\nIf the small intestine absorbs fat poorly, unabsorbed fatty acids reach the colon and bind calcium. Less calcium remains available to bind oxalate. More dissolved oxalate can then cross the bowel wall, enter the circulation and reach the kidneys. Excess urinary oxalate from increased intestinal absorption is called enteric hyperoxaluria.\n\nChronic diarrhea can also reduce urine volume as water is lost through the bowel. Two changes may therefore occur together. The kidneys excrete more oxalate per day, and there is less urine to dilute that amount. A timed profile separates the contributions of these changes."
       },
       {
@@ -223,7 +223,7 @@
           [
             "Persistently low pH",
             "More poorly soluble undissociated uric acid",
-            "Uric acid output may be ordinary"
+            "Uric acid excretion may be normal"
           ],
           [
             "Higher pH",
@@ -265,11 +265,11 @@
       ]
     ],
     "example": {
-      "prompt": "Urine calcium falls from 180 to 120 mg/L as daily volume rises from 1.2 to 2.0 L. Did the daily amount fall?",
+      "prompt": "Urine calcium falls from 180 to 120 mg/L as daily volume rises from 1.2 to 2.0 L. How did total daily calcium excretion change?",
       "solution": "The first collection contains 180 × 1.2 = 216 mg. The second contains 120 × 2 = 240 mg. Concentration fell, but the amount increased by 24 mg/day."
     },
     "recall": {
-      "prompt": "A patient has ordinary uric acid output but repeated urine pH near 5. Why might uric acid stones still occur?",
+      "prompt": "A patient has normal uric acid excretion but repeated urine pH near 5. Why might uric acid stones still occur?",
       "solution": "Acidity shifts urate toward poorly soluble undissociated uric acid. A typical daily amount can exceed solubility in that environment."
     },
     "walkthrough": {
@@ -289,7 +289,7 @@
     "cases": [],
     "sections": [
       {
-        "title": "Locate the abnormal flux",
+        "title": "Where does urinary protein come from?",
         "body": "The glomerular filtration barrier normally restricts large circulating proteins. A portion of smaller plasma proteins reaches the filtrate and is reclaimed by proximal tubular cells. Urinary protein can therefore increase because permeability rises, uptake fails or the delivered amount exceeds the tubule’s capacity. Bleeding and inflammation downstream can add proteins after filtration as well.\n\nDetermine which proteins predominate. Marked albumin loss suggests glomerular permeability. Increased alpha-1 microglobulin or retinol-binding protein with relatively little albumin supports reduced proximal uptake. A large monoclonal free light chain load can overwhelm reabsorption even when uptake initially functions. A small albumin fraction alone cannot identify the remaining material.",
         "table": [
           [
@@ -320,7 +320,7 @@
         ]
       },
       {
-        "title": "When creatinine changes the apparent albumin loss",
+        "title": "How creatinine affects the albumin-to-creatinine ratio",
         "body": "A spot urine albumin-to-creatinine ratio, or ACR, adjusts for water concentration. If twice as much water carries the same amounts of albumin and creatinine, both measured concentrations fall by half. Their ratio stays the same. This makes ACR useful when hydration varies between specimens.\n\nThe adjustment depends on how much creatinine the person produces. Creatinine comes largely from the turnover of creatine in muscle. A person with very little muscle may excrete much less creatinine per day than someone with more muscle. With less creatinine in the denominator, the same daily albumin loss produces a larger ratio.\n\nRead the units aloud. Milligrams of albumin per gram of creatinine describe two substances relative to each other. Milligrams of albumin per day describe an amount over time. The numbers coincide when daily creatinine excretion happens to be 1 g. A timed measurement can help explain an unexpected discrepancy."
       },
       {
@@ -329,7 +329,7 @@
       },
       {
         "title": "Separate posture from persistence",
-        "body": "An adolescent may have increased protein excretion while upright and ordinary excretion overnight. A first morning specimen after recumbency can be compared with a daytime collection. Use ratios or timed rates to limit the influence of changing water intake. If intervals differ, divide each amount by its own duration before comparing rates.\n\nPersistent first morning abnormalities, hypertension, declining filtration or an active sediment warrant evaluation beyond a postural explanation. A postural pattern is most convincing when it recurs in an otherwise reassuring assessment. Record recent exertion, fever and clinical symptoms before interpreting borderline results."
+        "body": "An adolescent may have increased protein excretion while upright and normal excretion overnight. A first morning specimen after recumbency can be compared with a daytime collection. Use ratios or timed rates to limit the influence of changing water intake. If intervals differ, divide each amount by its own duration before comparing rates.\n\nPersistent first morning abnormalities, hypertension, declining filtration or an active sediment warrant evaluation beyond a postural explanation. A postural pattern is most convincing when it recurs in an otherwise reassuring assessment. Record recent exertion, fever and clinical symptoms before interpreting borderline results."
       }
     ],
     "sources": [
@@ -363,7 +363,7 @@
       ]
     ],
     "example": {
-      "prompt": "One specimen gives albumin/creatinine 120 mg/g and protein/creatinine 0.80 g/g. What proportion is measured albumin?",
+      "prompt": "One specimen gives albumin/creatinine 120 mg/g and protein/creatinine 0.80 g/g. What percentage of the measured urine protein is albumin?",
       "solution": "Convert 0.80 g/g to 800 mg/g. Divide 120 by 800 to obtain 0.15, or 15%. The other 85% merits characterization before assigning a mechanism."
     },
     "recall": {
@@ -387,11 +387,11 @@
     "cases": [],
     "sections": [
       {
-        "title": "Why serum matters",
+        "title": "Why compare CSF with serum?",
         "body": "Most cerebrospinal fluid proteins arrive from blood. Albumin is synthesized outside the central nervous system. Its CSF-to-serum quotient provides a reference for transfer across the blood–CSF interface and for CSF flow. A high quotient can accompany impaired barrier function or altered turnover. The applicable reference depends partly on age and reporting convention.\n\nIgG can also be produced within the central nervous system. A high CSF concentration alone leaves several possibilities, including high serum IgG and increased transfer. Obtain comparable serum values from the same clinical interval. If a collection introduces blood, consider its impact on protein measurements before attributing changes to disease."
       },
       {
-        "title": "Why a normal IgG index can coexist with restricted bands",
+        "title": "CSF-restricted bands with a normal IgG index",
         "body": "Immunoglobulin G, or IgG, is a family of antibodies. Each group of related antibody-producing cells makes molecules with similar properties. A small number of active groups can produce a recognizable pattern of narrow bands when the antibodies are separated by electrical charge.\n\nThe IgG index asks whether the total amount of IgG in cerebrospinal fluid (CSF) seems high relative to the transfer of albumin from blood. An antibody response confined to a few groups of cells can produce distinct bands while adding very little to the total IgG concentration. The index can remain within its reference interval.\n\nA paired band report asks where those groups of antibodies appear. Matching bands can reflect a response shared with blood. Additional bands confined to CSF support local antibody production, also called intrathecal synthesis. Several inflammatory conditions can produce this pattern. It provides evidence about where antibodies arose while leaving the underlying disease open."
       },
       {
@@ -448,7 +448,7 @@
       ]
     ],
     "example": {
-      "prompt": "CSF IgG is 6 mg/dL and serum IgG 1,000 mg/dL. CSF albumin is 30 mg/dL and serum albumin 4,000 mg/dL. Calculate the index.",
+      "prompt": "CSF IgG is 6 mg/dL and serum IgG 1,000 mg/dL. CSF albumin is 30 mg/dL and serum albumin 4,000 mg/dL. What is the CSF IgG index?",
       "solution": "The quotients are 6/1,000 = 0.006 and 30/4,000 = 0.0075. Their ratio is 0.80. Apply the local interpretive interval."
     },
     "recall": {

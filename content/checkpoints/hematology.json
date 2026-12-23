@@ -5,7 +5,7 @@
     "topic": "Method comparison",
     "lessonId": "heme-indices",
     "level": "Challenge",
-    "stem": "Two systems measure the same specimen. Both derive Hct from RBC and MCV. Which measurement explains the discrepant Hct while preserving agreement in MCH?",
+    "stem": "Two analyzers use the RBC count and MCV to calculate hematocrit for the same specimen. Which measurement accounts for the difference in hematocrit despite identical MCH values?",
     "options": [
       "RBC volume measurement",
       "Photometric hemoglobin",
@@ -57,7 +57,7 @@
     "topic": "Lysis resistance",
     "lessonId": "heme-indices",
     "level": "Challenge",
-    "stem": "An impedance WBC count greatly exceeds the film estimate. Microscopy of the WBC channel suspension reveals intact erythrocytes. A validated alternative method using stronger lysis agrees with the film. What should the laboratory investigate?",
+    "stem": "An impedance WBC count greatly exceeds the film estimate. Microscopy of the WBC channel suspension reveals intact erythrocytes. A validated alternative method using stronger lysis agrees with the film. What most likely caused the falsely elevated impedance count?",
     "options": [
       "Red cells surviving the first reagent",
       "A large unreported band population",
@@ -83,7 +83,7 @@
     "topic": "Simultaneous interferences",
     "lessonId": "heme-indices",
     "level": "Challenge",
-    "stem": "A sample has lipemic plasma and giant platelets larger than the impedance gate. A validated plasma replacement normalizes Hb and MCHC. Platelets still read low. What remains necessary?",
+    "stem": "A lipemic specimen contains giant platelets that exceed the analyzer’s platelet size threshold. After a validated plasma replacement, the Hb and MCHC return to normal but the platelet count remains low. What is needed to verify the platelet result?",
     "options": [
       "An independent platelet estimate or count",
       "A second replacement until platelets rise",
@@ -113,7 +113,7 @@
     "topic": "Iron delivery versus supply",
     "lessonId": "heme-anemia",
     "level": "Challenge",
-    "stem": "Two patients have the same serum iron. In which patient is a compensatory increase in iron-binding capacity accompanying depleted stores most evident?",
+    "stem": "Two patients have the same serum iron concentration. Which patient has evidence of depleted iron stores and increased iron-binding capacity, and what is that patient’s transferrin saturation?",
     "options": [
       "A, with 10% saturation",
       "A, with 20% saturation",
@@ -170,7 +170,7 @@
     "topic": "Marrow output versus destruction",
     "lessonId": "heme-anemia",
     "level": "Challenge",
-    "stem": "A patient has macrocytic pancytopenia, high LDH, increased indirect bilirubin and few circulating reticulocytes. Which additional finding most strongly redirects workup toward ineffective DNA synthesis?",
+    "stem": "A patient has pancytopenia with macrocytosis, high LDH activity, elevated indirect bilirubin and a low reticulocyte count. Which additional finding most strongly suggests impaired DNA synthesis?",
     "options": [
       "Hypersegmented neutrophils with macro-ovalocytes",
       "Spherocytes with an IgG-positive DAT",
@@ -204,15 +204,15 @@
     "topic": "Sequential interpretation",
     "lessonId": "heme-anemia",
     "level": "Challenge",
-    "stem": "A neurologically symptomatic patient with normal kidney function has low B12, elevated methylmalonic acid and negative intrinsic factor antibodies. Which conclusion separates deficiency from etiology?",
+    "stem": "A patient with neurologic symptoms and normal renal function has low vitamin B12 and elevated methylmalonic acid. Testing for intrinsic factor antibodies is negative. What do these results establish about vitamin B12 deficiency and its cause?",
     "options": [
-      "Deficiency is supported, cause unresolved",
+      "B12 deficiency is likely, but its cause is uncertain",
       "Deficiency is excluded by serology",
       "Dietary deficiency is confirmed",
       "Isolated folate deficiency is most likely"
     ],
     "why": [
-      "Concordant chemistry supports deficiency. A negative antibody result lacks full sensitivity.",
+      "The low vitamin B12 and elevated methylmalonic acid support deficiency. The intrinsic factor antibody test lacks sufficient sensitivity to exclude pernicious anemia.",
       "The antibody test addresses one mechanism of deficiency.",
       "Negative serology cannot identify inadequate intake.",
       "That would not explain both low B12 and elevated methylmalonic acid."
@@ -234,7 +234,7 @@
     "topic": "Absent adult hemoglobin",
     "lessonId": "heme-globin",
     "level": "Challenge",
-    "stem": "A 15-year-old with no transfusions or hydroxyurea has HbS 88%, F 6%, A2 6%, A absent and persistent iron-replete microcytosis. Which distinction merits targeted molecular resolution?",
+    "stem": "A 15-year-old with adequate iron stores has persistent microcytosis, no history of transfusion and no hydroxyurea use. Hemoglobin fractionation shows 88% HbS, 6% HbF, 6% HbA₂ and no HbA. Which two conditions should molecular testing distinguish?",
     "options": [
       "HbSS versus HbS/β⁰",
       "Sickle trait versus HbS/β⁺",
@@ -268,7 +268,7 @@
     "topic": "Family segregation",
     "lessonId": "heme-globin",
     "level": "Challenge",
-    "stem": "A parent with deletional HbH disease (––/−α) and a partner with a full complement (αα/αα) seek counseling. Which outcomes are expected from these alleles?",
+    "stem": "One parent has deletional HbH disease (––/−α). The other has four intact α-globin genes (αα/αα). What distribution of α-globin genotypes is expected among their children?",
     "options": [
       "Half cis trait and half single deletions",
       "Half HbH disease and half cis trait",
@@ -298,7 +298,7 @@
     "topic": "Age-dependent variants",
     "lessonId": "heme-globin",
     "level": "Challenge",
-    "stem": "A newborn screen reports Hb Bart’s. Later fractionation shows HbH and no measurable Bart’s. Alpha gene testing confirms the same deletion pattern on both samples. What connects the results?",
+    "stem": "Newborn screening detects Hb Bart’s. Later testing shows HbH and no measurable Hb Bart’s. Both specimens show the same α-globin gene deletions. Why does the hemoglobin pattern change?",
     "options": [
       "The excess chain changes with age",
       "Alpha gene dosage recovered in infancy",
@@ -332,7 +332,7 @@
     "topic": "Timing of urinary iron",
     "lessonId": "heme-hemolysis",
     "level": "Challenge",
-    "stem": "After an established intravascular hemolytic episode, plasma free Hb has normalized. Urine sediment still contains iron-positive tubular cells. What sequence explains the lag?",
+    "stem": "Plasma free hemoglobin has returned to normal after an episode of intravascular hemolysis. Why are iron-positive tubular cells still present in the urine sediment?",
     "options": [
       "Tubules took up filtered Hb and later shed iron",
       "Intact RBCs passed directly into tubules",
@@ -362,15 +362,15 @@
     "topic": "Countervailing signals",
     "lessonId": "heme-hemolysis",
     "level": "Challenge",
-    "stem": "A patient with inflammatory disease develops a falling Hb, reticulocytosis, high indirect bilirubin and LDH. Haptoglobin is within range and CRP has surged. How should this conflict be resolved?",
+    "stem": "A patient with inflammatory disease has a falling hemoglobin concentration, reticulocytosis, elevated indirect bilirubin and increased LDH activity. Haptoglobin is within the reference interval, and CRP has risen sharply. How should the laboratory interpret the findings in the setting of inflammation?",
     "options": [
-      "Inflammation can mask scavenger depletion",
+      "Inflammation can mask a decrease in haptoglobin",
       "The normal haptoglobin excludes hemolysis",
       "Inflammation directly proves immune hemolysis",
       "The reticulocyte rise establishes iron restriction"
     ],
     "why": [
-      "Increased acute-phase production can offset consumption. Review the film and other hemolysis findings.",
+      "Inflammation can increase haptoglobin production enough to offset its consumption during hemolysis. Interpret the result with the reticulocyte count, bilirubin and LDH.",
       "An acute-phase change weakens the exclusion value.",
       "CRP does not demonstrate red cell coating.",
       "A brisk response favors replacement of lost cells over isolated restriction."
@@ -392,7 +392,7 @@
     "topic": "Clonal confirmation",
     "lessonId": "heme-hemolysis",
     "level": "Challenge",
-    "stem": "A tiny FLAER-negative cluster is found only in a poorly separated granulocyte gate. Monocytes were not acquired. What would strengthen the evidence for an acquired stem-cell clone?",
+    "stem": "A small FLAER-negative population is seen in a poorly separated granulocyte gate. No monocyte data are available. What additional evidence would support the presence of an acquired stem cell clone?",
     "options": [
       "Verify independent GPI markers across lineages",
       "Double the gating width and recount all events",
@@ -422,7 +422,7 @@
     "topic": "Acquired inhibition",
     "lessonId": "heme-platelets",
     "level": "Challenge",
-    "stem": "A patient without earlier bleeding has new mucosal bleeding and depressed responses including arachidonic acid. Medication reconciliation identifies recent aspirin. What should precede hereditary classification?",
+    "stem": "A patient with no previous bleeding history develops mucosal bleeding. Platelet responses to several agonists, including arachidonic acid, are reduced. A medication review reveals recent aspirin use. What should be done before attributing the findings to an inherited disorder?",
     "options": [
       "Discuss drug effects and retest when appropriate",
       "Diagnose inherited granule loss from this curve",
@@ -452,7 +452,7 @@
     "topic": "Second-line VWF testing",
     "lessonId": "heme-platelets",
     "level": "Challenge",
-    "stem": "VWF antigen is 70 IU/dL, platelet-binding activity 28 IU/dL. Inherited qualitative VWD is suspected. Which pair of follow-up approaches can evaluate loss of high molecular weight forms?",
+    "stem": "A patient with suspected qualitative von Willebrand disease has VWF antigen of 70 IU/dL and platelet-binding activity of 28 IU/dL. Which pair of tests can help assess loss of high-molecular-weight VWF multimers?",
     "options": [
       "Multimers or collagen binding/antigen",
       "Repeat antigen or repeat platelet enumeration",
@@ -512,7 +512,7 @@
     "topic": "Selective deficiency",
     "lessonId": "heme-coagulation",
     "level": "Challenge",
-    "stem": "A child with postsurgical bleeding has isolated prolonged aPTT correcting immediately and after incubation. VIII and IX are normal. Which additional factor assay best targets a bleeding-associated deficiency?",
+    "stem": "A child with postoperative bleeding has an isolated prolonged aPTT that corrects both immediately and after incubation in a mixing study. Factor VIII and IX activities are normal. Which additional factor deficiency could explain the bleeding and the prolonged aPTT?",
     "options": [
       "Factor XI",
       "Factor XII",
@@ -542,9 +542,9 @@
     "topic": "Multiple abnormalities",
     "lessonId": "heme-coagulation",
     "level": "Challenge",
-    "stem": "A patient with new spontaneous muscle bleeding has prolonged aPTT, low one-stage FVIII and a positive lupus anticoagulant study. Which response best avoids missing an acquired factor inhibitor?",
+    "stem": "A patient with new spontaneous muscle bleeding has a prolonged aPTT, low factor VIII activity by a one-stage assay and a positive lupus anticoagulant test. How should the laboratory evaluate the low factor VIII activity in the presence of a lupus anticoagulant?",
     "options": [
-      "LA-insensitive chromogenic FVIII",
+      "Use a chromogenic factor VIII assay insensitive to lupus anticoagulant",
       "Use the LA finding to end the bleeding workup",
       "Infer inhibitor titer from aPTT prolongation",
       "Classify inherited hemophilia from one assay"
@@ -572,7 +572,7 @@
     "topic": "Clot stability confirmation",
     "lessonId": "heme-coagulation",
     "level": "Challenge",
-    "stem": "A patient with recurrent delayed surgical bleeding has normal PT, aPTT and a negative qualitative clot solubility screen. A quantitative FXIII result is reproducibly low. How can both observations be valid?",
+    "stem": "A patient with recurrent delayed postoperative bleeding has normal PT and aPTT results and a negative qualitative clot solubility screen. Quantitative factor XIII activity is low on repeat testing. What accounts for the discrepancy between the two factor XIII tests?",
     "options": [
       "Residual activity may stabilize the screening clot",
       "PT directly excludes reduced XIII activity",
@@ -602,7 +602,7 @@
     "topic": "Discordant pathways",
     "lessonId": "heme-consumption",
     "level": "Challenge",
-    "stem": "Which patient most warrants urgent evaluation for severe ADAMTS13 deficiency when both show thrombocytopenia, hemolysis and schistocytes?",
+    "stem": "Both patients have thrombocytopenia, hemolysis and schistocytes. Which patient’s additional laboratory findings most strongly suggest severe ADAMTS13 deficiency?",
     "options": [
       "A, with relatively preserved coagulation tests",
       "B, because PT is longest",
@@ -659,7 +659,7 @@
     "topic": "Probability after reassessment",
     "lessonId": "heme-consumption",
     "level": "Challenge",
-    "stem": "A provisional low 4Ts score used an assumed admission platelet baseline. Outside records now show an earlier heparin start, a greater than 50% fall beginning on day six and a new confirmed thrombosis. What is the laboratory priority?",
+    "stem": "The initial low 4Ts score was based on an assumed admission platelet count. Outside records show that heparin began earlier, the platelet count fell by more than 50% beginning on day 6, and a new thrombosis was confirmed. How should the laboratory use this information?",
     "options": [
       "Recalculate pretest probability using the full timeline",
       "Preserve the first score because it was documented",
@@ -685,7 +685,7 @@
     "topic": "Interpreting a treated sample",
     "lessonId": "heme-consumption",
     "level": "Challenge",
-    "stem": "A suspected TTP case has ADAMTS13 activity 32% from plasma drawn after exchange. An appropriately stored pretreatment aliquot is located. Which comparison is most informative?",
+    "stem": "A patient with suspected TTP has an ADAMTS13 activity of 32% in a specimen collected after plasma exchange. A properly stored pretreatment specimen is available. How should the laboratory assess the patient’s ADAMTS13 activity at presentation?",
     "options": [
       "Measure activity on the pretreatment aliquot",
       "Exclude TTP from the postexchange value",
@@ -711,7 +711,7 @@
     "topic": "Marrow pattern comparison",
     "lessonId": "heme-mpn",
     "level": "Challenge",
-    "stem": "Both marrows carry CALR mutations and have thrombocytosis. Which combination favors prefibrotic primary myelofibrosis over essential thrombocythemia?",
+    "stem": "Two patients with thrombocytosis have CALR mutations. Which patient’s marrow findings favor prefibrotic primary myelofibrosis over essential thrombocythemia?",
     "options": [
       "B, with atypical clusters and granulocytic expansion",
       "A, with isolated mature megakaryocyte expansion",
@@ -768,9 +768,9 @@
     "topic": "Response depth",
     "lessonId": "heme-mpn",
     "level": "Challenge",
-    "stem": "Serial CML testing uses the same standardized assay with adequate control transcripts. Which milestone has been reached at the latest draw?",
+    "stem": "The same standardized assay was used for both CML specimens, and control transcript levels were adequate. What level of molecular response does the most recent BCR::ABL1 result indicate?",
     "options": [
-      "Major response without MR4",
+      "Major molecular response without MR4",
       "MR4 without MR4.5",
       "MR4.5 without MR5",
       "Loss of major response"
@@ -812,7 +812,7 @@
     "topic": "Baseline method choice",
     "lessonId": "heme-mpn",
     "level": "Challenge",
-    "stem": "New CML is confirmed by a fusion assay. The clinician wants a baseline survey for additional clonal chromosomal abnormalities and identification of the transcript for follow-up. Which pairing answers both?",
+    "stem": "A fusion assay confirms newly diagnosed CML. Which pair of studies will detect additional clonal chromosomal abnormalities at diagnosis and identify the transcript for subsequent monitoring?",
     "options": [
       "Marrow karyotype and transcript typing",
       "Fusion-specific FISH and repeat targeted FISH",
@@ -842,7 +842,7 @@
     "topic": "Sampling sensitivity",
     "lessonId": "heme-acute",
     "level": "Challenge",
-    "stem": "Posttherapy AML flow reports no abnormal cells in a late aspirate pull with few marrow elements. The diagnostic abnormality was marrow-restricted. What limits this negative result most?",
+    "stem": "After AML therapy, flow cytometry detects no abnormal cells in a late marrow aspirate sample containing few marrow elements. At diagnosis, the abnormal cells were confined to the marrow. Which specimen limitation most affects interpretation of the negative result?",
     "options": [
       "Dilution by peripheral blood",
       "Excess representation of marrow blasts",
@@ -868,7 +868,7 @@
     "topic": "Marker intensity",
     "lessonId": "heme-acute",
     "level": "Challenge",
-    "stem": "Only weak CD19 is present in an ambiguous acute leukemia. CD79a is strong and CD3 is absent. Using WHO fifth-edition B-lineage criteria, which additional finding best establishes B differentiation?",
+    "stem": "In an acute leukemia of ambiguous lineage, the blasts express weak CD19 and strong CD79a but lack CD3. Under the fifth edition WHO criteria, which additional finding would establish B-cell lineage?",
     "options": [
       "Strong CD10 on the blasts",
       "Strong CD34 on the blasts",
@@ -898,7 +898,7 @@
     "topic": "Discordance across treatment phases",
     "lessonId": "heme-acute",
     "level": "Challenge",
-    "stem": "An APL patient has detectable PML::RARA transcripts immediately after induction, with maturing cells and improving counts. What is the most defensible interpretation?",
+    "stem": "Immediately after induction therapy for APL, PML::RARA transcripts remain detectable. Cells are maturing and blood counts are improving. How should the molecular result be interpreted at this stage?",
     "options": [
       "Early persistence can reflect ongoing differentiation",
       "The induction result alone proves resistance",
@@ -928,7 +928,7 @@
     "topic": "Nested cell fractions",
     "lessonId": "heme-lymphoid",
     "level": "Challenge",
-    "stem": "A typical restricted CLL phenotype persists for five months. Flow reports the clone as 80% of B cells. What is the absolute clonal count and does it meet the blood count criterion for CLL?",
+    "stem": "A clonal B-cell population with a typical CLL phenotype has persisted for five months. Flow cytometry shows that the clone accounts for 80% of B cells. What is the absolute clonal B-cell count, and does it meet the blood count criterion for CLL?",
     "options": [
       "5.76 × 10⁹/L, yes",
       "9.6 × 10⁹/L, yes",
@@ -980,7 +980,7 @@
     "topic": "Imaging evidence",
     "lessonId": "heme-lymphoid",
     "level": "Challenge",
-    "stem": "A patient with 18% clonal plasma cells has one PET-avid site without CT osteolysis, osteoporosis and a compression fracture without a lytic lesion. No other defining event is present. Which interpretation follows?",
+    "stem": "A patient has 18% clonal marrow plasma cells, osteoporosis and a compression fracture without a lytic lesion. A single PET-avid site shows no osteolysis on CT. No other myeloma-defining event is present. Do the imaging findings meet the criterion for myeloma-related bone disease?",
     "options": [
       "The bone destruction criterion remains unproven",
       "The PET signal establishes a lytic lesion",
@@ -1006,7 +1006,7 @@
     "topic": "Distinguishing mature clones",
     "lessonId": "heme-lymphoid",
     "level": "Challenge",
-    "stem": "Both patients have an expanded CD5-positive B-cell clone. Which finding warrants closer evaluation for mantle cell lymphoma before accepting typical CLL?",
+    "stem": "Both patients have an expanded CD5-positive B-cell clone. Which patient’s immunophenotype warrants further evaluation for mantle cell lymphoma before a diagnosis of CLL?",
     "options": [
       "B, because both CD23 and CD200 are absent",
       "A, because both CD23 and CD200 are present",
@@ -1063,7 +1063,7 @@
     "topic": "Recovery timing",
     "lessonId": "heme-reticulocytes",
     "level": "Challenge",
-    "stem": "After marrow suppression, absolute reticulocytes remain 12 × 10⁹/L for two days while IRF rises from 10% to 35%. Which inference can be made directly?",
+    "stem": "After marrow suppression, the absolute reticulocyte count remains 12 × 10⁹/L for two days while the immature reticulocyte fraction rises from 10% to 35%. What change in the reticulocyte population can be established from these data?",
     "options": [
       "Immature cells rose from 1.2 to 4.2 × 10⁹/L",
       "Total output has normalized",
@@ -1071,7 +1071,7 @@
       "Hemoglobin must have increased 3.5-fold"
     ],
     "why": [
-      "Multiplying each fraction by 12 shows a changing age distribution before total recovery.",
+      "The absolute immature reticulocyte count increases from 12 × 0.10 = 1.2 to 12 × 0.35 = 4.2 × 10⁹/L even though the total reticulocyte count is unchanged.",
       "The total remains low despite a shift toward younger cells.",
       "Their count fell from 10.8 to 7.8 as the immature component rose.",
       "A maturity fraction does not predict hemoglobin concentration proportionally."
@@ -1140,7 +1140,7 @@
     "topic": "Discordant time windows",
     "lessonId": "heme-reticulocytes",
     "level": "Challenge",
-    "stem": "After an inflammatory flare, reticulocyte hemoglobin falls below the local interval while mature-cell MCH remains unchanged and ferritin rises. What is the best working explanation?",
+    "stem": "After an inflammatory flare, reticulocyte hemoglobin falls below the reference interval. The MCH of mature red cells is unchanged and ferritin increases. What most likely explains the change in reticulocyte hemoglobin?",
     "options": [
       "Recent iron restriction in emerging cells",
       "New abundance of iron in erythroblasts",
@@ -1174,7 +1174,7 @@
     "topic": "Stacking versus clumping",
     "lessonId": "heme-film",
     "level": "Challenge",
-    "stem": "Two films show red cell aggregation. Which sample most warrants investigation for biased red cell enumeration caused by agglutination?",
+    "stem": "Both blood smears show red cell aggregation. In which specimen is agglutination most likely to have affected the automated RBC count?",
     "options": [
       "B, with irregular clumps and high MCHC",
       "A, with orderly linear stacks",
@@ -1182,7 +1182,7 @@
       "Neither, because Hb is unchanged"
     ],
     "why": [
-      "Aggregates may register as fewer larger particles. Stable Hb then produces implausible indices.",
+      "The analyzer may count a cluster of red cells as one large particle. The low RBC count and unchanged hemoglobin help explain the abnormal calculated indices.",
       "Rouleaux and high plasma protein fit protein-mediated stacking.",
       "A stacked appearance cannot establish immune sensitization.",
       "Photometric Hb can remain stable despite faulty cell enumeration."
@@ -1235,7 +1235,7 @@
     "topic": "Selecting a confirmatory stain",
     "lessonId": "heme-film",
     "level": "Challenge",
-    "stem": "A red cell preparation shows numerous evenly dispersed blue dots. Prussian blue controls pass and the dots remain unstained. Which interpretation best connects distribution and chemistry?",
+    "stem": "Red cells contain numerous evenly distributed blue dots. The dots do not stain with Prussian blue, and the stain controls are satisfactory. What is the most likely explanation for these inclusions?",
     "options": [
       "Stippling from ribosomal aggregates",
       "Small clusters of Pappenheimer bodies",
@@ -1269,9 +1269,9 @@
     "topic": "Analyzer and morphology",
     "lessonId": "heme-film",
     "level": "Challenge",
-    "stem": "An adult with new thrombocytopenia has an elevated automated fragment flag. Expert film review finds 1.4% characteristic fragments as the dominant abnormality and LDH is elevated. How should the flag be used?",
+    "stem": "An adult with new thrombocytopenia and an elevated LDH level has an automated red cell fragment flag. On blood smear review, characteristic fragments account for 1.4% of red cells and are the predominant abnormality. How should the laboratory respond to these findings?",
     "options": [
-      "Escalate possible microangiopathy",
+      "Notify the clinical team of possible microangiopathy",
       "Identify immune TTP solely from the flag",
       "Suppress the film count because it exceeds 1%",
       "Apply a universal 5% limit before notification"
@@ -1329,7 +1329,7 @@
     "topic": "Mixed cell populations",
     "lessonId": "heme-enzymes",
     "level": "Challenge",
-    "stem": "A patient heterozygous for a G6PD variant has intermediate enzyme activity. Which model gives 55 units if normal cells contribute 100 units and deficient cells 10 units, with equal Hb per cell?",
+    "stem": "A patient heterozygous for a G6PD variant has enzyme activity of 55 units. Normal red cells have 100 units and deficient cells have 10 units. Assuming equal hemoglobin content per cell, what proportion of each population would account for the measured activity?",
     "options": [
       "Half normal and half deficient",
       "All cells expressing the deficient allele",
@@ -1359,7 +1359,7 @@
     "topic": "Posttransfusion testing",
     "lessonId": "heme-enzymes",
     "level": "Challenge",
-    "stem": "A chronically transfused child has unexplained nonimmune hemolysis with ordinary PK and G6PD activity soon after red cell replacement. Which strategy addresses a limitation common to both tests?",
+    "stem": "A child who receives regular transfusions has unexplained nonimmune hemolysis. Pyruvate kinase and G6PD activities are normal shortly after a red cell transfusion. Which approach addresses a limitation shared by both assays?",
     "options": [
       "Review transfusions and consider genetic testing",
       "Accept both results because Hb was standardized",
@@ -1389,7 +1389,7 @@
     "topic": "Double counting",
     "lessonId": "heme-differential",
     "level": "Challenge",
-    "stem": "An analyzer reports total neutrophils including bands. A reviewer adds manual bands to the automated neutrophil percentage and reports ANC 1,200/µL. What correction is needed?",
+    "stem": "An analyzer includes bands in the neutrophil percentage. A reviewer adds the manual band percentage to the automated neutrophil percentage and reports an ANC of 1,200/µL. How should the ANC be corrected?",
     "options": [
       "Remove duplicate bands to obtain 960/µL",
       "Keep 1,200/µL as the combined count",
@@ -1437,7 +1437,7 @@
     "topic": "Relative change",
     "lessonId": "heme-differential",
     "level": "Challenge",
-    "stem": "A patient’s eosinophil percentage falls after a rise in other leukocytes. Which conclusion follows from both counts?",
+    "stem": "A patient’s eosinophil percentage decreases as the total WBC count rises. How does the absolute eosinophil count change?",
     "options": [
       "Absolute eosinophils rose by 0.6 × 10⁹/L",
       "The count fell by 60%",
@@ -1484,7 +1484,7 @@
     "topic": "Rare event sampling",
     "lessonId": "heme-differential",
     "level": "Challenge",
-    "stem": "A 100-cell differential finds no blasts, yet a blast flag persists and another reviewer locates suspicious cells outside the original fields. What should happen next?",
+    "stem": "A 100-cell differential shows no blasts, but the analyzer continues to flag possible blasts. A second reviewer finds suspicious cells outside the fields initially examined. How should the laboratory resolve this discrepancy?",
     "options": [
       "Extend review under the flag protocol",
       "Clear the flag from the 100-cell result",
@@ -1514,7 +1514,7 @@
     "topic": "Counting precision",
     "lessonId": "heme-chamber",
     "level": "Challenge",
-    "stem": "Two undiluted methods examine different volumes of a homogeneous fluid. Both estimate 10 cells/µL. Which is less sensitive to one disputed cell and by how much does one cell change that result?",
+    "stem": "Two methods yield 10 cells/µL after counting different volumes of the same undiluted, homogeneous fluid. For which method would a one-cell counting difference have less effect, and how much would the result change?",
     "options": [
       "B, by 0.5 cell/µL",
       "A, by 0.2 cell/µL",
@@ -1557,7 +1557,7 @@
     "topic": "Discrepant duplicates",
     "lessonId": "heme-chamber",
     "level": "Challenge",
-    "stem": "Local rules require a repeat if the absolute difference exceeds 20% of the mean. Identical volumes yield 72 and 108 cells, and a bubble is visible. Which decision is justified?",
+    "stem": "The laboratory requires a repeat count if the absolute difference between duplicate counts exceeds 20% of their mean. Counts of equal volumes yield 72 and 108 cells, and a bubble is visible. How should the laboratory apply its rule?",
     "options": [
       "Repeat because the difference is 40%",
       "Accept because the difference is 20%",
@@ -1669,7 +1669,7 @@
     "topic": "Persistent lymphocytosis",
     "lessonId": "heme-leukocytes",
     "level": "Challenge",
-    "stem": "After clinical recovery from a viral illness, lymphocytes remain 8 × 10⁹/L for four months and now look uniform and small. Which evidence would most directly evaluate a mature B-cell clone?",
+    "stem": "Four months after recovery from a viral illness, a patient’s lymphocyte count remains 8 × 10⁹/L. The lymphocytes are now small and uniform. Which study best assesses whether the mature B cells are clonal?",
     "options": [
       "Flow with B markers and surface light chains",
       "A repeat total WBC without differential",
@@ -1699,7 +1699,7 @@
     "topic": "Neutrophilia triage",
     "lessonId": "heme-leukocytes",
     "level": "Challenge",
-    "stem": "Both patients have WBC 38 × 10⁹/L. Which profile more strongly warrants an evaluation for a persistent clonal myeloid proliferation?",
+    "stem": "Both patients have a WBC count of 38 × 10⁹/L. Which patient’s findings more strongly suggest a persistent clonal myeloid proliferation?",
     "options": [
       "B, with basophilia and persistent immature forms",
       "A, because prominent toxic granulation proves clonality",
@@ -1756,7 +1756,7 @@
     "topic": "Ring counter audit",
     "lessonId": "heme-marrow",
     "level": "Challenge",
-    "stem": "Two hundred erythroblasts were assessed. All remaining cells lack iron granules. What percentage meets ring criteria?",
+    "stem": "Of 200 erythroblasts examined, only the cells listed in the table contain iron granules. What percentage of all erythroblasts meet the criteria for ring sideroblasts?",
     "options": [
       "6%",
       "10%",
@@ -1804,7 +1804,7 @@
     "topic": "Cytochemical controls",
     "lessonId": "heme-marrow",
     "level": "Challenge",
-    "stem": "A marrow MPO reaction stains residual segmented neutrophils strongly. The blast population is negative and expresses strong cytoplasmic CD3. What conclusion follows?",
+    "stem": "Residual segmented neutrophils in a marrow specimen stain strongly for MPO. The blasts are MPO-negative and express strong cytoplasmic CD3. How should the MPO staining be interpreted?",
     "options": [
       "Only the control cells show myeloid reactivity",
       "The mixed cell preparation establishes dual lineage",
@@ -1834,7 +1834,7 @@
     "topic": "Ratio interpretation",
     "lessonId": "heme-marrow",
     "level": "Challenge",
-    "stem": "Two marrow samples both give a granulocytic-to-erythroid ratio of 6 to 1. Which observation more strongly supports selective erythroid depletion as the cause?",
+    "stem": "Two marrow specimens each have a granulocytic-to-erythroid ratio of 6:1. In which specimen is selective erythroid depletion the more likely explanation for the elevated ratio?",
     "options": [
       "B, with markedly reduced erythroid elements",
       "A, with expanded granulocytic elements",
@@ -1886,7 +1886,7 @@
     "topic": "Acceptance limits",
     "lessonId": "heme-citrate",
     "level": "Challenge",
-    "stem": "Policy requires at least 90% of a 2.7 mL blood draw and citrate adjustment above 55% hematocrit. Which specimens meet both requirements?",
+    "stem": "Laboratory policy requires collection of at least 90% of the intended 2.7 mL blood volume and adjustment of citrate when hematocrit exceeds 55%. Which specimens meet both requirements?",
     "options": [
       "A and C",
       "A and B",
@@ -1894,7 +1894,7 @@
       "C and D"
     ],
     "why": [
-      "Minimum volume is 2.43 mL. A meets it at ordinary hematocrit and C is adjusted and full.",
+      "The minimum blood volume is 0.90 × 2.7 = 2.43 mL. Specimen A meets this requirement and has a normal hematocrit. Specimen C is full and has the required citrate adjustment.",
       "B exceeds the hematocrit threshold without adjustment.",
       "B is full but citrate is excessive for that hematocrit.",
       "D contributes only 2.40 mL, below the limit."
@@ -1948,7 +1948,7 @@
     "topic": "Residual platelets",
     "lessonId": "heme-citrate",
     "level": "Challenge",
-    "stem": "A lupus anticoagulant specimen has substantial residual platelets. What effect could platelet phospholipid have in a phospholipid-dependent screen?",
+    "stem": "A plasma specimen submitted for lupus anticoagulant testing contains a large number of residual platelets. How might platelet phospholipid affect a phospholipid-dependent screening test?",
     "options": [
       "Mask inhibition and shorten the screen",
       "Remove factor VIII and prolong the screen",
@@ -1978,7 +1978,7 @@
     "topic": "Source contamination",
     "lessonId": "heme-citrate",
     "level": "Challenge",
-    "stem": "Paired samples are equally filled and the patient has no prescribed anticoagulant. Which explanation best fits the discrepancy?",
+    "stem": "A patient takes no prescribed anticoagulants. The catheter and peripheral blood specimens were collected in equally filled tubes. What most likely explains the difference in clotting times?",
     "options": [
       "Line heparin contamination",
       "Inherited factor VIII deficiency",
@@ -2034,7 +2034,7 @@
     "topic": "Calibration transfer",
     "lessonId": "heme-monitor",
     "level": "Challenge",
-    "stem": "Two laboratories obtain the same PT ratio of 1.6 on teaching material but use different assigned ISIs. Which calculated pair is internally consistent?",
+    "stem": "Two laboratories obtain the same PT ratio of 1.6 on a teaching specimen but use different international sensitivity indices (ISIs). What INR should each laboratory calculate?",
     "options": [
       "A 1.60 and B 2.56",
       "A 1.60 and B 3.20",
@@ -2042,7 +2042,7 @@
       "A 2.56 and B 1.60"
     ],
     "why": [
-      "1.6 raised to 1 equals 1.6 and raised to 2 equals 2.56.",
+      "INR = (patient PT ÷ mean normal PT) raised to the ISI. For laboratory A, 1.6¹ = 1.60. For laboratory B, 1.6² = 2.56.",
       "The second result multiplies by ISI instead of exponentiating.",
       "Dividing by ISI does not standardize the ratio.",
       "The assigned exponents have been exchanged."
@@ -2082,7 +2082,7 @@
     "topic": "Normal screening times",
     "lessonId": "heme-monitor",
     "level": "Challenge",
-    "stem": "A patient on apixaban has normal PT and aPTT before an urgent procedure. The team asks whether clinically relevant drug is absent. Which response best addresses the analytical limitation?",
+    "stem": "A patient taking apixaban has normal PT and aPTT results before an urgent procedure. The clinical team asks whether a clinically relevant drug concentration can be excluded. Which response best addresses the limitations of these tests?",
     "options": [
       "Consider timely apixaban-calibrated anti-Xa testing",
       "Verify PT with a normal control and declare clearance",
@@ -2112,7 +2112,7 @@
     "topic": "Incompatible calibration",
     "lessonId": "heme-monitor",
     "level": "Challenge",
-    "stem": "A laboratory needs a quantitative apixaban result in ng/mL. A heparin-calibrated method reports 0.76 IU/mL. There is no locally validated conversion. Which action preserves interpretability?",
+    "stem": "A laboratory is asked to report an apixaban concentration in ng/mL. A heparin-calibrated assay yields 0.76 IU/mL, and the laboratory has no validated conversion. How should the laboratory obtain the requested result?",
     "options": [
       "Use appropriate drug-specific calibration",
       "Report 760 ng/mL by scaling the prefix",
@@ -2142,7 +2142,7 @@
     "topic": "High probability exception",
     "lessonId": "heme-thrombosis",
     "level": "Challenge",
-    "stem": "An older adult with high pretest probability of pulmonary embolism has a D-dimer below a familiar age-adjusted cutoff. Which strategy follows a probability-based pathway?",
+    "stem": "An older adult with a high pretest probability of pulmonary embolism has a D-dimer result below the age-adjusted cutoff. Which approach is consistent with a diagnostic pathway based on pretest probability?",
     "options": [
       "Proceed through the high-probability imaging pathway",
       "Exclude PE solely by the age-adjusted result",
@@ -2206,7 +2206,7 @@
     "topic": "Cross-site D-dimer reporting",
     "lessonId": "heme-thrombosis",
     "level": "Challenge",
-    "stem": "A receiving laboratory sees two values with identical metric prefixes. Each laboratory supplies its own decision limit. What conclusion is justified?",
+    "stem": "Two laboratories report D-dimer concentrations in µg/L using different reporting conventions. Each provides its own decision limit. How should the two results be interpreted?",
     "options": [
       "Both exceed their local limits",
       "The second sample shows a 230 µg/L increase",

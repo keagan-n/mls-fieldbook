@@ -5,7 +5,7 @@
     "lessonId": "chem-fuels",
     "topic": "Percentages versus output",
     "level": "Challenge",
-    "stem": "A tracer study reports the fraction of hepatic glucose production derived from newly synthesized glucose. What happened to the absolute contribution from glycogen breakdown? Assume only two sources.",
+    "stem": "A tracer study measures the fraction of hepatic glucose production from gluconeogenesis. If the only other source is glycogen breakdown, how does the amount of glucose released from glycogen change?",
     "options": [
       "It fell from 1.2 to 0.4 units.",
       "It fell from 1.2 to 0.8 units.",
@@ -52,7 +52,7 @@
     "lessonId": "chem-fuels",
     "topic": "Two sources, one shared step",
     "level": "Challenge",
-    "stem": "A hypothetical defect prevents liver cells from converting glucose 6-phosphate into free glucose. Glycogen mobilization to glucose 6-phosphate remains intact. Which source of hepatic glucose release is limited?",
+    "stem": "Liver cells cannot convert glucose 6-phosphate to free glucose. Glycogen mobilization to glucose 6-phosphate remains intact. Which source of hepatic glucose release is limited?",
     "options": [
       "Both glycogen and gluconeogenic precursors",
       "Glycogen only, because lactate bypasses the step",
@@ -63,7 +63,7 @@
       "Both pathways converge at glucose 6-phosphate for most of their glucose release. Losing the final step constrains both.",
       "Lactate carbon also reaches the phosphorylated intermediate during gluconeogenesis.",
       "Most glucose units from glycogen pass through glucose 1-phosphate and then glucose 6-phosphate.",
-      "The charged phosphate prevents ordinary glucose export through the usual transporter."
+      "The charged phosphate prevents glucose export through the usual transporter."
     ],
     "sources": [
       [
@@ -82,7 +82,7 @@
     "lessonId": "chem-isoenzymes",
     "topic": "Mixed sources of LD",
     "level": "Challenge",
-    "stem": "Two closely spaced specimens have comparable ALT results. The first specimen is grossly hemolyzed. Which interpretation best explains the absolute fraction changes on redraw?",
+    "stem": "Two blood specimens collected a short time apart have similar ALT activities. The first is grossly hemolyzed. What explains the differences in LD isoenzyme activities?",
     "options": [
       "Cell disruption added LD1 and LD2 in tube 1.",
       "Both specimens show equal red cell contamination.",
@@ -130,7 +130,7 @@
     "lessonId": "chem-isoenzymes",
     "topic": "Fraction below a percentage cutoff",
     "level": "Challenge",
-    "stem": "A laboratory flags CK-MB activity above 20 U/L and separately flags its fraction above 5%. Total CK is 800 U/L and CK-MB activity is 32 U/L. Which flag pattern should appear?",
+    "stem": "A laboratory flags CK-MB activity above 20 U/L and separately flags its fraction above 5%. Total CK is 800 U/L and CK-MB activity is 32 U/L. Which CK-MB results will the laboratory flag?",
     "options": [
       "Activity only",
       "Fraction only",
@@ -156,7 +156,7 @@
     "lessonId": "chem-heart",
     "topic": "Competing modifiers",
     "level": "Challenge",
-    "stem": "A patient with obesity and advanced kidney disease has NT-proBNP near a local decision limit. Why is a universal numerical correction for the two conditions difficult to defend?",
+    "stem": "A patient with obesity and advanced kidney disease has NT-proBNP near a local decision limit. Why is a single correction factor unreliable in this patient?",
     "options": [
       "Their effects can oppose one another and vary in size.",
       "Both conditions cause the same fixed percentage rise.",
@@ -186,7 +186,7 @@
     "lessonId": "chem-heart",
     "topic": "Clinical question and marker selection",
     "level": "Challenge",
-    "stem": "A lab is reviewing two order sets. One evaluates acute chest pain and one assesses low-grade inflammatory risk in stable outpatients. Both currently offer only CK-MB and standard CRP. Which pairing best addresses the two intended uses, respectively?",
+    "stem": "A laboratory is revising two order sets that currently offer only CK-MB and standard CRP. Which tests are best suited to evaluate acute chest pain and low-grade inflammatory risk in stable outpatients, respectively?",
     "options": [
       "High-sensitivity cardiac troponin and hs-CRP",
       "Myoglobin and conventional CRP",
@@ -216,7 +216,7 @@
     "lessonId": "chem-buffer",
     "topic": "Reporting units",
     "level": "Challenge",
-    "stem": "An interface began transmitting PaCO₂ as 5.33 kPa. A downstream calculation still multiplies this numerical value by 0.03, a coefficient for mm Hg. A measured pH of 7.40 is unchanged. What happens to calculated bicarbonate? Use 1 kPa ≈ 7.5 mm Hg.",
+    "stem": "An interface now reports PaCO₂ as 5.33 kPa. The software still multiplies this value by 0.03, the coefficient for mm Hg. Measured pH remains 7.40. If 1 kPa ≈ 7.5 mm Hg, how does this unit error affect calculated bicarbonate?",
     "options": [
       "It is about 7.5 times too low.",
       "It is about 7.5 times too high.",
@@ -246,7 +246,7 @@
     "lessonId": "chem-buffer",
     "topic": "Independent measurement",
     "level": "Challenge",
-    "stem": "An analyst claims that a low calculated blood gas bicarbonate is independently confirmed because the instrument can reconstruct its measured pH using that bicarbonate and the original PCO₂. What would provide a more independent check?",
+    "stem": "A blood gas analyzer reports a low calculated bicarbonate. Substituting this value and the original PCO₂ into the same equation gives the measured pH. Which comparison would independently assess the bicarbonate result?",
     "options": [
       "Compare a closely timed chemistry total CO₂ result.",
       "Rearrange the same equation to solve for PCO₂.",
@@ -276,7 +276,7 @@
     "lessonId": "chem-prenatal",
     "topic": "Interpretive context",
     "level": "Challenge",
-    "stem": "A prenatal report contains one maternal serum AFP and one amniotic fluid AFP value, both expressed as multiples of the median. An analyst averages them to produce a final fetal risk index. What is the principal flaw?",
+    "stem": "A prenatal report gives maternal serum and amniotic fluid AFP concentrations as multiples of the median. An analyst averages them to produce a final fetal risk index. What is the principal flaw?",
     "options": [
       "Each ratio uses its own specimen-specific reference model.",
       "Only the amniotic result requires correct gestational age.",
@@ -306,7 +306,7 @@
     "lessonId": "chem-prenatal",
     "topic": "Clinical use of fetal chemistry",
     "level": "Challenge",
-    "stem": "A patient has positive fetal fibronectin and a historical record from another pregnancy showing a mature lecithin-to-sphingomyelin pattern. What can reasonably be inferred for the current pregnancy?",
+    "stem": "A fetal fibronectin test is positive. In a previous pregnancy, the patient had a lecithin-to-sphingomyelin ratio consistent with fetal lung maturity. What can reasonably be inferred for the current pregnancy?",
     "options": [
       "The current result may raise short-term delivery risk if test criteria are met.",
       "The historical result establishes current pulmonary maturity at the same gestation.",

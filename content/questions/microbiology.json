@@ -99,7 +99,7 @@
     "id": "M04",
     "area": "Microbiology",
     "topic": "Antibody kinetics",
-    "stem": "An untreated patient reports eight weeks of joint symptoms. Standard two-tier Lyme testing shows a reactive first-tier immunoassay, positive IgM immunoblot and negative IgG immunoblot. Which reporting judgment is most defensible?",
+    "stem": "An untreated patient reports eight weeks of joint symptoms. Standard two-tier Lyme testing shows a reactive first-tier immunoassay, positive IgM immunoblot and negative IgG immunoblot. How should the laboratory interpret this antibody pattern at this point in the illness?",
     "options": [
       "The isolated IgM does not establish a positive two-tier result at this duration",
       "Report recent infection because the IgM and screening tests agree",
@@ -124,7 +124,7 @@
     "id": "M05",
     "area": "Microbiology",
     "topic": "Serial titers",
-    "stem": "The original laboratory has kept its method unchanged. Which inference about the magnitude of titer change is justified?",
+    "stem": "The original laboratory has kept its method unchanged. How much has the titer changed between comparable measurements?",
     "options": [
       "The comparable results show a twofold decrease, below the significant-change criterion",
       "The outside result establishes an eightfold decline",
@@ -175,7 +175,7 @@
     "id": "M06",
     "area": "Microbiology",
     "topic": "Molecular test interpretation",
-    "stem": "A multiplex stool panel detects toxigenic C. difficile after laxative use. Diarrhea resolves when the laxative is stopped, and stool toxin immunoassay is negative. Which interpretation respects both assays?",
+    "stem": "A multiplex stool panel detects toxigenic C. difficile after laxative use. Diarrhea resolves when the laxative is stopped, and stool toxin immunoassay is negative. How should the two test results be interpreted in light of the patient’s symptoms?",
     "options": [
       "Carriage remains possible and molecular detection alone cannot assign the cause",
       "The panel demonstrates free toxin and confirms toxin-mediated disease",
@@ -200,7 +200,7 @@
     "id": "M07",
     "area": "Microbiology",
     "topic": "Fungal antigen specificity",
-    "stem": "A patient with pulmonary disease has positive urine antigen results for both Blastomyces and Histoplasma. A trainee proposes multiplying the two positive likelihood ratios to establish coinfection. What most undermines this inference?",
+    "stem": "A patient with pulmonary disease has positive urine antigen results for both Blastomyces and Histoplasma. A trainee proposes multiplying the two positive likelihood ratios to establish coinfection. Why might multiplying the two likelihood ratios be misleading?",
     "options": [
       "Shared antigen recognition can make the positive results dependent",
       "Urine antigen tests measure only the host antibody response",
@@ -325,7 +325,7 @@
     "id": "M12",
     "area": "Microbiology",
     "topic": "Isolated core antibody",
-    "stem": "A person about to start immunosuppression has negative HBsAg, negative anti-HBs and repeatedly reactive total anti-HBc. No alternative markers are available. Which summary preserves the most relevant uncertainty?",
+    "stem": "A person about to start immunosuppression has negative HBsAg, negative anti-HBs and repeatedly reactive total anti-HBc. No alternative markers are available. What could explain this hepatitis B antibody pattern?",
     "options": [
       "Prior infection with waned surface antibody and occult infection remain possible",
       "A vaccine response that has fallen below the anti-HBs cutoff",
@@ -475,7 +475,7 @@
     "id": "M18",
     "area": "Microbiology",
     "topic": "Timing congenital infection",
-    "stem": "An infant with hearing loss has a first positive CMV molecular result at seven weeks of age. No earlier specimen or result is available. What important limitation applies?",
+    "stem": "An infant with hearing loss has a first positive CMV molecular result at seven weeks of age. No earlier specimen or result is available. How does the infant’s age at testing limit interpretation of the positive result?",
     "options": [
       "Detection this late cannot distinguish congenital from postnatal acquisition",
       "Hearing loss dates the infection to pregnancy",
@@ -697,7 +697,7 @@
     "id": "M26",
     "area": "Microbiology",
     "topic": "West Nile timing",
-    "stem": "A patient with a new febrile illness has reactive West Nile IgG but negative IgM two days after symptom onset. What limitation should accompany interpretation?",
+    "stem": "A patient with a new febrile illness has reactive West Nile IgG but negative IgM two days after symptom onset. How does the timing of specimen collection affect interpretation of these antibody results?",
     "options": [
       "The IgG may predate illness and the IgM may still be developing",
       "Absence of IgM rules out an acute episode at this point",
@@ -790,7 +790,7 @@
     "id": "M29",
     "area": "Microbiology",
     "topic": "Serology as a cure marker",
-    "stem": "A patient with previously documented and treated Lyme disease has a persistently positive two-tier IgG result one year later. The chart requests a laboratory statement of cure. Which conclusion is supportable?",
+    "stem": "A patient with previously documented and treated Lyme disease has a persistently positive two-tier IgG result one year later. The chart requests a laboratory statement of cure. What can persistent IgG tell the clinician about the response to treatment?",
     "options": [
       "Persistence alone cannot distinguish past response from ongoing disease",
       "A positive result this late documents reinfection",
@@ -815,7 +815,7 @@
     "id": "M30",
     "area": "Microbiology",
     "topic": "Immune test uncertainty",
-    "stem": "A clinic records an indeterminate QuantiFERON result as negative after a recent household exposure. Which objection is most important?",
+    "stem": "A clinic records an indeterminate QuantiFERON result as negative after a recent household exposure. Why is the recorded interpretation incorrect?",
     "options": [
       "An indeterminate result provides no interpretable estimate of infection likelihood",
       "Indeterminate is equivalent to a low positive in a contact",
@@ -994,7 +994,7 @@
     "id": "M37",
     "area": "Microbiology",
     "topic": "Persistent Babesia antibody",
-    "stem": "A patient with treated babesiosis 18 months ago now has fatigue and a single reactive Babesia antibody result. There is no direct evidence of current parasitemia. Which comment is most appropriate?",
+    "stem": "A patient with treated babesiosis 18 months ago now has fatigue and a single reactive Babesia antibody result. There is no direct evidence of current parasitemia. What does a single reactive antibody result establish about current infection?",
     "options": [
       "A single antibody result cannot confirm recurrent active infection",
       "The elapsed interval makes residual antibody impossible",
@@ -1119,7 +1119,7 @@
     "id": "M42",
     "area": "Microbiology",
     "topic": "Interpreting a rapid result",
-    "stem": "A chart displays a positive malaria rapid antigen result and an automatically generated parasite burden of 3% based solely on the test band intensity. What should the reviewer challenge?",
+    "stem": "A chart displays a positive malaria rapid antigen result and an automatically generated parasite burden of 3% based solely on the test band intensity. Which part of the report is unsupported by the test?",
     "options": [
       "The numerical estimate is unsupported by this qualitative result",
       "Only the units should change from percent to cells per microliter",
@@ -1169,7 +1169,7 @@
     "id": "M44",
     "area": "Microbiology",
     "topic": "Fungal biomarker specificity",
-    "stem": "A high-risk hematology patient has a positive serum β-D-glucan result. An interface expands the result into an organism-specific diagnosis of invasive aspergillosis. What is the main problem?",
+    "stem": "A high-risk hematology patient has a positive serum β-D-glucan result. An interface expands the result into an organism-specific diagnosis of invasive aspergillosis. Why is the organism-specific interpretation questionable?",
     "options": [
       "The marker can support invasive fungal disease but is not genus-specific",
       "The marker represents a host antibody unique to Aspergillus",
@@ -1269,7 +1269,7 @@
     "id": "M48",
     "area": "Microbiology",
     "topic": "Negative fungal antibody",
-    "stem": "A patient has pulmonary findings and a compatible epidemiologic history for blastomycosis. A trainee proposes dropping it from consideration solely because serum antibody is negative. Which performance characteristic matters most?",
+    "stem": "A patient has pulmonary findings and a compatible epidemiologic history for blastomycosis. A trainee proposes dropping it from consideration solely because serum antibody is negative. Which test characteristic limits the value of a negative result?",
     "options": [
       "Limited clinical sensitivity of available antibody tests",
       "Cross-reactivity of a different antigen assay alone",
@@ -1319,7 +1319,7 @@
     "id": "M50",
     "area": "Microbiology",
     "topic": "Referral report integrity",
-    "stem": "A US laboratory receives a reference laboratory’s final result with a qualification about interpretation. Its interface strips the qualification and replaces it with a more definitive statement. Which reporting obligation is implicated?",
+    "stem": "A US laboratory receives a reference laboratory’s final result with a qualification about interpretation. Its interface strips the qualification and replaces it with a more definitive statement. Which reporting responsibility applies here?",
     "options": [
       "Preserving the result and its interpretive information from the performing lab",
       "Editing interpretations is required whenever the local template differs",
@@ -1423,7 +1423,7 @@
     "id": "M54",
     "area": "Microbiology",
     "topic": "Surveillance definitions",
-    "stem": "A clinician documents a probable infection, but available information does not satisfy a jurisdiction’s confirmed surveillance category. A trainee wants the lab to declare that the disease has been excluded. Why is this unsound?",
+    "stem": "A clinician documents a probable infection, but available information does not satisfy a jurisdiction’s confirmed surveillance category. A trainee wants the lab to declare that the disease has been excluded. Why is the surveillance classification insufficient to exclude disease in this patient?",
     "options": [
       "A population counting rule and an individual clinical assessment have different purposes",
       "Surveillance classifications always have higher analytical sensitivity",
@@ -1477,7 +1477,7 @@
     "id": "M56",
     "area": "Microbiology",
     "topic": "Standardized infection ratio",
-    "stem": "A service has 18 observed infections against 24 predicted by its risk adjustment model. Its reported 95% confidence interval for the ratio is 0.44–1.18. Which interpretation respects both numbers?",
+    "stem": "A service has 18 observed infections against 24 predicted by its risk adjustment model. Its reported 95% confidence interval for the ratio is 0.44–1.18. How should the observed-to-predicted ratio and its confidence interval be interpreted?",
     "options": [
       "The estimate is 25% below prediction, but the interval includes no difference",
       "The service has a statistically significant 25% reduction",

@@ -135,7 +135,8 @@ def topics(browser, url):
     click("Clear")
     expect(ui.button("Use 0 topics")).to_be_disabled()
     search = p.get_by_role("searchbox", name="Search topics")
-    search.fill("no-topic-like-this")
+    # Search matches substrings across words, including "topic" in "ectopic".
+    search.fill("zzunmatchedfieldbookterm")
     expect(dialog).to_contain_text("No topics match")
     click("Show all topics")
     ui.screen("topics")

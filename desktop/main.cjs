@@ -1,9 +1,20 @@
 const { app, BrowserWindow, Menu, protocol, session, shell } = require('electron')
 const { readFile } = require('node:fs/promises')
 const { join, extname } = require('node:path')
+const portable = require('./package.json').fieldbookPortable === true
+// Never probe an OS-backed store on a normal launch, even when a previous
+// installation has one. Only an explicit encrypted operation can load it.
+const encrypted =
+  !portable &&
+  process.argv.some(
+    (arg) => arg === '--encrypted-library' || /^--(?:import|verify|restore|backup)-private-/.test(arg),
+  )
+const { bindLibrary, hasLibraryCommand, runLibraryCommand } = encrypted
+  ? require('./bookAccess.cjs')
+  : require('./portableAccess.cjs')
 const links = new Set(require('./links.json'))
 const home = 'fieldbook://study/index.html'
-const updatesEnabled = require('./package.json').fieldbookUpdates === true
+const updatesEnabled = !portable && require('./package.json').fieldbookUpdates === true
 const mime = {
   '.html': 'text/html; charset=utf-8',
   '.js': 'text/javascript',
@@ -154,10 +165,14 @@ function createWindow() {
       nodeIntegration: false,
       webSecurity: true,
       devTools: false,
-      additionalArguments: updatesEnabled ? ['--fieldbook-updates'] : [],
+      additionalArguments: [
+        ...(updatesEnabled ? ['--fieldbook-updates'] : []),
+        ...(!portable && !encrypted ? ['--library-transfer'] : []),
+      ],
     },
   })
   const contents = win.webContents
+  bindLibrary(win, home)
   if (updatesEnabled) require('./updates/bind.cjs').bindUpdates(win, home)
   contents.setWindowOpenHandler(({ url }) => {
     external(url)
@@ -176,7 +191,24 @@ function createWindow() {
   })
 }
 if (!app.requestSingleInstanceLock()) {
-  app.quit()
+  if (hasLibraryCommand) {
+    console.error('Close MLS Fieldbook before managing the private library.')
+    app.exit(1)
+  } else app.quit()
+} else if (hasLibraryCommand) {
+  app
+    .whenReady()
+    .then(runLibraryCommand)
+    .then(() => app.exit(0))
+    .catch((error) => {
+      console.error(
+        !encrypted
+          ? 'Study library operation failed. Check the folder, bank and images.'
+          : 'Private library operation failed. Check the files, OS key store and passphrase.',
+        error.code || error.name,
+      )
+      app.exit(1)
+    })
 } else {
   app.on('second-instance', () => {
     const win = BrowserWindow.getAllWindows()[0]
@@ -186,7 +218,10 @@ if (!app.requestSingleInstanceLock()) {
     win.focus()
   })
   app.whenReady().then(() => {
-    if (process.platform === 'win32') app.setAppUserModelId('io.github.keagan-n.mls-fieldbook')
+    if (process.platform === 'win32')
+      app.setAppUserModelId(
+        portable ? 'io.github.keagan-n.mls-fieldbook.portable' : 'io.github.keagan-n.mls-fieldbook',
+      )
     app.setAboutPanelOptions({
       applicationName: 'MLS Fieldbook',
       applicationVersion: app.getVersion(),

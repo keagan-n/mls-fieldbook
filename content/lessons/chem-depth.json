@@ -3,16 +3,16 @@
     "id": "chem-enzymes",
     "area": "Chemistry",
     "title": "Enzyme activity and optical signals",
-    "objective": "Translate a changing optical signal into catalytic activity and distinguish analytical failure from genuine tissue injury.",
+    "objective": "Calculate enzyme activity from the rate of change in absorbance and identify sources of misleading activity results.",
     "cases": [],
     "sections": [
       {
-        "title": "Separate the height of a signal from its rate of change",
+        "title": "Absorbance and reaction rate",
         "body": "An enzyme speeds conversion of a starting substance, the substrate, into a product. To measure activity, a laboratory can follow a change in light absorption as the reaction proceeds. A spectrophotometer selects a wavelength and measures how much light reaches its detector through the sample. An absorbing product can make absorbance rise. Loss of an absorbing substrate can make it fall.\n\nAn endpoint method asks how much signal has accumulated under specified conditions. A kinetic method asks how quickly the signal changes. A specimen may start with extra color unrelated to the reaction. If that contribution stays constant and the detector remains in its linear range, subtracting two readings removes the fixed contribution. A background that changes during the interval can still distort the rate.\n\nTime is part of the answer. A change of 0.030 absorbance units in 30 seconds represents twice the rate of the same change over a full minute. Compare equal intervals before using an activity factor."
       },
       {
         "title": "Read the units first",
-        "body": "A result in U/L describes the capacity of enzymes in a litre of specimen to catalyse a reaction under defined conditions. One unit represents one micromole converted per minute. Protein mass and catalytic activity can move independently. An inhibitor can lower activity even when the amount of protein is unchanged. Angiotensin-converting enzyme activity during ACE inhibitor therapy illustrates this distinction.\n\nConsider temperature, pH, substrate concentration and the reaction chosen before comparing methods. Even for assays labelled in U/L, use the reference interval for the specific procedure. A sudden change after a platform switch deserves scrutiny before a clinical trend is assigned."
+        "body": "An enzyme result in U/L expresses catalytic activity per liter of specimen under defined assay conditions. One unit represents one micromole converted per minute. Protein mass and catalytic activity can move independently. An inhibitor can lower activity even when the amount of protein is unchanged. Angiotensin-converting enzyme activity during ACE inhibitor therapy illustrates this distinction.\n\nConsider temperature, pH, substrate concentration and the reaction chosen before comparing methods. Two methods can both report U/L and still require different reference intervals. If activity changes abruptly when the laboratory switches methods, consider how the assay conditions differ."
       },
       {
         "title": "Follow the absorbing molecule",
@@ -41,7 +41,7 @@
         ]
       },
       {
-        "title": "Choose a defensible slope",
+        "title": "Identify the linear part of the reaction",
         "body": "A kinetic result depends on the rate of change after mixing and equilibration. Examine several equally spaced readings. A steady change supports the use of a slope. An initial lag may reflect the coupled indicator reaction coming up to speed. A rapid change that flattens early may reflect exhaustion of a required reagent. A nearly flat final interval can then underestimate very high activity.\n\nSubtract any specified blank rate with its sign intact. Apply the method factor to the corrected rate in the stated time unit. Use an absolute rate only when the method specifies it and the direction makes sense. A reversed slope is a warning."
       },
       {
@@ -50,7 +50,7 @@
       }
     ],
     "example": {
-      "prompt": "An AST assay falls from 0.800 to 0.710 over 90 seconds in its linear interval. The blank falls by 0.004 per minute. The factor is 1,600 U/L per absorbance unit per minute. What activity follows?",
+      "prompt": "During the linear phase of an AST assay, absorbance falls from 0.800 to 0.710 in 90 seconds. The blank decreases by 0.004 per minute. The assay factor is 1,600 U/L per unit of absorbance change per minute. What is the blank-corrected AST activity?",
       "solution": "The observed slope is −0.090/1.5 = −0.060 per minute. Subtract −0.004 to obtain −0.056. The direction fits NADH loss. The activity is 0.056 × 1,600 = 89.6 U/L."
     },
     "recall": {
@@ -100,7 +100,7 @@
     "id": "chem-nitrogen",
     "area": "Chemistry",
     "title": "Urea, urate and clearance",
-    "objective": "Distinguish production, filtration and tubular handling when nitrogenous waste products change together or diverge.",
+    "objective": "Calculate urinary excretion and clearance, then explain how production and renal handling affect urea and urate concentrations.",
     "cases": [],
     "sections": [
       {
@@ -135,8 +135,8 @@
         ]
       },
       {
-        "title": "Distinguish daily output from the amount in a tube",
-        "body": "Think of a timed urine collection as the record of material leaving a compartment. A small, concentrated collection and a large, dilute collection can contain the same total amount of a substance. Concentration answers how much is present in each unit of fluid. Excretion per day requires the entire volume and the duration. Clearance adds a further question about the plasma concentration that supplied the excreted material.\n\nFor a nitrogen result, name the substance before doing arithmetic. Urinary urea nitrogen measures the nitrogen contained in urea. A measurement of total urinary nitrogen includes additional nitrogen-containing compounds. A nitrogen balance estimate also needs an assessment of intake and losses outside the urine. A calculation can be arithmetically correct and still answer a narrower question than the one asked."
+        "title": "Urine concentration and daily excretion",
+        "body": "A small volume of concentrated urine and a large volume of dilute urine can contain the same amount of a substance. Multiply concentration by the total volume collected to find the amount excreted. Divide by the collection time to find the excretion rate. Calculating clearance also requires the plasma concentration of the substance.\n\nFor a nitrogen result, name the substance before doing arithmetic. Urinary urea nitrogen measures the nitrogen contained in urea. A measurement of total urinary nitrogen includes additional nitrogen-containing compounds. A nitrogen balance estimate also needs an assessment of intake and losses outside the urine. A calculation can be arithmetically correct and still answer a narrower question than the one asked."
       },
       {
         "title": "Separate concentration from clearance",
@@ -148,7 +148,7 @@
       }
     ],
     "example": {
-      "prompt": "A patient produces 900 mL urine in 12 hours. Urine creatinine is 80 mg/dL and plasma creatinine is 1.25 mg/dL. Find unindexed clearance.",
+      "prompt": "A 12-hour urine collection contains 900 mL. Urine creatinine is 80 mg/dL and plasma creatinine is 1.25 mg/dL. What is the creatinine clearance before adjustment for body surface area?",
       "solution": "Flow is 900/720 = 1.25 mL/min. The concentration ratio is 80/1.25 = 64. Clearance is 64 × 1.25 = 80 mL/min before body size adjustment."
     },
     "recall": {
@@ -190,7 +190,7 @@
     "id": "chem-water",
     "area": "Chemistry",
     "title": "Tonicity and sodium disorders",
-    "objective": "Classify low sodium by tonicity and use simultaneous blood and urine findings to evaluate the water response.",
+    "objective": "Determine whether a low sodium result reflects hypotonicity and use paired blood and urine findings to assess water excretion.",
     "cases": [],
     "sections": [
       {
@@ -198,8 +198,8 @@
         "body": "Dissolved particles are called solutes. When water moves across a membrane toward the side with more effective solute particles, the more concentrated side becomes more dilute. Sodium salts supply many of the effective particles outside cells. In a case with low sodium, a measured low plasma osmolality supports a true excess of water relative to dissolved particles.\n\nThe kidneys adjust how much water leaves the body. Vasopressin, also called antidiuretic hormone, helps the collecting ducts return water to the circulation. A strong effect tends to concentrate urine. When plasma is dilute, suppression of vasopressin normally permits water to leave in dilute urine. Low effective circulation can maintain a water-retaining signal despite dilute plasma.\n\nA dilute urine sample tells you the concentration of the fluid being excreted. To understand the total amount of water excreted, you also need the daily solute load. If very few particles must leave, even dilute urine may carry away relatively little water."
       },
       {
-        "title": "Concentration and content",
-        "body": "Sodium is a concentration. A patient with edema can have increased total body sodium yet a low serum concentration when water increases even more. Conversely water deficit can raise the concentration without sodium gain. First determine whether the value reflects a change in plasma water, a change in water distribution or a measurement artifact.\n\nAn indirect ion-selective electrode measures a diluted sample and assumes a typical plasma water fraction. Marked lipid or protein excess can invalidate that assumption. A direct electrode can clarify a low indirect value. Check measured osmolality too, because a second process may coexist."
+        "title": "Serum sodium and total body sodium",
+        "body": "Serum sodium reflects the amount of sodium relative to water. A patient with edema can retain sodium and still have a low serum sodium concentration if water retention is proportionally greater. Water loss alone can raise the concentration. First determine whether the value reflects a change in plasma water, a change in water distribution or a measurement artifact.\n\nAn indirect ion-selective electrode measures a diluted sample and assumes a typical plasma water fraction. Marked lipid or protein excess can invalidate that assumption. A direct electrode can clarify a low indirect value. Check measured osmolality too, because a second process may coexist."
       },
       {
         "title": "Decide which particles move water",
@@ -232,13 +232,13 @@
         "body": "For confirmed hypotonic hyponatremia, the European guideline begins with spot urine osmolality. At or below 100 mOsm/kg, the kidney is producing very dilute urine. Consider water intake relative to available dietary solute. Even maximal dilution requires some osmoles to carry water out.\n\nAbove 100 mOsm/kg, assess urine sodium in a sample obtained close to the blood draw. A urine sodium at or below 30 mmol/L suggests low effective arterial blood volume. Both fluid loss and advanced heart failure can produce that signal. Above 30 mmol/L consider medications, renal function and adrenal status along with extracellular fluid findings. Diuretics can raise urine sodium despite volume depletion."
       },
       {
-        "title": "Keep conclusions proportional",
+        "title": "Other causes of impaired water excretion",
         "body": "Inappropriate antidiuresis requires compatible findings and exclusion of alternatives. Cortisol deficiency can impair water excretion. Advanced kidney disease limits dilution and sodium conservation. Neither a concentrated urine nor a high urine sodium alone establishes the diagnosis."
       }
     ],
     "example": {
-      "prompt": "Sodium is 124 mmol/L, glucose 90 mg/dL and BUN 84 mg/dL. Why might measured osmolality of 284 mOsm/kg mislead?",
-      "solution": "Effective osmolality is about 248 + 5 = 253. BUN adds 30 to total estimated osmolality, giving 283 mOsm/kg. Urea masks substantial hypotonicity."
+      "prompt": "Serum sodium is 124 mmol/L, glucose is 90 mg/dL and BUN is 84 mg/dL. How can the measured osmolality be 284 mOsm/kg despite the low sodium concentration?",
+      "solution": "Effective osmolality is about 2 × 124 + 90/18 = 253 mOsm/kg. Urea adds approximately 84/2.8 = 30 mOsm/kg to the total, bringing the estimate to 283 mOsm/kg. The measured osmolality is close to this estimate even though the serum is hypotonic."
     },
     "recall": {
       "prompt": "How can edema coexist with urine sodium of 12 mmol/L in heart failure?",
@@ -287,11 +287,11 @@
     "id": "chem-minerals",
     "area": "Chemistry",
     "title": "Potassium, magnesium and phosphate",
-    "objective": "Distinguish shifts between compartments, true mineral loss, cellular release and changes introduced after collection.",
+    "objective": "Distinguish shifts in potassium, magnesium and phosphate between compartments from losses, cell breakdown and specimen effects.",
     "cases": [],
     "sections": [
       {
-        "title": "Follow the compartment",
+        "title": "Where potassium is distributed",
         "body": "Most potassium is intracellular. A small transfer across cell membranes can produce a substantial change in the circulating concentration. Insulin and beta-2 adrenergic stimulation move potassium into cells. Insulin deficiency and hypertonicity can favor movement in the opposite direction. Kidney function determines how readily the body can remove a potassium load.\n\nIn diabetic ketoacidosis, glucose-driven diuresis carries water and electrolytes into urine. Vomiting adds losses. At presentation serum potassium can be elevated despite a deficit in body stores. As insulin action returns, potassium moves into cells and the deficit becomes more apparent. Phosphate can also fall during recovery. Interpret the trajectory with the time of treatment and urine losses.",
         "table": [
           [
@@ -330,8 +330,8 @@
         "body": "Magnesium helps restrain potassium secretion through renal outer medullary potassium channels. With intracellular magnesium depletion this inhibition weakens. Increased distal sodium delivery or aldosterone can amplify the loss. A patient with persistent hypokalemia despite replacement deserves a review of magnesium and ongoing losses.\n\nSerum contains a small fraction of body magnesium. A low value supports depletion in the appropriate setting. A value inside the interval cannot reliably exclude intracellular depletion. Renal impairment can instead limit magnesium elimination, especially with magnesium-containing products."
       },
       {
-        "title": "Recognize coordinated release",
-        "body": "Rapid destruction of tumour cells releases potassium and phosphate. Nucleic acid degradation adds uric acid. Excess phosphate can bind calcium, and deposition of poorly soluble material can damage the kidneys. Falling filtration then compounds retention of potassium, phosphate and urate. Read a coordinated change over time as a potential emergency even when one component has not yet crossed a diagnostic boundary."
+        "title": "Changes in potassium, phosphate and calcium during tumor lysis",
+        "body": "Rapid breakdown of tumor cells releases potassium and phosphate. Nucleic acid degradation adds uric acid. Excess phosphate can bind calcium, and deposition of poorly soluble material can damage the kidneys. Falling filtration then compounds retention of potassium, phosphate and urate. Read a coordinated change over time as a potential emergency even when one component has not yet crossed a diagnostic boundary."
       },
       {
         "title": "Separate specimen effects",
@@ -339,12 +339,12 @@
       }
     ],
     "example": {
-      "prompt": "A patient with diarrhea has potassium 2.8 mmol/L and magnesium 0.45 mmol/L, both low. Potassium remains low after diarrhea resolves and urinary loss continues. What connects the findings?",
+      "prompt": "A patient with diarrhea has a potassium concentration of 2.8 mmol/L and a magnesium concentration of 0.45 mmol/L. After the diarrhea resolves, urinary potassium loss continues and serum potassium remains low. How could magnesium deficiency explain this finding?",
       "solution": "Magnesium depletion can permit ongoing renal potassium secretion. Recovery of gastrointestinal function alone does not address that mechanism."
     },
     "recall": {
       "prompt": "Why might phosphorus rise as calcium falls after treatment of a bulky malignancy?",
-      "solution": "Cells release phosphate, which complexes with calcium. Concurrent potassium and urate increases strengthen concern for tumour lysis."
+      "solution": "Cells release phosphate, which complexes with calcium. Concurrent increases in potassium and urate strengthen concern for tumor lysis."
     },
     "sources": [
       [
@@ -389,7 +389,7 @@
     "id": "chem-vitamins",
     "area": "Chemistry",
     "title": "Vitamin status and functional markers",
-    "objective": "Select a vitamin marker that reflects the relevant compartment and connect biochemical effects to deficiency patterns.",
+    "objective": "Select a marker of vitamin status and relate the result to the metabolic pathway affected by deficiency.",
     "cases": [],
     "sections": [
       {
@@ -424,11 +424,11 @@
         ]
       },
       {
-        "title": "Distinguish vitamin supply from a protein’s function",
-        "body": "A vitamin can be needed for a chemical change that makes a protein work. Vitamin K supports modification of specific glutamate residues on several clotting proteins. This helps them bind calcium and participate in reactions on membrane surfaces. A protein may be present yet have reduced functional activity when that modification is impaired. Factors II, VII, IX and X all depend on this process.\n\nA clotting time measures the performance of a group of reactions. It does not measure circulating vitamin K directly. The prothrombin time (PT) can become prolonged early because factor VII has a short circulating half-life. Liver dysfunction, anticoagulants and other causes of reduced factor activity can also prolong the PT. An exam case may provide a pattern across multiple factors to help distinguish a shared biochemical requirement from a single missing protein."
+        "title": "How vitamin K affects clotting factor activity",
+        "body": "Vitamin K is required to modify specific glutamate residues on several clotting proteins. This helps them bind calcium and participate in reactions on membrane surfaces. A protein may be present yet have reduced functional activity when that modification is impaired. Factors II, VII, IX and X all depend on this process.\n\nA clotting time measures the performance of a group of reactions. It does not measure circulating vitamin K directly. The prothrombin time (PT) can become prolonged early because factor VII has a short circulating half-life. Liver dysfunction, anticoagulants and other causes of reduced factor activity can also prolong the PT. An exam case may provide a pattern across multiple factors to help distinguish a shared biochemical requirement from a single missing protein."
       },
       {
-        "title": "Trace the two branches",
+        "title": "Vitamin B12, homocysteine and methylmalonic acid",
         "body": "Cobalamin participates in conversion of methylmalonyl-CoA to succinyl-CoA. Impairment can raise methylmalonic acid. It also supports conversion of homocysteine to methionine using a folate-derived methyl group. Either folate or cobalamin deficiency can impair this second pathway. An isolated rise in homocysteine has limited specificity.\n\nInefficient DNA synthesis can cause macrocytosis and hypersegmented neutrophils. Neurologic manifestations of B12 deficiency can occur without striking changes in the blood count. A normal mean cell volume is particularly weak reassurance when concurrent iron deficiency could lower the average cell size."
       },
       {
@@ -441,7 +441,7 @@
       }
     ],
     "example": {
-      "prompt": "A patient with sensory symptoms has borderline B12, high homocysteine, high methylmalonic acid and preserved filtration. What unifies the pattern?",
+      "prompt": "A patient with sensory symptoms has a borderline vitamin B12 concentration, elevated homocysteine and methylmalonic acid, and normal kidney function. Which vitamin deficiency could explain both elevations?",
       "solution": "Cobalamin deficiency can impair both pathways. Isolated folate deficiency explains the homocysteine increase but leaves the methylmalonic acid elevation unexplained."
     },
     "recall": {
@@ -483,7 +483,7 @@
       ]
     ],
     "walkthrough": {
-      "prompt": "A specimen shows reduced activities of factors II, VII, IX and X, with factor V activity preserved. How could one biochemical problem affect factors on both sides of the usual pathway diagram?",
+      "prompt": "Factors II, VII, IX and X have reduced activity, while factor V activity is preserved. What biochemical requirement do the four affected factors share?",
       "steps": [
         "List what the low factors share. All four require vitamin K–dependent modification. Factor V does not share that requirement.",
         "The common feature crosses the boundaries of the intrinsic and extrinsic pathways. A single isolated factor VII deficiency cannot explain all four results.",
@@ -495,12 +495,12 @@
     "id": "chem-trace",
     "area": "Chemistry",
     "title": "Trace elements and metal exposure",
-    "objective": "Match the chemical form, specimen and time window to a nutritional or environmental exposure question.",
+    "objective": "Select a specimen and interpret a trace element result in relation to the chemical form and timing of exposure.",
     "cases": [],
     "sections": [
       {
-        "title": "Begin with the exposure story",
-        "body": "A trace element can be essential at one concentration and harmful at another. A high result may also reflect sample contamination or a relatively harmless chemical form. Before interpreting an isolated number, identify the substance, route, likely timing and specimen matrix. Ask whether the report represents a total concentration, a particular chemical species or excretion over an interval.\n\nFor small concentrations, units matter. A decilitre is one tenth of a litre. A result of 6 µg/dL is 60 µg/L. A concentration in µg/L cannot be compared directly with excretion in µg/day. Multiply concentration by litres collected per day to calculate daily excretion.",
+        "title": "Route and timing of exposure",
+        "body": "A trace element can be essential at one concentration and harmful at another. A high result may also reflect sample contamination or a relatively harmless chemical form. Before interpreting an isolated number, identify the substance, route, likely timing and specimen matrix. Ask whether the report represents a total concentration, a particular chemical species or excretion over an interval.\n\nFor small concentrations, units matter. One deciliter is one tenth of a liter. A result of 6 µg/dL is 60 µg/L. A concentration in µg/L cannot be compared directly with excretion in µg/day. Multiply the concentration per liter by the volume in liters collected per day to calculate daily excretion.",
         "table": [
           [
             "Concern",
@@ -530,8 +530,8 @@
         ]
       },
       {
-        "title": "Trace contamination through the measurement",
-        "body": "An analyzer measures the material that reaches it. A metal introduced from the skin surface or a collection device can contribute to the reported signal just as the metal originally in blood does. This matters particularly when the concentration of interest is very small. A repeat measurement from the same tube can be impressively precise and still reflect the same contamination.\n\nDistinguish repeating analysis from obtaining independent evidence. A consistent duplicate examines repeatability. A separately collected specimen can help address an error introduced before analysis. For childhood lead screening, CDC distinguishes a capillary screen from a confirmatory venous result. Interpret the applicable reference value as a population comparison. It does not mark a concentration below which exposure is known to be harmless."
+        "title": "Why a repeat measurement can reproduce contamination",
+        "body": "Metal from the skin or a collection device can raise the measured concentration in a specimen. Even a small amount can matter when the blood concentration is low. Two measurements from the same contaminated tube may agree closely.\n\nDistinguish repeating analysis from obtaining independent evidence. A consistent duplicate examines repeatability. A separately collected specimen can help address an error introduced before analysis. For childhood lead screening, CDC distinguishes a capillary screen from a confirmatory venous result. Interpret the applicable reference value as a population comparison. It does not mark a concentration below which exposure is known to be harmless."
       },
       {
         "title": "Read a reference value correctly",
@@ -539,7 +539,7 @@
       },
       {
         "title": "Separate chemical species",
-        "body": "A seafood meal can contribute substantial organic arsenic, especially arsenobetaine. Total urinary arsenic may rise even when the inorganic fraction is low. Speciation separates relevant forms and allows a more defensible assessment than an undifferentiated total. A result from a recent interval cannot reconstruct all remote exposures.\n\nInorganic mercury is excreted through urine. Methylmercury from dietary sources is better represented in blood. A low urinary concentration can therefore provide little reassurance about a suspected organic exposure."
+        "body": "A seafood meal can contribute substantial organic arsenic, especially arsenobetaine. Total urinary arsenic may rise even when the inorganic fraction is low. Speciation shows how much each chemical form contributes to the total arsenic concentration. A result from a recent interval cannot reconstruct all remote exposures.\n\nInorganic mercury is excreted through urine. Methylmercury from dietary sources is better represented in blood. A low urinary concentration can therefore provide little reassurance about a suspected organic exposure."
       },
       {
         "title": "Look for nutritional interactions",
@@ -547,7 +547,7 @@
       }
     ],
     "example": {
-      "prompt": "A urine collection contains 42 µg/L total arsenic in 1.8 L over 24 hours. Shellfish was eaten the previous day. What can be concluded?",
+      "prompt": "A patient ate shellfish the day before a 24-hour urine collection. Urine volume is 1.8 L and total arsenic is 42 µg/L. How much arsenic was excreted, and what can the total tell you about inorganic arsenic exposure?",
       "solution": "Excretion is 42 × 1.8 = 75.6 µg/day total. The inorganic burden cannot be derived from the total. Speciation addresses the dietary contribution."
     },
     "recall": {
@@ -605,12 +605,12 @@
     "id": "chem-markers",
     "area": "Chemistry",
     "title": "Tumour markers and serial change",
-    "objective": "Determine when a circulating marker can support classification or longitudinal assessment and when biology or assay design limits the inference.",
+    "objective": "Assess whether a tumor marker is suitable for screening, classification or monitoring, and determine whether serial results are comparable.",
     "cases": [],
     "sections": [
       {
-        "title": "Define the decision",
-        "body": "Screening an asymptomatic population, characterizing a known mass and monitoring a treated malignancy involve different prior probabilities. Benign disease can increase many circulating markers. Some cancers produce little measurable marker. A positive result rarely establishes a tumour diagnosis by itself, and a low result may reflect a tumour that never secreted the marker.\n\nFor a surveillance problem, look for pretreatment elevation, a treatment date, an expected clearance interval and comparable methods. A marker that rose with documented disease and declined after treatment is often more informative in that individual than one that has always remained undetectable.",
+        "title": "Screening, classification and monitoring",
+        "body": "Screening an asymptomatic population, characterizing a known mass and monitoring a treated malignancy involve different prior probabilities. Benign disease can increase many circulating markers. Some cancers produce little measurable marker. A positive result alone rarely establishes a diagnosis of cancer. A low result may reflect a tumor that produces little or none of the marker.\n\nFor a surveillance problem, look for pretreatment elevation, a treatment date, an expected clearance interval and comparable methods. A marker that rose with documented disease and declined after treatment is often more informative in that individual than one that has always remained undetectable.",
         "table": [
           [
             "Marker",
@@ -645,12 +645,12 @@
         ]
       },
       {
-        "title": "Separate a clinical change from a change of measuring system",
+        "title": "How a change in assay can affect serial results",
         "body": "Serial testing uses a patient’s earlier result as part of the comparison. Two assays for a protein may recognize different sites on the molecule, respond differently to its molecular forms or rely on different calibration materials. The same unit and a similar reference interval do not guarantee that the two numerical scales agree.\n\nWhen a trend changes at the same time as an analyzer change, two explanations must be separated. The patient may have changed, the measurement system may have changed, or both may have changed. Comparing the same stored material by both methods, when stability and handling are suitable, isolates the method difference for that specimen. One paired result can reveal a plausible discontinuity. It cannot establish a correction factor for every patient or concentration."
       },
       {
         "title": "Explain an unexpected result",
-        "body": "AFP production reflects particular tumour components. In a patient whose mass was classified as pure seminoma, a persistent AFP elevation warrants review for an unrecognized nonseminomatous component and consideration of hepatic causes. Distinguish discordance with a proposed histology from proof of another diagnosis.\n\nCA 19-9 illustrates two opposite problems. Biliary obstruction can increase a result independently of tumour growth. Conversely, expression of the carbohydrate antigen depends on Lewis antigen biology. A patient who produces little marker can have substantial disease despite a low measurement."
+        "body": "The types of cells in a tumor influence whether it produces AFP. In a patient whose mass was classified as pure seminoma, a persistent AFP elevation warrants review for an unrecognized nonseminomatous component and consideration of hepatic causes. Distinguish discordance with a proposed histology from proof of another diagnosis.\n\nCA 19-9 illustrates two opposite problems. Biliary obstruction can raise CA 19-9 even if the tumor has not grown. Conversely, expression of the carbohydrate antigen depends on Lewis antigen biology. A patient who produces little marker can have substantial disease despite a low measurement."
       },
       {
         "title": "Check comparability before calculating a trend",
@@ -662,11 +662,11 @@
       }
     ],
     "example": {
-      "prompt": "An illustrative marker falls from 480 to 120 units over six days after surgery. Its stated half-life is two days. Does it track the model?",
-      "solution": "Three half-lives predict 480/8 = 60 units. The observed value is twice that expectation. Check timing, comparability and persistent production before drawing a clinical conclusion."
+      "prompt": "A tumor marker falls from 480 to 120 units over six days after surgery. Its half-life is two days. Is the result consistent with first-order elimination and no further production?",
+      "solution": "Six days represent three half-lives. Starting at 480 units, the predicted values are 240, 120 and 60 units at days two, four and six. The measured value at day six is twice the prediction. Check the timing and assay comparability before considering continued marker production."
     },
     "recall": {
-      "prompt": "Why can CEA decline after a change in smoking habits without a change in tumour size?",
+      "prompt": "Why can CEA decline after a change in smoking habits without a change in tumor size?",
       "solution": "Smoking can contribute to the baseline CEA concentration, so a change in exposure may alter a serial result."
     },
     "sources": [
@@ -708,7 +708,7 @@
     "id": "chem-dynamic",
     "area": "Chemistry",
     "title": "Endocrine stimulation and suppression",
-    "objective": "Use the direction of a physiologic challenge and paired hormone results to localize a suspected endocrine disorder.",
+    "objective": "Interpret stimulation and suppression tests using the expected hormone response, sampling times and the laboratory’s decision limits.",
     "cases": [],
     "sections": [
       {
@@ -744,7 +744,7 @@
       },
       {
         "title": "Find the correct point on a response curve",
-        "body": "Read a dynamic test as a question about direction. A stimulation test asks whether the target can increase its output after a signal. A suppression test asks whether output can be turned down. Write the expected direction before reading the results. Then identify the endpoint in the stated protocol. The largest increase, the highest measured concentration and the lowest measured concentration answer different questions.\n\nGrowth hormone (GH) is released in pulses, so a single random value may be difficult to interpret. In an appropriate evaluation, the response to an oral glucose load can assess suppression. The nadir is the lowest observed GH value during the specified sampling interval. The numerical criterion depends on the assay and protocol. Check the glucose response and collection times before deciding that a change in GH represents a valid suppression test."
+        "body": "A stimulation test measures whether a gland can increase hormone secretion in response to a stimulus. A suppression test measures whether secretion decreases in response to feedback. Identify which response the protocol requires. The largest increase, the highest measured concentration and the lowest measured concentration answer different questions.\n\nGrowth hormone (GH) is released in pulses, so a single random value may be difficult to interpret. In an appropriate evaluation, the response to an oral glucose load can assess suppression. The nadir is the lowest observed GH value during the specified sampling interval. The numerical criterion depends on the assay and protocol. Check the glucose response and collection times before deciding that a change in GH represents a valid suppression test."
       },
       {
         "title": "Test reserve with stimulation",
@@ -760,8 +760,8 @@
       }
     ],
     "example": {
-      "prompt": "Cortisol rises from 2 to 11 µg/dL after synthetic ACTH. The stated minimum peak is 15 µg/dL. Baseline ACTH exceeds four times its upper limit. Which site is implicated?",
-      "solution": "The rise is substantial but the peak remains inadequate. Strong endogenous drive with deficient output favors primary adrenal dysfunction."
+      "prompt": "Cortisol rises from 2 to 11 µg/dL after synthetic ACTH. The laboratory requires a peak of at least 15 µg/dL. Baseline ACTH exceeds four times the upper reference limit. Which gland is most likely affected?",
+      "solution": "The adrenal cortex produces too little cortisol despite a markedly elevated baseline ACTH. The stimulated peak of 11 µg/dL is below the required 15 µg/dL. Together these findings suggest primary adrenal dysfunction."
     },
     "recall": {
       "prompt": "Why document a glucose rise during a GH suppression study?",

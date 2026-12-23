@@ -12,11 +12,11 @@
     ],
     "sections": [
       {
-        "title": "Where the patient enters the table",
+        "title": "Pretest probability in symptomatic patients",
         "body": "Imagine a waiting room of people with similar symptoms. Prevalence is the proportion with the condition in that group. It is usually a poor idea to borrow prevalence from a survey of the general population. Symptoms, time of year and referral patterns change who is in the room.\n\nSensitivity asks what proportion of affected people test positive. Specificity asks what proportion of unaffected people test negative. A clinician reading a positive result asks a different question. Among people with this result, how many actually have the condition? To answer it, count the true positives and false positives together."
       },
       {
-        "title": "How much doubt remains after a negative result?",
+        "title": "How much uncertainty remains after a negative result?",
         "body": "Draw two rows, one for people with the condition and one for those without it. A negative result can come from either row. In the first row, multiply by the fraction missed, which is one minus sensitivity. In the second row, multiply by specificity. These are the two groups that could contain your patient.\n\nNow cover the positive column. The fraction of people with disease among all those left is the residual probability of disease after a negative result. Its complement is the negative predictive value. A test that misses one in five affected people does not necessarily leave one in five people with negative results affected. The size of the second row makes the difference."
       },
       {
@@ -105,11 +105,11 @@
     ],
     "sections": [
       {
-        "title": "Separate the clinical questions",
-        "body": "Three questions are easy to collapse. Is a target detectable? Is there evidence the host has responded to it? Does it explain the current syndrome? Each question requires a different bridge from the measured signal to an interpretation.\n\nA positive signal can occur without symptomatic infection. It may represent carriage, colonization or a prior response. In a case vignette, identify the symptoms that led to testing and look for an alternative explanation. The same result can have a different meaning when the symptom was absent or has resolved."
+        "title": "Detection, immune response and illness",
+        "body": "A positive result can raise three distinct questions. Did the test detect its target? Has the patient developed an immune response? Does the finding explain the current illness? The last question requires the clinical history as well as the test result.\n\nA positive signal can occur without symptomatic infection. It may represent carriage, colonization or a prior response. In a case vignette, identify the symptoms that led to testing and look for an alternative explanation. The same result can have a different meaning when the symptom was absent or has resolved."
       },
       {
-        "title": "When two findings share a cause",
+        "title": "When two results have a common cause",
         "body": "Think of a report showing that older adults with delirium more often have bacteria in their urine than adults without delirium. There are several possible reasons. Age, underlying illness and restricted mobility can differ between these groups. Those differences can make two findings occur together even when one does not cause the other. This is confounding.\n\nTo judge the individual case, look for evidence that connects the urine finding to the illness. New symptoms that localize to the urinary tract carry different information from a change in behavior. Pyuria supplies evidence of inflammation, but it can also accompany asymptomatic bacteriuria. Counting the white cells as independent proof of the source can make a weak explanation look stronger."
       },
       {
@@ -149,7 +149,7 @@
       }
     ],
     "example": {
-      "prompt": "A review of 100 results finds 80 negative, 12 positive and 8 indeterminate. The dashboard reports 88% negative. What went wrong?",
+      "prompt": "A review of 100 results finds 80 negative, 12 positive and 8 indeterminate. The dashboard reports 88% negative. How did the dashboard arrive at 88%, and why is that misleading?",
       "solution": "The dashboard treated every nonpositive as negative. Eight results have no usable classification. The negative share of all reports is 80%. Among the 92 interpretable reports, 80 ÷ 92 ≈ 87.0% are negative."
     },
     "recall": {
@@ -200,11 +200,11 @@
     ],
     "sections": [
       {
-        "title": "Read antigen and antibody separately",
-        "body": "A hepatitis panel is easier to interpret if every assay is translated into a question before the pattern is assigned. Surface antigen asks whether antigen is circulating. Surface antibody reflects a host response that can follow vaccination or recovery. Antibody against the core points toward exposure beyond a surface-antigen vaccine. A total antibody test combines components and may persist after a clinical episode.\n\nA positive hepatitis B surface antigen generally supports current infection, but a recent vaccine dose can transiently contribute antigen. A chronicity label needs a timeline. IgM against the core often supports recent infection, yet it can recur with severe flares in someone with chronic infection."
+        "title": "Antigen and antibody results",
+        "body": "First identify what each test in the hepatitis B panel measures. HBsAg detects circulating surface antigen. Surface antibody reflects a host response that can follow vaccination or recovery. Antibody against the core points toward exposure beyond a surface-antigen vaccine. A total antibody test combines components and may persist after a clinical episode.\n\nA positive hepatitis B surface antigen generally supports current infection, but a recent vaccine dose can transiently contribute antigen. A chronicity label needs a timeline. IgM against the core often supports recent infection, yet it can recur with severe flares in someone with chronic infection."
       },
       {
-        "title": "A low antibody result years after vaccination",
+        "title": "Low antibody levels years after vaccination",
         "body": "An antibody concentration describes circulating antibody on the day it was measured. Immune memory can persist after that concentration falls. The difference matters when interpreting the hepatitis B vaccination record of an immunocompetent health care worker.\n\nA documented complete vaccine series and an anti-HBs concentration of at least 10 mIU/mL measured one to two months after the final dose establish a vaccine response in this setting. If the only sample was obtained years later and is below the threshold, two histories fit. The person may never have responded adequately, or a response may have waned below the reporting cutoff. A late value alone cannot distinguish these histories. Look for the dated result before assigning a label."
       },
       {
@@ -299,11 +299,11 @@
     ],
     "sections": [
       {
-        "title": "Keep three timelines",
+        "title": "Maternal exposure, fetal exposure and newborn testing",
         "body": "A maternal antibody result, a date of fetal exposure and a neonatal test describe different events. Place each on a timeline. Start with gestational age when the maternal sample was obtained. Identify any documented earlier negative result and the date of the infant sample relative to birth.\n\nMaternal IgG crosses the placenta. A newborn can therefore have detectable specific IgG without producing that antibody independently. Infant IgM and IgA have a different interpretation because they do not ordinarily cross the placenta. Very early samples can still be affected by maternal blood contamination, and a negative antibody test may miss congenital infection."
       },
       {
-        "title": "Why an unexpected IgM needs context",
+        "title": "Interpreting an unexpected IgM result",
         "body": "Rubella immunity and a new rubella illness are different questions. In routine prenatal assessment, specific IgG provides evidence about immunity. Adding IgM to an immunity panel introduces a second question about recent infection even when nothing in the history suggested it.\n\nIn a population with very few recent infections, most samples come from people without the illness. Even a small fraction of false reactivity in that large group can outnumber the true positives. Rheumatoid factor can contribute to false reactivity. A recent vaccination is a different explanation because it can elicit a genuine antibody response. A signal can therefore be misleading for more than one reason. The distinction affects what can be inferred about fetal exposure."
       },
       {
@@ -394,11 +394,11 @@
     ],
     "sections": [
       {
-        "title": "Draw the right time axis",
-        "body": "A date such as day five is incomplete without a starting event. Five days since exposure and five days since symptom onset need not describe the same phase of infection. Establish the event, identify what the assay measures and consider which markers might reasonably be detectable at that point.\n\nA marker can lag exposure, peak around symptoms or remain measurable long after recovery. The early absence of a response is different from a response that was never generated. In a patient with immune suppression, the assumptions about timing may also change."
+        "title": "Time since exposure and time since symptom onset",
+        "body": "When a report says “day five,” identify the event used as day one. Five days since exposure and five days since symptom onset need not describe the same phase of infection. Establish the event, identify what the assay measures and consider which markers might reasonably be detectable at that point.\n\nA marker can lag exposure, peak around symptoms or remain measurable long after recovery. The early absence of a response is different from a response that was never generated. In a patient with immune suppression, the assumptions about timing may also change."
       },
       {
-        "title": "What the word “early” describes",
+        "title": "When does the testing window begin?",
         "body": "An antigen name can refer to the stage of the viral life cycle in which a protein appears. The time that a patient continues to have antibody to that protein is a separate interval. In Epstein–Barr virus serology, early antigen (EA) IgG often declines within three to six months. A minority of healthy people retain it for years.\n\nTo interpret several positive markers, identify the ones expected to persist. VCA IgG and EBNA generally persist after a past infection. An additional positive EA IgG can still fit that same history. To argue for a new primary episode, look for a pattern that distinguishes it from past infection. Counting the number of reactive tests gives too much weight to persistent antibody."
       },
       {
@@ -481,11 +481,11 @@
     ],
     "sections": [
       {
-        "title": "Two kinds of evidence",
+        "title": "Evidence of current or prior infection",
         "body": "A treponemal antibody result can indicate present or previous infection. Most patients retain this response after treatment. The strength of that signal is not a measure of treatment success. Nontreponemal results such as RPR and VDRL can be reported as titers and followed over time. Even these results can remain at a low level after an appropriate decline.\n\nCheck that serial results came from the same type of test, ideally from the same laboratory and manufacturer. Two results expressed as 1 to a number look comparable on paper, yet different test systems need not give equivalent titers."
       },
       {
-        "title": "Read the overall Lyme result",
+        "title": "Interpreting a combined Lyme test report",
         "body": "A report can show more than one result for a single episode. In the US two-tier approach to Lyme serology, a reactive or equivocal first result raises a question that the second result helps settle. The combined interpretation is what matters. In the standard approach, the two stages use different formats. Some modified approaches use two enzyme immunoassays. Two lines labeled EIA can therefore be parts of one evaluation.\n\nA negative second result after a reactive first result leaves the overall criteria for positivity unmet. That conclusion describes the evidence on the report. Its ability to exclude infection still depends on when the patient became ill. Early symptoms can precede a detectable response. Months later, a confirmed response might persist from a previous episode."
       },
       {
@@ -525,7 +525,7 @@
       }
     ],
     "example": {
-      "prompt": "Last month a patient had VDRL 1:8 and RPR 1:32. Today the same laboratory reports RPR 1:8. Which baseline should be used?",
+      "prompt": "Last month a patient had VDRL 1:8 and RPR 1:32. Today the same laboratory reports RPR 1:8. Which previous titer is comparable with today’s RPR result?",
       "solution": "Use the RPR result of 1:32. The new endpoint of 1:8 is fourfold lower. Comparing the two 1:8 values would incorrectly suggest no change."
     },
     "recall": {
@@ -567,11 +567,11 @@
     ],
     "sections": [
       {
-        "title": "Identify what remains after recovery",
+        "title": "Symptoms and antibodies after recovery",
         "body": "Persistent symptoms can outlast an infection, and detectable antibodies can outlast both symptoms and infection. A problem stem may deliberately offer one of these as apparently decisive evidence. Translate it into a narrower statement before evaluating the choices.\n\nFor example, after giardiasis a person may have ongoing gastrointestinal symptoms despite clearance. Repeated negative examinations lower the support for continuing infection without explaining every symptom. In babesiosis, an antibody response may persist for over a year. A single positive result cannot by itself demonstrate a new active episode."
       },
       {
-        "title": "Translate the differential into an absolute count",
+        "title": "Calculating an absolute count from a differential",
         "body": "Eosinophils are often reported as a percentage of all circulating white cells. If the number of other white cells falls, that percentage can rise even when the number of eosinophils stays fixed. To recover the concentration, multiply the total white count by the eosinophil fraction. Keep the original count units until the last step.\n\nIn the CDC travel assessment framework, peripheral eosinophilia begins at 500 cells/µL. A raised count is a clue with several possible explanations, including allergic disease, medication reactions and certain helminth infections. The degree of elevation does not identify a parasite or measure the severity of infection. A value below the threshold also cannot exclude all parasitic illnesses."
       },
       {
@@ -610,7 +610,7 @@
       }
     ],
     "example": {
-      "prompt": "A recently relocated adult has positive helminth antibody tests to two different organisms. A trainee assumes two active infections. What alternatives deserve consideration?",
+      "prompt": "A recently relocated adult has positive helminth antibody tests to two different organisms. A trainee assumes two active infections. What else could account for the two positive antibody tests?",
       "solution": "Prior infection may leave antibodies and shared antigen recognition may make two positive responses dependent. Exposure history and independent evidence are needed before assigning two current infections."
     },
     "recall": {
@@ -675,11 +675,11 @@
     ],
     "sections": [
       {
-        "title": "Classify the result",
+        "title": "What does the assay detect?",
         "body": "Ask whether a test measures a fungal component, a host response or the presence of an organism at a sampled site. Each observation establishes something different. A circulating component may support infection in an appropriate clinical setting, yet it may not identify a genus. Antibody may reflect exposure months or years earlier. A finding from a nonsterile site need not imply tissue invasion.\n\nIn high-risk patients a serum β-D-glucan result can contribute to evaluation for invasive fungal disease. It is not specific for Aspergillus. A report mapping every positive signal to one genus makes an unsupported leap from the molecule to its source."
       },
       {
-        "title": "Why a large number can still be inconclusive",
+        "title": "Why a high result can be inconclusive",
         "body": "Imagine two explanations for Candida in urine from a patient with an indwelling bladder catheter. The yeast might be present without causing urinary disease, or it might be associated with symptomatic infection. A useful distinguishing feature would have to occur much more often under one explanation than the other. A result that is common in both settings has little power to separate them.\n\nA catheter complicates the interpretation of both yeast quantity and urine white cells. A high colony count describes what was recovered from the specimen. Pyuria documents inflammatory cells. Either can occur with colonization in this setting. Reporting both observations accurately still leaves the location, extent and clinical significance of the process uncertain."
       },
       {
@@ -718,7 +718,7 @@
       }
     ],
     "example": {
-      "prompt": "A software update converts every positive broad fungal marker into a specific diagnosis. What would you change?",
+      "prompt": "A software update converts every positive broad fungal marker into a specific diagnosis. How should the report convey the limits of the fungal marker?",
       "solution": "Preserve the measured target and its validated interpretation. A broad marker can support evaluation for invasive fungal disease in selected patients, but the comment should leave genus and site open unless separately established."
     },
     "recall": {
@@ -771,11 +771,11 @@
     ],
     "sections": [
       {
-        "title": "Begin with an unbroken identity link",
+        "title": "Patient identification and report accuracy",
         "body": "The most precise result is unsafe if it belongs to the wrong person. Two patient-specific identifiers link the person, the order and the specimen. A location, rack position or batch identifier can help track logistics without establishing patient identity. Two people can share a room or a surname. A correct electronic order cannot repair an ambiguous physical label by itself.\n\nIn a case question, locate the point where identity became uncertain. A downstream check may detect the problem but cannot necessarily reconstruct the missing link. The best prevention addresses the earlier step. Resolve discrepancies according to the laboratory’s policy rather than inferring identity from the expected result."
       },
       {
-        "title": "What a correction must preserve",
+        "title": "What a corrected report must retain",
         "body": "Consider what happens after a final result leaves the laboratory. The ordering clinician may read it, a covering clinician may act on it and another system may retain a copy. Changing the current value in one database cannot tell those recipients that an earlier decision rested on an error.\n\nFor US nonwaived testing, the reporting standard addresses notification, the corrected report and retention. The laboratory promptly alerts the authorized ordering person and the person using the result when applicable. It promptly issues the correction to those recipients and keeps copies of both versions. A traceable record makes it possible to reconstruct which information was available when. A local procedure can specify how notification and acknowledgment are documented."
       },
       {
@@ -810,7 +810,7 @@
       }
     ],
     "example": {
-      "prompt": "An interface takes a referral result containing a method limitation and releases only the numerical portion. Does a matching number prove that the transfer was accurate?",
+      "prompt": "An interface takes a referral result containing a method limitation and releases only the numerical portion. What information did the interface omit, and how might that change interpretation?",
       "solution": "No. Removing an important qualification can alter interpretation. The recipient needs the complete relevant information, and the laboratory should assess which reports were affected."
     },
     "recall": {
@@ -860,11 +860,11 @@
     ],
     "sections": [
       {
-        "title": "Decide what counts once",
+        "title": "Counting patients, encounters and specimen sets",
         "body": "Suppose a patient contributes two sets to an audit. Counting patients, encounters or sets answers three different questions. Write the unit above the denominator before calculating. Apply age, timing and eligibility criteria before adding observations to the numerator.\n\nThe CDC adult blood culture contamination measure focuses on qualifying sets in episodes with at least two sets within the specified 24-hour window. A common skin commensal in just one of multiple sets can meet the probable contamination criterion. A single-set episode lacks the comparison needed for this measure. The separate single-set measure keeps that gap visible. These are population-level quality tools. They cannot adjudicate every patient’s diagnosis."
       },
       {
-        "title": "When a high agreement rate hides disagreement",
+        "title": "When overall agreement masks errors",
         "body": "Start with a table in which the columns come from the comparison method. The positive column contains every result it called positive, including those the other method missed. Divide the number positive by both methods by that column total to obtain positive percent agreement. Repeat with the negative column for negative percent agreement.\n\nOverall agreement gives each observation the same weight. When almost all comparison results are negative, the overall number mainly describes agreement on negatives. It can remain high even when half the positives disagree. Keep the actual counts beside each percentage. A value calculated from ten observations has much more uncertainty than the same percentage calculated from a thousand."
       },
       {
@@ -903,7 +903,7 @@
       }
     ],
     "example": {
-      "prompt": "A service records 36 single sets and 282 paired episodes. In the paired episodes nine sets meet the probable contamination criterion. Compare the indicators.",
+      "prompt": "A service records 36 single sets and 282 paired episodes. In the paired episodes nine sets meet the probable contamination criterion. What are the single-set and probable contamination rates, and which denominator belongs to each?",
       "solution": "There are 282 × 2 = 564 eligible sets and 600 total. The single-set share is 36 ÷ 600 = 6.0%. Probable contamination is 9 ÷ 564 ≈ 1.6%. The eligible sets differ by design."
     },
     "recall": {

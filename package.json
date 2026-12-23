@@ -1,13 +1,13 @@
 {
   "name": "mls-fieldbook",
-  "version": "0.4.0",
+  "version": "0.5.0",
   "private": true,
   "type": "module",
   "scripts": {
     "content": "python3 tools/content.py",
     "dev": "npm run content && vite",
     "build": "npm run content && tsc --noEmit && vite build --base=./",
-    "test": "npm run content && python3 -m unittest discover -s tests && node --test tests/updates.cjs && vitest run",
+    "test": "npm run content && python3 -m unittest discover -s tests && node --test tests/updates.cjs tests/privateBooks.cjs && vitest run",
     "typecheck": "tsc --noEmit",
     "check": "npm run format:check && npm run lint && npm test && npm run build",
     "lint": "eslint app tests desktop vite.config.ts eslint.config.mjs --max-warnings 0",
@@ -17,6 +17,7 @@
   "dependencies": {
     "@fontsource-variable/dm-sans": "^5.3.1",
     "lucide-react": "^1.94.0",
+    "pdfjs-dist": "6.5.438",
     "react": "^19.3.1",
     "react-dom": "^19.3.1"
   },

@@ -1,7 +1,11 @@
 import raw from '../generated.json?raw'
 
 export type Reference = [title: string, url: string]
+export type StudyImage = { id: string; label: string }
 export type Case = {
+  local?: boolean
+  images?: StudyImage[]
+  reviewImages?: StudyImage[]
   id: string
   area: string
   lessonId: string
@@ -17,6 +21,7 @@ export type Case = {
 }
 type Exercise = { prompt: string; solution: string }
 export type Lesson = {
+  images?: StudyImage[][]
   id: string
   area: string
   title: string

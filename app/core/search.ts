@@ -1,3 +1,4 @@
+import { topicGroup } from './topicGroups'
 import { lessons, normalize, studyBank, type Lesson } from './library'
 
 // Only the open study pool contributes keywords. Reserved exam material
@@ -8,6 +9,7 @@ const searchText = new Map(
     normalize(
       [
         l.title,
+        topicGroup(l.id),
         l.objective,
         l.area,
         ...l.sections.map((section) => section.title + ' ' + section.body),

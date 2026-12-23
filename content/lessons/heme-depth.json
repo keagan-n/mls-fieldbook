@@ -7,16 +7,16 @@
     "cases": [],
     "sections": [
       {
-        "title": "Track newly released cells as a concentration",
+        "title": "What the absolute reticulocyte count measures",
         "body": "A red blood cell count combines newly released cells and cells that have circulated for weeks. Reticulocytes are the youngest circulating red cells, recognizable by residual material from protein synthesis. Their number provides a more immediate clue to marrow output than the total red cell count. The time they remain recognizable also matters. Early release during severe anemia can keep them in the reticulocyte category longer.\n\nAn absolute count reports how many reticulocytes are present per volume of blood. A percentage describes their share of all red cells. An unchanged percentage can hide a change in the number of young cells if the total red cell count changes.\n\nWatch the powers of ten. Red cell counts are often reported in trillions per liter (10¹²/L), while absolute reticulocytes are often reported in billions per liter (10⁹/L). One trillion is one thousand billion. Converting the units makes it easier to compare the answer with a reference interval."
       },
       {
-        "title": "From marrow to blood",
+        "title": "Red cell maturation and residual RNA",
         "body": "As an erythroblast matures it accumulates hemoglobin, condenses its nucleus and eventually extrudes it. A newly released reticulocyte retains RNA. Supravital dyes reveal precipitated material within it, while automated methods can measure fluorescence associated with residual RNA. A blue-gray polychromatophilic cell on a routine smear suggests recent release, but a smear estimate and a quantitative reticulocyte count measure different things.\n\nOxygen delivery helps regulate renal erythropoietin production. With a functioning marrow and adequate substrate, a fall in oxygen delivery should eventually increase red cell output. This takes time. An early sample after bleeding and one obtained after several days may suggest quite different degrees of compensation. Check when the hemoglobin fell, when treatment began and whether donor cells entered the circulation."
       },
       {
-        "title": "Three calculations answer different questions",
-        "body": "Suppose a patient loses mature cells while the number of reticulocytes stays fixed. Reticulocytes now make up a larger percentage of the remaining cells. Recover the concentration by multiplying the fraction by the red cell concentration. Keep track of powers of ten. Multiplying 10¹²/L by 0.01 gives 10¹⁰/L, equivalent to 10 × 10⁹/L.\n\nA conventional corrected percentage scales the observed percentage to a reference hematocrit. Severe anemia can also release less mature cells that remain identifiable as reticulocytes for longer. The production index discounts this extended residence time. Use the reference and maturation factor specified for the exercise. Both are approximations. An index near one may reflect ordinary replacement, an insufficient response to profound anemia.",
+        "title": "Reticulocyte count, corrected percentage and production index",
+        "body": "The reticulocyte percentage can rise even when the absolute reticulocyte count stays the same. This happens when the number of mature red cells falls. To calculate the absolute reticulocyte count, multiply the reticulocyte fraction by the RBC count. Keep track of powers of ten. Multiplying 10¹²/L by 0.01 gives 10¹⁰/L, equivalent to 10 × 10⁹/L.\n\nA conventional corrected percentage scales the observed percentage to a reference hematocrit. Severe anemia can also release less mature cells that remain identifiable as reticulocytes for longer. The production index discounts this extended residence time. Use the reference and maturation factor specified for the exercise. Both are approximations. An index near 1 may reflect the usual rate of red cell replacement. In severe anemia, that response is inadequate.",
         "table": [
           [
             "Measure",
@@ -41,7 +41,7 @@
         ]
       },
       {
-        "title": "Separate cell age from iron delivery",
+        "title": "Reticulocyte maturity and iron availability",
         "body": "An immature reticulocyte fraction reports the share of reticulocytes with higher RNA signal according to the platform. A rising fraction may herald recovery before the total count clearly rises. The fraction alone cannot show that enough cells are emerging. Review it alongside the absolute count and serial hemoglobin.\n\nReticulocyte hemoglobin estimates the hemoglobin content of recent output. A low value raises the question of restricted iron delivery or impaired hemoglobin synthesis. Assess iron studies and the possibility of inherited microcytosis before concluding that stores are exhausted. If biochemical hemolysis accompanies unexpectedly sparse reticulocytes, consider simultaneous marrow suppression or deficient substrate."
       }
     ],
@@ -72,15 +72,15 @@
       ]
     ],
     "example": {
-      "prompt": "Reticulocytes are 5%, RBC count 2.4 × 10¹²/L and hematocrit 24%. Use a reference of 40% and maturation factor 2.",
+      "prompt": "A patient has 5% reticulocytes, an RBC count of 2.4 × 10¹²/L and a hematocrit of 24%. Using a reference hematocrit of 40% and a maturation factor of 2, calculate the absolute reticulocyte count, corrected reticulocyte percentage and reticulocyte production index.",
       "solution": "The absolute count is 0.05 × 2.4 × 10¹² = 120 × 10⁹/L. Correction gives 5 × 24/40 = 3%. Division by 2 gives an index of 1.5, suggesting limited compensation despite a high raw percentage."
     },
     "recall": {
-      "prompt": "Why might a rising immature fraction matter after marrow suppression even while the hemoglobin remains low?",
+      "prompt": "After marrow suppression, what might an increase in the immature reticulocyte fraction indicate while hemoglobin is still low?",
       "solution": "New RNA-rich cells can emerge before the red cell mass has had time to recover. Confirm the trend with serial absolute counts."
     },
     "walkthrough": {
-      "prompt": "On two dates the reticulocyte percentage is 2.0%. The red cell count falls from 4.5 to 2.5 × 10¹²/L. Did the number of circulating young cells per liter stay constant?",
+      "prompt": "The reticulocyte percentage is 2.0% on two successive CBCs. The RBC count falls from 4.5 to 2.5 × 10¹²/L. How does the absolute reticulocyte count change?",
       "steps": [
         "Turn the percentage into a fraction. Two cells in every hundred means a multiplier of 0.020.",
         "First date, 4.5 × 0.020 = 0.090 × 10¹²/L, or 90 × 10⁹/L. Second date, 2.5 × 0.020 = 0.050 × 10¹²/L, or 50 × 10⁹/L.",
@@ -97,14 +97,14 @@
     "sections": [
       {
         "title": "Find a representative field",
-        "body": "Survey the slide before magnifying an abnormality. At the thick end, overlapping red cells obscure central pallor. At the extreme feathered edge, stretching can distort contours. Compare several areas where cells lie close together with little overlap. If the change is confined to a poorly dried region, prepare a fresh film before assigning a disease association.\n\nSeparate variation in size from variation in shape. Anisocytosis describes unequal sizes. Poikilocytosis describes varied contours. A broad size distribution can accompany two cell populations with an ordinary mean volume. A uniform change in shape may occur with little change in the size distribution."
+        "body": "Survey the slide before magnifying an abnormality. At the thick end, overlapping red cells obscure central pallor. At the extreme feathered edge, stretching can distort contours. Compare several areas where cells lie close together with little overlap. If the change is confined to a poorly dried region, prepare a fresh film before assigning a disease association.\n\nSeparate variation in size from variation in shape. Anisocytosis describes unequal sizes. Poikilocytosis describes varied contours. Two red cell populations can produce a broad size distribution even when the MCV is within the reference interval. A uniform change in shape may occur with little change in the size distribution."
       },
       {
-        "title": "Reconcile the film with the size distribution",
-        "body": "Mean cell volume (MCV) compresses a population of red cells into one average. Red cell distribution width (RDW) describes variation in size. On a volume histogram, the horizontal axis gives cell volume and the vertical axis reflects how many cells occupy each volume range. A broad base or two peaks can reveal a mixture that the average conceals.\n\nOn the film, compare several representative fields. Decide whether most cells cluster around a similar diameter or whether distinct small and large groups recur. A dimorphic population contains two distinguishable groups. After transfusion, for example, donor cells may differ in size from the recipient’s cells. Coexisting processes that shift cell size in opposite directions can also broaden the distribution.\n\nA high RDW cannot tell you which group is newer, which is abnormal or what caused the mixture. Earlier counts and transfusion history can help connect the visual pattern to a change over time."
+        "title": "Comparing the smear with the red cell histogram",
+        "body": "Mean corpuscular volume (MCV) is the average volume of the red cells in a specimen. Red cell distribution width (RDW) describes variation in size. On a volume histogram, the horizontal axis gives cell volume and the vertical axis reflects how many cells occupy each volume range. A broad base or two peaks can reveal a mixture that the average conceals.\n\nOn the film, compare several representative fields. Decide whether most cells cluster around a similar diameter or whether distinct small and large groups recur. A dimorphic population contains two distinguishable groups. After transfusion, for example, donor cells may differ in size from the recipient’s cells. Coexisting processes that shift cell size in opposite directions can also broaden the distribution.\n\nA high RDW cannot tell you which group is newer, which is abnormal or what caused the mixture. Earlier counts and transfusion history can help connect the visual pattern to a change over time."
       },
       {
-        "title": "Read the contour",
+        "title": "Red cell shapes and membrane projections",
         "body": "Many short projections spaced regularly around the circumference suggest echinocytes. Delayed preparation can reproduce that pattern. Acanthocytes have fewer projections of uneven length and spacing. True teardrops may accompany a disturbed marrow architecture, especially alongside nucleated red cells and immature myeloid forms. Assess direction and distribution across the film to exclude streaking.\n\nA dense round cell lacking central pallor has a low surface area relative to its volume. A target cell has a central island of stain separated from the rim by a pale ring. Neither identifies a single cause. When sharp fragments dominate, quantify them under a validated protocol. In adults and full-term neonates, more than 1% morphologically defined schistocytes raises suspicion for microangiopathy. Review platelets and hemolysis markers urgently in the appropriate clinical setting.",
         "table": [
           [
@@ -135,11 +135,11 @@
         ]
       },
       {
-        "title": "Identify what remains inside",
+        "title": "Identifying red cell inclusions",
         "body": "A round, dense Howell-Jolly body represents residual nuclear material that a functioning spleen ordinarily removes. A small peripheral cluster of irregular granules can contain iron. A positive Prussian blue reaction supports Pappenheimer bodies. Diffuse basophilic stippling reflects aggregated ribosomal material. Denatured hemoglobin is easier to see with a supravital preparation. The stain chosen determines which explanation a positive result can support."
       },
       {
-        "title": "Relate aggregation to sedimentation",
+        "title": "Red cell aggregation and sedimentation",
         "body": "Orderly stacks suggest rouleaux. Plasma proteins such as fibrinogen can favor aggregation and more rapid settling. Anemia also changes sedimentation, so an elevated erythrocyte sedimentation rate alone cannot identify inflammation or a monoclonal protein. Irregular clumps suggest agglutination and warrant checking whether the analyzer counted several cells as one."
       }
     ],
@@ -175,14 +175,18 @@
       [
         "Megaloblastic anemia and other causes of macrocytosis",
         "https://pmc.ncbi.nlm.nih.gov/articles/PMC1570488/"
+      ],
+      [
+        "ASH Image Bank",
+        "https://imagebank.hematology.org/"
       ]
     ],
     "example": {
-      "prompt": "A film after splenectomy contains single round purple dots and small clusters. Prussian blue colors only the clusters. How many processes are visible?",
-      "solution": "At least two kinds of retained material are plausible. Iron-positive clusters fit Pappenheimer bodies. The discrete nonreactive dots suggest nuclear remnants. Reduced splenic clearance can make both visible."
+      "prompt": "After splenectomy, a patient’s blood smear shows two types of red cell inclusions, single round purple dots and small clusters of granules. Only the clusters stain with Prussian blue. What material might each type contain?",
+      "solution": "The iron-positive clusters are consistent with Pappenheimer bodies. The isolated dots that do not stain for iron suggest residual nuclear material. Reduced splenic clearance can make both types of inclusions visible."
     },
     "recall": {
-      "prompt": "A fresh repeat film lacks the evenly spaced projections seen on yesterday’s slide. Which interpretation gains support?",
+      "prompt": "Yesterday’s blood smear showed evenly spaced red cell projections. A fresh smear lacks these projections. What does the difference suggest about the original finding?",
       "solution": "Storage or preparation contributed to crenation. A persistent intrinsic contour abnormality should usually remain reproducible."
     },
     "walkthrough": {
@@ -202,15 +206,15 @@
     "cases": [],
     "sections": [
       {
-        "title": "Two demands on glucose",
-        "body": "Mature erythrocytes cannot use mitochondria to replenish ATP. Glycolysis supports membrane pumps and cell flexibility. Pyruvate kinase catalyzes a late ATP-producing reaction. Reduced activity can shorten cell survival as affected cells lose the ability to maintain normal membrane function. Chronic hemolysis, neonatal jaundice and splenomegaly can bring an inherited defect to attention.\n\nA separate branch of glucose metabolism supplies reducing power. Glucose-6-phosphate dehydrogenase supports NADPH generation in the pentose phosphate pathway. Reduced glutathione helps protect hemoglobin and membrane proteins from oxidative damage. An infection or oxidant exposure can reveal a deficit that was clinically silent under ordinary conditions."
+        "title": "Glycolysis and ATP production in red cells",
+        "body": "Mature erythrocytes cannot use mitochondria to replenish ATP. Glycolysis supports membrane pumps and cell flexibility. Pyruvate kinase catalyzes a late ATP-producing reaction. Reduced activity can shorten cell survival as affected cells lose the ability to maintain normal membrane function. Chronic hemolysis, neonatal jaundice and splenomegaly can bring an inherited defect to attention.\n\nA separate branch of glucose metabolism supplies reducing power. Glucose-6-phosphate dehydrogenase supports NADPH generation in the pentose phosphate pathway. Reduced glutathione helps protect hemoglobin and membrane proteins from oxidative damage. An infection or exposure to an oxidant may bring a previously asymptomatic deficiency to clinical attention."
       },
       {
-        "title": "Follow the recycling of glutathione",
+        "title": "How red cells regenerate reduced glutathione",
         "body": "An erythrocyte carries oxygen while keeping its hemoglobin and membrane proteins protected from oxidation. Hydrogen peroxide is one challenge. Glutathione peroxidase uses reduced glutathione to help convert peroxide to water. In the process the glutathione becomes oxidized. Protection can continue only if the cell replenishes its reduced supply.\n\nGlutathione reductase recycles oxidized glutathione using electrons supplied by NADPH. The G6PD reaction helps generate NADPH. Work backward from peroxide injury through those links to see why a defect in glucose metabolism can damage hemoglobin even when the cell still has ATP.\n\nDuring an oxidant challenge, the most vulnerable cells can disappear from circulation first. Marrow compensation then adds young cells with relatively high enzyme activity. By the time blood is tested, the population that best demonstrated the defect may be underrepresented. The timing of the sample changes the question that an average enzyme measurement can answer."
       },
       {
-        "title": "From mechanism to film",
+        "title": "Blood smear findings in oxidative injury",
         "body": "Oxidized hemoglobin may precipitate into Heinz bodies. A supravital stain helps visualize them. Splenic removal of precipitated material can leave a smooth indentation called a bite cell. Blister forms can accompany the injury. These findings direct attention to oxidation, but an unstable hemoglobin or a strong oxidant can give a similar picture. Establish hemolysis independently and review medications and timing.\n\nPyruvate kinase deficiency can present with nonspecific morphology. Echinocytes sometimes occur, but a delayed specimen can also produce them. A negative direct antiglobulin test narrows the immune differential without assigning an enzyme defect. Use the clinical time course and family information to choose further studies.",
         "table": [
           [
@@ -241,8 +245,8 @@
         ]
       },
       {
-        "title": "Ask which cells entered the assay",
-        "body": "An enzyme activity result averages the cells in the preparation. During an oxidative crisis, older deficient cells may be lost first. Young survivors can raise average activity. In a heterozygous individual, X inactivation can produce two red cell populations with very different activity. A bulk result cannot show the full distribution.\n\nTransfusion adds donor enzyme activity. For pyruvate kinase testing, inadequate separation can also admit enzyme from white cells and platelets. Record transfusion dates, the reticulocyte count and preparation method. A reference laboratory may compare activity with that of another age-dependent enzyme, investigate PKLR variants or repeat a measurement when the population better reflects the patient. Interpret genetics alongside activity and clinical evidence, particularly when variants have uncertain significance."
+        "title": "How the cell population affects enzyme activity",
+        "body": "The measured enzyme activity represents an average across the cells in the specimen. During an oxidative crisis, older deficient cells may be lost first. The remaining cells are younger and may have higher average enzyme activity. In a heterozygous individual, X inactivation can produce two red cell populations with very different activity. A bulk result cannot show the full distribution.\n\nTransfusion adds donor enzyme activity. For pyruvate kinase testing, inadequate separation can also admit enzyme from white cells and platelets. Record transfusion dates, the reticulocyte count and preparation method. A reference laboratory may compare activity with that of another age-dependent enzyme, investigate PKLR variants or repeat a measurement when the population better reflects the patient. Interpret genetics alongside activity and clinical evidence, particularly when variants have uncertain significance."
       }
     ],
     "sources": [
@@ -268,7 +272,7 @@
       ]
     ],
     "example": {
-      "prompt": "A child with longstanding nonimmune hemolysis has borderline pyruvate kinase activity, marked reticulocytosis and no recent transfusion. What should accompany the referral?",
+      "prompt": "A child with longstanding nonimmune hemolysis has borderline pyruvate kinase activity, marked reticulocytosis and no recent transfusion. What information should accompany the referral for further enzyme testing?",
       "solution": "Provide the reticulocyte count and preparation details. Young cells can raise activity enough to obscure a relative deficit. An age-sensitive comparator and PKLR analysis can help resolve the discrepancy."
     },
     "recall": {
@@ -276,7 +280,7 @@
       "solution": "Different proportions of erythroid precursors express the affected X chromosome, producing different mixtures of cells in the activity assay."
     },
     "walkthrough": {
-      "prompt": "A patient develops sudden anemia with elevated indirect bilirubin, bite cells and marked reticulocytosis after an oxidant exposure. The direct antiglobulin test is negative and G6PD activity is within range. Is the enzyme result decisive?",
+      "prompt": "A patient develops sudden anemia, elevated indirect bilirubin, bite cells and marked reticulocytosis after exposure to an oxidant. The direct antiglobulin test is negative and G6PD activity is within the reference interval. Does this result exclude G6PD deficiency?",
       "steps": [
         "Bite cells and the exposure support oxidative injury. The film does not identify its sole possible cause.",
         "The loss of susceptible cells and enrichment of younger survivors can raise the measured activity. A result in range during recovery can therefore mislead.",
@@ -292,15 +296,15 @@
     "cases": [],
     "sections": [
       {
-        "title": "Compute the absolute neutrophil count only once",
+        "title": "Calculating the absolute neutrophil count",
         "body": "White blood cells (WBCs) include several cell types with different functions. Neutrophils are one type that participates in rapid defense against infection. Most circulating neutrophils have a nucleus divided into connected segments. A band is a less mature neutrophil with a curved nucleus that lacks the distinct segmentation of a mature cell.\n\nAn absolute neutrophil count (ANC) expresses the concentration of neutrophils in blood. A manual differential may list segmented neutrophils and bands separately. When the case defines ANC as the sum of these groups, add their percentages before multiplying by the total white count. A report that already combines the groups needs only one multiplication. Adding a separately noted subset to its own total would count those cells twice.\n\nKeep the units of the original WBC count during multiplication. A result of 1 × 10⁹ cells per liter corresponds to 1,000 cells per microliter because a liter contains one million microliters."
       },
       {
-        "title": "Establish the denominator",
-        "body": "A white cell differential divides the leukocyte count into fractions. Every category competes for part of the same 100%. If neutrophils disappear while the lymphocyte concentration stays constant, the lymphocyte percentage rises. Multiply a reliable total white count by each fraction and compare the resulting concentrations with age-appropriate intervals. A total within range can conceal a substantial change in one lineage.\n\nCheck how the analyzer handles nucleated red cells. If they entered the reported total, use the laboratory correction or a validated channel that distinguishes them. Applying a second correction to a count already cleared of nucleated red cells would depress every absolute leukocyte subset.\n\nFor a reported total of 18 × 10⁹/L that includes 20 nucleated red cells per 100 WBC, keep the leukocyte fraction. Corrected WBC = 18 × 100 / (100 + 20) = 15 × 10⁹/L. If segmented neutrophils and bands together account for 60% of leukocytes, their absolute count is 15 × 0.60 = 9 × 10⁹/L. First verify that the instrument has not already subtracted nucleated red cells."
+        "title": "Relative and absolute leukocyte counts",
+        "body": "The percentages in a white cell differential add up to 100%. If the neutrophil count falls while the absolute lymphocyte count stays the same, the lymphocyte percentage rises. Multiply a reliable total white count by each fraction and compare the resulting concentrations with age-appropriate intervals. A total within range can conceal a substantial change in one lineage.\n\nCheck how the analyzer handles nucleated red cells. If they entered the reported total, use the laboratory correction or a validated channel that distinguishes them. Applying a second correction to a count already cleared of nucleated red cells would depress every absolute leukocyte subset.\n\nFor a reported total of 18 × 10⁹/L that includes 20 nucleated red cells per 100 WBC, keep the leukocyte fraction. Corrected WBC = 18 × 100 / (100 + 20) = 15 × 10⁹/L. If segmented neutrophils and bands together account for 60% of leukocytes, their absolute count is 15 × 0.60 = 9 × 10⁹/L. First verify that the instrument has not already subtracted nucleated red cells."
       },
       {
-        "title": "Follow granulocyte development",
+        "title": "Stages of granulocyte maturation",
         "body": "A myeloblast has immature nuclear chromatin and may have distinct nucleoli. A promyelocyte develops conspicuous primary granules. At the myelocyte stage, specific granules emerge and lineage becomes easier to see. A metamyelocyte has an indented kidney-like nucleus. A band has a continuous curved nucleus and mature coarse chromatin. The segmented cell develops lobes connected by narrow filaments.\n\nAn increase in less mature granulocytes is a left shift. Evaluate the range of stages, toxic changes, blasts and accompanying basophilia. A small difference in the reported band percentage can reflect observer variation near a morphologic boundary. Consult the laboratory definition of the absolute neutrophil count. A conventional manual calculation includes segmented forms and bands and excludes earlier stages.",
         "table": [
           [
@@ -331,7 +335,7 @@
         ]
       },
       {
-        "title": "Interpret change over time",
+        "title": "Comparing current and previous counts",
         "body": "An infection, medication or recent treatment may change the circulating pool quickly. Review earlier counts to separate a transient shift from a persistent abnormality. A low neutrophil count with fever needs prompt attention under the laboratory’s critical-result policy. A rising eosinophil concentration calls for clinical context including medication, allergy and exposure history and possible organ injury.\n\nA manual differential is also a sample. Finding zero rare cells in 100 leukocytes cannot demonstrate that they are absent from the specimen. Discrepancies between flags, a short count and an unexpected clinical course should prompt additional review under the laboratory protocol."
       }
     ],
@@ -367,14 +371,18 @@
       [
         "University of Washington · Absolute neutrophil count",
         "https://www.scnir-neutropenia.uw.edu/calculating-an-absolute-neutrophil-count/"
+      ],
+      [
+        "ASH Image Bank",
+        "https://imagebank.hematology.org/"
       ]
     ],
     "example": {
-      "prompt": "Two specimens both have 60% lymphocytes. Their WBC counts are 2 and 12 × 10⁹/L. Are the absolute findings equivalent?",
+      "prompt": "Two specimens each contain 60% lymphocytes. Their WBC counts are 2 × 10⁹/L and 12 × 10⁹/L. What is the absolute lymphocyte count in each specimen?",
       "solution": "The concentrations are 1.2 and 7.2 × 10⁹/L. Interpret the sixfold difference against age-specific intervals and inspect the remaining differential for the cause of the relative changes."
     },
     "recall": {
-      "prompt": "Why can two observers disagree on band percentage while agreeing closely on ANC?",
+      "prompt": "Why can two observers report different band percentages and still agree on the absolute neutrophil count?",
       "solution": "Moving a borderline cell from band to segmented changes both percentages in opposite directions and leaves their sum unchanged."
     },
     "walkthrough": {
@@ -394,8 +402,8 @@
     "cases": [],
     "sections": [
       {
-        "title": "Start with volume",
-        "body": "A chamber grid describes area. The coverslip and chamber supports establish depth. Together they define a volume. One cubic millimeter equals one microliter. A square measuring 1 mm on each side with a depth of 0.1 mm therefore holds 0.1 µL. A different chamber may have a different depth, so a memorized multiplication factor can fail even when the grid looks familiar.\n\nWrite down the number of cells, total area actually examined and depth. Divide the count by area times depth to find cells per microliter in the suspension on the grid. Multiply by the dilution factor to recover the original concentration. One volume of specimen mixed with four volumes of diluent makes five volumes and a factor of five.",
+        "title": "Calculating the volume counted",
+        "body": "The volume examined in a counting chamber is the grid area multiplied by the depth beneath the coverslip. One cubic millimeter equals one microliter. A square measuring 1 mm on each side with a depth of 0.1 mm therefore holds 0.1 µL. A different chamber may have a different depth, so a memorized multiplication factor can fail even when the grid looks familiar.\n\nWrite down the number of cells, total area actually examined and depth. Divide the count by area times depth to find cells per microliter in the suspension on the grid. Multiply by the dilution factor to recover the original concentration. One volume of specimen mixed with four volumes of diluent makes five volumes and a factor of five.",
         "table": [
           [
             "Step",
@@ -425,15 +433,15 @@
         ]
       },
       {
-        "title": "How much confidence does a small count deserve?",
+        "title": "Sampling uncertainty at low cell counts",
         "body": "A chamber count is a sample of the fluid. Even when the underlying concentration is constant, random placement of cells means that equal volumes can contain different numbers. At low counts, the effect of a single cell is large. Finding one additional cell changes a count of four by 25% and a count of one hundred by only 1%.\n\nA simple Poisson model helps quantify this sampling variation when cells are independently and evenly distributed. For a positive count of N cells, the approximate relative standard deviation from counting alone is 1 divided by the square root of N. Multiply by 100 for a percentage. Use the number actually observed before applying the volume and dilution factors.\n\nCounting four times as many cells is expected to halve this source of relative variation. The model cannot correct a biased sample. A clump, uneven distribution or incorrect depth can distort the concentration even when many cells are counted."
       },
       {
-        "title": "Decide whether the count is representative",
-        "body": "A representative suspension requires effective mixing and an evenly filled chamber. Bubbles, clots and uneven settling defeat the assumption that the examined volume reflects the tube. Use a consistent pair of adjacent borders for inclusion and exclude the opposite borders. Otherwise the same cells can be counted on both sides of a line.\n\nWhen two acceptable sides have equal volumes, dividing their average count by the volume of one side is equivalent to dividing the sum by the combined volume. Unequal areas require a combined denominator. Marked disagreement merits investigation before pooling. At very low concentrations each additional observed cell changes the estimate appreciably. Examining more volume under a validated procedure can improve counting precision."
+        "title": "Recognizing an unrepresentative count",
+        "body": "A representative suspension requires effective mixing and an evenly filled chamber. Bubbles, clots and uneven settling can make the counted volume unrepresentative of the specimen. Use a consistent pair of adjacent borders for inclusion and exclude the opposite borders. Otherwise the same cells can be counted on both sides of a line.\n\nWhen two acceptable sides have equal volumes, dividing their average count by the volume of one side is equivalent to dividing the sum by the combined volume. Unequal areas require a combined denominator. Marked disagreement merits investigation before pooling. At very low concentrations each additional observed cell changes the estimate appreciably. Examining more volume under a validated procedure can improve counting precision."
       },
       {
-        "title": "Keep cell identity separate from quantity",
+        "title": "Which cells are included in the count?",
         "body": "A total nucleated count in a serous fluid can include lining cells and other nonleukocytes. Confirm the population that the procedure reports before multiplying by a differential. A red cell lysis step used for nucleated cells also prevents recovery of an intact red cell count from the treated aliquot.\n\nFor cerebrospinal fluid, prompt analysis and attention to the low end of the measuring range are especially important. A blood mode capable of precise cell counts in blood may lack useful sensitivity in this range. Use a method validated for that fluid and inspect a suitable stained preparation when morphology matters. A total count cannot exclude abnormal cells."
       }
     ],
@@ -460,15 +468,15 @@
       ]
     ],
     "example": {
-      "prompt": "A counted area of 6 mm² contains 18 nucleated cells at depth 0.2 mm after equal volumes of sample and diluent were mixed. Find the original concentration.",
+      "prompt": "A chamber count yields 18 nucleated cells over an area of 6 mm² at a depth of 0.2 mm. The suspension contains equal volumes of specimen and diluent. What was the original cell concentration?",
       "solution": "The volume is 6 × 0.2 = 1.2 µL. The diluted suspension contains 18/1.2 = 15 cells/µL. The factor of two gives 30 cells/µL."
     },
     "recall": {
-      "prompt": "Why does counting two identical grids double the numerator and denominator in expectation?",
+      "prompt": "If the same specimen is counted over two identical grids, why is the expected concentration the same as for one grid?",
       "solution": "The second grid adds both cells and sampled volume. Counting more material improves the estimate without changing the underlying concentration."
     },
     "walkthrough": {
-      "prompt": "Two independent undiluted measurements give 9 cells in 0.5 µL and 36 cells in 2 µL. They imply the same concentration. Do they carry the same sampling uncertainty?",
+      "prompt": "Two independent counts of undiluted fluid yield 9 cells in 0.5 µL and 36 cells in 2 µL. Both give the same concentration. Which estimate has less sampling uncertainty?",
       "steps": [
         "Both estimates are 18 cells/µL. Volume explains the difference in raw counts.",
         "For nine cells the estimated relative counting variation is 1 ÷ √9, about 33%. For 36 cells it is 1 ÷ √36, about 17%.",
@@ -484,15 +492,15 @@
     "cases": [],
     "sections": [
       {
-        "title": "Separate nuclear shape from maturity",
-        "body": "A low lobe count alone can mislead. In inherited Pelger-Huët anomaly, a neutrophil can finish maturation with an oval or symmetric bilobed nucleus. Coarse, condensed chromatin and otherwise mature cytoplasm are clues. Calling these cells bands can generate a false left shift. A stable pattern in old films and comparable forms in a healthy relative support inheritance.\n\nNew hyposegmented cells in a patient with cytopenias demand a different explanation. Acquired pseudo-Pelger forms can occur with a myeloid neoplasm, medication exposure or other illness. Inspect granulation and the other cell lines. Obtain relevant treatment history and compare with prior specimens. A single cell with an unusual nucleus cannot establish myelodysplasia."
+        "title": "Nuclear segmentation and cell maturity",
+        "body": "The number of nuclear lobes alone can be misleading when assessing neutrophil maturity. In inherited Pelger-Huët anomaly, a neutrophil can finish maturation with an oval or symmetric bilobed nucleus. Coarse, condensed chromatin and otherwise mature cytoplasm are clues. Calling these cells bands can generate a false left shift. A stable pattern in old films and comparable forms in a healthy relative support inheritance.\n\nNew hyposegmented cells in a patient with cytopenias demand a different explanation. Acquired pseudo-Pelger forms can occur with a myeloid neoplasm, medication exposure or other illness. Inspect granulation and the other cell lines. Obtain relevant treatment history and compare with prior specimens. A single cell with an unusual nucleus cannot establish myelodysplasia."
       },
       {
-        "title": "Distinguish redistribution from a left shift",
+        "title": "Neutrophil redistribution and a left shift",
         "body": "A blood sample captures circulating neutrophils. Other neutrophils temporarily travel close to vessel walls and contribute less to the sampled pool. When some of these marginated cells return to freely circulating blood, the measured neutrophil count can rise quickly. Stress hormones and glucocorticoids can contribute to this redistribution, called demargination.\n\nA left shift describes a different observation. It means that a greater share of the cells in circulation consists of earlier granulocyte forms. The marrow can release stored cells during increased demand, sometimes including bands, metamyelocytes and myelocytes. Inspect nuclear chromatin, cytoplasmic maturity and the distribution of stages together.\n\nNeutrophilia and a left shift can occur together or separately. Calculate the absolute count to describe the size of the circulating population, then use the differential and film to describe its maturity. A medication history can help explain a pattern, but it cannot exclude a concurrent inflammatory process."
       },
       {
-        "title": "Interpret cytoplasmic changes together",
+        "title": "Cytoplasmic changes in neutrophils",
         "body": "In an acute inflammatory response, prominent dark toxic granulation can accompany peripheral pale blue Döhle bodies, vacuoles and a left shift. Delayed preparation can also produce vacuolation. Compare a fresh sample when storage is a possible explanation. The word toxic describes the appearance and cannot identify an organism or prove infection.\n\nDöhle-like inclusions together with giant platelets and longstanding thrombocytopenia point toward an MYH9-related disorder. A counter may miss very large platelets. Assess the platelet distribution on the film and consider expert confirmation of leukocyte myosin aggregates. In Chédiak-Higashi syndrome, giant intracellular granules in several leukocyte types accompany a history such as recurrent infections and partial loss of pigmentation. The cells containing the abnormality are as informative as its color.",
         "table": [
           [
@@ -523,7 +531,7 @@
         ]
       },
       {
-        "title": "Read lymphocytes as a population",
+        "title": "Variation among lymphocytes",
         "body": "Reactive lymphocytes can have generous basophilic cytoplasm that contours around adjacent red cells. A range of sizes, nuclear contours and cytoplasmic appearances supports a reactive process. A persistent, remarkably uniform population merits investigation for a clone. Morphology directs the workup. Immunophenotyping can define lineage and demonstrate an aberrant or restricted population.\n\nWatch for a combination of unrelated findings. A patient with an inherited neutrophil shape variant can still develop infection. Compare the stable nuclear feature with new changes in concentration, granulation or earlier precursors before attributing everything to the baseline condition."
       }
     ],
@@ -559,14 +567,18 @@
       [
         "American Family Physician · Evaluation of patients with leukocytosis",
         "https://www.aafp.org/afp/2015/1201/p1004"
+      ],
+      [
+        "ASH Image Bank",
+        "https://imagebank.hematology.org/"
       ]
     ],
     "example": {
-      "prompt": "A preoperative film shows bilobed, densely clumped neutrophil nuclei in most cells. Previous reports flagged many bands over a decade. Counts are stable. What would clarify the pattern?",
+      "prompt": "On a preoperative blood smear, most neutrophils have bilobed nuclei with densely clumped chromatin. Reports over the past decade describe high band counts, but the blood counts have remained stable. What evidence would help distinguish inherited hyposegmentation from a left shift?",
       "solution": "Review old films and family findings for inherited hyposegmentation. Check for genuinely immature precursors and new toxic changes separately before concluding there is an acute left shift."
     },
     "recall": {
-      "prompt": "Which second cell line is particularly informative when neutrophils contain persistent pale blue inclusions?",
+      "prompt": "Which other cell line should be examined when neutrophils consistently contain pale blue inclusions?",
       "solution": "Look for giant platelets with thrombocytopenia. Their presence raises the possibility of an MYH9-related disorder."
     },
     "walkthrough": {
@@ -586,15 +598,15 @@
     "cases": [],
     "sections": [
       {
-        "title": "Choose the right preparation",
+        "title": "What aspirates and core biopsies show",
         "body": "An aspirate spreads individual cells for inspection. Look for particles and areas where the cells are well preserved. Evaluate maturation in each lineage and identify the denominator before reporting a percentage. A hemodilute aspirate can look deceptively like peripheral blood, weakening estimates of marrow blasts or dysplasia. An unexpectedly low blast percentage on a poor aspirate needs correlation with the core and additional studies.\n\nThe core biopsy shows where cells are located, the balance of cellular tissue and fat, fibrosis and focal infiltrates. A dry aspiration may itself raise suspicion for fibrosis or packed marrow. Core architecture and touch preparations can become particularly helpful. Plan ahead for separate material suitable for flow cytometry, chromosome analysis and molecular tests."
       },
       {
-        "title": "Compare marrow activity with successful output",
-        "body": "A marrow full of erythroid precursors can belong to a patient with severe anemia. The aspirate shows cells still developing, while circulating reticulocytes represent cells that have recently reached the bloodstream. Compare the two compartments to ask how much of the apparent effort results in successful output.\n\nIn megaloblastic anemia, impaired DNA synthesis disrupts nuclear maturation. Cytoplasmic development can continue while the nucleus lags behind. Some abnormal precursors die within the marrow. This ineffective erythropoiesis can produce a cellular marrow with many erythroblasts, a low circulating reticulocyte count and elevated LDH from cell breakdown.\n\nPeripheral red cell destruction can also raise LDH. When marrow function and nutrient supply are adequate and time has allowed a response, peripheral loss usually stimulates an increase in circulating reticulocytes. A low absolute reticulocyte count despite anemia should prompt consideration of impaired output even when other findings suggest cell destruction."
+        "title": "Comparing erythroid precursors with circulating reticulocytes",
+        "body": "Severe anemia can occur even when the marrow contains numerous erythroid precursors. The aspirate shows cells still developing, while circulating reticulocytes represent cells that have recently reached the bloodstream. A comparison of marrow precursors and circulating reticulocytes helps show how many developing cells reach the bloodstream.\n\nIn megaloblastic anemia, impaired DNA synthesis disrupts nuclear maturation. Cytoplasmic development can continue while the nucleus lags behind. Some abnormal precursors die within the marrow. This ineffective erythropoiesis can produce a cellular marrow with many erythroblasts, a low circulating reticulocyte count and elevated LDH from cell breakdown.\n\nPeripheral red cell destruction can also raise LDH. When marrow function and nutrient supply are adequate and time has allowed a response, peripheral loss usually stimulates an increase in circulating reticulocytes. A low absolute reticulocyte count despite anemia should prompt consideration of impaired output even when other findings suggest cell destruction."
       },
       {
-        "title": "Separate abnormal maturation from its cause",
+        "title": "Causes of abnormal maturation",
         "body": "Persistent unexplained cytopenias can lead to evaluation for a myelodysplastic neoplasm. Poor neutrophil granulation, acquired hypolobation, abnormal erythroid nuclear forms or unusually small megakaryocytes may support dysplasia. Assess the proportion affected within each lineage. Consider nutritional deficiency, drugs and other reversible causes. A clonal variant can occur without diagnostic marrow disease, especially with aging.\n\nThe myeloid-to-erythroid ratio compares granulocytic precursors and maturing granulocytes with nucleated erythroid cells under the local definition. A high ratio could reflect expansion of granulocytes or loss of erythroid precursors. Use total cellularity, peripheral counts and the individual components to distinguish these mechanisms.",
         "table": [
           [
@@ -625,7 +637,7 @@
         ]
       },
       {
-        "title": "Localize the reaction",
+        "title": "Identifying the cells that stain",
         "body": "Prussian blue demonstrates iron in marrow particles and erythroblasts. A ring sideroblast contains at least five iron granules surrounding at least one third of the nuclear circumference. Count these cells among erythroblasts. Scattered granules without the required distribution do not qualify. A ring pattern reflects abnormal mitochondrial iron deposition and requires etiologic investigation, including potentially reversible causes.\n\nMyeloperoxidase supports myeloid differentiation when convincingly expressed in the abnormal cells. A weak or negative reaction can occur in monocytic blasts. Strong nonspecific esterase activity that is suppressed by sodium fluoride supports monocytic differentiation. Interpret controls, the identity of stained cells and independent lineage markers together. Residual mature neutrophils can be strongly positive even when the blasts are negative."
       }
     ],
@@ -661,11 +673,15 @@
       [
         "Merck Manual · Evaluation of anemia",
         "https://www.merckmanuals.com/professional/hematology-and-oncology/approach-to-the-patient-with-anemia/evaluation-of-anemia"
+      ],
+      [
+        "ASH Image Bank",
+        "https://imagebank.hematology.org/"
       ]
     ],
     "example": {
-      "prompt": "An aspirate has 500 evaluable nucleated cells including 200 erythroblasts. Thirty erythroblasts meet ring criteria. What percentage belongs in the ring sideroblast field?",
-      "solution": "Use the erythroid denominator. The fraction is 30 / 200 × 100 = 15%. Dividing by all 500 cells gives 6%, which answers a different question. Near a threshold the count must be representative. Classification also needs clinical and genetic information."
+      "prompt": "A marrow aspirate contains 500 evaluable nucleated cells, including 200 erythroblasts. Of the erythroblasts, 30 meet the criteria for ring sideroblasts. What percentage of ring sideroblasts should be reported?",
+      "solution": "Ring sideroblasts are expressed as a percentage of erythroblasts. The result is 30 ÷ 200 × 100 = 15%. Dividing by all 500 nucleated cells would give 6%. Near a classification threshold, confirm that the cells counted are representative and consider the clinical and genetic findings."
     },
     "recall": {
       "prompt": "Why can a core biopsy change the interpretation of an apparently normal aspirate differential?",
@@ -688,15 +704,15 @@
     "cases": [],
     "sections": [
       {
-        "title": "Relate the red cell fraction to the available plasma",
-        "body": "A coagulation tube contains whole blood and a measured amount of citrate solution. Most clotting factors being tested are in the plasma, the liquid surrounding the cells. The citrate binds calcium in this liquid. What matters to the assay is how much citrate is present relative to the plasma available.\n\nHematocrit is the fraction of whole blood occupied by red cells. Ignoring the small volume of white cells and platelets, the plasma fraction is 1 minus the hematocrit expressed as a decimal. A hematocrit of 40% leaves approximately 60% plasma. A hematocrit of 60% leaves approximately 40% plasma.\n\nA collection with too little whole blood and a full collection with unusually high hematocrit can therefore create a similar imbalance. In the first case the total blood volume is smaller. In the second the same volume contains less plasma. Excess citrate relative to plasma can bind more of the calcium supplied by a clotting assay and make a time appear prolonged."
+        "title": "Blood volume, plasma volume and citrate",
+        "body": "A coagulation tube contains whole blood and a measured volume of citrate solution. Citrate binds calcium in the plasma, where most of the clotting factors under study are found. What matters to the assay is how much citrate is present relative to the plasma available.\n\nHematocrit is the fraction of whole blood occupied by red cells. Ignoring the small volume of white cells and platelets, the plasma fraction is 1 minus the hematocrit expressed as a decimal. A hematocrit of 40% leaves approximately 60% plasma. A hematocrit of 60% leaves approximately 40% plasma.\n\nA collection with too little whole blood and a full collection with unusually high hematocrit can therefore create a similar imbalance. In the first case the total blood volume is smaller. In the second the same volume contains less plasma. Excess citrate relative to plasma can bind more of the calcium supplied by a clotting assay and make a time appear prolonged."
       },
       {
         "title": "Why the fill line matters",
         "body": "Citrate binds ionized calcium and temporarily interrupts calcium-dependent coagulation reactions. Routine clotting assays add calcium back under controlled conditions. The procedure assumes a predictable amount of citrate in the plasma. A typical collection combines nine parts whole blood with one part buffered 3.2% sodium citrate. The tube mark refers to a specific draw volume.\n\nIf a tube draws substantially too little blood, the fixed citrate amount is distributed through less plasma. Residual calcium binding after recalcification may prolong clotting times. Different assays show different sensitivity, so a plausible PT cannot validate an underfilled specimen for an aPTT. Apply the laboratory acceptance limits. Never combine partial tubes to reach the mark."
       },
       {
-        "title": "Account for red cell volume",
+        "title": "Effect of a high hematocrit",
         "body": "At a high hematocrit even a correctly filled tube has less plasma than expected. Above a hematocrit of 55%, follow the validated procedure for adjusting citrate before collection. For the conventional calculation, C in mL = 0.00185 × (100 − hematocrit in percent) × V, where V is the intended volume of whole blood in mL.\n\nC is the amount of citrate to retain. Subtract C from the original citrate amount to determine the amount to remove if the local collection protocol uses removal. Confirm units, tube design and the intended blood volume. The decimal hematocrit 0.62 must enter this equation as 62. Document the adjustment so a deliberately modified specimen is recognized.",
         "table": [
           [
@@ -727,7 +743,7 @@
         ]
       },
       {
-        "title": "Follow the specimen to testing",
+        "title": "Collection and transport effects",
         "body": "Tubing in a winged collection set contains air. If the citrate tube is first, a suitable discard draw can fill the tubing so the coagulation tube draws its full volume. Mix promptly by gentle inversions according to the collection system. Clots imply activation and consumption. Removing the visible clot cannot restore consumed factors.\n\nReview time and transport conditions for the particular assay and therapy. Residual platelets can supply phospholipid to sensitive inhibitor assays or release proteins that neutralize heparin. Use the specified centrifugation process and verify plasma quality before assigning an unexpected result to a factor deficiency."
       }
     ],
@@ -746,15 +762,15 @@
       ]
     ],
     "example": {
-      "prompt": "A tube contains 0.50 mL citrate. The intended blood draw is 4.5 mL and hematocrit is 60%. How much citrate should the approved preparation retain?",
-      "solution": "C = 0.00185 × 40 × 4.5 = 0.333 mL. The difference from the original amount is 0.167 mL. Retention and removal are different numbers."
+      "prompt": "A tube contains 0.50 mL of citrate. The intended blood volume is 4.5 mL and the patient’s hematocrit is 60%. According to the approved adjustment formula, what volume of citrate should remain in the tube?",
+      "solution": "The required citrate volume is 0.00185 × 40 × 4.5 = 0.333 mL. This is the amount that remains in the tube. The difference from the original 0.50 mL is 0.167 mL."
     },
     "recall": {
       "prompt": "A tube is full but the patient’s hematocrit is 68%. Why might a repeat draw into an identical standard tube reproduce the problem?",
       "solution": "The patient contributes unusually little plasma per milliliter of blood. The unadjusted amount of citrate remains excessive relative to that plasma."
     },
     "walkthrough": {
-      "prompt": "Two hypothetical specimens each contain 4.5 mL of whole blood, excluding the additive. Hematocrit is 40% in A and 60% in B. If both contain equal amounts of citrate, how do their citrate-to-native-plasma ratios compare?",
+      "prompt": "Specimens A and B each contain 4.5 mL of whole blood and equal amounts of citrate. The hematocrit is 40% in A and 60% in B. How do the ratios of citrate to patient plasma compare?",
       "steps": [
         "Estimate the original plasma volume in A. Multiply 4.5 mL by 0.60 to get 2.70 mL.",
         "For B, multiply 4.5 mL by 0.40 to get 1.80 mL. The citrate amount is unchanged but the denominator is smaller.",
@@ -770,15 +786,15 @@
     "cases": [],
     "sections": [
       {
-        "title": "Name the drug and the question",
+        "title": "Identifying the anticoagulant and the purpose of testing",
         "body": "A prolonged clotting time can reflect therapy, contamination, a true factor deficit or an inhibitor. Establish the drug, last dose, collection site and reason for testing. Monitoring a vitamin K antagonist, estimating residual direct anticoagulant and investigating a factor deficiency require different measurements. A result can be analytically correct for the plasma in the tube and still be misleading for the intended question."
       },
       {
-        "title": "Match the drug to the enzyme it inhibits",
+        "title": "Anticoagulants and their target enzymes",
         "body": "Two adjacent steps explain why oral anticoagulants require different laboratory measurements. Activated factor X, written Xa, helps convert prothrombin into thrombin. Thrombin, also called factor IIa, then converts fibrinogen into fibrin. Blocking either enzyme reduces clot formation, but an assay focused on one enzyme may miss inhibition of the other.\n\nApixaban and rivaroxaban directly inhibit Xa. A validated anti-Xa assay calibrated for the specific drug can estimate its concentration. Dabigatran directly inhibits thrombin. A calibrated dilute thrombin time or an appropriate ecarin-based assay addresses that effect. A standard thrombin time can be very sensitive to inhibition without providing a reliable drug concentration.\n\nWhen a concentration is requested for a particular clinical reason, identify the enzyme, assay calibration and sampling time. A result drawn near a peak and one drawn shortly before the next dose represent different points in the exposure cycle. Routine monitoring of these oral drugs is generally unnecessary."
       },
       {
-        "title": "Standardize prothrombin time",
+        "title": "Calculating the INR",
         "body": "Vitamin K antagonism reduces the activity of factors II, VII, IX and X. Prothrombin time responds to changes in the tissue factor and common pathways. Different thromboplastins have different sensitivities. The international normalized ratio uses a mean normal PT and the international sensitivity index assigned to the reagent and instrument combination.\n\nDivide the patient PT by the mean normal PT, then raise that ratio to the ISI power. The ratio has no units. An ISI of one leaves it unchanged. With a ratio greater than one, an ISI greater than one raises the reported number. Use the assigned mean normal value, even if a control time is printed nearby. This calibration is intended for vitamin K antagonist monitoring.",
         "table": [
           [
@@ -809,12 +825,12 @@
         ]
       },
       {
-        "title": "Identify the reaction being measured",
+        "title": "Interpreting a chromogenic anti-Xa result",
         "body": "In a chromogenic anti-Xa method, residual active factor Xa cleaves a substrate to produce color. Greater inhibition leaves less enzyme to generate color. The calibration converts signal to a drug-associated result. A heparin calibration and an apixaban calibration assign different meanings and units to a similar reaction.\n\nA patient changing from an oral Xa inhibitor to heparin can have residual activity from both. An apparent high heparin concentration may reflect combined inhibition. Conversely, a prolonged baseline aPTT from a lupus anticoagulant can make aPTT unreliable for heparin titration. Communicate these limitations and follow an appropriate laboratory pathway."
       },
       {
-        "title": "Read ordinary screening results cautiously",
-        "body": "A routine PT or aPTT may remain within range with a direct Xa inhibitor present. Sensitivity varies by drug, reagent and concentration. The same drug can make a clot-based factor activity appear low or interfere with inhibitor testing. Look for a coherent explanation across assays before reporting a new disorder."
+        "title": "Limitations of routine screening tests",
+        "body": "A patient taking a direct factor Xa inhibitor may have a PT or aPTT within the reference interval. Sensitivity varies by drug, reagent and concentration. The same drug can make a clot-based factor activity appear low or interfere with inhibitor testing. Look for a coherent explanation across assays before reporting a new disorder."
       }
     ],
     "sources": [
@@ -852,15 +868,15 @@
       ]
     ],
     "example": {
-      "prompt": "A patient on warfarin has PT 24 seconds, mean normal PT 12 seconds and ISI 1.1. Calculate INR.",
-      "solution": "The PT ratio is 24/12 = 2. The INR is 2 raised to 1.1, approximately 2.14. Multiplying the ratio by 1.1 would apply the wrong transformation."
+      "prompt": "A patient taking warfarin has a PT of 24 seconds. The mean normal PT is 12 seconds and the ISI is 1.1. What is the INR?",
+      "solution": "The PT ratio is 24 ÷ 12 = 2. The ISI is the exponent in the INR equation, so the INR is 2 raised to the power of 1.1, or approximately 2.14."
     },
     "recall": {
       "prompt": "Why can an anti-Xa result be high before an ordered heparin infusion begins?",
       "solution": "A recently taken oral Xa inhibitor can suppress reagent Xa. Check the medication timeline and the assay calibration."
     },
     "walkthrough": {
-      "prompt": "A sample from a patient taking dabigatran has a prolonged thrombin time and negligible activity on a rivaroxaban-calibrated anti-Xa assay. Do the results conflict?",
+      "prompt": "A patient taking dabigatran has a prolonged thrombin time and negligible activity on a rivaroxaban-calibrated anti-Xa assay. Why might these results differ?",
       "steps": [
         "Dabigatran acts on thrombin. The prolonged thrombin time is compatible with this effect, although other causes are possible.",
         "The anti-Xa result addresses a different enzyme. A low value does not establish that dabigatran is absent.",
@@ -876,15 +892,15 @@
     "cases": [],
     "sections": [
       {
-        "title": "Follow fibrin through breakdown",
+        "title": "How fibrin breakdown produces D-dimer",
         "body": "Thrombin converts soluble fibrinogen into fibrin. Activated factor XIII stabilizes the network by cross-linking neighboring fibrin molecules. Plasmin, formed from plasminogen, cuts through this network. Fragments that retain linked D regions carry the D-dimer signal. A broad fibrin or fibrinogen degradation product assay can detect additional material generated without prior cross-linking.\n\nD-dimer therefore reflects formation and breakdown of stabilized fibrin. It cannot locate that fibrin or distinguish every cause. Recent surgery, infection, advancing age, malignancy and pregnancy can all decrease the specificity of a positive result for venous thromboembolism."
       },
       {
-        "title": "Why the starting probability changes a negative result",
-        "body": "Sensitivity answers a question about people who have disease. Of those people, how many test positive? After a negative result, a different question matters. Of everyone who tested negative, how many still have disease? That denominator includes both missed cases and people correctly identified as disease free.\n\nPicture two groups tested with the same assay. In the lower-probability group, relatively few people have disease, so there are fewer opportunities for a false negative. Many people without disease can contribute true negatives. In the higher-probability group, even a small miss rate applies to many more cases.\n\nThis explains why a highly sensitive D-dimer can help exclude venous thromboembolism in selected lower-probability settings while a negative result carries less reassurance when suspicion is high. The following numbers illustrate the arithmetic. They are hypothetical and do not specify the performance of a particular D-dimer assay."
+        "title": "How pretest probability affects a negative result",
+        "body": "Sensitivity is the proportion of people with the disease who test positive. To interpret a negative result, consider a different denominator. Among everyone who tested negative, how many still have the disease? That denominator includes both missed cases and people correctly identified as disease free.\n\nPicture two groups tested with the same assay. In the lower-probability group, relatively few people have disease, so there are fewer opportunities for a false negative. Many people without disease can contribute true negatives. In the higher-probability group, even a small miss rate applies to many more cases.\n\nThis explains why a highly sensitive D-dimer can help exclude venous thromboembolism in selected lower-probability settings while a negative result carries less reassurance when suspicion is high. The following numbers illustrate the arithmetic. They are hypothetical and do not specify the performance of a particular D-dimer assay."
       },
       {
-        "title": "Use the right decision boundary",
+        "title": "Applying a D-dimer cutoff",
         "body": "A diagnostic pathway begins with clinical probability. For an appropriate outpatient with low probability of a first pulmonary embolism, a negative highly sensitive D-dimer can end testing under a validated algorithm. A positive result generally leads to imaging. With high probability, an imaging strategy is preferred from the outset. The same result has different consequences in these settings.\n\nCheck the reporting convention before comparing numbers. One mg/L equals 1,000 µg/L. Fibrinogen equivalent units and D-dimer units use different calibrations. For eligible outpatients older than 50 years, a pathway using a conventional 500 µg/L FEU cutoff may use age in years multiplied by 10 µg/L FEU. Confirm eligibility and assay validation before applying the calculation.",
         "table": [
           [
@@ -915,7 +931,7 @@
         ]
       },
       {
-        "title": "Choose thrombophilia tests selectively",
+        "title": "Interpreting thrombophilia studies",
         "body": "Antithrombin inhibits activated coagulation enzymes including thrombin and factor Xa. Activated protein C, aided by protein S, inactivates Va and VIIIa. Factor V Leiden impairs factor V inactivation by activated protein C. A resistance assay tests a functional response. Genotyping asks whether a defined sequence change is present.\n\nA low activity result during acute illness may reflect consumption, impaired synthesis or therapy. Warfarin lowers protein C and protein S. Heparin therapy can reduce antithrombin. Direct anticoagulants can distort some functional assays. Consider whether the result will affect management, review the method and arrange clinically appropriate timing before assigning an inherited label. Persistent antiphospholipid antibodies raise a separate acquired question."
       }
     ],
@@ -950,7 +966,7 @@
       ]
     ],
     "example": {
-      "prompt": "A 68-year-old eligible low-probability outpatient has D-dimer 0.61 mg/L FEU. The local pulmonary embolism pathway uses age adjustment above 50. How does the comparison change?",
+      "prompt": "A 68-year-old outpatient with a low pretest probability of pulmonary embolism has a D-dimer of 0.61 mg/L FEU. The patient qualifies for the laboratory’s age-adjusted cutoff for adults over 50. How does the result compare with the standard and age-adjusted cutoffs?",
       "solution": "The value is 610 µg/L FEU. It exceeds 500 but is below 68 × 10 = 680 µg/L FEU. The age-adjusted pathway classifies it as negative in this setting."
     },
     "recall": {
@@ -958,7 +974,7 @@
       "solution": "Some assay designs overestimate activity in the presence of a drug. Verify the specific reaction and drug before excluding deficiency."
     },
     "walkthrough": {
-      "prompt": "Two groups each contain 1,000 people. Group A has 50 cases of disease and group B has 500. A hypothetical test has 96% sensitivity and 60% specificity in both groups. What fraction of negative results still represents disease?",
+      "prompt": "Two groups each contain 1,000 people. In group A, 50 have the disease. In group B, 500 have it. A test has 96% sensitivity and 60% specificity in both groups. Among those who test negative in each group, what percentage still have the disease?",
       "steps": [
         "The false-negative rate among cases is 4%. This gives 2 missed cases in A and 20 in B.",
         "Specificity gives 570 true negatives among 950 unaffected people in A and 300 among 500 unaffected people in B.",

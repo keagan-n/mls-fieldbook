@@ -65,7 +65,7 @@
     "lessonId": "micro-hepatitis",
     "topic": "Changing hepatitis C markers",
     "level": "Challenge",
-    "stem": "A patient with a history of successfully treated hepatitis C has reactive antibody and undetectable HCV RNA on a current valid specimen. What is the strongest conclusion?",
+    "stem": "A patient with a history of successfully treated hepatitis C has reactive antibody and undetectable HCV RNA on a current valid specimen. What do the current results indicate about HCV infection?",
     "options": [
       "No current viremia is demonstrated.",
       "Reinfection is confirmed by the antibody.",
@@ -143,7 +143,7 @@
     "lessonId": "micro-spirochetes",
     "topic": "Titer arithmetic",
     "level": "Challenge",
-    "stem": "The same laboratory reports an RPR of 1:16 followed by 1:4 using the same method. A chart note describes a 12-fold decline. Which correction is justified?",
+    "stem": "The same laboratory reports an RPR of 1:16 followed by 1:4 using the same method. A chart note describes a 12-fold decline. How should the change in RPR titer be described?",
     "options": [
       "A fourfold decline over two dilution steps",
       "A twofold decline over two dilution steps",
@@ -195,7 +195,7 @@
     "lessonId": "micro-fungi",
     "topic": "Related fungal antigens",
     "level": "Challenge",
-    "stem": "A clinician interprets two reactive antigen assays for related endemic mycoses as proof of simultaneous infections. The insert documents cross-reactivity. Which assumption fails?",
+    "stem": "A clinician interprets two reactive antigen assays for related endemic mycoses as proof of simultaneous infections. The insert documents cross-reactivity. Which assumption about the two results is incorrect?",
     "options": [
       "That the two signals provide independent species evidence",
       "That a shared epitope can yield more than one reactive result",
@@ -251,7 +251,7 @@
     "lessonId": "micro-quality",
     "topic": "Effect of case mix",
     "level": "Challenge",
-    "stem": "A study deliberately includes equal numbers with and without a condition. A screening service has a prevalence near 1%. Which reported statistic most directly requires the new prevalence before it can represent the service?",
+    "stem": "A study deliberately includes equal numbers with and without a condition. A screening service has a prevalence near 1%. Which statistic must be recalculated using the screening population’s prevalence?",
     "options": [
       "Positive predictive value",
       "Proportion positive among affected cases",
@@ -307,7 +307,7 @@
     "lessonId": "micro-postinfectious",
     "topic": "Different stages of illness",
     "level": "Challenge",
-    "stem": "A child has renal edema, red cell casts and low C3. A consultant asks whether the evidence also establishes acute rheumatic fever. What is the strongest response?",
+    "stem": "A child has renal edema, red cell casts and low C3. A consultant asks whether the evidence also establishes acute rheumatic fever. How do the findings relate to the consultant’s question?",
     "options": [
       "The pattern is nephritic. Independent clinical criteria would be needed for rheumatic fever.",
       "Low complement alone establishes rheumatic carditis in a child.",

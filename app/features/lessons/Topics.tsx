@@ -1,9 +1,11 @@
+import { topicGroup } from '../../core/topicGroups'
+import { LessonGroups } from '../../components/LessonGroups'
 import { useEffect, useRef, useState } from 'react'
 import { Modal, SubjectIcon } from '../../components/Common'
 import { Book, Check, Edit, Left, Right, Search } from '../../components/Icons'
 import { lessonsFor, weakTopics } from '../../core/adaptive'
 import { useApp } from '../../shell/context'
-import { caseCount, lessonMap, studyBank } from '../../core/library'
+import { type Lesson, caseCount, lessonMap, studyBank } from '../../core/library'
 import { searchLessons } from '../../core/search'
 
 export function topicCount(n: number) {
@@ -69,12 +71,39 @@ export function LessonPicker({
   function toggle(id: string) {
     select((current) => (current.includes(id) ? current.filter((t) => t !== id) : [...current, id]))
   }
-  function pickVisible() {
-    const ids = available.map((l) => l.id)
+  function pickVisible(ids: string[], remove: boolean) {
     select((current) =>
-      allShown ? current.filter((id) => !ids.includes(id)) : [...new Set([...current, ...ids])],
+      remove ? current.filter((id) => !ids.includes(id)) : [...new Set([...current, ...ids])],
     )
   }
+  const option = (l: Lesson) => (
+    <label key={l.id}>
+      {view === 'Selected' && <span className="topic-position">{chosen.indexOf(l.id) + 1}</span>}
+      <span className="grow">
+        <strong>{l.title}</strong>
+        <small>
+          {view !== 'All' && l.area + ' · ' + topicGroup(l.id) + ' · '}
+          {caseCount(studyBank.filter((q) => q.lessonId === l.id).length)}
+          {existing.includes(l.id)
+            ? ' · On your list'
+            : forList && currentLesson === l.id
+              ? ' · This question'
+              : weak.includes(l.id)
+                ? ' · To revisit'
+                : forList && profile.read.includes(l.id)
+                  ? ' · Read'
+                  : ''}
+        </small>
+      </span>
+      <input
+        aria-label={l.title}
+        type="checkbox"
+        checked={chosen.includes(l.id) || existing.includes(l.id)}
+        disabled={existing.includes(l.id)}
+        onChange={() => toggle(l.id)}
+      />
+    </label>
+  )
   return (
     <Modal title={forList ? 'Add lessons' : 'Choose topics'} onClose={close}>
       <div className="topic-picker">
@@ -134,8 +163,18 @@ export function LessonPicker({
             ))}
           </div>
           {view !== 'Selected' && (
-            <button className="text" disabled={!available.length} onClick={pickVisible}>
-              {allShown ? 'Deselect shown' : term ? 'Select matches' : 'Select all'}
+            <button
+              className="text"
+              disabled={!available.length}
+              onClick={() =>
+                pickVisible(
+                  available.map((l) => l.id),
+                  allShown,
+                )
+              }
+            >
+              {allShown ? 'Deselect shown' : term ? 'Select matches' : 'Select all'}{' '}
+              <span aria-hidden="true">({available.length})</span>
             </button>
           )}
         </div>
@@ -145,33 +184,33 @@ export function LessonPicker({
           role="group"
           aria-label={forList ? 'Lessons' : 'Topics'}
         >
-          {visible.map((l) => (
-            <label key={l.id}>
-              <SubjectIcon area={l.area} />
-              <span className="grow">
-                <strong>{l.title}</strong>
-                <small>
-                  {l.area} · {caseCount(studyBank.filter((q) => q.lessonId === l.id).length)}
-                  {existing.includes(l.id)
-                    ? ' · On your list'
-                    : forList && currentLesson === l.id
-                      ? ' · This question'
-                      : weak.includes(l.id)
-                        ? ' · To revisit'
-                        : forList && profile.read.includes(l.id)
-                          ? ' · Read'
-                          : ''}
-                </small>
-              </span>
-              <input
-                aria-label={l.title}
-                type="checkbox"
-                checked={chosen.includes(l.id) || existing.includes(l.id)}
-                disabled={existing.includes(l.id)}
-                onChange={() => toggle(l.id)}
-              />
-            </label>
-          ))}
+          {view !== 'All' ? (
+            visible.map(option)
+          ) : (
+            <LessonGroups
+              key={term + area + view}
+              items={visible}
+              ranked={!!term || !!currentLesson}
+              noun={noun}
+              action={(name, rows) => {
+                const ids = rows.filter((l) => !existing.includes(l.id)).map((l) => l.id)
+                if (!ids.length) return null
+                const all = ids.every((id) => chosen.includes(id))
+                return (
+                  <button
+                    type="button"
+                    className="text group-pick"
+                    aria-label={(all ? 'Deselect ' : 'Select ') + name}
+                    onClick={() => pickVisible(ids, all)}
+                  >
+                    {all ? 'Deselect group' : 'Select group'}
+                  </button>
+                )
+              }}
+            >
+              {option}
+            </LessonGroups>
+          )}
           {!visible.length && (
             <div className="topic-empty">
               <Book size={24} />
@@ -207,9 +246,12 @@ export function LessonPicker({
               {forList ? existing.length + ' already on your list' : caseCount(count) + ' for practice'}
             </small>
           </div>
-          <button className="text" disabled={!chosen.length} onClick={() => select([])}>
-            Clear
-          </button>
+          {chosen.length > 0 && (
+            <button className="text" onClick={() => select([])}>
+              Clear
+            </button>
+          )}
+          <button onClick={close}>Cancel</button>
           <button className="primary" disabled={!chosen.length} onClick={() => apply(chosen)}>
             {forList ? 'Add' : 'Use'} {countLabel} <Check size={17} />
           </button>
@@ -250,7 +292,7 @@ export function ChosenTopics({
               <span className="grow">
                 <strong>{l.title}</strong>
                 <small>
-                  {l.area} ·{' '}
+                  {l.area} · {topicGroup(l.id)} ·{' '}
                   {profile.read.includes(id)
                     ? 'Read'
                     : profile.lastLesson === id

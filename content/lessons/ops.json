@@ -12,11 +12,11 @@
     ],
     "sections": [
       {
-        "title": "Read the scale first",
+        "title": "The mean and standard deviation on a control chart",
         "body": "A control is a specimen with an expected range of results. Repeated measurements of the same material show how much variation to expect when a method is working consistently. A Levey–Jennings chart places successive results against the control mean and lines at one, two and three standard deviations (SD) above and below it.\n\nDifferent materials can have very different concentrations and spreads. To compare them, subtract each material’s own mean and divide by its own SD. A level with a mean of 80 and SD of 2 that measures 85 is at +2.5 SD. A higher concentration control at 205 with a mean of 200 and SD of 5 is only at +1 SD. The deviations in concentration are identical, but their meaning differs."
       },
       {
-        "title": "Read a sequence even when no individual point looks extreme",
+        "title": "Patterns across consecutive runs",
         "body": "A control chart contains two kinds of information. The distance from the mean describes how unusual an individual measurement is. The order of the points can reveal sustained behavior that no individual result would flag. The 10x rule looks for ten consecutive results on the same side of the mean. The points can move up and down within that half of the chart.\n\nA trend is a different observation. A series can rise steadily from below the mean to above it without meeting the same-side condition. Conversely, an alternating sequence of small and large positive deviations can meet the same-side rule without a steady increase.\n\nThe decision also depends on how the laboratory applies the rules. An exercise that explicitly evaluates 10x independently can flag a sequence with no 1₂s warning. A classical procedure that first requires a warning before examining those additional rules uses a different decision path."
       },
       {
@@ -70,7 +70,7 @@
       }
     ],
     "example": {
-      "prompt": "One run gives control results of 106 and 188. Their respective means are 100 and 200 and their SDs are 2.5 and 5. Which pattern appears?",
+      "prompt": "One run gives control results of 106 and 188. Their respective means are 100 and 200 and their SDs are 2.5 and 5. Which quality control rule is violated in this run?",
       "solution": "The first result is 6/2.5 = +2.4 SD. The second is −12/5 = −2.4 SD. Their separation is 4.8 SD within one run. R₄s applies. Neither individual result reaches the 3 SD limit."
     },
     "recall": {
@@ -122,8 +122,8 @@
     ],
     "sections": [
       {
-        "title": "Separate spread and displacement",
-        "body": "Imagine repeating a measurement twenty times on a stable material with an assigned concentration. The spread around the observed mean describes imprecision. The distance between that mean and the assigned value estimates bias. Tight clustering away from the assigned value is possible. Averaging more replicates can make that discrepancy easier to identify, but the average will still be displaced.\n\nThe standard deviation has the same units as the measurement. For positive concentrations on a scale with a meaningful zero, the percentage coefficient of variation (CV) expresses the SD relative to the observed mean. At a mean close to zero the ratio can become enormous or unstable. An absolute SD may communicate the variation better in that region.",
+        "title": "Precision and bias",
+        "body": "Consider 20 measurements of a stable material with a known concentration. The spread around the observed mean describes imprecision. The distance between that mean and the assigned value estimates bias. Tight clustering away from the assigned value is possible. Averaging more replicates can make that discrepancy easier to identify, but the average will still be displaced.\n\nThe standard deviation has the same units as the measurement. For positive concentrations on a scale with a meaningful zero, the percentage coefficient of variation (CV) expresses the SD relative to the observed mean. At a mean close to zero the ratio can become enormous or unstable. An absolute SD may communicate the variation better in that region.",
         "table": [
           [
             "Quantity",
@@ -153,7 +153,7 @@
         ]
       },
       {
-        "title": "Predict which precision statistic survives a unit change",
+        "title": "Which measure of precision is independent of units?",
         "body": "A measurement expressed in mg/L has a number ten times as large as the same measurement in mg/dL. The distribution changes scale along with every individual result. Both the mean and the standard deviation gain the same factor, so their ratio stays constant. The percentage coefficient of variation (CV) therefore survives this kind of unit conversion.\n\nAn additive shift behaves differently. Adding the same amount to every result moves the mean while leaving each observation’s distance from the mean unchanged. The standard deviation stays fixed, yet the CV changes because its denominator has changed. A smaller CV in that circumstance does not demonstrate less random variation.\n\nThis distinction matters when comparing reports before and after a method adjustment. Look at the means and standard deviations behind the percentages. A comparison is most meaningful when both methods are evaluated at comparable concentrations and on a scale with a meaningful zero."
       },
       {
@@ -217,8 +217,8 @@
     ],
     "sections": [
       {
-        "title": "Build the table before calculating",
-        "body": "Imagine a reference assessment that classifies each person independently as having or lacking the target condition. The laboratory test supplies a second classification. Their intersection creates four groups. A true positive (TP) has the condition and tests positive. A false negative (FN) has the condition but tests negative. A false positive (FP) lacks the condition despite testing positive. A true negative (TN) lacks the condition and tests negative.\n\nThe question you ask determines which groups belong in the denominator. Start by completing the phrase “among people who…” before touching the calculator. If disease status is given, condition on the reference assessment. If a patient has just received a result, condition on the test result.",
+        "title": "The two-by-two table",
+        "body": "A reference assessment independently establishes which participants have the condition. The laboratory test supplies a second classification. Their intersection creates four groups. A true positive (TP) has the condition and tests positive. A false negative (FN) has the condition but tests negative. A false positive (FP) lacks the condition despite testing positive. A true negative (TN) lacks the condition and tests negative.\n\nThe question you ask determines which groups belong in the denominator. Start by completing the phrase “among people who…” before touching the calculator. If disease status is given, condition on the reference assessment. If a patient has just received a result, condition on the test result.",
         "table": [
           [
             "Measure",
@@ -248,7 +248,7 @@
         ]
       },
       {
-        "title": "Test whether overall agreement hides a small subgroup",
+        "title": "How overall agreement can conceal subgroup differences",
         "body": "Overall percent agreement counts every matching pair and divides by the total number of pairs. This gives each specimen equal weight. If almost every comparator result is negative, the negative group can dominate the summary. Poor agreement among the few comparator-positive specimens can disappear inside a high overall percentage.\n\nOne way to understand the arithmetic is to split the total into contributions. Positive percent agreement measures the fraction matched within the comparator-positive group. Negative percent agreement measures the fraction matched within the comparator-negative group. The overall value weights these two percentages by the numbers of specimens in their groups. A simple average of the two percentages gives each group equal weight and answers a different question.\n\nIf the comparator is not a reliable reference for disease status, these measurements describe agreement. They cannot tell which method was correct on a discordant specimen or whether both missed the same condition."
       },
       {
@@ -304,16 +304,16 @@
     ],
     "sections": [
       {
-        "title": "Start with an authorized method",
+        "title": "Which procedure is in effect?",
         "body": "A technologist receives a revised calculation sheet after a software update. The arithmetic matches the manufacturer’s examples and the staff have rehearsed the change. One question remains before implementation. Which version is authorized for patient testing?\n\nUnder US CLIA, the current laboratory director must approve, sign and date procedures and changes before use. Method verification, staff training and authorization generate different evidence. A practical document system records the effective date and makes the current version easy to find at the workstation. A supervisor can then reconstruct which instructions governed a particular result without guessing from a file’s modification date."
       },
       {
-        "title": "Reconstruct which procedure governed an older result",
+        "title": "Finding the procedure in use when a result was issued",
         "body": "A procedure can have an approval date, an initial use date and a discontinuation date. They answer different questions. Approval records authorization before implementation. Initial use and discontinuation define the operational interval during which that version governed testing. The current revision alone cannot establish how an older report was produced.\n\nFor the US CLIA test procedure retention requirement, a copy of each procedure must remain available for at least two years after discontinuation, with its initial use and discontinuation dates. The interval starts when that procedure is discontinued. A method used for many years does not use up this retention period while still active. Other applicable requirements may call for a longer period.\n\nWhen a result is questioned, the relevant historical procedure may describe an older calculation or reportable range. Recalculating under today’s instructions might answer what the current system would do while leaving the original investigation unresolved."
       },
       {
         "title": "Test the routine system",
-        "body": "Proficiency testing evaluates how the ordinary process handles an unknown sample. Route it through routine personnel and procedures and apply the same repeat criteria that govern patient samples. A flagged proficiency specimen may need a repeat if a patient specimen with the same flag would receive one. A precautionary series of extra replicates changes the process being evaluated.\n\nA second laboratory’s answer can influence interpretation even when no physical material changes hands. Do not communicate proficiency results across laboratories or sites until after the program’s reporting date. Submitting early does not lift that restriction. Preserve documentation of handling, testing and reporting so the laboratory can investigate a discrepancy after the event.",
+        "body": "Proficiency testing evaluates how the routine process handles an unknown sample. Route it through routine personnel and procedures and apply the same repeat criteria that govern patient samples. A flagged proficiency specimen may need a repeat if a patient specimen with the same flag would receive one. A precautionary series of extra replicates changes the process being evaluated.\n\nA second laboratory’s answer can influence interpretation even when no physical material changes hands. Do not communicate proficiency results across laboratories or sites until after the program’s reporting date. Submitting early does not lift that restriction. Preserve documentation of handling, testing and reporting so the laboratory can investigate a discrepancy after the event.",
         "table": [
           [
             "Record",
@@ -352,7 +352,7 @@
       }
     ],
     "example": {
-      "prompt": "An analyzer reports 0.8 mg/dL correctly. A downstream report displays 0.8 mg/L. What should the review establish?",
+      "prompt": "An analyzer reports 0.8 mg/dL correctly. A downstream report displays 0.8 mg/L. What is the correct value in mg/L, and which reports need review?",
       "solution": "The equivalent result is 8 mg/L because one liter contains ten deciliters. Identify which reports were affected, communicate corrections promptly, preserve the original versions and check that the repaired interface reproduces the intended units and values."
     },
     "recall": {
@@ -402,8 +402,8 @@
     ],
     "sections": [
       {
-        "title": "Identify the unit of service",
-        "body": "A test request, an analytical reaction and a reportable result can represent three different counts. One result might require duplicate measurements. Controls consume reagent but produce no billable result. A failed run can consume a complete set of supplies without adding a report. State which count a cost applies to before multiplying.\n\nFixed costs stay constant over the relevant range of activity. A monthly analyzer lease is a common example. Variable costs change with workload. A single-use cartridge usually varies per reaction. A control set used once per batch creates a step in cost each time another batch opens.",
+        "title": "Cost per reportable result",
+        "body": "A laboratory may perform several reactions to produce one reportable result. One result might require duplicate measurements. Controls consume reagent but produce no billable result. A failed run can consume a complete set of supplies without adding a report. State which count a cost applies to before multiplying.\n\nFixed costs stay constant over the relevant range of activity. A monthly analyzer lease is a common example. Variable costs change with workload. A single-use cartridge usually varies per reaction. A control set used once per batch creates a step in cost each time another batch opens.",
         "table": [
           [
             "Cost item",
@@ -433,7 +433,7 @@
         ]
       },
       {
-        "title": "Match the assessment to the decision being taught",
+        "title": "How to assess a laboratory skill",
         "body": "A measurable learning objective needs an observable action and a criterion for success. The assessment should also preserve the conditions that make the action meaningful. Someone who can recognize the correct plan when shown four alternatives may still struggle to create a plan from an unfamiliar workload. Both activities can generate a score, but they test different performances.\n\nA useful scoring design separates the overall percentage from any requirement that must be met on every case. For example, a local training program might allow one arithmetic error across ten scenarios but require every escalation decision to be correct. The same total score can then represent two different outcomes. State both requirements before reviewing performance.\n\nA later evaluation can examine a new set of realistic records to see whether learning transfers beyond the examples used in training. A repeated exercise with identical answers provides weaker evidence about handling an unfamiliar case."
       },
       {
@@ -446,7 +446,7 @@
       }
     ],
     "example": {
-      "prompt": "An instrument costs $600 per month, $5 per patient reaction and $30 per opened batch of up to 25 reports. There are 51 reports, one reaction each. Referring each costs $19. Which costs less?",
+      "prompt": "An instrument costs $600 per month, $5 per patient reaction and $30 per opened batch of up to 25 reports. There are 51 reports, one reaction each. Referring each costs $19. Which costs less for 51 reports, testing in-house or referring the specimens?",
       "solution": "Three batches cost $90 in controls. In-house cost is $600 + $255 + $90 = $945. Referral costs 51 × $19 = $969. In-house testing saves $24 under the stated assumptions."
     },
     "recall": {
@@ -464,7 +464,7 @@
       ]
     ],
     "walkthrough": {
-      "prompt": "A training exercise requires at least nine of ten schedules to be correct and every urgent referral to be identified. Two learners each score nine. One missed an ordinary scheduling constraint and the other missed an urgent referral. Who met the stated objective?",
+      "prompt": "A training exercise requires at least nine of ten schedules to be correct and every urgent referral to be identified. Two learners each score nine. One missed a routine scheduling constraint and the other missed an urgent referral. Who met the stated objective?",
       "steps": [
         "Both met the overall threshold because 9 ÷ 10 = 90%.",
         "Only the first learner met the separate referral criterion. The second missed a required decision.",
@@ -485,11 +485,11 @@
     ],
     "sections": [
       {
-        "title": "What does the assay count?",
+        "title": "Complement concentration and function",
         "body": "A concentration assay asks how much of a molecule the reagent can recognize. A functional assay asks whether a biological process proceeds under defined conditions. A protein may retain the structure recognized by the detecting antibody while losing the ability to perform its normal task. Conversely, a low activity signal may reflect loss of function in the tube during transport.\n\nC1 esterase inhibitor illustrates this distinction. In a patient with recurrent swelling, normal or elevated C1 inhibitor antigen combined with reproducibly reduced inhibitor function raises concern for a dysfunctional protein. Finding antigen alone does not establish adequate inhibition. Check handling and confirm unexpected results before attaching a specific inherited diagnosis."
       },
       {
-        "title": "How active complement can leave low levels in blood",
+        "title": "Why complement levels fall during activation",
         "body": "Complement proteins circulate in forms that can be activated in sequence. During an immune response, one activated component helps convert molecules of the next component into active fragments. Some fragments attach to targets, and others help recruit immune cells. Repeated activation can use up circulating protein faster than the body replaces it. This is called consumption.\n\nIn systemic lupus erythematosus, antibodies can bind material released from the body’s own cells. These antibody–antigen complexes can activate the classical complement pathway. C4 participates early in this pathway and C3 participates farther along. Concentrations of both can fall together. A sample taken during vigorous activation may therefore have less remaining capacity to complete a functional complement test.\n\nThe time course helps separate explanations. A lifelong absence of one component usually produces a persistent defect. Several components falling together from a documented baseline and then recovering support an acquired process. Concentrations alone cannot identify its cause."
       },
       {
@@ -529,7 +529,7 @@
       }
     ],
     "example": {
-      "prompt": "A referral report shows absent AH50 with preserved CH50. The specimen meets handling requirements. Why would testing only C6 and C7 be a poor first localization strategy?",
+      "prompt": "A referral report shows absent AH50 with preserved CH50. The specimen meets handling requirements. Why would a deficiency of C6 or C7 be unlikely to explain these results?",
       "solution": "C6 and C7 participate in the common terminal sequence. A severe deficit there should impair both pathways. Preserved CH50 shifts attention toward alternative-specific factors. A component assay is still needed before naming a particular defect."
     },
     "recall": {
@@ -591,11 +591,11 @@
     ],
     "sections": [
       {
-        "title": "Put every result on a timeline",
-        "body": "A serology report is a sample of an evolving response. Before comparing positive and negative signs, identify the target of each assay, whether it detects antigen or host antibody, and the time between symptoms, exposures and collection. An early negative antibody result and a late positive antibody result can describe the same illness.\n\nIgM often appears early, but its meaning depends on the antigen and disease. IgG can persist long after the event that produced it. A strong signal from one specimen rarely gives a precise infection date. Some markers support a particular interpretation only in combination."
+        "title": "Specimen timing and antibody response",
+        "body": "Start with what the test detects. An antigen assay and an antibody assay may become positive at different times. Compare the collection date with both exposure and symptom onset. An early negative antibody result and a later positive result can reflect the same illness.\n\nIgM often appears early, but its meaning depends on the antigen and disease. IgG can persist long after the event that produced it. A strong signal from one specimen rarely gives a precise infection date. Some markers support a particular interpretation only in combination."
       },
       {
-        "title": "When the antibody came from someone else",
+        "title": "Passive transfer of antibodies",
         "body": "An antibody result identifies what the antibody recognizes. Establishing who made it requires a history. In active immunity, a person’s own B cells respond to an antigen. Some become plasma cells that secrete antibodies, and some become memory cells capable of responding to a later encounter.\n\nPassive immunity occurs when a person receives antibodies already made by another immune system. Maternal IgG crossing the placenta is one example. An immune globulin preparation is another. These molecules can bind their targets as soon as they arrive. Their presence provides no evidence that the recipient formed memory cells.\n\nHepatitis B immune globulin, abbreviated HBIG, contains antibody to the hepatitis B surface antigen. The same anti-HBs assay detects antibodies supplied by HBIG and antibodies produced after vaccination. Passive anti-HBs can remain measurable for four to six months. A positive result soon after HBIG can therefore be genuine while the recipient’s own response remains uncertain."
       },
       {
@@ -644,7 +644,7 @@
       }
     ],
     "example": {
-      "prompt": "At symptom onset a patient has positive VCA IgM and IgG with absent EBNA. Four months later VCA IgM is absent, VCA IgG remains and EBNA is present. Why is the sequence coherent?",
+      "prompt": "At symptom onset a patient has positive VCA IgM and IgG with absent EBNA. Four months later VCA IgM is absent, VCA IgG remains and EBNA is present. How does the change in these EBV antibodies reflect the course of infection?",
       "solution": "The first sample supports primary EBV infection. Loss of early IgM with appearance of EBNA is consistent with an evolving response. Persistent VCA IgG is expected."
     },
     "recall": {
@@ -695,7 +695,7 @@
     ],
     "sections": [
       {
-        "title": "Begin with the phenotype",
+        "title": "Symptoms and autoantibody results",
         "body": "An antinuclear antibody (ANA) result detects reactivity against a broad group of cellular targets. The same positive screen can occur in several connective tissue diseases and in people without systemic autoimmune disease. A patient with objective synovitis and a patient with unexplained fatigue therefore begin with different probabilities of inflammatory disease.\n\nUse the clinical findings to select the next question. A photosensitive eruption with abnormal urine findings suggests a different follow-up from Raynaud phenomenon with progressive skin thickening. In a compatible lupus presentation, antibodies to double-stranded DNA or Smith antigen supply more specific support. Neither result alone assesses renal injury. The organ problem requires its own measurements."
       },
       {
@@ -739,7 +739,7 @@
       }
     ],
     "example": {
-      "prompt": "An eligible patient has anti-SSA negativity, focal lymphocytic sialadenitis with focus score 2 per 4 mm² and an ocular staining score of 6 in one eye. No other features score. What is the total?",
+      "prompt": "An eligible patient has anti-SSA negativity, focal lymphocytic sialadenitis with focus score 2 per 4 mm² and an ocular staining score of 6 in one eye. No other features score. What is the total classification score for this patient?",
       "solution": "The qualifying biopsy contributes 3. The ocular score meets the threshold of 5 and contributes 1. Total 4 meets the classification threshold despite negative anti-SSA."
     },
     "recall": {
@@ -797,11 +797,11 @@
     ],
     "sections": [
       {
-        "title": "Check whether the patient can make the measured antibody",
+        "title": "Antibody deficiency and negative results",
         "body": "A negative test can miss disease when the patient makes little of the antibody class being measured. In celiac disease, the usual first serologic question is whether IgA directed against tissue transglutaminase is present. A companion total IgA measurement determines whether the patient produces enough of that class for a negative specific result to be informative.\n\nWhen IgA is profoundly deficient, a second IgA assay can repeat the original limitation even if its antigen differs. An appropriate IgG-based assay for tissue transglutaminase or deamidated gliadin peptides addresses the class problem. A different limitation arises after gluten withdrawal. Antibody concentrations can fall after the dietary stimulus disappears. Normal total IgA cannot correct that loss of sensitivity.\n\nHLA-DQ2 and HLA-DQ8 genotyping answers a susceptibility question. Absence of the relevant susceptibility types makes celiac disease unlikely. Presence is common enough that it cannot prove active disease. A genotype remains informative about inheritance even when the current diet complicates serology."
       },
       {
-        "title": "How a stomach antibody can explain a blood count",
+        "title": "Gastric autoantibodies and anemia",
         "body": "Vitamin B12 is needed for normal DNA synthesis. In the stomach, parietal cells produce intrinsic factor, a protein that carries B12 through part of its journey. Cells in the terminal ileum, the last part of the small intestine, recognize the B12–intrinsic factor complex and absorb the vitamin.\n\nAutoimmune injury to parietal cells can reduce intrinsic factor production. Blocking antibodies can also interfere with the binding of B12 to intrinsic factor. Either problem can reduce absorption despite adequate dietary intake. In bone marrow, impaired DNA synthesis slows nuclear maturation as developing cells continue to grow. Larger red cells and unusually segmented neutrophil nuclei are familiar clues to this process.\n\nAn antibody to a parietal cell target supports gastric autoimmunity but also occurs in other settings. A positive intrinsic factor blocking antibody is more specific for pernicious anemia in a compatible patient. Some affected people lack detectable blocking antibody, so a negative result leaves other evidence important."
       },
       {
@@ -896,11 +896,11 @@
     ],
     "sections": [
       {
-        "title": "Separate recognition from symptoms",
-        "body": "A food-specific IgE assay asks whether circulating IgE recognizes material in an allergen preparation. A positive result establishes sensitization. People can remain tolerant of a food despite measurable specific IgE. A matching skin prick result adds a second demonstration of sensitization, but the history of exposure and symptoms still matters.\n\nBroad testing in someone with little reason to suspect a reaction can produce findings that distract from the clinical question. Start with the suspected exposure, the interval before symptoms and the reproducibility of the reaction. A medically supervised oral food challenge is a reference assessment in selected cases. It requires clinical oversight because an allergic reaction is possible."
+        "title": "Sensitization and clinical symptoms",
+        "body": "A food-specific IgE assay detects circulating IgE that binds to components of the allergen preparation. A positive result establishes sensitization. People can remain tolerant of a food despite measurable specific IgE. A matching skin prick result adds a second demonstration of sensitization, but the history of exposure and symptoms still matters.\n\nBroad testing in someone with little reason to suspect a reaction can produce findings that distract from the clinical question. Start with the suspected exposure, the interval before symptoms and the reproducibility of the reaction. A medically supervised oral food challenge is a reference assessment in selected cases. It requires clinical oversight because an allergic reaction is possible."
       },
       {
-        "title": "Why biotin can move two thyroid results in opposite directions",
+        "title": "Why biotin can affect two thyroid results in opposite directions",
         "body": "Some immunoassays use the strong attraction between the vitamin biotin and a protein called streptavidin to hold the measured complexes in place. When a sample contains enough free biotin, some of the available attachment sites can become occupied by that free vitamin. Fewer labeled complexes are retained and the measured signal falls.\n\nThe direction of the reported concentration depends on the assay design. A sandwich assay normally gives more signal as the amount of target increases. A loss of signal can therefore produce a falsely low concentration. In a competitive assay, the patient’s target competes with a labeled molecule. More target normally means less label is retained. The same signal loss can now produce a falsely high concentration.\n\nThese effects depend on the particular assay. A supplement history matters most when the affected measurements use a susceptible design. An apparently consistent pair of thyroid results can arise from a single shared interference."
       },
       {
@@ -940,7 +940,7 @@
       }
     ],
     "example": {
-      "prompt": "Two patients have event tryptase of 12 ng/mL. Their recovery baselines are 5 and 10 ng/mL. Are the event results equivalent?",
+      "prompt": "Two patients have event tryptase of 12 ng/mL. Their recovery baselines are 5 and 10 ng/mL. How does each event tryptase compare with that patient’s baseline?",
       "solution": "The first threshold is 1.2 × 5 + 2 = 8 ng/mL. The second is 1.2 × 10 + 2 = 14 ng/mL. Only the first event exceeds its individual threshold. Neither result alone establishes the cause."
     },
     "recall": {
@@ -997,7 +997,7 @@
     ],
     "sections": [
       {
-        "title": "Read the two records in the correct direction",
+        "title": "Recipient antibodies and donor antigens",
         "body": "A recipient antibody report lists targets recognized by the recipient’s immune system. A donor HLA typing report lists antigens the donor expresses. The two records use similar names for very different observations. An antibody to HLA-B8 in a recipient does not imply the recipient carries B8. A donor typed B8 does not automatically have an antibody against B8.\n\nDuring virtual crossmatching, the laboratory compares relevant antibody specificities with the proposed donor’s HLA typing. A shared target is a potential donor-specific antibody (DSA). Whether it represents unacceptable risk depends on the underlying evidence and transplant program criteria. A laboratory should distinguish a potential overlap from a completed compatibility decision."
       },
       {
@@ -1046,7 +1046,7 @@
       }
     ],
     "example": {
-      "prompt": "A candidate has cPRA of 99% and an unacceptable antigen list including B8. Donor A lacks every listed antigen. Another candidate has cPRA of 8% and lists B8. Donor B carries B8. Which comparison identifies a specific concern?",
+      "prompt": "A candidate has cPRA of 99% and an unacceptable antigen list including B8. Donor A lacks every listed antigen. Another candidate has cPRA of 8% and lists B8. Donor B carries B8. Which donor carries an antigen the intended recipient lists as unacceptable?",
       "solution": "The second comparison identifies B8 on the proposed donor. The first candidate faces a narrow population pool, yet this particular donor avoids the listed targets. Neither comparison supplies a measured crossmatch."
     },
     "recall": {

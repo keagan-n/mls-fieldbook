@@ -5,15 +5,15 @@
     "lessonId": "chem-glucose",
     "topic": "HbA1c method comparison",
     "level": "Application",
-    "stem": "A patient with HbC trait has stable red cell turnover. The same sample gives discordant HbA1c values by two methods. Both pass their ordinary controls. Which explanation best fits the findings?",
+    "stem": "A patient with HbC trait has stable red cell turnover. The same sample gives discordant HbA1c values by two methods. Why might the methods disagree even though both sets of controls are acceptable?",
     "options": [
       "The variant affects the first assay selectively.",
       "Short red cell survival lowers the second assay only.",
       "Rapid glycemic change separates the two methods.",
-      "Ordinary controls exclude a variant effect."
+      "Acceptable control results exclude interference from HbC."
     ],
     "why": [
-      "The documented interference has the correct direction. Follow the validated method without significant interference and check agreement with the glucose history.",
+      "Method A has a positive bias in samples with HbC trait. Its higher result fits that pattern. Controls without HbC may perform as expected on both methods.",
       "Both tests used the same red cell population. Altered cell survival alone would not explain why only one method is affected.",
       "Both aliquots represent the same exposure history. Neither method sampled a different time period.",
       "Control material can lack the variant present in this specimen. Passing controls cannot exclude such interference."
@@ -48,7 +48,7 @@
     "lessonId": "chem-glucose",
     "topic": "Fasting study",
     "level": "Challenge",
-    "stem": "During documented hypoglycemia, insulin and C-peptide are inappropriately high. A paired drug panel detects glipizide. What best explains the combination?",
+    "stem": "During documented hypoglycemia, insulin and C-peptide are inappropriately high. Drug testing during the episode detects glipizide. Which mechanism explains the insulin and C-peptide results?",
     "options": [
       "Stimulated pancreatic insulin release",
       "Injected insulin as the sole cause",
@@ -78,12 +78,12 @@
     "lessonId": "chem-glucose",
     "topic": "Challenge preparation",
     "level": "Challenge",
-    "stem": "A patient with fasting glucose 94 mg/dL consumed fewer than 30 g carbohydrate daily for a week before an unexpectedly high two-hour OGTT. What deserves review?",
+    "stem": "A patient with fasting glucose of 94 mg/dL has an unexpectedly high two-hour glucose concentration on an oral glucose tolerance test. The patient ate less than 30 g of carbohydrate daily for a week before testing. How should the two-hour result be interpreted?",
     "options": [
-      "Carbohydrate restriction before testing",
-      "The normal fasting result as an exclusion",
-      "The need to subtract fasting glucose",
-      "The need for a fasting value above 100"
+      "Carbohydrate restriction may have affected the result",
+      "A normal fasting result rules out an abnormal response",
+      "Fasting glucose must be subtracted from the two-hour value",
+      "Fasting glucose must exceed 100 mg/dL before testing"
     ],
     "why": [
       "ADA advises adequate carbohydrate intake, at least 150 g/day for three days before testing.",
@@ -104,7 +104,7 @@
     "lessonId": "chem-acid",
     "topic": "Altitude adaptation",
     "level": "Application",
-    "stem": "After prolonged altitude exposure, PCO₂ is 30 mmHg and bicarbonate is 19 mmol/L, with pH 7.42. What explains the bicarbonate?",
+    "stem": "After a prolonged stay at high altitude, a patient has a pH of 7.42, PCO₂ of 30 mm Hg and bicarbonate of 19 mmol/L. What explains the low bicarbonate concentration?",
     "options": [
       "Renal adaptation to hypocapnia",
       "Acute buffering alone",
@@ -130,7 +130,7 @@
     "lessonId": "chem-acid",
     "topic": "Dual acid load",
     "level": "Challenge",
-    "stem": "After sedative exposure, pH is 7.08, PCO₂ 60 mmHg and bicarbonate 17 mmol/L. What is present?",
+    "stem": "After exposure to a sedative, a patient has a pH of 7.08, PCO₂ of 60 mm Hg and bicarbonate of 17 mmol/L. Which acid–base disorder is present?",
     "options": [
       "Combined metabolic and respiratory acidosis",
       "Isolated acute respiratory acidosis",
@@ -156,7 +156,7 @@
     "lessonId": "chem-acid",
     "topic": "Restored ventilation",
     "level": "Challenge",
-    "stem": "A chronic CO₂ retainer has bicarbonate 36 mmol/L when PCO₂ rapidly returns to 40 mmHg. Use pH = 6.1 + log₁₀[HCO₃/(0.03 × PCO₂)]. Which outcome follows before renal adjustment?",
+    "stem": "A patient with chronic CO₂ retention has a bicarbonate concentration of 36 mmol/L when PCO₂ rapidly returns to 40 mm Hg. Using pH = 6.1 + log₁₀[HCO₃/(0.03 × PCO₂)], what pH and acid–base status are expected before renal compensation?",
     "options": [
       "pH 7.58, alkalemia",
       "pH 7.40, neutral balance",
@@ -182,7 +182,7 @@
     "lessonId": "chem-kidney",
     "topic": "Changing hydration",
     "level": "Application",
-    "stem": "Spot urine albumin falls from 70 to 35 mg/L while creatinine falls from 1.4 to 0.5 g/L. How does ACR change?",
+    "stem": "In two spot urine specimens, albumin falls from 70 to 35 mg/L and creatinine from 1.4 to 0.5 g/L. By what percentage does the albumin-to-creatinine ratio change?",
     "options": [
       "Rises by 40%",
       "Falls by 50%",
@@ -208,7 +208,7 @@
     "lessonId": "chem-kidney",
     "topic": "Patchy kidney data",
     "level": "Challenge",
-    "stem": "A patient has eGFR 71 and 74 mL/min/1.73 m² six months apart, normal imaging, ACR 9 mg/g and no other damage markers. Which conclusion fits?",
+    "stem": "A patient has eGFR values of 71 and 74 mL/min/1.73 m² six months apart, normal renal imaging, a urine albumin-to-creatinine ratio of 9 mg/g and no other markers of kidney damage. What do these findings establish about chronic kidney disease?",
     "options": [
       "G2 alone does not establish CKD",
       "Chronic G3a disease is confirmed",
@@ -234,7 +234,7 @@
     "lessonId": "chem-kidney",
     "topic": "Nonlinear GFR estimation",
     "level": "Challenge",
-    "stem": "Two serial creatinine values in an adult man are both above 0.9 mg/dL. Holding age constant, the 2021 CKD-EPI equation in this range scales as creatinine raised to −1.2. Creatinine doubles. What fraction of baseline eGFR remains?",
+    "stem": "An adult man’s serum creatinine doubles. Both results exceed 0.9 mg/dL. At a fixed age, the 2021 CKD-EPI estimate in this range is proportional to creatinine raised to −1.2. What fraction of the original eGFR remains?",
     "options": [
       "About 44%",
       "Exactly 50%",
@@ -260,7 +260,7 @@
     "lessonId": "chem-cardiac",
     "topic": "Residual lipoprotein cholesterol",
     "level": "Application",
-    "stem": "Direct LDL-C is 90, total cholesterol 232 and HDL-C 42 mg/dL. What estimated cholesterol remains outside HDL and LDL?",
+    "stem": "Total cholesterol is 232 mg/dL, HDL-C is 42 mg/dL and directly measured LDL-C is 90 mg/dL. How much cholesterol is carried outside the HDL and LDL fractions?",
     "options": [
       "100 mg/dL",
       "190 mg/dL",
@@ -286,7 +286,7 @@
     "lessonId": "chem-cardiac",
     "topic": "Serial change conventions",
     "level": "Challenge",
-    "stem": "A local high-sensitivity cardiac troponin exercise requires a rise of at least 8 ng/L in concentration and a value above 15 ng/L. Which series meets both criteria?",
+    "stem": "A laboratory flags a high-sensitivity cardiac troponin series when the concentration rises by at least 8 ng/L and a value exceeds 15 ng/L. Which series meets both criteria?",
     "table": [
       [
         "Series",
@@ -339,7 +339,7 @@
     "lessonId": "chem-cardiac",
     "topic": "Unit reconciliation",
     "level": "Challenge",
-    "stem": "The same troponin I assay now reports ng/L. A protocol flags rises of at least 5 ng/L. Compare a previous 0.038 ng/mL with a current 40 ng/L. Which conclusion follows?",
+    "stem": "The same troponin I assay now reports results in ng/L. The previous result was 0.038 ng/mL and the current result is 40 ng/L. The laboratory flags rises of at least 5 ng/L. What is the change, and should it be flagged?",
     "options": [
       "Rise of 2 ng/L, below the flag",
       "Rise of 39.962 ng/L, above the flag",
@@ -365,7 +365,7 @@
     "lessonId": "chem-calcium",
     "topic": "Protein binding and ventilation",
     "level": "Application",
-    "stem": "During an acute panic episode, pH rises from 7.39 to 7.56. Total calcium stays normal while tingling develops. Which paired change is expected?",
+    "stem": "During an acute panic episode, pH rises from 7.39 to 7.56. Total calcium stays normal while tingling develops. How should albumin binding and free calcium change?",
     "options": [
       "More albumin binding, less free calcium",
       "Less albumin binding, more free calcium",
@@ -443,7 +443,7 @@
     "lessonId": "chem-calcium",
     "topic": "Suppression of endogenous PTH",
     "level": "Challenge",
-    "stem": "An adult has hypercalcemia with suppressed PTH and low PTHrP. Imaging raises concern for bone metastases. Which conclusion is justified?",
+    "stem": "An adult has hypercalcemia with suppressed PTH and low PTHrP. Imaging raises concern for bone metastases. How does the low PTHrP affect the possibility of malignancy-associated hypercalcemia?",
     "options": [
       "Malignancy remains possible",
       "The negative peptide excludes malignancy",
@@ -473,7 +473,7 @@
     "lessonId": "chem-pituitary",
     "topic": "Thyroid assay comparison",
     "level": "Application",
-    "stem": "An asymptomatic patient has these paired results. A reference separation method confirms normal free T4. Which inference fits?",
+    "stem": "Two platforms give different free T4 results in an asymptomatic patient. A reference separation method confirms a normal free T4. What explains the discrepancy?",
     "table": [
       [
         "Measurement",
@@ -516,9 +516,9 @@
     "lessonId": "chem-pituitary",
     "topic": "Dilution recovery",
     "level": "Challenge",
-    "stem": "A large pituitary lesion prompts a prolactin dilution study. Neat prolactin is 42 ng/mL. A 1-in-100 dilution reads 39 ng/mL before correction. What follows?",
+    "stem": "A patient with a large pituitary lesion has a prolactin concentration of 42 ng/mL in undiluted serum. A 1-in-100 dilution gives 39 ng/mL before correction. What does the dilution study indicate?",
     "options": [
-      "Marked underestimation in neat serum",
+      "Marked underestimation in undiluted serum",
       "Acceptable linearity around 40 ng/mL",
       "True value near 0.39 ng/mL",
       "Proof of isolated stalk compression"
@@ -542,7 +542,7 @@
     "lessonId": "chem-pituitary",
     "topic": "Thyroid monitoring after pituitary injury",
     "level": "Challenge",
-    "stem": "A patient with established central hypothyroidism receives replacement. TSH is suppressed but free T4 remains low. Which interpretation is strongest?",
+    "stem": "A patient taking thyroid hormone for central hypothyroidism has a suppressed TSH and persistently low free T4. What does the TSH result indicate about the replacement dose?",
     "options": [
       "TSH alone cannot identify excess replacement",
       "Suppressed TSH proves thyrotoxicosis",
@@ -568,7 +568,7 @@
     "lessonId": "chem-hepatic",
     "topic": "Persistent direct fraction",
     "level": "Application",
-    "stem": "Weeks after relief of prolonged biliary obstruction, direct bilirubin declines slowly despite restored flow. Which species can persist with albumin?",
+    "stem": "Weeks after relief of prolonged biliary obstruction, direct bilirubin declines slowly despite restored flow. Which substance can account for the prolonged elevation of direct bilirubin?",
     "options": [
       "Delta bilirubin",
       "Unconjugated bilirubin alone",
@@ -594,7 +594,7 @@
     "lessonId": "chem-hepatic",
     "topic": "Different upper limits",
     "level": "Challenge",
-    "stem": "An adult with typical pain has no imaging. Does the enzyme criterion count once, twice or neither?",
+    "stem": "An adult has pain typical of acute pancreatitis. Imaging results are unavailable. How should the enzyme criterion be counted in this case?",
     "table": [
       [
         "Test",
@@ -637,7 +637,7 @@
     "lessonId": "chem-hepatic",
     "topic": "Disproportionate AST",
     "level": "Challenge",
-    "stem": "After a seizure, AST is 420, ALT 75 and CK 24,000 U/L with normal bilirubin and ALP. What weakens attribution to alcohol based on AST/ALT alone?",
+    "stem": "After a seizure, AST is 420 U/L, ALT is 75 U/L and CK is 24,000 U/L. Bilirubin and ALP are normal. What limits the use of the AST/ALT ratio as evidence of alcohol-related liver injury?",
     "options": [
       "Substantial skeletal muscle injury",
       "Low CK relative to AST",
@@ -667,7 +667,7 @@
     "lessonId": "chem-protein",
     "topic": "Interpreting ratios with renal failure",
     "level": "Application",
-    "stem": "In advanced renal impairment both free chains rise markedly and proportionally. The ratio remains within the laboratory’s renal interval. What is the most conservative inference?",
+    "stem": "In a patient with advanced renal impairment, both free light chains are markedly elevated in proportion to one another. The ratio is within the laboratory’s renal reference interval. How should these free light chain results be interpreted?",
     "options": [
       "Reduced clearance could explain both",
       "Two separate clones are confirmed",
@@ -693,7 +693,7 @@
     "lessonId": "chem-protein",
     "topic": "Binding reserve",
     "level": "Challenge",
-    "stem": "Serum iron is 45 µg/dL and unsaturated iron binding capacity is 255 µg/dL. Find transferrin saturation.",
+    "stem": "Serum iron is 45 µg/dL and unsaturated iron binding capacity is 255 µg/dL. What is the transferrin saturation?",
     "options": [
       "15%",
       "18%",
@@ -723,7 +723,7 @@
     "lessonId": "chem-protein",
     "topic": "Serial dilution effect",
     "level": "Challenge",
-    "stem": "After substantial IV fluid, albumin and a known monoclonal peak fall together. Which ratio best tests whether the peak fell disproportionately to albumin?",
+    "stem": "After a large volume of IV fluid, both serum albumin and a known monoclonal peak decrease. How does the ratio of the monoclonal peak to albumin change?",
     "table": [
       [
         "g/dL",
@@ -766,7 +766,7 @@
     "lessonId": "chem-toxicology",
     "topic": "Co-oximetry fractions",
     "level": "Application",
-    "stem": "A report lists oxyhemoglobin 73%, deoxyhemoglobin 2%, COHb 24% and methemoglobin 1%. Functional saturation uses oxy/(oxy + deoxy). Why can this look reassuring?",
+    "stem": "A report lists oxyhemoglobin 73%, deoxyhemoglobin 2%, COHb 24% and methemoglobin 1%. Functional saturation uses oxy/(oxy + deoxy). Why can functional saturation appear normal in this patient?",
     "options": [
       "It gives 97% by excluding dyshemoglobins",
       "It gives 73% by including COHb",
@@ -796,7 +796,7 @@
     "lessonId": "chem-toxicology",
     "topic": "Urine dilution",
     "level": "Challenge",
-    "stem": "Two urine samples contain the same confirmed metabolite. Which shows greater metabolite per unit creatinine?",
+    "stem": "Two urine samples contain the same confirmed metabolite. Which specimen has the higher metabolite-to-creatinine ratio, and by how much?",
     "table": [
       [
         "Measurement",
@@ -843,7 +843,7 @@
     "lessonId": "chem-toxicology",
     "topic": "Alcohol biomarkers and timing",
     "level": "Challenge",
-    "stem": "A monitoring program needs evidence of substantial alcohol exposure during the preceding several weeks. Blood ethanol is undetectable, urine EtG is negative and GGT is high. Which additional result best addresses the requested window?",
+    "stem": "A monitoring program needs evidence of substantial alcohol exposure during the preceding several weeks. Blood ethanol is undetectable, urine EtG is negative and GGT is high. Which additional test best reflects alcohol exposure over those weeks?",
     "options": [
       "Whole-blood phosphatidylethanol",
       "Repeat serum ethanol immediately",
@@ -869,7 +869,7 @@
     "lessonId": "chem-tdm",
     "topic": "Apparent accumulation",
     "level": "Application",
-    "stem": "Lithium monitoring specifies 12 hours after dosing. The dose is unchanged. Which pair permits the cleanest trend comparison?",
+    "stem": "A patient takes a stable dose of lithium. The clinic compares levels measured 12 hours after dosing. Which two specimens can be compared directly?",
     "table": [
       [
         "Visit",
@@ -917,7 +917,7 @@
     "lessonId": "chem-tdm",
     "topic": "Valproate binding capacity",
     "level": "Challenge",
-    "stem": "An adult with severe hypoalbuminemia develops sedation. The laboratory provides these paired trough results. Which inference best integrates concentration and binding?",
+    "stem": "A patient with severe hypoalbuminemia develops sedation. Which interpretation of the free valproate fraction and concentration is consistent with these trough results?",
     "options": [
       "Free fraction near 36% with elevated free drug",
       "Free fraction near 28% within range",
@@ -925,7 +925,7 @@
       "Total exposure above the supplied interval"
     ],
     "why": [
-      "28/78 × 100 ≈ 36%. Reduced binding can conceal excess active exposure behind an ordinary total.",
+      "The free fraction is 28/78 × 100 ≈ 36%. With less protein binding, the free concentration can exceed the reference interval even when the total concentration is within range.",
       "Free mass concentration is not itself a percentage, and 28 exceeds 25.",
       "Bound drug is 78 − 28 = 50 mg/L, approximately 64% of total.",
       "78 lies inside the stated total interval."
@@ -960,7 +960,7 @@
     "lessonId": "chem-tdm",
     "topic": "Loss of clearance",
     "level": "Challenge",
-    "stem": "A model assumes constant first-order clearance and fixed daily systemic input. Clearance falls from 6 to 4 L/h. How should mean steady-state concentration change?",
+    "stem": "A drug follows first-order kinetics. Clearance falls from 6 to 4 L/h while the daily amount reaching the circulation stays constant. How does the mean steady-state concentration change?",
     "options": [
       "Increase by 50%",
       "Decrease by 33%",
@@ -990,7 +990,7 @@
     "lessonId": "chem-pathways",
     "topic": "Porphyrin fractions",
     "level": "Application",
-    "stem": "A patient with painful immediate sunlight sensitivity has markedly increased erythrocyte protoporphyrin, predominantly metal-free, with little urinary porphyrin elevation. Which disorder fits?",
+    "stem": "A patient with painful immediate sunlight sensitivity has markedly increased erythrocyte protoporphyrin, predominantly metal-free, with little urinary porphyrin elevation. Which disorder is most consistent with this protoporphyrin pattern?",
     "options": [
       "Erythropoietic protoporphyria",
       "Porphyria cutanea tarda",
@@ -1020,7 +1020,7 @@
     "lessonId": "chem-pathways",
     "topic": "Urinary normalization",
     "level": "Challenge",
-    "stem": "Paired PBG results are available during equally symptomatic episodes. Which has the higher PBG per gram creatinine?",
+    "stem": "Urine porphobilinogen (PBG) was measured during two episodes of similar severity. Which specimen has more PBG per gram of creatinine?",
     "table": [
       [
         "Analyte",
@@ -1063,7 +1063,7 @@
     "lessonId": "chem-pathways",
     "topic": "Sulfur pathway localization",
     "level": "Challenge",
-    "stem": "A child has lens displacement, marked hyperhomocysteinemia, high methionine and normal methylmalonic acid. Which defect best fits?",
+    "stem": "A child has lens displacement, marked hyperhomocysteinemia, high methionine and normal methylmalonic acid. Which enzyme deficiency explains this combination?",
     "options": [
       "Cystathionine beta-synthase deficiency",
       "A remethylation defect",
@@ -1089,7 +1089,7 @@
     "lessonId": "chem-integrity",
     "topic": "Sample identity and gas equilibrium",
     "level": "Application",
-    "stem": "Two contemporaneous records have become separated. The chemistry total CO₂ is 13 mmol/L. Which arterial record more closely fits it using total CO₂ ≈ bicarbonate + 0.03 × PCO₂, allowing 2 mmol/L difference?",
+    "stem": "A chemistry specimen has a total CO₂ of 13 mmol/L. Two arterial blood gas reports are available from the same time. Using total CO₂ ≈ bicarbonate + 0.03 × PCO₂, which report agrees with the chemistry result to within 2 mmol/L?",
     "options": [
       "J, predicted total about 12.8",
       "K, predicted total about 23.1",
@@ -1132,7 +1132,7 @@
     "lessonId": "chem-integrity",
     "topic": "Pressure and hemoglobin",
     "level": "Challenge",
-    "stem": "Arterial PO₂ is 96 mmHg in two samples. Hemoglobin is 15 versus 7.5 g/dL at identical oxyhemoglobin fractions. How does the second sample’s hemoglobin-bound oxygen compare?",
+    "stem": "Two arterial specimens have a PO₂ of 96 mm Hg and the same oxyhemoglobin fraction. Hemoglobin is 15 g/dL in the first and 7.5 g/dL in the second. How much oxygen is bound to hemoglobin in the second specimen compared with the first?",
     "options": [
       "About half as much",
       "About twice as much",
@@ -1210,7 +1210,7 @@
     "lessonId": "chem-enzymes",
     "topic": "Transmittance calibration",
     "level": "Application",
-    "stem": "Light transmission falls from 50% to 25% at constant path length with negligible blank. Using A = −log₁₀T, what happened to concentration?",
+    "stem": "In the linear range of a photometric assay, transmittance falls from 50% to 25%. The path length is constant and the blank is negligible. Using A = −log₁₀T, how did the analyte concentration change?",
     "options": [
       "Doubled",
       "Halved",
@@ -1236,7 +1236,7 @@
     "lessonId": "chem-enzymes",
     "topic": "Activity versus mass",
     "level": "Challenge",
-    "stem": "ACE activity falls substantially after starting an ACE inhibitor, with stable clinical findings. What does this change establish?",
+    "stem": "A patient’s measured ACE activity falls substantially after treatment with an ACE inhibitor. Clinical findings are stable. What does this change establish?",
     "options": [
       "Lower measured catalytic capacity",
       "A matching decrease in ACE protein",
@@ -1262,7 +1262,7 @@
     "lessonId": "chem-enzymes",
     "topic": "Reaction-volume scaling",
     "level": "Challenge",
-    "stem": "An assay converts 0.018 µmol in 90 seconds using 40 µL serum. What serum activity follows with constant rate and zero blank?",
+    "stem": "An enzyme in 40 µL of serum converts 0.018 µmol of substrate in 90 seconds. At a constant rate with a zero blank, what is the enzyme activity in U/L?",
     "options": [
       "300 U/L",
       "450 U/L",
@@ -1288,7 +1288,7 @@
     "lessonId": "chem-nitrogen",
     "topic": "Urate clearance",
     "level": "Application",
-    "stem": "With plasma urate stable at 8 mg/dL, which interval shows greater urate clearance?",
+    "stem": "Plasma urate remains at 8 mg/dL. Which collection interval has the greater urate clearance?",
     "table": [
       [
         "Interval",
@@ -1365,7 +1365,7 @@
     "lessonId": "chem-nitrogen",
     "topic": "Opposing clearance biases",
     "level": "Challenge",
-    "stem": "A complete creatinine clearance would exceed measured GFR by 20% due to secretion. A missed void removes 25% of urinary creatinine from the calculation. How does reported clearance compare with measured GFR?",
+    "stem": "With a complete urine collection, tubular secretion would make creatinine clearance 20% higher than measured GFR. One missed void accounts for 25% of the total urinary creatinine. How does reported clearance compare with measured GFR?",
     "options": [
       "10% below",
       "5% below",
@@ -1391,7 +1391,7 @@
     "lessonId": "chem-water",
     "topic": "Serial treatment data",
     "level": "Application",
-    "stem": "During hyperglycemia recovery, sodium rises from 130 to 136 mmol/L while glucose falls from 810 to 450 mg/dL. How does 2Na + glucose/18 change?",
+    "stem": "As hyperglycemia resolves, sodium rises from 130 to 136 mmol/L and glucose falls from 810 to 450 mg/dL. By how much does calculated effective osmolality change using 2 × Na + glucose/18?",
     "options": [
       "Falls by 8 mOsm/kg",
       "Rises by 12 mOsm/kg",
@@ -1417,7 +1417,7 @@
     "lessonId": "chem-water",
     "topic": "Endocrine mimic",
     "level": "Challenge",
-    "stem": "Hypotonic hyponatremia accompanies urine osmolality 490 mOsm/kg and urine sodium 68 mmol/L. Cortisol is very low and ACTH markedly high. Which conclusion fits?",
+    "stem": "A patient with hypotonic hyponatremia has a urine osmolality of 490 mOsm/kg and urine sodium of 68 mmol/L. Cortisol is very low and ACTH is markedly elevated. How do these hormone results affect the interpretation of the urine findings?",
     "options": [
       "Adrenal deficiency can mimic inappropriate antidiuresis",
       "Urine sodium confirms isolated SIAD",
@@ -1447,7 +1447,7 @@
     "lessonId": "chem-water",
     "topic": "Electrolyte-free water clearance",
     "level": "Challenge",
-    "stem": "Use electrolyte-free water clearance = urine flow × [1 − (urine sodium + urine potassium)/plasma sodium]. Which interpretation follows?",
+    "stem": "Use electrolyte-free water clearance = urine flow × [1 − (urine sodium + urine potassium)/plasma sodium]. How much electrolyte-free water does the patient gain or lose per day?",
     "options": [
       "Net electrolyte-free water loss of 0.6 L/day",
       "Net electrolyte-free water loss of 1.8 L/day",
@@ -1495,7 +1495,7 @@
     "lessonId": "chem-minerals",
     "topic": "Persistent urinary potassium",
     "level": "Application",
-    "stem": "A patient has low magnesium, high distal sodium delivery and urinary potassium loss despite hypokalemia. What channel effect contributes?",
+    "stem": "A patient has low magnesium, high distal sodium delivery and urinary potassium loss despite hypokalemia. How does magnesium deficiency contribute to renal potassium loss?",
     "options": [
       "Reduced inhibition of renal potassium secretion",
       "Complete closure of secretory potassium channels",
@@ -1521,7 +1521,7 @@
     "lessonId": "chem-minerals",
     "topic": "Parallel phosphate and potassium decline",
     "level": "Challenge",
-    "stem": "An adult recovering from ketoacidosis develops simultaneous phosphate and potassium drops without new diarrhea. Which mechanism explains both?",
+    "stem": "During recovery from ketoacidosis, serum phosphate and potassium fall together. The patient has had no new diarrhea. What explains the fall in both concentrations?",
     "options": [
       "Cellular uptake during metabolic recovery",
       "Massive cellular breakdown",
@@ -1547,7 +1547,7 @@
     "lessonId": "chem-minerals",
     "topic": "Competing specimen mechanisms",
     "level": "Challenge",
-    "stem": "A high serum potassium prompts review. Which finding weakens thrombocytosis as the sole explanation?",
+    "stem": "Which finding suggests that thrombocytosis alone cannot explain the elevated serum potassium?",
     "table": [
       [
         "Measure",
@@ -1633,7 +1633,7 @@
     "lessonId": "chem-vitamins",
     "topic": "Substrate versus activation",
     "level": "Challenge",
-    "stem": "Two patients have equally low calcitriol. Which finding favors impaired renal activation despite adequate substrate?",
+    "stem": "Two patients have equally low calcitriol. Which patient has evidence of impaired renal activation despite adequate vitamin D substrate?",
     "table": [
       [
         "Result",
@@ -1680,7 +1680,7 @@
     "lessonId": "chem-vitamins",
     "topic": "Energy metabolism",
     "level": "Challenge",
-    "stem": "After persistent vomiting and severe dietary restriction, a patient develops confusion and ataxia. What biochemical consequence fits thiamin depletion?",
+    "stem": "After persistent vomiting and severe dietary restriction, a patient develops confusion and ataxia. Which biochemical change would result from thiamin deficiency?",
     "options": [
       "Impaired oxidative use of pyruvate",
       "Failure of vitamin K-dependent carboxylation",
@@ -1706,7 +1706,7 @@
     "lessonId": "chem-trace",
     "topic": "Matrix conversion",
     "level": "Application",
-    "stem": "A venous lead report lists 42 µg/L. An earlier capillary screen was 5.5 µg/dL. Which comparison is accurate for a young child?",
+    "stem": "A young child has a venous blood lead concentration of 42 µg/L. An earlier capillary screen was 5.5 µg/dL. How does the venous result compare with the earlier result?",
     "options": [
       "Venous result is lower but above 3.5 µg/dL",
       "Venous result is nearly eightfold higher",
@@ -1736,7 +1736,7 @@
     "lessonId": "chem-trace",
     "topic": "Arsenic fractions after dietary change",
     "level": "Challenge",
-    "stem": "A laboratory reports inorganic plus methylated arsenic as a combined exposure marker. After seafood avoidance, what happened to this marker?",
+    "stem": "A laboratory reports inorganic plus methylated arsenic as a combined exposure marker. By what percentage did the combined concentration change after the patient stopped eating seafood?",
     "table": [
       [
         "µg/day",
@@ -1788,7 +1788,7 @@
     "lessonId": "chem-trace",
     "topic": "Acute phase confounding",
     "level": "Challenge",
-    "stem": "A chronically malnourished adult develops acute inflammation. Both serum copper and ceruloplasmin rise despite unchanged intake. What limits inference about improved nutrition?",
+    "stem": "A chronically malnourished adult develops acute inflammation. Both serum copper and ceruloplasmin rise despite unchanged intake. Why might the increase in serum copper occur without an improvement in nutritional status?",
     "options": [
       "A rising carrier can raise circulating copper",
       "Inflammation eliminates carrier synthesis",
@@ -1814,7 +1814,7 @@
     "lessonId": "chem-markers",
     "topic": "Marker clearance estimate",
     "level": "Application",
-    "stem": "After tumour removal AFP falls from 800 to 100 ng/mL over 18 days. Assuming exponential clearance without new production, what apparent half-life follows?",
+    "stem": "After tumor removal, AFP falls from 800 to 100 ng/mL over 18 days. Assuming exponential clearance and no further production, what is the apparent half-life of AFP?",
     "options": [
       "6 days",
       "9 days",
@@ -1840,7 +1840,7 @@
     "lessonId": "chem-markers",
     "topic": "Comparing platforms",
     "level": "Challenge",
-    "stem": "A surveillance patient changes laboratories. A stored stable aliquot is evaluated by both methods. Which conclusion best fits?",
+    "stem": "A patient changes laboratories during CEA monitoring. Both laboratories test a stable aliquot of the original specimen. How has the CEA concentration changed since baseline?",
     "table": [
       [
         "CEA, ng/mL",
@@ -1883,7 +1883,7 @@
     "lessonId": "chem-markers",
     "topic": "Low baseline utility",
     "level": "Challenge",
-    "stem": "A patient had normal CEA throughout biopsy-proven extensive colorectal disease. CEA remains normal when later imaging suggests recurrence. How should the marker be weighted?",
+    "stem": "A patient’s CEA remained normal despite extensive, biopsy-proven colorectal cancer. Imaging now suggests recurrence and CEA is still normal. How much evidence does the current CEA provide against recurrence?",
     "options": [
       "Weak negative evidence in this patient",
       "Strong evidence against recurrence",
@@ -1913,7 +1913,7 @@
     "lessonId": "chem-dynamic",
     "topic": "Differing adrenal axes",
     "level": "Application",
-    "stem": "Two adults have confirmed cortisol deficiency. Which pair most strongly indicates primary adrenal disease with additional mineralocorticoid loss?",
+    "stem": "Two adults have confirmed cortisol deficiency. Which patient’s results suggest primary adrenal disease with mineralocorticoid deficiency?",
     "table": [
       [
         "Finding",
@@ -1937,14 +1937,14 @@
       ]
     ],
     "options": [
-      "K, from failed output despite strong drive",
-      "J, from low ACTH",
-      "J, from preserved aldosterone",
-      "Both, from low cortisol alone"
+      "K, because ACTH and renin are high",
+      "J, because ACTH is low",
+      "J, because aldosterone is normal",
+      "Both, because cortisol is low"
     ],
     "why": [
-      "Both cortisol and aldosterone remain low despite elevated upstream signals.",
-      "Low drive points toward central dysfunction.",
+      "In patient K, ACTH is elevated despite low cortisol, and renin is elevated despite low aldosterone. Both findings point to impaired adrenal hormone production.",
+      "Low ACTH in a patient with low cortisol suggests central dysfunction.",
       "Preserved aldosterone offers no evidence of mineralocorticoid loss.",
       "Low cortisol cannot localize the defect."
     ],
@@ -1991,7 +1991,7 @@
     "lessonId": "chem-dynamic",
     "topic": "Central reproductive suppression",
     "level": "Challenge",
-    "stem": "A runner develops amenorrhea after severe caloric restriction. Pregnancy testing is negative. Estradiol, LH and FSH are low with normal thyroid tests and prolactin. Which inference fits?",
+    "stem": "A runner develops amenorrhea after severe caloric restriction. Pregnancy testing is negative. Estradiol, LH and FSH are low with normal thyroid tests and prolactin. What explains the low estradiol and gonadotropin concentrations?",
     "options": [
       "Reduced hypothalamic-pituitary stimulation",
       "Primary ovarian insufficiency",

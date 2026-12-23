@@ -5,7 +5,7 @@
     "lessonId": "chem-gestational",
     "topic": "Comparing two prenatal records",
     "level": "Application",
-    "stem": "Two patients at 25 weeks have exactly one flagged result, a one-hour plasma glucose of 184 mg/dL. The remaining values are below their respective thresholds. Record A is a one-step 75 g series. Record B is a 100 g series requiring two Carpenter–Coustan abnormalities. Which meets the stated criteria?",
+    "stem": "At 25 weeks of gestation, two patients each have a one-hour plasma glucose of 184 mg/dL. All other results are below their respective thresholds. Patient A had the one-step 75-g test. Patient B had the 100-g test requiring two abnormal values by Carpenter–Coustan criteria. Which record meets the criteria for gestational diabetes?",
     "options": [
       "Record A alone",
       "Record B alone",
@@ -35,7 +35,7 @@
     "lessonId": "chem-gestational",
     "topic": "Early pregnancy limits",
     "level": "Challenge",
-    "stem": "A data import labels a fasting plasma glucose of 96 mg/dL at ten weeks as gestational diabetes because it exceeds 92 mg/dL. The original order was an early screen for previously unrecognized diabetes. Which correction best addresses the error?",
+    "stem": "An electronic report classifies a fasting plasma glucose of 96 mg/dL at 10 weeks of gestation as gestational diabetes using a cutoff of 92 mg/dL. The original order was an early screen for previously unrecognized diabetes. Which correction best addresses the error?",
     "options": [
       "Apply the appropriate early-pregnancy criteria",
       "Use the fasting 100 g threshold of 95 mg/dL",
@@ -95,7 +95,7 @@
     "lessonId": "chem-lipoproteins",
     "topic": "Disagreement between lipid methods",
     "level": "Challenge",
-    "stem": "Two assays agree on routine sera. In one patient the unblanked triglyceride method repeatedly reads 580 mg/dL and a glycerol-blanked method reads 130 mg/dL. Both use the same specimen. Which explanation best accounts for the method-specific excess?",
+    "stem": "Two triglyceride assays usually agree. On the same serum specimen, the unblanked assay repeatedly gives 580 mg/dL and the glycerol-blanked assay gives 130 mg/dL. What explains the higher unblanked result?",
     "options": [
       "Free glycerol contributes to the first signal",
       "Reduced LDL clearance elevates only the first result",
@@ -125,7 +125,7 @@
     "lessonId": "chem-affinity",
     "topic": "Contrasting oxygen curves",
     "level": "Application",
-    "stem": "At an identical tissue PO₂ of 35 mm Hg, sample M remains 80% saturated and sample N is 65% saturated. The two curves have comparable shapes and no abnormal hemoglobin species. Which relationship should hold?",
+    "stem": "At an identical tissue PO₂ of 35 mm Hg, sample M remains 80% saturated and sample N is 65% saturated. The two curves have comparable shapes and no abnormal hemoglobin species. How do the P50 values and oxygen affinities compare?",
     "options": [
       "M has the lower P50 and retains oxygen more strongly",
       "N has the lower P50 but retains oxygen less strongly",
@@ -155,7 +155,7 @@
     "lessonId": "chem-affinity",
     "topic": "Calculated saturation limits",
     "level": "Challenge",
-    "stem": "A gas analyzer estimates saturation from PO₂ using a curve that assumes typical red cell 2,3-BPG. A patient has marked 2,3-BPG deficiency with otherwise normal hemoglobin species. At an intermediate PO₂, which discrepancy is expected?",
+    "stem": "A gas analyzer estimates saturation from PO₂ using a curve that assumes typical red cell 2,3-BPG. A patient has marked 2,3-BPG deficiency with otherwise normal hemoglobin species. At an intermediate PO₂, how should measured oxygen saturation compare with the estimate?",
     "options": [
       "Measured saturation exceeds the estimate",
       "Estimated saturation exceeds the measurement",
@@ -185,7 +185,7 @@
     "lessonId": "chem-newborn",
     "topic": "Comparing bilirubin trends",
     "level": "Challenge",
-    "stem": "Two term infants have comparable serum measurements without prior phototherapy. Which infant meets the AAP rate-of-rise signal for possible hemolysis?",
+    "stem": "Two term infants have serial serum bilirubin measurements before any phototherapy. In which infant does the rate of rise suggest possible hemolysis by AAP criteria?",
     "options": [
       "Infant B only",
       "Infant A only",
@@ -232,7 +232,7 @@
     "lessonId": "chem-newborn",
     "topic": "Hemolysis in the tube",
     "level": "Application",
-    "stem": "A newborn has an unexpected fall in reported total bilirubin. The second specimen is grossly hemolyzed and the laboratory’s diazo method lists negative interference at this hemolysis index. What should guide interpretation?",
+    "stem": "A newborn has an unexpected fall in reported total bilirubin. The second specimen is grossly hemolyzed and the laboratory’s diazo method lists negative interference at this hemolysis index. How should the laboratory interpret the second bilirubin result?",
     "options": [
       "Flag the second result as potentially falsely low",
       "Use the decline as evidence that hemolysis resolved",
@@ -258,7 +258,7 @@
     "lessonId": "chem-tubular",
     "topic": "Paired gaps after intestinal losses",
     "level": "Challenge",
-    "stem": "A patient with prolonged diarrhea has metabolic acidosis, normal albumin and preserved renal function. The local serum gap interval is 6–12 mmol/L. Which pair of gaps and inference fit these data? Exclude potassium from the serum calculation.",
+    "stem": "A patient with prolonged diarrhea has metabolic acidosis, normal albumin and preserved renal function. The reference interval for the serum anion gap without potassium is 6–12 mmol/L. What are the serum and urine anion gaps, and what do they suggest?",
     "options": [
       "Serum 10, urine −30, increased ammonium plausible",
       "Serum 10, urine +30, impaired ammonium established",
@@ -315,7 +315,7 @@
     "lessonId": "chem-tubular",
     "topic": "Testing the renal response",
     "level": "Application",
-    "stem": "An adult with chronic kidney disease and metabolic acidosis has a positive urine anion gap. The clinician wants to quantify ammonium output over a day. Which result most directly answers the question?",
+    "stem": "An adult with chronic kidney disease and metabolic acidosis has a positive urine anion gap. Which measurement best quantifies daily urinary ammonium excretion?",
     "options": [
       "Measured ammonium in a complete 24-hour collection",
       "Urine pH in a freshly collected morning specimen",

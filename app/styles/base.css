@@ -348,7 +348,7 @@ dialog p,
 .result p {
   margin: 16px 0;
 }
-dialog h2 {
+dialog > h2 {
   padding-right: 24px;
 }
 .choice,

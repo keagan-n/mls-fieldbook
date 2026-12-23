@@ -1,3 +1,4 @@
+import { StudyImages } from '../books/StudyImages'
 import { Arrow, Check, Flag, X, Checked, Book } from '../../components/Icons'
 import { DataTable, SaveCase } from '../../components/Common'
 import { useApp } from '../../shell/context'
@@ -16,6 +17,7 @@ export function Stem({ id }: { id: string }) {
   return (
     <>
       <h2 className="stem">{q.stem}</h2>
+      {q.images && <StudyImages images={q.images} />}
       {q.table && <DataTable label="Case findings" rows={q.table} />}
     </>
   )
@@ -69,7 +71,7 @@ export function Question({
       {!s.stream && <progress value={index + 1} max={total} aria-label="Session progress" />}
       <div className="row spread tools">
         <small>{timed ? 'One best answer' : getCase(item.id).area}</small>
-        {timed && phase === 'answer' && (
+        {timed && phase === 'answer' && index < total - 1 && (
           <small className="pace">
             {Math.max(0, Math.floor((deadline! - now) / 1000 / (total - index)))} s available per
             remaining case
@@ -129,6 +131,14 @@ export function Question({
           <SaveLesson id={getCase(item.id).lessonId} />
         </div>
       )}
+      {step?.complete && (
+        <div className="row spread save-linked">
+          <button className="text read-linked" onClick={() => learn(step.id)}>
+            <Book size={17} /> Read lesson
+          </button>
+          <SaveLesson id={step.id} />
+        </div>
+      )}
       {next && (
         <div className="lesson-ready row spread">
           <div className="grow">
@@ -147,6 +157,11 @@ export function Question({
               <input type="checkbox" checked={!!item.unsure} onChange={() => send({ type: 'unsure' })} />{' '}
               I’m unsure
             </label>
+          ) : step?.complete ? (
+            <small>
+              Lesson complete. Continue with your selected{' '}
+              {s.stream?.topics?.length ? 'topics' : 'sections'}.
+            </small>
           ) : s.stream ? (
             <>
               <button className="text read-linked" onClick={() => learn(getCase(item.id).lessonId)}>
@@ -168,7 +183,9 @@ export function Question({
             {!timed && !feedback
               ? 'Check answer'
               : s.stream
-                ? 'Next question'
+                ? step?.complete
+                  ? 'Continue practice'
+                  : 'Next question'
                 : phase === 'check' || index === total - 1
                   ? timed
                     ? 'Review answers'

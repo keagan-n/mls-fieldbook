@@ -1,3 +1,5 @@
+import { LessonGroups } from '../../components/LessonGroups'
+import { topicGroup } from '../../core/topicGroups'
 import { useState } from 'react'
 import {
   lessons,
@@ -34,6 +36,7 @@ export function Builder({ value: v, change }: { value: Selection; change: (value
       matches(
         [
           l.title,
+          topicGroup(l.id),
           l.area,
           l.objective,
           ...studyBank.filter((q) => q.lessonId === l.id).map((q) => q.topic),
@@ -108,26 +111,25 @@ export function Builder({ value: v, change }: { value: Selection; change: (value
           )}
         </div>
         {!visible.length && <p className="empty">No matching topics. Try a broader term.</p>}
-        {visible.map((l) => {
-          const n = all.filter((q) => q.lessonId === l.id).length,
-            checked = v.topics.includes(l.id)
-          return (
-            <button
-              key={l.id}
-              className="topic-row"
-              aria-pressed={checked}
-              onClick={() => toggle(l.id)}
-              disabled={!n && !checked}
-            >
-              <span className="box">{checked && <Check size={15} />}</span>
-              <span className="grow">
-                {l.title}
-                {!v.area && <small>{l.area}</small>}
-              </span>
-              <small>{caseCount(n)}</small>
-            </button>
-          )
-        })}
+        <LessonGroups key={v.area + v.search} items={visible}>
+          {(l) => {
+            const n = all.filter((q) => q.lessonId === l.id).length,
+              checked = v.topics.includes(l.id)
+            return (
+              <button
+                key={l.id}
+                className="topic-row"
+                aria-pressed={checked}
+                onClick={() => toggle(l.id)}
+                disabled={!n && !checked}
+              >
+                <span className="box">{checked && <Check size={15} />}</span>
+                <span className="grow">{l.title}</span>
+                <small>{caseCount(n)}</small>
+              </button>
+            )
+          }}
+        </LessonGroups>
       </section>
       <aside className="settings panel">
         <h2>Session setup</h2>

@@ -7,6 +7,7 @@ import { accuracy, correct } from '../../core/study'
 import { useApp } from '../../shell/context'
 import { SubjectIcon } from '../../components/Common'
 import { Arrow, Right } from '../../components/Icons'
+import { LibraryTransfer } from './LibraryTransfer'
 import { Backup } from './Backup'
 
 export function Progress() {
@@ -174,6 +175,7 @@ export function Progress() {
         </button>
       ))}
       <Backup />
+      <LibraryTransfer />
     </section>
   )
 }

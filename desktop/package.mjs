@@ -10,6 +10,7 @@ import {
   mkdtemp,
   readFile,
   readdir,
+  rename,
   rm,
   writeFile,
 } from 'node:fs/promises'
@@ -19,10 +20,15 @@ const root = resolve(import.meta.dirname, '..')
 const fixture = process.argv.includes('--fixture')
 const smoke = process.argv.includes('--smoke')
 const testing = smoke || fixture
+const portable = process.argv.includes('--portable')
+const encryptedTest = fixture && !portable && process.argv.includes('--encrypted-library')
+const product = portable ? 'MLS Fieldbook Portable' : 'MLS Fieldbook'
 const platform = process.argv.includes('--windows') ? 'win32' : process.platform
 const arch = process.argv.includes('--x64') ? 'x64' : process.arch
 const mac = platform === 'darwin'
+if (portable && !mac && platform !== 'win32') throw Error('Portable targets are macOS and Windows')
 const updates =
+  !portable &&
   !testing &&
   !process.argv.includes('--local') &&
   ((mac && ['arm64', 'x64'].includes(arch)) || (platform === 'win32' && arch === 'x64'))
@@ -58,6 +64,13 @@ try {
     }
     await stage('index.html')
     for (const name of await readdir(join(dist, 'assets'))) {
+      if (
+        /^(?:[a-f0-9]{32}\.webp|bank\.json|catalog\.enc)$|\.(?:mlsbooks|mlsstudy|mlsbase|pdf|br)$/i.test(
+          name,
+        )
+      ) {
+        throw Error('Private library files must stay outside the renderer build')
+      }
       if (/^[\w.-]+\.(js|css|woff2?|png|svg|webp|jpe?g)$/i.test(name) && !name.startsWith('.')) {
         await stage('assets/' + name)
       }
@@ -76,7 +89,27 @@ try {
   }
   await writeFile(join(source, 'links.json'), JSON.stringify([...links]))
   await copyFile(join(import.meta.dirname, 'main.cjs'), join(source, 'main.cjs'))
-  await copyFile(join(import.meta.dirname, 'preload.cjs'), join(source, 'preload.cjs'))
+  const library = [
+    'portableAccess.cjs',
+    'portableBooks.cjs',
+    ...(portable ? [] : ['bookAccess.cjs', 'privateBooks.cjs', 'transfer.cjs']),
+  ]
+  for (const file of [
+    'preload.cjs',
+    'libraryIPC.cjs',
+    'renderRegion.cjs',
+    'draw.mjs',
+    'studyBase.cjs',
+    'studyLinks.json',
+    ...library,
+  ]) {
+    await copyFile(join(import.meta.dirname, file), join(source, file))
+  }
+  const pdf = join(root, 'node_modules', 'pdfjs-dist')
+  for (const file of ['pdf.min.mjs', 'pdf.worker.min.mjs']) {
+    await copyFile(join(pdf, 'build', file), join(source, file))
+  }
+  await copyFile(join(pdf, 'LICENSE'), join(source, 'PDFJS-LICENSE'))
   if (updates) {
     await mkdir(join(source, 'updates'))
     for (const file of [
@@ -93,13 +126,21 @@ try {
   if (testing)
     await appendFile(
       join(source, 'main.cjs'),
-      '\n' + (await readFile(join(import.meta.dirname, smoke ? 'smoke.cjs' : 'fixture.cjs'), 'utf8')),
+      '\n' +
+        (await readFile(
+          join(
+            import.meta.dirname,
+            smoke ? 'smoke.cjs' : encryptedTest ? 'fixture.cjs' : 'portableFixture.cjs',
+          ),
+          'utf8',
+        )),
     )
   await writeFile(
     join(source, 'package.json'),
     JSON.stringify({
-      name: 'mls-fieldbook',
-      productName: 'MLS Fieldbook',
+      name: portable ? 'mls-fieldbook-portable' : 'mls-fieldbook',
+      productName: product,
+      ...(portable ? { fieldbookPortable: true } : {}),
       version: config.version,
       fieldbookUpdates: updates,
       main: 'main.cjs',
@@ -110,21 +151,20 @@ try {
     out,
     platform,
     arch,
-    name: 'MLS Fieldbook',
+    name: product,
     icon: mac
       ? join(import.meta.dirname, 'Fieldbook.icns')
       : platform === 'win32'
         ? join(import.meta.dirname, 'Fieldbook.ico')
         : undefined,
-    appBundleId: testing
-      ? 'io.github.keagan-n.mls-fieldbook.fixture'
-      : 'io.github.keagan-n.mls-fieldbook',
+    appBundleId:
+      'io.github.keagan-n.mls-fieldbook' + (portable ? '.portable' : '') + (testing ? '.fixture' : ''),
     electronVersion: config.devDependencies.electron,
     asar: true,
     prune: false,
     overwrite: true,
   })
-  const app = join(folder, 'MLS Fieldbook.app')
+  const app = join(folder, product + '.app')
   if (mac) {
     // A Mac download contains just the app bundle. Keep runtime notices with it.
     for (const name of ['LICENSE', 'LICENSES.chromium.html']) {
@@ -160,14 +200,42 @@ try {
     })
     console.log('Local ad hoc signature verified:', app)
   } else console.log('Local unsigned build:', folder)
+  if (portable && !testing) {
+    const target = platform + '-' + arch
+    execFileSync(process.execPath, [join(import.meta.dirname, 'verify.mjs'), target, '--portable'], {
+      stdio: 'inherit',
+    })
+    const name = 'MLS-Fieldbook-Portable-' + target + '.zip'
+    const temp = await mkdtemp(join(out, '.zip-'))
+    try {
+      const archive = join(temp, name)
+      if (mac) execFileSync('ditto', ['-c', '-k', '--sequesterRsrc', '--keepParent', app, archive])
+      else
+        execFileSync(process.platform === 'win32' ? 'python' : 'python3', [
+          '-m',
+          'zipfile',
+          '-c',
+          archive,
+          folder,
+        ])
+      await rename(archive, join(out, name))
+      console.log('Portable archive:', join(out, name))
+    } finally {
+      await rm(temp, { recursive: true, force: true })
+    }
+  }
   if (testing) {
     const executable = mac
-      ? join(app, 'Contents', 'MacOS', 'MLS Fieldbook')
-      : join(folder, process.platform === 'win32' ? 'MLS Fieldbook.exe' : 'MLS Fieldbook')
-    execFileSync(executable, ['--user-data-dir=' + join(scratch, 'profile')], {
-      stdio: 'inherit',
-      timeout: 75000,
-    })
+      ? join(app, 'Contents', 'MacOS', product)
+      : join(folder, process.platform === 'win32' ? product + '.exe' : product)
+    execFileSync(
+      executable,
+      ['--user-data-dir=' + join(scratch, 'profile'), ...(encryptedTest ? ['--encrypted-library'] : [])],
+      {
+        stdio: 'inherit',
+        timeout: 75000,
+      },
+    )
   }
 } finally {
   if (testing) await rm(out, { recursive: true, force: true })

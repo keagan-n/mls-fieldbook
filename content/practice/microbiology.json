@@ -82,7 +82,7 @@
     "area": "Microbiology",
     "lessonId": "micro-respiratory",
     "topic": "Positive likelihood ratio",
-    "stem": "A review assigns a symptomatic patient a pretest probability of 10% for a respiratory illness. The reported result has a positive likelihood ratio of 9 in comparable patients. What probability follows from that evidence?",
+    "stem": "A review assigns a symptomatic patient a pretest probability of 10% for a respiratory illness. The reported result has a positive likelihood ratio of 9 in comparable patients. What is the posttest probability of disease?",
     "options": [
       "50%",
       "90%",
@@ -185,7 +185,7 @@
     "area": "Microbiology",
     "lessonId": "micro-respiratory",
     "topic": "False positives and positive reports",
-    "stem": "A respiratory summary lists 30 false positives, 120 true positives, 570 true negatives and 30 false negatives. Two analysts cite 5% and 20% when discussing false positives. Which interpretation reconciles them?",
+    "stem": "A respiratory summary lists 30 false positives, 120 true positives, 570 true negatives and 30 false negatives. Two analysts cite 5% and 20% when discussing false positives. How can the two percentages be reconciled?",
     "options": [
       "5% among unaffected people and 20% among positive reports",
       "20% among unaffected people and 5% among positive reports",
@@ -210,7 +210,7 @@
     "area": "Microbiology",
     "lessonId": "micro-infection",
     "topic": "Case definition mismatch",
-    "stem": "A carriage study defines its endpoint as detection regardless of symptoms. A clinical review requires compatible illness attributed to that finding. Both teams analyze the same 500 encounters. Which difference follows solely from the endpoint definitions?",
+    "stem": "A carriage study defines its endpoint as detection regardless of symptoms. A clinical review requires compatible illness attributed to that finding. Both teams analyze the same 500 encounters. By how many percentage points do the rates differ because of the two case definitions?",
     "table": [
       [
         "Classification",
@@ -311,7 +311,7 @@
     "area": "Microbiology",
     "lessonId": "micro-infection",
     "topic": "Selection and symptom history",
-    "stem": "A review of adults with documented bacteriuria initially includes only referrals for local urinary symptoms. A second dataset adds asymptomatic individuals. What inference about the first study is justified?",
+    "stem": "A review of adults with documented bacteriuria initially includes only referrals for local urinary symptoms. A second dataset adds asymptomatic individuals. How does the design of the first study affect its estimate?",
     "options": [
       "Its symptomatic fraction overstates the fraction in the expanded population",
       "It directly estimates the frequency of asymptomatic findings in all adults",
@@ -519,16 +519,16 @@
     "area": "Microbiology",
     "lessonId": "micro-hepatitis",
     "topic": "Uncertain source of immunity",
-    "stem": "A community survey reports 760 of 1,000 participants with hepatitis A IgG. Exactly 460 of those 760 have documented vaccination. No one has a complete lifetime infection history. What follows about previous natural infection?",
+    "stem": "A community survey reports 760 of 1,000 participants with hepatitis A IgG. Exactly 460 of those 760 have documented vaccination. No one has a complete lifetime infection history. What can the survey establish about the prevalence of previous natural infection?",
     "options": [
-      "IgG prevalence is 76%, but prior infection prevalence is unresolved",
-      "Exactly 30% previously had natural infection",
-      "Exactly 46% previously had natural infection",
-      "Exactly 76% previously had natural infection"
+      "The prevalence cannot be determined",
+      "The prevalence is 30%",
+      "The prevalence is 46%",
+      "The prevalence is 76%"
     ],
     "why": [
       "Hepatitis A IgG can follow infection or vaccination. The two histories may overlap and vaccine documentation may be incomplete.",
-      "760 − 460 = 300 lacks documented vaccination. Missing documentation cannot identify the origin of every antibody.",
+      "Of the 760 participants with IgG, 300 lack a vaccination record. An incomplete record cannot establish the source of their antibodies.",
       "460 is the count with recorded vaccination and IgG, not a count of infections.",
       "This attributes every immune marker to infection despite the documented vaccine contribution."
     ],
@@ -793,7 +793,7 @@
     "area": "Microbiology",
     "lessonId": "micro-pregnancy",
     "topic": "Timing from late serology",
-    "stem": "A late-pregnancy chart first documents Toxoplasma IgG with absent IgM. No preconception or early pregnancy antibody history is available. What timing claim is defensible?",
+    "stem": "A late-pregnancy chart first documents Toxoplasma IgG with absent IgM. No preconception or early pregnancy antibody history is available. What can be concluded about when the patient was exposed?",
     "options": [
       "Exposure at an uncertain time before this record",
       "The infection definitely predates pregnancy",
@@ -963,7 +963,7 @@
     "area": "Microbiology",
     "lessonId": "micro-viruses",
     "topic": "Bounds on first appearance",
-    "stem": "A longitudinal EBV study reports the following antibody histories. Assuming reliable classification, what is the narrowest supported interval for first observed transition to EBNA positivity?",
+    "stem": "A longitudinal EBV study reports the following antibody histories. What is the narrowest interval in which the EBNA antibody result could have changed from negative to positive?",
     "table": [
       [
         "Day",
@@ -998,7 +998,7 @@
       "On or before day 14"
     ],
     "why": [
-      "The last negative and first positive bound the transition. The exact day of emergence was unobserved.",
+      "The result was still negative on day 42 and was positive on day 105. The samples narrow the interval without establishing the exact day.",
       "This is the first positive observation, which can occur after biological emergence.",
       "This includes both bounding observations but ignores the narrower information from the intervening dates.",
       "Capsid IgG and nuclear antigen antibody have different kinetics. The early capsid result does not date EBNA emergence."
@@ -1015,7 +1015,7 @@
     "area": "Microbiology",
     "lessonId": "micro-viruses",
     "topic": "Time-dependent apparent sensitivity",
-    "stem": "Two clinics review negative antibody reports among patients independently known to have acquired infection. Clinic X includes many encounters within the documented antibody window. Clinic Y includes only later encounters. Which interpretation is defensible if X reports lower sensitivity?",
+    "stem": "Two clinics review negative antibody reports among patients independently known to have acquired infection. Clinic X includes many encounters within the documented antibody window. Clinic Y includes only later encounters. Which factor could explain a lower sensitivity in clinic X?",
     "options": [
       "The timing distribution can explain some of the difference",
       "The site with more early encounters necessarily has lower specificity",
@@ -1187,7 +1187,7 @@
     "area": "Microbiology",
     "lessonId": "micro-spirochetes",
     "topic": "Cross-reactivity and attribution",
-    "stem": "A study classifies Lyme disease from a single reactive antibody report in people with recent EBV illness and no compatible exposure history. What is the most defensible critique?",
+    "stem": "A study classifies Lyme disease from a single reactive antibody report in people with recent EBV illness and no compatible exposure history. How might this definition affect the estimated frequency of Lyme disease?",
     "options": [
       "Cross-reactivity and low prior probability can inflate attribution",
       "EBV and Lyme disease are mutually exclusive",
@@ -1237,7 +1237,7 @@
     "area": "Microbiology",
     "lessonId": "micro-parasites",
     "topic": "Site-dependent antibody evidence",
-    "stem": "A historical series includes patients with predominantly ocular toxocariasis. Several have low systemic antibody levels despite compatible clinical disease. What inference is most defensible when comparing with visceral presentations?",
+    "stem": "A historical series includes patients with predominantly ocular toxocariasis. Several have low systemic antibody levels despite compatible clinical disease. How can the site of disease affect the serum antibody result?",
     "options": [
       "The anatomical distribution can limit systemic antibody evidence",
       "Clinical disease is impossible without high circulating antibody",
@@ -1394,7 +1394,7 @@
     "area": "Microbiology",
     "lessonId": "micro-fungi",
     "topic": "Risk-dependent interpretation",
-    "stem": "Two adults have identical reported fungal biomarker findings. One has a pretest probability of invasive disease of 5%, the other 40%. A teaching model assigns the same positive likelihood ratio of 4 to both. Which posterior probabilities follow?",
+    "stem": "Two adults have identical reported fungal biomarker findings. One has a pretest probability of invasive disease of 5%, the other 40%. A teaching model assigns the same positive likelihood ratio of 4 to both. What are the two posttest probabilities of invasive disease?",
     "options": [
       "About 17% and 73%",
       "20% and 100%",
@@ -1683,7 +1683,7 @@
     "area": "Microbiology",
     "lessonId": "micro-reporting",
     "topic": "Date attribution",
-    "stem": "The first-quarter report counts clinical events by onset date, while a companion report counts them by initial notification date. Every event is unique. Which totals follow for January through March of the year following the displayed December?",
+    "stem": "The first-quarter report counts clinical events by onset date, while a companion report counts them by initial notification date. Every event is unique. How many events fall in January through March under each counting rule? Use the year after the December shown.",
     "table": [
       [
         "Onset",
@@ -1739,15 +1739,15 @@
     "area": "Microbiology",
     "lessonId": "micro-reporting",
     "topic": "Record concordance",
-    "stem": "A linkage evaluation compares 600 proposed matches with independent identity review. Of the proposed matches, 570 are valid. Review also discovers 30 valid pairs that the linkage system missed. Which interpretation is correct?",
+    "stem": "A linkage evaluation compares 600 proposed matches with independent identity review. Of the proposed matches, 570 are valid. Review also discovers 30 valid pairs that the linkage system missed. What proportion of proposed matches were correct, and what proportion of all true matches did the system identify?",
     "options": [
-      "Both match precision and capture of true pairs are 95%",
-      "Precision is 90.5% and capture is 95%",
-      "Precision is 95% and capture is 100%",
+      "95% correct, 95% of true matches identified",
+      "90.5% correct, 95% of true matches identified",
+      "95% correct, 100% of true matches identified",
       "Both percentages must equal the specificity of the clinical result"
     ],
     "why": [
-      "Precision is 570/600. Capture is 570/(570 + 30). Both equal 95% because false matches and missed pairs are equal in number.",
+      "The system proposed 600 matches, of which 570 were correct (95%). It identified 570 of the 600 true matches (95%). The two percentages agree because there were 30 false matches and 30 missed matches.",
       "570/630 combines false matches and missed pairs in one denominator. Missed pairs were never proposed.",
       "The 30 missed pairs prevent complete capture even though proposed matches were often correct.",
       "The measurements assess patient linkage. Clinical classification accuracy uses different observations."
@@ -1926,7 +1926,7 @@
     "area": "Microbiology",
     "lessonId": "micro-quality",
     "topic": "Population standardization",
-    "stem": "A surveillance service has higher event rates among older adults. A standard population assigns 70% weight to younger adults and 30% to older adults. What standardized rate follows?",
+    "stem": "A surveillance service has higher event rates among older adults. A standard population assigns 70% weight to younger adults and 30% to older adults. What is the age-standardized rate?",
     "table": [
       [
         "Group",
@@ -1972,15 +1972,15 @@
     "area": "Microbiology",
     "lessonId": "micro-quality",
     "topic": "Timeliness with unknown dates",
-    "stem": "An annual service goal requires 90% of all reports to arrive within two days. Of 500 reports, 410 are known timely, 40 late and 50 lack usable timestamps. What conclusion follows without assumptions about the missing records?",
+    "stem": "An annual service goal requires 90% of all reports to arrive within two days. Of 500 reports, 410 arrived on time and 40 arrived late. Delivery times are missing for 50. What can the service conclude about its on-time rate?",
     "options": [
-      "82–92% timely, leaving goal attainment unresolved",
+      "The rate could be 82–92%, so the service may or may not have met its goal",
       "The goal is met because the observed timely fraction is 91.1%",
       "The goal was missed because 82% is the exact timely fraction",
       "The maximum is 90% because 10% of timestamps are missing"
     ],
     "why": [
-      "The minimum is 410/500. The maximum is 460/500. At least 40 missing records would need to be timely to reach 450.",
+      "The possible range is 410/500 to 460/500, or 82% to 92%. To reach 90%, at least 40 of the 50 reports with missing times would have to be on time.",
       "410/450 excludes 50 unknown records. The target denominator is all reports.",
       "82% is the documented minimum. Unknown records may include additional timely events.",
       "Completeness is 90%. If all missing records were timely, the true timely fraction could reach 92%."
@@ -1997,7 +1997,7 @@
     "area": "Microbiology",
     "lessonId": "micro-quality",
     "topic": "Selection in a quality audit",
-    "stem": "An audit deliberately samples equal numbers of corrected and unchanged reports. A manager uses the sample to assess missing demographic information across the full service. What population estimate follows from the reported strata?",
+    "stem": "An audit deliberately samples equal numbers of corrected and unchanged reports. A manager uses the sample to assess missing demographic information across the full service. What percentage of all reports would be expected to lack demographic information?",
     "table": [
       [
         "Report stratum",
@@ -2023,7 +2023,7 @@
     ],
     "why": [
       "0.05 × 0.30 + 0.95 × 0.10 = 0.11. The population weights restore the service mix.",
-      "The ordinary sample mean reflects deliberate oversampling of corrected reports.",
+      "The unweighted sample mean reflects deliberate oversampling of corrected reports.",
       "Applying the higher rate to all records ignores the more common unchanged stratum.",
       "29% results from applying 95% weight to the corrected group, reversing the population shares."
     ],

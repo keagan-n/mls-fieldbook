@@ -5,7 +5,7 @@
     "lessonId": "urine-chemistry",
     "topic": "Confirmatory bilirubin",
     "level": "Application",
-    "stem": "A fresh, orange urine has an equivocal bilirubin pad. Controls are acceptable. The Ictotest mat shows only orange color throughout the specified reading interval. Which interpretation follows the manufacturer’s endpoint?",
+    "stem": "A fresh, orange urine has an equivocal bilirubin pad. Controls are acceptable. The Ictotest mat shows only orange color throughout the specified reading interval. How should the color be interpreted according to the manufacturer’s criteria?",
     "options": [
       "Bilirubin is unconfirmed by this test",
       "Orange establishes a weak positive",
@@ -117,7 +117,7 @@
     "lessonId": "urine-sediment",
     "topic": "Polarization artifacts",
     "level": "Application",
-    "stem": "Bright round particles with central indentations show irregular asymmetric Maltese crosses. There are no lipid-containing casts and quantitative urinary protein is ordinary. What is the most likely explanation?",
+    "stem": "Bright round particles with central indentations show irregular asymmetric Maltese crosses. There are no lipid-containing casts and urinary protein excretion is within the reference interval. What is the most likely explanation?",
     "options": [
       "Starch contamination",
       "Glomerular lipid leakage",
@@ -173,7 +173,7 @@
     "lessonId": "urine-protein",
     "topic": "Bence Jones protein",
     "level": "Application",
-    "stem": "A patient with a plasma cell clone has a discrete urinary electrophoretic band. Which immunofixation finding most directly identifies Bence Jones protein in that band?",
+    "stem": "A patient with a plasma cell clone has a discrete urinary electrophoretic band. Which immunofixation pattern identifies Bence Jones protein?",
     "options": [
       "Restricted free lambda with no matching heavy chain",
       "Restricted IgG and kappa at the same position",
@@ -310,7 +310,7 @@
     "lessonId": "urine-special",
     "topic": "Stool blood method",
     "level": "Application",
-    "stem": "A patient with suspected upper gastrointestinal bleeding has a negative fecal immunochemical screen designed for colorectal bleeding. Which limitation most directly explains why the result cannot exclude the suspected source?",
+    "stem": "A patient with suspected upper gastrointestinal bleeding has a negative fecal immunochemical screen designed for colorectal bleeding. Why might this test miss bleeding from the suspected site?",
     "options": [
       "Globin can degrade during intestinal transit",
       "Gastric blood lacks hemoglobin",
@@ -444,7 +444,7 @@
     "lessonId": "urine-tubules",
     "topic": "Distal acidification",
     "level": "Application",
-    "stem": "A patient with preserved filtration has persistent hyperchloremic normal-gap metabolic acidosis, low potassium and calcium phosphate stones. Fresh urine remains at pH 6.4 during acidosis. Interfering medications and infection have been excluded. Which defect best fits?",
+    "stem": "A patient with preserved filtration has persistent hyperchloremic normal-gap metabolic acidosis, low potassium and calcium phosphate stones. Fresh urine remains at pH 6.4 during acidosis. Interfering medications and infection have been excluded. Which renal defect accounts for these findings?",
     "options": [
       "Impaired distal hydrogen ion secretion",
       "Isolated proximal glucose transport failure",
@@ -474,7 +474,7 @@
     "lessonId": "urine-chemistry",
     "topic": "Early urine pregnancy testing",
     "level": "Application",
-    "stem": "An asymptomatic patient tests shortly before the expected menstrual period after drinking several large glasses of water. The urine pregnancy test is negative with a valid control. Which limitation remains?",
+    "stem": "An asymptomatic patient tests shortly before the expected menstrual period after drinking several large glasses of water. The urine pregnancy test is negative with a valid control. How might fluid intake affect interpretation of this result?",
     "options": [
       "Urinary hCG may be below detection",
       "A valid control confirms adequate hCG concentration",

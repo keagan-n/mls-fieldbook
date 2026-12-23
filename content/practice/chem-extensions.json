@@ -5,7 +5,7 @@
     "lessonId": "chem-gestational",
     "topic": "Gestational screening",
     "level": "Foundation",
-    "stem": "A prenatal clinic uses a two-step strategy at 25 weeks. Which collection plan corresponds to its initial glucose challenge?",
+    "stem": "At 25 weeks of gestation, a clinic uses the two-step approach to screen for gestational diabetes. Which glucose dose, fasting status and collection time apply to the initial screen?",
     "options": [
       "50 g, nonfasting, sample at one hour",
       "75 g, fasting, samples through two hours",
@@ -35,7 +35,7 @@
     "lessonId": "chem-gestational",
     "topic": "Diagnostic collection times",
     "level": "Foundation",
-    "stem": "A laboratory is building the order for a one-step 75 g gestational OGTT at 26 weeks. Which set contains the required plasma glucose specimens?",
+    "stem": "At 26 weeks of gestation, when should plasma glucose be measured for a one-step 75-g oral glucose tolerance test?",
     "options": [
       "Fasting, one hour and two hours",
       "Fasting and two hours only",
@@ -95,7 +95,7 @@
     "lessonId": "chem-gestational",
     "topic": "One-step diagnostic series",
     "level": "Application",
-    "stem": "At 28 weeks, a patient completes a properly prepared one-step 75 g OGTT. Which measurement meets the gestational diabetes criterion?",
+    "stem": "At 28 weeks of gestation, a patient completes a one-step 75-g OGTT after appropriate preparation. Which measurement meets the gestational diabetes criterion?",
     "options": [
       "The fasting value alone",
       "The two-hour value alone",
@@ -173,7 +173,7 @@
     "lessonId": "chem-gestational",
     "topic": "Competing 100 g criteria",
     "level": "Challenge",
-    "stem": "A laboratory audits a complete 100 g gestational series. Both policies require at least two values at or above the applicable thresholds. How many results qualify under each policy?",
+    "stem": "A laboratory reviews a 100-g oral glucose tolerance test performed during pregnancy. Both policies require at least two values at or above the applicable thresholds. How many results qualify under each policy?",
     "options": [
       "Carpenter–Coustan 3, NDDG 1",
       "Carpenter–Coustan 2, NDDG 1",
@@ -231,7 +231,7 @@
     "lessonId": "chem-gestational",
     "topic": "Missing timed sample",
     "level": "Challenge",
-    "stem": "A 50 g gestational screen is positive. The follow-up 100 g protocol requires at least two Carpenter–Coustan abnormalities. The laboratory receives three identified results, but the one-hour sample is missing. What can the laboratory establish from this record?",
+    "stem": "A patient has a positive 50-g glucose screen during pregnancy. The follow-up 100-g test requires at least two abnormal values by Carpenter–Coustan criteria. The laboratory receives three identified results, but the one-hour sample is missing. What can the laboratory establish from this record?",
     "options": [
       "One abnormal value with classification unresolved",
       "Two abnormalities after counting the screen",
@@ -288,7 +288,7 @@
     "lessonId": "chem-gestational",
     "topic": "Postpartum confirmation",
     "level": "Challenge",
-    "stem": "Eight weeks after gestational diabetes, an asymptomatic patient has fasting plasma glucose 108 mg/dL and two-hour glucose 205 mg/dL after 75 g. There is no previous diabetes-range result outside pregnancy. What is the most precise interpretation?",
+    "stem": "Eight weeks after a pregnancy complicated by gestational diabetes, an asymptomatic patient has a fasting plasma glucose of 108 mg/dL and a two-hour glucose of 205 mg/dL after a 75-g glucose load. There is no previous diabetes-range result outside pregnancy. How should the two-hour result be interpreted?",
     "options": [
       "Diabetes-range two-hour result needing confirmation",
       "Confirmed diabetes from two diabetes-range values",
@@ -370,7 +370,7 @@
     "lessonId": "chem-lipoproteins",
     "topic": "Inherited LDL elevation",
     "level": "Application",
-    "stem": "A 23-year-old has untreated LDL-C of 286 mg/dL, triglycerides of 108 mg/dL and tendon xanthomas. A parent experienced coronary disease at age 38. Which defect best explains the predominant laboratory finding?",
+    "stem": "A 23-year-old has untreated LDL-C of 286 mg/dL, triglycerides of 108 mg/dL and tendon xanthomas. A parent experienced coronary disease at age 38. Which defect best explains the marked LDL-C elevation?",
     "options": [
       "Reduced hepatic LDL receptor activity",
       "Impaired activation of lipoprotein lipase",
@@ -438,7 +438,7 @@
     "lessonId": "chem-lipoproteins",
     "topic": "Secondary lipid changes",
     "level": "Application",
-    "stem": "An adult’s fasting triglycerides rise from 240 to 1,270 mg/dL while A1C rises from 6.5% to 12.4%. Repeat fasting testing confirms the change. Which inference best fits both time courses?",
+    "stem": "An adult’s fasting triglycerides rise from 240 to 1,270 mg/dL while A1C rises from 6.5% to 12.4%. Repeat fasting testing confirms the change. How could the rise in A1C be related to the rise in triglycerides?",
     "options": [
       "Deteriorating glycemia could amplify an underlying lipid disorder",
       "Complete inherited LPL deficiency is the only likely cause",
@@ -472,7 +472,7 @@
     "lessonId": "chem-lipoproteins",
     "topic": "Glycerol interference",
     "level": "Challenge",
-    "stem": "A clear serum specimen gives a triglyceride result of 820 mg/dL by an unblanked method. A validated comparison assigns 650 mg/dL of triglyceride-equivalent signal to free glycerol. Assuming additive signals, what concentration should the glycerol-blanked method approximate?",
+    "stem": "A clear serum specimen gives a triglyceride result of 820 mg/dL by an unblanked method. A validated comparison shows that free glycerol accounts for the equivalent of 650 mg/dL of triglycerides. If the signals are additive, what triglyceride concentration would a glycerol-blanked assay report?",
     "options": [
       "170 mg/dL",
       "650 mg/dL",
@@ -498,7 +498,7 @@
     "lessonId": "chem-lipoproteins",
     "topic": "Genotype and expressed disease",
     "level": "Challenge",
-    "stem": "In an illustrative population, 90 of 100 people with overt type III hyperlipoproteinemia have APOE ε2/ε2. Of 1,200 people with this genotype, the same 90 have the overt disorder. What fraction of genotype-positive people express the phenotype?",
+    "stem": "In a hypothetical study, 90 of 100 people with overt type III hyperlipoproteinemia have APOE ε2/ε2. Of 1,200 people with this genotype, the same 90 have the overt disorder. What fraction of genotype-positive people express the phenotype?",
     "options": [
       "7.5%",
       "9.0%",
@@ -524,7 +524,7 @@
     "lessonId": "chem-lipoproteins",
     "topic": "Remnant origin",
     "level": "Challenge",
-    "stem": "A study separates cholesterol-rich remnants after triglyceride hydrolysis. Fraction X contains apoB-48 and fraction Y contains apoB-100. Both retain apoE. Which conclusion follows from these proteins?",
+    "stem": "A study separates cholesterol-rich remnants after triglyceride hydrolysis. Fraction X contains apoB-48 and fraction Y contains apoB-100. Both retain apoE. Where did the particles in fractions X and Y originate?",
     "options": [
       "X is intestinal and Y is hepatic in origin",
       "X is hepatic and Y is intestinal in origin",
@@ -576,7 +576,7 @@
     "lessonId": "chem-affinity",
     "topic": "Red cell phosphate effect",
     "level": "Foundation",
-    "stem": "Two adult blood samples have identical hemoglobin structure, temperature, pH and PCO₂. Red cell 2,3-BPG is higher in sample Y. How should Y compare with X?",
+    "stem": "Blood samples X and Y have identical adult hemoglobin structure, temperature, pH and PCO₂. Sample Y has more red cell 2,3-BPG. How do its P50 and oxygen affinity compare with those of sample X?",
     "options": [
       "Higher P50 and lower affinity",
       "Higher P50 and higher affinity",
@@ -606,7 +606,7 @@
     "lessonId": "chem-affinity",
     "topic": "Pressure versus affinity",
     "level": "Application",
-    "stem": "A blood sample follows the same dissociation curve throughout an experiment. PO₂ falls by 10 mm Hg on the upper plateau and by 10 mm Hg on the steep middle portion. Which change should be larger?",
+    "stem": "A blood sample follows the same dissociation curve throughout an experiment. PO₂ falls by 10 mm Hg on the upper plateau and by 10 mm Hg on the steep middle portion. Where does oxygen saturation fall more?",
     "options": [
       "Saturation loss on the steep portion",
       "Saturation loss on the upper plateau",
@@ -636,7 +636,7 @@
     "lessonId": "chem-affinity",
     "topic": "Local oxygen unloading",
     "level": "Application",
-    "stem": "Working muscle is warmer, more acidic and has higher PCO₂ than resting muscle. Compare blood equilibrated with each environment at the same intermediate PO₂. Which pattern should the working muscle favor?",
+    "stem": "Working muscle is warmer and more acidic than resting muscle and has a higher PCO₂. At the same intermediate PO₂, how do the in vivo P50 and oxygen saturation of blood in working muscle compare with those in resting muscle?",
     "options": [
       "Higher in vivo P50 and lower saturation",
       "Lower in vivo P50 and higher saturation",
@@ -666,7 +666,7 @@
     "lessonId": "chem-affinity",
     "topic": "Standardized oxygen affinity",
     "level": "Application",
-    "stem": "A febrile patient has an elevated in vivo P50. When the same blood is evaluated at 37 °C, pH 7.40 and PCO₂ 40 mm Hg, its standard P50 is within range. Which interpretation best fits?",
+    "stem": "A febrile patient has an elevated in vivo P50. When the same blood is evaluated at 37 °C, pH 7.40 and PCO₂ 40 mm Hg, its standard P50 is within range. What explains the difference between the in vivo and standard P50 values?",
     "options": [
       "The patient’s conditions favor a reversible right shift",
       "A persistent high-affinity globin variant is established",
@@ -730,7 +730,7 @@
     "lessonId": "chem-affinity",
     "topic": "Reading a saturation series",
     "level": "Challenge",
-    "stem": "A laboratory compares two curves under identical standard conditions. Which statement correctly describes the measurements?",
+    "stem": "Two oxygen dissociation curves were measured under the same standard conditions. How do their P50 values compare?",
     "options": [
       "A reaches half saturation at 8 mm Hg less than B",
       "B reaches half saturation at 8 mm Hg less than A",
@@ -808,7 +808,7 @@
     "lessonId": "chem-newborn",
     "topic": "Bilirubin measurements",
     "level": "Foundation",
-    "stem": "A 38-week newborn has both a transcutaneous reading and fractionated serum bilirubin results. Which value is the definitive measurement for comparison with the AAP phototherapy threshold?",
+    "stem": "An infant born at 38 weeks of gestation has both transcutaneous and fractionated serum bilirubin results. Which value is the definitive measurement for comparison with the AAP phototherapy threshold?",
     "options": [
       "Total serum bilirubin",
       "Direct serum bilirubin",
@@ -838,7 +838,7 @@
     "lessonId": "chem-newborn",
     "topic": "Time-dependent interpretation",
     "level": "Foundation",
-    "stem": "A bilirubin result for a newborn is sent to an age-specific decision support system. Gestational age and clinical risk factors are present. Which additional time interval identifies the correct position along the horizontal axis of the AAP threshold chart?",
+    "stem": "A newborn’s bilirubin report includes gestational age and clinical risk factors. Which time interval determines the infant’s age on the horizontal axis of the AAP phototherapy chart?",
     "options": [
       "Birth to specimen collection",
       "Collection to specimen receipt",
@@ -868,7 +868,7 @@
     "lessonId": "chem-newborn",
     "topic": "Serum confirmation",
     "level": "Application",
-    "stem": "A 40-week newborn has not received phototherapy. The applicable phototherapy threshold at this age is supplied as 19.0 mg/dL. The screening TcB is 15.2 mg/dL. Which AAP criterion for serum confirmation is met?",
+    "stem": "An infant born at 40 weeks of gestation has had no phototherapy. The phototherapy threshold at the time of screening is 19.0 mg/dL. The screening TcB is 15.2 mg/dL. Which AAP criterion for serum confirmation is met?",
     "options": [
       "The absolute TcB criterion alone",
       "The proximity criterion alone",
@@ -898,7 +898,7 @@
     "lessonId": "chem-newborn",
     "topic": "Early bilirubin slope",
     "level": "Application",
-    "stem": "An infant born at 37 weeks has two serum bilirubin results before 24 hours of age. Which rate and inference are best supported?",
+    "stem": "An infant born at 37 weeks has two serum bilirubin results before 24 hours of age. How rapidly is bilirubin rising, and what does this rate suggest?",
     "options": [
       "0.35 mg/dL per hour, suggesting possible hemolysis",
       "0.28 mg/dL per hour, below the early criterion",
@@ -942,7 +942,7 @@
     "lessonId": "chem-newborn",
     "topic": "Prematurity and risk curves",
     "level": "Application",
-    "stem": "The bilirubin review software assigns a 36-week infant to a curve for 36 weeks with additional neurotoxicity risks solely because gestational age is under 38 weeks. No other such risk has been identified. Which correction follows the AAP clarification?",
+    "stem": "For an infant born at 36 weeks, software selects the 36-week bilirubin curve for infants with additional neurotoxicity risk factors. Gestational age under 38 weeks is the only risk identified. Which curve should be used according to the AAP clarification?",
     "options": [
       "Use the 36-week curve without extra risk factors",
       "Use the 38-week curve with extra risk factors",
@@ -972,7 +972,7 @@
     "lessonId": "chem-newborn",
     "topic": "Prolonged jaundice",
     "level": "Challenge",
-    "stem": "A three-week-old infant remains jaundiced. Repeat serum testing shows total bilirubin 12.0 mg/dL and direct bilirubin 1.8 mg/dL. Which interpretation best addresses the direct component?",
+    "stem": "A three-week-old infant remains jaundiced. Repeat serum testing shows total bilirubin 12.0 mg/dL and direct bilirubin 1.8 mg/dL. How should the direct bilirubin concentration be interpreted?",
     "options": [
       "The 15% fraction still warrants assessment",
       "The 15% fraction excludes cholestasis",
@@ -1002,7 +1002,7 @@
     "lessonId": "chem-newborn",
     "topic": "Timing across the first day",
     "level": "Challenge",
-    "stem": "A 39-week infant’s TSB was 5.0 mg/dL at 18 hours and 8.0 mg/dL at 30 hours. A reviewer wants to establish the rate in each of the two six-hour periods separated by 24 hours of age. What do these data establish?",
+    "stem": "An infant born at 39 weeks has a total serum bilirubin of 5.0 mg/dL at 18 hours of age and 8.0 mg/dL at 30 hours. What can these measurements establish about the rate of rise before and after 24 hours of age?",
     "options": [
       "An average of 0.25 mg/dL per hour across both periods",
       "An early rate of exactly 0.25 mg/dL per hour",
@@ -1032,7 +1032,7 @@
     "lessonId": "chem-newborn",
     "topic": "Light-sensitive bilirubin fractions",
     "level": "Challenge",
-    "stem": "A newborn’s serum is split into two aliquots. A protected aliquot and an aliquot left in room light are measured together using a bilirubin oxidase method sensitive to bilirubin photoisomers. Only the exposed sample shows a reproducible increase in direct bilirubin. What best explains this?",
+    "stem": "A newborn’s serum is split into two aliquots. A protected aliquot and an aliquot left in room light are measured together using a bilirubin oxidase method sensitive to bilirubin photoisomers. Only the exposed sample shows a reproducible increase in direct bilirubin. What accounts for the higher direct bilirubin in the exposed aliquot?",
     "options": [
       "A light-induced change in assay-reactive bilirubin forms",
       "A change in bilirubin synthesis between collections",
@@ -1122,7 +1122,7 @@
     "lessonId": "chem-tubular",
     "topic": "Multiple tubular losses",
     "level": "Application",
-    "stem": "A child has persistent normal-gap metabolic acidosis. The laboratory confirms urinary glucose with plasma glucose 86 mg/dL (4.8 mmol/L), inappropriate urinary phosphate loss during hypophosphatemia and generalized aminoaciduria. Which process best unifies the results?",
+    "stem": "A child has persistent normal-gap metabolic acidosis. Urine testing shows glycosuria despite a plasma glucose of 86 mg/dL (4.8 mmol/L), phosphate wasting despite hypophosphatemia and generalized aminoaciduria. Which renal defect accounts for these urinary losses?",
     "options": [
       "Generalized proximal tubular dysfunction",
       "Isolated distal hydrogen secretion failure",
@@ -1260,7 +1260,7 @@
     "lessonId": "chem-tubular",
     "topic": "Fractional bicarbonate excretion",
     "level": "Challenge",
-    "stem": "A completed bicarbonate-loading study uses a fractional bicarbonate excretion above 15% to support a proximal defect. Calculate 100 × (urine bicarbonate × plasma creatinine) ÷ (plasma bicarbonate × urine creatinine). Which result and interpretation fit?",
+    "stem": "A completed bicarbonate-loading study uses a fractional bicarbonate excretion above 15% to support a proximal defect. Calculate 100 × (urine bicarbonate × plasma creatinine) ÷ (plasma bicarbonate × urine creatinine). What is the fractional bicarbonate excretion, and how does it compare with the study threshold?",
     "options": [
       "20%, above the study threshold",
       "2%, below the study threshold",
@@ -1303,7 +1303,7 @@
     "lessonId": "chem-tubular",
     "topic": "An evolving urine pH",
     "level": "Challenge",
-    "stem": "An adult with a proximal bicarbonate transport defect has preserved distal acidification. Which mechanism explains why urine pH falls as the plasma bicarbonate concentration settles at a lower level?",
+    "stem": "An adult with a proximal bicarbonate transport defect has preserved distal acidification. Why does the urine pH fall as plasma bicarbonate stabilizes at a lower concentration?",
     "options": [
       "The filtered load falls below the reduced reabsorptive threshold",
       "The filtered bicarbonate load rises as plasma bicarbonate falls",

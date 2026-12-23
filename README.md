@@ -6,7 +6,7 @@ A React desktop app for ASCP and AMT medical laboratory scientist exam prep. Cho
 
 ## Download and install
 
-Choose your computer below. The downloads are public and work without a GitHub account. Each download includes the whole app, all lessons and all questions. No terminal, development tools or separate account are needed to study.
+Choose your computer below. The downloads are public and work without a GitHub account. Each standard download includes the public curriculum of 140 lessons and 1,814 cases. Personal libraries and progress stay on the learner’s device. No terminal, development tools or separate account are needed to study.
 
 | Download | Install |
 | --- | --- |
@@ -24,7 +24,9 @@ These builds are unsigned on Windows and ad hoc signed without Apple notarizatio
 
 **Upgrading from 0.3.0 or earlier?** Finish any timed session, choose **Progress → Export progress**, then quit Fieldbook. [Download the current app](#download-and-install) once. On Windows, run Setup again under the same account. On Mac, replace the older app in Applications. Reopen Fieldbook and check **Progress**. You can keep your existing profile without uninstalling.
 
-**From 0.4.0 onward**, Fieldbook checks GitHub when you open it. When a release is available, choose **What’s new** on Study to review the changes. **Update and restart** verifies the download, saves a backup and reopens the app. **Later** lets you keep working. Installation waits until a timed session ends.
+**Standard releases from 0.4.0 onward** check GitHub when you open the app. When a release is available, choose **What’s new** on Study to review the changes. **Update and restart** verifies the download, saves a backup and reopens the app. **Later** lets you keep working. Installation waits until a timed session ends.
+
+Local previews and portable builds need manual replacement. The standard Mac ZIP supports in-app updates. The separately named portable ZIP uses its own profile.
 
 For a manual check, use **Check for updates** at the bottom of Study or in the **Help** menu. Press **Alt** on Windows to reveal the menu bar. You can still study without a connection.
 
@@ -50,7 +52,7 @@ For a manual check, use **Check for updates** at the bottom of Study or in the *
 
 Open **Study → Start practice** to begin with Chemistry, Hematology and Blood banking. Select any combination of sections or **Select all**. The credential button at the top right lets you switch between ASCP and AMT, set an optional exam date and turn on **Hide choices until I’m ready**.
 
-For a narrower session, use **Choose topics**. Try **Acid–base disorders**, **CBC accuracy and red cell indices** and **Antibody identification panels**. That gives you three lessons and 35 regular practice cases. Search one at a time, check **Selected**, then choose **Use 3 topics**. **To revisit** narrows the list to concepts that need work. **Use whole sections** brings back your previous mix.
+To focus your practice, open **Choose topics**. Expand a subject, choose **Select group** or pick individual topics across 33 groups. Try **Acid–base disorders**, **CBC accuracy and red cell indices** and **Antibody identification panels**. That gives you three lessons and 35 regular practice cases. Search one at a time, check **Selected**, then choose **Use 3 topics**. **To revisit** narrows the list to concepts that need work. **Use whole sections** brings back your previous mix.
 
 | Choose topics across sections | Open any lesson or start focused practice |
 | --- | --- |
@@ -68,7 +70,7 @@ While practicing, choose **Add lessons** or open **Reading list → Add lessons*
 
 ### 3. Learn a concept, then try it
 
-Choose **Start with a lesson** in Study or search **Library → Lessons**. The [lesson index](docs/lessons.md) lists every objective and its case count. Each lesson explains the concepts, shows a worked example and walks through the reasoning in a second case. A recall prompt gives you a chance to explain the key idea before revealing the answer. **Mark as read** records reading separately from question performance.
+Choose **Start with a lesson** in Study or search **Library → Lessons**. The [lesson index](docs/lessons.md) lists every objective and its case count. Each lesson explains the concepts, shows a worked example and walks through the reasoning in a second case. A recall prompt gives you a chance to explain the key idea before revealing the answer. **Mark as read** records reading separately from question performance. Choose **Exit lesson** or press Escape to return without marking the lesson read. **End lesson practice** keeps checked answers and asks before discarding an unchecked choice.
 
 | Search all 140 lessons | Follow your chosen order |
 | --- | --- |
@@ -149,6 +151,14 @@ The app contains 140 lessons with 280 worked examples and 1,814 original four-ch
 The three ASCP practice forms each use 100 cases and 150 minutes. The AMT form uses 210 cases, 210 minutes and a separate nine-area breakdown. See [exam guide mapping and limits](docs/exam-guides.md) and [learning design and evidence](docs/learning.md).
 
 **Scope.** This is independent educational software. Clinical and item-level editorial review is pending. Adaptive practice uses transparent rules and author-assigned difficulty. Scores cannot predict certification results. The material does not provide medical advice or replace supervised microscopy, hands-on training, institutional procedures or official exam information.
+
+## Study materials on this device
+
+The public app works immediately. If you already have an authorized encrypted library, choose **Progress → Import library**, enter its password and choose the `.mlsbooks` file. Review the counts before choosing **Use library and reload**. The standard app remembers the key for your OS account. System authorization can still appear after an update. **Export library** creates a separate encrypted file and leaves out original PDFs unless you select them.
+
+A configured desktop copy uses the local library automatically in Study, lessons and timed practice. Select your subject and start as usual. Images appear with their questions or explanations. Click an image to enlarge it. Progress exports omit the source files, question text and images. Restore the same library before moving progress with local questions to another device.
+
+The [storage design and tests](docs/private-library.md#how-the-transfer-works) show how Brotli compression, authenticated encryption and offline figure rendering work together. No private library ships with the app. See the [content and wording specification](docs/content-revamp.md) and [private library guide](docs/private-library.md).
 
 ## Develop locally
 

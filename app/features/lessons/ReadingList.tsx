@@ -32,7 +32,7 @@ export function ReadingList({
   place: 'home' | 'practice' | 'reader'
   currentLesson?: string
 }) {
-  const { profile, update, learn } = useApp()
+  const { profile, update, learn, temporary } = useApp()
   const [view, show] = useState<'pick' | 'list'>()
   const { list, completed, next } = readingProgress(profile)
   const count = list.length
@@ -184,7 +184,9 @@ export function ReadingList({
               ))}
             </ol>
             <div className="row spread list-footer">
-              <small>Changes save automatically.</small>
+              <small>
+                {temporary ? 'Export progress to keep these changes.' : 'Changes save automatically.'}
+              </small>
               <button className="primary" onClick={close}>
                 {place === 'practice' ? 'Back to question' : 'Done'}
               </button>

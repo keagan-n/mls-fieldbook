@@ -1,3 +1,4 @@
+import { StudyImages } from '../books/StudyImages'
 import { useEffect, useRef } from 'react'
 import { Checked, Notebook, Book } from '../../components/Icons'
 import { Sources } from '../../components/Common'
@@ -6,7 +7,7 @@ import { getCase, lessonMap } from '../../core/library'
 import { type Item } from '../../core/profile'
 
 function Notes({ id }: { id: string }) {
-  const { profile, update } = useApp()
+  const { profile, update, temporary } = useApp()
   const { reason = '', rule = '' } = profile.notes[id] || {}
   function edit(reason: string, rule: string) {
     update((prev) => ({ ...prev, notes: { ...prev.notes, [id]: { reason, rule } } }))
@@ -38,12 +39,21 @@ function Notes({ id }: { id: string }) {
         What will you check next time?
         <textarea
           maxLength={700}
+          onFocus={(e) => {
+            const el = e.currentTarget
+            if (el.getBoundingClientRect().bottom > window.innerHeight - 110)
+              el.scrollIntoView({ block: 'center' })
+          }}
           value={rule}
           placeholder="Write a rule in your own words. Avoid personal or patient information."
           onChange={(e) => edit(reason, e.target.value)}
         />
       </label>
-      <small>Saved on this device under Review.</small>
+      <small>
+        {temporary
+          ? 'Temporary note. Export your progress before closing.'
+          : 'Saved on this device under Review.'}
+      </small>
     </details>
   )
 }
@@ -65,13 +75,16 @@ export function Explanation({ item, link = false }: { item: Item; link?: boolean
           </strong>
           {n === 0 && <small>Correct answer{right ? ' · Your choice' : ''}</small>}
           {n === pick && !right && <small>Your choice</small>}
-          <p>{q.why[n]}</p>
+          {q.why[n] && <p>{q.why[n]}</p>}
         </div>
       ))}
       <details className="reveal">
-        <summary>Sources and case ID · {q.id}</summary>
-        <Sources links={q.sources} />
+        <summary>
+          {q.sources.length ? 'Sources and case ID' : 'Case ID'} · {q.id}
+        </summary>
+        {q.sources.length ? <Sources links={q.sources} /> : <p>{q.topic}</p>}
       </details>
+      {q.reviewImages && <StudyImages images={q.reviewImages} />}
       <Notes id={q.id} />
       {link && (
         <button className="text" onClick={() => learn(q.lessonId)}>
@@ -115,30 +128,36 @@ export function QuickFeedback({ item }: { item: Item }) {
           )}
         </h3>
         <p>{q.why[0]}</p>
-        {choice !== 0 && (
+        {choice !== 0 && q.why[choice] && (
           <p>
             <strong className="no">Your answer</strong> · {q.why[choice]}
           </p>
         )}
         {(item.unsure || choice !== 0) && <small>Marked for review</small>}
       </div>
-      <details className="reveal">
-        <summary>Why the other choices don’t fit</summary>
-        {item.order
-          .filter((n) => n !== 0 && n !== choice)
-          .map((n) => (
-            <div key={n} className="why">
-              <strong>
-                {'ABCD'[item.order.indexOf(n)]}. {q.options[n]}
-              </strong>
-              <p>{q.why[n]}</p>
-            </div>
-          ))}
-      </details>
+      {q.reviewImages && <StudyImages images={q.reviewImages} />}
+      {q.why.slice(1).some(Boolean) && (
+        <details className="reveal">
+          <summary>Why the other choices don’t fit</summary>
+          {item.order
+            .filter((n) => n !== 0 && n !== choice)
+            .map((n) => (
+              <div key={n} className="why">
+                <strong>
+                  {'ABCD'[item.order.indexOf(n)]}. {q.options[n]}
+                </strong>
+                {q.why[n] && <p>{q.why[n]}</p>}
+              </div>
+            ))}
+        </details>
+      )}
       <Notes id={item.id} />
+
       <details className="reveal">
-        <summary>Sources and case ID · {q.id}</summary>
-        <Sources links={q.sources} />
+        <summary>
+          {q.sources.length ? 'Sources and case ID' : 'Case ID'} · {q.id}
+        </summary>
+        {q.sources.length ? <Sources links={q.sources} /> : <p>{q.topic}</p>}
       </details>
     </div>
   )

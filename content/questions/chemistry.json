@@ -3,7 +3,7 @@
     "id": "C01",
     "area": "Chemistry",
     "topic": "Lipoproteins",
-    "stem": "LDL-C was withheld at both visits. What is the relative change in non-HDL-C from baseline?",
+    "stem": "The laboratory did not report LDL-C at either visit. By what percentage did non-HDL-C change from baseline?",
     "options": [
       "20% decrease",
       "25% decrease",
@@ -53,7 +53,7 @@
     "id": "C02",
     "area": "Chemistry",
     "topic": "Glycated hemoglobin",
-    "stem": "A patient with HbS trait is recovering from acute blood loss with marked reticulocytosis. Two methods documented to tolerate HbS trait report similar HbA1c results, both below the value expected from sustained glucose monitoring. What best explains the agreement?",
+    "stem": "A patient with HbS trait has marked reticulocytosis during recovery from acute blood loss. Two assays with no known interference from HbS trait give similar HbA1c results. Why are both lower than glucose monitoring would predict?",
     "options": [
       "Younger circulating cells have had less time to accumulate glycation.",
       "The two assays must share an HbS-specific positive bias.",
@@ -82,7 +82,7 @@
     "id": "C03",
     "area": "Chemistry",
     "topic": "Renal function",
-    "stem": "Two stable adults each have a reported eGFR of 60 mL/min/1.73 m². Their body surface areas are 1.30 and 2.25 m², respectively. What are their approximate unindexed estimates in mL/min, in the same order?",
+    "stem": "Two stable adults have body surface areas of 1.30 and 2.25 m². Each has an eGFR of 60 mL/min/1.73 m². What are their approximate GFRs in mL/min, respectively?",
     "options": [
       "45 and 78",
       "80 and 46",
@@ -107,7 +107,7 @@
     "id": "C04",
     "area": "Chemistry",
     "topic": "Acid–base balance",
-    "stem": "An arterial specimen from a patient with a newly elevated anion gap gives the following results. Use Winter’s formula with a ±2 mm Hg interval (about ±0.27 kPa). Which interpretation fits?",
+    "stem": "A patient has a newly elevated anion gap. Using Winter’s formula with a range of ±2 mm Hg (about ±0.27 kPa), which acid–base disorder do the arterial blood gases indicate?",
     "options": [
       "Metabolic acidosis with additional respiratory alkalosis",
       "Metabolic acidosis with appropriate compensation",
@@ -150,7 +150,7 @@
     "id": "C05",
     "area": "Chemistry",
     "topic": "Cardiac markers",
-    "stem": "A high-sensitivity troponin assay has an applicable 99th percentile of 18 ng/L. The serial changes exceed analytical variation. No information about ischemia is available. What can the laboratory conclude?",
+    "stem": "The 99th percentile upper reference limit for a high-sensitivity troponin assay is 18 ng/L. Serial changes exceed analytical variation. Without information about ischemia, what do these results establish?",
     "options": [
       "Acute myocardial injury, with mechanism undetermined",
       "Chronic stable injury because the final value remains high",
@@ -198,7 +198,7 @@
     "id": "C06",
     "area": "Chemistry",
     "topic": "Liver enzymes",
-    "stem": "Bilirubin is four times its upper limit. The lab classifies R values between 2 and 5 as mixed. Which result should its R-value calculator return?",
+    "stem": "Bilirubin is four times the upper reference limit. The laboratory classifies an R value between 2 and 5 as a mixed pattern. What are the R value and pattern of liver injury?",
     "options": [
       "3, mixed",
       "1, cholestatic",
@@ -240,12 +240,12 @@
     "id": "C07",
     "area": "Chemistry",
     "topic": "Therapeutic drug monitoring",
-    "stem": "The lab lists a free phenytoin target of 1.0–2.0 µg/mL (4.0–7.9 µmol/L) and an expected free fraction of 8–14%. Which comment fits this steady-state trough?",
+    "stem": "The laboratory’s target free phenytoin concentration is 1.0–2.0 µg/mL (4.0–7.9 µmol/L) and its expected free fraction is 8–14%. How do the free fraction and concentration in this steady-state trough specimen compare with these ranges?",
     "options": [
-      "Free fraction elevated, free concentration in target",
+      "Free fraction elevated, free concentration within target",
       "Free fraction elevated, free concentration above target",
       "Free fraction in range, free concentration below target",
-      "Free fraction low, free concentration in target"
+      "Free fraction low, free concentration within target"
     ],
     "why": [
       "1.6/8.0 × 100 = 20%, above 14%. The measured 1.6 µg/mL still falls inside the free concentration target.",
@@ -283,7 +283,7 @@
     "id": "C08",
     "area": "Chemistry",
     "topic": "Thyroid assays",
-    "stem": "A high-dose biotin user has serum tested by two susceptible streptavidin–biotin assays. TSH uses a sandwich design and free T4 a competitive design. In both, excess biotin reduces capture of the labeled complex. How should results change when the same serum is retested on comparable unaffected assays?",
+    "stem": "A patient taking high-dose biotin has TSH measured by a sandwich assay and free T4 by a competitive assay. Excess biotin reduces capture of the labeled complex in both streptavidin–biotin assays. How should results change on retesting the same serum with comparable unaffected assays?",
     "options": [
       "TSH increased and free T4 decreased",
       "TSH decreased and free T4 increased",
@@ -312,7 +312,7 @@
     "id": "C09",
     "area": "Chemistry",
     "topic": "Heme synthesis",
-    "stem": "Two random urine specimens for porphobilinogen are frozen promptly. Specimen X travels shielded from light in an amber container. Specimen Y travels in a clear tube exposed to light for hours. Which assessment is justified?",
+    "stem": "Two random urine specimens for porphobilinogen are frozen promptly. During transport, an amber container protects X from light, while a clear tube leaves Y exposed for hours. How might this affect the results?",
     "options": [
       "X is appropriately protected. Degradation could bias Y low.",
       "Both meet requirements because freezing replaces light protection.",
@@ -337,7 +337,7 @@
     "id": "C10",
     "area": "Chemistry",
     "topic": "Ammonia handling",
-    "stem": "A laboratory uses a plasma ammonia method that requires continuous cooling from collection to analysis. Which record meets that requirement? All samples arrived in the correct tube within the allowed time.",
+    "stem": "The plasma ammonia method requires continuous cooling from collection through analysis. All specimens arrived in the correct tube within the allowable time. Which handling record meets the cooling requirement?",
     "options": [
       "Immediate ice, refrigerated centrifugation, plasma held on ice",
       "Immediate ice, ambient centrifugation, plasma held on ice",
@@ -416,7 +416,7 @@
     "id": "C13",
     "area": "Chemistry",
     "topic": "Ketoacidosis monitoring",
-    "stem": "During treatment of ketoacidosis, plasma β-hydroxybutyrate falls from 6.1 to 1.2 mmol/L while urine nitroprusside changes from 1+ to 3+. What best accounts for the apparent reversal?",
+    "stem": "During treatment of ketoacidosis, plasma β-hydroxybutyrate falls from 6.1 to 1.2 mmol/L. Why does the urine nitroprusside reaction increase from 1+ to 3+?",
     "options": [
       "Oxidation of β-hydroxybutyrate to acetoacetate",
       "Direct measurement of β-hydroxybutyrate by the strip",
@@ -441,7 +441,7 @@
     "id": "C14",
     "area": "Chemistry",
     "topic": "Metabolic recovery",
-    "stem": "An adult recovering from diabetic ketoacidosis still has positive urine ketones. Which interpretation of the current results follows the 2024 consensus?",
+    "stem": "An adult recovering from diabetic ketoacidosis still has positive urine ketones. How do these results compare with the 2024 consensus criteria for resolution?",
     "options": [
       "Biochemical resolution criteria are met",
       "Bicarbonate must also reach 18 mmol/L",
@@ -492,7 +492,7 @@
     "id": "C15",
     "area": "Chemistry",
     "topic": "Hypoglycemia investigation",
-    "stem": "During a spontaneous episode of hypoglycemia an adult has high insulin, high C-peptide and suppressed ketones. The patient has access to a relative’s glipizide. Which additional test on a retained sample from the episode would most directly distinguish medication exposure from an insulin-secreting tumor?",
+    "stem": "During spontaneous hypoglycemia, an adult has high insulin and C-peptide levels and suppressed ketones. The patient has access to a relative’s glipizide. Which test on a sample retained from the episode best distinguishes drug exposure from an insulin-secreting tumor?",
     "options": [
       "A hypoglycemic-agent screen that covers glipizide",
       "A repeat C-peptide on a different platform",
@@ -517,7 +517,7 @@
     "id": "C16",
     "area": "Chemistry",
     "topic": "Atherogenic particles",
-    "stem": "Two fasting patients have similar LDL cholesterol. The patient with higher triglycerides has much higher apolipoprotein B. What explains this discordance?",
+    "stem": "Two fasting patients have similar LDL cholesterol levels. Why might the patient with higher triglycerides have much higher apolipoprotein B?",
     "options": [
       "More circulating apoB-containing particles despite similar LDL cholesterol mass",
       "More HDL particles each containing apoB",
@@ -542,9 +542,9 @@
     "id": "C17",
     "area": "Chemistry",
     "topic": "LDL reporting",
-    "stem": "Both LDL equations in a laboratory are validated only through triglycerides of 800 mg/dL (9.0 mmol/L). Both measured cholesterol results meet method-specific lipemia limits. What can the lab report without extrapolating?",
+    "stem": "The laboratory has validated both LDL cholesterol equations for triglycerides up to 800 mg/dL (9.0 mmol/L). Both measured cholesterol results meet method-specific lipemia limits. Which result can be reported without extrapolation?",
     "options": [
-      "Non-HDL cholesterol 280 mg/dL and a withheld calculated LDL",
+      "Non-HDL cholesterol of 280 mg/dL, with calculated LDL withheld",
       "Friedewald LDL cholesterol 88 mg/dL",
       "An extended Martin–Hopkins LDL because the sample was fasting",
       "Sampson LDL with triglycerides entered as 800 mg/dL"
@@ -589,7 +589,7 @@
     "id": "C18",
     "area": "Chemistry",
     "topic": "Osmolality gap",
-    "stem": "Measured osmolality is 330 mOsm/kg. The laboratory calculates 299 mOsm/kg before accounting for ethanol. Ethanol is 95 mg/dL (20.6 mmol/L). Using its specified ethanol contribution of mg/dL divided by 3.8, what residual gap remains?",
+    "stem": "Measured osmolality is 330 mOsm/kg and calculated osmolality excluding ethanol is 299 mOsm/kg. Ethanol is 95 mg/dL (20.6 mmol/L). What is the residual osmolality gap? Use ethanol in mg/dL divided by 3.8 for its contribution.",
     "options": [
       "6 mOsm/kg",
       "31 mOsm/kg",
@@ -669,7 +669,7 @@
     "id": "C20",
     "area": "Chemistry",
     "topic": "Mixed metabolic disorders",
-    "stem": "A patient with persistent vomiting has normal albumin. Baseline anion gap is 12 mmol/L without potassium and baseline bicarbonate is 24 mmol/L. What does the delta analysis suggest?",
+    "stem": "A patient with persistent vomiting has normal albumin. The baseline anion gap excluding potassium was 12 mmol/L and bicarbonate was 24 mmol/L. Which acid–base disorders do the changes in anion gap and bicarbonate suggest?",
     "options": [
       "High-gap acidosis plus metabolic alkalosis",
       "Isolated high-gap acidosis",
@@ -712,7 +712,7 @@
     "id": "C21",
     "area": "Chemistry",
     "topic": "Parathyroid feedback",
-    "stem": "Repeated ionized calcium is high, kidney function is preserved and intact PTH is near the upper end of its reference interval. Which branch of a calcium workup best fits?",
+    "stem": "Repeated tests show high ionized calcium and intact PTH near the upper reference limit. Kidney function is normal. How should the PTH result be interpreted?",
     "options": [
       "Investigate PTH-dependent hypercalcemia",
       "Exclude parathyroid disease because PTH is in range",
@@ -737,7 +737,7 @@
     "id": "C22",
     "area": "Chemistry",
     "topic": "Vitamin D metabolism",
-    "stem": "A patient with suspected granulomatous disease has elevated calcium, suppressed PTH and ordinary 25-hydroxyvitamin D. Which measurement evaluates increased production of the active vitamin D metabolite?",
+    "stem": "A patient with suspected granulomatous disease has high calcium, suppressed PTH and normal 25-hydroxyvitamin D. Which test assesses increased production of the active vitamin D metabolite?",
     "options": [
       "1,25-dihydroxyvitamin D",
       "Repeat total 25-hydroxyvitamin D alone",
@@ -762,7 +762,7 @@
     "id": "C23",
     "area": "Chemistry",
     "topic": "Pituitary thyroid axis",
-    "stem": "After pituitary surgery, a stable outpatient has repeatedly low free T4 and a TSH midway through its reference interval. Assay interference has been excluded. Which laboratory rule risks overlooking this pattern?",
+    "stem": "After pituitary surgery, a stable outpatient repeatedly has low free T4 and a TSH near the midpoint of its reference interval. Assay interference has been excluded. Which testing strategy could miss this abnormality?",
     "options": [
       "Measuring free T4 only when TSH is outside its interval",
       "Ordering free T4 together with TSH after pituitary surgery",
@@ -787,7 +787,7 @@
     "id": "C24",
     "area": "Chemistry",
     "topic": "Aldosterone screening",
-    "stem": "A patient with resistant hypertension has potassium 2.8 mmol/L, suppressed renin and an aldosterone concentration just below the laboratory’s positive screening threshold. What limitation belongs in the interpretation?",
+    "stem": "A patient with resistant hypertension has a potassium level of 2.8 mmol/L, suppressed renin and aldosterone just below the laboratory’s positive screening threshold. How might the potassium level affect the screen?",
     "options": [
       "Hypokalemia may suppress aldosterone and mask a positive screen",
       "Low potassium inevitably raises aldosterone into the positive range",
@@ -812,7 +812,7 @@
     "id": "C25",
     "area": "Chemistry",
     "topic": "Hormone ratios",
-    "stem": "A patient takes a beta blocker. Using ng/dL and ng/mL/h, which aldosterone-to-renin ratio and potential medication effect should accompany review of this screen?",
+    "stem": "A patient takes a beta blocker. What is the aldosterone-to-renin ratio using aldosterone in ng/dL and plasma renin activity in ng/mL/h, and how might the drug affect it?",
     "options": [
       "60, potentially inflated by suppressed renin",
       "60, potentially depressed by suppressed renin",
@@ -855,9 +855,9 @@
     "id": "C26",
     "area": "Chemistry",
     "topic": "Cortisol testing",
-    "stem": "A patient with a regular nighttime sleep schedule undergoing evaluation for cortisol excess takes an anticonvulsant known to accelerate dexamethasone clearance. Which initial testing plan avoids this specific confounder?",
+    "stem": "A patient with a regular nighttime sleep schedule takes an anticonvulsant that accelerates dexamethasone clearance. Which initial test for cortisol excess avoids this drug effect?",
     "options": [
-      "Two late-night salivary cortisol collections on separate nights with a regular sleep schedule",
+      "Two late-night salivary cortisol collections on separate nights",
       "An overnight dexamethasone suppression test without drug assessment",
       "One random afternoon serum cortisol",
       "A single plasma ACTH as the screening endpoint"
@@ -881,7 +881,7 @@
     "id": "C27",
     "area": "Chemistry",
     "topic": "Prolactin immunoassay",
-    "stem": "MRI shows a very large sellar mass. A two-site prolactin assay yields only a modest elevation. Which procedure specifically tests for a falsely low concentration caused by extreme antigen excess?",
+    "stem": "MRI shows a very large sellar mass, but a two-site assay shows only a modest increase in prolactin. Which procedure checks for a falsely low result due to extreme antigen excess?",
     "options": [
       "Repeat with a validated high dilution and compare back-calculated values",
       "Repeat neat serum in duplicate",
@@ -931,7 +931,7 @@
     "id": "C29",
     "area": "Chemistry",
     "topic": "Gonadal feedback",
-    "stem": "A symptomatic adult man has low testosterone on two separate fasting morning specimens, normal sex hormone-binding globulin and clearly elevated LH and FSH. Where does the pattern localize the main defect?",
+    "stem": "A symptomatic adult man has low testosterone on two separate fasting morning specimens, normal sex hormone-binding globulin and clearly elevated LH and FSH. Where is the primary defect?",
     "options": [
       "Testes",
       "Hypothalamic gonadotropin-releasing hormone deficiency",
@@ -956,7 +956,7 @@
     "id": "C30",
     "area": "Chemistry",
     "topic": "Metanephrine collection",
-    "stem": "A patient walked briskly to the laboratory before a seated draw. Plasma normetanephrine is 1.2 times the upper limit derived from a supine reference population. Which repeat design best evaluates a possible physiologic elevation while retaining that reference limit?",
+    "stem": "A patient walked briskly to the laboratory and sat for blood collection. Plasma normetanephrine is 1.2 times the upper limit for a supine reference population. Which repeat collection best assesses the effects of posture and activity using that limit?",
     "options": [
       "Sample supine after 20 minutes of supine rest",
       "Sample seated after 20 minutes of seated rest",
@@ -981,7 +981,7 @@
     "id": "C31",
     "area": "Chemistry",
     "topic": "Filtration markers",
-    "stem": "A patient loses substantial muscle mass during rehabilitation. Serum creatinine falls from 1.0 to 0.6 mg/dL (88 to 53 µmol/L), and creatinine-based eGFR rises. Which conclusion is most defensible before interpreting the change as recovery?",
+    "stem": "During rehabilitation, a patient loses substantial muscle mass. Serum creatinine falls from 1.0 to 0.6 mg/dL (88 to 53 µmol/L). How could muscle loss explain the rise in creatinine-based eGFR?",
     "options": [
       "Reduced creatinine production could mimic improved filtration",
       "The change proves a proportional increase in measured GFR",
@@ -1010,10 +1010,10 @@
     "id": "C32",
     "area": "Chemistry",
     "topic": "Kidney function estimates",
-    "stem": "A stable adult has a creatinine-based eGFR close to an important decision threshold. Standardized creatinine and cystatin C are available without obvious nonrenal confounders. Which routine estimate offers better accuracy on average?",
+    "stem": "A stable adult’s creatinine-based eGFR is near a decision threshold. Standardized creatinine and cystatin C results are available, with no apparent nonrenal bias in either. Which routine estimate is most accurate on average?",
     "options": [
       "2021 CKD-EPI creatinine–cystatin C equation",
-      "Use the unweighted mean of two separately reported single-marker eGFR values",
+      "The unweighted mean of two single-marker eGFR estimates",
       "Creatinine alone reported with more decimal places",
       "The lower of the two single-marker estimates"
     ],
@@ -1035,7 +1035,7 @@
     "id": "C33",
     "area": "Chemistry",
     "topic": "Monoclonal proteins",
-    "stem": "Serum electrophoresis shows a narrow 0.6 g/dL (6 g/L) peak. The clinician requests the heavy-chain class and associated light-chain type. What directly characterizes this peak?",
+    "stem": "Serum electrophoresis shows a narrow 0.6 g/dL (6 g/L) peak. Which test identifies both the heavy-chain class and the light-chain type?",
     "options": [
       "Serum immunofixation electrophoresis",
       "Repeat densitometry of the peak",
@@ -1064,9 +1064,9 @@
     "id": "C34",
     "area": "Chemistry",
     "topic": "Free light chains",
-    "stem": "A patient with unexplained anemia, renal impairment and skeletal lesions has no distinct serum electrophoretic spike. Which addition most directly evaluates a clone secreting predominantly unbound immunoglobulin chains?",
+    "stem": "A patient with unexplained anemia, renal impairment and skeletal lesions has no distinct spike on serum electrophoresis. Which study would help detect a clone secreting mainly free light chains?",
     "options": [
-      "Quantify serum free κ and λ with their ratio",
+      "Measure serum free κ and λ light chains and calculate their ratio",
       "Calculate total protein minus albumin",
       "Repeat a routine albumin-selective urine strip",
       "Measure only total IgA, IgG and IgM"
@@ -1089,7 +1089,7 @@
     "id": "C35",
     "area": "Chemistry",
     "topic": "Enzyme source",
-    "stem": "A patient recovering from a fracture has isolated alkaline phosphatase elevation. Which additional routine enzyme result would support a concurrent hepatobiliary source rather than attributing everything to bone repair?",
+    "stem": "A patient recovering from a fracture has an isolated increase in alkaline phosphatase. Which additional enzyme result would support a hepatobiliary contribution?",
     "options": [
       "Elevated gamma-glutamyltransferase",
       "Elevated creatine kinase",
@@ -1114,7 +1114,7 @@
     "id": "C36",
     "area": "Chemistry",
     "topic": "Hepatic synthesis",
-    "stem": "Within 24 hours of severe acute hepatic injury, ALT rises sharply and PT lengthens while albumin stays normal. Anticoagulants and vitamin K deficiency have been excluded. Why can this pattern occur?",
+    "stem": "Within 24 hours of severe acute liver injury, ALT rises sharply and PT lengthens. Anticoagulant use and vitamin K deficiency have been excluded. Why can albumin remain normal despite the prolonged PT?",
     "options": [
       "Shorter-lived clotting factors decline before circulating albumin",
       "ALT activity directly measures new albumin production",
@@ -1139,7 +1139,7 @@
     "id": "C37",
     "area": "Chemistry",
     "topic": "Bilirubin fractions",
-    "stem": "A patient has reticulocytosis and normal liver enzyme activities. Which interpretation best links the bilirubin fractions to the blood findings?",
+    "stem": "A patient has reticulocytosis and normal liver enzyme activities. What is the most likely explanation for the bilirubin pattern?",
     "options": [
       "Predominantly indirect bilirubin from increased heme turnover",
       "Predominantly direct bilirubin from impaired bile flow",
@@ -1190,7 +1190,7 @@
     "id": "C38",
     "area": "Chemistry",
     "topic": "Pancreatic injury",
-    "stem": "A patient presents with characteristic severe epigastric pain radiating to the back. Lipase is 285 U/L against an upper limit of 75 U/L. Amylase is normal and imaging is pending. Which assessment fits standard acute pancreatitis criteria?",
+    "stem": "A patient has severe epigastric pain radiating to the back. Lipase is 285 U/L (upper reference limit 75 U/L). Amylase is normal and imaging is pending. Which criteria for acute pancreatitis are met?",
     "options": [
       "Pain and lipase satisfy two diagnostic criteria",
       "Both enzymes must exceed three times their limits",
@@ -1215,7 +1215,7 @@
     "id": "C39",
     "area": "Chemistry",
     "topic": "Iron status",
-    "stem": "A patient has chronic inflammatory disease, microcytosis, low serum iron and a ferritin value within its reference interval. Which additional finding most directly supports superimposed iron deficiency when erythropoietic turnover is otherwise stable?",
+    "stem": "A patient with chronic inflammatory disease has microcytosis, low serum iron and ferritin within the reference interval. If erythropoietic turnover is otherwise stable, which finding best supports coexisting iron deficiency?",
     "options": [
       "Increased soluble transferrin receptor",
       "Increased C-reactive protein",
@@ -1240,7 +1240,7 @@
     "id": "C40",
     "area": "Chemistry",
     "topic": "Tumor marker interpretation",
-    "stem": "An oncology service follows a tumor marker that was elevated at diagnosis and fell during treatment. A screening program proposes using the same assay and cutoff for adults without symptoms. Which evidence addresses the additional question raised by population screening?",
+    "stem": "A tumor marker elevated at diagnosis fell during treatment. A program proposes using the same assay and cutoff to screen asymptomatic adults. What evidence is needed to evaluate this use?",
     "options": [
       "Performance in the intended screening population, including false positives and missed cancers",
       "Serial marker changes in patients with measurable disease receiving the same treatment",
@@ -1266,7 +1266,7 @@
     "id": "C41",
     "area": "Chemistry",
     "topic": "Toxic alcohol interference",
-    "stem": "During unexplained high-gap acidosis, simultaneous measurements give lactate 16 mmol/L on a susceptible blood-gas analyzer and 2 mmol/L on an unaffected laboratory platform. QC is acceptable. What specific concern does this discrepancy raise?",
+    "stem": "In a patient with unexplained high anion gap acidosis, simultaneous lactate results are 16 mmol/L on a blood gas analyzer and 2 mmol/L on a laboratory analyzer. Only the first method is susceptible to interference. Quality control results are acceptable. What could explain this discrepancy?",
     "options": [
       "Ethylene glycol metabolites reacting in the first assay",
       "Uniform accumulation of endogenous lactate alone",
@@ -1291,7 +1291,7 @@
     "id": "C42",
     "area": "Chemistry",
     "topic": "Acetaminophen timing",
-    "stem": "A reliably timed, single ingestion of immediate-release acetaminophen occurred at 13:15. A specimen collected at 15:45 contains 68 µg/mL (450 µmol/L). Which comment correctly addresses use of the standard acute ingestion nomogram?",
+    "stem": "A reliably timed, single ingestion of immediate-release acetaminophen occurred at 13:15. A specimen collected at 15:45 contains 68 µg/mL (450 µmol/L). How does the collection time affect use of the standard acute ingestion nomogram?",
     "options": [
       "The sample is early. The first eligible time is 17:15.",
       "Plot the result at the four-hour point as a conservative estimate.",
@@ -1320,7 +1320,7 @@
     "id": "C43",
     "area": "Chemistry",
     "topic": "Drug-screen coverage",
-    "stem": "An emergency panel reports a negative morphine-calibrated urine opiate screen. The assay insert documents negligible fentanyl cross-reactivity. Which follow-up directly addresses suspected fentanyl exposure?",
+    "stem": "An emergency urine opiate screen calibrated to morphine is negative. The assay insert lists negligible cross-reactivity with fentanyl. Which follow-up best addresses suspected fentanyl exposure?",
     "options": [
       "Order a validated fentanyl and norfentanyl assay",
       "Report all opioid exposure excluded",
@@ -1396,7 +1396,7 @@
     "id": "C45",
     "area": "Chemistry",
     "topic": "Dyshemoglobins",
-    "stem": "Several people develop headaches near an indoor generator. One has conventional pulse oximetry of 99% after leaving the building. Which laboratory approach best addresses the suspected exposure?",
+    "stem": "Several people develop headaches near an indoor generator. After leaving the building, one has an oxygen saturation of 99% by conventional pulse oximetry. Which laboratory test best assesses the suspected exposure?",
     "options": [
       "Blood carboxyhemoglobin by multiwavelength CO-oximetry, documenting elapsed time",
       "Use the pulse reading alone to exclude carbon monoxide",
@@ -1421,7 +1421,7 @@
     "id": "C46",
     "area": "Chemistry",
     "topic": "Vancomycin exposure",
-    "stem": "For a serious invasive MRSA infection, an estimated 24-hour vancomycin AUC is 510 mg·h/L and broth microdilution MIC is 1 mg/L. The trough is 12 mg/L. What follows from the 2020 consensus exposure target?",
+    "stem": "For a serious invasive MRSA infection, an estimated 24-hour vancomycin AUC is 510 mg·h/L and broth microdilution MIC is 1 mg/L. The trough is 12 mg/L. How does this exposure compare with the 2020 consensus target?",
     "options": [
       "The AUC meets the 400–600 target at the stated MIC",
       "Exposure is necessarily low because the trough is below 15 mg/L",
@@ -1446,7 +1446,7 @@
     "id": "C47",
     "area": "Chemistry",
     "topic": "Therapeutic antibodies",
-    "stem": "After digoxin-specific Fab treatment, total digoxin immunoreactivity rises sharply despite clinical improvement. Which measurement best evaluates the remaining unbound drug if laboratory assessment is needed?",
+    "stem": "After digoxin-specific Fab treatment, total digoxin immunoreactivity rises sharply despite clinical improvement. Which test best measures the remaining unbound drug?",
     "options": [
       "A validated free digoxin assay after separating antibody-bound drug",
       "Total digoxin interpreted against the pretreatment interval",
@@ -1471,7 +1471,7 @@
     "id": "C48",
     "area": "Chemistry",
     "topic": "Immunosuppressant monitoring",
-    "stem": "A transplant clinic requests a tacrolimus trough. Only separated plasma from a properly timed draw arrives. Why is the validated whole-blood method unsuitable for this aliquot?",
+    "stem": "A transplant clinic requests a tacrolimus trough but sends only plasma from a correctly timed collection. Why is plasma unsuitable for the validated whole-blood assay?",
     "options": [
       "Most circulating drug is associated with erythrocytes",
       "The assay target is an exclusively plasma-bound fraction",
@@ -1500,7 +1500,7 @@
     "id": "C49",
     "area": "Chemistry",
     "topic": "Lithium sampling",
-    "stem": "A clinic compares steady-state lithium results at a fixed 12-hour postdose interval. A patient takes the evening dose at 21:30 and is sampled at 05:30. How should the laboratory document this result for longitudinal comparison?",
+    "stem": "A clinic compares steady-state lithium levels 12 hours after dosing. A patient takes a dose at 21:30 and has blood drawn at 05:30 the next morning. How does the sampling interval compare with the clinic’s target?",
     "options": [
       "An 8-hour sample, four hours earlier than the clinic’s target",
       "A 12-hour result because collection occurred the next morning",
@@ -1525,7 +1525,7 @@
     "id": "C50",
     "area": "Chemistry",
     "topic": "Toxic alcohol time course",
-    "stem": "Following a suspected toxic alcohol exposure, the initially large osmolality gap decreases while the anion gap and acidemia worsen. No antidote has been given. Which mechanism explains the divergent trends?",
+    "stem": "After suspected toxic alcohol exposure, an initially large osmolality gap narrows as the anion gap rises and acidemia worsens. No antidote has been given. What explains these changes?",
     "options": [
       "Parent alcohol is converted into acidic metabolites",
       "A falling osmolality gap proves all toxic species have cleared",
@@ -1554,7 +1554,7 @@
     "id": "C51",
     "area": "Chemistry",
     "topic": "Phenylalanine metabolism",
-    "stem": "Confirmatory plasma testing after an abnormal newborn screen shows phenylalanine 720 µmol/L and tyrosine 40 µmol/L. Which ratio and impaired biochemical conversion merit investigation?",
+    "stem": "Confirmatory plasma testing after an abnormal newborn screen shows phenylalanine 720 µmol/L and tyrosine 40 µmol/L. What is the phenylalanine-to-tyrosine ratio, and which conversion may be impaired?",
     "options": [
       "18, phenylalanine to tyrosine",
       "18, tyrosine to phenylalanine",
@@ -1579,7 +1579,7 @@
     "id": "C52",
     "area": "Chemistry",
     "topic": "Branched-chain metabolism",
-    "stem": "An infant has increased leucine, isoleucine and valine. A second-tier method separates and confirms elevated alloisoleucine. Which biochemical defect best unifies the results?",
+    "stem": "An infant has increased leucine, isoleucine and valine. A second-tier method separates and confirms elevated alloisoleucine. Which metabolic defect best explains these findings?",
     "options": [
       "Branched-chain ketoacid dehydrogenase deficiency",
       "Phenylalanine hydroxylase deficiency",
@@ -1634,7 +1634,7 @@
     "id": "C54",
     "area": "Chemistry",
     "topic": "Erythrocyte porphyrins",
-    "stem": "A patient reports painful photosensitivity. Washed erythrocytes show a large increase in protoporphyrin with 97% in the metal-free fraction. Which biochemical defect best fits this fractionation pattern?",
+    "stem": "A patient has painful photosensitivity. Protoporphyrin is markedly elevated in washed erythrocytes, with 97% in the metal-free fraction. Which biochemical defect best explains this pattern?",
     "options": [
       "Reduced ferrochelatase activity",
       "Excess synthesis of protoporphyrin from an activating ALAS2 variant",
@@ -1707,7 +1707,7 @@
     "id": "C56",
     "area": "Chemistry",
     "topic": "Gas equilibration",
-    "stem": "An arterial specimen from a patient receiving high inspired oxygen initially has PaO₂ near 320 mm Hg (42.7 kPa). A large room-air bubble remains in the syringe during agitation at sea level. With prolonged equilibration, what directional bias is expected?",
+    "stem": "An arterial specimen from a patient receiving high inspired oxygen initially has PaO₂ near 320 mm Hg (42.7 kPa). A large room-air bubble remains in the syringe during agitation at sea level. How would prolonged contact with the bubble affect PaO₂ and PaCO₂?",
     "options": [
       "Oxygen tension decreases and carbon dioxide tension decreases",
       "Oxygen tension increases and carbon dioxide tension decreases",
@@ -1732,7 +1732,7 @@
     "id": "C57",
     "area": "Chemistry",
     "topic": "Ex vivo oxygen consumption",
-    "stem": "A patient with extreme leukocytosis has pulse saturation 98%. An air-free arterial sample analyzed after a long room-temperature delay has unexpectedly low PaO₂. An immediately analyzed repeat on the same analyzer with unchanged oxygen support is normal. What best explains the first result?",
+    "stem": "A patient with extreme leukocytosis has a pulse oximetry reading of 98%. An air-free arterial sample held at room temperature for a prolonged period has unexpectedly low PaO₂. With oxygen support unchanged, a repeat sample tested immediately on the same analyzer is normal. What explains the first result?",
     "options": [
       "Ongoing oxygen consumption by abundant leukocytes",
       "Carbon dioxide loss during prolonged air exposure",
@@ -1757,7 +1757,7 @@
     "id": "C58",
     "area": "Chemistry",
     "topic": "Additive contamination",
-    "stem": "A nonhemolyzed chemistry specimen collected during a difficult draw shows abrupt severe potassium elevation and simultaneous calcium depression. A correctly recollected specimen is normal. Which contaminant can directly explain both changes?",
+    "stem": "After a difficult blood draw, a nonhemolyzed specimen shows a sharp rise in potassium and a fall in calcium. A correctly recollected specimen is normal. Which contaminant can directly explain both changes?",
     "options": [
       "Potassium EDTA",
       "Sodium citrate",
@@ -1783,7 +1783,7 @@
     "id": "C59",
     "area": "Chemistry",
     "topic": "Hemolysis interference",
-    "stem": "A chemistry tube from a traumatic draw has a high hemolysis index and unexpectedly high potassium and LD. The analyzer can perform a specimen blank. Why might blanking alone fail to restore valid values?",
+    "stem": "A specimen from a traumatic draw has a high hemolysis index and unexpectedly high potassium and LD. Why might a specimen blank fail to correct both results?",
     "options": [
       "Cell rupture adds actual intracellular analytes to the specimen",
       "Only the enzyme result can change because potassium is measured by an electrode",
@@ -1812,7 +1812,7 @@
     "id": "C60",
     "area": "Chemistry",
     "topic": "Lipemic specimens",
-    "stem": "A turbid specimen produces implausible results in a photometric assay. Repeat aspiration reproduces the result, reagent controls pass and the lipemia index exceeds the method’s validated limit. Which interpretation best fits?",
+    "stem": "A turbid specimen gives the same implausible photometric result on repeat aspiration. Reagent controls pass, but the lipemia index exceeds the method’s validated limit. Why might the result be reproducible yet inaccurate?",
     "options": [
       "Patient-specific light scattering can produce reproducible analytical bias",
       "Duplicate agreement proves the optical result is accurate",

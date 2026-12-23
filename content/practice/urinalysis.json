@@ -4,7 +4,7 @@
     "area": "Urinalysis",
     "lessonId": "urine-chemistry",
     "topic": "Glucose transport",
-    "stem": "A person taking an SGLT2 inhibitor repeatedly has 3+ glucose in fresh urine despite paired plasma glucose near 108 mg/dL and stable glucose monitoring. What mechanism reconciles these findings?",
+    "stem": "A person taking an SGLT2 inhibitor repeatedly has 3+ glucose in fresh urine despite paired plasma glucose near 108 mg/dL and stable glucose monitoring. What accounts for the glucose in this urine specimen?",
     "options": [
       "Reduced proximal tubular glucose reabsorption",
       "An obligatory plasma peak above 200 mg/dL",
@@ -54,7 +54,7 @@
     "area": "Urinalysis",
     "lessonId": "urine-chemistry",
     "topic": "Transient albumin excretion",
-    "stem": "An athlete’s first elevated UACR was obtained immediately after a distance race. Two first-morning collections after recovery are normal. What interpretation best fits?",
+    "stem": "An athlete’s first elevated UACR was obtained immediately after a distance race. Two first-morning collections after recovery are normal. What is the likely explanation for the initial result?",
     "options": [
       "Exercise may have produced a transient increase.",
       "Creatinine normalization eliminates all exercise effects.",
@@ -97,7 +97,7 @@
     "area": "Urinalysis",
     "lessonId": "urine-chemistry",
     "topic": "Specific gravity limitations",
-    "stem": "A urine specimen obtained soon after iodinated contrast administration has an unexpectedly high refractometric specific gravity with unremarkable glucose and protein pads. Which interpretation is most defensible?",
+    "stem": "A urine specimen obtained soon after iodinated contrast administration has an unexpectedly high refractometric specific gravity with unremarkable glucose and protein pads. What explains the high specific gravity measured by refractometry?",
     "options": [
       "Radiographic contrast can elevate apparent specific gravity independently of dehydration.",
       "Normal glucose and protein make refractometry specific for water loss.",
@@ -126,7 +126,7 @@
     "area": "Urinalysis",
     "lessonId": "urine-sediment",
     "topic": "Leukocyte casts",
-    "stem": "An adult with rising creatinine after a new medication has sterile pyuria and leukocyte casts. Which localization and limitation are best supported?",
+    "stem": "An adult with rising creatinine after a new medication has sterile pyuria and leukocyte casts. Which site of injury do these findings suggest, and how specific are they?",
     "options": [
       "Possible tubulointerstitial inflammation",
       "Isolated urethral inflammation accounts for cast formation.",
@@ -151,7 +151,7 @@
     "area": "Urinalysis",
     "lessonId": "urine-sediment",
     "topic": "Lipiduria",
-    "stem": "A patient has edema, heavy albuminuria and low serum albumin. Repeated microscopy shows round droplets within tubular casts that form symmetric Maltese crosses under polarized light. Which interpretation best fits?",
+    "stem": "A patient has edema, heavy albuminuria and low serum albumin. Repeated microscopy shows round droplets within tubular casts that form symmetric Maltese crosses under polarized light. Which type of cast contains these droplets, and what does it indicate?",
     "options": [
       "Fatty casts associated with lipiduria",
       "Red cell casts proving glomerular bleeding",
@@ -201,7 +201,7 @@
     "area": "Urinalysis",
     "lessonId": "urine-sediment",
     "topic": "Cellular casts",
-    "stem": "After exposure to a nephrotoxic medication, a patient has worsening renal function. Microscopy reveals cast matrices packed with nucleated cells showing abundant granular cytoplasm and single round nuclei. Free cells with identical tubular epithelial morphology are present. What process is most directly supported?",
+    "stem": "After exposure to a nephrotoxic medication, a patient has worsening renal function. Microscopy reveals cast matrices packed with nucleated cells showing abundant granular cytoplasm and single round nuclei. Free cells with identical tubular epithelial morphology are present. What process accounts for these cells in the urine?",
     "options": [
       "Shedding of injured renal tubular epithelial cells",
       "Lower tract squamous contamination",
@@ -255,7 +255,7 @@
     "area": "Urinalysis",
     "lessonId": "urine-serous",
     "topic": "Hemorrhagic pleural fluid",
-    "stem": "A patient with chest trauma has bloody pleural drainage. Under a definition requiring pleural hematocrit above half the simultaneous peripheral hematocrit, which interpretation fits?",
+    "stem": "A patient with chest trauma has bloody pleural drainage. The laboratory defines hemothorax as a pleural fluid hematocrit greater than half the simultaneous peripheral blood hematocrit. How should these results be classified?",
     "options": [
       "The ratio is 0.60, supporting hemothorax.",
       "The ratio is 0.18, below threshold.",
@@ -380,7 +380,7 @@
     "area": "Urinalysis",
     "lessonId": "urine-csf",
     "topic": "Blood contamination model",
-    "stem": "An adult has peripheral leukocytosis. The laboratory compares its fixed CSF correction with a patient-specific estimate of introduced WBCs using the blood WBC-to-RBC ratio. Which estimate follows the patient-specific model?",
+    "stem": "An adult has peripheral leukocytosis. The laboratory compares its fixed CSF correction with a patient-specific estimate of introduced WBCs using the blood WBC-to-RBC ratio. Using the patient’s blood WBC-to-RBC ratio, how many WBCs per µL are attributable to blood contamination, and how many remain after correction?",
     "options": [
       "40 introduced WBC/µL, leaving 12/µL",
       "16 introduced WBC/µL, leaving 36/µL",
@@ -388,7 +388,7 @@
       "12 introduced WBC/µL, leaving 40/µL"
     ],
     "why": [
-      "20,000 ÷ 4,000,000 = 1 per 200. Multiply by 8,000 to obtain 40 and subtract from 52. This is an estimate only.",
+      "The blood contains one WBC for every 200 RBCs. The estimated contribution is 8,000 ÷ 200 = 40 WBCs/µL. Subtracting 40 from 52 leaves an estimated 12 WBCs/µL.",
       "This applies a fixed 1 per 500, ignoring peripheral leukocytosis.",
       "This applies a fixed 1 per 1,000 instead of the measured ratio.",
       "These are the correct numbers in reversed roles."
@@ -473,7 +473,7 @@
     "area": "Urinalysis",
     "lessonId": "urine-csf",
     "topic": "Crystal-positive joints",
-    "stem": "A febrile patient has an acutely inflamed native knee. Synovial fluid contains strongly negatively birefringent needles and 18,000 leukocytes/µL. Under SANJO guidance, which interpretation is most defensible?",
+    "stem": "A febrile patient has an acutely inflamed native knee. Synovial fluid contains strongly negatively birefringent needles and 18,000 leukocytes/µL. How should the synovial fluid findings be interpreted under the SANJO guideline?",
     "options": [
       "Urate deposition with infection still possible",
       "The crystal finding makes bacterial testing unnecessary.",
@@ -502,7 +502,7 @@
     "area": "Urinalysis",
     "lessonId": "urine-csf",
     "topic": "Mixed crystal populations",
-    "stem": "Two distinct crystal populations recur in multiple fields of one synovial specimen. With the long axes parallel to the compensator slow axis, slender needles appear yellow and short rhomboids blue. Both reverse colors after stage rotation. What should be considered?",
+    "stem": "Two distinct crystal populations recur in multiple fields of one synovial specimen. With the long axes parallel to the compensator slow axis, slender needles appear yellow and short rhomboids blue. Both reverse colors after stage rotation. Which crystals could account for both patterns?",
     "options": [
       "Coexisting urate and calcium pyrophosphate crystals",
       "Only urate, with all differences explained by orientation",
@@ -531,15 +531,15 @@
     "area": "Urinalysis",
     "lessonId": "urine-special",
     "topic": "Motile cell yield",
-    "stem": "Two complete ejaculates have comparable collection conditions. Use volume × concentration × total motile fraction. Which comparison is correct?",
+    "stem": "Two complete ejaculates have comparable collection conditions. Use volume × concentration × total motile fraction. What is the total motile sperm count in each specimen?",
     "options": [
-      "A 24 million, B 30 million",
-      "Both have 60 million motile sperm.",
-      "A has 8 million and B has 20 million.",
+      "A, 24 million and B, 30 million",
+      "A, 60 million and B, 60 million",
+      "A, 8 million and B, 20 million",
       "B has twice the motile yield of A."
     ],
     "why": [
-      "A gives 3 × 20 × 0.40 = 24. B gives 1.5 × 40 × 0.50 = 30 million.",
+      "Multiply volume by concentration and the motile fraction. Specimen A contains 3 × 20 × 0.40 = 24 million motile sperm. Specimen B contains 1.5 × 40 × 0.50 = 30 million.",
       "Both contain 60 million total sperm before adjusting for motility.",
       "These are motile concentrations per mL. Whole-sample totals require volume.",
       "Twice the concentration is offset by half the volume. B has 1.25 times A’s motile count."
@@ -624,7 +624,7 @@
     "area": "Urinalysis",
     "lessonId": "urine-special",
     "topic": "Enzyme replacement",
-    "stem": "A patient already receiving pancreatic enzyme replacement submits a properly collected formed stool. Fecal elastase is 64 µg/g. Which interpretation follows AGA best practice advice?",
+    "stem": "A patient already receiving pancreatic enzyme replacement submits a properly collected formed stool. Fecal elastase is 64 µg/g. How does the AGA interpret this fecal elastase concentration?",
     "options": [
       "The result supports exocrine insufficiency despite ongoing replacement.",
       "Treatment makes every fecal elastase result uninterpretable.",

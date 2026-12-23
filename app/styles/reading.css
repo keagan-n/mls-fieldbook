@@ -148,17 +148,11 @@ dialog:has(.list-detail) h2 {
   min-width: 100px;
   margin: 0;
 }
-.chapter-toolbar,
 .related-lessons .row,
 .reader-list-row {
   flex-wrap: wrap;
 }
-.chapter-toolbar small {
-  margin-right: auto;
-}
-.chapter-toolbar {
-  gap: 12px 22px;
-}
+
 button.save-lesson[aria-pressed='true'] {
   background: none;
   color: #176454;
@@ -233,12 +227,7 @@ button.save-lesson[aria-pressed='true'] {
   .list-detail .open-listed strong {
     font-size: 14px;
   }
-  .chapter-toolbar {
-    gap: 5px 14px;
-  }
-  .chapter-toolbar small {
-    width: 100%;
-  }
+
   .workspace .row.tools {
     flex-wrap: wrap;
     gap: 6px;
@@ -299,5 +288,114 @@ button.save-lesson[aria-pressed='true'] {
   .walkthrough li {
     padding-left: 39px;
     font-size: 16px;
+  }
+}
+
+.lesson-controls {
+  position: sticky;
+  top: 0;
+  z-index: 5;
+  background: #fafafd;
+  padding: 12px 0;
+  justify-content: space-between;
+  border-bottom: 1px solid var(--line);
+}
+.lesson-controls button:not(.text) {
+  font-size: 14px;
+  padding: 10px 14px;
+  min-height: 42px;
+  gap: 6px;
+}
+.lesson-commands {
+  gap: 20px;
+}
+.leave-lesson {
+  text-align: left;
+}
+.lesson-controls + .reader {
+  margin-top: 26px;
+  max-width: 1120px;
+}
+.chapters {
+  top: 88px;
+  max-height: calc(100dvh - 106px);
+  padding-bottom: 20px;
+}
+.chapters .text {
+  margin: 0 0 12px;
+}
+.chapters h3 {
+  margin: 8px 10px 18px;
+}
+.chapters h4 {
+  margin: 20px 10px 7px;
+  line-height: 1.4;
+  font-size: 14px;
+}
+.chapters .chapter-link button {
+  padding: 9px 10px;
+  margin: 0 0 2px;
+}
+.chapter-place {
+  font-size: 14px;
+  margin: 0 0 12px;
+}
+.lesson-title:focus {
+  outline: none;
+}
+.reader article p {
+  max-width: 70ch;
+}
+.reader article h2 {
+  text-wrap: balance;
+}
+html:has(.reader) {
+  scroll-padding-top: 88px;
+}
+.reading-shelf + .section-heading,
+.reading-shelf + .picked-topics {
+  margin-top: 24px;
+  padding-top: 22px;
+  border-top: 1px solid var(--line);
+}
+@media (max-width: 970px) {
+  .lesson-controls + .reader {
+    gap: 24px;
+  }
+  .reader :is(th, td) {
+    padding: 10px 11px;
+  }
+  .reader .intro {
+    font-size: 17px;
+    margin-bottom: 26px;
+  }
+  .reader .control svg text {
+    font-size: 18px;
+  }
+}
+@media (max-width: 740px) {
+  .lesson-controls {
+    gap: 6px;
+    flex-wrap: wrap;
+    padding: 8px 0;
+  }
+  .lesson-commands {
+    gap: 12px;
+    flex-wrap: wrap;
+  }
+  .lesson-controls button:not(.text) {
+    font-size: 13px;
+    padding: 8px;
+    min-height: 38px;
+  }
+  .lesson-controls .text {
+    font-size: 13px;
+  }
+  .lesson-controls + .reader {
+    margin-top: 18px;
+    gap: 12px;
+  }
+  html:has(.reader) {
+    scroll-padding-top: 106px;
   }
 }

@@ -72,7 +72,7 @@
     "area": "Immunology",
     "topic": "Cell identification",
     "lessonId": "immune-presentation",
-    "stem": "A report describes a cell that captures an intact protein through a clonally specific surface immunoglobulin and displays a peptide from it to a helper T cell. Which cell best fits both actions?",
+    "stem": "A report describes a cell that captures an intact protein through a clonally specific surface immunoglobulin and displays a peptide from it to a helper T cell. Which cell performs both functions?",
     "options": [
       "B lymphocyte",
       "Macrophage",
@@ -106,7 +106,7 @@
     "area": "Immunology",
     "topic": "Transport localization",
     "lessonId": "immune-presentation",
-    "stem": "A genetic defect selectively impairs peptide delivery into the endoplasmic reticulum by TAP. Which interaction should be most directly reduced?",
+    "stem": "A genetic defect selectively impairs peptide delivery into the endoplasmic reticulum by TAP. Which interaction is most affected by this defect?",
     "options": [
       "Class I peptide display to CD8 cells",
       "Class II display to CD4 cells",
@@ -192,7 +192,7 @@
     "area": "Immunology",
     "topic": "Functional consequence",
     "lessonId": "immune-presentation",
-    "stem": "A B cell population has a normal receptor repertoire and binds a protein normally, but cannot display derived peptides on class II. Which later event in a T-dependent response is most directly jeopardized?",
+    "stem": "A B cell population has a normal receptor repertoire and binds a protein normally, but cannot display derived peptides on class II. Which step in the T-cell dependent antibody response is impaired?",
     "options": [
       "Cognate CD4 help for responding B cells",
       "Initial surface capture of the protein",
@@ -286,9 +286,9 @@
     "area": "Immunology",
     "topic": "Fragment recognition",
     "lessonId": "immune-antibodies",
-    "stem": "An antibody fragment retains binding to its antigen but lacks the Fc domain and has one binding site. Which structure fits?",
+    "stem": "Which antibody structure has one antigen-binding site and lacks the Fc domain?",
     "options": [
-      "A single Fab fragment",
+      "Fab fragment",
       "Intact IgG",
       "Isolated Fc",
       "IgM pentamer"
@@ -316,7 +316,7 @@
     "area": "Immunology",
     "topic": "Response timing",
     "lessonId": "immune-antibodies",
-    "stem": "A patient has measurable antigen-specific IgG years after an exposure, before a new booster. Which population most directly accounts for ongoing secretion at baseline?",
+    "stem": "A patient has measurable antigen-specific IgG years after an exposure, before a new booster. Which cells account for continued IgG production before the booster?",
     "options": [
       "Long-lived plasma cells",
       "Resting memory B cells",
@@ -500,7 +500,7 @@
     "area": "Immunology",
     "topic": "Occupancy ordering",
     "lessonId": "immune-binding",
-    "stem": "Two independent single-site systems each have 5 nM free ligand at equilibrium. For A the Kd is 5 nM and for B it is 15 nM. Which occupancy pair follows from L ÷ (L + Kd)?",
+    "stem": "Two independent single-site systems each have 5 nM free ligand at equilibrium. For A the Kd is 5 nM and for B it is 15 nM. Using L ÷ (L + Kd), what percentage of binding sites is occupied in each system?",
     "options": [
       "A 50%, B 25%",
       "A 50%, B 75%",
@@ -530,7 +530,7 @@
     "area": "Immunology",
     "topic": "Geometry of binding",
     "lessonId": "immune-binding",
-    "stem": "An IgG and its isolated Fab show similar retention on widely spaced targets. On a dense surface the intact IgG remains associated longer. Which property most directly explains this difference?",
+    "stem": "An IgG and its isolated Fab show similar retention on widely spaced targets. On a dense surface the intact IgG remains associated longer. Why does intact IgG bind longer on the dense surface?",
     "options": [
       "Simultaneous binding by both IgG arms",
       "A new heavy-chain class in the Fab",
@@ -564,7 +564,7 @@
     "area": "Immunology",
     "topic": "Unknown constant",
     "lessonId": "immune-binding",
-    "stem": "A reversible single-site model follows fractional occupancy = L ÷ (L + Kd). At a free ligand concentration of 8 nM, 80% of sites are occupied. Which Kd fits?",
+    "stem": "A reversible single-site model follows fractional occupancy = L ÷ (L + Kd). At a free ligand concentration of 8 nM, 80% of sites are occupied. What is the dissociation constant (Kd)?",
     "options": [
       "2 nM",
       "6.4 nM",
@@ -650,7 +650,7 @@
     "area": "Immunology",
     "topic": "Immediate mediator",
     "lessonId": "immune-hypersensitivity",
-    "stem": "A medication reaction is traced to antigen-specific IgE on mast cells with rapid histamine release. Which classical hypersensitivity class applies?",
+    "stem": "A medication reaction is traced to antigen-specific IgE on mast cells with rapid histamine release. What type of hypersensitivity reaction is this?",
     "options": [
       "Type I",
       "Type II",
@@ -710,7 +710,7 @@
     "area": "Immunology",
     "topic": "Cell-directed injury",
     "lessonId": "immune-hypersensitivity",
-    "stem": "After medication exposure, hemoglobin falls and laboratory testing confirms hemolysis. The implicated antibody binds only to drug-associated red cells and recruits complement. Which mechanism fits?",
+    "stem": "After medication exposure, hemoglobin falls and laboratory testing confirms hemolysis. The implicated antibody binds only to drug-associated red cells and recruits complement. Which immune mechanism accounts for the hemolysis?",
     "options": [
       "Type II antibody injury",
       "Type III complex injury",
@@ -740,7 +740,7 @@
     "area": "Immunology",
     "topic": "Delayed skin findings",
     "lessonId": "immune-hypersensitivity",
-    "stem": "A patient develops eczema at sites of repeated adhesive exposure. Specialist review demonstrates antigen-specific T-cell inflammation consistent with allergic contact dermatitis. What class fits?",
+    "stem": "A patient develops eczema at sites of repeated adhesive exposure. Specialist review demonstrates antigen-specific T-cell inflammation consistent with allergic contact dermatitis. Which type of hypersensitivity causes this reaction?",
     "options": [
       "Type IV",
       "Type I",
@@ -836,7 +836,7 @@
     "area": "Immunology",
     "topic": "Screen meaning",
     "lessonId": "immune-scid",
-    "stem": "An infant has very low T-cell receptor excision circles. Which biological process most directly generates these circles?",
+    "stem": "A newborn has a very low concentration of T-cell receptor excision circles. Which process produces these circles?",
     "options": [
       "T-cell receptor gene rearrangement",
       "Immunoglobulin heavy-chain switching",
@@ -948,7 +948,7 @@
     "area": "Immunology",
     "topic": "Pedigree discrimination",
     "lessonId": "immune-scid",
-    "stem": "Two infants have very low T cells, preserved B cells and low NK cells. In one family a pathogenic variant follows X-linked inheritance. In the other, both parents carry an autosomal recessive variant. Which pairing fits?",
+    "stem": "Two infants have very low T cells, preserved B cells and low NK cells. In one family a pathogenic variant follows X-linked inheritance. In the other, both parents carry an autosomal recessive variant. Which gene defect is consistent with each pattern of inheritance?",
     "options": [
       "X-linked IL2RG, recessive JAK3",
       "X-linked JAK3, recessive IL2RG",

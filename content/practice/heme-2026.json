@@ -5,7 +5,7 @@
     "topic": "Viscoelastic endpoints",
     "lessonId": "heme-viscoelastic",
     "level": "Foundation",
-    "stem": "A conventional TEG trace has a prolonged flat interval before the first 2 mm of amplitude. Which reported variable directly captures this delay?",
+    "stem": "A conventional thromboelastogram has a prolonged interval before the tracing first reaches an amplitude of 2 mm. Which TEG parameter measures this interval?",
     "options": [
       "R time",
       "K time",
@@ -35,11 +35,11 @@
     "topic": "Propagation",
     "lessonId": "heme-viscoelastic",
     "level": "Foundation",
-    "stem": "A clot begins forming at the expected time but gains firmness slowly. Which conventional TEG combination reflects this phase?",
+    "stem": "A clot begins to form at the expected time but gains strength slowly. Which combination of conventional TEG findings reflects the slow increase in clot strength?",
     "options": [
       "Long K and shallow alpha angle",
       "Short K and steep alpha angle",
-      "Long R with ordinary K",
+      "Prolonged R with normal K",
       "Normal K with increased LY30"
     ],
     "why": [
@@ -65,7 +65,7 @@
     "topic": "Paired heparinase channels",
     "lessonId": "heme-viscoelastic",
     "level": "Application",
-    "stem": "A postprocedural sample has prolonged kaolin R. Which explanation best fits the matched heparinase comparison?",
+    "stem": "A patient has a prolonged kaolin TEG R time after a procedure. What does the paired heparinase result suggest about the cause of the prolongation?",
     "options": [
       "A heparin-sensitive delay",
       "Isolated loss of platelet aggregation",
@@ -112,7 +112,7 @@
     "topic": "Firmness channels",
     "lessonId": "heme-viscoelastic",
     "level": "Application",
-    "stem": "A whole-blood trace shows low MA. A matched functional fibrinogen channel with platelet inhibition shows preserved firmness. Where should investigation focus first?",
+    "stem": "A whole-blood TEG tracing has a low maximum amplitude. A paired functional fibrinogen channel with platelet inhibition shows normal clot strength. Which component of clot strength warrants further evaluation?",
     "options": [
       "Platelet number and function",
       "Excess fibrin breakdown alone",
@@ -142,7 +142,7 @@
     "topic": "Missing K",
     "lessonId": "heme-viscoelastic",
     "level": "Challenge",
-    "stem": "A weak conventional tracing reaches 2 mm at minute 6, peaks at 16 mm and then narrows. The instrument leaves K blank. Which inference is justified?",
+    "stem": "A conventional TEG tracing reaches 2 mm at 6 minutes, peaks at 16 mm and then narrows. Why does the instrument leave the K value blank?",
     "options": [
       "The 20 mm endpoint was never reached",
       "K is zero because initiation occurred",
@@ -172,7 +172,7 @@
     "topic": "Lysis clock",
     "lessonId": "heme-viscoelastic",
     "level": "Challenge",
-    "stem": "Using the amplitude convention, which LY30 value follows from this trace?",
+    "stem": "What is the LY30 for this tracing when calculated from the change in amplitude?",
     "options": [
       "20%",
       "8%",
@@ -246,7 +246,7 @@
     "topic": "Split product identity",
     "lessonId": "heme-fibrinolysis",
     "level": "Foundation",
-    "stem": "Digestion yields separate terminal D and E fragments without linked D regions. Which measurement can detect such material if the antibody panel recognizes both fragments?",
+    "stem": "Digestion produces separate terminal D and E fragments without linked D regions. Which assay can detect these products if its antibodies recognize both types of fragments?",
     "options": [
       "Broad FDP assay",
       "D-dimer-specific assay",
@@ -276,7 +276,7 @@
     "topic": "Delayed hemorrhage",
     "lessonId": "heme-fibrinolysis",
     "level": "Application",
-    "stem": "A patient repeatedly stops bleeding after procedures and develops recurrent bleeding hours later. Initial coagulation, VWF, platelet studies and XIII activity are unremarkable. What further mechanism deserves consideration?",
+    "stem": "A patient repeatedly develops bleeding several hours after apparently normal hemostasis following procedures. Initial coagulation, VWF and platelet studies and factor XIII activity are normal. Which additional mechanism could explain the delayed bleeding?",
     "options": [
       "Excessive enzymatic clot dissolution",
       "Absent fibrin formation from severe factor I deficiency",
@@ -336,7 +336,7 @@
     "topic": "PAI-1 limitations",
     "lessonId": "heme-fibrinolysis",
     "level": "Challenge",
-    "stem": "A patient with reproducible delayed bleeding has PAI-1 activity at the lower measurement boundary. The method was optimized for increased activity. Which assessment is warranted?",
+    "stem": "A patient with recurrent delayed bleeding has PAI-1 activity at the lower measurement limit of an assay designed to detect increased activity. What should the laboratory evaluate before interpreting this result?",
     "options": [
       "Review low-end discrimination and complementary testing",
       "Diagnose complete absence from the floor value",
@@ -366,7 +366,7 @@
     "topic": "Assay comparability",
     "lessonId": "heme-fibrinolysis",
     "level": "Challenge",
-    "stem": "Two reports give broad FDP 12 mg/L and D-dimer 4 mg/L FEU. A trainee reports 8 mg/L of fibrinogen-only fragments. Which assumption makes that calculation unsound?",
+    "stem": "A laboratory reports total FDP of 12 mg/L and D-dimer of 4 mg/L FEU. A trainee subtracts the values and reports 8 mg/L of fragments derived solely from fibrinogen. Which incorrect assumption underlies this calculation?",
     "options": [
       "The assays share an additive calibration",
       "Fibrinogen is susceptible to proteolysis",
@@ -400,7 +400,7 @@
     "topic": "Diagnostic threshold",
     "lessonId": "heme-itp",
     "level": "Foundation",
-    "stem": "Verified counts are persistently 82 × 10⁹/L with otherwise ordinary blood counts. How does this relate to the usual numerical definition of ITP?",
+    "stem": "A patient’s platelet count remains at 82 × 10⁹/L on repeat testing. Other blood counts are normal. What does the platelet count alone establish about a possible diagnosis of ITP?",
     "options": [
       "It meets the count criterion only",
       "The count must be below 10 × 10⁹/L",
@@ -430,7 +430,7 @@
     "topic": "Platelet kinetics",
     "lessonId": "heme-itp",
     "level": "Foundation",
-    "stem": "Which combination can contribute to thrombocytopenia in ITP even with evidence of peripheral immune clearance?",
+    "stem": "Which two mechanisms can contribute to thrombocytopenia in ITP when there is evidence of peripheral immune clearance?",
     "options": [
       "Increased removal and impaired production",
       "Reduced removal and increased production",
@@ -460,7 +460,7 @@
     "topic": "Spurious count",
     "lessonId": "heme-itp",
     "level": "Application",
-    "stem": "An asymptomatic patient has platelets 21 × 10⁹/L in EDTA with aggregates on the film. A validated alternative collection gives 175 × 10⁹/L without aggregates. What best fits?",
+    "stem": "An asymptomatic patient has an EDTA platelet count of 21 × 10⁹/L and platelet aggregates on the blood smear. A validated alternative specimen has a platelet count of 175 × 10⁹/L and no aggregates. What most likely explains the discrepancy?",
     "options": [
       "Anticoagulant-dependent pseudothrombocytopenia",
       "Spontaneous resolution of severe ITP",
@@ -490,7 +490,7 @@
     "topic": "Platelet antibodies",
     "lessonId": "heme-itp",
     "level": "Application",
-    "stem": "A specialist orders glycoprotein-specific antibody testing for an atypical case. The result is negative. What can the laboratory conclude?",
+    "stem": "A patient with suspected ITP has atypical findings. Testing for glycoprotein-specific platelet antibodies is negative. How does the negative result affect the likelihood of ITP?",
     "options": [
       "ITP remains possible",
       "An immune mechanism is excluded",
@@ -520,7 +520,7 @@
     "topic": "Immature platelets",
     "lessonId": "heme-itp",
     "level": "Challenge",
-    "stem": "A young adult has reduced platelet counts since childhood, an affected parent, giant platelets and an elevated immature platelet fraction. Which interpretation best respects the family history?",
+    "stem": "A young adult has had thrombocytopenia since childhood. A parent is also affected. The patient has giant platelets and an increased immature platelet fraction. Which possibility should be evaluated in view of the family history?",
     "options": [
       "Assess inherited macrothrombocytopenia",
       "Use the immature fraction to confirm ITP",
@@ -554,7 +554,7 @@
     "topic": "Marrow referral",
     "lessonId": "heme-itp",
     "level": "Challenge",
-    "stem": "Which presentation most clearly requires evaluation beyond the routine pathway for otherwise typical isolated ITP?",
+    "stem": "Which patient has findings that warrant additional evaluation beyond the usual assessment for isolated ITP?",
     "options": [
       "Patient C",
       "Patient A",
@@ -565,7 +565,7 @@
       "Unexplained anemia, leukopenia and abnormal precursors raise concern for marrow disease.",
       "This isolated pattern can enter the usual exclusion-based workup.",
       "Scattered large platelets can occur with increased turnover.",
-      "Isolated thrombocytopenia with ordinary morphology lacks the additional warning findings."
+      "This patient has isolated thrombocytopenia with normal cell morphology and no additional warning signs."
     ],
     "sources": [
       [
@@ -611,7 +611,7 @@
     "topic": "T-cell gating",
     "lessonId": "heme-subsets",
     "level": "Foundation",
-    "stem": "Which gate best estimates conventional helper T cells after identifying viable peripheral blood lymphocytes?",
+    "stem": "Among viable peripheral blood lymphocytes, which marker combination identifies conventional helper T cells?",
     "options": [
       "CD3 positive and CD4 positive",
       "CD3 negative and CD4 positive",
@@ -641,7 +641,7 @@
     "topic": "Natural killer cells",
     "lessonId": "heme-subsets",
     "level": "Foundation",
-    "stem": "A panel includes CD3, CD19 and a combined CD16/CD56 reagent. Which phenotype best fits the conventional NK gate?",
+    "stem": "A flow cytometry panel includes CD3, CD19 and a combined CD16/CD56 reagent. Which phenotype identifies conventional NK cells?",
     "options": [
       "CD3− CD19− CD16/56+",
       "CD3+ CD19− CD16/56+",
@@ -675,7 +675,7 @@
     "topic": "Subset concentration",
     "lessonId": "heme-subsets",
     "level": "Application",
-    "stem": "A differential gives 30% lymphocytes at WBC 6,000/µL. CD19-positive B cells account for 20% of all lymphocytes. What concentration follows?",
+    "stem": "A patient has a WBC count of 6,000/µL with 30% lymphocytes. CD19-positive B cells account for 20% of lymphocytes. What is the absolute B-cell count?",
     "options": [
       "360/µL",
       "1,200/µL",
@@ -701,7 +701,7 @@
     "topic": "Subset ratio",
     "lessonId": "heme-subsets",
     "level": "Application",
-    "stem": "Both percentages refer to the same lymphocyte gate. What is the CD4-to-CD8 ratio and the absolute CD8 T-cell count?",
+    "stem": "Both percentages refer to the same lymphocyte gate. What are the CD4/CD8 ratio and the absolute CD8 T-cell count?",
     "options": [
       "2.0 and 300/µL",
       "0.5 and 300/µL",
@@ -749,7 +749,7 @@
     "topic": "Absolute counting beads",
     "lessonId": "heme-subsets",
     "level": "Challenge",
-    "stem": "The tube contains 40,000 assigned beads for 50 µL blood. The instrument acquires only part of the suspension. What target concentration follows?",
+    "stem": "A tube contains 40,000 counting beads and 50 µL of blood. The instrument analyzes only part of the suspension. What is the absolute target cell count per microliter of blood?",
     "options": [
       "200/µL",
       "20/µL",
@@ -789,9 +789,9 @@
     "topic": "Changing gates",
     "lessonId": "heme-subsets",
     "level": "Challenge",
-    "stem": "A gate correction removes 20% of acquired target events and 20% of bead events. Blood volume and assigned bead total are unchanged. How does the calculated absolute concentration change?",
+    "stem": "A revised gate excludes 20% of both target and bead events. Blood volume and assigned bead total are unchanged. How does the calculated absolute concentration change?",
     "options": [
-      "No change in the numerical estimate",
+      "No change",
       "A 20% decrease",
       "A 25% increase",
       "A 36% decrease"
@@ -819,7 +819,7 @@
     "topic": "Repeatability",
     "lessonId": "heme-analyzer",
     "level": "Foundation",
-    "stem": "A hematology laboratory repeats a stable low-count sample ten times in a single run. Which property is most directly assessed from the spread?",
+    "stem": "A hematology laboratory measures the same stable low-count specimen ten times in one run. Which performance characteristic does the variability among results assess?",
     "options": [
       "Within-run precision",
       "Agreement with a reference procedure",
@@ -875,7 +875,7 @@
     "topic": "Control failure",
     "lessonId": "heme-analyzer",
     "level": "Application",
-    "stem": "The high platelet control fails twice and the cause is unresolved. The next patient result is close to the historical value. What is appropriate?",
+    "stem": "The high platelet control is out of range twice, and the cause is unknown. The next patient’s platelet count is close to the previous result. How should the laboratory handle the affected results?",
     "options": [
       "Hold affected results and investigate",
       "Release because the patient result is stable",
@@ -935,7 +935,7 @@
     "topic": "Carryover threshold",
     "lessonId": "heme-analyzer",
     "level": "Challenge",
-    "stem": "A protocol defines carryover as 100 × (L1 − L3)/(H3 − L3) and accepts up to 1.0%. How should this sequence be classified?",
+    "stem": "A laboratory calculates carryover as 100 × (L1 − L3)/(H3 − L3) and accepts values up to 1.0%. What is the percentage carryover, and does it meet the acceptance criterion?",
     "options": [
       "1.5%, exceeds limit",
       "1.0%, meets limit",
@@ -983,11 +983,11 @@
     "topic": "Bias versus spread",
     "lessonId": "heme-analyzer",
     "level": "Challenge",
-    "stem": "Two platelet methods test a material assigned 100 × 10⁹/L. Which comparison correctly separates mean error from repeatability?",
+    "stem": "Two platelet counting methods are evaluated with material assigned a value of 100 × 10⁹/L. How do the methods compare in bias and repeatability?",
     "options": [
-      "A is tighter but biased high",
-      "A is closer to target and tighter",
-      "B is tighter and biased low",
+      "A has better repeatability and a positive bias",
+      "A is more accurate and has better repeatability",
+      "B has better repeatability and a negative bias",
       "Both have the same mean bias"
     ],
     "why": [

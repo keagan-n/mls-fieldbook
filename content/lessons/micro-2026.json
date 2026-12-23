@@ -7,11 +7,11 @@
     "cases": [],
     "sections": [
       {
-        "title": "Ask what the label describes",
+        "title": "What a susceptibility category describes",
         "body": "A resistance label describes a microorganism in relation to a specific antimicrobial. It does not describe the patient becoming resistant. A clinical report answers one question about a drug–organism pair. It cannot by itself establish that the organism is responsible for the patient’s illness.\n\nFor example, an incidental finding in urine can occur without urinary symptoms. The laboratory category can be accurate while the presence of a symptomatic urinary infection remains uncertain. The history, specimen context and applicable guidelines determine whether that finding warrants attention."
       },
       {
-        "title": "What an unreported category does to a percentage",
+        "title": "How missing categories affect the denominator",
         "body": "A service wants to know the proportion of reports in a specific category. Before dividing, decide what the denominator means. All records describe the workload. Only records with an available interpretation can describe the observed distribution of categories. If some interpretations are missing, report the size of that gap separately.\n\nAn omitted interpretation can occur for a reason related to what was assessed. The subset with a reported result may therefore differ systematically from the entire group. A higher proportion in one service could reflect the cases that entered its summary. Compare the inclusion rules, reporting conventions and amount of missing data before interpreting a difference between services."
       },
       {
@@ -46,7 +46,7 @@
       }
     ],
     "example": {
-      "prompt": "A dashboard translates both “susceptible” and “susceptible-dose dependent” to a green S. What has been lost?",
+      "prompt": "A dashboard translates both “susceptible” and “susceptible-dose dependent” to a green S. Which distinction between the two susceptibility categories is missing from the display?",
       "solution": "The second category depends on a specified exposure. Both the qualifier and its explanatory comment matter. A color that merges them hides a distinction even if the original laboratory result is correct."
     },
     "recall": {
@@ -84,8 +84,8 @@
     "cases": [],
     "sections": [
       {
-        "title": "Place the two illnesses on a timeline",
-        "body": "In a postinfectious syndrome, the event motivating a laboratory evaluation may follow the original illness by days or weeks. Distinguish the question “Was there a preceding infection?” from “What explains the current organ injury?” A rising antibody response can support the first question without identifying the mechanism of the second.\n\nA history of sore throat alone is nonspecific. A current negative throat result cannot reconstruct the entire preceding interval. Current detection can also reflect carriage. Combine the clinical timeline with evidence appropriate to that time frame."
+        "title": "Time between infection and new symptoms",
+        "body": "New symptoms can appear days or weeks after an infection. A rise in antibody titer can support a history of recent infection. Other findings are needed to explain which organ is affected and how the injury occurred.\n\nA history of sore throat alone is nonspecific. A current negative throat result cannot reconstruct the entire preceding interval. Current detection can also reflect carriage. Combine the clinical timeline with evidence appropriate to that time frame."
       },
       {
         "title": "Which findings count separately?",
@@ -165,11 +165,11 @@
     "cases": [],
     "sections": [
       {
-        "title": "Name the state before interpreting the test",
+        "title": "Recovery, carriage and latency",
         "body": "An infection can be followed by clinical recovery, persistent immunity, ongoing asymptomatic carriage or a period of latency. Those states carry different implications. A positive result becomes easier to interpret once you know whether the test measures a host antibody, an organism-associated signal or evidence of tissue injury.\n\nAn antibody can persist long after the illness resolves. Detection of an organism at a body site where carriage is common can be incidental. Neither finding alone establishes current tissue damage."
       },
       {
-        "title": "Symptoms can outlast the event that caused them",
+        "title": "Persistent symptoms after recovery",
         "body": "A useful timeline includes the original illness, the first day of the current symptoms and the time when visible signs resolved. These dates need not coincide. A complication can persist after the original illness appears to have cleared. Continuing symptoms alone cannot tell you whether the original process is still active.\n\nAfter herpes zoster, pain can persist in the distribution of the affected nerve. The CDC describes postherpetic neuralgia as pain in the area of the prior rash that persists beyond 90 days from rash onset. Start the interval with the first day of the eruption. Using the date the skin healed shortens the calculated interval and can change the classification even when the patient history is identical."
       },
       {

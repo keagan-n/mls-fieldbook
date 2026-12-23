@@ -158,7 +158,7 @@
     "id": "L05",
     "area": "Lab operations",
     "topic": "Method comparison",
-    "stem": "A comparison gives new method y = 0.94x + 6 mg/dL against reference x. The allowed absolute bias is 4 mg/dL at both 50 and 200 mg/dL. Ignoring fit uncertainty, which conclusion follows?",
+    "stem": "A comparison gives new method y = 0.94x + 6 mg/dL against reference x. The allowed absolute bias is 4 mg/dL at both 50 and 200 mg/dL. Ignoring uncertainty in the regression, at which concentrations does the bias exceed the allowable limit?",
     "options": [
       "Only 200 fails, with bias −6 mg/dL",
       "Both fail with a constant +6 mg/dL bias",
@@ -258,7 +258,7 @@
     "id": "L09",
     "area": "Lab operations",
     "topic": "Calibration verification",
-    "stem": "A nonwaived quantitative system subject to US CLIA calibration verification passed two months ago. A critical optical assembly is replaced that may affect performance. Routine controls are acceptable. Which action addresses the replacement?",
+    "stem": "A nonwaived quantitative system subject to US CLIA calibration verification passed two months ago. A critical optical assembly is replaced that may affect performance. Routine controls are acceptable. What is required after this replacement?",
     "options": [
       "Perform and document calibration verification now",
       "Wait four months for the scheduled event",
@@ -333,7 +333,7 @@
     "id": "L12",
     "area": "Lab operations",
     "topic": "Result amendments",
-    "stem": "An interface sent an incorrect unit on a final result that the ordering clinician and another treating clinician used. Under US CLIA, which correction preserves both communication and traceability?",
+    "stem": "An interface sent an incorrect unit on a final result that the ordering clinician and another treating clinician used. Under US CLIA, how should the laboratory communicate and document the correction?",
     "options": [
       "Promptly notify both users, issue the correction and retain both versions",
       "Overwrite the result and preserve only the new report",

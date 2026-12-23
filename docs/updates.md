@@ -6,11 +6,15 @@ Download the [desktop app for your computer](../README.md#download-and-install).
 
 **0.3.0 and earlier** need a one-time manual upgrade. Finish any active timer. Open **Progress → Export progress**, keep the file private, quit the app, and install a current release under the same computer account. Run Windows Setup in place or replace the Mac app in Applications. Reopen Fieldbook and check Progress.
 
-**0.4.0 and newer** check GitHub shortly after startup and every six hours while open. Check on demand at the bottom of Study or through **Help → Check for updates**. On Windows, **Alt** reveals the menu. The release prompt appears on Study, away from lessons and questions.
+**Standard desktop releases from 0.4.0 onward** check GitHub shortly after startup and every six hours while open. Check on demand at the bottom of Study or through **Help → Check for updates**. On Windows, **Alt** reveals the menu. The release prompt appears on Study, away from lessons and questions.
 
 - **What’s new** shows signed release notes and the size of the correct download for your installed app.
 - **Later** keeps your study session open. Use the manual check to bring the offer back, or reopen the app.
 - **Update and restart** downloads the package, verifies it, saves an automatic backup and reopens Fieldbook. Leave it open while it prepares the replacement. You can cancel during the download. Finish an active timer first, even if you used Save & exit.
+
+### Other installations
+
+A standard Mac ZIP contains **MLS Fieldbook.app** with the updater enabled. **MLS Fieldbook Portable** uses a separate profile and needs manual replacement. The local preview (`--local`) uses the standard profile but has no update checks. Quit all copies and open the standard installation for future updates. A local study library stays on the computer. On a new computer install a compatible library before restoring progress that uses its questions.
 
 ## Recovering progress
 

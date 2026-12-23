@@ -7,11 +7,11 @@
     "cases": [],
     "sections": [
       {
-        "title": "Identify the quantity before moving a decimal",
+        "title": "Mass, amount and concentration",
         "body": "A result in mg/dL reports mass divided by a volume of solution. A result in mmol/L reports an amount of substance divided by a volume of solution. Both are concentrations. A quantity in milligrams alone describes the mass present in a stated portion. Ask what should happen if two equal portions of the same solution are combined. Total mass doubles, but concentration stays fixed.\n\nMolar mass is the conversion between counting entities and weighing them. The same numerical molar mass can be written in g/mol or mg/mmol because both numerator and denominator change by a factor of one thousand. A substance with a molar mass of 150 g/mol contributes 150 mg for every mmol. This observation makes a dimensional check possible before calculating."
       },
       {
-        "title": "Weight concentrations by the volume each represents",
+        "title": "Calculating a concentration from unequal volumes",
         "body": "A concentration is an amount or mass divided by a volume. To combine portions with different concentrations, recover the amount in each portion before combining them. Adding two concentration numbers directly would treat the volume as though it stayed fixed while all the solute was added. Taking a simple average gives equal influence to each portion even if their sizes differ.\n\nIn a model where volumes add and no material is lost, multiply each concentration by its own volume. The volume units cancel and leave a mass or amount. Add those quantities, then divide by the total volume. This is a volume-weighted mean. It also explains why a simple mean works when the portions have equal volumes.\n\nThe final concentration should fall between the two starting concentrations and sit closer to the concentration of the larger portion. This check can catch a unit or denominator error before any rounding."
       },
       {
@@ -55,7 +55,7 @@
       }
     ],
     "example": {
-      "prompt": "A chemistry report lists 7.2 mg/dL of a compound with molar mass 240 g/mol. Express this in µmol/L.",
+      "prompt": "A chemistry report lists 7.2 mg/dL of a compound with molar mass 240 g/mol. What is the concentration in µmol/L?",
       "solution": "7.2 mg/dL × 10 = 72 mg/L. Divide by 240 mg/mmol to get 0.30 mmol/L, equivalent to 300 µmol/L."
     },
     "recall": {
@@ -101,7 +101,7 @@
     "cases": [],
     "sections": [
       {
-        "title": "Track the fraction remaining",
+        "title": "Dilution factors and concentration",
         "body": "When a uniformly distributed solute is conserved, its amount is concentration multiplied by volume. If the same amount occupies more volume, concentration falls. For a recorded dilution, C₁V₁ = C₂V₂. The dilution factor is the total final volume divided by the original portion volume. Both volumes need the same units.\n\nOne part sample in five total parts represents a factor of five. One part sample plus five parts diluent represents a factor of six. The difference is entirely in the denominator. A label such as 1:5 can be ambiguous without a stated convention. Look for the original fraction or the total volume before correcting a result.",
         "table": [
           [
@@ -132,7 +132,7 @@
         ]
       },
       {
-        "title": "Read the errors left by a fitted line",
+        "title": "Residuals around a calibration line",
         "body": "A calibration line predicts the response expected at each known concentration. The difference between the observed and predicted response is called a residual. With the convention observed minus predicted, a positive residual means the measured signal lies above the line. A negative one means it lies below.\n\nPlotting these differences against concentration can reveal a pattern hidden by a high correlation. If the line consistently predicts too little response at both ends and too much in the middle, the residuals bend across the range. That shape raises concern about the adequacy of a straight line. One isolated discrepancy suggests a different question about the individual point.\n\nResiduals are in response units. To express their effect in concentration units under a linear model, divide by the slope. The sign of the slope matters. The same positive residual corresponds to opposite concentration errors on increasing and decreasing response curves."
       },
       {
@@ -145,7 +145,7 @@
       }
     ],
     "example": {
-      "prompt": "Recorded signal is 0.68 for a one-in-four dilution. The raw response model is y = 0.03x + 0.08 with x in mg/L and a valid interval of 2–30 mg/L. Find the original concentration.",
+      "prompt": "Recorded signal is 0.68 for a one-in-four dilution. The raw response model is y = 0.03x + 0.08 with x in mg/L and a valid interval of 2–30 mg/L. What was the concentration in mg/L before dilution?",
       "solution": "The measured portion contains (0.68 − 0.08)/0.03 = 20 mg/L, within the interval. Correcting once gives 20 × 4 = 80 mg/L."
     },
     "recall": {
@@ -183,8 +183,8 @@
     "cases": [],
     "sections": [
       {
-        "title": "Follow the light",
-        "body": "An optical instrument starts with a source, selects a wavelength or band and observes light reaching a detector. Sketch the incident beam as a straight line. A detector on that line can measure light remaining after passage through the specimen. A detector at an angle can collect light redirected or emitted by the specimen. Angle alone cannot distinguish scattering from fluorescence. Ask whether the detected wavelength also changes.",
+        "title": "Light source, wavelength and detector",
+        "body": "In a photometer, light from a source passes through a wavelength selector. The detector measures the light that reaches it. Sketch the incident beam as a straight line. A detector on that line can measure light remaining after passage through the specimen. A detector at an angle can collect light redirected or emitted by the specimen. Angle alone cannot distinguish scattering from fluorescence. Ask whether the detected wavelength also changes.",
         "table": [
           [
             "Method",
@@ -214,7 +214,7 @@
         ]
       },
       {
-        "title": "Explain why a small light leak matters at high absorbance",
+        "title": "Why stray light matters at high absorbance",
         "body": "Stray light reaches the detector without carrying the intended information about the absorbing sample. It can be small compared with the reference beam and still represent a large fraction of the signal behind a strongly absorbing specimen. The detector counts that extra light as though the specimen transmitted it.\n\nAbsorbance is the negative base-ten logarithm of transmittance. Extra detected light raises apparent transmittance and lowers apparent absorbance. As the useful beam approaches zero, a nearly constant unwanted contribution can leave a floor under the detector signal. The measured absorbance then stops rising as quickly as a linear concentration model predicts.\n\nA useful way to see the effect is to compare the extra signal with the useful signal at two concentrations. The same ten unwanted counts hardly matter beside thousands of transmitted counts. They dominate when only a few useful counts remain."
       },
       {
@@ -273,7 +273,7 @@
     "cases": [],
     "sections": [
       {
-        "title": "Distinguish the two signals",
+        "title": "Osmolality and ion activity",
         "body": "A freezing point osmometer senses a collective property of a solution. An ion-selective electrode senses a potential difference related mainly to the activity of a particular ion. Two solutions can therefore have similar osmolality yet very different sodium electrode readings. An electrically neutral dissolved molecule can lower freezing point without directly supplying any sodium.",
         "table": [
           [
@@ -304,7 +304,7 @@
         ]
       },
       {
-        "title": "Distinguish sample water from total specimen volume",
+        "title": "Water volume and total specimen volume",
         "body": "Imagine two equal volumes of plasma with different amounts of lipid. In each, the sodium ions are distributed in the water phase. A larger lipid fraction can leave less water in the same total volume. Even if sodium activity in the water is unchanged, the amount of sodium carried in that fixed volume of plasma can differ.\n\nAn indirect ion-selective electrode system measures a diluted specimen and relies on assumptions about the usual water fraction. A substantial departure from that fraction can produce a misleadingly low sodium result. A direct electrode assesses the undiluted specimen and avoids this particular dilution effect. The two methods can therefore disagree without an actual loss of sodium from the water phase.\n\nMeasured osmolality supplies another piece of evidence because it reflects dissolved particles relative to solvent mass. Other solutes can influence it, so a complete interpretation needs more than one comparison. The model below illustrates the direction of error and is not a patient correction formula."
       },
       {
@@ -321,7 +321,7 @@
       }
     ],
     "example": {
-      "prompt": "An ideal calcium electrode gains 29.58 mV at 25 °C. What activity change is implied?",
+      "prompt": "An ideal calcium electrode gains 29.58 mV at 25 °C. By what factor did the calcium ion activity change?",
       "solution": "Calcium carries charge +2. Its slope is 59.16/2 = 29.58 mV per decade, so activity increased tenfold."
     },
     "recall": {
@@ -359,7 +359,7 @@
     "cases": [],
     "sections": [
       {
-        "title": "Read both axes",
+        "title": "Retention time and detector response",
         "body": "A chromatogram usually plots detector response against time. A peak’s retention time locates its maximum relative to the starting event. A compound traveling without retention marks the hold-up time. Subtracting that time gives adjusted retention time. Two compounds can emerge together, so matching one retention time is limited evidence of identity.\n\nA mass spectrum instead displays relative intensity against mass-to-charge ratio, written m/z. Dividing the numerical mass of the ion by the magnitude of its charge gives its position in a simplified example. An ion carrying two positive charges can appear at the same m/z as a singly charged ion of half its mass. Distinguish an already specified ion mass from the neutral molecule before any added ion or adduct.",
         "table": [
           [
@@ -390,7 +390,7 @@
         ]
       },
       {
-        "title": "Determine whether the internal standard follows the analyte",
+        "title": "Comparing the analyte with the internal standard",
         "body": "An internal standard is a reference compound measured alongside the analyte. A calibration can use analyte peak area divided by internal standard peak area. The reason for that division becomes clear when both signals experience the same proportional change. A common factor then appears in both the numerator and denominator and cancels.\n\nThe cancellation fails when one signal changes disproportionately. If the internal standard loses more response than the analyte, a smaller denominator raises the ratio. A calibration with a positive slope would translate that inflated ratio into an apparently higher concentration. The analyte peak could even be smaller than before while the calculated result rises.\n\nThe ratio does not identify which signal changed or why. Compare the two original areas as well as the normalized result. Retention, identity checks and the laboratory’s acceptance limits remain relevant when interpreting an unusual internal standard response."
       },
       {
@@ -407,7 +407,7 @@
       }
     ],
     "example": {
-      "prompt": "Two peaks appear at 4.8 and 5.2 minutes. Their baseline widths are 0.20 and 0.30 minutes. Calculate resolution.",
+      "prompt": "Two peaks appear at 4.8 and 5.2 minutes. Their baseline widths are 0.20 and 0.30 minutes. What is the resolution between the two peaks?",
       "solution": "Twice the spacing is 2 × 0.4 = 0.8 minutes. Divide by the summed width of 0.50 minutes to obtain a dimensionless resolution of 1.6."
     },
     "recall": {

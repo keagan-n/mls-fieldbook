@@ -114,6 +114,21 @@ export function Results({ s, exit }: { s: Session; exit: () => void }) {
   const [filter, setFilter] = useState('All')
   const [subject, select] = useState('')
   const present = areas.filter((a) => s.items.some((i) => getCase(i.id).area === a))
+  const visible = s.items
+    .map((t, i) => ({ t, i }))
+    .filter(({ t }) => {
+      if (subject && getCase(t.id).area !== subject) return false
+      if (
+        (filter === 'Incorrect' && (t.pick === 0 || t.pick === undefined)) ||
+        (filter === 'Flagged' && !t.flagged) ||
+        (filter === 'Unsure' && !t.unsure) ||
+        (filter === 'Unanswered' && t.pick !== undefined) ||
+        (filter === 'Changed' && (t.firstPick === undefined || t.firstPick === t.pick)) ||
+        (filter === 'Over pace' && (t.elapsed ?? 0) <= secondsPerCase(s.target) * 1000)
+      )
+        return false
+      return true
+    })
   const missed = s.items.filter((i) => i.pick !== undefined && i.pick !== 0).length
   const unanswered = s.items.filter((i) => i.pick === undefined).length
   return (
@@ -183,19 +198,22 @@ export function Results({ s, exit }: { s: Session; exit: () => void }) {
         ))}
       </div>
       <div className="result-list" key={filter + subject}>
-        {s.items.map((t, i) => {
-          if (subject && getCase(t.id).area !== subject) return null
-          if (
-            (filter === 'Incorrect' && (t.pick === 0 || t.pick === undefined)) ||
-            (filter === 'Flagged' && !t.flagged) ||
-            (filter === 'Unsure' && !t.unsure) ||
-            (filter === 'Unanswered' && t.pick !== undefined) ||
-            (filter === 'Changed' && (t.firstPick === undefined || t.firstPick === t.pick)) ||
-            (filter === 'Over pace' && (t.elapsed ?? 0) <= secondsPerCase(s.target) * 1000)
-          )
-            return null
-          return <AnswerRow key={i} t={t} i={i} />
-        })}
+        {visible.length ? (
+          visible.map(({ t, i }) => <AnswerRow key={i} t={t} i={i} />)
+        ) : (
+          <div className="row spread no-results">
+            <p role="status">No cases match this filter.</p>
+            <button
+              className="text"
+              onClick={() => {
+                setFilter('All')
+                select('')
+              }}
+            >
+              Clear filters
+            </button>
+          </div>
+        )}
       </div>
       <button className="primary" onClick={exit}>
         Done reviewing

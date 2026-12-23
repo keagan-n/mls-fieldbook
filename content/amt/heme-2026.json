@@ -5,7 +5,7 @@
     "lessonId": "heme-indices",
     "topic": "Hematocrit from particle data",
     "level": "Application",
-    "stem": "Which calculated packed cell fraction is consistent with these red cell channel measurements?",
+    "stem": "What is the calculated hematocrit in L/L?",
     "options": [
       "0.36 L/L",
       "0.45 L/L",
@@ -45,7 +45,7 @@
     "lessonId": "heme-indices",
     "topic": "Clotted specimen effect",
     "level": "Application",
-    "stem": "A newly collected CBC has low values in several cell lines. The technologist identifies small fibrin clots despite satisfactory analyzer controls. Which disposition is most reliable?",
+    "stem": "A fresh blood specimen contains small fibrin clots. Counts are low in several cell lines despite acceptable analyzer controls. What should the technologist do?",
     "options": [
       "Request a new collection",
       "Remove clots and average two counts",
@@ -71,7 +71,7 @@
     "lessonId": "heme-anemia",
     "topic": "Comparing binding capacity",
     "level": "Application",
-    "stem": "Two patients have low serum iron and low saturation. Which additional pair most favors absolute depletion in one patient over uncomplicated inflammatory sequestration?",
+    "stem": "Two patients have low serum iron and low transferrin saturation. Which additional findings favor absolute iron deficiency over iron sequestration due to inflammation?",
     "options": [
       "Increased TIBC and reduced ferritin",
       "Reduced TIBC and elevated ferritin",
@@ -101,10 +101,10 @@
     "lessonId": "heme-globin",
     "topic": "Alpha-chain shortage",
     "level": "Application",
-    "stem": "An infant’s molecular report shows loss of all four alpha globin genes. Which fetal hemoglobin pattern should prompt correlation with this finding?",
+    "stem": "Molecular testing in an infant shows deletion of all four α-globin genes. Which fetal hemoglobin pattern is expected?",
     "options": [
       "Predominant Hb Bart’s",
-      "Predominant ordinary HbF",
+      "Predominantly HbF",
       "Isolated elevation of HbA2",
       "Predominant HbA with normal indices"
     ],
@@ -131,7 +131,7 @@
     "lessonId": "heme-hemolysis",
     "topic": "Membrane phenotype",
     "level": "Application",
-    "stem": "An untransfused adult has chronic mild DAT-negative hemolysis. Most RBCs are elongated ovals and a parent has a similar film. Which mechanism merits priority?",
+    "stem": "An adult with mild chronic DAT-negative hemolysis has never received a transfusion. Most red cells are elongated ovals. A parent’s smear shows similar cells. What mechanism best explains the hemolysis?",
     "options": [
       "Inherited membrane skeletal instability",
       "Antibody-mediated removal of donor cells",
@@ -161,7 +161,7 @@
     "lessonId": "heme-mpn",
     "topic": "Classifying thrombocytosis",
     "level": "Application",
-    "stem": "Persistent thrombocytosis is accompanied by marked basophilia and a full spectrum of granulocyte precursors. Which positive result most directly redirects a provisional essential thrombocythemia workup toward CML?",
+    "stem": "A patient being evaluated for essential thrombocythemia has persistent thrombocytosis, marked basophilia and granulocytes at all stages of maturation. Which finding most strongly favors chronic myeloid leukemia?",
     "options": [
       "BCR::ABL1 fusion",
       "CALR frameshift",
@@ -191,7 +191,7 @@
     "lessonId": "heme-acute",
     "topic": "Cytogenetic correlation",
     "level": "Application",
-    "stem": "A marrow report identifies myeloid blasts and t(8;21)(q22;q22.1). The molecular report is negative for PML::RARA. Which additional fusion result would directly address the abnormality in the karyotype?",
+    "stem": "Marrow shows myeloid blasts and t(8;21)(q22;q22.1). Testing for PML::RARA is negative. Which fusion corresponds to the translocation?",
     "options": [
       "RUNX1::RUNX1T1",
       "PML::RARA",
@@ -221,7 +221,7 @@
     "lessonId": "heme-lymphoid",
     "topic": "Plasma cell classification",
     "level": "Application",
-    "stem": "An adult has an IgG component of 1.1 g/dL, no measurable urinary monoclonal protein, 4% clonal marrow plasma cells and no attributable organ damage, amyloidosis or defining biomarker. Which category best fits?",
+    "stem": "An adult has a serum monoclonal IgG concentration of 1.1 g/dL, no measurable urinary monoclonal protein and 4% clonal marrow plasma cells. There is no associated organ damage, amyloidosis or myeloma-defining biomarker. What is the most likely classification?",
     "options": [
       "Non-IgM MGUS",
       "Smoldering multiple myeloma",
@@ -251,7 +251,7 @@
     "lessonId": "heme-reticulocytes",
     "topic": "Subset versus total",
     "level": "Application",
-    "stem": "A marrow recovery report lists an absolute reticulocyte count and its immature subset. What percentage of circulating reticulocytes lies outside that subset?",
+    "stem": "What percentage of circulating reticulocytes are outside the immature fraction?",
     "options": [
       "75%",
       "25%",
@@ -295,7 +295,7 @@
     "lessonId": "heme-reticulocytes",
     "topic": "Extended circulation",
     "level": "Application",
-    "stem": "Corrected reticulocytes are 4% in two patients. One has a maturation factor of 1 and the other 2. Which comparison follows?",
+    "stem": "Two patients each have a corrected reticulocyte percentage of 4%. Their maturation factors are 1 and 2, respectively. How do their reticulocyte production indices compare?",
     "options": [
       "The first index is twice the second",
       "Both indices are identical",
@@ -303,7 +303,7 @@
       "The index cannot be derived without RBC count"
     ],
     "why": [
-      "4/1 = 4 and 4/2 = 2. Longer residence lowers the estimated daily production.",
+      "The reticulocyte production index is the corrected reticulocyte percentage divided by the maturation factor. The first index is 4 ÷ 1 = 4 and the second is 4 ÷ 2 = 2.",
       "Hematocrit correction alone does not adjust residence time.",
       "Multiplying by maturation time reverses the adjustment.",
       "Corrected percentages and maturation factors already supply the required inputs."
@@ -325,7 +325,7 @@
     "lessonId": "heme-film",
     "topic": "Comparing inclusion stains",
     "level": "Application",
-    "stem": "A smear shows peripheral granules in erythrocytes. The granules retain a blue iron reaction, while a separate supravital test for precipitated globin is negative. What is the best classification?",
+    "stem": "A blood smear shows granules along the edges of red cells. The granules stain blue with an iron stain. A separate supravital test for precipitated globin is negative. What are these cells and inclusions?",
     "options": [
       "Siderocytes with Pappenheimer bodies",
       "Reticulocytes with residual RNA",
@@ -355,7 +355,7 @@
     "lessonId": "heme-film",
     "topic": "Fetal hemoglobin retention",
     "level": "Application",
-    "stem": "A postpartum Kleihauer-Betke estimate is higher than expected. The mother has hereditary persistence of fetal hemoglobin. Which population can contribute to a positive count even in the absence of fetal red cells?",
+    "stem": "A mother with hereditary persistence of fetal hemoglobin has an unexpectedly high postpartum Kleihauer-Betke estimate. Which cells could account for a positive count even if no fetal red cells are present?",
     "options": [
       "Maternal red cells containing HbF",
       "Maternal red cells expressing D alone",
@@ -385,10 +385,10 @@
     "lessonId": "heme-enzymes",
     "topic": "Enzyme confirmation",
     "level": "Application",
-    "stem": "Clinical findings and enzyme testing support pyruvate kinase deficiency. Sequencing identifies one pathogenic PKLR variant, but the method omits large deletions. Which follow-up addresses the inheritance question?",
+    "stem": "Clinical findings and enzyme studies suggest pyruvate kinase deficiency. Sequencing detects one pathogenic PKLR variant but cannot detect large deletions. Which approach best addresses the possibility of a second affected PKLR allele?",
     "options": [
-      "Evaluate PKLR copy number for a second allele",
-      "Conclude one variant establishes both affected alleles",
+      "Evaluate PKLR copy number",
+      "Accept the single variant as evidence that both alleles are affected",
       "Repeat testing only for the known variant",
       "Sequence the X-linked G6PD locus for phase"
     ],
@@ -415,7 +415,7 @@
     "lessonId": "heme-differential",
     "topic": "Falling totals",
     "level": "Application",
-    "stem": "After chemotherapy the neutrophil percentage rises on the differential. How does the absolute neutrophil count change between these two reports?",
+    "stem": "The neutrophil percentage rises after chemotherapy. How does the absolute neutrophil count change?",
     "options": [
       "Falls by half",
       "Doubles",
@@ -467,7 +467,7 @@
     "lessonId": "heme-differential",
     "topic": "Absolute monocytes",
     "level": "Application",
-    "stem": "A differential assigns 12 of 200 leukocytes to monocytes. Total WBC is 15 × 10⁹/L. Which absolute monocyte count follows?",
+    "stem": "A differential of 200 leukocytes includes 12 monocytes. The WBC count is 15 × 10⁹/L. What is the absolute monocyte count?",
     "options": [
       "0.9 × 10⁹/L",
       "1.8 × 10⁹/L",
@@ -497,7 +497,7 @@
     "lessonId": "heme-chamber",
     "topic": "CSF chamber volume",
     "level": "Application",
-    "stem": "A CSF chamber count uses one part specimen and one part diluent. Each accepted chamber area contains 1 µL of diluted fluid. The two areas contain nine and seven nucleated cells. What concentration was present in the original CSF?",
+    "stem": "A chamber count uses equal volumes of CSF and diluent. Two accepted areas each contain 1 µL of diluted fluid. One has nine nucleated cells and the other seven. What is the nucleated cell concentration in the original CSF?",
     "options": [
       "16 cells/µL",
       "8 cells/µL",
@@ -527,7 +527,7 @@
     "lessonId": "heme-chamber",
     "topic": "Joint fluid differential",
     "level": "Application",
-    "stem": "Which neutrophil concentration corresponds to this inflammatory joint aspirate in SI units?",
+    "stem": "In SI units, what is the absolute neutrophil count in this synovial fluid specimen?",
     "options": [
       "15 × 10⁹/L",
       "5 × 10⁹/L",
@@ -575,7 +575,7 @@
     "lessonId": "heme-chamber",
     "topic": "Semen reporting",
     "level": "Application",
-    "stem": "A report lists progressive and nonprogressive motility separately. What is the concentration of all motile sperm in this complete specimen?",
+    "stem": "What is the concentration of all motile sperm in this complete specimen?",
     "options": [
       "8 million/mL",
       "24 million/mL",
@@ -657,7 +657,7 @@
     "lessonId": "heme-marrow",
     "topic": "Marrow iron compartments",
     "level": "Application",
-    "stem": "An aspirate particle contains abundant iron-positive macrophages but very few erythroblasts show iron granules. Which conclusion is most defensible?",
+    "stem": "A marrow aspirate particle contains many iron-positive macrophages but few erythroblasts with visible iron granules. What does this distribution of iron indicate?",
     "options": [
       "Storage iron is present despite sparse erythroblast staining",
       "Storage iron is absent because few erythroblasts stain",
@@ -687,12 +687,12 @@
     "lessonId": "heme-marrow",
     "topic": "Dysplasia after correction",
     "level": "Application",
-    "stem": "A patient with severe cobalamin deficiency has apparent erythroid dysplasia. Counts and morphology normalize after replacement. Which interpretation best fits?",
+    "stem": "A patient with severe cobalamin deficiency has apparent erythroid dysplasia. Blood counts and morphology return to normal after vitamin replacement. What best explains the initial marrow changes?",
     "options": [
       "Reversible impairment of precursor maturation",
-      "A single abnormal marrow proves persistent MDS",
-      "Restored counts prove a genetic clone has cleared",
-      "The finding establishes marrow fibrosis"
+      "Persistent myelodysplastic syndrome established by the first marrow findings",
+      "Elimination of a genetic clone established by the return of normal counts",
+      "Marrow fibrosis established by the initial dysplasia"
     ],
     "why": [
       "Nutritional abnormalities can mimic marrow dysplasia. Normalization supports that explanation.",
@@ -721,7 +721,7 @@
     "lessonId": "heme-itp",
     "topic": "Platelet immune testing",
     "level": "Application",
-    "stem": "Platelet-associated IgG is increased in a patient with thrombocytopenia and systemic illness. Why is this insufficient to label the condition primary ITP?",
+    "stem": "A patient with thrombocytopenia and a systemic illness has increased platelet-associated IgG. Why is this finding insufficient to establish primary immune thrombocytopenia?",
     "options": [
       "The result lacks disease specificity",
       "The result quantifies platelet survival",
@@ -751,7 +751,7 @@
     "lessonId": "heme-itp",
     "topic": "Pediatric platelet decline",
     "level": "Application",
-    "stem": "A well child has isolated thrombocytopenia after a recent illness. Examination shows skin petechiae only. A reviewed smear shows no clumps, blasts or fragments. Which initial approach is supported?",
+    "stem": "An otherwise well child has isolated thrombocytopenia after a recent illness. Petechiae are the only abnormal finding on examination. The smear shows no clumps, blasts or red cell fragments. Which initial evaluation is most appropriate?",
     "options": [
       "Use clinical exclusion without routine marrow examination",
       "Require a positive platelet autoantibody before considering ITP",
@@ -777,7 +777,7 @@
     "lessonId": "heme-subsets",
     "topic": "Mixed marker assignment",
     "level": "Application",
-    "stem": "Within a lymphocyte gate, 18% of events express CD16 or CD56. Five percentage points of the entire gate also express CD3 within that group. What percentage meets the conventional CD3-negative NK criterion?",
+    "stem": "Of all gated lymphocytes, 18% express CD16 or CD56 and 5% express CD3 in addition to CD16 or CD56. What percentage of all gated lymphocytes meet the conventional CD3-negative NK cell criterion?",
     "options": [
       "13%",
       "18%",
@@ -811,7 +811,7 @@
     "lessonId": "heme-subsets",
     "topic": "Ratio stability",
     "level": "Application",
-    "stem": "A follow-up summary contains only the CD4 to CD8 ratio. Which change in absolute counts is hidden by that summary? Both percentages use all lymphocytes as their denominator.",
+    "stem": "A follow-up report lists only the CD4/CD8 ratio. At each visit, percentages refer to all lymphocytes. What change in absolute CD4 and CD8 T-cell counts does the ratio obscure?",
     "options": [
       "Both subset concentrations fell by 50%",
       "Each subset concentration rose by 25%",
@@ -863,7 +863,7 @@
     "lessonId": "heme-analyzer",
     "topic": "Relative imprecision",
     "level": "Application",
-    "stem": "Which comparison of platelet control CVs is correct?",
+    "stem": "What are the coefficients of variation for the low and high platelet controls?",
     "options": [
       "10% at the low level and 1% at the high level",
       "1% at the low level and 10% at the high level",
@@ -871,7 +871,7 @@
       "10% for both levels"
     ],
     "why": [
-      "CV = 100 × SD/mean. Thus 200/20 = 10 and 200/200 = 1.",
+      "CV = 100 × SD ÷ mean. The low control has a CV of 100 × 2 ÷ 20 = 10%. The high control has a CV of 100 × 2 ÷ 200 = 1%.",
       "The smaller denominator increases the CV.",
       "Equal standard deviations need different denominators.",
       "Only the low level has a mean ten times the SD."
@@ -910,7 +910,7 @@
     "lessonId": "heme-analyzer",
     "topic": "Bias evaluation",
     "level": "Application",
-    "stem": "Replicate platelet counts cluster closely at each of three assigned levels. Which pattern best describes the disagreement between the analyzer means and the assigned values?",
+    "stem": "Replicate platelet counts agree closely at each of three levels. How do the analyzer means differ from the assigned values?",
     "options": [
       "Proportional positive bias",
       "Excess random imprecision",
@@ -962,7 +962,7 @@
     "lessonId": "heme-analyzer",
     "topic": "Range verification",
     "level": "Application",
-    "stem": "A US laboratory is reviewing calibration verification for a WBC method with a reportable interval of 0.5–100 × 10⁹/L. Which three assigned concentrations, in 10⁹/L, best cover the required parts of that interval?",
+    "stem": "A U.S. laboratory is verifying calibration for a WBC method with a reportable range of 0.5–100 × 10⁹/L. Which three concentrations (10⁹/L) best cover the required portions of this range?",
     "options": [
       "0.5, 50 and 100",
       "0.5, 5 and 100",
@@ -992,7 +992,7 @@
     "lessonId": "heme-globin",
     "topic": "Variant versus synthesis defect",
     "level": "Application",
-    "stem": "A patient has iron-replete microcytosis, preserved RBC count and elevated HbA2. The sickle solubility screen is negative. Which inherited mechanism best fits?",
+    "stem": "A patient with microcytosis has adequate iron stores, a preserved RBC count and elevated HbA₂. The sickle cell solubility screen is negative. Which inherited defect is most likely?",
     "options": [
       "Reduced beta globin synthesis",
       "Absence of all alpha globin production",
@@ -1001,7 +1001,7 @@
     ],
     "why": [
       "Beta thalassemia trait can increase HbA2 while producing small cells. A sickle screen addresses a different question.",
-      "This would cause severe fetal disease rather than an ordinary carrier picture.",
+      "Complete loss of α-globin production would cause severe disease in fetal life.",
       "Reduced delta synthesis would tend to lower HbA2.",
       "Membrane shape disorders do not characteristically increase HbA2."
     ],
@@ -1022,7 +1022,7 @@
     "lessonId": "heme-acute",
     "topic": "Tracking a diagnostic clone",
     "level": "Application",
-    "stem": "A patient’s diagnostic marrow had a type B NPM1 insertion. A follow-up report reads “Type A NPM1 insertion undetected.” The assay is validated only for type A and controls passed. Which interpretation belongs in the report?",
+    "stem": "Marrow testing at diagnosis showed a type B NPM1 insertion. A follow-up assay specific for type A insertions is negative. Controls are acceptable. How should the laboratory interpret this result?",
     "options": [
       "The original molecular target was outside assay coverage",
       "The original insertion fell below the limit of detection",
@@ -1052,7 +1052,7 @@
     "lessonId": "heme-hemolysis",
     "topic": "Complement-sensitive populations",
     "level": "Application",
-    "stem": "After a red cell transfusion, flow cytometry finds a GPI-deficient population in 38% of granulocytes and 6% of red cells. Which effect of transfusion can make the measured red cell fraction smaller even if production of deficient cells is unchanged?",
+    "stem": "After a red cell transfusion, flow cytometry shows GPI deficiency in 38% of granulocytes and 6% of red cells. Why can transfusion lower the measured percentage of deficient red cells despite unchanged production?",
     "options": [
       "Donor cells increase the denominator of the red cell fraction",
       "Donor cells increase the numerator of the red cell fraction",
@@ -1082,7 +1082,7 @@
     "lessonId": "heme-lymphoid",
     "topic": "Distinct splenic clones",
     "level": "Application",
-    "stem": "Two patients have mature clonal B cells. Which additional feature most strongly points away from typical CLL and toward classic hairy cell leukemia?",
+    "stem": "Two patients have clonal populations of mature B cells. Which additional finding most strongly favors classic hairy cell leukemia over typical CLL?",
     "options": [
       "Cytoplasmic projections with CD103 and CD25",
       "Coexpression of CD5 and CD23",
@@ -1112,9 +1112,9 @@
     "lessonId": "heme-platelets",
     "topic": "Closure time confounders",
     "level": "Application",
-    "stem": "Both platelet closure times are long in a patient with hematocrit 23% and platelets 65 × 10⁹/L. Which interpretation is safest?",
+    "stem": "Both platelet closure times are prolonged in a patient with a hematocrit of 23% and a platelet count of 65 × 10⁹/L. How should the closure times be interpreted?",
     "options": [
-      "Low cell concentrations can prolong closure",
+      "Anemia and thrombocytopenia can prolong closure times",
       "The pattern specifically proves aspirin exposure",
       "The pattern identifies a missing aggregation receptor",
       "The result excludes a quantitative platelet problem"
@@ -1142,7 +1142,7 @@
     "lessonId": "heme-coagulation",
     "topic": "Time-dependent effect",
     "level": "Application",
-    "stem": "Both patients have isolated aPTT prolongation. Anticoagulant interference has been excluded and matched controls are acceptable. A mix meets this laboratory’s correction criterion at 35 s or less. Which specimen shows evidence of a time-dependent inhibitor?",
+    "stem": "Two patients have isolated aPTT prolongation. Anticoagulant interference has been excluded, and matched controls are acceptable. This laboratory defines correction as an aPTT of 35 seconds or less after mixing. Which specimen shows evidence of a time-dependent inhibitor?",
     "options": [
       "Specimen A alone",
       "Specimen B alone",
@@ -1192,7 +1192,7 @@
     "lessonId": "heme-coagulation",
     "topic": "Functional fibrinogen",
     "level": "Application",
-    "stem": "Two plasma samples have equal fibrinogen antigen. In a validated Clauss assay, one clots more slowly after excess thrombin is added. No interfering drug is present. What does the calibration imply?",
+    "stem": "Two plasma specimens have equal fibrinogen antigen concentrations and no interfering drugs. In a validated Clauss assay, one takes longer to clot after addition of excess thrombin. What does the longer clotting time indicate?",
     "options": [
       "Lower functional fibrinogen in the slower sample",
       "More fibrinogen protein in the slower sample",
@@ -1222,7 +1222,7 @@
     "lessonId": "heme-consumption",
     "topic": "Consumption versus microangiopathy",
     "level": "Application",
-    "stem": "Which new result most strongly shifts the interpretation of thrombocytopenia and fragmented erythrocytes toward TTP in a pretreatment specimen?",
+    "stem": "A patient has thrombocytopenia and fragmented red cells. Which pretreatment result most strongly supports thrombotic thrombocytopenic purpura?",
     "options": [
       "ADAMTS13 activity 3%",
       "PT prolonged by 12 seconds",
@@ -1252,7 +1252,7 @@
     "lessonId": "heme-citrate",
     "topic": "Citrate imbalance",
     "level": "Application",
-    "stem": "A citrate tube intended for 4.5 mL of blood contains only 3.0 mL with the full 0.50 mL anticoagulant. What ratio and clot-time direction are expected if tested without correction?",
+    "stem": "A tube with 0.50 mL of citrate contains 3.0 mL of blood instead of the intended 4.5 mL. What is the actual blood-to-citrate ratio, and how could it affect clotting times if the specimen were tested as collected?",
     "options": [
       "6 to 1, possible prolongation",
       "9 to 1, no change expected",
@@ -1282,7 +1282,7 @@
     "lessonId": "heme-monitor",
     "topic": "Measurement direction",
     "level": "Application",
-    "stem": "During UFH monitoring, an anti-Xa method reports remaining active Xa through color generation. With valid controls and no competing drug, what paired change fits an increased heparin effect?",
+    "stem": "In an anti-Xa assay for unfractionated heparin, residual factor Xa activity produces color. Controls are acceptable, and no interfering drug is present. How does greater heparin activity affect color intensity and the reported anti-Xa result?",
     "options": [
       "Less color and higher calibrated anti-Xa",
       "More color and higher calibrated anti-Xa",
@@ -1312,7 +1312,7 @@
     "lessonId": "heme-thrombosis",
     "topic": "Pathway localization",
     "level": "Application",
-    "stem": "A patient has reduced antithrombin activity and proportionally reduced antigen on repeated valid testing away from acute illness and interfering drugs. Which pattern best describes the result?",
+    "stem": "Repeat testing shows proportional decreases in antithrombin activity and antigen. The patient has no acute illness and takes no interfering drugs. Which abnormality best explains this pattern?",
     "options": [
       "Quantitative antithrombin deficiency",
       "Qualitative deficiency with preserved protein amount",
@@ -1346,7 +1346,7 @@
     "lessonId": "heme-viscoelastic",
     "topic": "Trace persistence",
     "level": "Application",
-    "stem": "Two thromboelastography traces have different maximum amplitudes (MA). At 30 minutes after each maximum, what proportion of the peak amplitude has each trace lost?",
+    "stem": "What percentage of its maximum amplitude (MA) has each thromboelastography trace lost 30 minutes after reaching its peak?",
     "options": [
       "A lost 10% and B lost 40%",
       "A lost 90% and B lost 60%",
@@ -1398,7 +1398,7 @@
     "lessonId": "heme-fibrinolysis",
     "topic": "Substrate requirement",
     "level": "Application",
-    "stem": "A teaching comparison uses soluble fibrinogen, uncross-linked fibrin and XIIIa-stabilized fibrin. Which substrate can yield linked D regions after plasmin digestion?",
+    "stem": "Of soluble fibrinogen, uncross-linked fibrin and factor XIIIa-stabilized fibrin, which can yield linked D regions after plasmin digestion?",
     "options": [
       "Stabilized fibrin only",
       "Soluble fibrinogen only",
@@ -1428,7 +1428,7 @@
     "lessonId": "heme-fibrinolysis",
     "topic": "Fibrinolytic inhibitor defect",
     "level": "Application",
-    "stem": "A patient reports delayed bleeding after dental procedures. The results below were reproduced, and analytical interference has been excluded. Which mechanism is best supported?",
+    "stem": "A patient reports delayed bleeding after dental procedures. Repeat testing confirms the results shown, and analytical interference has been excluded. Which mechanism best explains the bleeding?",
     "options": [
       "Reduced plasmin inhibition per unit of antiplasmin",
       "Reduced amount of normally functioning antiplasmin",

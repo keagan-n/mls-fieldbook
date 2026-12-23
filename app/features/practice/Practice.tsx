@@ -3,18 +3,21 @@ import { Clock, X, Stop } from '../../components/Icons'
 import { Brand } from '../../components/Common'
 import { useApp } from '../../shell/context'
 import { formatClock, transition, type Action } from '../../core/study'
-import { continuePractice } from '../../core/adaptive'
+import { EndLessonDialog } from './EndLessonDialog'
+import { continuePractice, lessonPracticeExit } from '../../core/adaptive'
 
 import { AnswerReview } from './AnswerReview'
 import { Question } from './Question'
 
 export function Practice({ exit }: { exit: () => void }) {
-  const { profile, update, finish } = useApp()
+  const { profile, update, finish, temporary } = useApp()
   const s = profile.session!
   const { items, index, phase, deadline } = s,
     item = items[index]
   const [now, setNow] = useState(Date.now())
   const [flaggedOnly, onlyFlags] = useState(false)
+  const [endingLesson, setEndingLesson] = useState(false)
+  const lessonExit = lessonPracticeExit(s)
   const focus = useRef<HTMLElement>(null)
   const finished = phase === 'done',
     feedback = phase === 'feedback',
@@ -42,14 +45,21 @@ export function Practice({ exit }: { exit: () => void }) {
     function key(e: KeyboardEvent) {
       if (document.querySelector('dialog[open]')) return
       if (
+        e.defaultPrevented ||
+        e.isComposing ||
         e.altKey ||
         e.metaKey ||
         e.ctrlKey ||
         e.repeat ||
         (e.target instanceof HTMLElement &&
-          e.target.closest('input,textarea,select,summary,dialog,.calculator'))
+          e.target.closest('input,textarea,select,summary,dialog,.calculator,[contenteditable]'))
       )
         return
+      if (lessonExit && e.key === 'Escape' && !e.shiftKey) {
+        e.preventDefault()
+        setEndingLesson(true)
+        return
+      }
       const position = 'abcd'.indexOf(e.key.toLowerCase())
       if (timed && item && e.key.toLowerCase() === 'f') {
         e.preventDefault()
@@ -86,6 +96,11 @@ export function Practice({ exit }: { exit: () => void }) {
           <Brand />
           <strong>{s.title}</strong>
           <div className="row session-buttons">
+            {lessonExit && (
+              <button className="text end-lesson" onClick={() => setEndingLesson(true)}>
+                End lesson practice
+              </button>
+            )}
             {s.stream && (feedback || index > 0) && (
               <button className="text" onClick={finish}>
                 <Stop size={17} />
@@ -93,7 +108,7 @@ export function Practice({ exit }: { exit: () => void }) {
               </button>
             )}
             <button className="secondary" onClick={exit}>
-              Save &amp; exit <X size={17} />
+              {temporary ? 'Pause & exit' : 'Save & exit'} <X size={17} />
             </button>
           </div>
         </div>
@@ -111,6 +126,9 @@ export function Practice({ exit }: { exit: () => void }) {
           <Question s={s} clock={clock} now={now} canAnswer={canAnswer} send={send} />
         )}
       </main>
+      {endingLesson && lessonExit && (
+        <EndLessonDialog cancel={() => setEndingLesson(false)} exit={exit} />
+      )}
     </>
   )
 }

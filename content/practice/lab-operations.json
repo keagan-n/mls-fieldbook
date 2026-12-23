@@ -497,7 +497,7 @@
     "area": "Lab operations",
     "lessonId": "ops-quality",
     "topic": "Referral report integrity",
-    "stem": "A referring US laboratory receives a specialized report with a method-specific interpretation. The ordering clinician asks the referring lab to change that interpretation to match its own method. Which handling meets CLIA?",
+    "stem": "A referring US laboratory receives a specialized report with a method-specific interpretation. The ordering clinician asks the referring lab to change that interpretation to match its own method. Under CLIA, how should the referring laboratory handle this request?",
     "options": [
       "Keep the issued interpretation and exact report available",
       "Replace the interpretation while retaining the numerical result",
@@ -547,7 +547,7 @@
     "area": "Lab operations",
     "lessonId": "ops-quality",
     "topic": "Proficiency communication",
-    "stem": "Two sites of a US laboratory participate in the same proficiency event. Both have submitted results. The shared due date is Friday. On Thursday a supervisor requests a cross-site result comparison. What is the earliest defensible timing under CLIA?",
+    "stem": "Two sites of a US laboratory participate in the same proficiency event. Both have submitted results. The shared due date is Friday. On Thursday a supervisor requests a cross-site result comparison. Under CLIA, when may the two sites first compare results?",
     "options": [
       "After the event reporting date has passed",
       "Immediately after both submissions are acknowledged",
@@ -619,7 +619,7 @@
     "area": "Lab operations",
     "lessonId": "ops-management",
     "topic": "Constrained capacity",
-    "stem": "Two assays share one analyzer with 120 available minutes. Each assay has demand exceeding capacity. Fixed costs are unchanged, runs cannot be split, and the aim is to maximize savings compared with referral. What allocation is optimal?",
+    "stem": "Two assays share one analyzer with 120 available minutes. Each assay has demand exceeding capacity. Fixed costs are unchanged, runs cannot be split, and the aim is to maximize savings compared with referral. Which schedule saves the most money compared with referral?",
     "table": [
       [
         "Assay",

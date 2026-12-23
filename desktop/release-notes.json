@@ -1,8 +1,10 @@
 {
-  "version": "0.4.0",
+  "version": "0.5.0",
   "notes": [
-    "See what changed and install verified updates from inside MLS Fieldbook.",
-    "Choose Later to keep studying. Updates wait until your timed session ends.",
-    "Find automatic backups in Progress under Open update backups."
+    "Browse 140 lessons by subject and choose from 33 topic groups.",
+    "Exit a lesson with Escape or end lesson practice while keeping checked answers.",
+    "Read revised questions, lesson explanations and clearer feedback in the existing study screens.",
+    "Import or export an optional encrypted study library from Progress. Private materials stay off the update service.",
+    "Use improved keyboard navigation, calculator spacing and timed review controls."
   ]
 }

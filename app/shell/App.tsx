@@ -7,7 +7,7 @@ import { startPractice, continuePractice } from '../core/adaptive'
 import { download } from '../platform/storage'
 import { lessonMap, type Credential } from '../core/library'
 import { Brand } from '../components/Common'
-import { Cap, Play, Down, Left } from '../components/Icons'
+import { Cap, Play, Down } from '../components/Icons'
 import { useEffect, useMemo, useRef, useState } from 'react'
 import { useProfile } from './useProfile'
 import { useSessionClock } from './useSessionClock'
@@ -40,6 +40,7 @@ export function App() {
   const [builder, changeBuilder] = useState(selection())
   const [report, showResults] = useState<Session>()
   const [activity, setActivity] = useState<{ deck: Deck; area: string }>()
+  const fromQuestion = useRef(false)
   const savedOffset = useRef<number | undefined>(undefined)
 
   const history = useMemo(() => summarize(profile.log), [profile.log])
@@ -69,10 +70,7 @@ export function App() {
     mainPage === 'Library' ? libraryPages : mainPage === 'Progress' ? ['Progress', 'Review'] : []
   useEffect(() => {
     if (lessonId) return
-    if (
-      (report || activity || page === 'Progress' || page === 'Review') &&
-      savedOffset.current !== undefined
-    ) {
+    if (savedOffset.current !== undefined) {
       window.scrollTo(0, savedOffset.current)
       savedOffset.current = undefined
     } else window.scrollTo(0, 0)
@@ -93,6 +91,21 @@ export function App() {
     go('Study')
     run(true)
   }
+  function exitLesson() {
+    if (fromQuestion.current && active) resume()
+    else openLesson(undefined)
+  }
+  const returnLabel = report
+    ? 'Back to ' + report.title + ' results'
+    : activity
+      ? 'Back to exercises'
+      : fromQuestion.current && active
+        ? 'Back to question'
+        : page === 'Review'
+          ? 'Back to review queue'
+          : page === 'Progress'
+            ? 'Back to progress'
+            : 'Exit lesson'
   useDesktopMenu((command) => {
     if (document.querySelector('dialog[open]')) return
     if (command === 'updates') updates.check()
@@ -120,6 +133,7 @@ export function App() {
     run(checked(active) > 0)
   }
   const app: Fieldbook = {
+    temporary: !!warning,
     profile,
     update,
     history,
@@ -171,12 +185,11 @@ export function App() {
       go('Practice')
     },
     learn: (id) => {
-      if (displayed && !lessonId) {
+      if (!lessonId) {
+        fromQuestion.current = running && !!active
         savedOffset.current = window.scrollY
-        showResults(displayed)
+        if (displayed) showResults(displayed)
       }
-      if (!lessonId && (activity || page === 'Progress' || page === 'Review'))
-        savedOffset.current = window.scrollY
       update((p) => ({ ...p, lastLesson: id }))
       run(false)
       openLesson(id)
@@ -232,24 +245,13 @@ export function App() {
           </header>
           <main className="wrap">
             {page === 'Study' && !lesson && !modal && updates.banner}
-            {report && lesson && (
-              <button className="text return" onClick={() => openLesson(undefined)}>
-                <Left size={16} />
-                Back to {report.title} results
-              </button>
-            )}
-            {lesson && !report && (activity || page === 'Review' || page === 'Progress') && (
-              <button className="text return" onClick={() => openLesson(undefined)}>
-                <Left size={16} />
-                Back to {activity ? 'exercises' : page === 'Review' ? 'review queue' : 'progress'}
-              </button>
-            )}
-            {active && (page !== 'Study' || lesson) && !activity && !report && (
+            {active && !lesson && page !== 'Study' && !activity && !report && (
               <div className="resume row">
                 <div className="grow">
                   <strong>{active.title}</strong>
                   <small>
-                    {active.deadline ? 'Timer running' : 'Saved session'} ·{' '}
+                    {active.deadline ? 'Timer running' : warning ? 'Temporary session' : 'Saved session'}{' '}
+                    ·{' '}
                     {active.stream
                       ? checked(active) + ' answered'
                       : active.index === -1
@@ -259,7 +261,7 @@ export function App() {
                 </div>
                 <button className="primary" onClick={resume}>
                   <Play size={15} />
-                  {lesson ? 'Back to question' : 'Resume'}
+                  Resume
                 </button>
                 {active.stream && checked(active) > 0 ? (
                   <button onClick={finish}>Finish &amp; review</button>
@@ -288,7 +290,13 @@ export function App() {
               </div>
             )}
             {lesson ? (
-              <Reader key={lesson.id} lesson={lesson} back={() => go('Library')} />
+              <Reader
+                key={lesson.id}
+                lesson={lesson}
+                back={() => go('Library')}
+                exit={exitLesson}
+                returnLabel={returnLabel}
+              />
             ) : page === 'Study' ? (
               <Dashboard />
             ) : page === 'Practice' ? (

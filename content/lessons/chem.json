@@ -3,7 +3,7 @@
     "id": "chem-glucose",
     "area": "Chemistry",
     "title": "Glucose and ketones",
-    "objective": "Distinguish a change in glycemia from changes in specimen stability, cell age and ketone chemistry.",
+    "objective": "Interpret glucose, HbA1c and ketone results in light of specimen handling, red cell survival and the substances each assay measures.",
     "cases": [
       "C02",
       "C11",
@@ -14,15 +14,15 @@
     ],
     "sections": [
       {
-        "title": "Connect the units to the biology",
-        "body": "Glucose is a fuel carried in blood. After a meal, insulin promotes uptake by muscle and fat and limits glucose release from the liver. During fasting the liver supplies glucose between meals. Timing matters because the same concentration can have different implications before a meal and during a standardized glucose challenge.\n\nPlasma is the fluid portion of anticoagulated blood. A glucose result describes the amount in a given volume of plasma. Milligrams per deciliter (mg/dL) express mass per volume. Millimoles per liter (mmol/L) count the amount of substance per volume. For glucose, 1 mmol weighs about 180 mg. A liter contains ten deciliters, so 1 mmol/L corresponds to about 18 mg/dL. The factor depends on the substance. Applying 18 to another analyte can produce a plausible but incorrect result.\n\nHemoglobin A1c is the fraction of hemoglobin with glucose attached. An A1c reported as a percentage has a different denominator. Even when both reports display the same number, their meanings differ."
+        "title": "Glucose concentration and HbA1c units",
+        "body": "After a meal, insulin promotes glucose uptake by muscle and fat and limits glucose release from the liver. Between meals, the liver helps maintain blood glucose. Timing matters because the same concentration can have different implications before a meal and during a standardized glucose challenge.\n\nPlasma is the fluid portion of anticoagulated blood. A glucose result describes the amount in a given volume of plasma. Milligrams per deciliter (mg/dL) express mass per volume. Millimoles per liter (mmol/L) count the amount of substance per volume. For glucose, 1 mmol weighs about 180 mg. A liter contains ten deciliters, so 1 mmol/L corresponds to about 18 mg/dL. The factor depends on the substance. Applying 18 to another analyte can produce a plausible but incorrect result.\n\nHemoglobin A1c is the fraction of hemoglobin with glucose attached. An A1c reported as a percentage has a different denominator. Even when both reports display the same number, their meanings differ."
       },
       {
         "title": "What time period does the result describe?",
         "body": "Glucose in a tube can fall while the patient’s glucose stays constant. Blood cells keep metabolizing glucose until the laboratory separates them from plasma or rapidly inhibits glycolysis. Fluoride inhibits enolase late in the pathway. During the first hours, earlier reactions can still consume glucose. A gel tube only separates cells after centrifugation. For a delayed collection route, verify the use of a rapidly acting inhibitor or prompt cooling and separation under a validated protocol.\n\nHbA1c reflects glucose exposure accumulated by circulating red cells. Shortened survival leaves a younger population with less time to accumulate glycated hemoglobin. After blood loss, a low HbA1c can therefore coexist with repeated high glucose measurements. A variant that interacts with one assay presents a different problem. Check the NGSP table for the exact method before deciding whether another instrument will help."
       },
       {
-        "title": "Apply diagnostic limits deliberately",
+        "title": "Diagnostic thresholds and confirmation",
         "body": "For nonpregnant adults, compare the actual collection conditions with the diagnostic test definition. A casual specimen cannot be labeled fasting retrospectively. In someone without unequivocal hyperglycemia, confirm an abnormal result. If two tests disagree across their decision limits, repeat the elevated test and investigate interference. Rerunning the original tube checks repeatability but cannot demonstrate persistent hyperglycemia.\n\nAn oral glucose tolerance test also requires correct timing. A two-hour value is interpreted relative to a standardized glucose challenge. A random glucose collected two hours after an ordinary meal may look numerically similar, but its carbohydrate load and preparation were uncontrolled.",
         "table": [
           [
@@ -48,13 +48,13 @@
         ]
       },
       {
-        "title": "Follow the chemical species",
+        "title": "Which ketones does the assay detect?",
         "body": "During ketoacidosis, β-hydroxybutyrate can predominate. Routine nitroprusside testing detects acetoacetate and misses β-hydroxybutyrate. During recovery the balance shifts toward acetoacetate. A darker urine pad can accompany falling circulating ketones. The adult consensus defines biochemical resolution by plasma ketones below 0.6 mmol/L alongside either venous pH of at least 7.3 or bicarbonate of at least 18 mmol/L.\n\nAt the other glucose extreme, interpretation depends on sampling during the low value. Insulin secretion releases C-peptide. Both a secretagogue and an insulin-secreting tumor can leave both markers inappropriately high. A targeted drug assay on an episode sample can distinguish these possibilities."
       }
     ],
     "example": {
-      "prompt": "An outpatient’s unseparated glucose measures 119 mg/dL after three hours. Promptly separated fasting specimens on two subsequent days measure 129 and 132 mg/dL. How should you reconcile the results?",
-      "solution": "Both properly handled specimens cross 126 mg/dL. The delayed sample may have lost glucose through glycolysis. Averaging all three would mix specimens with different handling histories."
+      "prompt": "An outpatient’s blood specimen remains in contact with cells for three hours before testing. Glucose is 119 mg/dL. Two promptly separated fasting specimens collected on different days give 129 and 132 mg/dL. How could specimen handling explain the difference?",
+      "solution": "Cells continue to consume glucose after collection. This can lower the result in the delayed specimen. Both promptly separated fasting specimens exceed 126 mg/dL. Averaging the three results would obscure the effect of the collection delay."
     },
     "recall": {
       "prompt": "Why might changing HbA1c methods fail to correct disagreement after acute bleeding?",
@@ -115,7 +115,7 @@
     "id": "chem-acid",
     "area": "Chemistry",
     "title": "Acid–base disorders",
-    "objective": "Use expected compensation and changes in the anion gap to identify simultaneous disorders.",
+    "objective": "Use the anion gap and the expected respiratory response to identify mixed acid–base disorders.",
     "cases": [
       "C04",
       "C19",
@@ -125,14 +125,14 @@
     "sections": [
       {
         "title": "Where does the missing bicarbonate go?",
-        "body": "Hydrogen ions make a solution more acidic. Bicarbonate can bind a hydrogen ion, forming carbonic acid that can become carbon dioxide and water. If an acid releases hydrogen ions into blood, buffering consumes bicarbonate. Breathing out more carbon dioxide helps limit the fall in pH. A low bicarbonate concentration can also result from losing bicarbonate directly, for example through the gut.\n\nThese mechanisms leave different clues because plasma remains electrically neutral. The anion gap is a bookkeeping difference between the positive and negative ions included in a particular calculation. The small baseline gap partly reflects negatively charged proteins such as albumin that the calculation leaves out. There is no physical shortage of negative charge.\n\nConsider a fall in bicarbonate at a stable sodium concentration. If chloride rises by the same amount, the sum of those measured negative ions stays constant. If chloride barely changes, another negative ion may now account for more of the charge. Lactate is one example. A gap estimates the size of that difference without identifying the missing ion."
+        "body": "Hydrogen ions make a solution more acidic. Bicarbonate can bind a hydrogen ion, forming carbonic acid that can become carbon dioxide and water. If an acid releases hydrogen ions into blood, buffering consumes bicarbonate. Breathing out more carbon dioxide helps limit the fall in pH. A low bicarbonate concentration can also result from losing bicarbonate directly, for example through the gut.\n\nThese mechanisms leave different clues because plasma remains electrically neutral. The anion gap is the difference between the concentrations of the measured cations and anions included in the calculation. The small baseline gap partly reflects negatively charged proteins such as albumin that the calculation leaves out. There is no physical shortage of negative charge.\n\nConsider a fall in bicarbonate at a stable sodium concentration. If chloride rises by the same amount, the sum of those measured negative ions stays constant. If chloride barely changes, another negative ion may now account for more of the charge. Lactate is one example. A gap estimates the size of that difference without identifying the missing ion."
       },
       {
         "title": "Start with the ratio",
         "body": "Blood pH depends on the balance between bicarbonate and dissolved carbon dioxide. Bicarbonate supplies the metabolic side of the buffer pair. Ventilation controls arterial carbon dioxide tension, or PaCO₂. Lower bicarbonate tends to lower pH. Lower PaCO₂ tends to raise it. If both are low, either could represent a compensatory response to the other. The measured pH helps establish which effect dominates.\n\nDistinguish acidemia, the observed low pH, from acidosis, a process tending to lower pH. Two strong processes can bring the measured pH close to normal. Check the chemistry and blood gas collection times before combining them. A result obtained after a ventilation change may describe a different physiological state.\n\nKeep units visible during interpretation. A pressure in mm Hg and a concentration in mmol/L need a physiological relationship such as the compensation formula. Their absolute numerical difference has no independent diagnostic meaning."
       },
       {
-        "title": "Predict a response before interpreting it",
+        "title": "Expected respiratory compensation",
         "body": "For primary metabolic acidosis, Winter’s formula estimates PaCO₂ in mm Hg as 1.5 times bicarbonate in mmol/L plus 8, with a tolerance of about 2 mm Hg on either side. Compare the measured value with that interval. A patient may be breathing rapidly and still retaining more carbon dioxide than expected for the severity of acidosis.\n\nSalicylates illustrate the value of this prediction. Direct respiratory stimulation can lower carbon dioxide more than expected. Organic acid accumulation can simultaneously reduce bicarbonate. An alkalemic pH therefore does not exclude a substantial metabolic acidosis.\n\nFirst establish that a metabolic acidosis is present. Chronic respiratory alkalosis can also lower bicarbonate through renal adaptation. A newly elevated gap supplies independent evidence for a metabolic acid load. A near-normal pH can result when that load is accompanied by enough additional carbon dioxide loss.",
         "table": [
           [
@@ -159,11 +159,11 @@
       }
     ],
     "example": {
-      "prompt": "An arterial sample has pH 7.15, PaCO₂ 36 mm Hg and bicarbonate 12 mmol/L. Sodium is 140 and chloride 104 mmol/L. Assume normal albumin and a baseline gap of 12. What processes coexist?",
+      "prompt": "Arterial pH is 7.15, PaCO₂ is 36 mm Hg and bicarbonate is 12 mmol/L. Sodium is 140 mmol/L and chloride is 104 mmol/L. Albumin is normal and the baseline anion gap is 12 mmol/L. Which acid–base disorders are present?",
       "solution": "The gap is 140 − 104 − 12 = 24 mmol/L. Adding its 12-point rise back to bicarbonate gives 24. Expected PaCO₂ is 26 ± 2 mm Hg. The observed 36 indicates respiratory acidosis superimposed on high-gap metabolic acidosis."
     },
     "recall": {
-      "prompt": "Why can a PaCO₂ in the ordinary reference interval indicate respiratory failure to compensate?",
+      "prompt": "Why can a PaCO₂ within the reference interval indicate inadequate respiratory compensation for metabolic acidosis?",
       "solution": "Severe metabolic acidosis should trigger substantial CO₂ removal. A conventional reference interval ignores the expected response to that specific bicarbonate concentration."
     },
     "sources": [
@@ -193,7 +193,7 @@
       ]
     ],
     "walkthrough": {
-      "prompt": "Two cases have confirmed metabolic acidosis, normal albumin and a usual anion gap of 12 mmol/L. Both have sodium 140 and bicarbonate 14 mmol/L. Chloride is 114 in one and 104 mmol/L in the other. Which difference needs an explanation?",
+      "prompt": "Two patients with metabolic acidosis have normal albumin and a baseline anion gap of 12 mmol/L. Both have sodium of 140 mmol/L and bicarbonate of 14 mmol/L. Chloride is 114 mmol/L in one patient and 104 mmol/L in the other. How does the chloride concentration affect the anion gap in each patient?",
       "steps": [
         "Use the same convention for both cases. The supplied baseline excludes potassium, so calculate sodium − (chloride + bicarbonate).",
         "With chloride 114, the gap is 140 − (114 + 14) = 12 mmol/L. The higher chloride accounts for the lower bicarbonate in the measured sum.",
@@ -205,7 +205,7 @@
     "id": "chem-kidney",
     "area": "Chemistry",
     "title": "Filtration and electrolytes",
-    "objective": "Identify when body size, marker production or specimen composition changes the meaning of a reported concentration.",
+    "objective": "Explain how body surface area and marker production affect estimated GFR and how the plasma water fraction affects sodium measurements.",
     "cases": [
       "C03",
       "C18",
@@ -215,7 +215,7 @@
     ],
     "sections": [
       {
-        "title": "Build clearance from the amount leaving the body",
+        "title": "From urinary excretion to clearance",
         "body": "Each kidney contains filtering units called nephrons. In a nephron, a cluster of small vessels called a glomerulus lets water and many small solutes enter a tubule while retaining blood cells and most large proteins. The tubule reabsorbs needed material into blood and can secrete other substances into the fluid that becomes urine. The volume filtered and the volume of urine produced can differ greatly.\n\nClearance asks a specific question. What volume of plasma contains the amount of a substance excreted in one minute? First multiply urine concentration by urine flow to obtain the amount excreted per minute, using matching volume units. Divide that rate by the plasma concentration. The amount units cancel, leaving a volume per minute.\n\nCreatinine comes largely from muscle metabolism. It is filtered, and a small additional amount enters urine by tubular secretion. Creatinine clearance can therefore overestimate the glomerular filtration rate. Collecting only part of the urine can bias the calculation in the opposite direction."
       },
       {
@@ -223,8 +223,8 @@
         "body": "At steady state, creatinine entering the circulation balances its removal. Muscle contributes to production. When muscle mass falls, the serum concentration may decline even at unchanged filtration. An equation interpreting that lower concentration can return a higher estimated glomerular filtration rate, or eGFR. In rapidly evolving kidney injury, the concentration may still be moving toward its new steady state. Comparing two displayed eGFR values then risks assigning precision to a changing process.\n\nCystatin C offers another filtration marker with different sources of variation. The combined creatinine and cystatin C equation generally improves estimation when a result lies close to a decision threshold and neither marker has a major confounder. A laboratory combines them through a validated equation. Their raw numbers have different units and cannot be averaged."
       },
       {
-        "title": "Read the denominator",
-        "body": "An indexed eGFR describes filtration normalized to 1.73 m² of body surface area. To estimate absolute filtration in mL/min, multiply the indexed value by actual surface area divided by 1.73 m². Before applying a drug-specific rule, establish whether it calls for an indexed value, an absolute value or a different estimate such as creatinine clearance. These quantities are related but not interchangeable.\n\nA timed urinary creatinine clearance has another vulnerability. If the patient omits a void, the collected amount of creatinine falls. The calculated clearance can then be misleading even if the serum measurement is accurate.",
+        "title": "Indexed and absolute GFR",
+        "body": "An indexed eGFR describes filtration normalized to 1.73 m² of body surface area. To estimate absolute filtration in mL/min, multiply the indexed value by actual surface area divided by 1.73 m². Before applying a drug-specific rule, establish whether it calls for an indexed value, an absolute value or a different estimate such as creatinine clearance. These quantities are related but not interchangeable.\n\nA timed creatinine clearance also depends on a complete urine collection. If the patient omits a void, the collected amount of creatinine falls. The calculated clearance can then be misleading even if the serum measurement is accurate.",
         "table": [
           [
             "Finding",
@@ -254,11 +254,11 @@
       }
     ],
     "example": {
-      "prompt": "An indexed eGFR is 72 mL/min/1.73 m² in an adult with a surface area of 1.47 m². A report requests absolute units. Which number should appear?",
+      "prompt": "An adult with a body surface area of 1.47 m² has an indexed eGFR of 72 mL/min/1.73 m². What is the estimated absolute GFR in mL/min?",
       "solution": "72 × 1.47/1.73 ≈ 61 mL/min. The smaller body surface area makes absolute filtration lower than the indexed figure. Keep the original indexed value available for comparison."
     },
     "recall": {
-      "prompt": "A formula uses twice sodium. How much would a sodium error of −6 mmol/L change the gap if all else stayed fixed?",
+      "prompt": "A laboratory estimates osmolality using a formula that includes 2 × sodium. If measured sodium is 6 mmol/L too low and all other values stay fixed, how does the osmolality gap change?",
       "solution": "The calculated value falls by 12 mOsm/kg. Subtracting that smaller value increases the apparent gap by about 12 mOsm/kg."
     },
     "sources": [
@@ -304,7 +304,7 @@
     "id": "chem-cardiac",
     "area": "Chemistry",
     "title": "Lipids and cardiac injury",
-    "objective": "Separate cholesterol cargo, particle burden and evidence of myocardial injury when interpreting a cardiovascular panel.",
+    "objective": "Compare cholesterol concentration with lipoprotein particle number and interpret serial troponin measurements for evidence of myocardial injury.",
     "cases": [
       "C01",
       "C05",
@@ -313,15 +313,15 @@
     ],
     "sections": [
       {
-        "title": "Measure cargo and count carriers",
-        "body": "Cholesterol travels in lipoprotein particles. A cholesterol concentration describes the mass of cargo per blood volume. The number of particles carrying that mass can vary. Each major circulating atherogenic particle carries a single structural apolipoprotein B molecule, so the apoB concentration gives information about particle burden. A patient with many relatively cholesterol-poor particles can have higher apoB than another person with similar LDL cholesterol.\n\nNon-HDL cholesterol is total cholesterol minus HDL cholesterol. This includes cholesterol in LDL and other atherogenic particles, including triglyceride-rich remnants. It remains calculable when a laboratory withholds calculated LDL, provided both component measurements are valid. For a percentage decrease, divide the fall by the original value and multiply by 100. Substituting the follow-up value changes the question.\n\nInspect changes in the component measurements before trusting a derived trend. A decrease in total cholesterol accompanied by an equal fall in HDL leaves non-HDL unchanged. Comparing total cholesterol alone would conceal that arithmetic."
+        "title": "Cholesterol concentration and particle number",
+        "body": "Cholesterol travels in lipoprotein particles. Two specimens can contain the same mass of cholesterol per deciliter but different numbers of lipoprotein particles. Each major circulating atherogenic particle carries a single structural apolipoprotein B molecule, so the apoB concentration gives information about particle burden. A patient with many relatively cholesterol-poor particles can have higher apoB than another person with similar LDL cholesterol.\n\nNon-HDL cholesterol is total cholesterol minus HDL cholesterol. This includes cholesterol in LDL and other atherogenic particles, including triglyceride-rich remnants. It remains calculable when a laboratory withholds calculated LDL, provided both component measurements are valid. For a percentage decrease, divide the fall by the original value and multiply by 100. Substituting the follow-up value changes the question.\n\nInspect changes in the component measurements before trusting a derived trend. A decrease in total cholesterol accompanied by an equal fall in HDL leaves non-HDL unchanged. Comparing total cholesterol alone would conceal that arithmetic."
       },
       {
-        "title": "Why two lipid panels can tell different stories",
+        "title": "Why LDL cholesterol and apoB can disagree",
         "body": "Begin with what each result counts. Triglycerides and cholesterol travel inside lipoproteins because neither dissolves readily in water. A laboratory cholesterol result measures a mass per volume of plasma. That mass could be spread across many lightly loaded particles or a smaller number carrying more cholesterol apiece. Each LDL particle has one apoB molecule. ApoB concentration also reflects other apoB-containing particles, so it is a useful marker of their combined number.\n\nNon-HDL cholesterol is the total cholesterol left after subtracting HDL cholesterol. It includes cholesterol in LDL and in other potentially atherogenic particles such as remnants. Two patients can have identical LDL cholesterol but different non-HDL values. Before deciding that two tests disagree, identify both the material being measured and the particle groups included. A concentration of triglyceride cannot simply be added to a concentration of cholesterol to give a particle count."
       },
       {
-        "title": "Know where the equation stops",
+        "title": "Limits of the Friedewald equation",
         "body": "The conventional Friedewald equation subtracts HDL cholesterol and an estimate of VLDL cholesterol from total cholesterol. In mg/dL, that estimate is triglycerides divided by five. Its weakness is the assumed relationship between triglyceride and cholesterol content. As composition changes, a perfectly executed calculation can produce a poor estimate. Modern equations extend useful reporting under specified conditions. Check the exact version and local validation. Truncating triglycerides to the highest permitted input invents a new specimen.",
         "table": [
           [
@@ -352,8 +352,8 @@
       }
     ],
     "example": {
-      "prompt": "A referral sample reports troponin I 0.030 ng/mL. A local assay reports troponin T 38 ng/L two hours later. Can the laboratory report an 8 ng/L rise?",
-      "solution": "The first value converts to 30 ng/L because one liter contains 1,000 mL. The two assays measure different troponins. Matching the units cannot make this a valid serial delta."
+      "prompt": "A referring laboratory reports troponin I of 0.030 ng/mL. Two hours later, the local laboratory reports troponin T of 38 ng/L. Do the results establish an 8 ng/L rise?",
+      "solution": "The first value converts to 30 ng/L because one liter contains 1,000 mL. The assays measure different proteins, troponin I and troponin T. Even after unit conversion, subtracting these results cannot establish a change in either protein."
     },
     "recall": {
       "prompt": "Can non-HDL cholesterol stay constant while apoB rises?",
@@ -394,7 +394,7 @@
     "id": "chem-calcium",
     "area": "Chemistry",
     "title": "Calcium and adrenal testing",
-    "objective": "Use feedback, collection conditions and medication history to recognize misleading endocrine measurements.",
+    "objective": "Interpret calcium in relation to PTH, albumin and pH, and assess how medications and sampling conditions affect adrenal tests.",
     "cases": [
       "C21",
       "C22",
@@ -405,12 +405,12 @@
     ],
     "sections": [
       {
-        "title": "Interpret calcium and its regulator together",
+        "title": "How PTH responds to ionized calcium",
         "body": "Parathyroid hormone, or PTH, responds to the ionized fraction of calcium. Rising ionized calcium normally suppresses PTH release. A value inside the population reference interval can therefore be unexpectedly high in confirmed hypercalcemia. Conversely, a low calcium concentration should stimulate secretion. Interpret both values from a comparable time point and review renal function, phosphate and magnesium before assigning the defect.\n\nTotal calcium includes protein-bound calcium. A change in albumin can alter the total without an equivalent change in free calcium. When binding conditions are unusual, direct ionized calcium helps establish the physiological disturbance. Acid–base changes also affect binding, making specimen handling relevant.\n\nThink through the effect of altered binding before correcting a number. A rise in pH increases calcium binding to albumin and can reduce ionized calcium even when total calcium changes little. Loss of carbon dioxide from an exposed sample may therefore alter the result during transport."
       },
       {
         "title": "Separate calcium concentration from calcium binding",
-        "body": "Calcium circulates in three broad pools. Some is free as ionized calcium, some is attached to proteins such as albumin and some forms complexes with small anions. A total calcium assay includes all three. Ionized calcium is the fraction that directly participates in signaling and is sensed by the parathyroid glands.\n\nA fall in albumin can lower total calcium while the free concentration stays stable. A rise in pH can instead increase calcium binding to albumin and lower ionized calcium with little change in total calcium. Those mechanisms answer different questions. Check whether a pH change reflects the patient or a specimen problem before interpreting a free calcium result. A formula based on albumin cannot account for every binding change. In a case that supplies a reliable measured ionized calcium, use that evidence directly."
+        "body": "Calcium circulates in three broad pools. Some is free as ionized calcium, some is attached to proteins such as albumin and some forms complexes with small anions. A total calcium assay includes all three. Ionized calcium is the fraction that directly participates in signaling and is sensed by the parathyroid glands.\n\nA fall in albumin can lower total calcium while the free concentration stays stable. A rise in pH can instead increase calcium binding to albumin and lower ionized calcium with little change in total calcium. Before interpreting an ionized calcium result, check whether the pH change occurred in the patient or after specimen collection. A formula based on albumin cannot account for every binding change. In a case that supplies a reliable measured ionized calcium, use that evidence directly."
       },
       {
         "title": "Choose a metabolite for the question",
@@ -440,8 +440,8 @@
       }
     ],
     "example": {
-      "prompt": "Two specimens both show aldosterone 9 ng/dL. Plasma renin activity falls from 0.9 to 0.1 ng/mL/h after a medication change. What drove the ratio change?",
-      "solution": "The quotient moves from 9/0.9 = 10 to 9/0.1 = 90. The ninefold increase arose entirely from renin. Review the drug and sampling conditions before inferring increased aldosterone production."
+      "prompt": "Aldosterone is 9 ng/dL both before and after a medication change. Plasma renin activity falls from 0.9 to 0.1 ng/mL/h. How does the aldosterone-to-renin ratio change, and why?",
+      "solution": "The ratio rises from 9 ÷ 0.9 = 10 to 9 ÷ 0.1 = 90. The ninefold increase results entirely from the decrease in renin activity. Review the medication and sampling conditions when interpreting the ratio."
     },
     "recall": {
       "prompt": "Why could normal total calcium coexist with a clinically relevant calcium disturbance?",
@@ -470,7 +470,7 @@
       ]
     ],
     "walkthrough": {
-      "prompt": "Total calcium is 7.8 mg/dL (8.6–10.2), albumin 2.0 g/dL (3.5–5.0) and ionized calcium 1.21 mmol/L (1.15–1.30). The specimen pH is acceptable. What conclusion is supported?",
+      "prompt": "Total calcium is 7.8 mg/dL (8.6–10.2), albumin 2.0 g/dL (3.5–5.0) and ionized calcium 1.21 mmol/L (1.15–1.30). The specimen pH is acceptable. How could the albumin concentration explain the difference between total and ionized calcium?",
       "steps": [
         "Compare each result with its own interval. Total calcium and albumin are low, while the ionized fraction is within range.",
         "A reduced protein-bound pool can explain how the total fell without a comparable fall in free calcium. The results do not establish low ionized calcium.",
@@ -482,7 +482,7 @@
     "id": "chem-pituitary",
     "area": "Chemistry",
     "title": "Pituitary feedback and assays",
-    "objective": "Distinguish a disrupted endocrine feedback loop from interference in a hormone assay.",
+    "objective": "Interpret pituitary hormones alongside their target hormones and recognize assay interference that can mimic a feedback disorder.",
     "cases": [
       "C08",
       "C23",
@@ -492,8 +492,8 @@
     ],
     "sections": [
       {
-        "title": "Locate the weak link in a feedback loop",
-        "body": "A pituitary signal stimulates a target gland. The target hormone feeds back to reduce further stimulation. When the target output falls, an intact pituitary usually increases its signal. The more useful question is whether the signal is appropriate for the output. Looking at reference flags separately can hide the defect.\n\nLow free thyroxine with high thyroid-stimulating hormone, or TSH, supports primary thyroid dysfunction. After pituitary injury, low free thyroxine may occur with a low or ordinary TSH. A rule that orders free thyroxine only for abnormal TSH values can miss this central pattern. A comparable logic applies to men with repeatedly low morning testosterone. High luteinizing and follicle-stimulating hormones favor testicular failure. Low or inadequately normal stimulation directs attention upstream.\n\nTo test the logic, predict the paired response to a primary testicular defect before looking at the options. A falling gonadal signal should release negative feedback. This prediction explains why a reference-range gonadotropin can be inadequate when testosterone is persistently low."
+        "title": "Pituitary responses to low target hormone concentrations",
+        "body": "A pituitary signal stimulates a target gland. The target hormone feeds back to reduce further stimulation. When the target output falls, an intact pituitary usually increases its signal. The more useful question is whether the signal is appropriate for the output. Looking at reference flags separately can hide the defect.\n\nLow free thyroxine with high thyroid-stimulating hormone, or TSH, supports primary thyroid dysfunction. After pituitary injury, free thyroxine may be low even when TSH is low or within its reference interval. Testing free thyroxine only when TSH is abnormal can miss central hypothyroidism. The same feedback principle applies to men with repeatedly low morning testosterone. High luteinizing and follicle-stimulating hormones favor testicular failure. Low or inadequately normal stimulation directs attention upstream.\n\nTo test the logic, predict the paired response to a primary testicular defect before looking at the options. A falling gonadal signal should release negative feedback. This prediction explains why a reference-range gonadotropin can be inadequate when testosterone is persistently low."
       },
       {
         "title": "Ask whether the signal is appropriate for its target",
@@ -501,7 +501,7 @@
       },
       {
         "title": "Understand how signal becomes concentration",
-        "body": "In a sandwich assay, antibodies capture the analyte and bind a second labeled reagent. In the ordinary measuring range, more bound label indicates more analyte. A competitive method instead lets sample analyte compete with a labeled species. Less retained label can indicate more patient analyte.\n\nSome methods use biotin and streptavidin to separate bound material. Excess circulating biotin can interfere with that separation, decreasing retained signal. A susceptible sandwich TSH assay may read low while a competitive free thyroxine assay reads high. That pair can imitate a biological feedback response. Verify method susceptibility, supplement exposure and results on a suitable alternative platform.",
+        "body": "In a sandwich assay, antibodies capture the analyte and bind a second labeled reagent. Within the assay’s measuring range, more bound label indicates more analyte. A competitive method instead lets sample analyte compete with a labeled species. Less retained label can indicate more patient analyte.\n\nSome methods use biotin and streptavidin to separate bound material. Excess circulating biotin can interfere with that separation, decreasing retained signal. A susceptible sandwich TSH assay may read low while a competitive free thyroxine assay reads high. That pair can imitate a biological feedback response. Verify method susceptibility, supplement exposure and results on a suitable alternative platform.",
         "table": [
           [
             "Discordance",
@@ -509,7 +509,7 @@
             "Informative check"
           ],
           [
-            "Low free T4 with ordinary TSH",
+            "Low free T4 with normal TSH",
             "Central dysfunction",
             "Review paired values and history"
           ],
@@ -531,8 +531,8 @@
       }
     ],
     "example": {
-      "prompt": "Neat serum gives prolactin 65 µg/L. A validated 1-in-100 dilution measures 18 µg/L before correction. What is the significance?",
-      "solution": "The corrected result is 18 × 100 = 1,800 µg/L. This is far above 65 µg/L. Investigate antigen excess and establish coherent dilution recovery before reporting."
+      "prompt": "Undiluted serum gives a prolactin result of 65 µg/L. A validated 1-in-100 dilution gives 18 µg/L before correction. What does the corrected result suggest about the undiluted measurement?",
+      "solution": "The corrected result is 18 × 100 = 1,800 µg/L, far above the original 65 µg/L. This discrepancy suggests antigen excess in the undiluted specimen. The laboratory needs consistent results across appropriate dilutions before reporting the concentration."
     },
     "recall": {
       "prompt": "Would a normal TSH exclude thyroid hormone deficiency after pituitary injury?",
@@ -564,7 +564,7 @@
       "prompt": "Two stable outpatients have free T4 of 0.5 ng/dL (0.8–1.8). TSH is 28 mIU/L in A and 1.4 mIU/L in B (0.4–4.0). Which result could a TSH-only screen miss?",
       "steps": [
         "Both patients have a low target hormone. Predict a rise in the pituitary signal before looking at its measured value.",
-        "A shows that rise. B has a TSH within the printed interval, even though its feedback partner is low.",
+        "Patient A has the expected rise in TSH. In patient B, TSH remains within the reference interval despite a low free T4.",
         "A screen that reflexes only on abnormal TSH could miss B. The pair warrants assessment of context and central function before concluding the thyroid axis is intact."
       ]
     }
@@ -573,7 +573,7 @@
     "id": "chem-hepatic",
     "area": "Chemistry",
     "title": "Liver and pancreatic injury",
-    "objective": "Distinguish enzyme release, impaired secretion and loss of synthesis by combining results with their time course.",
+    "objective": "Use enzyme activities, bilirubin fractions and their time course to distinguish injury, impaired bile flow and reduced hepatic synthesis.",
     "cases": [
       "C06",
       "C10",
@@ -592,8 +592,8 @@
         "body": "Bilirubin begins as a breakdown product of heme. The initial unconjugated form travels in plasma bound to albumin. Hepatocytes take it up and attach glucuronic acid, making a more water-soluble product that can be secreted into bile. Increased production, reduced conjugation and impaired biliary excretion can each raise total bilirubin, through different mechanisms.\n\nIn routine reporting, the indirect fraction is often calculated by subtracting the direct result from the total. The direct assay measures compounds that react under its particular conditions. Its result can include albumin-bound conjugated bilirubin, so the name does not guarantee a chemically pure fraction. Use the split to guide the next comparison. A high indirect fraction with anemia and supporting markers of cell destruction raises a production question. A high direct fraction with a disproportionately large alkaline phosphatase increase raises an excretion question. Neither fraction identifies a specific disease on its own."
       },
       {
-        "title": "Trace bilirubin and synthetic products",
-        "body": "Heme breakdown produces unconjugated bilirubin, transported largely bound to albumin. Hepatic conjugation increases water solubility and permits biliary excretion. Subtracting direct bilirubin from total estimates the indirect fraction. A prominent indirect component can accompany increased heme turnover or impaired conjugation. A prominent direct component raises questions about impaired excretion or bile flow. The operational direct assay does not perfectly resolve every molecular fraction.\n\nThe time courses of synthetic products differ. Short-lived clotting factors may fall quickly with severe acute hepatic dysfunction, lengthening prothrombin time while albumin remains ordinary. Vitamin K status and anticoagulants also influence coagulation. Albumin can fall with inflammation, renal loss or dilution, making it an imperfect stand-alone liver marker.",
+        "title": "Bilirubin fractions and hepatic synthesis",
+        "body": "Heme breakdown produces unconjugated bilirubin, transported largely bound to albumin. Hepatic conjugation increases water solubility and permits biliary excretion. Subtracting direct bilirubin from total estimates the indirect fraction. A prominent indirect component can accompany increased heme turnover or impaired conjugation. A prominent direct component raises questions about impaired excretion or bile flow. The direct assay does not distinguish all molecular forms of bilirubin.\n\nProteins made by the liver have different half-lives. In severe acute hepatic dysfunction, short-lived clotting factors can fall quickly. The prothrombin time may become prolonged while albumin remains within its reference interval. Vitamin K status and anticoagulants also influence coagulation. Albumin can fall with inflammation, renal loss or dilution, making it an imperfect stand-alone liver marker.",
         "table": [
           [
             "Finding",
@@ -623,7 +623,7 @@
       }
     ],
     "example": {
-      "prompt": "ALT is 200 U/L against an upper limit of 50. ALP is 540 U/L against an upper limit of 90. What pattern predominates?",
+      "prompt": "ALT is 200 U/L (upper reference limit 50 U/L) and ALP is 540 U/L (upper reference limit 90 U/L). What is the R value, and which pattern of liver injury predominates?",
       "solution": "ALT is fourfold elevated and ALP sixfold elevated. R = 4/6 ≈ 0.67, suggesting cholestatic predominance. Review the source of ALP and the bilirubin fractions."
     },
     "recall": {
@@ -669,7 +669,7 @@
     "id": "chem-protein",
     "area": "Chemistry",
     "title": "Protein patterns and biomarkers",
-    "objective": "Select complementary measurements when total protein, iron stores or a single biomarker leaves the mechanism uncertain.",
+    "objective": "Interpret a protein peak alongside other serum proteins and use additional markers when inflammation or kidney disease complicates interpretation.",
     "cases": [
       "C33",
       "C34",
@@ -683,12 +683,12 @@
         "body": "The total protein result includes albumin and many other proteins. Albumin is made by the liver and helps keep water in the circulation. The remaining proteins are grouped together as globulins. These include antibodies and transport proteins. A calculated globulin concentration therefore cannot tell you how much of one specific antibody is present.\n\nA method may measure total protein and albumin separately, then report globulin by subtraction. The albumin-to-globulin ratio compares the amounts in these two groups. Both concentrations must use the same units. A ratio below 1 means albumin contributes less than half of the total protein. It can arise from a fall in albumin, a rise in globulins or both.\n\nWhen two components move in opposite directions, their sum can stay unchanged. Looking back at the individual results can reveal a shift that the total concealed. To decide whether increased antibody production is broad or restricted, examine the distribution of proteins by electrophoresis and use additional testing as appropriate."
       },
       {
-        "title": "Recognize a restricted population",
-        "body": "Serum protein electrophoresis separates proteins according to their migration. A diverse immune response produces immunoglobulins with a range of mobilities. A clone producing similar molecules can create a narrow band. Inspect the entire tracing, including the beta region. A small restricted component can disappear into a larger background fraction.\n\nDensitometry estimates the amount of a resolved peak. Immunofixation uses specific antisera to identify which heavy and light chains migrate together. Quantitative immunoglobulins measure the entire class, including unrelated background molecules. A high IgG concentration by itself cannot establish monoclonality. Conversely, a restricted band identifies a protein that requires clinical classification before drawing conclusions about disease severity.\n\nCheck whether the tracing and concentration belong to the same specimen type. Residual fibrinogen in plasma or incompletely clotted serum can form a discrete band. If its position and the sample history are suspicious, verify specimen quality before assigning a monoclonal identity."
+        "title": "Recognizing a restricted band",
+        "body": "Serum proteins migrate at different rates during electrophoresis. Immunoglobulins from many cell populations form a broad region because their mobilities differ. Similar molecules from a single clone may migrate together as a narrow band. Inspect the entire tracing, including the beta region. A small restricted component can disappear into a larger background fraction.\n\nDensitometry estimates the amount of a resolved peak. Immunofixation uses specific antisera to identify which heavy and light chains migrate together. Quantitative immunoglobulins measure the entire class, including unrelated background molecules. A high IgG concentration by itself cannot establish monoclonality. Conversely, a restricted band identifies a protein that requires clinical classification before drawing conclusions about disease severity.\n\nCheck whether the tracing and concentration belong to the same specimen type. Residual fibrinogen in plasma or incompletely clotted serum can form a discrete band. If its position and the sample history are suspicious, verify specimen quality before assigning a monoclonal identity."
       },
       {
         "title": "Look beyond intact immunoglobulins",
-        "body": "A plasma cell clone can release predominantly unbound light chains. Serum free kappa and lambda measurements add sensitivity when routine electrophoresis lacks a discrete spike. Review both absolute values and their ratio. Reduced kidney clearance can elevate both chains and influence the expected ratio. Apply the relevant assay and renal context before inferring a clone.\n\nAvoid substituting a total globulin calculation for protein characterization. Total protein minus albumin combines many classes. A normal difference can hide a small abnormal component alongside suppression of ordinary immunoglobulins.",
+        "body": "A plasma cell clone can release predominantly unbound light chains. Serum free kappa and lambda measurements add sensitivity when routine electrophoresis lacks a discrete spike. Review both absolute values and their ratio. Reduced kidney clearance can elevate both chains and influence the expected ratio. Apply the relevant assay and renal context before inferring a clone.\n\nAvoid substituting a total globulin calculation for protein characterization. Total protein minus albumin combines many classes. The difference can remain within range if a decrease in background immunoglobulins offsets a small abnormal component.",
         "table": [
           [
             "Test",
@@ -719,7 +719,7 @@
     ],
     "example": {
       "prompt": "A patient’s total IgG remains stable, but an electrophoretic peak grows while the surrounding broad gamma region shrinks. Are these observations compatible?",
-      "solution": "Yes. A larger restricted component and smaller background can offset one another. Compare consistently quantified peaks and established immunofixation identity across samples."
+      "solution": "Yes. As one clone produces more IgG, the background IgG from other cells can fall by a similar amount. Compare the measured size of the peak over time and use immunofixation to check that the same protein is being followed."
     },
     "recall": {
       "prompt": "Why check renal function before attributing high methylmalonic acid to B12 deficiency?",
@@ -772,7 +772,7 @@
     "id": "chem-toxicology",
     "area": "Chemistry",
     "title": "Toxicology and analytical limits",
-    "objective": "Relate a toxicology result to the exposure timeline, the chemical measured and the limitations of the assay.",
+    "objective": "Interpret toxicology findings using the time since exposure, the compounds the assay detects and potential sources of interference.",
     "cases": [
       "C41",
       "C42",
@@ -790,7 +790,7 @@
         "body": "A class immunoassay uses an antibody chosen for its response to a particular drug or metabolite. Related substances may fit that antibody well, weakly or hardly at all. An apparent class result is an interpretation of the signal against a cutoff. It does not inventory everything in the specimen. A drug outside the assay’s coverage and a covered drug present below the cutoff can both yield a negative screen.\n\nFor an unexpected result, line up the two methods by specimen, time, target and reporting limit. A targeted mass spectrometry panel can distinguish named compounds, but only substances included in that panel can be identified. Urine detection supports exposure within a detection window. Its concentration also reflects dilution and elimination, so it cannot establish impairment at a specific time."
       },
       {
-        "title": "Find discordance that reveals assay chemistry",
+        "title": "Interference in lactate measurements",
         "body": "Some lactate methods respond to glycolate or glyoxylate produced from ethylene glycol. Simultaneous testing on a susceptible method and one without this interference can produce a striking lactate difference. Before attributing this to interference, compare timing, collection conditions, matrices and the actual analyzer methods. Two instruments with the same susceptibility might agree despite interference.\n\nA conventional urine opiate screen provides another lesson in specificity. The antibody recognizes particular molecular structures. The assay name alone cannot establish whether fentanyl or its metabolites are detected. A negative result can reflect poor cross-reactivity, low concentration or the collection window. Confirm important unexpected findings with an appropriately targeted method.\n\nA useful laboratory comment names the tested analyte and method. Reporting a drug class as absent implies wider coverage than many screens provide. If the suspected agent is missing from the menu, communicate that gap even when the control results are excellent.",
         "table": [
           [
@@ -816,13 +816,13 @@
         ]
       },
       {
-        "title": "Use the right clock",
-        "body": "The standard acetaminophen nomogram applies to a known acute ingestion under defined conditions. For a single immediate-release exposure, the standard plot uses concentrations drawn 4–24 hours after ingestion. Earlier concentrations may precede complete absorption. For the US and Canadian consensus framework, an exposure over less than 24 hours may represent an acute pattern even with multiple doses. Repeated supratherapeutic exposure spanning more than 24 hours follows a different assessment. Unknown timing limits plotting, and extended-release formulations may require serial measurements. Avoid extending the plot outside its conditions.\n\nCarbon monoxide illustrates a different timing problem. A conventional two-wavelength pulse oximeter cannot reliably identify carboxyhemoglobin. Blood CO-oximetry distinguishes hemoglobin species using multiple wavelengths. A sample collected after prolonged removal from exposure or oxygen administration may underestimate the earlier burden."
+        "title": "Timing of acetaminophen and carbon monoxide measurements",
+        "body": "The standard acetaminophen nomogram applies to a known acute ingestion under defined conditions. For a single immediate-release exposure, the standard plot uses concentrations drawn 4–24 hours after ingestion. Earlier concentrations may precede complete absorption. For the US and Canadian consensus framework, an exposure over less than 24 hours may represent an acute pattern even with multiple doses. Repeated supratherapeutic exposure spanning more than 24 hours follows a different assessment. Unknown timing limits plotting, and extended-release formulations may require serial measurements. Avoid extending the plot outside its conditions.\n\nCarbon monoxide illustrates a different timing problem. A conventional two-wavelength pulse oximeter cannot reliably identify carboxyhemoglobin. Blood CO-oximetry distinguishes hemoglobin species using multiple wavelengths. A specimen collected long after exposure ends or after oxygen administration may underestimate the earlier carboxyhemoglobin concentration."
       }
     ],
     "example": {
-      "prompt": "An unknown exposure produces gaps of 35 mOsm/kg and 13 mmol/L initially, then 12 mOsm/kg and 27 mmol/L later. What has changed?",
-      "solution": "The osmolality gap fell by 23 while the anion gap rose by 14. This is compatible with metabolism of an unmeasured parent into acidic products. The different units and contributors prevent a one-for-one conversion or specific identification."
+      "prompt": "After an unknown exposure, the osmolality gap falls from 35 to 12 mOsm/kg while the anion gap rises from 13 to 27 mmol/L. What process could explain these opposing changes?",
+      "solution": "The osmolality gap fell by 23 mOsm/kg as the anion gap rose by 14 mmol/L. A parent compound that contributes to osmolality may have been converted to acidic metabolites. The gaps have different units and can reflect several substances. Their changes alone cannot identify the compound."
     },
     "recall": {
       "prompt": "Would a second negative morphine-specific assay independently exclude fentanyl?",
@@ -863,7 +863,7 @@
     "id": "chem-tdm",
     "area": "Chemistry",
     "title": "Therapeutic drug monitoring",
-    "objective": "Interpret drug concentrations by matching dose timing, specimen matrix, binding and the exposure metric to the clinical question.",
+    "objective": "Compare drug concentrations using the actual dose and collection times, specimen type, protein binding and the intended measure of exposure.",
     "cases": [
       "C07",
       "C46",
@@ -877,12 +877,12 @@
         "body": "A drug concentration belongs to a dosing history. Record the formulation, most recent dose and time of collection. A trough is collected just before the next scheduled dose. A standardized postdose specimen may instead refer to a fixed elapsed interval. The terms coincide only when the schedule makes them coincide. A missing dose, regimen change or change in renal clearance can also undermine a comparison with earlier steady-state results.\n\nFor lithium, a service using a standard 12-hour postdose interval should label shorter or longer intervals accurately. An earlier result might reflect timing rather than a change in exposure. Drug elimination cannot be adjusted by multiplying the concentration by a simple ratio of elapsed hours.\n\nWhen comparing serial values, make a short time line showing dose, specimen, and any change in formulation. Two samples labeled morning draws can represent very different positions along the concentration curve when the administration times differ."
       },
       {
-        "title": "Separate the dose, the clock and the result",
-        "body": "A concentration has a place on a time curve. Absorption can raise the measured level after a dose, distribution can move material out of the sampled compartment, and elimination lowers the amount remaining. A trough is a value near the low point of a dosing interval. A steady state is the repeating pattern reached when average input and loss balance. A patient can be at steady state and still have very different peak and trough concentrations.\n\nA result labeled “morning level” gives a clock time but leaves the dosing interval unknown. Reconstruct the last actual dose, the collection time, the schedule and any recent change. Compare like points on like schedules. A range established for a particular sampling interval should only be applied when that interval is documented."
+        "title": "Timing of peak and trough concentrations",
+        "body": "After a dose, the measured drug concentration changes with absorption, distribution and elimination. Absorption can raise the blood concentration. Distribution can move drug into tissues, and elimination reduces the amount left in the body. A trough is a value near the low point of a dosing interval. A steady state is the repeating pattern reached when average input and loss balance. A patient can be at steady state and still have very different peak and trough concentrations.\n\nA result labeled “morning level” gives a clock time but leaves the dosing interval unknown. Reconstruct the last actual dose, the collection time, the schedule and any recent change. Compare like points on like schedules. A range established for a particular sampling interval should only be applied when that interval is documented."
       },
       {
         "title": "Distinguish binding from total exposure",
-        "body": "For phenytoin, total concentration includes albumin-bound drug and the unbound fraction. Calculate percentage free by dividing the free concentration by total concentration in the same units and multiplying by 100. A larger fraction can coexist with an ordinary absolute free concentration. Altered protein binding makes a fixed assumption about the percentage unreliable.\n\nDigoxin-specific antibody fragments create a new binding compartment. Some total assays detect drug associated with the therapeutic antibody, complicating interpretation after treatment. A validated free assay separates bound material before measurement. Consult its own interpretation guidance because a reference interval derived for total concentration answers a different question.",
+        "body": "For phenytoin, total concentration includes albumin-bound drug and the unbound fraction. Calculate percentage free by dividing the free concentration by total concentration in the same units and multiplying by 100. The free fraction may increase even when the concentration of free drug remains within its reference interval. Altered protein binding makes a fixed assumption about the percentage unreliable.\n\nDigoxin-specific antibody fragments create a new binding compartment. Some total assays detect drug associated with the therapeutic antibody, complicating interpretation after treatment. A validated free assay separates bound material before measurement. Consult its own interpretation guidance because a reference interval derived for total concentration answers a different question.",
         "table": [
           [
             "Drug",
@@ -912,7 +912,7 @@
       }
     ],
     "example": {
-      "prompt": "Free phenytoin stays at 1.2 µg/mL while total concentration falls from 12 to 6 µg/mL. Did the measured active concentration fall?",
+      "prompt": "Total phenytoin falls from 12 to 6 µg/mL while free phenytoin remains at 1.2 µg/mL. How did the free fraction change, and what happened to the concentration of active drug?",
       "solution": "Initially 1.2/12 × 100 = 10% was free. Later 1.2/6 × 100 = 20% was free. The fraction doubled while the absolute free level remained unchanged."
     },
     "recall": {
@@ -942,7 +942,7 @@
       ]
     ],
     "walkthrough": {
-      "prompt": "A teaching laboratory compares lithium results collected 8–12 hours after a recorded evening dose. Both samples were collected at 07:00. The preceding doses were at 21:00 for A and 03:00 for B. Which result matches the comparison interval?",
+      "prompt": "A laboratory compares lithium results collected 8–12 hours after the last dose. Specimens A and B were both collected at 07:00. The preceding dose was given at 21:00 the previous evening for A and at 03:00 that morning for B. Which specimen meets the timing requirement?",
       "steps": [
         "Cross midnight explicitly. A spans 3 hours before midnight and 7 after, for a total of 10 hours. B spans 4 hours.",
         "Only A matches the stated interval. B reflects a different part of the concentration curve despite the same collection time.",
@@ -954,7 +954,7 @@
     "id": "chem-pathways",
     "area": "Chemistry",
     "title": "Amino acids and heme synthesis",
-    "objective": "Use substrate accumulation, pathway position and specimen choice to distinguish metabolic defects.",
+    "objective": "Identify a possible metabolic block from the compounds that accumulate, the products that fall and the type of specimen tested.",
     "cases": [
       "C09",
       "C51",
@@ -967,8 +967,8 @@
         "body": "An enzyme defect can raise its substrate, reduce formation of its product and divert material into alternative pathways. Before interpreting a ratio, draw the reaction in words. Phenylalanine hydroxylase converts phenylalanine to tyrosine using a cofactor, tetrahydrobiopterin. Impaired hydroxylation can increase the phenylalanine-to-tyrosine ratio through an increase in the numerator and reduced product formation.\n\nA high ratio points to a biochemical bottleneck. It cannot identify every underlying cause. A cofactor disorder can disrupt the same reaction as an enzyme defect. Review the absolute amino acid concentrations and clinical setting alongside the ratio. A low denominator alone can create a high quotient without a striking substrate increase."
       },
       {
-        "title": "Distinguish a precursor measurement from an end product",
-        "body": "A metabolic pathway converts one molecule into the next. When a step becomes limiting, material on the input side may accumulate. Measuring the final product alone can miss that accumulation. In several acute hepatic porphyrias the informative early molecules are aminolevulinic acid (ALA) and porphobilinogen (PBG). A total porphyrin result does not measure both of these precursors. A small isolated increase in porphyrins can also accompany other conditions.\n\nUrine concentration adds a second issue. A sample containing less water can have a higher concentration of nearly every dissolved substance. Expressing the precursor relative to urine creatinine helps account for variation in water content. Keep the precursor and creatinine units visible. The ratio is interpreted against method-specific limits, with clinical context and attention to the reliability of the urine creatinine denominator."
+        "title": "Porphyrin precursors and end products",
+        "body": "When an enzyme limits a reaction, its substrate can accumulate. Measuring only the final product of the pathway can miss this increase. In several acute hepatic porphyrias the informative early molecules are aminolevulinic acid (ALA) and porphobilinogen (PBG). A total porphyrin result does not measure both of these precursors. A small isolated increase in porphyrins can also accompany other conditions.\n\nUrine concentration adds a second issue. A sample containing less water can have a higher concentration of nearly every dissolved substance. Expressing the precursor relative to urine creatinine helps account for variation in water content. Keep the precursor and creatinine units visible. The ratio is interpreted against method-specific limits, with clinical context and attention to the reliability of the urine creatinine denominator."
       },
       {
         "title": "Recognize a shared metabolic step",
@@ -1002,7 +1002,7 @@
       }
     ],
     "example": {
-      "prompt": "Two specimens each have phenylalanine 240 µmol/L. Tyrosine measures 30 and 80 µmol/L. What information does the ratio add?",
+      "prompt": "Two specimens each contain 240 µmol/L of phenylalanine. Tyrosine is 30 µmol/L in the first specimen and 80 µmol/L in the second. Why do the phenylalanine-to-tyrosine ratios differ?",
       "solution": "The ratios are 240/30 = 8 and 240/80 = 3. The difference is entirely attributable to tyrosine. Compare age-specific results and follow-up testing before inferring a cause."
     },
     "recall": {
@@ -1052,7 +1052,7 @@
     "id": "chem-integrity",
     "area": "Chemistry",
     "title": "Specimen integrity and blood gases",
-    "objective": "Predict whether a preanalytical error changes the specimen itself, the instrument response or both.",
+    "objective": "Use specimen type, timing and paired results to identify changes caused by cell metabolism, clotting, contamination or assay interference.",
     "cases": [
       "C56",
       "C57",
@@ -1062,8 +1062,8 @@
     ],
     "sections": [
       {
-        "title": "Ask what happened between collection and measurement",
-        "body": "Blood contains cells suspended in liquid. Plasma is the liquid obtained from blood whose clotting was prevented. Serum is the liquid left after blood clots. During clotting, platelets participate in forming a clot and release some intracellular potassium. This can make serum potassium slightly higher than plasma potassium. A very high platelet count, called thrombocytosis, can enlarge that difference.\n\nTwo explanations for an unexpected result call for different evidence. Hemolysis means red cells ruptured. This can release potassium and free hemoglobin together. A hemolysis index estimates the free hemoglobin signal. Potassium released from platelets during clotting can raise serum potassium even when that index is low. A normal index therefore leaves some specimen effects unresolved.\n\nA repeat measurement from the same tube may closely reproduce the first reading. That establishes how consistently the instrument reads the sample. It cannot reconstruct what the potassium concentration was before clotting. Review specimen type, collection conditions and timing together. Potentially dangerous results require timely assessment under local policy even when an artifact is suspected."
+        "title": "Why serum and plasma potassium can differ",
+        "body": "Plasma is the liquid portion of anticoagulated blood. Serum is the liquid that remains after blood clots. During clotting, platelets release some of their intracellular potassium. This can make serum potassium slightly higher than plasma potassium. A very high platelet count, called thrombocytosis, can enlarge that difference.\n\nTwo explanations for an unexpected result call for different evidence. Hemolysis means red cells ruptured. This can release potassium and free hemoglobin together. A hemolysis index estimates the free hemoglobin signal. Potassium released from platelets during clotting can raise serum potassium even when that index is low. A normal index therefore leaves some specimen effects unresolved.\n\nA repeat measurement from the same tube may closely reproduce the first reading. That establishes how consistently the instrument reads the sample. It cannot reconstruct what the potassium concentration was before clotting. Review specimen type, collection conditions and timing together. Potentially dangerous results require timely assessment under local policy even when an artifact is suspected."
       },
       {
         "title": "Predict diffusion from a pressure gradient",
@@ -1110,7 +1110,7 @@
       }
     ],
     "example": {
-      "prompt": "An arterial specimen starts near 70 mm Hg oxygen tension. After a transport delay its tension is 118 mm Hg and carbon dioxide tension has fallen. Which proposed mechanism fits both directions?",
+      "prompt": "An arterial specimen initially has a PO₂ of 70 mm Hg. After a transport delay, PO₂ is 118 mm Hg and PCO₂ has fallen. What could account for both changes?",
       "solution": "Exposure to room air can move oxygen upward toward ambient tension while allowing carbon dioxide to escape. Isolated ongoing cell metabolism would tend to consume oxygen."
     },
     "recall": {
@@ -1144,7 +1144,7 @@
       ]
     ],
     "walkthrough": {
-      "prompt": "A case gives paired serum and plasma potassium results of 5.9 and 4.4 mmol/L. Both specimens have low hemolysis indices. The platelet count is 980 × 10⁹/L, well above the supplied interval. What could link these findings?",
+      "prompt": "Serum and plasma potassium results from the same patient are 5.9 and 4.4 mmol/L, respectively. Both specimens have low hemolysis indices. The platelet count is markedly elevated at 980 × 10⁹/L. What could account for the difference in potassium results?",
       "steps": [
         "The serum value exceeds the plasma value by 1.5 mmol/L. The main difference between the samples is whether clotting occurred.",
         "The high platelet count provides a large source of potassium during clot formation. This release can occur with little free hemoglobin.",
@@ -1168,11 +1168,11 @@
     ],
     "sections": [
       {
-        "title": "Distinguish urinary concentration from excretion",
+        "title": "Urine concentration and total excretion",
         "body": "A spot concentration reflects both the amount of material reaching urine and the amount of water carrying it. Urine albumin can double simply because the specimen is more concentrated. Dividing by urine creatinine partly compensates for water concentration. The ratio still depends on creatinine production and biological variability, so compare like specimens and confirm persistent abnormalities.\n\nFor a ratio expressed in mg/g, use albumin in milligrams and creatinine in grams per identical volume. Creatinine in mg/dL can be converted to g/L by multiplying by ten to change deciliters to liters and dividing by one thousand to convert milligrams to grams. The combined conversion divides by one hundred."
       },
       {
-        "title": "Why a urine ketone grade can move in the opposite direction",
+        "title": "Why can urine ketones rise during recovery?",
         "body": "When the body relies heavily on fat for fuel, the liver makes ketone bodies. Two important ones are acetoacetate and beta-hydroxybutyrate. They can change into each other, so the share present in each form can shift even as the total amount falls.\n\nA conventional nitroprusside urine strip detects acetoacetate. Beta-hydroxybutyrate contributes no signal to that reaction and can be the predominant form in diabetic ketoacidosis. Early in that condition, the urine pad can look surprisingly weak. As the metabolic disturbance resolves, conversion of beta-hydroxybutyrate back to acetoacetate can deepen the pad color.\n\nThere is also a timing difference. Blood reflects the concentration at the time of collection. Urine in the bladder reflects excretion over an interval, and the amount of water in that interval affects the final concentration. A strip grade is a concentration category, so it cannot be converted into a blood beta-hydroxybutyrate value."
       },
       {
@@ -1216,7 +1216,7 @@
       }
     ],
     "example": {
-      "prompt": "A morning specimen has albumin 15 mg/L and creatinine 75 mg/dL. Later values are 9 mg/L and 45 mg/dL. Did the normalized result change?",
+      "prompt": "A morning specimen has albumin 15 mg/L and creatinine 75 mg/dL. Later values are 9 mg/L and 45 mg/dL. How did the urine albumin-to-creatinine ratio change between collections?",
       "solution": "Creatinine converts to 0.75 and 0.45 g/L. Both ratios equal 20 mg/g. The fall in absolute albumin concentration parallels a fall in urine concentration."
     },
     "recall": {
@@ -1275,11 +1275,11 @@
     ],
     "sections": [
       {
-        "title": "Start with where the structure formed",
+        "title": "Where casts form",
         "body": "A cast is a molded protein matrix that forms within a renal tubule. Its cylindrical outline preserves information about its site of origin. Cells or debris trapped within that matrix were present upstream of the bladder. Free cells alone have a wider range of possible sources, including the collection process.\n\nFirst identify the borders of a suspected cast at low magnification. Then examine the contents at higher magnification. A loose trail of cells, a fiber or a mucus strand may initially resemble a cylinder. Look for a coherent matrix with recognizable contents rather than counting any elongated cluster. Use the laboratory’s specified field size and reporting convention when quantifying findings."
       },
       {
-        "title": "How a red cell’s outline helps locate bleeding",
+        "title": "Red cell shape and the source of bleeding",
         "body": "Blood can enter urine at the glomerulus, the tiny capillary filter where urine formation begins, or farther along the urinary tract. A red cell escaping through an injured glomerular filter encounters a narrow passage and changes in salt and water concentration along the tubule. Those stresses can distort its membrane.\n\nDysmorphic means unusually shaped. That broad label includes several appearances, some of which can also arise from changes in the specimen. One particularly useful form is the urinary acanthocyte. Picture a ring with one or more uneven, rounded bubbles attached to its edge. A uniformly shrunken cell with many evenly spaced projections carries less evidence for a glomerular source.\n\nA substantial fraction of acanthocytes strongly supports glomerular bleeding, but some people with glomerular disease shed very few. This illustrates specificity and sensitivity. A characteristic finding can narrow the likely source when present while leaving considerable uncertainty when absent."
       },
       {
@@ -1319,7 +1319,7 @@
       }
     ],
     "example": {
-      "prompt": "A specimen contains many free red cells and occasional clear cylinders. Refocusing shows that the cells pass above the cylinders without entering their matrix. What should be reported?",
+      "prompt": "A specimen contains many free red cells and occasional clear cylinders. Refocusing shows that the cells pass above the cylinders without entering their matrix. How should the red cells and casts be described in the report?",
       "solution": "Report the free cells and separately characterized casts according to the laboratory procedure. Overlap in one focal plane does not establish red-cell casts or a glomerular source."
     },
     "recall": {
@@ -1373,11 +1373,11 @@
     ],
     "sections": [
       {
-        "title": "Identify the cavity before selecting a formula",
+        "title": "Which fluid is being evaluated?",
         "body": "Fluid can accumulate when hydrostatic pressure pushes water outward, plasma oncotic pressure falls, local permeability rises or lymphatic drainage fails. The same physical mechanisms can operate in different cavities, but their clinical classification systems use different measurements. Identify the collection site before choosing a calculation. Pair fluid results with serum measurements obtained close enough in time to represent the same physiological state.\n\nFor pleural fluid, Light’s criteria ask whether protein or lactate dehydrogenase, often abbreviated LDH, supports an exudative process. For ascitic fluid, the serum–ascites albumin gradient asks whether portal pressure contributes to fluid accumulation. Albumin and total protein are different measurements. Substituting one for the other can reverse a conclusion."
       },
       {
-        "title": "Why equal albumin gradients can hide different causes of ascites",
+        "title": "Why two patients can have the same albumin gradient",
         "body": "Ascites is fluid in the abdominal cavity. To understand how it accumulated, separate the pressure moving fluid from the ease with which proteins can follow it. The serum–ascites albumin gradient compares the concentration of one protein in blood and abdominal fluid. Ascitic total protein counts albumin together with the other measured proteins in the fluid.\n\nBlood flows through small channels in the liver called sinusoids. When pressure backs up from the right side of the heart, these channels can remain permeable to proteins. Protein-rich fluid can escape through the liver’s lymphatic drainage into the abdomen. In advanced scarring of the liver, the channels become less permeable and the fluid is often relatively poor in protein.\n\nBoth mechanisms can raise pressure in the portal circulation that carries blood to the liver. This explains why the gradient can be high in both settings. Among high-gradient samples, a fluid total protein around 2.5 g/dL or higher favors a cardiac contribution. Mixed causes remain possible."
       },
       {
@@ -1412,7 +1412,7 @@
       }
     ],
     "example": {
-      "prompt": "Pleural protein is 4.2 g/dL and serum protein 7.0 g/dL. Pleural LDH is 105 U/L, serum LDH 210 U/L and its upper limit 240 U/L. Which criterion is met?",
+      "prompt": "Pleural protein is 4.2 g/dL and serum protein 7.0 g/dL. Pleural LDH is 105 U/L, serum LDH 210 U/L and its upper limit 240 U/L. Which of Light’s criteria does the pleural fluid meet?",
       "solution": "Protein ratio = 0.60. LDH ratio = 0.50 and the fluid LDH is below 160 U/L. Protein alone supports exudative classification."
     },
     "recall": {
@@ -1462,16 +1462,16 @@
     ],
     "sections": [
       {
-        "title": "Interpret CSF against the circulation",
-        "body": "Cerebrospinal fluid, or CSF, occupies a regulated compartment. The glucose concentration depends partly on blood glucose and does not instantly equilibrate with a rapid systemic change. A paired blood measurement and recent glycemic history help interpret the result. Divide CSF glucose by blood glucose after verifying identical units. A concentration that seems ordinary in isolation may be disproportionately low during sustained hyperglycemia.\n\nInterpret the glucose ratio alongside protein, total white-cell count, differential and appropriate microbiological testing. A low ratio with high protein and abundant neutrophils raises concern for bacterial meningitis. Other conditions can produce overlapping findings. Early disease, age and preceding therapy can modify the pattern. A single reassuring measurement cannot safely exclude an important process.\n\nKeep the denominator explicit when moving between cell counts and differentials. A specimen containing 40 white cells per microliter with 75% neutrophils contains 30 neutrophils per microliter. Reporting only the percentage loses the magnitude of the response."
+        "title": "CSF glucose and blood glucose",
+        "body": "Glucose in cerebrospinal fluid (CSF) changes more slowly than glucose in blood. A paired blood measurement and recent glycemic history help interpret the result. Divide CSF glucose by blood glucose after verifying identical units. A concentration that appears normal in isolation may be disproportionately low during sustained hyperglycemia.\n\nInterpret the glucose ratio alongside protein, total white-cell count, differential and appropriate microbiological testing. A low ratio with high protein and abundant neutrophils raises concern for bacterial meningitis. Other conditions can produce overlapping findings. Early disease, age and preceding therapy can modify the pattern. A single reassuring measurement cannot safely exclude an important process.\n\nKeep the denominator explicit when moving between cell counts and differentials. A specimen containing 40 white cells per microliter with 75% neutrophils contains 30 neutrophils per microliter. Reporting only the percentage loses the magnitude of the response."
       },
       {
-        "title": "How much inflammation does a joint fluid differential represent?",
+        "title": "Interpreting the joint fluid differential",
         "body": "Synovial fluid lubricates the surfaces of a joint. Inflammation draws white cells into that small space. A total white cell count describes how many cells are present per microliter. A differential describes how that population is divided among cell types. Two joints can have the same neutrophil percentage and very different numbers of neutrophils.\n\nNeutrophils are rapid responders to tissue injury. Deposited crystals can trigger a striking neutrophil response, as can an infection within the joint. A result of 90% neutrophils means nine in ten counted white cells belong to that type. It gives no direct probability that a particular cause is present.\n\nIn a native joint, a white cell count above 50,000/µL raises concern for infection. There is substantial overlap with crystal arthritis, and infection can also occur at lower counts. Crystal identity, degree of inflammation and evidence for infection answer separate questions. Keep each conclusion tied to the observation that supports it."
       },
       {
         "title": "Estimate the effect of introduced blood",
-        "body": "A traumatic lumbar puncture can introduce circulating red cells, white cells and protein. To estimate the possible white-cell contribution, use the correction rule specified in the question. In adults, one conventional approximation allows one white cell per 500 to 1,000 introduced red cells. This assumes an ordinary circulating blood count and is particularly uncertain when peripheral counts are markedly abnormal.\n\nReport measured values according to policy. A correction is an estimate for interpretation, not an independently observed cell count. Subtracting too many cells risks obscuring genuine inflammation. Do not use a corrected count alone to rule out infection."
+        "body": "A traumatic lumbar puncture can introduce circulating red cells, white cells and protein. To estimate the possible white-cell contribution, use the correction rule specified in the question. In adults, one conventional approximation allows one white cell per 500 to 1,000 introduced red cells. This assumes a normal peripheral blood count and is particularly uncertain when peripheral counts are markedly abnormal.\n\nReport measured values according to policy. A correction is an estimate for interpretation, not an independently observed cell count. Subtracting too many cells risks obscuring genuine inflammation. Do not use a corrected count alone to rule out infection."
       },
       {
         "title": "Read synovial crystals in two orientations",
@@ -1496,7 +1496,7 @@
       }
     ],
     "example": {
-      "prompt": "CSF contains 4,000 RBC/µL and 28 WBC/µL. The laboratory asks how much uncertainty comes from using one introduced WBC per 500 versus 1,000 RBC. What range results?",
+      "prompt": "CSF contains 4,000 RBC/µL and 28 WBC/µL. The laboratory asks how much uncertainty comes from using one introduced WBC per 500 versus 1,000 RBC. What range of CSF WBC counts remains after correction for blood contamination?",
       "solution": "The estimated introduced component is 8 versus 4 WBC/µL. Subtraction yields 20–24 WBC/µL. Preserve the measured 28 and interpret the estimate alongside the full profile."
     },
     "recall": {
@@ -1550,11 +1550,11 @@
     ],
     "sections": [
       {
-        "title": "Semen concentration versus total count",
-        "body": "Sperm concentration describes a volume of the collected specimen. Total sperm number describes the complete ejaculate. Multiplying concentration by measured volume is valid for the material actually recovered, provided the analytical aliquot is representative. If part was lost, the missing fraction may differ in concentration. Estimating its contents by proportional scaling assumes a uniform distribution that the laboratory cannot verify.\n\nDocument the abstinence interval, completeness, collection time and transport conditions. Mayo’s strict morphology semen analysis procedure specifies two to seven days of abstinence and collection of the entire ejaculate. A suitable abstinence interval cannot compensate for a missing portion. Review the exact method because transport media and dilution can limit which additional measurements are valid."
+        "title": "Sperm concentration and total sperm count",
+        "body": "Sperm concentration is the number of sperm per milliliter of semen. Total sperm number describes the complete ejaculate. Multiplying concentration by measured volume is valid for the material actually recovered, provided the analytical aliquot is representative. If part was lost, the missing fraction may differ in concentration. Estimating its contents by proportional scaling assumes a uniform distribution that the laboratory cannot verify.\n\nDocument the abstinence interval, completeness, collection time and transport conditions. Mayo’s strict morphology semen analysis procedure specifies two to seven days of abstinence and collection of the entire ejaculate. A suitable abstinence interval cannot compensate for a missing portion. Review the exact method because transport media and dilution can limit which additional measurements are valid."
       },
       {
-        "title": "Two stool proteins answer different questions",
+        "title": "What each stool protein measures",
         "body": "A result in micrograms per gram (µg/g) describes the mass of a substance in each gram of stool. Before interpreting whether a high or low result matters, identify which cells supplied the protein and why it would reach the intestine.\n\nPancreatic cells release elastase, a digestive enzyme, into the intestine. A low fecal concentration in a suitable sample can indicate inadequate delivery of digestive enzymes. Added water increases the weight of stool carrying a given amount of enzyme. That larger denominator can push a watery sample below a decision limit even when secretion is adequate.\n\nCalprotectin is abundant in neutrophils, white cells that enter inflamed tissue. An increase in stool calprotectin supports intestinal inflammation. Several conditions can recruit these cells, so one elevated measurement cannot identify the cause. The two tests can move independently because one reflects digestive function and the other reflects a local immune response."
       },
       {

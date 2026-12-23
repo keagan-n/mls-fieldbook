@@ -4,7 +4,7 @@
     "area": "Blood banking",
     "topic": "Forward reagent purpose",
     "lessonId": "blood-grouping",
-    "stem": "In an isolated forward group, a tube labeled anti-B contains washed patient erythrocytes and typing reagent. What does specific agglutination establish?",
+    "stem": "A patient’s washed red cells agglutinate specifically with anti-B in forward typing. What does this reaction establish?",
     "options": [
       "B antigen is detectable on the cells.",
       "The plasma contains anti-B.",
@@ -30,7 +30,7 @@
     "area": "Blood banking",
     "topic": "Confirming a cold contribution",
     "lessonId": "blood-grouping",
-    "stem": "A known B patient reacts with A₁, B and O reverse cells at room temperature. After a validated 37 °C repeat only A₁ cells react. Which inference fits?",
+    "stem": "Plasma from a group B patient reacts with A₁, B and O cells at room temperature. When testing is repeated at 37 °C by a validated method, only A₁ cells react. What explains this change?",
     "options": [
       "Extra cold reactivity has subsided, exposing expected anti-A.",
       "The patient has acquired forward A expression.",
@@ -60,7 +60,7 @@
     "area": "Blood banking",
     "topic": "Identity versus consistency",
     "lessonId": "blood-grouping",
-    "stem": "Two independently identified current samples both give the same internally consistent result below. The historical record says A. What is the key distinction?",
+    "stem": "Two independently identified specimens give the same ABO results. The patient’s previous blood group was recorded as A. How should the current and historical results be interpreted?",
     "table": [
       [
         "Test",
@@ -112,7 +112,7 @@
     "area": "Blood banking",
     "topic": "Minor compatibility direction",
     "lessonId": "blood-compatibility",
-    "stem": "Under US 21 CFR 606.151, if the donor unit lacks the specified antibody screening, which pair is used in the described minor crossmatch?",
+    "stem": "Under 21 CFR 606.151, which specimens are used for a minor crossmatch when the donor unit has not undergone the specified antibody screening?",
     "options": [
       "Donor serum and recipient red cells",
       "Recipient serum and donor red cells",
@@ -138,7 +138,7 @@
     "area": "Blood banking",
     "topic": "Recent transfusion",
     "lessonId": "blood-compatibility",
-    "stem": "A patient was transfused seven weeks ago. A specimen taken four days before today’s US elective compatibility workup has a negative antibody screen. What is the best disposition under the federal fresh-sample requirement?",
+    "stem": "A patient received a transfusion seven weeks ago. An antibody screen on a specimen collected four days ago was negative. Under US specimen age requirements, what is needed for today’s elective compatibility testing?",
     "options": [
       "Obtain a fresh identified sample before compatibility testing.",
       "Retain the old sample because its screen was negative.",
@@ -164,7 +164,7 @@
     "area": "Blood banking",
     "topic": "Antigen supply constraint",
     "lessonId": "blood-compatibility",
-    "stem": "Two clinically significant antibodies require a double-negative RBC unit. The inventory record below includes unit overlap. How many units are negative for both targets before crossmatching?",
+    "stem": "A patient requires red cells that lack two antigens. Based on the inventory and the overlap between groups, how many units lack both antigens before crossmatching?",
     "table": [
       [
         "Inventory observation",
@@ -216,7 +216,7 @@
     "area": "Blood banking",
     "topic": "Panel breadth",
     "lessonId": "blood-panels",
-    "stem": "All routine panel cells react with similar strength, but the autocontrol is negative. Which suspected specificity appears on JPAC’s high-frequency antigen list?",
+    "stem": "All routine panel cells react with similar strength, but the autocontrol is negative. Which antibody is directed against a high-frequency antigen listed by JPAC?",
     "options": [
       "Anti-Vel",
       "Anti-Kpᵃ",
@@ -242,7 +242,7 @@
     "area": "Blood banking",
     "topic": "Two phases",
     "lessonId": "blood-panels",
-    "stem": "A reference laboratory confirms a cold antibody and suspects a second warm IgG. What finding most supports a second pattern, subject to formal identification?",
+    "stem": "A reference laboratory confirms a cold antibody and suspects a second antibody of the IgG class. Which finding would support a separate warm-reactive specificity pending formal identification?",
     "table": [
       [
         "Cell",
@@ -309,7 +309,7 @@
     "area": "Blood banking",
     "topic": "Panel insufficiency",
     "lessonId": "blood-panels",
-    "stem": "An untransfused patient is E negative, c negative and K negative. Which interpretation is justified by the grid if only these three specificities are considered?",
+    "stem": "An untransfused patient lacks E, c and K. Considering only antibodies to these three antigens, what can be concluded from the panel?",
     "table": [
       [
         "Cell",
@@ -372,7 +372,7 @@
     "area": "Blood banking",
     "topic": "Drug communication",
     "lessonId": "blood-interference",
-    "stem": "A myeloma patient is due to start daratumumab. Which communication most directly reduces avoidable compatibility delays?",
+    "stem": "A patient with myeloma is about to start daratumumab. Which communication would best prevent delays in compatibility testing?",
     "options": [
       "Notify the transfusion service of the planned therapy before dosing.",
       "Send the ward only the expected infusion volume.",
@@ -402,7 +402,7 @@
     "area": "Blood banking",
     "topic": "Prewarming limitation",
     "lessonId": "blood-interference",
-    "stem": "A laboratory keeps patient plasma and test cells separately at 37 °C before combining them. Which effect is sought in a sample with strong cold reactivity?",
+    "stem": "Patient plasma and test cells are held separately at 37 °C before they are combined. What is the purpose of this step when the specimen shows strong cold reactivity?",
     "options": [
       "Limit initial cold antibody binding while assessing warm reactivity.",
       "Increase binding of antibodies active only in ice-cold conditions.",
@@ -428,7 +428,7 @@
     "area": "Blood banking",
     "topic": "Selecting the next step",
     "lessonId": "blood-interference",
-    "stem": "A recently transfused patient has broad autoantibody reactivity and both donor and patient cells in circulation. Why is adsorption with the current patient red cell sample potentially misleading?",
+    "stem": "A recently transfused patient has a broadly reactive autoantibody. Both donor and patient red cells are in circulation. Why could adsorption with red cells from the current specimen give misleading results?",
     "options": [
       "Circulating donor cells may remove an underlying alloantibody.",
       "Self-adsorption selectively removes all clinically harmless antibodies.",
@@ -458,7 +458,7 @@
     "area": "Blood banking",
     "topic": "Linked proteins",
     "lessonId": "blood-antigens",
-    "stem": "A membrane preparation contains a disulfide-linked partner of Kell. Which antigen belongs to that partner?",
+    "stem": "Which antigen is carried on the membrane protein linked to Kell by a disulfide bond?",
     "options": [
       "Kx",
       "Jk3",
@@ -526,7 +526,7 @@
     "area": "Blood banking",
     "topic": "Family study",
     "lessonId": "blood-antigens",
-    "stem": "A conventional Jk(a+b+) parent and a genetically confirmed Kidd-null parent have a child. With ordinary codominant inheritance and no new variants, which phenotype set is possible?",
+    "stem": "One parent has a conventional Jk(a+b+) phenotype and the other has a genetically confirmed Kidd-null phenotype. Assuming codominant inheritance and no new variants, which phenotypes are possible in their children?",
     "options": [
       "a+b− or a−b+",
       "a+b+ or a−b−",
@@ -560,7 +560,7 @@
     "area": "Blood banking",
     "topic": "Placental transfer",
     "lessonId": "blood-pregnancy",
-    "stem": "Two antibodies bind corresponding fetal antigens in vitro. Which structural feature most directly permits an antibody to reach fetal red cells across the placenta?",
+    "stem": "Two antibodies bind their respective fetal red cell antigens in vitro. Which antibody characteristic allows passage across the placenta?",
     "options": [
       "IgG class",
       "IgM class",
@@ -620,7 +620,7 @@
     "area": "Blood banking",
     "topic": "Dose units",
     "lessonId": "blood-pregnancy",
-    "stem": "A postpartum lab reports 48 mL of D-positive fetal whole blood with a measured hematocrit of 40%. Under the RhoGAM label use 20 micrograms per mL of positive red cells and round up to whole 300-microgram syringes. What total covers the exposure?",
+    "stem": "After delivery, the estimated volume of D-positive fetal whole blood in the maternal circulation is 48 mL. Fetal hematocrit is 40%. The RhoGAM label specifies 20 micrograms per mL of D-positive red cells, rounded up to whole 300-microgram syringes. What total dose does this calculation give?",
     "options": [
       "600 micrograms",
       "300 micrograms",
@@ -646,7 +646,7 @@
     "area": "Blood banking",
     "topic": "Donor acknowledgement",
     "lessonId": "blood-donation",
-    "stem": "A repeat US whole blood donor signed an acknowledgement last month. When must the educational material be provided and acknowledgement obtained again?",
+    "stem": "A repeat US whole blood donor signed an acknowledgment last month. How often must the donor receive the educational material and acknowledge it?",
     "options": [
       "Before each donation",
       "At the annual visit",
@@ -672,7 +672,7 @@
     "area": "Blood banking",
     "topic": "Skin examination",
     "lessonId": "blood-donation",
-    "stem": "Which finding requires withholding routine US collection even though arm access is technically possible and numeric screening criteria pass?",
+    "stem": "A prospective US donor meets the numerical screening criteria and has an accessible vein. Which finding would prevent routine collection?",
     "options": [
       "Inflammation at the intended puncture site",
       "A regular pulse of 52 beats per minute",
@@ -698,7 +698,7 @@
     "area": "Blood banking",
     "topic": "Donor consent renewal",
     "lessonId": "blood-donation",
-    "stem": "A routine plateletpheresis donor last provided procedure-specific informed consent 13 months ago. Today’s general donor acknowledgement is signed. Platelets are 158,000/µL before and projected at 104,000/µL after. What still blocks collection?",
+    "stem": "A plateletpheresis donor last gave procedure-specific informed consent 13 months ago and signed the general donor acknowledgment today. The platelet count is 158,000/µL before donation and is projected to be 104,000/µL afterward. What prevents collection today?",
     "options": [
       "Expired plateletpheresis consent",
       "Insufficient starting platelet count",
@@ -728,7 +728,7 @@
     "area": "Blood banking",
     "topic": "Precursor distinction",
     "lessonId": "blood-dating",
-    "stem": "The US default table lists which product with a refrigerated period tied to the end of whole blood dating?",
+    "stem": "Under standard US dating rules, which refrigerated component has an expiration date based on the end of the whole blood storage period?",
     "options": [
       "Liquid Plasma",
       "Source Plasma Liquid",
@@ -754,7 +754,7 @@
     "area": "Blood banking",
     "topic": "Alternative label",
     "lessonId": "blood-dating",
-    "stem": "An FDA-cleared platelet storage system specifies four days at its labeled alternate temperature. A stock program assigns five days based on conventional room-temperature platelets. Which period applies?",
+    "stem": "An FDA-cleared platelet storage system specifies four days at its labeled alternate temperature. The inventory system assigns five days based on conventional room-temperature storage. Which dating period applies?",
     "options": [
       "Four days per cleared system",
       "Five days per default platelet row",
@@ -780,7 +780,7 @@
     "area": "Blood banking",
     "topic": "Release priority",
     "lessonId": "blood-dating",
-    "stem": "These US red cells were collected on the same date and are now at day 19. All were kept in closed systems and are suitable for a recipient. Which reaches the default storage limit first?",
+    "stem": "These red cell units were collected 19 days ago and stored in closed systems. All are suitable for this recipient. Under standard US dating rules, which unit expires first?",
     "table": [
       [
         "Unit",
@@ -892,7 +892,7 @@
     "area": "Blood banking",
     "topic": "Urgent exception",
     "lessonId": "blood-components",
-    "stem": "A patient with prior anti-IgA anaphylaxis is exsanguinating. Specially washed red cells are unavailable for two hours. Under Lifeblood guidance which response balances these risks?",
+    "stem": "A patient with a history of anti-IgA anaphylaxis has life-threatening blood loss. Specially washed red cells will be unavailable for two hours. Which response is consistent with Lifeblood guidance?",
     "options": [
       "Use available red cells under emergency observation",
       "Defer red cells while the wash cycle is completed",
@@ -922,7 +922,7 @@
     "area": "Blood banking",
     "topic": "Immediate response",
     "lessonId": "blood-reactions",
-    "stem": "An infusion is running when fever, severe lumbar pain and hypotension develop. What is the first action while urgent help is summoned?",
+    "stem": "A patient develops fever, severe lumbar pain and hypotension during a transfusion. What is the first action while urgent help is summoned?",
     "options": [
       "Stop the transfusion",
       "Reduce the flow by half",
@@ -948,7 +948,7 @@
     "area": "Blood banking",
     "topic": "Reaction clusters",
     "lessonId": "blood-reactions",
-    "stem": "Two hospitals report septic presentations after transfusion of products from one donation. Alongside patient and product cultures, what should the supplier prioritize?",
+    "stem": "Two hospitals report suspected sepsis after transfusion of components from the same donation. In addition to patient and component cultures, which action should the supplier prioritize?",
     "options": [
       "Quarantine remaining related components",
       "Release related units with negative DATs",
@@ -974,7 +974,7 @@
     "area": "Blood banking",
     "topic": "Respiratory attribution",
     "lessonId": "blood-reactions",
-    "stem": "A patient with pneumonia has no preexisting ARDS and stable respiratory status for 12 hours. Within three hours of plasma transfusion new bilateral edema appears. PaO₂ is 80 mmHg on FiO₂ 0.50. No hydrostatic cause is found. Which consensus classification fits best?",
+    "stem": "A patient with pneumonia has no ARDS and has had stable respiratory status for 12 hours. Within three hours of plasma transfusion, bilateral pulmonary edema develops. PaO₂ is 80 mm Hg on an FiO₂ of 0.50. No hydrostatic cause is identified. Under the consensus definition, how should this reaction be classified?",
     "options": [
       "TRALI type II",
       "TRALI type I",
@@ -1000,7 +1000,7 @@
     "area": "Blood banking",
     "topic": "Collection timing",
     "lessonId": "blood-platelets",
-    "stem": "Which sample most directly measures initial platelet recovery after a completed transfusion under a one-hour CCI protocol?",
+    "stem": "Under a one-hour corrected count increment protocol, when is the posttransfusion sample collected to assess initial platelet recovery?",
     "options": [
       "One hour after completion",
       "One hour after ordering",
@@ -1026,7 +1026,7 @@
     "area": "Blood banking",
     "topic": "Uncorrected recovery",
     "lessonId": "blood-platelets",
-    "stem": "The platelet dose is missing from a referral record. Which one-hour recovery result can the laboratory still calculate from the data shown?",
+    "stem": "The referral record omits the platelet dose. Which measure of platelet recovery at one hour can be calculated from the available data?",
     "options": [
       "PPI of 15 × 10⁹/L",
       "CCI of 15,000",
@@ -1074,7 +1074,7 @@
     "area": "Blood banking",
     "topic": "Comparing corrected recovery",
     "lessonId": "blood-platelets",
-    "stem": "Two patients have the same platelet rise of 12,000/µL. Patient A has BSA 1.5 m² and receives 3 × 10¹¹ platelets. Patient B has BSA 2.0 m² and receives 5 × 10¹¹. Under a 5,000 cutoff whose CCI is low?",
+    "stem": "Both patients have a platelet count increase of 12,000/µL. Patient A has a body surface area of 1.5 m² and receives 3 × 10¹¹ platelets. Patient B has a body surface area of 2.0 m² and receives 5 × 10¹¹ platelets. Which patient has a corrected count increment below 5,000?",
     "options": [
       "Patient B only",
       "Patient A only",
@@ -1104,7 +1104,7 @@
     "area": "Blood banking",
     "topic": "D-negative chromosome",
     "lessonId": "blood-rh",
-    "stem": "Which shorthand represents a D-negative chromosome carrying c and E?",
+    "stem": "Which Wiener symbol represents a D-negative Rh haplotype carrying c and E?",
     "options": [
       "r″",
       "r′",
@@ -1130,7 +1130,7 @@
     "area": "Blood banking",
     "topic": "Phenotype reconciliation",
     "lessonId": "blood-rh",
-    "stem": "A donor database assigns R₂R₂. Which single reported positive reaction contradicts this assignment and requires review?",
+    "stem": "A donor’s recorded Rh genotype is R₂R₂. Which positive typing reaction is inconsistent with this genotype?",
     "options": [
       "Anti-e",
       "Anti-c",
@@ -1156,7 +1156,7 @@
     "area": "Blood banking",
     "topic": "Conditional inheritance",
     "lessonId": "blood-rh",
-    "stem": "Parents have the conventional haplotypes shown. Given that their child is D negative, what is the probability that the child expresses E? Assume equal transmission of intact haplotypes.",
+    "stem": "The parents have the conventional Rh haplotypes shown. Assume each intact haplotype is equally likely to be transmitted. If their child is D negative, what is the probability that the child expresses E?",
     "table": [
       [
         "Parent",
@@ -1196,7 +1196,7 @@
     "area": "Blood banking",
     "topic": "Residual substrate",
     "lessonId": "blood-carbohydrates",
-    "stem": "Why are ordinary group O red cells useful when investigating suspected anti-H?",
+    "stem": "Why are typical group O red cells useful when investigating suspected anti-H?",
     "options": [
       "They retain abundant H",
       "They lack all H structures",
@@ -1204,7 +1204,7 @@
       "They supply active FUT2"
     ],
     "why": [
-      "Without effective A or B conversion, ordinary O cells retain H.",
+      "Without effective A or B conversion, group O cells typically retain H.",
       "H deficiency describes a different rare phenotype.",
       "O cells lack A and B expression.",
       "Secretor enzyme activity is a separate issue."
@@ -1226,7 +1226,7 @@
     "area": "Blood banking",
     "topic": "Independent secretions",
     "lessonId": "blood-carbohydrates",
-    "stem": "An adult has red cell Le(a−b−) and detectable H in saliva. Which interpretation fits conventional glycan biology?",
+    "stem": "An adult types Le(a−b−) on red cells and has detectable H substance in saliva. Which interpretation is consistent with the usual pattern of antigen expression?",
     "options": [
       "Active FUT2 despite absent Lewis activity",
       "Inactive FUT2 with active Lewis activity",
@@ -1235,7 +1235,7 @@
     ],
     "why": [
       "Secretory H can persist despite inactive FUT3.",
-      "Inactive FUT2 would not explain ordinary secretory H production.",
+      "Inactive FUT2 would not explain normal secretion of H substance.",
       "Lewis typing does not establish red cell H status.",
       "Detectable salivary H argues against this."
     ],
@@ -1256,7 +1256,7 @@
     "area": "Blood banking",
     "topic": "Substrate masking",
     "lessonId": "blood-carbohydrates",
-    "stem": "A parent has a functional A allele but lacks red cell H and has no detectable A. The other parent is conventional OO. Their child inherits the A allele and a functional FUT1 allele and expresses A. Which event explains the phenotype change?",
+    "stem": "A parent with a functional A allele lacks H and A on the red cells. The other parent has a conventional OO genotype. Their child inherits the A allele and a functional FUT1 allele. Why does the child express A?",
     "options": [
       "Restoration of the red cell H acceptor",
       "Transmission of secretory H in plasma",
@@ -1266,7 +1266,7 @@
     "why": [
       "A transferase can now act because H is available on the child’s red cells.",
       "Plasma transfer does not explain inherited substrate synthesis.",
-      "Ordinary O does not provide A activity.",
+      "The usual group O phenotype lacks A activity.",
       "Blocking A activity would suppress the observed antigen."
     ],
     "sources": [
@@ -1286,7 +1286,7 @@
     "area": "Blood banking",
     "topic": "Parallel testing",
     "lessonId": "blood-enzymes",
-    "stem": "Why retain an untreated aliquot when the enzyme panel produces clearer Rh reactions?",
+    "stem": "Why is an untreated sample still needed when enzyme treatment makes the Rh reactions easier to interpret?",
     "options": [
       "Preserve sensitive antigen targets",
       "Measure a second donor genotype",
@@ -1316,7 +1316,7 @@
     "area": "Blood banking",
     "topic": "Resolving linked columns",
     "lessonId": "blood-enzymes",
-    "stem": "All reactive panel cells carry both E and Fya. After papain those cells still react strongly. Which untreated selected cell most directly tests for additional anti-Fya without interference from anti-E?",
+    "stem": "All reactive panel cells express both E and Fya and remain strongly reactive after papain treatment. Which untreated cell would best distinguish additional anti-Fya reactivity from anti-E?",
     "options": [
       "E−, Fy(a+b−)",
       "E+, Fy(a+b−)",
@@ -1346,7 +1346,7 @@
     "area": "Blood banking",
     "topic": "Checking an exclusion",
     "lessonId": "blood-enzymes",
-    "stem": "A lab excludes dosage-prone antibodies only on nonreactive untreated cells homozygous for the target. Which specificity meets this rule in the data shown?",
+    "stem": "A laboratory excludes antibodies that show dosage only when untreated cells homozygous for the target antigen are nonreactive. Which antibody can be excluded under this rule?",
     "table": [
       [
         "Cell",
@@ -1413,7 +1413,7 @@
     "area": "Blood banking",
     "topic": "Complement specificity",
     "lessonId": "blood-ahg",
-    "stem": "A polyspecific DAT reacts. Which reagent pair separates immunoglobulin G coating from complement deposition?",
+    "stem": "A polyspecific DAT is positive. Which two reagents distinguish IgG bound to red cells from complement deposition?",
     "options": [
       "Anti-IgG and anti-C3d",
       "Anti-A and anti-B",
@@ -1439,7 +1439,7 @@
     "area": "Blood banking",
     "topic": "Control selection",
     "lessonId": "blood-ahg",
-    "stem": "The anti-Fya tube reagent insert calls for a heterozygous positive control and a negative control. Which pair, in that order, fits?",
+    "stem": "The package insert for an anti-Fya tube reagent specifies a heterozygous positive control and a negative control. Which pair meets these requirements, in that order?",
     "options": [
       "Fy(a+b+) and Fy(a−b+)",
       "Fy(a+b−) and Fy(a+b+)",
@@ -1469,7 +1469,7 @@
     "area": "Blood banking",
     "topic": "Multiple failures",
     "lessonId": "blood-ahg",
-    "stem": "Two runs with the same tube reagent produce these results. Which investigation takes priority before interpreting the current patient negative?",
+    "stem": "The table shows two runs with the same tube reagent. What should be investigated before the patient’s current negative result is interpreted?",
     "table": [
       [
         "Tube",
@@ -1526,7 +1526,7 @@
     "area": "Blood banking",
     "topic": "Adsorption rationale",
     "lessonId": "blood-aiha",
-    "stem": "Which specimen is tested after an adsorption intended to remove a warm plasma autoantibody and reveal a hidden alloantibody?",
+    "stem": "Which specimen is examined for an underlying alloantibody after adsorption of a warm autoantibody from plasma?",
     "options": [
       "Adsorbed plasma",
       "Final saline wash",
@@ -1552,7 +1552,7 @@
     "area": "Blood banking",
     "topic": "Temperature profile",
     "lessonId": "blood-aiha",
-    "stem": "Both cold antibodies have a titer of 128 at 4 °C. Which finding most supports greater clinical concern for sample A?",
+    "stem": "Two cold antibodies have titers of 128 at 4 °C. Which finding suggests that the antibody in sample A is more likely to be clinically significant?",
     "options": [
       "A reacts at 32 °C while B stops at 20 °C",
       "A and B both react strongly at 4 °C",
@@ -1578,7 +1578,7 @@
     "area": "Blood banking",
     "topic": "Residual risk",
     "lessonId": "blood-aiha",
-    "stem": "An investigation of severe cold autoagglutination uses strict prewarming. The screen becomes negative, but a clinically significant historical anti-Jkb is on file. Which red cell plan is most defensible?",
+    "stem": "A patient with severe cold autoagglutination has a negative antibody screen after strict prewarming. A clinically significant anti-Jkb was identified previously. How should this history affect red cell selection?",
     "options": [
       "Maintain Jkb-negative selection",
       "Use Jkb-positive units if prewarmed",
@@ -1612,7 +1612,7 @@
     "area": "Blood banking",
     "topic": "Reagent frequency",
     "lessonId": "blood-qc",
-    "stem": "A US laboratory runs three hepatitis screening batches on one day. Under 21 CFR 606.65 which reagent requires testing for each run rather than simply each day used?",
+    "stem": "A US laboratory performs three hepatitis screening runs in one day. Under 21 CFR 606.65, which reagent requires testing with each run?",
     "options": [
       "Hepatitis test reagent",
       "Antibody screening cells",
@@ -1638,7 +1638,7 @@
     "area": "Blood banking",
     "topic": "Sampling bias",
     "lessonId": "blood-qc",
-    "stem": "A technician reports monthly platelet QC pH at room temperature for units labeled and stored at 4 °C. Each measured value exceeds 6.2. Which correction is needed?",
+    "stem": "During monthly platelet quality control, a technologist reports pH values above 6.2 at room temperature. The units are labeled for storage at 4 °C and have been stored at that temperature. What needs to be corrected?",
     "options": [
       "Measure at the unit storage temperature",
       "Accept the mean of the warm measurements",
@@ -1668,7 +1668,7 @@
     "area": "Blood banking",
     "topic": "Validation decision",
     "lessonId": "blood-qc",
-    "stem": "A US centrifugation validation gives 18 qualifying yields in 24 whole-blood-derived platelet units. Two qualifying units also have visible clumping. What should the process review conclude?",
+    "stem": "During validation of a US centrifugation process, 18 of 24 whole-blood-derived platelet units meet the yield requirement. Two of those 18 units show visible clumping. How should the yield and appearance results be assessed?",
     "options": [
       "Yield passes but appearance is deficient",
       "Both pass because 18 units met yield",
@@ -1724,7 +1724,7 @@
     "area": "Blood banking",
     "topic": "Thermal segregation",
     "lessonId": "blood-shipping",
-    "stem": "Which pair can share a validated US shipping compartment maintained continuously at −25 °C, considering temperature requirements alone?",
+    "stem": "Under US transport temperature requirements alone, which two components can share a validated shipping compartment held at −25 °C?",
     "options": [
       "FFP and cryoprecipitated AHF",
       "FFP and frozen red cells",
@@ -1754,7 +1754,7 @@
     "area": "Blood banking",
     "topic": "Conflicting records",
     "lessonId": "blood-shipping",
-    "stem": "An FFP shipment arrives apparently frozen at −22 °C. Its validated logger records a peak of −14 °C, but the delivery form lists no deviation. Under US release procedures what action is justified?",
+    "stem": "A shipment of fresh frozen plasma arrives frozen at −22 °C. The validated temperature logger shows a peak of −14 °C, but the delivery form records no deviation. Under US release procedures, how should this discrepancy be handled?",
     "options": [
       "Hold and investigate the discrepancy",
       "Release based on final temperature",
@@ -1784,7 +1784,7 @@
     "area": "Blood banking",
     "topic": "Clinical decision limits",
     "lessonId": "blood-pbm",
-    "stem": "When a stable patient crosses a restrictive red cell threshold, what does the threshold initiate?",
+    "stem": "What does a hemoglobin value below a restrictive red cell transfusion threshold imply for a stable patient?",
     "options": [
       "Consideration of transfusion",
       "Mandatory two-unit issue",
@@ -1840,7 +1840,7 @@
     "area": "Blood banking",
     "topic": "Planning versus dosing",
     "lessonId": "blood-pbm",
-    "stem": "An order estimates that one RBC unit will take a stable 70 kg nonbleeding patient from 6.6 to 7.6 g/dL. The measured posttransfusion Hb is 69 g/L. What is the discrepancy and response?",
+    "stem": "A stable 70 kg adult who is not bleeding has a hemoglobin of 6.6 g/dL. One red cell unit is expected to raise it to 7.6 g/dL. The measured posttransfusion hemoglobin is 69 g/L. How does it compare with the estimate, and what is the appropriate response?",
     "options": [
       "7 g/L below estimate, review before redosing",
       "3 g/L below estimate, issue the next unit",
@@ -1870,7 +1870,7 @@
     "area": "Blood banking",
     "topic": "Feasibility review",
     "lessonId": "blood-exchange",
-    "stem": "An exchange requires many units lacking several high-frequency antigens. Which constraint most directly threatens feasibility even with an available machine and vascular access?",
+    "stem": "A red cell exchange requires many units negative for several high-frequency antigens. The equipment and vascular access are available. Which factor is most likely to limit the exchange?",
     "options": [
       "Shortage of compatible antigen-negative RBCs",
       "Access to a routine platelet count",
@@ -1896,7 +1896,7 @@
     "area": "Blood banking",
     "topic": "Comparing exchanges",
     "lessonId": "blood-exchange",
-    "stem": "Both exchanges finish at 24% HbS. Which final red cell population has the smaller fraction of preexchange cells? Assume HbS-free donor cells and comparable cellular hemoglobin.",
+    "stem": "Both patients have 24% HbS after exchange. Assume the donor cells contain no HbS and all cells have comparable hemoglobin content. Which patient retains the smaller proportion of original red cells?",
     "table": [
       [
         "Exchange",

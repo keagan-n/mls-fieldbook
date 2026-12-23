@@ -99,7 +99,7 @@
     "id": "U04",
     "area": "Urinalysis",
     "topic": "Pleural effusion",
-    "stem": "The serum LDH upper limit is 270 U/L. Which interpretation of the paired results follows from Light’s criteria?",
+    "stem": "The serum LDH upper limit is 270 U/L. How do Light’s criteria classify the pleural fluid?",
     "options": [
       "Exudate by LDH ratio alone",
       "Transudate because two criteria are negative",
@@ -141,7 +141,7 @@
     "id": "U05",
     "area": "Urinalysis",
     "topic": "Urine protein discordance",
-    "stem": "A fresh, neutral-pH urine sample has specific gravity 1.018, a negative conventional protein pad, markedly elevated quantitative total protein and little measurable albumin. What best reconciles the findings?",
+    "stem": "A fresh, neutral-pH urine sample has specific gravity 1.018, a negative conventional protein pad, markedly elevated quantitative total protein and little measurable albumin. What accounts for the difference between the two protein results?",
     "options": [
       "Predominantly nonalbumin proteinuria",
       "Small amounts of albumin produce a falsely high total protein regardless of method",
@@ -166,7 +166,7 @@
     "id": "U06",
     "area": "Urinalysis",
     "topic": "Reagent strip interference",
-    "stem": "A fresh sample contains abundant erythrocytes microscopically and glucose by an independent method. Both routine blood and glucose pads are unexpectedly negative. Specific gravity and pH are ordinary. Which documented exposure could suppress both susceptible reactions?",
+    "stem": "A fresh sample contains abundant erythrocytes microscopically and glucose by an independent method. Both routine blood and glucose pads are unexpectedly negative. Specific gravity and pH are within the reference intervals. Which substance could cause both false-negative results?",
     "options": [
       "High urinary ascorbic acid",
       "Strong oxidizing cleaning residue",
@@ -216,7 +216,7 @@
     "id": "U08",
     "area": "Urinalysis",
     "topic": "Strip storage",
-    "stem": "After a humid weekend, a bench finds positive nitrite reactions in negative control material using an uncapped strip vial. Freshly opened strips from the same lot pass on the same controls. Which explanation best fits?",
+    "stem": "After a humid weekend, a bench finds positive nitrite reactions in negative control material using an uncapped strip vial. Freshly opened strips from the same lot pass on the same controls. What explains the control failure with the first vial?",
     "options": [
       "Storage-related exposure of the open vial to air",
       "A new interfering component in the negative control material",
@@ -320,7 +320,7 @@
     "id": "U12",
     "area": "Urinalysis",
     "topic": "Specimen aging",
-    "stem": "An aliquot examined immediately shows no crystals. After refrigeration overnight, a second aliquot of the same void is cloudy with abundant crystals. Which report interpretation is best supported?",
+    "stem": "An aliquot examined immediately shows no crystals. After refrigeration overnight, a second aliquot of the same void is cloudy with abundant crystals. What accounts for the crystals in the refrigerated aliquot?",
     "options": [
       "Cooling may have induced precipitation after collection",
       "The crystals establish heavy crystalluria at the time of voiding",
@@ -374,9 +374,9 @@
     "id": "U14",
     "area": "Urinalysis",
     "topic": "CSF glucose",
-    "stem": "An adult’s CSF glucose is 54 mg/dL (3.0 mmol/L). Serum glucose has been stable for several hours at 180 mg/dL (10.0 mmol/L), including at collection. The laboratory uses a CSF-to-serum interval of 0.44–0.90. What should be flagged?",
+    "stem": "An adult’s CSF glucose is 54 mg/dL (3.0 mmol/L). Serum glucose has been stable for several hours at 180 mg/dL (10.0 mmol/L), including at collection. The laboratory uses a CSF-to-serum interval of 0.44–0.90. How does the CSF-to-serum glucose ratio compare with the laboratory’s reference interval?",
     "options": [
-      "A low ratio of 0.30 despite an ordinary absolute CSF result",
+      "A low ratio of 0.30 despite an apparently normal CSF glucose concentration",
       "A normal ratio of 0.54",
       "A high ratio of 3.33",
       "A low ratio that establishes a specific diagnosis on its own"
@@ -399,7 +399,7 @@
     "id": "U15",
     "area": "Urinalysis",
     "topic": "Traumatic CSF collection",
-    "stem": "An adult’s blood-contaminated CSF specimen contains 9,000 RBC/µL (9,000 × 10⁶/L) and 36 WBC/µL (36 × 10⁶/L). For a sensitivity analysis only, estimate one introduced WBC per 500–1,000 RBC. Which residual WBC range follows from those assumptions?",
+    "stem": "An adult’s blood-contaminated CSF specimen contains 9,000 RBC/µL (9,000 × 10⁶/L) and 36 WBC/µL (36 × 10⁶/L). For a sensitivity analysis only, estimate one introduced WBC per 500–1,000 RBC. What range of WBC counts remains after correction for blood contamination?",
     "options": [
       "18–27 WBC/µL",
       "9–18 WBC/µL",
@@ -424,7 +424,7 @@
     "id": "U16",
     "area": "Urinalysis",
     "topic": "Ascitic fluid gradients",
-    "stem": "Which interpretation best fits these same-day results?",
+    "stem": "Serum and ascitic fluid were collected on the same day. What do the serum–ascites albumin gradient and the fluid protein concentration suggest?",
     "options": [
       "High gradient and high protein, supporting a cardiac contribution",
       "Low gradient of 0.4 g/dL suggesting a nonportal cause",
@@ -471,7 +471,7 @@
     "id": "U17",
     "area": "Urinalysis",
     "topic": "Ascitic cell differential",
-    "stem": "An atraumatic ascites specimen from a patient with cirrhosis contains 760 nucleated cells/µL (760 × 10⁶/L). Which interpretation follows using a threshold of 250 neutrophils/µL (250 × 10⁶/L)?",
+    "stem": "An atraumatic ascites specimen from a patient with cirrhosis contains 760 nucleated cells/µL (760 × 10⁶/L). What is the absolute neutrophil count, and how does it compare with the threshold of 250/µL (250 × 10⁶/L)?",
     "options": [
       "About 289 neutrophils/µL, above threshold",
       "38 neutrophils/µL, below threshold",
@@ -518,7 +518,7 @@
     "id": "U18",
     "area": "Urinalysis",
     "topic": "Semen quality control",
-    "stem": "A laboratory requires 2–7 days of abstinence. A patient abstains for four days but reports losing the first portion of the ejaculate during collection. The submitted 1.2 mL measures 25 million sperm/mL. What can the laboratory defend?",
+    "stem": "A laboratory requires 2–7 days of abstinence. A patient abstains for four days but reports losing the first portion of the ejaculate during collection. The submitted 1.2 mL measures 25 million sperm/mL. What sperm count can be reported from this incomplete collection?",
     "options": [
       "30 million recovered, full count unknown",
       "30 million recovered, full count 30 million",
@@ -543,7 +543,7 @@
     "id": "U19",
     "area": "Urinalysis",
     "topic": "Amniotic fluid testing",
-    "stem": "Amniotic fluid AFP is 2.6 multiples of the gestational median. The laboratory’s screening cutoff is 2.0. Reflex acetylcholinesterase is positive, but the specimen is visibly bloody. What limitation should accompany interpretation?",
+    "stem": "Amniotic fluid AFP is 2.6 multiples of the gestational median. The laboratory’s screening cutoff is 2.0. Reflex acetylcholinesterase is positive, but the specimen is visibly bloody. How does visible blood affect interpretation of the results?",
     "options": [
       "Blood contamination can contribute a false-positive acetylcholinesterase result",
       "AFP is negative because its value is below three multiples of the median",
@@ -568,7 +568,7 @@
     "id": "U20",
     "area": "Urinalysis",
     "topic": "Fecal elastase",
-    "stem": "Fecal elastase is 72 µg/g in watery stool. A repeat on formed stool is 148 µg/g. Under AGA advice, what interpretation is best supported?",
+    "stem": "Fecal elastase is 72 µg/g in watery stool. A repeat on formed stool is 148 µg/g. According to the AGA, how should the two fecal elastase results be interpreted?",
     "options": [
       "The formed result is indeterminate and the watery specimen is unsuitable",
       "The first value establishes pancreatic insufficiency regardless of consistency",

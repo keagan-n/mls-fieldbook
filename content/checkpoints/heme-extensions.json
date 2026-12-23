@@ -31,7 +31,7 @@
     "topic": "Reconstructing overlap",
     "lessonId": "heme-separation",
     "level": "Challenge",
-    "stem": "A known two-component HPLC window accounts for 30% of reportable area. A validated resolving method gives an E-to-A2 area ratio of 9 to 1 within that window. Assume comparable responses and no other contributors. Which composition fits?",
+    "stem": "A single HPLC window accounts for 30% of the total reportable area. A second validated method separates the two components in that window and gives an HbE-to-HbA₂ area ratio of 9:1. Assuming comparable detector responses, what percentage of the total does each component represent?",
     "options": [
       "27% E and 3% A2",
       "29% E and 1% A2",
@@ -65,7 +65,7 @@
     "topic": "Comparing mechanisms",
     "lessonId": "heme-membrane",
     "level": "Application",
-    "stem": "Two model erythrocytes start with identical membrane area. Cell X loses water without membrane loss. Cell Y sheds membrane with minimal change in volume. Which prediction best differentiates the two?",
+    "stem": "Two model red cells initially have the same membrane area. Cell X loses water without losing membrane. Cell Y loses membrane with little change in volume. How do their capacities to swell compare?",
     "options": [
       "X tolerates more added water than Y",
       "Y tolerates more added water than X",
@@ -129,7 +129,7 @@
     "topic": "Related donor evaluation",
     "lessonId": "heme-aplasia",
     "level": "Application",
-    "stem": "A patient with apparently acquired marrow failure has a sibling being considered as a stem cell donor. New family records reveal childhood cytopenias in several relatives. What issue now deserves priority?",
+    "stem": "A sibling is being considered as a stem cell donor for a patient with presumed acquired marrow failure. Family records reveal childhood cytopenias in several relatives. Which possibility should be evaluated before donor selection?",
     "options": [
       "Possible shared inherited marrow failure",
       "Whether normal appearance excludes familial disease",
@@ -159,7 +159,7 @@
     "topic": "Auditing the severity label",
     "lessonId": "heme-aplasia",
     "level": "Challenge",
-    "stem": "Each row represents confirmed aplastic anemia with marrow cellularity 15%. Which record qualifies as very severe under the modified criteria with automated absolute reticulocytes?",
+    "stem": "All patients in the table have confirmed aplastic anemia and 15% marrow cellularity. Using the modified criteria for automated absolute reticulocyte counts, which patient has very severe aplastic anemia?",
     "options": [
       "Record C",
       "Record A",
@@ -221,7 +221,7 @@
     "topic": "Interpreting exceptions",
     "lessonId": "heme-nodal",
     "level": "Application",
-    "stem": "Crowded follicles lack polarization and have thin mantles. Center cells express CD10 and BCL6, but BCL2 is negative with satisfactory controls. Which conclusion best manages the discordance?",
+    "stem": "Crowded lymphoid follicles lack polarization and have thin mantle zones. The follicle center cells express CD10 and BCL6 but lack BCL2 expression. Controls are acceptable. How should the BCL2 result affect the evaluation?",
     "options": [
       "Continue integrated assessment for follicular lymphoma",
       "Release a reactive diagnosis from BCL2 negativity alone",
@@ -251,7 +251,7 @@
     "topic": "Mapping the abnormal population",
     "lessonId": "heme-nodal",
     "level": "Challenge",
-    "stem": "A node shows diffuse sheets of large CD20-positive, strongly PAX5-positive cells. CD30 stains only scattered activated cells outside these sheets. Which interpretation should direct the next workup?",
+    "stem": "A lymph node shows diffuse sheets of large CD20-positive cells with strong PAX5 expression. CD30 stains only scattered activated cells outside these sheets. How should the pathologist evaluate these findings?",
     "options": [
       "Characterize the diffuse large B-cell population",
       "Assign classic Hodgkin lymphoma from the CD30 stain",
@@ -281,7 +281,7 @@
     "topic": "Medication history window",
     "lessonId": "heme-factor-assays",
     "level": "Application",
-    "stem": "An outside record shows the last emicizumab dose ten weeks ago. The current medication list omits it. One-stage VIII appears much higher than an insensitive bovine chromogenic method. Which response is justified?",
+    "stem": "A patient’s current medication list omits emicizumab, but outside records document a dose ten weeks ago. One-stage factor VIII activity is much higher than the result of a bovine chromogenic assay insensitive to emicizumab. What should the laboratory investigate?",
     "options": [
       "Investigate residual drug interference",
       "Exclude interference because dosing stopped",
@@ -311,7 +311,7 @@
     "topic": "Opposing Xa signals",
     "lessonId": "heme-factor-assays",
     "level": "Challenge",
-    "stem": "One chromogenic method measures generated Xa in a VIII-dependent reaction. A second measures residual Xa after inhibition by heparin with antithrombin. Both raw color signals rise within valid calibration ranges. What changes do the curves imply?",
+    "stem": "One chromogenic assay measures factor Xa generated in a factor VIII-dependent reaction. Another measures residual factor Xa after inhibition by heparin and antithrombin. Both color signals increase within their calibration ranges. How do the reported factor VIII and heparin activities change?",
     "options": [
       "Higher VIII activity and lower heparin activity",
       "Higher VIII activity and higher heparin activity",

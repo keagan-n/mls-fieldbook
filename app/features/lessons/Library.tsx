@@ -1,7 +1,9 @@
+import { LessonGroups } from '../../components/LessonGroups'
+import ImageIcon from 'lucide-react/icons/image'
 import { priorities } from '../../core/plan'
 import { lessons, lessonsIn, officialName } from '../../core/library'
 import { useApp } from '../../shell/context'
-import { SearchBox, SubjectIcon } from '../../components/Common'
+import { SearchBox } from '../../components/Common'
 import { SubjectList } from '../../components/SubjectList'
 import { Arrow, Checked, Right, Book } from '../../components/Icons'
 
@@ -21,11 +23,7 @@ export function Library({
   const { profile, learn } = useApp()
   const last = lessons.find((l) => l.id === profile.lastLesson)
   const selections = profile.plan?.subjects ?? priorities
-  const group = area
-    ? lessonsIn(area)
-    : [...lessons].sort(
-        (a, b) => Number(selections.includes(b.area)) - Number(selections.includes(a.area)),
-      )
+  const group = area ? lessonsIn(area) : lessons
   const visible = searchLessons(group, term)
   return (
     <div className="library">
@@ -39,8 +37,8 @@ export function Library({
       <section>
         <h1>{area ? officialName(area) : 'Lessons'}</h1>
         <p>
-          {visible.length} of {group.length} lessons ·{' '}
-          {group.filter((l) => profile.read.includes(l.id)).length} read
+          {term ? visible.length + ' of ' : ''}
+          {group.length} lessons · {group.filter((l) => profile.read.includes(l.id)).length} read
         </p>
         {last && !term && !area && (
           <button className="text last-read" onClick={() => learn(last.id)}>
@@ -53,17 +51,27 @@ export function Library({
         {!visible.length && (
           <p className="empty">No matching lessons. Try another subject or search term.</p>
         )}
-        {visible.map((l) => (
-          <button key={l.id} onClick={() => learn(l.id)} className="subject lesson-row">
-            <SubjectIcon area={l.area} />
-            <span className="grow">
-              {l.title}
-              <small>{l.objective}</small>
-            </span>
-            {profile.read.includes(l.id) && <Checked aria-label="Read" size={19} className="yes" />}
-            <Right size={18} />
-          </button>
-        ))}
+        <LessonGroups
+          key={area + term}
+          items={visible}
+          ranked={!!term}
+          priority={selections}
+          noun="lessons"
+        >
+          {(l) => (
+            <button key={l.id} onClick={() => learn(l.id)} className="subject lesson-row">
+              <span className="grow">
+                {l.title}
+                <small>{l.objective}</small>
+              </span>
+              {l.images?.some((block) => block.length) && (
+                <ImageIcon className="has-figures" size={17} aria-label="Includes images" />
+              )}{' '}
+              {profile.read.includes(l.id) && <Checked aria-label="Read" size={19} className="yes" />}
+              <Right size={18} />
+            </button>
+          )}
+        </LessonGroups>
       </section>
     </div>
   )

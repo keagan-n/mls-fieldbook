@@ -5,7 +5,7 @@
     "topic": "Alkaline mobility",
     "lessonId": "heme-separation",
     "level": "Foundation",
-    "stem": "A teaching sample contains two structural hemoglobin variants. Which pair could appear as a single band in the S region on conventional alkaline cellulose acetate?",
+    "stem": "A specimen contains two structural hemoglobin variants. Which pair can migrate as a single band in the HbS region on alkaline cellulose acetate electrophoresis?",
     "options": [
       "HbS and HbD",
       "HbS and HbE",
@@ -31,7 +31,7 @@
     "topic": "Chromatographic measurements",
     "lessonId": "heme-separation",
     "level": "Foundation",
-    "stem": "Two well-resolved HPLC peaks have nearly equal heights but different widths. Which measurement best estimates their relative amounts under the program’s validated response model?",
+    "stem": "Two well-resolved HPLC peaks are nearly equal in height but differ in width. Under the validated detector response model, which measurement best estimates the relative amounts of the two components?",
     "options": [
       "Integrated areas",
       "Retention times",
@@ -61,7 +61,7 @@
     "topic": "Comparing two media",
     "lessonId": "heme-separation",
     "level": "Application",
-    "stem": "A nontransfused adult has a second band beside the alkaline C control. On acid citrate agar that component tracks with A instead of C. Among the choices, which variant best fits?",
+    "stem": "In an adult with no transfusion history, a second hemoglobin band migrates with the HbC control on alkaline electrophoresis and with HbA on acid citrate agar. Which variant is most likely?",
     "options": [
       "HbE",
       "HbC",
@@ -91,7 +91,7 @@
     "topic": "Combined window",
     "lessonId": "heme-separation",
     "level": "Application",
-    "stem": "A validated second method completely resolves the same two contributors to a combined HPLC window. Total areas agree between platforms. Which HbA2 result is supported?",
+    "stem": "A second validated method separates the two components that elute together in one HPLC window. The total areas agree between methods. What percentage of the total hemoglobin is HbA₂?",
     "options": [
       "2.8%",
       "27.0%",
@@ -139,7 +139,7 @@
     "topic": "Area normalization",
     "lessonId": "heme-separation",
     "level": "Application",
-    "stem": "The detector has equal response per unit hemoglobin in the three reportable regions. An unrelated system marker is excluded from integration. What fraction belongs to the variant?",
+    "stem": "The detector responds equally per unit of hemoglobin in all three reportable regions. An unrelated system marker is excluded from integration. What percentage of the total hemoglobin is the variant?",
     "options": [
       "20%",
       "16.7%",
@@ -187,7 +187,7 @@
     "topic": "Apparent HbA2 elevation",
     "lessonId": "heme-separation",
     "level": "Challenge",
-    "stem": "A patient with known sickle trait has ordinary indices and adequate iron. A method susceptible to modified HbS interference reports HbA2 at 4.2%. Another method separates those derivatives and gives 3.1%. Which mechanism best fits?",
+    "stem": "A patient with sickle cell trait has normal red cell indices and adequate iron stores. A method susceptible to interference by modified HbS reports HbA₂ of 4.2%. A second method separates the HbS derivatives and reports HbA₂ of 3.1%. What explains the higher result with the first method?",
     "options": [
       "HbS derivatives enter the first A2 window",
       "HbA2 is converted to HbS during analysis",
@@ -217,7 +217,7 @@
     "topic": "Superimposed variants",
     "lessonId": "heme-separation",
     "level": "Challenge",
-    "stem": "A teaching mixture contains exactly two variants from C, D, E and S. Both appear in one alkaline region. Which pair fits the additional acid result?",
+    "stem": "A specimen contains exactly two hemoglobin variants from the group HbC, HbD, HbE and HbS. Both migrate to the same region on alkaline electrophoresis. Which pair is consistent with the acid electrophoresis results?",
     "options": [
       "C and E",
       "D and S",
@@ -261,7 +261,7 @@
     "topic": "Precision versus selectivity",
     "lessonId": "heme-separation",
     "level": "Challenge",
-    "stem": "A structural variant repeatedly falls within the A2 retention window. The laboratory must quantify A2 for carrier evaluation. Which evidence best supports releasing an independent A2 value?",
+    "stem": "A hemoglobin variant repeatedly elutes in the HbA₂ retention window. The laboratory needs an HbA₂ measurement to assess carrier status. Which finding would justify reporting a separate HbA₂ result?",
     "options": [
       "Resolution on a validated complementary method",
       "A low replicate CV for the combined peak",
@@ -403,7 +403,7 @@
     "topic": "Acquired spherocytes",
     "lessonId": "heme-membrane",
     "level": "Application",
-    "stem": "A patient develops abrupt spherocytic hemolysis. IgG DAT becomes strongly positive and osmotic fragility increases. What does the fragility result add?",
+    "stem": "A patient develops acute hemolysis with spherocytes. The DAT becomes strongly positive for IgG, and osmotic fragility increases. What does the increase in osmotic fragility indicate about the red cells?",
     "options": [
       "Evidence of limited swelling reserve",
       "Confirmation of inherited ankyrin deficiency",
@@ -433,7 +433,7 @@
     "topic": "Size-matched controls",
     "lessonId": "heme-membrane",
     "level": "Application",
-    "stem": "Large neonatal erythrocytes are compared with much smaller adult cells in an EMA assay. The neonatal result is borderline normal despite convincing familial hemolysis. Which bias deserves review?",
+    "stem": "Large neonatal red cells are compared with much smaller adult control cells in an EMA assay. The neonatal result is borderline normal despite a strong family history of hemolysis. How could the difference in cell size affect the result?",
     "options": [
       "Larger cells can mask low relative binding",
       "Large cells always lose all membrane binding sites",
@@ -463,7 +463,7 @@
     "topic": "Hydration versus surface loss",
     "lessonId": "heme-membrane",
     "level": "Challenge",
-    "stem": "Two patients have increased MCHC. One has spherocytes and the other a suspected dehydrating membrane transport disorder. Which pairing best matches conventional osmotic gradient findings?",
+    "stem": "Two patients have elevated MCHC values. One has spherocytes, and the other has a suspected membrane transport disorder causing red cell dehydration. How should the osmotic gradient findings for specimens A and B be interpreted?",
     "options": [
       "A favors surface loss and B favors dehydration",
       "A favors dehydration and B favors surface loss",
@@ -511,7 +511,7 @@
     "topic": "Discordant screening",
     "lessonId": "heme-membrane",
     "level": "Challenge",
-    "stem": "A parent and child have chronic compensated hemolysis and spherocytes. Both have negative DATs. Fresh saline fragility is within range in the child. Which assessment best guides further evaluation?",
+    "stem": "A parent and child have chronic compensated hemolysis, spherocytes and negative DAT results. The child’s osmotic fragility in fresh saline is within the reference interval. How does this result affect the likelihood of an inherited membrane defect?",
     "options": [
       "A mild inherited defect remains plausible",
       "Normal fragility excludes hereditary spherocytosis",
@@ -520,7 +520,7 @@
     ],
     "why": [
       "Fresh fragility lacks complete sensitivity in compensated disease. An independent membrane assay can add evidence.",
-      "Some confirmed cases have ordinary fresh fragility.",
+      "Some patients with a confirmed inherited membrane disorder have normal osmotic fragility in fresh blood.",
       "It limits immune evidence without identifying an inherited lesion.",
       "Familial morphology supports suspicion but does not resolve discordant results."
     ],
@@ -541,7 +541,7 @@
     "topic": "Relative fluorescence",
     "lessonId": "heme-membrane",
     "level": "Challenge",
-    "stem": "A lab defines EMA signal reduction as 100 × (control mean − patient mean)/control mean. Its locally validated flag is a reduction greater than 15%. What follows from these results?",
+    "stem": "A laboratory calculates the reduction in EMA fluorescence as 100 × (control mean − patient mean)/control mean. The laboratory flags reductions greater than 15%. What is the percentage reduction, and should the result be flagged?",
     "options": [
       "20% reduction, flagged",
       "25% reduction, flagged",
@@ -593,7 +593,7 @@
     "topic": "Marrow failure pattern",
     "lessonId": "heme-aplasia",
     "level": "Foundation",
-    "stem": "A patient with pancytopenia and hemoglobin 7.4 g/dL has absolute reticulocytes of 8 × 10⁹/L. Which mechanism is the best starting point for investigation?",
+    "stem": "A patient with pancytopenia has a hemoglobin concentration of 7.4 g/dL and an absolute reticulocyte count of 8 × 10⁹/L. Which mechanism does the reticulocyte count suggest?",
     "options": [
       "Insufficient marrow output",
       "Isolated accelerated splenic RBC clearance",
@@ -623,7 +623,7 @@
     "topic": "Sampling adequacy",
     "lessonId": "heme-aplasia",
     "level": "Foundation",
-    "stem": "An aspirate from a pancytopenic patient contains almost no marrow particles and resembles circulating blood. What most directly establishes whether marrow cellularity is genuinely reduced?",
+    "stem": "A marrow aspirate from a patient with pancytopenia contains almost no marrow particles and resembles peripheral blood. Which specimen would best establish whether marrow cellularity is reduced?",
     "options": [
       "A representative marrow core",
       "A longer differential on the same aspirate",
@@ -713,7 +713,7 @@
     "topic": "Inherited marrow failure",
     "lessonId": "heme-aplasia",
     "level": "Application",
-    "stem": "A young adult with marrow failure has premature graying. Two relatives developed pulmonary fibrosis. Which investigation addresses this combination most directly?",
+    "stem": "A young adult with marrow failure has premature graying of the hair. Two relatives developed pulmonary fibrosis. Which study is most relevant to this personal and family history?",
     "options": [
       "Age-adjusted telomere length",
       "Chromosome breakage analysis",
@@ -743,7 +743,7 @@
     "topic": "Interpreting a small clone",
     "lessonId": "heme-aplasia",
     "level": "Challenge",
-    "stem": "A patient with a prior diagnosis of acquired aplastic anemia has a small somatic DNMT3A clone on follow-up. Which interpretation best integrates the new findings?",
+    "stem": "A patient with a prior diagnosis of acquired aplastic anemia has a small somatic DNMT3A clone on follow-up. How should this finding affect follow-up of the marrow disorder?",
     "options": [
       "Review the clone alongside serial marrow findings",
       "Reclassify immediately as a myelodysplastic neoplasm",
@@ -799,7 +799,7 @@
     "topic": "Small deficient clone",
     "lessonId": "heme-aplasia",
     "level": "Challenge",
-    "stem": "An adult has markedly hypocellular marrow, pancytopenia, a reproducible 1% GPI-deficient granulocyte population and no biochemical evidence of hemolysis. Which interpretation best fits?",
+    "stem": "An adult has markedly hypocellular marrow, pancytopenia, a reproducible 1% GPI-deficient granulocyte population and no biochemical evidence of hemolysis. What is the most likely significance of the GPI-deficient population?",
     "options": [
       "A small associated clone in marrow failure",
       "The clone proves hemolysis explains the anemia",
@@ -833,7 +833,7 @@
     "topic": "Combining absolute counts",
     "lessonId": "heme-aplasia",
     "level": "Challenge",
-    "stem": "A patient with confirmed aplastic anemia has 18% cellular marrow. Reticulocytes are measured automatically. Which severity description follows from the CBC?",
+    "stem": "A patient with confirmed aplastic anemia has a marrow cellularity of 18%. The reticulocyte count was obtained by an automated method. How should the severity of aplastic anemia be classified?",
     "options": [
       "Severe, without meeting the very severe ANC cutoff",
       "Very severe because WBC is below 2,000/µL",
@@ -915,7 +915,7 @@
     "topic": "Germinal center phenotype",
     "lessonId": "heme-nodal",
     "level": "Foundation",
-    "stem": "A pathologist wants to identify germinal center differentiation before deciding whether follicles are reactive or neoplastic. Which marker pair most directly addresses this first question?",
+    "stem": "Which pair of markers helps establish germinal center differentiation before the pathologist determines whether the follicles are reactive or neoplastic?",
     "options": [
       "CD10 and BCL6",
       "CD3 and CD5",
@@ -945,7 +945,7 @@
     "topic": "Stain location",
     "lessonId": "heme-nodal",
     "level": "Application",
-    "stem": "BCL2 staining forms strong rings around pale germinal centers. The centers have intact polarity and many tingible body macrophages. Which interpretation best fits?",
+    "stem": "BCL2 staining forms strong rings around pale germinal centers. The centers have intact polarity and many tingible body macrophages. How should the pathologist interpret this distribution of BCL2 staining?",
     "options": [
       "The positive rings may represent normal mantle cells",
       "Any follicular BCL2 signal establishes lymphoma",
@@ -975,7 +975,7 @@
     "topic": "Rare large cells",
     "lessonId": "heme-nodal",
     "level": "Application",
-    "stem": "Which diagnostic direction best fits the atypical cells described among numerous reactive cells in a lymph node?",
+    "stem": "A lymph node contains the atypical cells described in the table among numerous reactive cells. Which diagnosis is most likely?",
     "options": [
       "Classic Hodgkin lymphoma",
       "Conventional follicular lymphoma",
@@ -1061,7 +1061,7 @@
     "topic": "Protein and gene evidence",
     "lessonId": "heme-nodal",
     "level": "Challenge",
-    "stem": "Large B-cell lymphoma tissue expresses abundant MYC and BCL2 proteins. Only the MYC rearrangement study is complete and it is positive. What remains necessary to establish the WHO MYC/BCL2-rearranged category?",
+    "stem": "A large B-cell lymphoma shows strong MYC and BCL2 protein expression. The only completed rearrangement study is positive for MYC. What additional finding is required for classification in the WHO MYC/BCL2-rearranged category?",
     "options": [
       "Demonstrate a BCL2 rearrangement",
       "Demonstrate a high Ki-67 percentage",
@@ -1091,7 +1091,7 @@
     "topic": "WHO genetic categories",
     "lessonId": "heme-nodal",
     "level": "Challenge",
-    "stem": "Each specimen has appropriate mature aggressive B-cell morphology. Which FISH row meets the WHO fifth-edition MYC/BCL2 rearrangement requirement?",
+    "stem": "Each specimen has morphology consistent with an aggressive mature B-cell lymphoma. Which set of FISH results meets the WHO fifth-edition requirement for MYC and BCL2 rearrangements?",
     "options": [
       "Row D",
       "Row A",
@@ -1149,7 +1149,7 @@
     "topic": "Sampling a sparse population",
     "lessonId": "heme-nodal",
     "level": "Challenge",
-    "stem": "A patient has progressive adenopathy. A fine-needle sample yields mainly ordinary T cells and polytypic B cells by flow. Rare atypical large cells on cytology raise concern for Hodgkin lymphoma. What investigation addresses the major sampling limitation?",
+    "stem": "A patient has progressive lymphadenopathy. Flow cytometry of a fine-needle aspirate shows predominantly normal T cells and polytypic B cells. Rare atypical large cells on cytology raise concern for Hodgkin lymphoma. Which study would best address the sampling limitation?",
     "options": [
       "Evaluate an appropriate larger tissue biopsy",
       "Calculate the light chain ratio on more small B cells",
@@ -1213,7 +1213,7 @@
     "topic": "Chromogenic signal",
     "lessonId": "heme-factor-assays",
     "level": "Foundation",
-    "stem": "A chromogenic factor VIII method measures factor Xa generated by a reaction containing activated IX and X. What signal is expected as functional VIII increases within the validated range?",
+    "stem": "A chromogenic factor VIII assay measures factor Xa generated in a reaction containing factors IXa and X. Within the validated range, how does increasing factor VIII activity affect factor Xa generation and color intensity?",
     "options": [
       "More generated Xa and greater color",
       "Less generated Xa and greater color",
@@ -1269,7 +1269,7 @@
     "topic": "Dilution agreement",
     "lessonId": "heme-factor-assays",
     "level": "Application",
-    "stem": "A local rule requires dilution-corrected activity estimates to span at most 5 IU/dL. Which series meets that criterion and supports a consistent low activity?",
+    "stem": "A laboratory requires a difference of no more than 5 IU/dL between the highest and lowest dilution-corrected activity results. Which series meets this criterion and shows consistently low activity?",
     "options": [
       "Series B",
       "Series A",
@@ -1327,7 +1327,7 @@
     "topic": "Mild bleeding phenotype",
     "lessonId": "heme-factor-assays",
     "level": "Application",
-    "stem": "A family has procedure-related bleeding. An affected member has one-stage VIII activity within range and reproducibly low chromogenic VIII. VWF evaluation is normal and no interference is identified. What should be considered?",
+    "stem": "Several relatives have excessive bleeding after procedures. In one affected family member, factor VIII activity is normal by a one-stage assay but consistently low by a chromogenic assay. VWF studies are normal, and no interference has been identified. How should the discrepancy be interpreted?",
     "options": [
       "An assay-discrepant mild hemophilia A variant",
       "Exclusion of hemophilia by the one-stage result",
@@ -1336,7 +1336,7 @@
     ],
     "why": [
       "Some F8 variants yield different activity by method. Correlate both results with phenotype and molecular testing.",
-      "An ordinary result by one method can miss a clinically relevant discrepancy.",
+      "A normal factor VIII result by one method can coexist with a clinically significant reduction by another method.",
       "Reproducible method differences can be biological and warrant evaluation.",
       "Averaging conceals the method-dependent response."
     ],
@@ -1357,12 +1357,12 @@
     "topic": "Factor replacement monitoring",
     "lessonId": "heme-factor-assays",
     "level": "Challenge",
-    "stem": "A patient on emicizumab receives a factor VIII infusion. The team needs the postinfusion VIII activity without contribution from the bridging antibody. Which option fits?",
+    "stem": "A patient receiving emicizumab is given a factor VIII infusion. Which assay measures postinfusion factor VIII activity without interference from emicizumab?",
     "options": [
-      "Validated bovine-reagent chromogenic VIII",
-      "All-human chromogenic VIII activity",
-      "Routine aPTT-based one-stage VIII",
-      "Bovine chromogenic Bethesda titration"
+      "Validated chromogenic factor VIII assay with bovine reagents",
+      "Chromogenic factor VIII assay with human reagents",
+      "Routine aPTT-based one-stage factor VIII assay",
+      "Chromogenic Bethesda assay with bovine reagents"
     ],
     "why": [
       "Appropriate bovine components allow measurement of factor VIII activity without the emicizumab signal.",
@@ -1387,7 +1387,7 @@
     "topic": "Neutralization during prophylaxis",
     "lessonId": "heme-factor-assays",
     "level": "Challenge",
-    "stem": "A laboratory must investigate a possible factor VIII inhibitor during emicizumab prophylaxis. The conventional clot-based Bethesda result is negative. What most directly resolves possible interference?",
+    "stem": "A patient receiving emicizumab prophylaxis has a suspected factor VIII inhibitor. The conventional clot-based Bethesda assay is negative. Which method could assess the inhibitor while avoiding emicizumab interference?",
     "options": [
       "A bovine chromogenic Bethesda method",
       "An all-human chromogenic activity result alone",
@@ -1417,7 +1417,7 @@
     "topic": "Parallelism across factors",
     "lessonId": "heme-factor-assays",
     "level": "Challenge",
-    "stem": "No anticoagulant therapy is reported. Three one-stage assays show increasing dilution-corrected activity as the sample is diluted. What most economically explains the shared behavior?",
+    "stem": "A patient reports no anticoagulant use. In three one-stage factor assays, the dilution-corrected activity increases as the specimen is diluted. What is the most likely explanation for this pattern across all three assays?",
     "options": [
       "A shared inhibitor effect on one-stage assays",
       "Three fixed inherited factor deficiencies alone",

@@ -7,7 +7,7 @@ import { download } from '../../platform/storage'
 import { parseProfile } from '../../core/validateProfile'
 
 export function Backup() {
-  const { profile, restore } = useApp()
+  const { profile, restore, temporary } = useApp()
   const input = useRef<HTMLInputElement>(null)
   const [incoming, read] = useState<Profile>(),
     [error, setError] = useState('')
@@ -36,7 +36,12 @@ export function Backup() {
   return (
     <div className="backup">
       <h2>Your data</h2>
-      <p>Progress and notes stay on this device. Keep your backup private.</p>
+      <p>
+        {temporary
+          ? 'Export progress before closing the app to keep your changes.'
+          : 'Progress and notes stay on this device.'}{' '}
+        Keep your backup private.
+      </p>
       <div className="row">
         <button className="secondary" onClick={() => download(profile)}>
           <Save size={16} />

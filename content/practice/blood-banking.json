@@ -4,7 +4,7 @@
     "area": "Blood banking",
     "topic": "Mixed sample investigation",
     "lessonId": "blood-grouping",
-    "stem": "An adult’s ABO result changed abruptly from historical O to apparent AB. The current tube has strong anti-A and anti-B reactions and no reverse grouping reactivity. There is no transplant history. Which action most directly investigates possible wrong blood in tube?",
+    "stem": "An adult previously typed as group O now appears to be group AB. The red cells react strongly with anti-A and anti-B, and reverse typing is nonreactive. There is no transplant history. Which action would best determine whether the specimen came from the wrong patient?",
     "options": [
       "Obtain an independently identified current sample.",
       "Repeat the same tube using another reagent lot.",
@@ -33,7 +33,7 @@
     "area": "Blood banking",
     "topic": "ABO inference",
     "lessonId": "blood-grouping",
-    "stem": "A new adult sample gives the pattern below. Controls are valid. Which interpretation reconciles forward and reverse typing without invoking an unexpected antibody?",
+    "stem": "An adult’s ABO typing results are shown. The controls are valid. Which interpretation accounts for both forward and reverse typing without assuming an unexpected antibody?",
     "table": [
       [
         "Test",
@@ -88,7 +88,7 @@
     "area": "Blood banking",
     "topic": "Genotype limits",
     "lessonId": "blood-grouping",
-    "stem": "An adult has an unresolved ABO discrepancy after repeat serology. The local emergency policy specifies high-titer-negative group O red cells for unresolved groups. A genotype predicts group A. How should that result affect urgent selection?",
+    "stem": "Repeat serology fails to resolve an adult’s ABO discrepancy. Local emergency policy requires high-titer-negative group O red cells for unresolved cases. Genotyping predicts group A. How should the genotype affect emergency red cell selection?",
     "options": [
       "Retain unresolved status and select appropriate high-titer-negative O cells.",
       "Assign group A from genotype and issue A cells.",
@@ -113,7 +113,7 @@
     "area": "Blood banking",
     "topic": "Serologic D discrepancy",
     "lessonId": "blood-grouping",
-    "stem": "A patient types D positive with one monoclonal reagent and negative with another. The matched controls are negative and the result reproduces on a second sample. What study most directly characterizes a potential inherited variant?",
+    "stem": "A patient types D positive with one monoclonal reagent and D negative with another. Matched controls are negative, and a second specimen gives the same results. Which test would best characterize a suspected inherited D variant?",
     "options": [
       "RHD genotyping",
       "Repeat antibody screen",
@@ -138,7 +138,7 @@
     "area": "Blood banking",
     "topic": "Temperature-dependent discrepancy",
     "lessonId": "blood-grouping",
-    "stem": "An adult types AB on forward testing. Reverse reactions change as shown. Which mechanism best explains the mismatch at room temperature?",
+    "stem": "Forward typing indicates group AB in an adult. What is the most likely cause of the discrepancy in reverse typing at room temperature?",
     "table": [
       [
         "Reagent cells",
@@ -171,7 +171,7 @@
       "The reaction with O cells and disappearance at 37 °C support cold interference. Investigate specificity before finalizing.",
       "Forward results show both A and B, and the room-temperature reactions are additional rather than missing.",
       "A forward reagent cannot explain reactivity against all three reverse cells.",
-      "Ordinary AB plasma lacks expected anti-A and anti-B."
+      "Group AB plasma normally lacks expected anti-A and anti-B."
     ],
     "sources": [
       [
@@ -189,7 +189,7 @@
     "area": "Blood banking",
     "topic": "Electronic eligibility",
     "lessonId": "blood-compatibility",
-    "stem": "A validated system has a confirmed current blood group for each adult and all other local electronic issue criteria are satisfied. Which record qualifies for routine electronic compatibility testing?",
+    "stem": "Each adult’s current blood group has been confirmed in a validated system. All other local criteria for electronic issue are met. Which record qualifies for routine electronic compatibility testing?",
     "table": [
       [
         "Record",
@@ -253,7 +253,7 @@
     "area": "Blood banking",
     "topic": "Reciprocal compatibility",
     "lessonId": "blood-compatibility",
-    "stem": "Two adults need one plasma unit each. Group AB inventory is depleted. Under routine compatibility without low-titer exceptions, how should a single A and a single B plasma unit be assigned to recipients A and O?",
+    "stem": "A group A adult and a group O adult each need one unit of plasma. Only one group A and one group B unit remain. Under routine ABO compatibility rules, without low-titer exceptions, how should the units be allocated?",
     "options": [
       "A plasma to A, B plasma to O",
       "B plasma to A, A plasma to O",
@@ -282,7 +282,7 @@
     "area": "Blood banking",
     "topic": "Crossmatch phase",
     "lessonId": "blood-compatibility",
-    "stem": "Immediate-spin testing is compatible in a patient with known anti-Fyᵃ. A technologist proposes issuing the unit based on this result. What remains necessary for routine release?",
+    "stem": "An immediate-spin crossmatch is compatible for a patient with known anti-Fyᵃ. What additional requirements must be met before routine release?",
     "options": [
       "Verify Fy(a−) status and perform IAT compatibility testing.",
       "Confirm immediate-spin compatibility with a second reader.",
@@ -344,7 +344,7 @@
     "area": "Blood banking",
     "topic": "Emergency transition",
     "lessonId": "blood-compatibility",
-    "stem": "An emergency team has issued uncrossmatched O cells. A valid current specimen now types B D negative and the antibody screen is positive. Why can fully compatible units take longer than group-specific emergency units?",
+    "stem": "A patient has received uncrossmatched group O red cells in an emergency. A valid current specimen types as group B, D negative, and the antibody screen is positive. Why might fully compatible units take longer to provide than group-specific emergency units?",
     "options": [
       "The antibody may require identification and antigen-negative selection.",
       "A positive screen automatically changes the ABO type.",
@@ -373,7 +373,7 @@
     "area": "Blood banking",
     "topic": "Residual specificity",
     "lessonId": "blood-panels",
-    "stem": "Anti-E has been confirmed. Every cell below lacks E. Within the displayed possibilities, which additional specificity best fits the remaining reactions? Assume adequate expression and controls.",
+    "stem": "Anti-E has been confirmed. All the cells shown are E negative. Assume adequate antigen expression and valid controls. Which additional antibody best explains the remaining reactions?",
     "table": [
       [
         "Cell",
@@ -435,7 +435,7 @@
     "area": "Blood banking",
     "topic": "Independent exclusions",
     "lessonId": "blood-panels",
-    "stem": "All panel cells positive for a candidate anti-c target also carry E. Anti-E is already confirmed. Which selected cell would most directly test additional anti-c without anti-E interference?",
+    "stem": "Anti-E has been confirmed, and all c-positive cells on the panel also express E. Which selected cell would best demonstrate anti-c without interference from anti-E?",
     "options": [
       "c+ E−",
       "c− E+",
@@ -460,7 +460,7 @@
     "area": "Blood banking",
     "topic": "Mixture versus single antibody",
     "lessonId": "blood-panels",
-    "stem": "Assume only anti-K, anti-E and anti-Fyᵃ are possibilities and target expression is adequate. Which minimum mixture explains all reactions?",
+    "stem": "Assume adequate antigen expression and consider only anti-K, anti-E and anti-Fyᵃ. What is the smallest combination of antibodies that explains all the reactions?",
     "table": [
       [
         "Cell",
@@ -522,7 +522,7 @@
     "area": "Blood banking",
     "topic": "Unexpected reactivity",
     "lessonId": "blood-panels",
-    "stem": "A panel initially supports anti-Jkᵃ. An additional cell lacking Jkᵃ reacts at IAT. Identity and reagent checks pass. Which interpretation best guides completion of the investigation?",
+    "stem": "The initial panel suggests anti-Jkᵃ, but an additional Jkᵃ-negative cell reacts at IAT. Specimen identity and reagents have been verified. How should the additional reaction affect the investigation?",
     "options": [
       "Keep anti-Jkᵃ under consideration and investigate another specificity.",
       "Exclude anti-Jkᵃ solely because one negative cell reacts.",
@@ -547,7 +547,7 @@
     "area": "Blood banking",
     "topic": "Temperature separation",
     "lessonId": "blood-panels",
-    "stem": "Two reaction patterns appear on selected cells. Assume no other antibodies interfere. Which assignment fits both phases?",
+    "stem": "The selected cells show two reaction patterns. Assuming no other antibodies interfere, which specificities account for the reactions in both phases?",
     "table": [
       [
         "Cell",
@@ -613,7 +613,7 @@
     "area": "Blood banking",
     "topic": "Rare-cell strategy",
     "lessonId": "blood-panels",
-    "stem": "An untransfused patient has a negative autocontrol and a broad reactive panel. A reference lab tests cells matched to the patient’s extended common antigen profile. Reactivity disappears with several such cells known to carry the suspected high-frequency antigen. What does this favor?",
+    "stem": "An untransfused patient’s plasma reacts broadly with panel cells, but the autocontrol is negative. Several cells matched for common antigens are nonreactive despite expressing the suspected high-frequency antigen. Which explanation is most likely?",
     "options": [
       "A mixture directed at common antigens absent from the matched cells",
       "An antibody directed solely at the retained high-frequency antigen",
@@ -638,7 +638,7 @@
     "area": "Blood banking",
     "topic": "Treatment timeline",
     "lessonId": "blood-interference",
-    "stem": "Three months after discontinuing daratumumab, a patient still has broad IAT reactivity across screening cells. ABO and D typing are straightforward. Which interpretation should guide further workup?",
+    "stem": "Three months after stopping daratumumab, a patient’s plasma still reacts broadly with screening cells at IAT. ABO and D typing show no discrepancies. What could explain the persistent reactivity?",
     "options": [
       "Residual anti-CD38 interference remains plausible.",
       "Drug interference must end with the last infusion.",
@@ -663,7 +663,7 @@
     "area": "Blood banking",
     "topic": "Baseline preparation",
     "lessonId": "blood-interference",
-    "stem": "A patient transfused three weeks ago will start a therapeutic monoclonal antibody that interferes with IAT. Under JPAC guidance, which baseline record best preserves future matching information?",
+    "stem": "A patient transfused three weeks ago is about to start a monoclonal antibody that interferes with IAT. Under JPAC guidance, which baseline results would be most useful for future red cell matching?",
     "options": [
       "ABO/D, DAT, antibody evaluation and extended genotyping",
       "ABO/D and current serologic phenotype without antibody testing",
@@ -688,7 +688,7 @@
     "area": "Blood banking",
     "topic": "Residual panreactivity",
     "lessonId": "blood-interference",
-    "stem": "A patient receiving anti-CD38 has historical anti-E. E-negative donor units remain reactive at the AHG crossmatch using untreated cells. Which explanation best reconciles appropriate antigen selection and persistent reactivity?",
+    "stem": "A patient receiving anti-CD38 therapy has a history of anti-E. Crossmatches with untreated E-negative donor cells remain reactive at the AHG phase. Why might these units still react?",
     "options": [
       "Therapeutic antibody can react with CD38 on matched donor cells.",
       "E-negative cells must be expressing a higher density of E.",
@@ -738,7 +738,7 @@
     "area": "Blood banking",
     "topic": "Interference localization",
     "lessonId": "blood-interference",
-    "stem": "A patient taking anti-CD38 has several unexpected serologic findings. Which requires a separate explanation because anti-CD38 alone would not normally cause it?",
+    "stem": "Which unexpected serologic finding in a patient receiving anti-CD38 therapy is least likely to be explained by the drug alone?",
     "table": [
       [
         "Test",
@@ -785,7 +785,7 @@
     "area": "Blood banking",
     "topic": "Plasma versus cells",
     "lessonId": "blood-interference",
-    "stem": "In an anti-M workup, the laboratory treats patient plasma to reduce IgM activity. The untreated sample reacts in the cold and at 37 °C. Cold reactivity weakens markedly after treatment but a warm component remains. What does this suggest?",
+    "stem": "A patient’s anti-M reacts in the cold and at 37 °C. After treatment to reduce IgM activity, cold reactivity weakens markedly but the reaction at 37 °C persists. What does this suggest about the antibody class?",
     "options": [
       "An IgG contribution may coexist with IgM.",
       "The reagent cells have lost Kell antigens.",
@@ -810,7 +810,7 @@
     "area": "Blood banking",
     "topic": "Membrane transport",
     "lessonId": "blood-antigens",
-    "stem": "A rare donor lacks both common Kidd antigens and Jk3. Which molecular function is most directly associated with the affected blood group carrier?",
+    "stem": "A rare donor lacks both common Kidd antigens and Jk3. What is the normal function of the protein that carries these antigens?",
     "options": [
       "Urea transport across the red cell membrane",
       "Erythroid regulation of Duffy transcription",
@@ -860,7 +860,7 @@
     "area": "Blood banking",
     "topic": "Kell inventory",
     "lessonId": "blood-antigens",
-    "stem": "A supplier’s donor data show the frequencies below. A report uses the frequency for anti-K when planning for a patient with anti-k. What is the approximate magnitude and direction of the resulting yield error?",
+    "stem": "A supplier mistakenly uses the frequency of compatible units for anti-K to estimate the yield for a patient with anti-k. By approximately what factor, and in which direction, does this affect the estimate?",
     "table": [
       [
         "Antigen absent",
@@ -899,7 +899,7 @@
     "area": "Blood banking",
     "topic": "Kidd recall response",
     "lessonId": "blood-antigens",
-    "stem": "A patient had previous pregnancies, a negative admission screen and no immediate reaction. Six days after receiving Jk(b+) cells, hemoglobin falls, LDH rises and anti-Jkᵇ is detected in a Jk(b−) patient. What best explains the initially negative screen?",
+    "stem": "A Jk(b−) patient with previous pregnancies had a negative admission screen and no immediate transfusion reaction. Six days after receiving Jk(b+) red cells, hemoglobin falls, LDH rises and anti-Jkᵇ is detected. What best explains the initially negative screen?",
     "options": [
       "A low-level antibody rose after reexposure to Jkᵇ.",
       "The donor cells converted the recipient’s JK genotype.",
@@ -953,7 +953,7 @@
     "area": "Blood banking",
     "topic": "Noninvasive monitoring",
     "lessonId": "blood-pregnancy",
-    "stem": "At 26 weeks, a fetus is confirmed to carry the antigen targeted by a clinically important maternal alloantibody. The obstetric service wants a noninvasive assessment of developing fetal anemia. Which measurement addresses that aim?",
+    "stem": "At 26 weeks of gestation, a fetus is confirmed to carry the antigen targeted by a clinically significant maternal alloantibody. Which noninvasive measurement can assess the fetus for developing anemia?",
     "options": [
       "Middle cerebral artery peak systolic velocity",
       "Maternal DAT reaction grade",
@@ -978,7 +978,7 @@
     "area": "Blood banking",
     "topic": "Target absent",
     "lessonId": "blood-pregnancy",
-    "stem": "A pregnant patient has anti-E. Paternal typing is E positive, but validated fetal testing predicts E-negative cells. Which conclusion follows if the fetal prediction is correct?",
+    "stem": "A pregnant patient has anti-E. The father is E positive, but validated fetal testing predicts an E-negative phenotype. What does this imply if the fetal prediction is correct?",
     "options": [
       "This fetus lacks the target for maternal anti-E.",
       "Paternal E positivity guarantees fetal susceptibility.",
@@ -1007,7 +1007,7 @@
     "area": "Blood banking",
     "topic": "Neonatal panel gap",
     "lessonId": "blood-pregnancy",
-    "stem": "An infant has unexplained anemia and a positive DAT. Maternal screening cells were nonreactive. A paternal low-prevalence RBC antigen is suspected. Which comparison best addresses the gap?",
+    "stem": "An infant has unexplained anemia and a positive DAT. The maternal antibody screen was negative. Which comparison would best evaluate a suspected antibody to a low-prevalence red cell antigen inherited from the father?",
     "options": [
       "Test maternal plasma against appropriate paternal cells and confirm with antigen-selected cells.",
       "Repeat maternal testing on the same routine screening set.",
@@ -1032,7 +1032,7 @@
     "area": "Blood banking",
     "topic": "Fetal erythropoiesis",
     "lessonId": "blood-pregnancy",
-    "stem": "Two fetuses have comparable anemia. The anti-K exposed fetus has substantially fewer reticulocytes than the anti-D exposed fetus. Which mechanism helps explain this distinction?",
+    "stem": "Two fetuses have anemia of similar severity. The fetus exposed to anti-K has substantially fewer reticulocytes than the fetus exposed to anti-D. What explains this difference?",
     "options": [
       "Inhibition of susceptible erythroid progenitors by anti-K",
       "Selective stimulation of erythroblast proliferation by anti-K",
@@ -1086,7 +1086,7 @@
     "area": "Blood banking",
     "topic": "RhIg scope",
     "lessonId": "blood-pregnancy",
-    "stem": "A nonsensitized D-negative mother delivers a D-negative infant confirmed by appropriate testing. There was no other D-positive cell exposure. Which observation most directly determines the need for routine postpartum D prophylaxis after this delivery?",
+    "stem": "A D-negative mother with no prior sensitization delivers an infant confirmed to be D negative. There has been no other exposure to D-positive cells. Which finding determines the need for routine postpartum RhIg after this delivery?",
     "options": [
       "The newborn lacks the D antigen responsible for sensitization.",
       "The mother has no anti-D, so exposure is automatically assumed.",
@@ -1111,7 +1111,7 @@
     "area": "Blood banking",
     "topic": "Donation purpose",
     "lessonId": "blood-donation",
-    "stem": "Under ordinary US federal hemoglobin thresholds, a woman with 11.8 g/dL is evaluated first for routine allogeneic donation and then for an autologous collection. No alternative thresholds apply. Which statement about the hemoglobin criterion is correct?",
+    "stem": "A woman with a hemoglobin of 11.8 g/dL is evaluated for both routine allogeneic donation and autologous collection. Under standard US federal thresholds, which hemoglobin requirements does she meet?",
     "options": [
       "She meets the autologous threshold only.",
       "She meets both thresholds.",
@@ -1136,7 +1136,7 @@
     "area": "Blood banking",
     "topic": "Boundary review",
     "lessonId": "blood-donation",
-    "stem": "Which recorded finding falls outside the routine US donor examination limits and requires a physician determination and documentation before an exception could be allowed?",
+    "stem": "Which finding falls outside routine US donor examination limits and requires a documented physician determination for an exception?",
     "table": [
       [
         "Observation",
@@ -1179,7 +1179,7 @@
     "area": "Blood banking",
     "topic": "Rolling collection limit",
     "lessonId": "blood-donation",
-    "stem": "A routine US platelet donor completed 24 plateletpheresis collections in the preceding 12 months, 8 in the current calendar year. The last collection was 21 days ago. What limits collection today?",
+    "stem": "A US donor has completed 24 plateletpheresis donations in the past 12 months, including 8 this calendar year. The last donation was 21 days ago. Which limit prevents another routine collection today?",
     "options": [
       "The rolling 12-month total is already at the maximum.",
       "The annual limit resets on January 1 and permits collection.",
@@ -1187,7 +1187,7 @@
       "The maximum counts 24 individual platelet products per visit."
     ],
     "why": [
-      "Ordinary US limits count up to 24 collections during a rolling 12 months. A calendar-year reset would undercount.",
+      "Standard US limits count up to 24 collections during a rolling 12 months. A calendar-year reset would undercount.",
       "The 16 prior-year visits inside the window still count.",
       "Twenty-one days exceeds the minimum intervals for platelet yields.",
       "The annual rule counts collection procedures rather than product yield."
@@ -1204,7 +1204,7 @@
     "area": "Blood banking",
     "topic": "Two interval rules",
     "lessonId": "blood-donation",
-    "stem": "A US donor gave fewer than 6 × 10¹¹ platelets on both Monday and Wednesday. A third routine collection is proposed for Friday of the same week. Which restriction governs?",
+    "stem": "A US donor gave fewer than 6 × 10¹¹ platelets on Monday and again on Wednesday. Which donation frequency rule applies to a proposed third routine collection on Friday of the same week?",
     "options": [
       "The proposed visit would exceed two collections within seven calendar days.",
       "The latest interval fails the two-calendar-day minimum.",
@@ -1229,7 +1229,7 @@
     "area": "Blood banking",
     "topic": "Device-specific exception",
     "lessonId": "blood-donation",
-    "stem": "A US donor gave one whole blood unit four calendar days ago. The service is assessing the federal interval exception for a subsequent plateletpheresis. Which documented device volume meets its volume condition, assuming other criteria are satisfied?",
+    "stem": "A US donor gave one unit of whole blood four calendar days ago. All other conditions for the federal plateletpheresis interval exception are met. Which documented device volume meets the remaining requirement?",
     "options": [
       "Extracorporeal volume of 95 mL",
       "Extracorporeal volume of 100 mL",
@@ -1301,7 +1301,7 @@
     "area": "Blood banking",
     "topic": "Closed-system processing",
     "lessonId": "blood-dating",
-    "stem": "A rare frozen red cell unit is deglycerolized in a closed system with additive solution added. Under standard US dating at 1–6 °C, which period applies after bag entry?",
+    "stem": "A rare frozen red cell unit is deglycerolized in a closed system with additive solution. Under standard US dating rules for storage at 1–6 °C, how long after bag entry may the unit be stored?",
     "options": [
       "14 days",
       "24 hours",
@@ -1326,7 +1326,7 @@
     "area": "Blood banking",
     "topic": "Frozen plasma labels",
     "lessonId": "blood-dating",
-    "stem": "A US inventory manager sees two products stored at −25 °C for 19 months. Their labels specify Fresh Frozen Plasma and Plasma, respectively. Under the standard federal table with no alternate approvals, which remains within its listed period?",
+    "stem": "Two US products labeled Fresh Frozen Plasma and Plasma have been stored at −25 °C for 19 months. Under standard federal dating rules, which product remains within its storage period?",
     "options": [
       "Plasma only",
       "Fresh Frozen Plasma only",
@@ -1351,7 +1351,7 @@
     "area": "Blood banking",
     "topic": "Platelet label exception",
     "lessonId": "blood-dating",
-    "stem": "A US system approved for a specific platelet storage temperature and dating period differs from the ordinary 20–24 °C entry. Which record determines whether the alternative can be applied?",
+    "stem": "A US platelet storage system specifies a temperature and dating period different from the standard 20–24 °C entry. Which document establishes whether the alternative conditions apply?",
     "options": [
       "Approved or cleared system instructions for the intended conditions",
       "An unrelated bag’s manufacturer dating statement",
@@ -1401,7 +1401,7 @@
     "area": "Blood banking",
     "topic": "Concentrated proteins",
     "lessonId": "blood-components",
-    "stem": "An inventory chart compares products for a bleeding patient with a specific request for fibrinogen and factor XIII in a relatively concentrated plasma-derived component. Which pairing is correct?",
+    "stem": "A bleeding patient needs a concentrated plasma-derived component containing fibrinogen and factor XIII. Which pairing of component and contents meets the request?",
     "options": [
       "Cryoprecipitate with fibrinogen and factor XIII",
       "Cryoprecipitate with a complete vitamin K-dependent factor profile",
@@ -1430,7 +1430,7 @@
     "area": "Blood banking",
     "topic": "Specific replacement",
     "lessonId": "blood-components",
-    "stem": "A bleeding patient has a confirmed isolated coagulation factor deficiency. Under Lifeblood guidance, which change most directly makes FFP a consideration when broad replacement was initially unnecessary?",
+    "stem": "A bleeding patient has an isolated coagulation factor deficiency. Under Lifeblood guidance, which circumstance would support consideration of FFP?",
     "options": [
       "No suitable specific factor concentrate is available.",
       "A suitable concentrate has become immediately available.",
@@ -1455,7 +1455,7 @@
     "area": "Blood banking",
     "topic": "Plasma exposure",
     "lessonId": "blood-components",
-    "stem": "A patient with severe IgA deficiency, anti-IgA and previous anaphylactic transfusion reactions requires therapeutic plasma. How does selection differ from washing a red cell component?",
+    "stem": "A patient with severe IgA deficiency, anti-IgA and previous anaphylactic transfusion reactions requires plasma. How does plasma selection differ from modifying red cells for this patient?",
     "options": [
       "Seek plasma from suitable IgA-deficient donors.",
       "Apply an RBC washing cycle to standard plasma.",
@@ -1480,7 +1480,7 @@
     "area": "Blood banking",
     "topic": "Component risk",
     "lessonId": "blood-components",
-    "stem": "Two patients are at recognized risk of transfusion-associated graft-versus-host disease. One needs cellular support, the other needs standard frozen plasma. Why is viable donor lymphocyte content central to choosing a modification?",
+    "stem": "Two patients are at risk of transfusion-associated graft-versus-host disease. One needs cellular components and the other needs standard frozen plasma. Why does the presence of viable donor lymphocytes affect the choice of component modification?",
     "options": [
       "Engraftment requires viable donor T cells in the transfused product.",
       "Soluble donor antibodies must synthesize new lymphocytes.",
@@ -1505,7 +1505,7 @@
     "area": "Blood banking",
     "topic": "RhD versus plasma",
     "lessonId": "blood-components",
-    "stem": "A D-negative adult requires plasma. Under Lifeblood practice, which feature is central when selecting between available nonidentical plasma units?",
+    "stem": "A D-negative adult needs plasma. Under Lifeblood guidance, which compatibility factor is most important when choosing among nonidentical plasma units?",
     "options": [
       "Donor plasma ABO antibodies against recipient red cell antigens",
       "Recipient anti-D binding D antigen on soluble factor VIII",
@@ -1534,7 +1534,7 @@
     "area": "Blood banking",
     "topic": "Plasma indication review",
     "lessonId": "blood-components",
-    "stem": "A nonbleeding patient with liver disease has INR 1.5 before a low-bleeding-risk procedure. No other indication exists. Which interpretation matches Lifeblood guidance?",
+    "stem": "A patient with liver disease has an INR of 1.5 before a procedure with a low risk of bleeding. There is no active bleeding or other indication for plasma. How does Lifeblood guidance apply to FFP use in this case?",
     "options": [
       "The isolated mild result does not establish an FFP indication.",
       "An INR above 1.0 independently indicates FFP.",
@@ -1610,7 +1610,7 @@
     "area": "Blood banking",
     "topic": "Noncardiogenic edema",
     "lessonId": "blood-reactions",
-    "stem": "Within four hours of plasma transfusion a previously stable adult without an ARDS risk factor has acute hypoxemia, a PaO₂/FiO₂ ratio of 205 and new bilateral edema on imaging. There is no substantial hydrostatic contribution. Which classification fits best?",
+    "stem": "A previously stable adult with no ARDS risk factor develops acute hypoxemia within four hours of a plasma transfusion. The PaO₂/FiO₂ ratio is 205, and imaging shows new bilateral pulmonary edema. There is no substantial hydrostatic contribution. How should this reaction be classified?",
     "options": [
       "TRALI type I",
       "TRALI type II",
@@ -1639,7 +1639,7 @@
     "area": "Blood banking",
     "topic": "Early systemic symptoms",
     "lessonId": "blood-reactions",
-    "stem": "Four minutes into a transfusion a patient develops the findings below. No pulmonary infiltrates are seen. Which syndrome should lead the differential?",
+    "stem": "A patient develops the findings shown four minutes after a transfusion begins. Imaging shows no pulmonary infiltrates. Which transfusion reaction is most likely?",
     "table": [
       [
         "Observation",
@@ -1690,7 +1690,7 @@
     "area": "Blood banking",
     "topic": "Fever attribution",
     "lessonId": "blood-reactions",
-    "stem": "During platelet transfusion a patient develops a temperature of 39.5 °C, shaking chills and hypotension. The postreaction DAT is negative. What limits a provisional diagnosis of uncomplicated febrile nonhemolytic reaction?",
+    "stem": "During a platelet transfusion, a patient develops shaking chills, hypotension and a temperature of 39.5 °C. The postreaction DAT is negative. Why is it premature to classify this as an uncomplicated febrile nonhemolytic reaction?",
     "options": [
       "Urgent exclusion of other serious causes remains necessary.",
       "Negative DAT excludes all severe transfusion reactions.",
@@ -1744,7 +1744,7 @@
     "area": "Blood banking",
     "topic": "Isolated laboratory finding",
     "lessonId": "blood-reactions",
-    "stem": "A new red cell alloantibody is detected 11 days after an RBC transfusion. Hemoglobin is stable, bilirubin and LDH have not increased and no hemoglobinuria is present. What remains unproven?",
+    "stem": "A new red cell alloantibody is detected 11 days after an RBC transfusion. Hemoglobin is stable, bilirubin and LDH have not increased, and there is no hemoglobinuria. Which complication has yet to be demonstrated?",
     "options": [
       "Active delayed destruction of transfused red cells",
       "The presence of a newly detectable antibody",
@@ -1773,7 +1773,7 @@
     "area": "Blood banking",
     "topic": "Opposite ABO direction",
     "lessonId": "blood-platelets",
-    "stem": "A group O patient has a lower platelet increment after A platelets than after O platelets at comparable doses. There is no biochemical evidence of red cell hemolysis. Which ABO mechanism fits?",
+    "stem": "A group O patient has a smaller platelet increment after group A platelets than after a comparable dose of group O platelets. There is no biochemical evidence of red cell hemolysis. Which ABO interaction could explain the difference?",
     "options": [
       "Recipient anti-A can accelerate clearance of donor platelets.",
       "Donor anti-B destroys recipient group O erythrocytes.",
@@ -1798,7 +1798,7 @@
     "area": "Blood banking",
     "topic": "Competing causes",
     "lessonId": "blood-platelets",
-    "stem": "A patient with persistent fever, active bleeding and splenomegaly has several poor platelet increments. HLA and HPA antibody testing is negative. Which interpretation best uses the available evidence?",
+    "stem": "A patient with persistent fever, active bleeding and splenomegaly has repeatedly low platelet increments. HLA and HPA antibody tests are negative. What could account for the poor increments?",
     "options": [
       "Consumption and splenic sequestration may coexist.",
       "Poor increments establish immune refractoriness despite competing causes.",
@@ -1823,7 +1823,7 @@
     "area": "Blood banking",
     "topic": "Normalized recovery",
     "lessonId": "blood-platelets",
-    "stem": "Local policy triggers an immune refractoriness workup only if two consecutive one-hour corrected count increments are below 5,000 using counts per µL. The patient’s body surface area is 2 m². Which conclusion follows from the paired episodes?",
+    "stem": "Local policy calls for an immune refractoriness workup only after two consecutive one-hour corrected count increments below 5,000, using counts per µL. The patient’s body surface area is 2 m². Which transfusions meet the cutoff for a low increment?",
     "table": [
       [
         "Episode",
@@ -1872,7 +1872,7 @@
     "area": "Blood banking",
     "topic": "Donor avoidance",
     "lessonId": "blood-platelets",
-    "stem": "A patient has anti-HLA-A2 and anti-HLA-B7. For this simplified antibody avoidance exercise, which listed platelet donor avoids both targets? Assume there are no other unacceptable antigens.",
+    "stem": "A patient has anti-HLA-A2 and anti-HLA-B7. Assuming no other antigens are unacceptable, which platelet donor lacks both targets?",
     "table": [
       [
         "Donor",
@@ -1924,7 +1924,7 @@
     "area": "Blood banking",
     "topic": "Platelet-specific antibodies",
     "lessonId": "blood-platelets",
-    "stem": "A transfusion service confirms immune platelet refractoriness. A platelet-specific alloantibody is identified, without detectable HLA antibodies. Which approach addresses the identified specificity?",
+    "stem": "A patient with confirmed immune platelet refractoriness has a platelet-specific alloantibody and no detectable HLA antibodies. Which selection strategy addresses this antibody?",
     "options": [
       "Select units lacking the implicated HPA antigen.",
       "Select units by HLA-A and HLA-B matching alone.",

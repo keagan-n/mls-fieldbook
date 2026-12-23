@@ -5,7 +5,7 @@
     "lessonId": "chem-enzymes",
     "topic": "Wavelength selection",
     "level": "Foundation",
-    "stem": "An enzyme assay follows NADH absorbance near 340 nm. A photometer with a broadband lamp passes its lamp intensity and detector checks, but its wavelength check shows the selected band is centered at 355 nm. Which component should be investigated first?",
+    "stem": "An enzyme assay monitors NADH absorbance near 340 nm. A photometer with a broadband lamp passes lamp intensity and detector checks, but the selected band is centered at 355 nm. Which component should be checked first?",
     "options": [
       "Monochromator",
       "Sample cuvette",
@@ -35,7 +35,7 @@
     "lessonId": "chem-integrity",
     "topic": "Sequence-dependent error",
     "level": "Challenge",
-    "stem": "A random-access chemistry analyzer uses a separate reaction cup for every test. A control only reads low for assay B when assay A immediately precedes it, even when separate sample aliquots are used. Both assays share a reagent probe. What best explains this pattern?",
+    "stem": "On a random-access analyzer, assays A and B use separate reaction cups but share a reagent probe. Even with separate sample aliquots, the control for B reads low only when B immediately follows A. What is the most likely cause?",
     "options": [
       "Reagent carryover",
       "A shift in the control lot",
@@ -65,7 +65,7 @@
     "lessonId": "chem-buffer",
     "topic": "Blood gas electrodes",
     "level": "Foundation",
-    "stem": "A conventional blood gas analyzer measures one gas through a membrane. The gas diffuses into a thin bicarbonate solution, and the instrument detects a change in the pH of that solution. Which result comes from this sensor?",
+    "stem": "A blood gas sensor detects a pH change as a gas diffuses through a membrane into a bicarbonate solution. What does the sensor measure?",
     "options": [
       "Carbon dioxide tension",
       "Oxygen tension",
@@ -95,7 +95,7 @@
     "lessonId": "chem-pituitary",
     "topic": "Hormone assay signals",
     "level": "Application",
-    "stem": "Free T4 is measured with a competitive assay that reads bound tracer. TSH is measured with a two-site sandwich assay. Both signals rise on a follow-up specimen within the valid measuring intervals. Which change does the calibration predict?",
+    "stem": "A competitive free T4 assay detects bound tracer. A two-site sandwich assay measures TSH. Both signals increase in a follow-up specimen but remain within their measuring intervals. How have the hormone concentrations changed?",
     "options": [
       "Lower free T4 and higher TSH",
       "Higher free T4 and lower TSH",
@@ -121,7 +121,7 @@
     "lessonId": "chem-nitrogen",
     "topic": "Factors affecting urea",
     "level": "Application",
-    "stem": "A patient with stable measured filtration and no change in hydration starts a high-protein nutritional supplement. Blood urea nitrogen rises from 14 to 24 mg/dL while creatinine remains 0.9 mg/dL (80 µmol/L). Which mechanism best fits the change?",
+    "stem": "After a patient starts a high-protein supplement, blood urea nitrogen rises from 14 to 24 mg/dL. Creatinine remains 0.9 mg/dL (80 µmol/L), and measured filtration and hydration are unchanged. What explains the rise in blood urea nitrogen?",
     "options": [
       "Increased hepatic urea synthesis",
       "Reduced delivery of blood to the kidney",
@@ -151,7 +151,7 @@
     "lessonId": "chem-kidney",
     "topic": "Spot urine albumin",
     "level": "Application",
-    "stem": "A patient with diabetes has two spot urine measurements. The laboratory flags albumin-to-creatinine ratios above 30 mg/g. Which interpretation accounts for the difference in urine concentration?",
+    "stem": "A laboratory flags urine albumin-to-creatinine ratios above 30 mg/g. How do the ratios compare in these two spot urine specimens from a patient with diabetes?",
     "options": [
       "Both ratios are elevated at 60 mg/g",
       "Only the first ratio is elevated at 60 mg/g",
@@ -194,7 +194,7 @@
     "lessonId": "chem-pathways",
     "topic": "Renal amino acid transport",
     "level": "Application",
-    "stem": "A teenager has recurrent urinary stones composed of cystine. Plasma amino acid concentrations are unremarkable, but urinary cystine is markedly increased. Which renal process is most directly impaired?",
+    "stem": "A teenager has recurrent cystine stones. Plasma amino acid concentrations are normal, but urinary cystine is markedly elevated. Which renal process is impaired?",
     "options": [
       "Tubular reabsorption of cystine",
       "Glomerular filtration of cystine",
@@ -220,7 +220,7 @@
     "lessonId": "chem-hepatic",
     "topic": "Bile flow and bilirubin",
     "level": "Application",
-    "stem": "A patient reports dark urine and pale stools. The laboratory results are shown. Which process best unifies the enzyme pattern and the predominant bilirubin fraction?",
+    "stem": "A patient reports dark urine and pale stools. Which process accounts for both the enzyme activities and the bilirubin fractions shown?",
     "options": [
       "Impaired biliary excretion",
       "Accelerated red cell turnover",
@@ -278,7 +278,7 @@
     "lessonId": "chem-trace",
     "topic": "Hepatic copper handling",
     "level": "Application",
-    "stem": "An adolescent has unexplained aminotransferase elevations and a new tremor. Ceruloplasmin is 8 mg/dL (reference 20–40 mg/dL). Which additional result would most directly support Wilson disease before any copper-directed therapy?",
+    "stem": "An adolescent with a new tremor and unexplained aminotransferase elevations has a ceruloplasmin level of 8 mg/dL (reference 20–40 mg/dL). Before copper-directed therapy, which additional result best supports Wilson disease?",
     "options": [
       "Increased 24-hour urine copper",
       "Decreased 24-hour urine copper",
@@ -308,7 +308,7 @@
     "lessonId": "chem-fuels",
     "topic": "Fed-state carbon storage",
     "level": "Application",
-    "stem": "After a carbohydrate-rich meal, a healthy adult has rising insulin and nearly full hepatic glycogen stores. Which change in the liver most directly explains how surplus glucose carbon can later appear in circulating triglycerides?",
+    "stem": "After a carbohydrate-rich meal, insulin rises and liver glycogen stores are nearly full. Which hepatic process explains how carbon from excess glucose enters circulating triglycerides?",
     "options": [
       "Increased lipogenesis and VLDL export",
       "Increased glycogenolysis and glucose export",
@@ -338,7 +338,7 @@
     "lessonId": "chem-glucose",
     "topic": "Isolated glucose intolerance",
     "level": "Application",
-    "stem": "A nonpregnant adult undergoes a properly prepared 75 g oral glucose tolerance test. Fasting glucose and A1C are within the normal range. How should the two-hour plasma result be classified using U.S. criteria?",
+    "stem": "A nonpregnant adult completes a 75-g oral glucose tolerance test after appropriate preparation. Fasting glucose and A1C are normal. Under U.S. criteria, how is the two-hour plasma glucose classified?",
     "options": [
       "Impaired glucose tolerance",
       "Impaired fasting glucose",
@@ -382,7 +382,7 @@
     "lessonId": "chem-glucose",
     "topic": "Classifying adult diabetes",
     "level": "Application",
-    "stem": "A 41-year-old with obesity and newly diagnosed diabetes has unexpected weight loss and rapidly worsening hyperglycemia. Which result most directly supports autoimmune beta-cell loss as the mechanism?",
+    "stem": "A 41-year-old with obesity and newly diagnosed diabetes has unexpected weight loss and rapidly worsening hyperglycemia. Which finding supports autoimmune destruction of pancreatic beta cells?",
     "options": [
       "Positive GAD and IA-2 antibodies",
       "Elevated fasting glucose and A1C",
@@ -412,7 +412,7 @@
     "lessonId": "chem-vitamins",
     "topic": "Cobalamin absorption",
     "level": "Foundation",
-    "stem": "A patient with autoimmune destruction of gastric parietal cells develops macrocytosis and a low vitamin B12 concentration despite a varied diet. Which missing step best explains the vitamin deficiency?",
+    "stem": "Despite a varied diet, a patient with autoimmune destruction of gastric parietal cells develops macrocytosis and low vitamin B12. Which step in vitamin B12 absorption is impaired?",
     "options": [
       "Binding to gastric intrinsic factor",
       "Binding to hepatic transferrin",
@@ -442,7 +442,7 @@
     "lessonId": "chem-protein",
     "topic": "Loss of serum proteins",
     "level": "Application",
-    "stem": "An adult with marked edema excretes 6.5 g of protein per day in urine. Serum protein electrophoresis shows no restricted peak. Which serum pattern is most consistent with this loss?",
+    "stem": "An adult with marked edema excretes 6.5 g of urinary protein per day. Serum protein electrophoresis shows no restricted peak. Which pattern is most consistent with this loss?",
     "options": [
       "Low albumin with increased alpha-2",
       "High albumin with increased alpha-2",
@@ -468,7 +468,7 @@
     "lessonId": "chem-protein",
     "topic": "A reduced electrophoretic band",
     "level": "Application",
-    "stem": "A 36-year-old nonsmoker has emphysema and unexplained aminotransferase elevations. Repeat serum electrophoresis shows a selectively reduced fraction between the albumin and alpha-2 regions. Which protein measurement best investigates one cause for both organ findings?",
+    "stem": "A 36-year-old nonsmoker has emphysema and unexplained aminotransferase elevations. Repeat serum electrophoresis shows a selectively reduced fraction between albumin and alpha-2. Which protein should be measured to investigate a shared cause?",
     "options": [
       "Alpha-1 antitrypsin",
       "Alpha-2 macroglobulin",
@@ -498,7 +498,7 @@
     "lessonId": "chem-isoenzymes",
     "topic": "Interpreting LD fractions",
     "level": "Application",
-    "stem": "A patient with painful muscle injury has high total LD and a prominent LD-5 fraction. A reviewer suspects liver injury on the basis of LD-5 alone. Which paired finding would most strongly favor skeletal muscle as the main source?",
+    "stem": "A patient with a painful muscle injury has elevated total LD and a prominent LD-5 fraction. Which results favor skeletal muscle over liver as the main source?",
     "options": [
       "High CK with normal GGT",
       "Normal CK with high GGT",
@@ -532,7 +532,7 @@
     "lessonId": "chem-enzymes",
     "topic": "Aminotransferase activation",
     "level": "Challenge",
-    "stem": "A method comparison finds that one AST method gives higher activity in some sera. It adds pyridoxal 5′-phosphate, whereas the other method omits it. Both measure NADH oxidation. Which mechanism could explain the difference?",
+    "stem": "Two AST methods measure NADH oxidation. The method that includes pyridoxal 5′-phosphate gives higher AST activity in some serum specimens. What accounts for the difference?",
     "options": [
       "Activation of AST lacking its coenzyme",
       "Increased synthesis of AST in the serum",
@@ -562,7 +562,7 @@
     "lessonId": "chem-cardiac",
     "topic": "Muscle and cardiac biomarkers",
     "level": "Application",
-    "stem": "A driver with extensive leg muscle trauma develops chest pressure. Serum myoglobin and total CK are markedly elevated. Which additional result would provide the most specific biochemical evidence of acute myocardial injury?",
+    "stem": "A driver with extensive leg muscle trauma develops chest pressure. Serum myoglobin and total CK are markedly elevated. Which additional result is most specific for acute myocardial injury?",
     "options": [
       "A significant rise in hs-cTnI above its 99th percentile",
       "A further rise in myoglobin over the next two hours",
@@ -600,7 +600,7 @@
     "lessonId": "chem-heart",
     "topic": "Drug effects on cardiac peptides",
     "level": "Challenge",
-    "stem": "A patient with heart failure feels better six weeks after starting sacubitril/valsartan. BNP has risen modestly and NT-proBNP has fallen on unchanged assays. Renal function is stable. Which mechanism can explain the divergence?",
+    "stem": "A patient with heart failure feels better six weeks after starting sacubitril/valsartan. Renal function is stable and the assays are unchanged. Why might BNP rise modestly while NT-proBNP falls?",
     "options": [
       "Slower BNP breakdown during neprilysin inhibition",
       "Faster NT-proBNP breakdown by neprilysin",
@@ -630,7 +630,7 @@
     "lessonId": "chem-hepatic",
     "topic": "Persistent hyperamylasemia",
     "level": "Application",
-    "stem": "An asymptomatic adult has high serum amylase on three visits, normal serum lipase, preserved filtration and unexpectedly low urinary amylase. Which explanation best accounts for the discordance between blood and urine?",
+    "stem": "An asymptomatic adult has high serum amylase on three visits, normal serum lipase, preserved filtration and low urinary amylase. What explains the difference between serum and urine?",
     "options": [
       "An amylase–immunoglobulin complex",
       "Increased pancreatic enzyme release",
@@ -656,7 +656,7 @@
     "lessonId": "chem-dynamic",
     "topic": "Adrenal steroid precursors",
     "level": "Application",
-    "stem": "An adolescent with progressive androgen excess has borderline early-morning serum 17-hydroxyprogesterone by mass spectrometry. The endocrinologist wants to distinguish partial 21-hydroxylase deficiency from other adrenal enzyme defects. Which study best addresses this question?",
+    "stem": "An adolescent with progressive androgen excess has a borderline early-morning serum 17-hydroxyprogesterone concentration by mass spectrometry. Which study best distinguishes partial 21-hydroxylase deficiency from other adrenal enzyme defects?",
     "options": [
       "Adrenal steroid profile after cosyntropin",
       "Cortisol after overnight dexamethasone",
@@ -682,7 +682,7 @@
     "lessonId": "chem-calcium",
     "topic": "Postoperative mineral balance",
     "level": "Application",
-    "stem": "Thirty-six hours after thyroid surgery, a patient reports tingling around the mouth. Magnesium and kidney function are normal. Which process most directly explains the laboratory findings?",
+    "stem": "Thirty-six hours after thyroid surgery, a patient reports tingling around the mouth. Magnesium and kidney function are normal. What best explains the laboratory findings?",
     "options": [
       "Reduced parathyroid hormone secretion",
       "Resistance to parathyroid hormone",
@@ -734,7 +734,7 @@
     "lessonId": "chem-pituitary",
     "topic": "Persistent thyroid pattern",
     "level": "Foundation",
-    "stem": "An otherwise well, nonpregnant adult has the same thyroid pattern at two visits three months apart. The measurements are confirmed on a second platform. Which description best fits these results?",
+    "stem": "An otherwise well, nonpregnant adult has similar thyroid results at two visits three months apart. A second method confirms the findings. Which thyroid disorder is most likely?",
     "options": [
       "Subclinical primary hypothyroidism",
       "Overt primary hypothyroidism",
@@ -780,7 +780,7 @@
     "lessonId": "chem-cardiac",
     "topic": "Dietary lipid transport",
     "level": "Foundation",
-    "stem": "A tracer from a fatty meal appears in a very large triglyceride-rich lipoprotein assembled in intestinal cells. Which structural apolipoprotein and particle should be linked to this early postprandial signal?",
+    "stem": "After a fatty meal, a tracer appears in a large triglyceride-rich lipoprotein produced by intestinal cells. Which structural apolipoprotein and particle are characteristic of this pathway?",
     "options": [
       "ApoB-48 in chylomicrons",
       "ApoB-100 in VLDL",
@@ -806,7 +806,7 @@
     "lessonId": "chem-cardiac",
     "topic": "Inherited coronary risk",
     "level": "Challenge",
-    "stem": "An adult with a family history of premature coronary disease has LDL-C 86 mg/dL. Two laboratories report lipoprotein(a) in different units. Each uses the risk threshold shown. Which interpretation accounts for both reports?",
+    "stem": "An adult with a family history of premature coronary disease has an LDL-C of 86 mg/dL. Two laboratories report lipoprotein(a) in different units. How do the results compare with each laboratory’s risk threshold, and what trend can be inferred?",
     "options": [
       "Both are above threshold. The direction of change is uncertain.",
       "Only the current result is high after conversion to mass units.",
@@ -853,7 +853,7 @@
     "lessonId": "chem-water",
     "topic": "Osmometry with volatile solutes",
     "level": "Application",
-    "stem": "Two laboratories test sealed aliquots from a patient with a high serum ethanol concentration. Sodium, glucose and urea measurements agree. Which osmometer is more likely to detect the additional osmotic contribution from ethanol?",
+    "stem": "Two laboratories test sealed aliquots of serum with a high ethanol concentration. Sodium, glucose and urea results agree. Which osmometer is more likely to detect ethanol’s contribution to osmolality?",
     "options": [
       "Freezing point depression osmometer",
       "Vapor pressure osmometer",
@@ -883,7 +883,7 @@
     "lessonId": "chem-minerals",
     "topic": "Phosphate redistribution",
     "level": "Application",
-    "stem": "An adult develops sustained severe hyperventilation with respiratory alkalosis. Phosphate falls from 3.4 to 1.5 mg/dL (1.10 to 0.48 mmol/L) within hours. Urinary phosphate excretion is low. Which mechanism best fits the time course?",
+    "stem": "An adult develops respiratory alkalosis during sustained severe hyperventilation. Serum phosphate falls from 3.4 to 1.5 mg/dL (1.10 to 0.48 mmol/L) within hours. Urinary phosphate excretion is low. What explains the rapid decline?",
     "options": [
       "Rapid phosphate movement into cells",
       "Increased renal phosphate wasting",
@@ -913,7 +913,7 @@
     "lessonId": "chem-water",
     "topic": "Chloride electrode interference",
     "level": "Challenge",
-    "stem": "A specimen with a high salicylate concentration yields the results shown. Method A uses a chloride ion-selective electrode known to respond to salicylate. Method B uses an unaffected reference method. How does the interference change the anion gap calculated without potassium?",
+    "stem": "A specimen contains a high concentration of salicylate. The chloride ion-selective electrode in method A responds to salicylate. Reference method B is unaffected. How does this interference affect the anion gap calculated without potassium?",
     "options": [
       "It lowers the gap by 22 mmol/L",
       "It raises the gap by 22 mmol/L",
@@ -961,7 +961,7 @@
     "lessonId": "chem-acid",
     "topic": "A near-normal arterial pH",
     "level": "Challenge",
-    "stem": "A patient with longstanding hypoventilation has several days of vomiting. For each 1 mmol/L increase in bicarbonate above 24, expect PaCO₂ to rise about 0.7 mm Hg above 40 in simple metabolic alkalosis. Which interpretation best fits the gas?",
+    "stem": "A patient with longstanding hypoventilation has several days of vomiting. In simple metabolic alkalosis, expect PaCO₂ to rise from 40 mm Hg by about 0.7 mm Hg for each 1 mmol/L increase in bicarbonate above 24 mmol/L. Which acid–base disorders are present?",
     "options": [
       "Metabolic alkalosis plus respiratory acidosis",
       "Metabolic alkalosis with expected compensation",
@@ -1005,7 +1005,7 @@
     "lessonId": "chem-buffer",
     "topic": "Discordant bicarbonate results",
     "level": "Challenge",
-    "stem": "A clinically stable patient has grossly lipemic serum with a total CO₂ of 8 mmol/L on an enzymatic photometric method. A simultaneous arterial blood gas shows pH 7.40, PaCO₂ 40 mm Hg and calculated bicarbonate 24 mmol/L. What should the laboratory investigate first?",
+    "stem": "A clinically stable patient has grossly lipemic serum. Total CO₂ by enzymatic photometry is 8 mmol/L. Simultaneous arterial results are pH 7.40, PaCO₂ 40 mm Hg and calculated bicarbonate 24 mmol/L. What should the laboratory investigate first?",
     "options": [
       "Lipid interference in the serum assay",
       "A compensated metabolic acidosis",
@@ -1035,7 +1035,7 @@
     "lessonId": "chem-pathways",
     "topic": "CSF pigment formation",
     "level": "Application",
-    "stem": "A patient presents 18 hours after an abrupt severe headache. Cerebrospinal fluid contains numerous erythrocytes and has a yellow supernatant. Serum bilirubin is normal and CSF protein is only mildly elevated. Which process best explains the yellow pigment in this setting?",
+    "stem": "A patient presents 18 hours after a sudden severe headache. CSF contains numerous erythrocytes and has a yellow supernatant. Serum bilirubin is normal and CSF protein is only mildly elevated. What explains the yellow pigment?",
     "options": [
       "Local heme breakdown to bilirubin",
       "Entry of plasma bilirubin from jaundice",
@@ -1065,7 +1065,7 @@
     "lessonId": "chem-protein",
     "topic": "Spinal fluid albumin",
     "level": "Foundation",
-    "stem": "A laboratory measures cerebrospinal fluid albumin by immunonephelometry and compares it with serum albumin to assess barrier function. What does the instrument measure to quantify the albumin within the calibrated interval?",
+    "stem": "A laboratory measures CSF albumin by immunonephelometry. Within the calibrated range, which optical signal reflects albumin concentration?",
     "options": [
       "Light scattered by immune complexes",
       "Loss of light in the transmitted beam",
@@ -1091,10 +1091,10 @@
     "lessonId": "chem-markers",
     "topic": "Trophoblastic tumor follow-up",
     "level": "Application",
-    "stem": "After treatment of gestational trophoblastic neoplasia, a patient’s serum hCG appears to fall sharply when the testing laboratory changes. The replacement method primarily detects intact hCG. Which approach best protects the validity of follow-up?",
+    "stem": "After treatment for gestational trophoblastic neoplasia, serum hCG appears to fall sharply when testing moves to a laboratory whose assay primarily detects intact hCG. How can the laboratory obtain comparable serial hCG results?",
     "options": [
-      "Trend one assay recognizing multiple hCG variants",
-      "Trend a method specific for intact hCG alone",
+      "Use one assay that detects multiple hCG variants",
+      "Use a single assay specific for intact hCG",
       "Alternate intact hCG with isolated free beta results",
       "Average the two concentrations at each visit"
     ],
@@ -1121,7 +1121,7 @@
     "lessonId": "chem-markers",
     "topic": "Breast cancer marker selection",
     "level": "Application",
-    "stem": "Serum CA 27.29 is rising in a patient with metastatic breast cancer. A tumor board requests evidence of amplification of the gene encoding the HER2 receptor. Which laboratory result directly answers its question?",
+    "stem": "Serum CA 27.29 is rising in a patient with metastatic breast cancer. Which laboratory result directly assesses amplification of the gene encoding HER2?",
     "options": [
       "Tumor ERBB2 copy number by in situ hybridization",
       "Tumor HER2 protein intensity by immunohistochemistry",
@@ -1151,7 +1151,7 @@
     "lessonId": "chem-tdm",
     "topic": "Peak and trough timing",
     "level": "Application",
-    "stem": "A local protocol defines a trough as within 30 minutes before the actual dose and a peak as 30 minutes after infusion ends. A dose scheduled for 08:00 starts late at 09:00 and ends at 09:30. Which collection times satisfy both windows?",
+    "stem": "A local protocol defines a trough as within 30 minutes before the actual dose and a peak as 30 minutes after infusion ends. An infusion scheduled for 08:00 starts at 09:00 and ends at 09:30. Which times meet both criteria?",
     "options": [
       "08:50 trough and 10:00 peak",
       "07:50 trough and 09:00 peak",
@@ -1177,7 +1177,7 @@
     "lessonId": "chem-toxicology",
     "topic": "Benzodiazepine screen sensitivity",
     "level": "Application",
-    "stem": "Urine from a patient receiving lorazepam screens negative with a benzodiazepine immunoassay. The assay has little cross-reactivity with lorazepam glucuronide. The result will affect a clinical decision. Which follow-up provides the strongest analytical evidence of exposure?",
+    "stem": "A patient receiving lorazepam has a negative urine benzodiazepine screen. The immunoassay has little cross-reactivity with lorazepam glucuronide. A clinical decision depends on the result. Which follow-up best establishes exposure?",
     "options": [
       "Targeted LC-MS/MS covering lorazepam glucuronide",
       "Repeat testing with the same class immunoassay",
@@ -1207,7 +1207,7 @@
     "lessonId": "chem-prenatal",
     "topic": "Second-trimester screening pattern",
     "level": "Application",
-    "stem": "A correctly dated singleton pregnancy has a second-trimester quad screen with the values shown in multiples of the gestational median. Which condition is most closely associated with this combined screening pattern?",
+    "stem": "A second-trimester quad screen in a correctly dated singleton pregnancy gives the results shown. Values are multiples of the median for gestational age. Which condition is most closely associated with this pattern?",
     "options": [
       "Trisomy 21",
       "Trisomy 18",
@@ -1255,7 +1255,7 @@
     "lessonId": "chem-prenatal",
     "topic": "Fetal fibronectin eligibility",
     "level": "Application",
-    "stem": "A service uses fetal fibronectin for selected symptomatic patients to estimate short-term risk of preterm delivery. Four patients are at 29 weeks with contractions, no bleeding and no cerclage. Which additional finding puts the patient outside the usual test population?",
+    "stem": "Four patients have contractions at 29 weeks of gestation. None has bleeding or a cerclage. Which finding generally precludes fetal fibronectin testing to assess short-term risk of preterm delivery?",
     "options": [
       "Confirmed rupture of membranes",
       "A closed cervix on evaluation",

@@ -249,3 +249,100 @@
     gap: 10px;
   }
 }
+
+/* The calculator must not cover the measurements needed for a calculation. */
+.calculator:has(.pad) {
+  z-index: 2;
+}
+.calculator:has(.pad) .pad {
+  position: static;
+  margin-top: 6px;
+  box-shadow: none;
+}
+.workspace .tools:has(.pad),
+.drill-tools:has(.pad) {
+  flex-wrap: wrap;
+  align-items: start;
+}
+@media (min-width: 1050px) {
+  .workspace:has(.calculator .pad) {
+    --edge: max(4vw, calc((100vw - 1120px) / 2));
+    width: calc(92% - 288px);
+    margin-right: calc(var(--edge) + 288px);
+  }
+  .workspace .calculator:has(.pad) .pad {
+    position: fixed;
+    right: var(--edge);
+    top: 92px;
+    max-height: calc(100dvh - 112px);
+    overflow: auto;
+  }
+}
+@media (max-width: 1049px) {
+  .workspace .tools:has(.pad) {
+    align-items: start;
+  }
+  .workspace .calculator .pad {
+    max-width: 100%;
+    padding: 8px 11px;
+  }
+  .pad .digits button {
+    height: 34px;
+  }
+  .workspace .tools:has(.pad) .lesson-tools {
+    align-items: start;
+    flex-wrap: wrap;
+  }
+}
+dialog:has(.exam-options)[open] {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  width: min(530px, 94%);
+  max-height: 92dvh;
+  padding: 24px 26px 20px;
+}
+.exam-options {
+  min-height: 0;
+  overflow: auto;
+  padding: 4px 6px 10px;
+  margin: 0 -6px;
+  scrollbar-width: thin;
+  overscroll-behavior: contain;
+}
+.exam-options p {
+  line-height: 1.45;
+  margin: 12px 0;
+}
+.exam-options button.choice {
+  padding: 10px 14px;
+  margin: 9px 0;
+}
+.exam-options .choice small {
+  margin-top: 1px;
+}
+.exam-confirm {
+  border-top: 1px solid var(--line);
+  padding-top: 12px;
+}
+.exam-confirm p {
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.4;
+  margin: 0 0 12px;
+}
+.exam-confirm .primary {
+  margin: 0;
+}
+@media (max-width: 480px) {
+  dialog:has(.exam-options)[open] {
+    padding: 20px 16px 14px;
+  }
+  .exam-confirm .primary {
+    padding: 12px 8px;
+    font-size: 14px;
+  }
+  .exam-confirm .row {
+    gap: 4px;
+  }
+}

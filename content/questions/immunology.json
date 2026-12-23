@@ -46,7 +46,7 @@
     "id": "I02",
     "area": "Immunology",
     "topic": "Hepatitis B serology",
-    "stem": "A vaccinated adult is evaluated before immunosuppression. Results are confirmed on repeat and there has been no recent immune globulin exposure. Which comment best fits?",
+    "stem": "A vaccinated adult is evaluated before immunosuppression. Results are confirmed on repeat and there has been no recent immune globulin exposure. What does this hepatitis B profile indicate about prior infection and the risk of reactivation?",
     "options": [
       "Resolved natural infection with potential for reactivation",
       "Immunity from vaccination alone without prior exposure",
@@ -93,7 +93,7 @@
     "id": "I03",
     "area": "Immunology",
     "topic": "EBV antibody patterns",
-    "stem": "An adult with five days of fatigue has strongly positive EBV VCA IgG, negative VCA IgM, positive EBNA antibody by standard immunofluorescence and positive EA IgG. Which conclusion is best supported by this single specimen?",
+    "stem": "An adult with five days of fatigue has strongly positive EBV VCA IgG, negative VCA IgM, positive EBNA antibody by standard immunofluorescence and positive EA IgG. What does this specimen indicate about the timing of EBV infection?",
     "options": [
       "Past EBV infection with uncertain relation to the current illness",
       "Primary EBV infection established by strong VCA IgG",
@@ -193,7 +193,7 @@
     "id": "I07",
     "area": "Immunology",
     "topic": "Functional antibody deficiency",
-    "stem": "An adult with recurrent respiratory infections has normal total IgG, IgA, IgM and IgG subclasses. Protein antigen responses are preserved but a properly assessed polysaccharide antibody response is severely impaired. Which pattern fits best?",
+    "stem": "An adult with recurrent respiratory infections has normal total IgG, IgA, IgM and IgG subclasses. Protein antigen responses are preserved but a properly assessed polysaccharide antibody response is severely impaired. Which immune deficiency is most consistent with these findings?",
     "options": [
       "Specific antibody deficiency",
       "Selective IgA deficiency",
@@ -201,7 +201,7 @@
       "Generalized hypogammaglobulinemia"
     ],
     "why": [
-      "A selective functional deficit can occur despite normal immunoglobulin concentrations.",
+      "The patient has normal immunoglobulin concentrations and responds to protein antigens. The impaired response is specific to polysaccharide antigens.",
       "Total IgA is normal, contradicting the defining quantitative deficit.",
       "No subclass concentration is reduced. The abnormality is functional.",
       "A broad reduction in circulating immunoglobulins is absent."
@@ -222,7 +222,7 @@
     "id": "I08",
     "area": "Immunology",
     "topic": "Food sensitization",
-    "stem": "A broad food panel shows measurable peanut-specific IgE in a patient who repeatedly eats full servings of peanut without symptoms. The skin prick test is also positive. What is the most defensible laboratory interpretation?",
+    "stem": "A broad food panel shows measurable peanut-specific IgE in a patient who repeatedly eats full servings of peanut without symptoms. The skin prick test is also positive. What do the positive peanut tests mean in this patient?",
     "options": [
       "Both tests support sensitization despite current clinical tolerance",
       "Two positive methods establish symptomatic allergy",

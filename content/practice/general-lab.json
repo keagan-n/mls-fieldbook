@@ -42,7 +42,7 @@
       "The patient can request the completed report from the covered laboratory.",
       "The ordering clinician is one route, without being the exclusive route.",
       "Retrieval of an existing report does not require new testing.",
-      "A consultation is not an ordinary condition of individual access."
+      "A consultation is not a routine condition of individual access."
     ],
     "sources": [
       [
@@ -468,7 +468,7 @@
     "lessonId": "ops-collection",
     "topic": "Citrate fill",
     "level": "Application",
-    "stem": "One specimen for coagulation testing reaches only 60% of the intended fill. The amount of citrate in the tube is fixed. Which change follows directly?",
+    "stem": "One specimen for coagulation testing reaches only 60% of the intended fill. The amount of citrate in the tube is fixed. How does underfilling affect the ratio of citrate to blood?",
     "options": [
       "More citrate per unit volume of blood",
       "Less citrate per unit volume of blood",
@@ -476,7 +476,7 @@
       "An unchanged blood-to-citrate ratio"
     ],
     "why": [
-      "Less blood is combined with the same amount of anticoagulant, increasing the relative citrate amount.",
+      "The citrate volume is fixed. With less blood in the tube, the citrate-to-blood ratio increases.",
       "This reverses the direction of the ratio change.",
       "The amount supplied in the tube has not changed.",
       "Preserving the ratio would require both volumes to change proportionately."
@@ -594,7 +594,7 @@
     "lessonId": "ops-microscope",
     "topic": "Numerical aperture",
     "level": "Foundation",
-    "stem": "Two objectives both magnify 40×. At the same wavelength and with suitable illumination, which listed property most directly predicts the finer separation of neighboring points?",
+    "stem": "Two objectives both magnify 40×. At the same wavelength and with adequate illumination, which property allows one objective to resolve two points closer together?",
     "options": [
       "Higher numerical aperture",
       "Higher eyepiece power",
@@ -840,7 +840,7 @@
     "lessonId": "ops-safety",
     "topic": "Annual program review",
     "level": "Challenge",
-    "stem": "An employer follows OSHA 1910.1450. Which conclusion follows directly from the dated audit record?",
+    "stem": "An employer follows OSHA 1910.1450. What does the audit record show about compliance with this standard?",
     "options": [
       "The plan effectiveness review is overdue",
       "The refresher training is necessarily overdue",
@@ -888,7 +888,7 @@
     "lessonId": "ops-safety",
     "topic": "Medical follow-up",
     "level": "Challenge",
-    "stem": "An employee develops symptoms associated with a hazardous chemical to which the employee may have been exposed in a covered laboratory. Which employer obligation follows under OSHA 1910.1450?",
+    "stem": "An employee develops symptoms associated with a hazardous chemical to which the employee may have been exposed in a covered laboratory. What must the employer offer under OSHA 1910.1450?",
     "options": [
       "Offer an appropriate medical examination",
       "Wait for a documented exposure limit violation",
@@ -978,7 +978,7 @@
     "lessonId": "ops-waiver",
     "topic": "External control failure",
     "level": "Application",
-    "stem": "A required external control on a waived meter is outside its range. The electronic check passes and the patient result is plausible. What is the defensible response?",
+    "stem": "A required external control on a waived meter is outside its range. The electronic check passes and the patient result is plausible. How should the laboratory handle the patient result?",
     "options": [
       "Hold reporting and investigate the control failure",
       "Release the value after a second electronic check",
@@ -1034,7 +1034,7 @@
     "lessonId": "ops-waiver",
     "topic": "Function check evidence",
     "level": "Challenge",
-    "stem": "A nonwaived laboratory uses an unmodified analyzer. Its specified temperature function check is outside limits. The patient controls are acceptable. Which conclusion follows under the maintenance and function-check standard?",
+    "stem": "A nonwaived laboratory uses an unmodified analyzer. Its specified temperature function check is outside limits. The patient controls are acceptable. Under the maintenance and function-check standard, how does this result affect patient testing?",
     "options": [
       "The failed function check still blocks patient testing",
       "The acceptable controls replace the function check",

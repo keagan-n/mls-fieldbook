@@ -5,7 +5,7 @@
     "lessonId": "chem-fuels",
     "topic": "Hepatic glucose storage",
     "level": "Foundation",
-    "stem": "A tracer given with a carbohydrate meal is later recovered in branched glucose polymers in the liver. Which process directly formed the labeled store?",
+    "stem": "A tracer given with a carbohydrate-rich meal appears later in branched glucose polymers in the liver. Which metabolic pathway formed these polymers?",
     "options": [
       "Glycogenesis",
       "Glycolysis",
@@ -35,7 +35,7 @@
     "lessonId": "chem-fuels",
     "topic": "Red cell energy metabolism",
     "level": "Foundation",
-    "stem": "A mature erythrocyte needs ATP for its membrane pumps. Which pathway provides a direct supply without mitochondria?",
+    "stem": "A mature erythrocyte needs ATP for its membrane pumps. Which pathway supplies this ATP in the absence of mitochondria?",
     "options": [
       "Cytosolic glycolysis",
       "Fatty acid β-oxidation",
@@ -65,7 +65,7 @@
     "lessonId": "chem-fuels",
     "topic": "Organ-specific glycogen use",
     "level": "Application",
-    "stem": "After intense exercise, skeletal muscle glycogen has fallen substantially. Why does this reserve fail to replace hepatic glycogen as a direct source of circulating glucose?",
+    "stem": "Skeletal muscle uses much of its glycogen during intense exercise. Why can the liver release glucose directly from its glycogen stores while skeletal muscle cannot?",
     "options": [
       "Muscle lacks functional glucose 6-phosphatase.",
       "Muscle lacks active glycogen phosphorylase.",
@@ -95,7 +95,7 @@
     "lessonId": "chem-fuels",
     "topic": "Fasting fuel supply",
     "level": "Application",
-    "stem": "A fasting study shows less available hepatic glycogen on the second day, with blood glucose still maintained. Which change can account for a larger share of glucose output?",
+    "stem": "On the second day of a fast, hepatic glycogen stores have declined but blood glucose remains stable. Which process now accounts for a greater share of glucose production?",
     "options": [
       "Conversion of lactate and alanine to glucose",
       "Conversion of acetyl-CoA to glucose in muscle",
@@ -125,7 +125,7 @@
     "lessonId": "chem-fuels",
     "topic": "Interpreting hepatic flux",
     "level": "Challenge",
-    "stem": "In a simplified fasting model, total hepatic glucose output is the sum of glycogen breakdown and gluconeogenesis. Which change can be inferred from the measurements?",
+    "stem": "In a simplified fasting model, total hepatic glucose output is the sum of glycogen breakdown and gluconeogenesis. Which change in hepatic glucose production is supported by these measurements?",
     "options": [
       "New glucose production rose by 0.4 units.",
       "New glucose production fell by 0.4 units.",
@@ -172,7 +172,7 @@
     "lessonId": "chem-fuels",
     "topic": "Carbon transfer during exercise",
     "level": "Challenge",
-    "stem": "During recovery from exertion, labeled lactate leaves muscle and its carbon reappears in plasma glucose. What combination explains both observations?",
+    "stem": "During recovery from exertion, labeled lactate leaves muscle and its carbon reappears in plasma glucose. Which pathways in muscle and liver account for the movement of the tracer?",
     "options": [
       "Muscle glycolysis and hepatic gluconeogenesis",
       "Muscle gluconeogenesis and hepatic glycolysis",
@@ -202,7 +202,7 @@
     "lessonId": "chem-isoenzymes",
     "topic": "Enzyme fractions",
     "level": "Foundation",
-    "stem": "A CK separation after prolonged weight training shows a large muscle-associated fraction. Which band typically accounts for most skeletal muscle CK?",
+    "stem": "After prolonged weight training, a patient has a prominent muscle fraction on CK isoenzyme analysis. Which isoenzyme accounts for most skeletal muscle CK?",
     "options": [
       "CK-MM",
       "CK-BB",
@@ -228,7 +228,7 @@
     "lessonId": "chem-isoenzymes",
     "topic": "LD release",
     "level": "Foundation",
-    "stem": "An isolated LD elevation disappears on a nonhemolyzed redraw. Which fractions are especially consistent with the original red cell contamination?",
+    "stem": "An isolated LD elevation in a hemolyzed specimen disappears on repeat testing of a nonhemolyzed sample. Which LD fractions were most likely elevated in the original specimen?",
     "options": [
       "LD1 and LD2",
       "LD4 and LD5",
@@ -254,7 +254,7 @@
     "lessonId": "chem-isoenzymes",
     "topic": "Absolute ALP activity",
     "level": "Application",
-    "stem": "The total ALP activity is 240 U/L. The bone fraction accounts for 35% and liver for the remainder. What is the liver-associated activity?",
+    "stem": "Total alkaline phosphatase activity is 240 U/L. The bone fraction accounts for 35% of the total. If the rest is of hepatic origin, what is the activity of the liver fraction?",
     "options": [
       "156 U/L",
       "84 U/L",
@@ -280,7 +280,7 @@
     "lessonId": "chem-isoenzymes",
     "topic": "Enzyme activity and mass",
     "level": "Application",
-    "stem": "A laboratory reports total CK in U/L and CK-MB mass in ng/mL. What prevents directly subtracting the second result from the first to obtain the activity of CK-MM?",
+    "stem": "A laboratory reports total CK in U/L and CK-MB mass in ng/mL. Why can’t the laboratory subtract the CK-MB result from total CK to calculate CK-MM activity?",
     "options": [
       "The two methods measure different quantities.",
       "Activity units already exclude all CK-MB.",
@@ -306,7 +306,7 @@
     "lessonId": "chem-isoenzymes",
     "topic": "Serial fraction redistribution",
     "level": "Challenge",
-    "stem": "A patient is evaluated for concurrent liver and bone disease. Which statement about liver-associated alkaline phosphatase activity is supported?",
+    "stem": "A patient is evaluated for concurrent liver and bone disease. How did the activity of the liver fraction of alkaline phosphatase change between visits?",
     "options": [
       "It rose by 18 U/L.",
       "It fell by 18 U/L.",
@@ -349,7 +349,7 @@
     "lessonId": "chem-isoenzymes",
     "topic": "Post-exercise discordance",
     "level": "Challenge",
-    "stem": "After an endurance event, CK-MB exceeds its reference interval. CK-MM is greatly increased, and serial high-sensitivity cardiac troponin results remain below the assay-specific 99th percentile at appropriate sampling times. What interpretation is best supported?",
+    "stem": "After an endurance event, CK-MB exceeds its reference interval. CK-MM is greatly increased, and serial high-sensitivity cardiac troponin results remain below the assay-specific 99th percentile at appropriate sampling times. What could explain the elevated CK-MB?",
     "options": [
       "Injured skeletal muscle can contribute CK-MB.",
       "The CK-MB result establishes myocardial infarction.",
@@ -431,7 +431,7 @@
     "lessonId": "chem-heart",
     "topic": "Peptide comparability",
     "level": "Application",
-    "stem": "A hospital replaces its BNP assay with NT-proBNP. Both report in pg/mL. Which practice preserves the most defensible interpretation?",
+    "stem": "A hospital replaces BNP testing with NT-proBNP testing. Both assays report results in pg/mL. How should the laboratory handle serial results during the change?",
     "options": [
       "Use marker-specific limits and establish a new baseline.",
       "Retain the BNP cutoffs because both report in pg/mL.",
@@ -457,7 +457,7 @@
     "lessonId": "chem-heart",
     "topic": "Obesity and peptide interpretation",
     "level": "Application",
-    "stem": "A patient with marked obesity and exertional dyspnea has a lower than expected natriuretic peptide concentration. Which limitation matters when evaluating possible heart failure with preserved ejection fraction?",
+    "stem": "A patient with marked obesity and exertional dyspnea has a lower than expected natriuretic peptide concentration. How might obesity affect the interpretation of this result in suspected heart failure with preserved ejection fraction?",
     "options": [
       "Obesity can lower circulating peptide levels.",
       "Obesity prevents all peptide immunoreactivity.",
@@ -483,7 +483,7 @@
     "lessonId": "chem-heart",
     "topic": "Marker dynamics",
     "level": "Challenge",
-    "stem": "A dyspneic adult has the following results. The troponin change exceeds analytical variation. No ischemic history or ECG findings have been supplied. What does the combination support?",
+    "stem": "An adult with dyspnea has a change in troponin that exceeds analytical variation. No history of ischemic symptoms or ECG findings is available. What do the cardiac marker results suggest?",
     "options": [
       "Acute myocardial injury with evidence of wall stress",
       "Acute infarction proven by the two elevated markers",
@@ -533,7 +533,7 @@
     "lessonId": "chem-heart",
     "topic": "Risk testing during illness",
     "level": "Challenge",
-    "stem": "A clinically stable outpatient had an hs-CRP of 1.3 mg/L two months ago. During acute febrile illness the result is 42 mg/L, supported by repeat analysis. Which approach best estimates longer-term inflammatory risk?",
+    "stem": "A clinically stable outpatient had an hs-CRP of 1.3 mg/L two months ago. During an acute febrile illness, repeat testing confirms an hs-CRP of 42 mg/L. Which approach best estimates longer-term inflammatory risk?",
     "options": [
       "Reassess after the inflammatory episode resolves.",
       "Average the two available results to reduce variation.",
@@ -619,7 +619,7 @@
     "lessonId": "chem-buffer",
     "topic": "Buffer ratio",
     "level": "Application",
-    "stem": "A report gives bicarbonate 18 mmol/L and PaCO₂ 30 mm Hg. Using a CO₂ solubility coefficient of 0.03, what is the bicarbonate-to-dissolved CO₂ ratio?",
+    "stem": "Bicarbonate is 18 mmol/L and PaCO₂ is 30 mm Hg. Using a CO₂ solubility coefficient of 0.03, what is the bicarbonate-to-dissolved CO₂ ratio?",
     "options": [
       "20 to 1",
       "0.6 to 1",
@@ -645,7 +645,7 @@
     "lessonId": "chem-buffer",
     "topic": "Direction of the pH change",
     "level": "Application",
-    "stem": "Bicarbonate is held at 24 mmol/L in a mathematical model. PaCO₂ increases from 40 to 80 mm Hg. If log₁₀2 ≈ 0.30, how does pH shift?",
+    "stem": "Bicarbonate is held at 24 mmol/L in a mathematical model. PaCO₂ increases from 40 to 80 mm Hg. If log₁₀2 ≈ 0.30, by how much does the pH change?",
     "options": [
       "Falls by about 0.30",
       "Rises by about 0.30",
@@ -671,7 +671,7 @@
     "lessonId": "chem-buffer",
     "topic": "Questioning an inconsistent report",
     "level": "Challenge",
-    "stem": "An interface transmits four blood gas summaries. Which record needs verification for internal mathematical inconsistency? Use pH ≈ 6.1 + log₁₀[HCO₃⁻ / (0.03 × PaCO₂)].",
+    "stem": "Use pH ≈ 6.1 + log₁₀[HCO₃⁻ / (0.03 × PaCO₂)] to check these four blood gas reports. Which report contains values that are inconsistent with one another?",
     "options": [
       "Record D",
       "Record C",
@@ -729,7 +729,7 @@
     "lessonId": "chem-buffer",
     "topic": "Paired CO₂ measurements",
     "level": "Challenge",
-    "stem": "A single specimen has calculated bicarbonate 24 mmol/L and PCO₂ 50 mm Hg. Ignoring small additional carbon species, what total CO₂ is expected at 37 °C if solubility is 0.03 mmol/L per mm Hg?",
+    "stem": "A blood specimen has a calculated bicarbonate of 24 mmol/L and a PCO₂ of 50 mm Hg. Ignoring small additional carbon species, what total CO₂ is expected at 37 °C if solubility is 0.03 mmol/L per mm Hg?",
     "options": [
       "25.5 mmol/L",
       "22.5 mmol/L",
@@ -789,7 +789,7 @@
     "lessonId": "chem-prenatal",
     "topic": "Historical fetal lung assessment",
     "level": "Foundation",
-    "stem": "A historical amniotic fluid report gives a lecithin-to-sphingomyelin ratio. Which fetal feature was this intended to assess?",
+    "stem": "A historical amniotic fluid report gives a lecithin-to-sphingomyelin ratio. What aspect of fetal development did this ratio assess?",
     "options": [
       "Pulmonary surfactant maturation",
       "Severity of immune hemolysis",
@@ -815,7 +815,7 @@
     "lessonId": "chem-prenatal",
     "topic": "Multiple of the median",
     "level": "Application",
-    "stem": "A screening method uses the unadjusted AFP multiple of the median as its first calculation. AFP is 84 ng/mL and the applicable median is 35 ng/mL. What is the unadjusted result?",
+    "stem": "A maternal serum AFP result is 84 ng/mL. The applicable median is 35 ng/mL. What is the unadjusted AFP result in multiples of the median?",
     "options": [
       "2.4 MoM",
       "0.42 MoM",
@@ -871,7 +871,7 @@
     "lessonId": "chem-prenatal",
     "topic": "Historical and current markers",
     "level": "Challenge",
-    "stem": "An archived prenatal record lists ΔOD450. A contemporary referral asks about surveillance for fetal anemia in an at-risk pregnancy. Which pairing correctly identifies the historical signal and the current noninvasive assessment?",
+    "stem": "An older prenatal record lists ΔOD450. What did this measurement reflect, and which noninvasive measurement is now used to monitor pregnancies at risk for fetal anemia?",
     "options": [
       "Amniotic bilirubin and middle cerebral artery peak systolic velocity",
       "Amniotic AFP and middle cerebral artery peak systolic velocity",
@@ -897,7 +897,7 @@
     "lessonId": "chem-prenatal",
     "topic": "Interpreting amniotic protein",
     "level": "Challenge",
-    "stem": "Amniotic fluid AFP is elevated in a visibly blood-contaminated specimen. Which issue most directly limits interpretation as evidence of an open fetal defect?",
+    "stem": "Amniotic fluid AFP is elevated in a visibly blood-contaminated specimen. How could the blood contamination affect interpretation of the elevated AFP?",
     "options": [
       "Contaminating fetal blood can introduce AFP.",
       "Maternal dating affects only the serum assay.",

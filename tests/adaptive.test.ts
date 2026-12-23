@@ -2,11 +2,12 @@ import { describe, it, expect } from 'vitest'
 import { areas, getCase, studyBank, lessons } from '../app/core/library'
 import { defaultPlan } from '../app/core/plan'
 import { DAY } from '../app/core/schedule'
-import { checked, transition } from '../app/core/study'
+import { checked, createSession, transition } from '../app/core/study'
 import { emptyProfile, type Profile } from '../app/core/profile'
 import {
   changeSections,
   continuePractice,
+  endLessonPractice,
   lessonStep,
   lessonsFor,
   nextLesson,
@@ -236,6 +237,62 @@ describe('Optional topic selection', () => {
     expect(p.session!.stream?.lessonId).toBeUndefined()
     expect(p.session!.stream?.topics).toEqual(ids)
     expect(ids).toContain(getCase(active(p).id).lessonId)
+  })
+  it('ends a new lesson before its first check without recording an attempt or result', () => {
+    const start = startPractice(focused(), chosen, now, 'blood-rh')
+    const picked = transition(start, { type: 'pick', choice: 0 }, now)
+    for (const p of [start, picked]) {
+      const ended = restored(endLessonPractice(p, now + 50))
+      expect(ended.session).toBeUndefined()
+      expect(ended.plan).toEqual(p.plan)
+      expect(ended.log).toEqual([])
+      expect(ended.recent).toEqual([])
+    }
+  })
+  it('keeps checked lesson work once, even after switching lessons or making another choice', () => {
+    const start = startPractice(focused(), chosen, now, 'blood-rh')
+    const feedback = check(start, 1, true)
+    const next = continuePractice(feedback, now + 5, 'chem-acid')
+    const picked = transition(next, { type: 'pick', choice: 0 }, now + 10)
+    for (const p of [feedback, picked]) {
+      const ended = restored(endLessonPractice(p, now + 50))
+      expect(ended.log).toEqual(feedback.log)
+      expect(ended.session).toMatchObject({
+        phase: 'done',
+        finished: now + 50,
+        items: feedback.session!.items,
+      })
+      expect(ended.recent).toEqual([ended.session])
+      expect(endLessonPractice(ended, now + 100)).toBe(ended)
+    }
+  })
+  it('pauses an earlier practice stream in its original scope with a fresh unanswered case', () => {
+    const scope = focused(['chem-acid'])
+    const prior = check(startPractice(scope, chosen, now))
+    const lesson = continuePractice(prior, now + 5, 'blood-rh')
+    const feedback = check(lesson, 2, true, now + 10)
+    const next = continuePractice(feedback, now + 15)
+    const picked = transition(next, { type: 'pick', choice: 0 }, now + 20)
+    for (const p of [lesson, feedback, picked]) {
+      const ended = restored(endLessonPractice(restored(p), now + 50))
+      expect(ended.plan).toEqual(scope.plan)
+      expect(ended.log).toEqual(p.log)
+      expect(ended.recent).toEqual([])
+      expect(ended.session!.stream).toEqual(prior.session!.stream)
+      expect(ended.session!.phase).toBe('answer')
+      expect(ended.session!.items.slice(0, -1)).toEqual(p.session!.items.slice(0, checked(p.session!)))
+      expect(active(ended).pick).toBeUndefined()
+      expect(getCase(active(ended).id).lessonId).toBe('chem-acid')
+      expect(endLessonPractice(ended, now + 100)).toBe(ended)
+    }
+  })
+  it('leaves ordinary practice, custom sets and timed sessions alone', () => {
+    const p = startPractice(focused(), chosen, now)
+    expect(endLessonPractice(p, now)).toBe(p)
+    for (const mode of ['Study', 'Timed', 'Exam'] as const) {
+      const set = { ...emptyProfile(), session: createSession(studyBank.slice(0, 2), 'Set', mode, now) }
+      expect(endLessonPractice(set, now + DAY)).toBe(set)
+    }
   })
   it('replaces only untouched questions when narrowing focus and keeps feedback on reset', () => {
     const p = startPractice(focused([ids[0]]), chosen, now)

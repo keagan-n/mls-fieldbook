@@ -1,0 +1,123 @@
+[
+  {
+    "book": "a14ceb122a71c6dbc4af7538360dc426b7031b047f21aca3f39a01fbb0eb5b37",
+    "page": 174,
+    "x": 365,
+    "y": 60,
+    "width": 143,
+    "height": 144,
+    "label": "Mature eosinophil · cell film",
+    "lessonId": "heme-differential",
+    "section": 1
+  },
+  {
+    "book": "a14ceb122a71c6dbc4af7538360dc426b7031b047f21aca3f39a01fbb0eb5b37",
+    "page": 175,
+    "x": 335,
+    "y": 60,
+    "width": 203,
+    "height": 144,
+    "label": "Mature basophil · cell film",
+    "lessonId": "heme-differential",
+    "section": 1
+  },
+  {
+    "book": "a14ceb122a71c6dbc4af7538360dc426b7031b047f21aca3f39a01fbb0eb5b37",
+    "page": 179,
+    "x": 343,
+    "y": 435,
+    "width": 164,
+    "height": 150,
+    "label": "Small resting lymphocyte · cell film",
+    "lessonId": "heme-leukocytes",
+    "section": 3
+  },
+  {
+    "book": "a14ceb122a71c6dbc4af7538360dc426b7031b047f21aca3f39a01fbb0eb5b37",
+    "page": 509,
+    "x": 57,
+    "y": 556,
+    "width": 237,
+    "height": 168,
+    "label": "Reactive lymphocyte · cell film",
+    "lessonId": "heme-leukocytes",
+    "section": 3
+  },
+  {
+    "book": "a14ceb122a71c6dbc4af7538360dc426b7031b047f21aca3f39a01fbb0eb5b37",
+    "page": 509,
+    "x": 318,
+    "y": 561,
+    "width": 237,
+    "height": 163,
+    "label": "Plasmacytoid reactive lymphocyte · cell film",
+    "lessonId": "heme-leukocytes",
+    "section": 3
+  },
+  {
+    "book": "a14ceb122a71c6dbc4af7538360dc426b7031b047f21aca3f39a01fbb0eb5b37",
+    "page": 279,
+    "x": 316,
+    "y": 229,
+    "width": 241,
+    "height": 161,
+    "label": "Absent marrow iron · marrow aspirate",
+    "lessonId": "heme-anemia",
+    "section": 1
+  },
+  {
+    "book": "a14ceb122a71c6dbc4af7538360dc426b7031b047f21aca3f39a01fbb0eb5b37",
+    "page": 279,
+    "x": 316,
+    "y": 397,
+    "width": 241,
+    "height": 161,
+    "label": "Increased marrow iron · marrow aspirate",
+    "lessonId": "heme-anemia",
+    "section": 1
+  },
+  {
+    "book": "a14ceb122a71c6dbc4af7538360dc426b7031b047f21aca3f39a01fbb0eb5b37",
+    "page": 614,
+    "x": 55,
+    "y": 556,
+    "width": 240,
+    "height": 158,
+    "label": "Ring sideroblast · bone marrow",
+    "lessonId": "heme-marrow",
+    "section": 2
+  },
+  {
+    "book": "a14ceb122a71c6dbc4af7538360dc426b7031b047f21aca3f39a01fbb0eb5b37",
+    "page": 749,
+    "x": 55,
+    "y": 61,
+    "width": 240,
+    "height": 191,
+    "label": "Increased platelet number · peripheral blood",
+    "lessonId": "heme-mpn",
+    "section": 0
+  },
+  {
+    "book": "a14ceb122a71c6dbc4af7538360dc426b7031b047f21aca3f39a01fbb0eb5b37",
+    "page": 760,
+    "x": 77,
+    "y": 61,
+    "width": 196,
+    "height": 195,
+    "label": "Giant platelets · peripheral blood",
+    "lessonId": "heme-itp",
+    "section": 0
+  },
+  {
+    "book": "a14ceb122a71c6dbc4af7538360dc426b7031b047f21aca3f39a01fbb0eb5b37",
+    "page": 848,
+    "x": 316,
+    "y": 535,
+    "width": 240,
+    "height": 167,
+    "label": "Nucleated red cells and polychromasia · premature newborn peripheral blood",
+    "lessonId": "heme-indices",
+    "section": 4
+  }
+]

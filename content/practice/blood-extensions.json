@@ -31,7 +31,7 @@
     "lessonId": "blood-mns",
     "topic": "M antigen dosage",
     "level": "Foundation",
-    "stem": "A weak anti-M reacts by dosage. Which conventional cell is most likely to display the stronger reaction under otherwise identical conditions?",
+    "stem": "A weak anti-M shows dosage. Under otherwise identical conditions, which conventional red cell phenotype would be expected to react most strongly?",
     "options": [
       "M+N− S−s+",
       "M+N+ S−s+",
@@ -61,7 +61,7 @@
     "lessonId": "blood-mns",
     "topic": "Antibody discrimination",
     "level": "Application",
-    "stem": "An abbreviated panel leaves anti-M and anti-S equally plausible as single explanations. Which additional cell could separate them while avoiding heterozygous expression of the target it carries?",
+    "stem": "An abbreviated panel is equally consistent with anti-M or anti-S alone. Which additional cell would distinguish them while avoiding heterozygous expression of the target antigen?",
     "table": [
       [
         "Cell",
@@ -117,7 +117,7 @@
     "lessonId": "blood-mns",
     "topic": "Rare antigen records",
     "level": "Application",
-    "stem": "A patient has clinically significant anti-U. A regional database lists four ABO-compatible units with the following antigen records. Which record best supports proceeding to compatibility confirmation?",
+    "stem": "A patient has clinically significant anti-U. Based on the antigen records for four ABO-compatible units, which unit is the best candidate for compatibility testing?",
     "table": [
       [
         "Registry entry",
@@ -179,7 +179,7 @@
     "lessonId": "blood-mns",
     "topic": "Anti-M in a specific clinical setting",
     "level": "Application",
-    "stem": "Two patients have isolated anti-M and otherwise compatible units available by 37 °C IAT. One has sickle cell disease and one does not. Under the cited Canadian Blood Services guidance, which selection is specifically recommended because of sickle cell disease?",
+    "stem": "Two patients have isolated anti-M, and compatible units are available for both by IAT at 37 °C. One patient has sickle cell disease. Under Canadian Blood Services guidance, what additional selection criterion applies to this patient?",
     "options": [
       "Select M-negative red cells.",
       "Select N-negative red cells.",
@@ -209,7 +209,7 @@
     "lessonId": "blood-mns",
     "topic": "A broad reaction pattern",
     "level": "Challenge",
-    "stem": "A patient is S−s−U−. The autocontrol is negative and no additional antibodies are assumed. Which specificity best accounts for the selected reference cells?",
+    "stem": "A patient types S−s−U− and has a negative autocontrol. Assuming a single specificity, which antibody accounts for the reactions with the selected reference cells?",
     "table": [
       [
         "Cell",
@@ -289,7 +289,7 @@
     "lessonId": "blood-mns",
     "topic": "Recognizing a confounded panel",
     "level": "Challenge",
-    "stem": "A trainee assigns anti-U from this abbreviated table. Assuming all present targets are detectable and multiple antibodies are possible, which alternative fits every reaction equally well?",
+    "stem": "A trainee identifies anti-U from the abbreviated panel. Assuming that all target antigens are detectable, which combination of antibodies explains the reactions equally well?",
     "table": [
       [
         "Cell",
@@ -366,7 +366,7 @@
     "lessonId": "blood-mns",
     "topic": "Counting suitable rare units",
     "level": "Challenge",
-    "stem": "A patient has clinically significant anti-U and a history of anti-K. The registry lists 12 ABO-compatible S−s− donors. Only the listed confirmed antigen data may be used for the preliminary count. How many donors qualify for follow-up without further U or K typing?",
+    "stem": "A patient has clinically significant anti-U and a history of anti-K. The registry lists 12 ABO-compatible S−s− donors. Based only on confirmed antigen results, how many donors qualify for follow-up without additional U or K typing?",
     "table": [
       [
         "U result",
@@ -418,7 +418,7 @@
     "lessonId": "blood-scd",
     "topic": "Preventive matching",
     "level": "Foundation",
-    "stem": "A patient with sickle cell disease has no detected alloantibodies. Beyond ABO and D, which set is the focus of the ASH strong recommendation for prophylactic red cell matching?",
+    "stem": "A patient with sickle cell disease has no detectable alloantibodies. Beyond ABO and D, which antigens are included in the strong ASH recommendation for prophylactic red cell matching?",
     "options": [
       "C, E and K",
       "M, N and S",
@@ -444,7 +444,7 @@
     "lessonId": "blood-scd",
     "topic": "Recording the phenotype",
     "level": "Foundation",
-    "stem": "An SCD clinic already records ABO, D, C/c, E/e, K, Duffy and Kidd antigens before first transfusion. Which addition completes the minimum extended red cell profile suggested by ASH?",
+    "stem": "Before the first transfusion, a sickle cell clinic records ABO, D, C/c, E/e, K, Duffy and Kidd antigens. Which additional antigens complete the minimum extended red cell profile suggested by ASH?",
     "options": [
       "M/N and S/s",
       "P1 and Luᵃ/Luᵇ",
@@ -470,7 +470,7 @@
     "lessonId": "blood-scd",
     "topic": "Combining matching requirements",
     "level": "Application",
-    "stem": "An HbSS recipient lacks C, E and K, and has a history of clinically significant anti-Jkᵇ that is undetectable today. Which unit meets both the stated preventive C, E and K policy and the historical requirement? Assume all other criteria pass.",
+    "stem": "A patient with HbSS lacks C, E and K. A previously identified clinically significant anti-Jkᵇ is undetectable today. Assuming all other criteria are met, which unit satisfies both the prophylactic C, E and K matching policy and the antibody history?",
     "table": [
       [
         "Unit",
@@ -537,7 +537,7 @@
     "lessonId": "blood-scd",
     "topic": "Interpreted Duffy genotype",
     "level": "Application",
-    "stem": "A molecular report for a person with SCD attributes the Fy(b−) red cell result solely to the erythroid-silencing ACKR1 GATA variant described by ASH. There is no anti-Fyᵇ history. Which conclusion follows from this finding alone?",
+    "stem": "A patient with sickle cell disease types Fy(b−) solely because of the erythroid-silencing ACKR1 GATA variant described by ASH. There is no history of anti-Fyᵇ. How does this finding affect the need for Fyᵇ-negative units?",
     "options": [
       "Fyᵇ-negative selection is unnecessary on this basis.",
       "Fyᵃ-negative selection is mandatory on this basis.",
@@ -563,7 +563,7 @@
     "lessonId": "blood-scd",
     "topic": "Phenotype and partial C",
     "level": "Application",
-    "stem": "C typing is positive in a patient with SCD, but genotyping shows RHCE*CeRN with no conventional RHCE*Ce or *CE allele. Which change directly addresses the risk identified by ASH?",
+    "stem": "A patient with sickle cell disease types C positive. Genotyping identifies RHCE*CeRN with no conventional RHCE*Ce or *CE allele. Under ASH guidance, how should this finding affect red cell selection?",
     "options": [
       "Avoid units expressing conventional C.",
       "Avoid units expressing conventional c.",
@@ -589,7 +589,7 @@
     "lessonId": "blood-scd",
     "topic": "Falling concentrations",
     "level": "Challenge",
-    "stem": "A recently transfused person with HbSS produces no endogenous HbA. HbA remains 25% on two measurements. Total hemoglobin falls from 12 to 8 g/dL over the same interval. How does estimated HbA concentration change?",
+    "stem": "A recently transfused patient with HbSS produces no endogenous HbA. HbA remains at 25% while total hemoglobin falls from 12 to 8 g/dL. How does the estimated HbA concentration change?",
     "options": [
       "It falls by 1 g/dL.",
       "It falls by 4 g/dL.",
@@ -619,7 +619,7 @@
     "lessonId": "blood-scd",
     "topic": "Delayed reaction with negative testing",
     "level": "Challenge",
-    "stem": "Ten days after transfusion an HbSS recipient reports severe pain and dark urine. Hemoglobin falls well below the pretransfusion value, HbA rapidly disappears, and LDH rises markedly. Bleeding and other causes have been excluded. Both antibody screen and DAT are negative. Which interpretation best fits?",
+    "stem": "Ten days after transfusion, a patient with HbSS develops severe pain and dark urine. Hemoglobin falls well below the pretransfusion level, HbA rapidly disappears and LDH rises markedly. The antibody screen and DAT are negative. Bleeding and other causes have been excluded. Which transfusion complication is most likely?",
     "options": [
       "Delayed hemolysis with hyperhemolysis",
       "Uncomplicated vaso-occlusive pain alone",
@@ -630,7 +630,7 @@
       "The paired hemoglobin changes and biochemical evidence fit a delayed reaction with hyperhemolysis. Negative immunohematology tests do not exclude it.",
       "Pain can mimic a vaso-occlusive episode, but that interpretation alone misses the abrupt HbA loss.",
       "Reduced production alone fails to explain the rapid disappearance of donor hemoglobin and hemolytic findings.",
-      "An abrupt HbA decline within this interval contradicts ordinary donor cell persistence."
+      "An abrupt HbA decline within this interval contradicts the expected survival of donor red cells."
     ],
     "sources": [
       [
@@ -649,7 +649,7 @@
     "lessonId": "blood-scd",
     "topic": "Separating two definitions",
     "level": "Challenge",
-    "stem": "A transfused patient with HbSS has new anti-E, hemoglobinuria and rising LDH on day 8. No competing cause is found. Which assessment uses the ASH definitions most precisely?",
+    "stem": "Eight days after transfusion, a patient with HbSS develops anti-E, hemoglobinuria and rising LDH. No other cause is identified. Under ASH definitions, how should this reaction be classified?",
     "table": [
       [
         "Time",
@@ -727,7 +727,7 @@
     "lessonId": "blood-graft",
     "topic": "Minor ABO direction",
     "level": "Foundation",
-    "stem": "Which recipient and hematopoietic graft pairing creates an isolated minor ABO mismatch under ordinary ABO expression?",
+    "stem": "Assuming typical ABO antigen expression, which combination of recipient and hematopoietic graft produces an isolated minor ABO mismatch?",
     "options": [
       "Recipient A, graft O",
       "Recipient O, graft A",
@@ -757,7 +757,7 @@
     "lessonId": "blood-graft",
     "topic": "Immediate marrow infusion event",
     "level": "Application",
-    "stem": "A group O recipient develops hemolysis during infusion of an A marrow graft containing substantial mature red cells. Strong recipient anti-A was documented before infusion. What mechanism best fits the onset?",
+    "stem": "A group O recipient with strong anti-A develops hemolysis during infusion of a group A marrow graft containing many mature red cells. What explains the immediate onset?",
     "options": [
       "Preexisting recipient antibody attacks graft erythrocytes.",
       "New donor lymphocytes synthesize anti-A against the graft.",
@@ -787,7 +787,7 @@
     "lessonId": "blood-graft",
     "topic": "Passenger lymphocyte specificity",
     "level": "Application",
-    "stem": "A group B recipient of an O hematopoietic graft has a falling hemoglobin and newly positive DAT on day 12. Which finding most specifically supports passenger lymphocyte syndrome in this pairing?",
+    "stem": "Twelve days after receiving a group O hematopoietic graft, a group B recipient has a falling hemoglobin level and a newly positive DAT. Which finding most strongly supports passenger lymphocyte syndrome?",
     "options": [
       "New anti-B bound to residual recipient cells",
       "New anti-A bound to residual recipient cells",
@@ -817,7 +817,7 @@
     "lessonId": "blood-graft",
     "topic": "Erythroid recovery",
     "level": "Application",
-    "stem": "Seven weeks after a group O patient received an A graft, donor neutrophil engraftment and platelet recovery are established. Anemia persists with very low reticulocytes, persistent anti-A and almost no marrow erythroid precursors. Which process best fits?",
+    "stem": "Seven weeks after a group O patient receives a group A graft, donor neutrophils have engrafted and the platelet count has recovered. Anemia persists with a very low reticulocyte count, persistent anti-A and almost no erythroid precursors in the marrow. What is the most likely explanation?",
     "options": [
       "Antibody-associated pure red cell aplasia",
       "Failure of engraftment across all cell lines",
@@ -847,12 +847,12 @@
     "lessonId": "blood-graft",
     "topic": "Two opposing antibodies",
     "level": "Challenge",
-    "stem": "A group A patient receives a group B graft. The early record describes persistent anti-B. A later eluate from residual recipient red cells contains new anti-A. Which interpretation accounts for both findings?",
+    "stem": "A group A patient receives a group B graft. Anti-B persists early after transplantation. A later eluate from the remaining recipient red cells contains newly detected anti-A. What explains the two antibody findings?",
     "options": [
       "Host anti-B opposes donor cells and donor anti-A opposes host cells.",
       "Host anti-A opposes donor cells and donor anti-B opposes host cells.",
       "Both antibodies originated from the original A recipient’s plasma.",
-      "Both antibodies reflect ordinary antibody production by a B donor."
+      "Both antibodies reflect the expected antibodies in a group B donor."
     ],
     "why": [
       "A recipient anti-B can affect B donor cells. B donor lymphocytes can produce anti-A against residual A erythrocytes. This is bidirectional mismatch.",
@@ -877,7 +877,7 @@
     "lessonId": "blood-graft",
     "topic": "Evidence for conversion",
     "level": "Challenge",
-    "stem": "A center evaluating major ABO mismatch requires two consecutive independent samples without anti-donor antibody, demonstrable donor-type erythrocytes and no evidence of relapse or graft failure. Which record meets all three criteria? Results are listed oldest first.",
+    "stem": "After a major ABO mismatch, a center requires two consecutive independent specimens without anti-donor antibody, detectable donor-type red cells and no evidence of relapse or graft failure. Results are listed from oldest to newest. Which record meets all three criteria?",
     "table": [
       [
         "Record",
@@ -935,7 +935,7 @@
     "lessonId": "blood-graft",
     "topic": "Tracking antibodies through time",
     "level": "Challenge",
-    "stem": "A B recipient receives an O stem cell graft. Immediately after infusion, weak plasma anti-B becomes undetectable by day 3. With no intervening plasma exposure, strong anti-B reappears on day 11 alongside hemolysis. Which model best explains the two phases?",
+    "stem": "A group B recipient receives a group O stem cell graft. Weak anti-B detected immediately after infusion disappears by day 3. Strong anti-B reappears on day 11 with hemolysis. There has been no intervening plasma exposure. What explains the two phases of anti-B reactivity?",
     "options": [
       "Passive graft antibody followed by donor lymphocyte production",
       "Recipient anti-B synthesis followed by elimination of donor O cells",
@@ -965,7 +965,7 @@
     "lessonId": "blood-surveillance",
     "topic": "Archived definitions",
     "level": "Foundation",
-    "stem": "A hospital still tracks isolated allergic reactions internally. A reviewer finds those definitions in the January 2026 NHSN hemovigilance protocol archive. What does the archive establish about that module?",
+    "stem": "A hospital tracks isolated allergic reactions internally. The January 2026 NHSN hemovigilance protocol lists these definitions in its archive. What does their placement in the archive mean for surveillance?",
     "options": [
       "The definitions remain available for local surveillance.",
       "Every archived event still requires NHSN submission.",
@@ -995,7 +995,7 @@
     "lessonId": "blood-surveillance",
     "topic": "Chills without fever",
     "level": "Foundation",
-    "stem": "An afebrile patient develops new rigors 90 minutes after transfusion. Serious alternative causes have been investigated. Which statement describes the archived CDC febrile nonhemolytic case definition?",
+    "stem": "An afebrile patient develops rigors 90 minutes after transfusion. Serious alternative causes have been investigated. How do the rigors affect classification under the archived CDC definition of a febrile nonhemolytic reaction?",
     "options": [
       "Rigors can meet the symptom criterion independently.",
       "A rise of 1 °C is needed even when rigors occur.",
@@ -1021,7 +1021,7 @@
     "lessonId": "blood-surveillance",
     "topic": "Two temperature conditions",
     "level": "Application",
-    "stem": "No patient had chills or rigors. All values are oral and were obtained within the archived CDC time window. Which patient meets the temperature route for a febrile nonhemolytic reaction?",
+    "stem": "None of the patients had chills or rigors. All temperatures were measured orally within the time window specified by the archived CDC definition. Which patient meets the temperature criteria for a febrile nonhemolytic reaction?",
     "table": [
       [
         "Patient",
@@ -1074,7 +1074,7 @@
     "lessonId": "blood-surveillance",
     "topic": "Single allergic finding",
     "level": "Application",
-    "stem": "A patient develops isolated conjunctival edema two hours after a platelet transfusion. No additional findings are recorded. Under the archived CDC allergic reaction criteria, which case category fits the clinical findings?",
+    "stem": "A patient develops isolated conjunctival edema two hours after platelet transfusion. No other findings are recorded. Under the archived CDC criteria for allergic reactions, how should this case be classified?",
     "options": [
       "Probable allergic reaction",
       "Definitive allergic reaction",
@@ -1100,7 +1100,7 @@
     "lessonId": "blood-surveillance",
     "topic": "Adult hypotension exclusions",
     "level": "Application",
-    "stem": "During transfusion an adult’s systolic pressure falls from 125 to 72 mm Hg with new hives and bronchospasm. Emergency treatment has already been provided. Why is the archived definitive isolated hypotensive reaction classification premature?",
+    "stem": "During a transfusion, an adult’s systolic pressure falls from 125 to 72 mm Hg. Hives and bronchospasm also develop. Emergency treatment has been given. Why is it premature to classify this as a definitive isolated hypotensive reaction under the archived CDC criteria?",
     "options": [
       "Another reaction can explain the pressure change.",
       "The final systolic pressure is above the cutoff.",
@@ -1130,7 +1130,7 @@
     "lessonId": "blood-surveillance",
     "topic": "Pediatric pressure criteria",
     "level": "Challenge",
-    "stem": "A 9-year-old child weighing 30 kg has a systolic pressure change from 120 to 90 mm Hg during transfusion. Other reactions have been excluded. The archived CDC pediatric rule requires a fall greater than 25%. Which review is correct?",
+    "stem": "During a transfusion, a 9-year-old child weighing 30 kg has a fall in systolic pressure from 120 to 90 mm Hg. Other reactions have been excluded. Does this change meet the archived CDC pediatric requirement for a decrease greater than 25%?",
     "options": [
       "The fall equals the cutoff and does not exceed it.",
       "The fall exceeds the cutoff by five percentage points.",
@@ -1156,7 +1156,7 @@
     "lessonId": "blood-surveillance",
     "topic": "Case definition versus attribution",
     "level": "Challenge",
-    "stem": "Hives and itching first occur three hours after a transfusion ends. A records auditor uses the archived CDC allergic criteria, with no competing exposure identified. Which pair correctly separates the case definition from transfusion imputability?",
+    "stem": "Hives and itching begin three hours after transfusion ends. No competing exposure is identified. Under the archived CDC criteria for allergic reactions, which pair describes the case classification and the likelihood that transfusion caused it?",
     "options": [
       "Definitive case with possible imputability",
       "Probable case with definite imputability",
@@ -1182,7 +1182,7 @@
     "lessonId": "blood-surveillance",
     "topic": "Competing exposures",
     "level": "Challenge",
-    "stem": "Ten minutes after transfusion ends, a patient develops localized angioedema and a maculopapular rash. A newly started drug could also explain the symptoms. Reviewers judge transfusion the most likely cause. Under the archived CDC allergic framework, which attribution best fits?",
+    "stem": "Ten minutes after transfusion ends, a patient develops localized angioedema and a maculopapular rash. A new medication could explain the symptoms, but reviewers consider transfusion the most likely cause. What level of imputability applies under the archived CDC criteria for allergic reactions?",
     "options": [
       "Probable imputability",
       "Definite imputability",
@@ -1208,7 +1208,7 @@
     "lessonId": "blood-plasma-exchange",
     "topic": "Exchange target",
     "level": "Foundation",
-    "stem": "A clinical note describes removal of an inhibitory circulating antibody while returning the patient’s cellular components and replacing the removed fluid. Which procedure best matches the stated target?",
+    "stem": "A procedure removes a circulating inhibitory antibody while returning the patient’s cells and replacing the removed fluid. Which procedure is described?",
     "options": [
       "Therapeutic plasma exchange",
       "Automated red cell exchange",
@@ -1234,7 +1234,7 @@
     "lessonId": "blood-plasma-exchange",
     "topic": "Hematocrit and plasma fraction",
     "level": "Foundation",
-    "stem": "Two patients have the same estimated blood volume of 5.0 L. Patient J has hematocrit 30% and patient K has hematocrit 50%. How do their estimated plasma volumes compare?",
+    "stem": "Patients J and K each have an estimated blood volume of 5.0 L. Their hematocrits are 30% and 50%, respectively. How do their estimated plasma volumes compare?",
     "options": [
       "J has 1.0 L more plasma.",
       "K has 1.0 L more plasma.",
@@ -1260,7 +1260,7 @@
     "lessonId": "blood-plasma-exchange",
     "topic": "Normalizing the exchanged volume",
     "level": "Application",
-    "stem": "An exchange summary gives estimated blood volume 4,800 mL, hematocrit 0.375 and cumulative exchanged volume 4.5 L. How many estimated plasma volumes were exchanged?",
+    "stem": "A patient’s estimated blood volume is 4,800 mL and hematocrit is 0.375. A total of 4.5 L is exchanged. How many estimated plasma volumes does this represent?",
     "options": [
       "1.50 plasma volumes",
       "0.94 plasma volumes",
@@ -1286,7 +1286,7 @@
     "lessonId": "blood-plasma-exchange",
     "topic": "Volume replacement and protein replacement",
     "level": "Application",
-    "stem": "An exchange model assumes both the inhibitor and its target enzyme must fall in parallel. Why can this model fail when donor plasma replaces removed plasma in immune thrombotic thrombocytopenic purpura?",
+    "stem": "In immune thrombotic thrombocytopenic purpura, why might the inhibitor and its target enzyme fail to decrease in parallel when donor plasma is used as the replacement fluid?",
     "options": [
       "Replacement supplies ADAMTS13.",
       "Exchange removes inhibitor alone.",
@@ -1316,7 +1316,7 @@
     "lessonId": "blood-plasma-exchange",
     "topic": "Distribution and total removal",
     "level": "Application",
-    "stem": "Two hypothetical proteins each have a total body pool of 100 mg. During an ideal exchange 60% of the intravascular amount is removed without redistribution. Protein A starts 80% intravascular and protein B starts 40% intravascular. Which amounts are removed?",
+    "stem": "The body contains 100 mg each of proteins A and B. Initially, 80% of protein A and 40% of protein B are intravascular. An ideal exchange removes 60% of the intravascular amount without redistribution. How much of each protein is removed?",
     "options": [
       "A 48 mg and B 24 mg",
       "A 60 mg and B 60 mg",
@@ -1346,7 +1346,7 @@
     "lessonId": "blood-plasma-exchange",
     "topic": "Diminishing incremental removal",
     "level": "Challenge",
-    "stem": "A patient initially has 600 mg of an intravascular target. A model predicts cumulative removal of 63% after one plasma volume and 86% after two. How much additional target leaves specifically during the second volume, assuming no replacement of the target?",
+    "stem": "A patient initially has 600 mg of an intravascular substance. A model predicts cumulative removal of 63% after one plasma volume and 86% after two. Assuming no replacement of the substance, how much is removed during the second plasma volume alone?",
     "options": [
       "138 mg",
       "222 mg",
@@ -1406,7 +1406,7 @@
     "lessonId": "blood-plasma-exchange",
     "topic": "Target present in replacement fluid",
     "level": "Challenge",
-    "stem": "An idealized one-volume exchange leaves 37% of the starting fluid and 63% replacement fluid in the compartment. A soluble marker starts at 100 U/L and enters continuously at 20 U/L in replacement fluid. Assuming no reaction or redistribution, which final concentration is predicted?",
+    "stem": "After an idealized one-volume exchange, 37% of the fluid is original and 63% is replacement fluid. The initial marker concentration is 100 U/L and the replacement fluid contains 20 U/L. Assuming no reaction or redistribution, what is the final concentration?",
     "options": [
       "49.6 U/L",
       "37.0 U/L",

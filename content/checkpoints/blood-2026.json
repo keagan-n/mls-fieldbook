@@ -4,7 +4,7 @@
     "area": "Blood banking",
     "topic": "Comparing interventions",
     "lessonId": "blood-rouleaux",
-    "stem": "A plasma sample with protein excess appears reactive initially. A separate diluted plasma aliquot becomes nonreactive. Why is this result alone insufficient to prove rouleaux?",
+    "stem": "A plasma specimen with a high protein concentration reacts initially but becomes nonreactive after dilution. Why does this change alone fail to confirm rouleaux?",
     "options": [
       "Dilution may weaken a genuine antibody",
       "Dilution raises the original protein concentration",
@@ -34,7 +34,7 @@
     "area": "Blood banking",
     "topic": "Two processes",
     "lessonId": "blood-rouleaux",
-    "stem": "Forward grouping supports O. Initial reverse testing shows 3+ reactions with A₁ and B cells and a 2+ O-cell reaction. Which finding after validated saline replacement supports expected ABO antibodies with superimposed stacking?",
+    "stem": "Forward typing indicates group O. In reverse typing, A₁ and B cells react 3+ and O cells react 2+. Which result after validated saline replacement would support rouleaux in addition to the expected ABO reactions?",
     "options": [
       "A₁ and B still react, O clears",
       "All three reactions disappear",
@@ -64,7 +64,7 @@
     "area": "Blood banking",
     "topic": "Complement link",
     "lessonId": "blood-rare",
-    "stem": "A reference report identifies a plasma-inhibitable antibody to an antigenic determinant on C4. Which pair belongs in the differential?",
+    "stem": "A reference laboratory identifies an antibody that reacts with an antigen on C4 and is inhibited by plasma. Which two specificities should be considered?",
     "options": [
       "Chido and Rodgers",
       "Kidd and Duffy",
@@ -94,11 +94,11 @@
     "area": "Blood banking",
     "topic": "Upstream defect",
     "lessonId": "blood-rare",
-    "stem": "A patient with recurrent pregnancy loss has red cells lacking P1, Pᵏ and P. A report suggests loss of an enzyme shared by two synthesis pathways. Which explanation is most coherent?",
+    "stem": "A patient with recurrent pregnancy loss lacks P1, Pᵏ and P on the red cells. How could loss of a single enzyme affect both antigen synthesis pathways?",
     "options": [
       "A4GALT loss also deprives GLOB of its precursor",
       "B3GALNT1 loss prevents production of Pᵏ itself",
-      "Ordinary P2 expression removes all three antigens",
+      "The P2 phenotype removes all three antigens",
       "Loss of secretor activity prevents P1PK synthesis"
     ],
     "why": [
@@ -124,7 +124,7 @@
     "area": "Blood banking",
     "topic": "Separate exceptions",
     "lessonId": "blood-deferrals",
-    "stem": "A US donor received a tattoo and a piercing one month ago. The tattoo meets every FDA exception requirement. The piercing used reusable equipment. Which conclusion follows from June 2026 guidance?",
+    "stem": "A US blood donor received a tattoo and a piercing one month ago. The tattoo meets all FDA criteria for an exception. Reusable equipment was used for the piercing. Under the guidance in effect in June 2026, how do these exposures affect eligibility?",
     "options": [
       "Piercing still warrants deferral",
       "Tattoo still warrants deferral",
@@ -150,7 +150,7 @@
     "area": "Blood banking",
     "topic": "Latest qualifying event",
     "lessonId": "blood-deferrals",
-    "stem": "A candidate presents June 20, 2026 after a January allogeneic transfusion and a February needlestick. The last oral preventive HIV medication dose was April 4. Under FDA guidance, which date controls reconsideration on these grounds?",
+    "stem": "A donor presents on June 20, 2026, after an allogeneic transfusion in January and a needlestick in February. The donor last took oral medication for HIV prevention on April 4. Under FDA guidance, when can the donor first be reconsidered after these exposures?",
     "options": [
       "July 4, 2026",
       "April 4, 2026",
@@ -180,7 +180,7 @@
     "area": "Blood banking",
     "topic": "Exposure audit",
     "lessonId": "blood-neonatal",
-    "stem": "The same infant receives the following compatible aliquots. How many distinct donors and how much total suspension are represented?",
+    "stem": "An infant receives all the compatible aliquots shown. How many donors contributed, and what total volume did the infant receive?",
     "table": [
       [
         "Donor",
@@ -238,7 +238,7 @@
     "area": "Blood banking",
     "topic": "Written requirements",
     "lessonId": "blood-neonatal",
-    "stem": "Maternal anti-E is documented for an infant requiring an exchange. Local policy explicitly requires both leukoreduction and CMV-seronegative donor selection. All listed RBCs are otherwise suitable. Which is eligible for final crossmatch?",
+    "stem": "An infant whose mother has anti-E needs an exchange transfusion. Local policy requires leukoreduced red cells from CMV-seronegative donors. All units are otherwise suitable. Which unit is eligible for the final crossmatch?",
     "table": [
       [
         "Unit",
@@ -304,7 +304,7 @@
     "area": "Blood banking",
     "topic": "Condition-specific waiver",
     "lessonId": "blood-phlebotomy",
-    "stem": "A US service provides free phlebotomy for all patients with a condition other than hereditary hemochromatosis. Donor eligibility, medical prescription and safety are documented. What further criterion applies to omitting the disease label under 21 CFR 630.15?",
+    "stem": "A US service offers free phlebotomy to all patients with a particular condition other than hereditary hemochromatosis. Donor eligibility, the prescription and safety are documented. Under 21 CFR 630.15, what additional requirement must be met to omit the disease from the label?",
     "options": [
       "A procedure found acceptable by FDA",
       "A donor request for anonymity",
@@ -330,7 +330,7 @@
     "area": "Blood banking",
     "topic": "Cumulative treatment record",
     "lessonId": "blood-phlebotomy",
-    "stem": "At the stated iron content, which visit contributed the least iron removal and what was the total across all three visits?",
+    "stem": "At the stated iron content, which visit removed the least iron, and how much iron was removed over all three visits?",
     "table": [
       [
         "Visit",

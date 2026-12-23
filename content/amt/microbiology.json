@@ -57,7 +57,7 @@
     "lessonId": "micro-infection",
     "topic": "Urinary findings",
     "level": "Application",
-    "stem": "An older adult without urinary symptoms has documented bacteriuria and pyuria. Which interpretation is defensible from these results?",
+    "stem": "An older adult without urinary symptoms has documented bacteriuria and pyuria. What is the significance of the pyuria in this patient?",
     "options": [
       "Pyuria can accompany asymptomatic bacteriuria.",
       "Pyuria establishes acute pyelonephritis.",
@@ -83,7 +83,7 @@
     "lessonId": "micro-susceptibility",
     "topic": "Report interpretation",
     "level": "Application",
-    "stem": "A final report uses the FDA designation “resistant” for one drug. What does the designation most directly concern?",
+    "stem": "A final report uses the FDA designation “resistant” for one drug. What does this susceptibility category describe?",
     "options": [
       "Expected activity of the reported drug against the organism",
       "Likelihood of an allergic response to the medication",
@@ -187,7 +187,7 @@
     "lessonId": "micro-respiratory",
     "topic": "Discordant clinical presentation",
     "level": "Application",
-    "stem": "A school-age child with a history of asymptomatic group A streptococcal carriage develops a cough and runny nose. A current throat result again indicates the organism. Which possibility remains important?",
+    "stem": "A school-age child with a history of asymptomatic group A streptococcal carriage develops a cough and runny nose. The throat test is again positive for group A streptococci. Which interpretation best accounts for the positive result and the child’s current symptoms?",
     "options": [
       "Carriage with a concurrent viral illness",
       "Proof that carriage ended before symptoms",
@@ -213,7 +213,7 @@
     "lessonId": "micro-reporting",
     "topic": "Critical result communication",
     "level": "Application",
-    "stem": "A result meets the laboratory’s immediate alert criterion. The electronic report has posted, but notification of the responsible clinical team is not documented. Which requirement still needs attention?",
+    "stem": "A result meets the laboratory’s immediate alert criterion. The electronic report has posted, but notification of the responsible clinical team is not documented. Which reporting step still needs verification?",
     "options": [
       "Immediate alert to the appropriate responsible person",
       "Deferral of communication until the next summary report",
@@ -308,7 +308,7 @@
     "lessonId": "micro-hepatitis",
     "topic": "Hepatitis B immunity",
     "level": "Application",
-    "stem": "An adult has documentation of a complete hepatitis B vaccine series. Which interpretation best fits the current serologic pattern in the absence of recent immune globulin?",
+    "stem": "An adult has documentation of a complete hepatitis B vaccine series. In the absence of recent immune globulin therapy, what does this hepatitis B profile indicate?",
     "options": [
       "Immunity consistent with vaccination",
       "Ongoing surface antigenemia",
@@ -378,7 +378,7 @@
     "lessonId": "micro-respiratory",
     "topic": "Rapid respiratory evidence",
     "level": "Application",
-    "stem": "Influenza is widespread in a community. A symptomatic patient has a negative rapid antigen result. Which test characteristic most directly explains why illness can still be present?",
+    "stem": "Influenza is widespread in a community. A symptomatic patient has a negative rapid antigen result. Which test characteristic explains the negative result in a patient who may have influenza?",
     "options": [
       "Limited clinical sensitivity",
       "High analytical specificity",
@@ -542,7 +542,7 @@
     "lessonId": "micro-fungi",
     "topic": "Fungal biomarker scope",
     "level": "Application",
-    "stem": "An immunocompromised adult has a positive serum β-D-glucan test. Which limitation belongs in the interpretation?",
+    "stem": "An immunocompromised adult has a positive serum β-D-glucan test. What is a limitation of this result?",
     "options": [
       "The marker can be shared by several fungi.",
       "The result identifies one Aspergillus species.",
@@ -620,7 +620,7 @@
     "lessonId": "micro-pregnancy",
     "topic": "Dating a parasitic infection",
     "level": "Application",
-    "stem": "An otherwise well pregnant patient has positive Toxoplasma IgG and IgM on a single serum sample. A referral labels this proof of acquisition during the current pregnancy. What limitation matters most?",
+    "stem": "An otherwise well pregnant patient has positive Toxoplasma IgG and IgM on a single serum sample. A referral labels this proof of acquisition during the current pregnancy. Why is the timing of infection uncertain?",
     "options": [
       "IgM can persist, so this sample cannot date acquisition.",
       "IgG positivity alone establishes infection in the last week.",
@@ -698,7 +698,7 @@
     "lessonId": "micro-reporting",
     "topic": "Surveillance evidence",
     "level": "Application",
-    "stem": "An electronic notification was transmitted successfully, but a reviewer has not yet assessed additional clinical criteria. Which conclusion follows?",
+    "stem": "An electronic notification was transmitted successfully, but a reviewer has not yet assessed additional clinical criteria. What does successful transmission establish about the surveillance case classification?",
     "options": [
       "Transmission alone does not establish surveillance classification.",
       "Transmission confirms all required clinical criteria.",

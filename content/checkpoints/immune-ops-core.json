@@ -189,7 +189,7 @@
     "lessonId": "immune-transplant",
     "topic": "Timing of a virtual crossmatch",
     "level": "Challenge",
-    "stem": "A kidney transplant candidate had no detectable anti-HLA antibodies in January. Multiple transfusions followed in March. In April a virtual crossmatch uses only the January antibody data and complete donor typing. Which information gap matters most?",
+    "stem": "A kidney transplant candidate had no detectable anti-HLA antibodies in January. Multiple transfusions followed in March. In April a virtual crossmatch uses only the January antibody data and complete donor typing. What information is missing from the April assessment?",
     "options": [
       "Recipient antibody status after transfusion",
       "The donor’s calculated panel reactive antibody",
