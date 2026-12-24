@@ -2,6 +2,9 @@
 // isolated profile that package.mjs removes after the process exits.
 app.once('browser-window-created', (_event, win) => {
   const wc = win.webContents
+  // Keep the hidden test window's short UI waits on the foreground clock.
+  // Throttled timers can exhaust the smoke test budget on headless Mac runners.
+  wc.setBackgroundThrottling(false)
   const assert = require('node:assert/strict')
   let pass = 0
   const fail = (err) => {
@@ -62,6 +65,9 @@ app.once('browser-window-created', (_event, win) => {
                 }
                 throw Error("Progress screen did not reset. Saved answers: "+JSON.parse(raw()).log.length)
               })()`)
+              console.log(
+                'Cancelled reset kept progress. Confirmed reset cleared the screen and local data.',
+              )
               pass = 2
               void wc.executeJavaScript('window.location.reload()').catch(() => {})
             } catch (err) {
@@ -144,4 +150,4 @@ app.once('browser-window-created', (_event, win) => {
 setTimeout(() => {
   console.error('Desktop checks timed out')
   app.exit(1)
-}, 60000)
+}, 120_000)

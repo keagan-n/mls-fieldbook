@@ -227,7 +227,8 @@ try {
       ['--user-data-dir=' + join(scratch, 'profile'), ...(encryptedTest ? ['--encrypted-library'] : [])],
       {
         stdio: 'inherit',
-        timeout: 75000,
+        // Allow the smoke test to complete all three page loads on slow runners.
+        timeout: smoke ? 135_000 : 75_000,
       },
     )
   }
