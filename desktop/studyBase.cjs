@@ -132,16 +132,31 @@ function reference(link) {
   return { id, book, box }
 }
 function linkedLibrary(shelf, base, links, render) {
+  // Reserved illustrations must come from the mapped PDF bytes. Imported
+  // files, labels and pointers cannot stand in for an unavailable edition.
+  const managed = (id) => typeof id === 'string' && /^(book|volume)-/.test(id)
+  const reserved = new Set(
+    links.filter((link) => managed(link.lessonId)).map((link) => reference(link).id),
+  )
   let allowed = new Map()
   let pending
   async function bank() {
-    const raw = await shelf.bank()
-    if (!raw || !links.length) return raw
+    allowed = new Map()
+    let raw = await shelf.bank()
+    if (!raw) return raw
+    const pack = JSON.parse(raw)
+    let stripped = false
+    for (const id of Object.keys(pack.figures)) {
+      if (!managed(id)) continue
+      delete pack.figures[id]
+      stripped = true
+    }
+    if (stripped) raw = JSON.stringify(pack)
+    if (!links.length) return raw
     try {
       const hashes = await base.available()
       if (!hashes.size) return raw
       const next = new Map()
-      const pack = JSON.parse(raw)
       const items = new Map(pack.items.map((item) => [item.id, item]))
       for (const link of links) {
         if (!hashes.has(link.book)) continue
@@ -167,7 +182,9 @@ function linkedLibrary(shelf, base, links, render) {
           list.some((f) => f.id === ref.id || (role !== 'images' && f.label === caption))
         )
           continue
-        list.push({ id: ref.id, label: caption })
+        // Only mapped study illustrations may carry pointers, never case figures.
+        const pointers = !caseId && link.pointers
+        list.push({ id: ref.id, label: caption, ...(pointers ? { pointers } : {}) })
         next.set(ref.id, ref)
       }
       allowed = next
@@ -182,7 +199,7 @@ function linkedLibrary(shelf, base, links, render) {
   const cache = new Map()
   async function image(id) {
     const ref = allowed.get(id)
-    if (!ref) return shelf.image(id)
+    if (!ref) return reserved.has(id) ? null : shelf.image(id)
     if (cache.has(id)) return cache.get(id)
     const job = Promise.resolve(pending).then(async () => {
       const picture = await render(await base.load(ref.book), ref.box)

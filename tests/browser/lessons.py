@@ -1,8 +1,9 @@
+import json
 import re
 
 from playwright.sync_api import expect
 
-from .session import LESSONS, Session
+from .session import KEY, LESSONS, ROOT, Session
 
 
 def curriculum(browser, url):
@@ -49,147 +50,124 @@ def curriculum(browser, url):
 def lessons(browser, url):
     ui = Session(browser, url)
     p = ui.page
-    click = ui.click
-    click("Start with a lesson")
+    ui.click("Start with a lesson")
     expect(p.locator("article")).to_be_visible()
-    click("All lessons")
+    ui.click("All lessons")
     ui.screen("library")
-
-    def open_lesson(term):
-        p.get_by_role("searchbox").fill(term)
-        p.locator(".lesson-row").filter(
-            has_text=re.compile("^" + re.escape(term), re.IGNORECASE)
-        ).first.click()
-
-    open_lesson("Acid–base disorders")
-    p.locator(".lab-example").scroll_into_view_if_needed()
-    p.get_by_label("PaCO₂", exact=True).focus()
-    p.keyboard.press("End")
-    expect(p.locator(".takeaway")).to_contain_text("respiratory acidosis")
-    ui.screen("acid")
-    click("Mark as read")
-    click("Practice this lesson")
+    assert p.locator(".lesson-row").count() == 9
+    p.locator(".lesson-row").first.click()
+    p.get_by_text("Textbook references", exact=False).click()
+    expect(p.locator("article .links")).to_contain_text("PDF p.")
+    assert p.locator("article a").count() == 0
+    ui.screen("book-lesson", True)
+    ui.click("Mark as read")
+    ui.click("Practice this lesson")
     for i in range(3):
         p.keyboard.press("a")
-        click("Check answer")
+        ui.click("Check answer")
+        p.get_by_text("Sources and case ID", exact=False).click()
+        expect(p.locator(".feedback .links")).to_contain_text("PDF p.")
         if i < 2:
-            click("Next question")
+            ui.click("Next question")
     expect(ui.button("Continue practice")).to_be_enabled()
-    ui.screen("next-lesson", True)
-    click("Next lesson")
-    expect(p.locator("article h1")).to_contain_text("Filtration")
-    click("Practice this lesson")
-    p.keyboard.press("c")
-    click("Check answer")
-    click("Finish & review")
-    click("Done reviewing")
-    click("Library")
-    open_lesson("Antibody identification panels")
-    p.locator(".lab-example").scroll_into_view_if_needed()
-    click("Insufficient evidence")
-    expect(p.locator(".takeaway")).to_contain_text("Correct")
-    click("Reveal two more cells")
-    click("Anti-E")
-    expect(p.locator(".takeaway")).to_contain_text("Correct")
-    ui.screen("panel")
-    click("All lessons")
-    open_lesson("CBC accuracy and red cell indices")
-    p.locator(".lab-example").scroll_into_view_if_needed()
-    p.get_by_label("RBC count", exact=True).focus()
-    p.keyboard.press("End")
-    ui.screen("indices")
-    expect(p.locator(".indices")).to_contain_text("67.5 fL")
-    ui.sizes("indices")
-    click("All lessons")
-    open_lesson("Quality control")
-    p.locator("#run-value").scroll_into_view_if_needed()
-    ui.screen("plot")
-    p.locator("#run-value").focus()
-    p.keyboard.press("Home")
-    expect(p.get_by_text("Reject. The last result", exact=False)).to_be_visible()
+    ui.click("Finish & review")
+    ui.click("Done reviewing")
+    assert len(ui.profile()["read"]) == 1
     ui.close()
-    print("Guided lesson practice and interactive examples passed.", flush=True)
 
 
-def extensions(browser, url):
+def all_cases(browser, url):
+    """Check presentation, scoring and page attribution for the entire study set."""
     ui = Session(browser, url)
     p = ui.page
-    click = ui.click
-    click("Library")
-    fig = p.locator(".lab-example")
-
-    def lesson(lesson_id):
-        title = next(row["title"] for row in LESSONS if row["id"] == lesson_id)
-        p.get_by_role("searchbox").fill(title)
-        p.locator(".lesson-row").filter(has_text=title).first.click()
-        expect(p.locator("article h1")).to_have_text(title)
-        expect(p.locator(".related-lessons")).to_contain_text("Review the basics")
-        fig.scroll_into_view_if_needed()
-
-    def capture(name):
-        fig.evaluate("(el) => el.scrollIntoView({block:'center'})")
-        ui.screen(name)
-        for width in [390, 760, 1024, 1320]:
-            p.set_viewport_size({"width": width, "height": 850})
-            fig.evaluate("(el) => el.scrollIntoView({block:'center'})")
-            assert fig.evaluate("(el) => el.scrollWidth<=el.clientWidth"), (name, width)
-            assert p.evaluate("document.documentElement.scrollWidth<=innerWidth")
-            if width in (390, 760):
-                ui.screen(f"{name}-{width}")
-        p.set_viewport_size({"width": 1320, "height": 900})
-
-    lesson("chem-affinity")
-    expect(fig.locator(".takeaway")).to_contain_text("50% saturation")
-    fig.get_by_label("P₅₀", exact=True).focus()
-    p.keyboard.press("Home")
-    expect(fig.locator(".takeaway")).to_contain_text("higher affinity")
-    click("Show the reference midpoint")
-    expect(fig.locator(".takeaway")).to_contain_text("50% saturation")
-    fig.get_by_label("P₅₀", exact=True).focus()
-    for _ in range(5):
-        p.keyboard.press("ArrowRight")
-    fig.locator("figcaption").click()
-    capture("affinity")
-    p.locator(".related-lessons .save-lesson").click()
-    assert ui.profile()["readingList"] == ["chem-integrity"]
-    p.locator(".related-lessons button").first.click()
-    expect(p.locator(".related-lessons")).to_contain_text("Go deeper")
-    click("All lessons")
-    lesson("heme-separation")
-    click("S")
-    expect(fig.locator(".takeaway")).to_contain_text("Check the acid result")
-    click("D or G")
-    expect(fig.locator(".takeaway")).to_contain_text("Correct")
-    capture("band-patterns")
-    click("Try the other pattern")
-    expect(fig.locator(".takeaway")).to_have_count(0)
-    click("S")
-    expect(fig.locator(".takeaway")).to_contain_text("Correct")
-    click("All lessons")
-    lesson("blood-plasma-exchange")
-    expect(fig.locator(".takeaway")).to_contain_text("37% remains")
-    fig.get_by_role("slider").focus()
-    for _ in range(10):
-        p.keyboard.press("ArrowRight")
-    expect(fig.locator(".takeaway")).to_contain_text("14% remains")
-    fig.locator("figcaption").click()
-    capture("exchange")
-    click("Practice this lesson")
-    expect(p.locator(".tools")).to_contain_text("Blood banking")
-    expect(p.locator(".info")).to_contain_text("Lesson practice")
-    p.keyboard.press("b")
-    click("Check answer")
-    click("Save lesson")
-    assert ui.profile()["readingList"] == ["chem-integrity", "blood-plasma-exchange"]
-    click("Save & exit")
-    click("View list")
-    p.get_by_role("dialog").locator(".open-listed").last.click()
-    expect(p.locator("article h1")).to_contain_text("Plasma exchange")
+    lookup = {
+        q["id"]: q
+        for q in json.loads((ROOT / "app/generated.json").read_text())["cases"]
+    }
+    ui.click("Library")
+    ui.click("Custom practice")
+    p.locator("#size").fill(str(len(lookup)))
+    p.locator("#size").press("Enter")
+    ui.click("Start session")
+    seen = set()
+    for i in range(len(lookup)):
+        ui.click("Show choices", False)
+        item = ui.profile()["session"]["items"][i]
+        q = lookup[item["id"]]
+        seen.add(item["id"])
+        expect(p.locator(".stem")).to_have_text(q["stem"])
+        expect(p.locator(".choice")).to_have_count(4)
+        expect(p.locator(".feedback, .links")).to_have_count(0)
+        for j, original in enumerate(item["order"]):
+            expect(p.locator(".choice").nth(j)).to_contain_text(q["options"][original])
+        selected = i % 4
+        p.locator(".choice").nth(item["order"].index(selected)).click()
+        ui.click("Check answer")
+        expect(p.locator(".why.right")).to_contain_text(q["options"][0])
+        for explanation in q["why"]:
+            expect(p.locator(".feedback")).to_contain_text(explanation)
+        expect(p.locator(".feedback .links span")).to_have_text(q["sources"])
+        assert ui.profile()["log"][-1]["pick"] == selected
+        if i + 1 < len(lookup):
+            ui.click("Next case")
+    assert seen == set(lookup)
     ui.close()
     print(
-        "Linked lessons, oxygen and exchange models, band interpretation and saving feedback passed.",
+        f"All {len(seen)} question presentations, keys, choices, rationales and source labels passed.",
         flush=True,
     )
+
+
+def retired(browser, url):
+    ui = Session(browser, url)
+    p = ui.page
+    state = ui.profile()
+    old = "HEX004"
+    state.update(
+        {
+            "read": ["chem-acid"],
+            "lastLesson": "chem-acid",
+            "readingList": ["chem-acid", "book-globin"],
+            "reading": {"chem-acid": 0.4},
+            "saved": [old],
+            "notes": {old: {"reason": "Earlier note", "rule": "My own note"}},
+            "log": [{"id": old, "pick": 2, "mode": "Study", "at": 10, "unsure": False}],
+            "session": {
+                "mode": "Timed",
+                "phase": "answer",
+                "started": 10,
+                "deadline": 90010,
+                "title": "Previous session",
+                "index": 0,
+                "items": [{"id": old, "order": [1, 3, 2, 0], "pick": 1}],
+            },
+        }
+    )
+    p.evaluate("([k,v])=>localStorage.setItem(k,JSON.stringify(v))", [KEY, state])
+    p.reload(wait_until="networkidle")
+    expect(p.get_by_text("Session unavailable")).to_be_visible()
+    assert ui.profile() == state
+    expect(ui.button("Resume practice")).to_have_count(0)
+    ui.click("Discard session")
+    ui.click("Cancel")
+    assert ui.profile() == state
+    ui.click("Discard session")
+    p.get_by_role("dialog").get_by_role("button", name="Discard session").click()
+    state.pop("session")
+    expect(ui.button("Start practice").first).to_be_visible()
+    assert ui.profile() == state
+    expect(p.locator(".reading-shelf")).to_contain_text("0 of 1 read")
+    ui.click("Progress")
+    expect(p.locator(".numbers h2").first).to_have_text("0 / 27")
+    expect(p.locator(".numbers h2").last).to_have_text("0")
+    expect(p.get_by_text("1 earlier lesson", exact=False)).to_be_visible()
+    assert ui.profile()["read"] == ["chem-acid"]
+    ui.click("Review & notes")
+    p.get_by_text("Saved items and notes", exact=False).click()
+    expect(p.get_by_text("My own note")).to_be_visible()
+    expect(ui.button("Review 1 case")).to_have_count(0)
+    ui.close()
+    print("Retired session, unchanged history and notes passed.", flush=True)
 
 
 def lesson_exit(browser, url):
@@ -200,26 +178,26 @@ def lesson_exit(browser, url):
     click("Choose topics")
     modal = page.get_by_role("dialog")
     expect(modal.locator(".subject-group")).to_have_count(3)
-    click("Select Glucose and metabolism")
-    expect(ui.button("Use 4 topics")).to_be_enabled()
-    click("Deselect Glucose and metabolism")
-    click("Select Red cells and anemia")
+    click("Select Hemoglobin structure")
+    expect(ui.button("Use 2 topics")).to_be_enabled()
+    click("Deselect Hemoglobin structure")
+    click("Select Antibodies and blood groups")
     click("Cancel")
     assert not (ui.profile().get("plan") or {}).get("topics")
     click("Library")
-    expect(page.locator(".subject-group")).to_have_count(7)
-    expect(page.locator(".topic-group")).to_have_count(33)
+    expect(page.locator(".subject-group")).to_have_count(4)
+    expect(page.locator(".topic-group")).to_have_count(4)
     expect(page.locator(".lesson-row")).to_have_count(len(LESSONS))
     head = page.locator(".subject-heading").first
     head.click()
     expect(head).to_have_attribute("aria-expanded", "false")
     head.click()
-    page.get_by_role("searchbox").fill("Red cell shapes")
+    page.get_by_role("searchbox").fill("Heme and oxygen binding")
     page.locator(".lesson-row").first.click()
     page.evaluate("window.scrollTo(0, 1000)")
     expect(ui.button("Exit lesson")).to_be_in_viewport()
     page.keyboard.press("Escape")
-    expect(page.get_by_role("searchbox")).to_have_value("Red cell shapes")
+    expect(page.get_by_role("searchbox")).to_have_value("Heme and oxygen binding")
     assert not ui.profile()["read"]
     page.locator(".lesson-row").first.click()
     click("Practice this lesson")
@@ -271,8 +249,12 @@ def library_transfer(browser, url):
         id:'LX'+'9'.repeat(20),lessonId:'chem-glucose',stem:'Sample?',
         options:['A','B','C','D'],explanation:'Sample answer.'
       }],figures:{}})
+      if(sessionStorage.getItem('ready')==='yes')window.fieldbookLibrary={
+        bank:async()=>raw,
+        image:async()=>null
+      }
       window.fieldbookTransfer={
-        status:async()=>({count:2,legacy:true}),
+        status:async()=>({count:sessionStorage.getItem('ready')==='yes'?1:2,legacy:true}),
         inspect:async pw=>pw==='bad-password'?{error:true}:{raw,count:1,books:0,images:0},
         cancel:async()=>({ok:true}),
         activate:async()=>{sessionStorage.setItem('ready','yes');return {ok:true}},
@@ -300,6 +282,9 @@ def library_transfer(browser, url):
     popup.get_by_label("Library password").fill("sample test password")
     ui.click("Choose library file")
     expect(popup).to_contain_text("Use this library?")
+    expect(popup).to_contain_text("0 practice questions match")
+    expect(popup).to_contain_text("only questions from this library")
+    expect(popup).to_contain_text("no available practice questions or mock exams")
     ui.screen("transfer-preview")
     ui.click("Cancel")
     assert not page.evaluate("sessionStorage.getItem('ready')")
@@ -307,8 +292,66 @@ def library_transfer(browser, url):
     popup.get_by_label("Library password").fill("sample test password")
     ui.click("Choose library file")
     ui.click("Use library and reload")
-    ui.button("Start practice").first.wait_for()
+    expect(page.get_by_text("No library practice questions available")).to_be_visible()
+    expect(ui.button("Start practice")).to_have_count(0)
     assert page.evaluate("sessionStorage.getItem('ready')") == "yes"
+    ui.click("Exams")
+    expect(page.locator("#mock-form")).to_have_count(0)
+    expect(page.get_by_text("No complete mock exam", exact=False)).to_be_visible()
+    ui.click("Library")
+    expect(page.locator(".lesson-row")).to_have_count(len(LESSONS))
+    page.locator(".lesson-row").first.click()
+    expect(page.locator("article .example")).to_be_visible()
+    expect(ui.button("Practice this lesson")).to_have_count(0)
+    expect(page.get_by_text("Check your recall")).to_have_count(0)
+    ui.click("Exit lesson")
+    ui.click("Custom practice")
+    expect(
+        page.get_by_text("No library practice questions available.", exact=True)
+    ).to_be_visible()
+    ui.click("Study tools")
+    expect(page.get_by_text("No recall exercises", exact=False)).to_be_visible()
     assert "sample test password" not in page.evaluate("JSON.stringify(localStorage)")
     ui.close()
     print("Library import, cancel, failure, activation and export passed.", flush=True)
+
+
+def bank_switch(browser, url):
+    """A missing public bank must not erase or present historical answers."""
+    ui = Session(browser, url)
+    p = ui.page
+    p.add_init_script("""(() => {
+      const state=sessionStorage.getItem('source')
+      window.fieldbookLibrary={
+        bank:async()=>{
+          if(state==='error')throw Error('Unavailable')
+          if(state==='invalid')return 'invalid'
+          return null
+        },
+        image:async()=>null
+      }
+      window.fieldbookTransfer={status:async()=>state==='locked'?{locked:true}:{count:0}}
+    })()""")
+    p.reload(wait_until="networkidle")
+    ui.click("Exams")
+    expect(p.locator("#mock-form option")).to_have_count(2)
+    ui.click("Start mock exam")
+    ui.click("Save & exit")
+    state = ui.profile()
+    for source in ("locked", "invalid", "error"):
+        p.evaluate("v=>sessionStorage.setItem('source',v)", source)
+        p.reload(wait_until="networkidle")
+        expect(p.get_by_text("Session unavailable")).to_be_visible()
+        expect(ui.button("Resume practice")).to_have_count(0)
+        ui.click("Exams")
+        expect(p.locator("#mock-form")).to_have_count(0)
+        assert ui.profile() == state
+    p.evaluate("sessionStorage.removeItem('source')")
+    p.reload(wait_until="networkidle")
+    ui.click("Exams")
+    expect(p.locator("#mock-form option")).to_have_count(2)
+    ui.click("Resume mock exam")
+    assert ui.profile()["session"]["deadline"] == state["session"]["deadline"]
+    assert ui.profile()["session"]["items"] == state["session"]["items"]
+    ui.close()
+    print("Library availability and preserved public exam history passed.", flush=True)

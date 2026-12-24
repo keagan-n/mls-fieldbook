@@ -246,7 +246,14 @@ test('a later update can use a new region offline without changing the base or e
   const bytes = await readFile(file)
   const book = require('node:crypto').createHash('sha256').update(bytes).digest('hex')
   const box = { page: 1, x: 1, y: 2, width: 3, height: 4 }
-  const link = { ...box, book, lessonId: 'demo', section: 1, label: 'New illustration' }
+  const link = {
+    ...box,
+    book,
+    lessonId: 'demo',
+    section: 1,
+    label: 'New illustration',
+    pointers: [[0.25, 0.7]],
+  }
   assert.equal(await linkedLibrary(shelf, store, [link]).bank(), bank)
   await writeFile(join(source, 'copy.pdf'), bytes)
   assert.equal(await store.add(source), 1)
@@ -283,6 +290,7 @@ test('a later update can use a new region offline without changing the base or e
   const { items, figures } = JSON.parse(raw)
   assert.equal(figures.demo.length, 2)
   assert.equal(figures.demo[1].length, 1)
+  assert.deepEqual(figures.demo[1][0].pointers, link.pointers)
   const { id } = figures.demo[1][0]
   assert.match(id, /^[0-9a-f]{32}$/)
   assert.deepEqual(items[0].images.at(-1), { id, label: 'Case figure' })
@@ -326,15 +334,80 @@ test('damaged volumes, truncated sources and invalid page locations fail safely'
   assert.equal(await shelf.bank(), bank)
 })
 
+test('lesson regions require the exact volume and never fall back to an imported illustration', async () => {
+  const book = 'b'.repeat(64)
+  const link = {
+    book,
+    page: 3,
+    x: 12,
+    y: 14,
+    width: 40,
+    height: 40,
+    lessonId: 'book-test',
+    section: 0,
+    label: 'Reviewed illustration',
+    pointers: [[0.2, 0.4]],
+  }
+  const getBank = async () =>
+    JSON.stringify({
+      version: 1,
+      items: [{ id: 'demo' }],
+      figures: {
+        'book-test': [[{ id: 'a'.repeat(32), label: 'Wrong' }]],
+        'volume-fake': [[{ id: 'b'.repeat(32), label: 'Wrong' }]],
+      },
+    })
+  const shelf = { bank: getBank, image: () => assert.fail('Used a pack image for a reserved figure') }
+  const files = new Set([book])
+  const base = { available: async () => files, load: async () => Buffer.alloc(10) }
+  const bridge = linkedLibrary(shelf, base, [link], async () => Buffer.alloc(20, 12))
+  const figure = JSON.parse(await bridge.bank()).figures['book-test'][0]
+  assert.equal(figure.length, 1)
+  assert.equal(figure[0].label, link.label)
+  assert.deepEqual(figure[0].pointers, link.pointers)
+  assert.equal((await bridge.image(figure[0].id)).length, 20)
+  files.clear()
+  assert.deepEqual(JSON.parse(await bridge.bank()).figures, {})
+  assert.equal(await bridge.image(figure[0].id), null)
+  assert.deepEqual(JSON.parse(await linkedLibrary(shelf, base, []).bank()).figures, {})
+})
+
 test('shipped lesson links point to valid sections and contain no file paths or embedded sources', async () => {
   const mappings = require('../desktop/studyLinks.json')
-  const lessons = JSON.parse(await readFile(join(__dirname, '../app/generated.json'), 'utf8')).lessons
+  const { lessons: base, libraryLessons } = JSON.parse(
+    await readFile(join(__dirname, '../app/generated.json'), 'utf8'),
+  )
+  const lessons = [...base, ...libraryLessons]
+  const initial = mappings.filter((r) => base.some((l) => l.id === r.lessonId))
+  assert.equal(initial.length, 11)
+  assert.equal(new Set(initial.map((r) => r.lessonId)).size, 5)
+  assert.equal(initial.flatMap((r) => r.pointers ?? []).length, 8)
+  assert.equal(mappings.length, 22)
+  assert.equal(new Set(mappings.map((r) => r.lessonId)).size, 11)
+  assert.equal(mappings.flatMap((r) => r.pointers ?? []).length, 13)
+  assert.ok(
+    libraryLessons.filter((l) => l.readingOnly).every((l) => mappings.some((r) => r.lessonId === l.id)),
+  )
   for (const region of mappings) {
+    assert.ok(region.label.endsWith('PDF p. ' + region.page))
+    assert.ok(
+      lessons
+        .find((l) => l.id === region.lessonId)
+        ?.sources.some((s) => s.endsWith('PDF p. ' + region.page)),
+    )
     assert.match(region.book, /^[a-f0-9]{64}$/)
     assert.equal(
-      Object.keys(region).sort().join(','),
+      Object.keys(region)
+        .filter((key) => key !== 'pointers')
+        .sort()
+        .join(','),
       'book,height,label,lessonId,page,section,width,x,y',
     )
+    if (region.pointers) {
+      assert.ok(region.pointers.length > 0 && region.pointers.length <= 8)
+      for (const point of region.pointers)
+        assert.ok(point.length === 2 && point.every((n) => Number.isFinite(n) && n >= 0 && n <= 1))
+    }
     assert.ok(lessons.find((l) => l.id === region.lessonId)?.sections[region.section])
     assert.ok(region.width > 0 && region.height > 0 && region.x >= 0 && region.y >= 0 && region.page > 0)
   }
@@ -390,10 +463,35 @@ test('standard library transfer uses a password once and reopens on the recipien
   const data = await readFile(path)
   for (const value of ['Sample explanation', '%PDF', pass, 'Private volume'])
     assert.ok(!data.includes(value))
+  const fs = require('node:fs/promises')
+  const disk = t.mock.method(fs, 'statfs', async () => ({ bsize: 4096, bavail: 0 }))
+  try {
+    assert.deepEqual(await preview(), {
+      error: true,
+      space: true,
+      requiredBytes: data.length + 8 * 1024 * 1024,
+    })
+    assert.deepEqual(await readdir(recipient), [])
+  } finally {
+    disk.mock.restore()
+  }
+  const complete = path
+  path += '.crdownload'
+  assert.deepEqual(await preview(), { error: true, incomplete: true })
+  path = complete
   const result = await preview()
   assert.equal(result.raw, bank)
   assert.equal(result.books, 1)
-  assert.ok((await b.transfer({ op: 'activate' })).ok)
+  const activate = () => b.transfer({ op: 'activate' })
+  const [selected, duplicate, status] = await Promise.all([
+    activate(),
+    activate(),
+    b.transfer({ op: 'status' }),
+  ])
+  assert.ok(selected.ok)
+  assert.ok(duplicate.ok)
+  assert.equal(status.encrypted, true)
+  assert.ok((await activate()).ok)
   await rm(path)
   b = open(recipient, receiver)
   assert.equal(await b.bank(), bank)

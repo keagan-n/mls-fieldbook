@@ -2,17 +2,41 @@
 
 ## Offline library
 
-The five authored directories under `content/` feed `tools/content.py`.
-It checks references, lessons, four ordered choices and rationales, then assigns
-case pools and deterministic forms. The generated `app/generated.json` is read
-as raw text by `app/core/library.ts` and embedded by Vite. The desktop packager
-also reads it to derive the exact approved HTTPS reference list. Rebuild after
-source changes so both consumers see the same library.
+The compiler reads `content/textbooks.json` for the public set,
+`content/library-lessons.json` for conditional lessons, `content/mock-exams.json`
+for public mock questions and private form references, and `content/history.json`
+for version-1 compatibility. Separate content digests reject drift. No former
+lesson body, question, key, drill text or source link is in the historical index.
+`app/generated.json` is embedded in the renderer after validation.
 
-The study pool supports ordinary practice. Delayed checks follow spacing rules.
-Full ASCP and AMT forms have reserved pools. A more specific feedback lesson
-can differ from the original ASCP grouping. Preserve that grouping when
-maintaining forms. See [content](content.md) and [learning design](learning.md).
+`caseIndex` and `topicIndex` resolve progress. `byId` and `lessonMap` contain only
+available work. A selected study bank replaces the included questions before
+the shell mounts. Validated local items must match their transcription and
+approved prompt image bytes before admission.
+Before the first screen, `installLocalLibrary` checks each eligible item and
+resolves this version's lessons against the selected bank. A practice lesson
+needs its full set of assigned questions in the right subject. The two extra
+illustrated readings each need the matching volume reference. Only then are
+reading, search, topic practice and recall connected. The original assignment remains in
+`caseIndex` for saved records. The UI uses the current assignment in memory.
+The desktop store keeps all original local records. Reload after a library
+switch or update to construct a new catalog. The lesson definitions and
+page mappings are public. Original illustrations and question text stay local.
+
+The nine included lessons stay readable with examples. With a selected bank,
+their cases and recall prompts leave the active indexes. The search cache uses
+the new reading objects. Known IDs still validate old sessions, notes and
+reading lists. Coverage and accuracy use active practice only. A locked or
+unreadable bank has no active questions. Public cases and forms are available
+only with no bank selected.
+
+`mockExams` identifies available forms. A complete library form requires every
+item to match its reviewed digest, original slot, subject and pool. Only active
+form members enter `byId` alongside regular cases. Reserved questions stay out
+of `cases`, `studyBank`, topic selection and practice coverage. Exam sessions
+must match one whole form for their credential. Retired sessions cannot be
+silently scored. An explicit discard releases a session while keeping the log. See [content](content.md)
+and [learning design](learning.md).
 
 ## Renderer
 

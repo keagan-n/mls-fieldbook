@@ -1,7 +1,8 @@
 import { useEffect, useState, type FormEvent } from 'react'
 import { Modal } from '../../components/Common'
 import { Save, Upload } from '../../components/Icons'
-import { prepareLocalLibrary } from '../../core/localLibrary'
+import { studyBank, libraryLessons, lessonMap, mockExams } from '../../core/library'
+import { prepareLocalLibrary, matchedPractice, resolveMocks } from '../../core/localLibrary'
 import { parseProfile, type Recovery } from '../../core/validateProfile'
 import { unchanged } from '../../platform/storage'
 import { useApp } from '../../shell/context'
@@ -9,6 +10,8 @@ import { useApp } from '../../shell/context'
 type Result = {
   error?: boolean
   space?: boolean
+  requiredBytes?: number
+  incomplete?: boolean
   cancelled?: boolean
   ok?: boolean
   raw?: string
@@ -32,7 +35,8 @@ export function LibraryTransfer({ recovery }: { recovery?: Recovery } = {}) {
   const [status, setStatus] = useState<Result>()
   const [mode, setMode] = useState<'import' | 'export'>()
   const [error, setError] = useState('')
-  const [preview, setPreview] = useState<Result & { checked: string }>()
+  const [preview, setPreview] = useState<Result & { checked: string; eligible: number; forms: number }>()
+  const [activated, setActivated] = useState(false)
   const [busy, setBusy] = useState(false)
   const [notice, setNotice] = useState('')
   const timed = !!profile.session?.deadline && profile.session.phase !== 'done'
@@ -47,6 +51,8 @@ export function LibraryTransfer({ recovery }: { recovery?: Recovery } = {}) {
     return recovery ? <p>Reopen Fieldbook with the library you used to study, then try again.</p> : null
   if (temporary && !recovery) return null
   const api = transfer
+  const chapters = libraryLessons.filter((l) => lessonMap.has(l.id)).length
+  const mocks = mockExams.filter((f) => f.local).length
   const saving = mode === 'export'
   function summary(data: Result) {
     return [
@@ -63,7 +69,7 @@ export function LibraryTransfer({ recovery }: { recovery?: Recovery } = {}) {
   }
   async function apply(event: FormEvent<HTMLFormElement>) {
     event.preventDefault()
-    if (busy || timed) return
+    if (busy || timed || activated) return
     const form = event.currentTarget
     setError('')
     setBusy(true)
@@ -75,7 +81,16 @@ export function LibraryTransfer({ recovery }: { recovery?: Recovery } = {}) {
           setError('Your progress changed. Reopen Fieldbook and try again.')
           return
         }
-        if (!(await api.activate()).ok) throw Error()
+        const result = await api.activate()
+        if (!result.ok) {
+          setError(
+            result.space
+              ? 'Free up disk space and try again.'
+              : 'The library was verified, but Fieldbook could not select it. Check write permissions and try again.',
+          )
+          return
+        }
+        setActivated(true)
         window.location.reload()
         return
       }
@@ -92,8 +107,18 @@ export function LibraryTransfer({ recovery }: { recovery?: Recovery } = {}) {
       const result = await (saving ? api.save(password, data.has('books')) : api.inspect(password))
       if (result.cancelled) return
       form.reset()
+      if (result.incomplete) {
+        setError('This download is incomplete. Wait for the finished .mlsbooks file.')
+        return
+      }
       if (result.space) {
-        setError('Free up disk space and try again.')
+        setError(
+          result.requiredBytes
+            ? 'Allow at least ' +
+                Math.ceil(result.requiredBytes / 1_000_000) +
+                ' MB of free space on this device and try again.'
+            : 'Free up disk space and try again.',
+        )
         return
       }
       if (result.error) throw Error()
@@ -103,7 +128,7 @@ export function LibraryTransfer({ recovery }: { recovery?: Recovery } = {}) {
         close()
       } else {
         if (!result.raw) throw Error()
-        const { records } = prepareLocalLibrary(result.raw, true)
+        const { records, swaps } = prepareLocalLibrary(result.raw, true)
         const checked = recovery?.raw ?? JSON.stringify(profile)
         try {
           parseProfile(checked, records)
@@ -114,15 +139,28 @@ export function LibraryTransfer({ recovery }: { recovery?: Recovery } = {}) {
           )
           return
         }
-        setPreview({ checked, count: result.count, images: result.images, books: result.books })
+        setPreview({
+          checked,
+          eligible: (await matchedPractice(records)).length,
+          forms: (await resolveMocks(records, swaps)).length,
+          count: result.count,
+          images: result.images,
+          books: result.books,
+        })
       }
     } catch {
+      if (preview) {
+        setError(
+          'Fieldbook could not confirm the switch. Quit and reopen Fieldbook, then check Study library before importing again.',
+        )
+        return
+      }
       if (!saving) await api.cancel().catch(() => {})
       setPreview(undefined)
       setError(
         saving
           ? 'Export failed. Use a new filename in a writable folder and check access to the library.'
-          : 'Import failed. Check the password, library version and device permissions. Existing questions must keep their IDs. Your library is unchanged.',
+          : 'Import failed. Use the complete .mlsbooks file and its password. Check file access and library compatibility. Your library is unchanged.',
       )
     } finally {
       setBusy(false)
@@ -138,9 +176,18 @@ export function LibraryTransfer({ recovery }: { recovery?: Recovery } = {}) {
             ? 'The local library could not be opened. Check your system permissions or import a compatible backup.'
             : status?.count
               ? status.count +
-                ' local questions · ' +
+                ' stored · ' +
+                studyBank.filter((q) => q.local).length +
+                ' available for practice · ' +
+                (chapters
+                  ? chapters + (chapters === 1 ? ' library lesson · ' : ' library lessons · ')
+                  : '') +
+                (mocks ? mocks + (mocks === 1 ? ' library mock · ' : ' library mocks · ') : '') +
+                (status.books
+                  ? status.books + (status.books === 1 ? ' original PDF · ' : ' original PDFs · ')
+                  : '') +
                 (status.encrypted ? 'Encrypted on this device' : 'Unencrypted on this device')
-              : 'You can study with the included materials or import an encrypted .mlsbooks file.'}
+              : 'Use the included questions or import an encrypted .mlsbooks file to switch to library questions only.'}
       </p>
       {timed ? (
         <p>Finish your timed session before changing libraries.</p>
@@ -180,82 +227,99 @@ export function LibraryTransfer({ recovery }: { recovery?: Recovery } = {}) {
                 : 'Import encrypted library'
           }
           onClose={close}
-          locked={busy}
+          locked={busy || activated}
         >
-          <form className="transfer-form" onSubmit={apply}>
-            {preview ? (
-              <>
-                <strong>{summary(preview)}</strong>
-                <p>
-                  Fieldbook will reload with this library and remember it for your computer account. Your
-                  progress stays separate. The previous library remains on this device.
-                </p>
-              </>
-            ) : (
-              <>
-                <p>
-                  {saving
-                    ? 'Choose a password for a new .mlsbooks file. Keep it separately. It cannot be reset. Progress and notes are excluded.'
-                    : 'Enter the file password, then choose a trusted .mlsbooks file. After import, your computer remembers the key. Your operating system may ask for permission.'}
-                </p>
-                <label>
-                  {' '}
-                  {saving ? 'New password' : 'Library password'}
-                  <input
-                    name="password"
-                    required
-                    minLength={12}
-                    maxLength={512}
-                    type="password"
-                    autoComplete="off"
-                    disabled={busy}
-                  />
-                </label>
-                {saving && (
-                  <>
-                    <small>Use at least 12 characters.</small>
-                    <label>
-                      Confirm password
-                      <input
-                        name="confirm"
-                        type="password"
-                        required
-                        maxLength={512}
-                        autoComplete="off"
-                        disabled={busy}
-                      />
-                    </label>
-                    {(!!status?.books || status?.legacy) && (
-                      <label className="row">
-                        <input type="checkbox" name="books" disabled={busy} />
-                        Include all PDFs in the library
-                        {status?.legacy ? ', including the previous encrypted collection' : ''}
+          {activated ? (
+            <p role="status">
+              Library selected. If this window stays open, quit and reopen Fieldbook to finish.
+            </p>
+          ) : (
+            <form className="transfer-form" onSubmit={apply}>
+              {preview ? (
+                <>
+                  <strong>{summary(preview)}</strong>
+                  <p>
+                    {preview.eligible} practice{' '}
+                    {preview.eligible === 1 ? 'question matches' : 'questions match'} the textbook
+                    review. This library has {preview.forms} complete mock{' '}
+                    {preview.forms === 1 ? 'exam' : 'exams'}. Required images are checked on reload.
+                    Clinical review is pending.
+                  </p>
+                  {!preview.eligible && !preview.forms && (
+                    <p role="alert">This library has no available practice questions or mock exams.</p>
+                  )}
+                  <p>
+                    After reload, only questions from this library will appear. Included lessons stay
+                    available as readings. Your progress and previous library stay on this device.
+                    Fieldbook remembers your selection for this computer account.
+                  </p>
+                </>
+              ) : (
+                <>
+                  <p>
+                    {saving
+                      ? 'Choose a password for a new .mlsbooks file. Keep it separately. It cannot be reset. Progress and notes are excluded.'
+                      : 'Enter the file password, then choose a trusted .mlsbooks file. After import, your computer remembers the key. Your operating system may ask for permission.'}
+                  </p>
+                  <label>
+                    {' '}
+                    {saving ? 'New password' : 'Library password'}
+                    <input
+                      name="password"
+                      required
+                      minLength={12}
+                      maxLength={512}
+                      type="password"
+                      autoComplete="off"
+                      disabled={busy}
+                    />
+                  </label>
+                  {saving && (
+                    <>
+                      <small>Use at least 12 characters.</small>
+                      <label>
+                        Confirm password
+                        <input
+                          name="confirm"
+                          type="password"
+                          required
+                          maxLength={512}
+                          autoComplete="off"
+                          disabled={busy}
+                        />
                       </label>
-                    )}
-                    <small>
-                      Only include materials you have permission to transfer. Exporting leaves the source
-                      files unchanged.
-                    </small>
-                  </>
-                )}
-              </>
-            )}
-            {error && <p role="alert">{error}</p>}
-            <div className="row">
-              <button disabled={busy} type="button" onClick={close}>
-                Cancel
-              </button>
-              <button className="primary" type="submit" disabled={busy || timed}>
-                {busy
-                  ? 'Please wait…'
-                  : preview
-                    ? 'Use library and reload'
-                    : saving
-                      ? 'Choose save location'
-                      : 'Choose library file'}
-              </button>
-            </div>
-          </form>
+                      {(!!status?.books || status?.legacy) && (
+                        <label className="row">
+                          <input type="checkbox" name="books" disabled={busy} />
+                          Include all PDFs in the library
+                          {status?.legacy ? ', including the previous encrypted collection' : ''}
+                        </label>
+                      )}
+                      <small>
+                        Only include materials you have permission to transfer. Exporting leaves the
+                        source files unchanged.
+                      </small>
+                    </>
+                  )}
+                </>
+              )}
+              {error && <p role="alert">{error}</p>}
+              <div className="row">
+                <button disabled={busy} type="button" onClick={close}>
+                  Cancel
+                </button>
+                <button className="primary" type="submit" disabled={busy || timed}>
+                  {busy
+                    ? 'Please wait…'
+                    : preview
+                      ? 'Use library and reload'
+                      : saving
+                        ? 'Choose save location'
+                        : 'Choose library file'}
+                </button>
+              </div>
+            </form>
+          )}
         </Modal>
       )}
     </section>

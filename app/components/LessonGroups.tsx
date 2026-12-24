@@ -1,10 +1,10 @@
 import { useId, useState, type ReactNode } from 'react'
 import { groupLessons } from '../core/topicGroups'
-import type { Lesson } from '../core/library'
+import type { Topic } from '../core/library'
 import { SubjectIcon } from './Common'
 import { Down, Right } from './Icons'
 
-export function LessonGroups({
+export function LessonGroups<T extends Topic>({
   items,
   children,
   ranked = false,
@@ -12,11 +12,11 @@ export function LessonGroups({
   priority,
   noun = 'topics',
 }: {
-  items: Lesson[]
-  children: (lesson: Lesson) => ReactNode
+  items: T[]
+  children: (lesson: T) => ReactNode
   ranked?: boolean
   priority?: string[]
-  action?: (name: string, rows: Lesson[]) => ReactNode
+  action?: (name: string, rows: T[]) => ReactNode
   noun?: 'lessons' | 'topics'
 }) {
   const prefix = useId()

@@ -1,127 +1,149 @@
+import { useState } from 'react'
+import {
+  calendarText,
+  defaultPlan,
+  availablePlan,
+  focusLabel,
+  focusSession,
+  focusSet,
+} from '../../core/plan'
 import {
   areas,
-  officialName,
-  forms,
-  studyBank,
+  caseCount,
   getCase,
-  weighting,
-  guide,
-  checkpoints,
-  lessons,
-  amtAreas,
-  amtGuide,
-  amtForm,
+  mockExams,
+  studyBank,
+  openable,
+  secondsPerCase,
   type Credential,
 } from '../../core/library'
-import { shuffle } from '../../core/schedule'
-import { calendarText, defaultPlan, focusLabel, focusSession, focusSet } from '../../core/plan'
-import { secondsPerCase } from '../../core/library'
 import { useApp } from '../../shell/context'
-import { Modal, Sources } from '../../components/Common'
-import { Arrow, Clock, Check, Calendar, Cap } from '../../components/Icons'
-import { useState } from 'react'
-import { ExamSwitch } from '../../components/ExamSwitch'
+import { Modal } from '../../components/Common'
+import { Arrow, Calendar, Clock } from '../../components/Icons'
 
-function Distribution({ amt }: { amt: boolean }) {
+export function Guide({ close, initial }: { close: () => void; initial?: Credential }) {
+  const { profile } = useApp()
+  const target = initial ?? profile.plan?.target ?? 'ASCP'
   return (
-    <details className="reveal">
-      <summary>{amt ? 'Questions by work area' : 'Exam weights by subject'}</summary>
-      {amt
-        ? amtAreas.map((a) => (
-            <div className="row spread" key={a.name}>
-              {a.name}
-              <b>{a.count}</b>
-            </div>
-          ))
-        : areas.map((area) => (
-            <div className="row spread" key={area}>
-              {officialName(area)}
-              <b>{weighting(area)}</b>
-            </div>
-          ))}
-    </details>
+    <Modal title="Timed practice" onClose={close}>
+      <p>
+        Fieldbook allows {secondsPerCase(target)} seconds per question with your {target} setting. The
+        clock keeps running after you leave.
+      </p>
+      <p>
+        Use your study selections to build a timed set. After submission, review the answer, its
+        explanation and the textbook pages.
+      </p>
+      <p>
+        Short mock exams use separate questions and a fixed subject mix. Your study selections apply to
+        timed sets only. The clock includes answer review. Scores don’t predict certification results.
+      </p>
+    </Modal>
   )
 }
-export function Guide({ close, initial }: { close: () => void; initial?: Credential }) {
-  const { showExam, profile } = useApp()
-  const [target, choose] = useState<Credential>(initial ?? profile.plan?.target ?? 'ASCP')
-  const amt = target === 'AMT'
+function MockPicker({ preferred }: { preferred: Credential }) {
+  const { profile, start, showResults, resume } = useApp()
+  const [selected, choose] = useState('')
+  const options = (['ASCP', 'AMT'] as const).flatMap((target) =>
+    mockExams.filter((f) => f.target === target),
+  )
+  const current = profile.session
+  const active =
+    current?.mode === 'Exam' && openable(current)
+      ? options.find(
+          (f) =>
+            f.ids.length === current.items.length && current.items.every((i) => f.ids.includes(i.id)),
+        )
+      : undefined
+  const form =
+    options.find((f) => f.title === selected) ??
+    active ??
+    options.find((f) => f.target === preferred) ??
+    options[0]
+  if (!form)
+    return (
+      <section className="panel">
+        <h2>Short mock exams</h2>
+        <p>No complete mock exam is available in your library.</p>
+      </section>
+    )
+  const items = form.ids.map(getCase)
+  const seconds = items.length * secondsPerCase(form.target)
+  const time = Math.floor(seconds / 60) + ' min' + (seconds % 60 ? ' ' + (seconds % 60) + ' sec' : '')
+  const prior = profile.recent.find(
+    (s) =>
+      s.mode === 'Exam' &&
+      s.items.length === form.ids.length &&
+      s.items.every((i) => form.ids.includes(i.id)) &&
+      openable(s),
+  )
+  const running = current?.mode === 'Exam' && current.phase !== 'done'
+  const same = running && active === form
+  const subjects = areas
+    .map((area) => ({ area, count: items.filter((q) => q.area === area).length }))
+    .filter((s) => s.count)
   return (
-    <Modal title="MLS exam guide" onClose={close}>
-      <ExamSwitch value={target} set={choose} />
-      {amt ? (
-        <>
-          <p>
-            AMT allows 3½ hours for 210 questions. That averages one minute per item. Calculators are not
-            permitted.
-          </p>
-          <Distribution amt />
-          <p>
-            AMT separates coagulation from hematology and splits immunohematology from transfusion
-            services. The study library groups those related areas together. The AMT practice exam
-            preserves the nine published counts.
-          </p>
-        </>
-      ) : (
-        <>
-          <p>
-            ASCP gives you 150 minutes for 100 questions. Choose one best answer from four before moving
-            on. Flag cases to revisit after your first pass, time permitting. An onscreen calculator is
-            available.
-          </p>
-          <Distribution amt={false} />
-          <p>
-            The real exam adapts to your responses. The passing score of 400 on the 100–999 scale has no
-            fixed percentage equivalent.
-          </p>
-          <p>
-            Each of the {forms.length} practice exams has 20 questions per larger subject and 6 or 7 per
-            smaller one. Questions are reserved for that form.
-          </p>
-          <details className="reveal">
-            <summary>What changed in the 2026 outline?</summary>
-            <p>
-              The June 9, 2026 guide uses US regulatory sources and June 2026 rules for donor
-              eligibility. Learn the specified calculations and common reference ranges before exam day.
-              Other ranges may be provided as needed.
-            </p>
-            <p>
-              The Study tools in the Library cover calculations and exam ranges. These composite values
-              are for exam practice only.
-            </p>
-          </details>
-        </>
-      )}
-      <details className="reveal">
-        <summary>What should I study first?</summary>
-        <p>
-          Choose sections under Study. Predict your answer, check the explanation and open the related
-          lesson. After a miss or an unsure answer, Fieldbook looks for a different case on that topic
-          after a gap. Later sessions can include spaced reviews and new checks.
-        </p>
-        <p>
-          The shared study library has {lessons.length} lessons, {studyBank.length} practice cases and{' '}
-          {checkpoints.length} delayed checks. Practice exams use separate cases.
-        </p>
-      </details>
+    <section className="panel mock-picker" aria-label="Short mock exams">
+      <div className="row spread">
+        <label htmlFor="mock-form">Short mock exam</label>
+        <small>
+          {options.length} {options.length === 1 ? 'form' : 'forms'} available
+        </small>
+      </div>
+      <select id="mock-form" value={form.title} onChange={(e) => choose(e.target.value)}>
+        {options.map((f) => (
+          <option key={f.title} value={f.title}>
+            {f.title}
+          </option>
+        ))}
+      </select>
+      <div aria-live="polite">
+        <div className="row mock-summary">
+          <Clock size={17} />
+          <strong>
+            {items.length} questions · {time}
+          </strong>
+          <span>{secondsPerCase(form.target)} seconds per question</span>
+        </div>
+        <ul className="mock-subjects">
+          {subjects.map(({ area, count }) => (
+            <li key={area}>
+              {area}
+              <b>{count}</b>
+            </li>
+          ))}
+        </ul>
+      </div>
       <p>
-        These original exercises await independent clinical review. Some topics, especially microbiology
-        techniques and slide recognition, need additional preparation.
+        {form.local
+          ? 'Uses questions from your textbook library.'
+          : 'Uses the included textbook-based questions.'}{' '}
+        These short forms cover selected subjects. Review flagged answers before time runs out.
+        Explanations appear after submission.
       </p>
-      <Sources links={amt ? amtGuide : guide} />
-      <button className="primary" onClick={() => showExam(target)}>
-        Choose a practice exam <Arrow size={17} />
-      </button>
-    </Modal>
+      <div className="row spread">
+        <button className="primary" onClick={() => (same ? resume() : start(items, form.title, 'Exam'))}>
+          {same ? 'Resume mock exam' : prior ? 'Retake mock exam' : 'Start mock exam'}{' '}
+          <Arrow size={17} />
+        </button>
+        {prior && !running && (
+          <button className="text" onClick={() => showResults(prior)}>
+            Last result · {prior.items.filter((i) => i.pick === 0).length} / {prior.items.length}
+          </button>
+        )}
+      </div>
+      <small>
+        Independent practice · No professional MLS review. Scores do not predict exam results.
+      </small>
+    </section>
   )
 }
 
 export function Exams() {
-  const { profile, history, showExam, start, now, showGuide, goal } = useApp()
-  const plan = profile.plan ?? defaultPlan()
-  const [length, change] = useState(25)
-  const { size } = focusSet({ ...plan, size: length }, history, now)
-  const amt = plan.target === 'AMT'
+  const { profile, history, start, now, goal, go } = useApp()
+  const plan = availablePlan(profile.plan ?? defaultPlan())
+  const [length, change] = useState(10)
+  const { size, selected } = focusSet({ ...plan, size: length }, history, now)
   return (
     <section className="sub exams">
       <div className="row spread">
@@ -131,135 +153,52 @@ export function Exams() {
           {calendarText(plan.examDate, now)}
         </button>
       </div>
-      <p>
-        {plan.target ?? 'ASCP'} MLS · Work against the clock and review explanations after submitting.
-        Timers continue when you leave the app.
-      </p>
-      <div className="panel">
-        <h2>Full practice exam</h2>
-        <strong className="row">
-          <Clock size={18} />
-          {amt ? '210 questions · 3 hours 30 minutes' : '100 questions · 2 hours 30 minutes'}
-        </strong>
-        <p>
-          {amt
-            ? 'One dedicated form across nine work areas. No calculator.'
-            : 'Three separate forms across all seven sections. An onscreen calculator is available.'}{' '}
-          Shorter sets use the sections or topics you chose in Study.
-        </p>
-        <button className="primary" onClick={() => showExam()}>
-          Choose practice exam <Arrow size={17} />
-        </button>
-      </div>
-      <div className="panel">
-        <h2>Timed set</h2>
-        <p>{focusLabel(plan)}</p>
-        <div className="chips">
-          {[10, 25, 50, 75, 100].map((n) => (
-            <button key={n} aria-pressed={length === n} onClick={() => change(n)}>
-              {n} cases
-            </button>
-          ))}
+      <MockPicker key={plan.target} preferred={plan.target ?? 'ASCP'} />
+      {studyBank.length > 0 ? (
+        <div className="panel">
+          <h2>Timed set</h2>
+          <p>
+            {focusLabel(plan)} · {caseCount(selected.length)}
+          </p>
+          {size > 0 && (
+            <>
+              <p>
+                Draw from your regular practice questions at the {plan.target ?? 'ASCP'} pace. The timer
+                keeps running if you leave.
+              </p>
+              <div className="chips">
+                {[5, 10, 25, 50, 75, 100, selected.length]
+                  .filter((n, i, a) => n <= Math.min(100, selected.length) && a.indexOf(n) === i)
+                  .map((n) => (
+                    <button key={n} aria-pressed={size === n} onClick={() => change(n)}>
+                      {caseCount(n)}
+                    </button>
+                  ))}
+              </div>
+              <button
+                className="primary"
+                onClick={() =>
+                  start(
+                    focusSession({ ...plan, size: length }, history, Date.now()),
+                    'Timed set',
+                    'Timed',
+                  )
+                }
+              >
+                Start {caseCount(size)} · {(size * secondsPerCase(plan.target)) / 60} min{' '}
+                <Arrow size={17} />
+              </button>
+            </>
+          )}
+          <button className="text" onClick={() => go('Study')}>
+            Change study selections
+          </button>
         </div>
-        <button
-          className="secondary"
-          onClick={() =>
-            start(focusSession({ ...plan, size: length }, history, Date.now()), 'Timed set', 'Timed')
-          }
-        >
-          Start {size} cases · {(size * secondsPerCase(plan.target)) / 60} min <Arrow size={17} />
+      ) : (
+        <button className="text" onClick={() => go('Progress')}>
+          Check library
         </button>
-        {size < length && <small>There are {size} distinct practice cases in your selection.</small>}
-      </div>
-      <button className="text" onClick={showGuide}>
-        <Cap size={18} />
-        Exam guide
-      </button>
+      )}
     </section>
-  )
-}
-
-export function Exam({ close, initial }: { close: () => void; initial: Credential }) {
-  const { start, history } = useApp()
-  const [target, set] = useState<Credential>(initial)
-  const amt = target === 'AMT'
-  const sets = amt ? [amtForm] : forms
-  const unseen = sets.map((set) => set.filter((id) => !history.has(id)).length)
-  const [choice, select] = useState(unseen.indexOf(Math.max(...unseen)))
-  const [adjust, setAdjust] = useState(true)
-  const index = amt ? 0 : choice
-  const minutes = amt ? 210 : 150
-  function title(n: number) {
-    return amt ? 'AMT practice exam' : 'ASCP practice exam ' + (n + 1)
-  }
-  return (
-    <Modal title="Timed practice exam" onClose={close}>
-      <div className="exam-options">
-        <ExamSwitch
-          value={target}
-          set={(c) => {
-            set(c)
-            select(0)
-          }}
-        />
-        <p className="row">
-          <Clock size={18} />
-          {amt ? '210 cases · 3 hours 30 minutes' : '100 cases · 2 hours 30 minutes'}
-        </p>
-        <p>
-          Answer each case before advancing. Flag answers for a final review. You’ll see explanations
-          after you submit.
-        </p>
-        {sets.map((form, i) => (
-          <button key={i} className="choice" aria-pressed={i === index} onClick={() => select(i)}>
-            <span className="grow">
-              {title(i)}
-              <small>
-                {unseen[i]} of {form.length} cases unseen
-              </small>
-            </span>
-            {index === i && <Check size={17} />}
-          </button>
-        ))}
-        {amt ? (
-          <>
-            <Distribution amt />
-            <p>
-              This set follows AMT’s nine work areas and one-minute average pace. The calculator is off.
-              Navigation follows Fieldbook’s practice format.
-            </p>
-          </>
-        ) : (
-          <>
-            <label className="adjust">
-              <input type="checkbox" checked={adjust} onChange={(e) => setAdjust(e.target.checked)} />
-              Adjust question order as I answer
-            </label>
-            <small>
-              {adjust
-                ? 'When available, a correct answer brings forward a harder case and a miss brings forward an easier one.'
-                : 'Cases appear in random order.'}{' '}
-              The same 100 cases stay in the set. Difficulty is estimated. This does not reproduce ASCP
-              scoring.
-            </small>
-          </>
-        )}
-      </div>
-      <div className="exam-confirm">
-        <p>The timer keeps running even if you leave or close the app.</p>
-        <div className="row spread">
-          <button onClick={close}>Cancel</button>
-          <button
-            className="primary"
-            disabled={!sets[index]?.length}
-            onClick={() =>
-              start(shuffle(sets[index]).map(getCase), title(index), 'Exam', !amt && adjust)
-            }
-          >
-            Start {minutes}-minute exam <Arrow size={18} />
-          </button>
-        </div>
-      </div>
-    </Modal>
   )
 }

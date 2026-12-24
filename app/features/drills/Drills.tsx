@@ -1,16 +1,14 @@
 import { useEffect, useRef, useState } from 'react'
-import { areas, guide, lessonMap } from '../../core/library'
+import { areas, lessonMap } from '../../core/library'
 import { decks, drillSet, startDrills, type Deck, type Exercise } from '../../core/drills'
-import { defaultPlan, focusLabel } from '../../core/plan'
+import { availablePlan, defaultPlan, focusLabel } from '../../core/plan'
 import { useApp } from '../../shell/context'
-import { Sources } from '../../components/Common'
 import { Arrow, Left, Book, Right } from '../../components/Icons'
 import { Question, type Mark } from './Question'
 
 const copy = [
   'Explain a concept from memory. Compare your reasoning with the lesson, then decide how well you recalled it.',
   'Work from the measurements and enter a number. Each exercise includes the calculation and units.',
-  'Recall the numerical targets in the MLS outline. These are for the exam only. Patient care uses the reporting laboratory’s own limits.',
 ]
 
 export function Drills({
@@ -23,7 +21,7 @@ export function Drills({
   close: () => void
 }) {
   const { profile, update, now, learn, temporary } = useApp()
-  const plan = profile.plan ?? defaultPlan()
+  const plan = availablePlan(profile.plan ?? defaultPlan())
   const [area, select] = useState(initialArea)
   const [limit, size] = useState(6)
   const [set, begin] = useState<Exercise[]>([])
@@ -174,7 +172,6 @@ export function Drills({
             You’ll see due material first, followed by new exercises. Items you miss or feel unsure about
             return after a day.
           </p>
-          {deck === decks[2] && <Sources links={[guide[1]]} />}
         </>
       )}
     </main>

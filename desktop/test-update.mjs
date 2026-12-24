@@ -27,6 +27,7 @@ import { product, targets } from './updates/feed.cjs'
 
 assert.equal(process.platform, 'darwin')
 const live = process.argv.includes('--live')
+const withLibrary = process.argv.includes('--library')
 const arch = process.argv.includes('--x64') ? 'x64' : process.arch
 const target = 'darwin-' + arch
 const here = import.meta.dirname
@@ -111,7 +112,8 @@ async function verify() {
   const args = ['--user-data-dir=' + profile]
   const local = join(profile, 'Study Library')
   let before
-  if (!live) {
+  if (withLibrary) {
+    await writeFile(join(profile, 'library-test'), '')
     // Provision only the disposable predecessor. The replacement must see
     // these same files without access to the original input directory.
     const source = join(work, 'synthetic')
@@ -159,7 +161,7 @@ async function verify() {
   await waitFor(() => !testProcess(executable), 'test window to quit')
   run('/usr/bin/codesign', ['--verify', '--deep', '--strict', install])
   assert.deepEqual(await readFile(join(install, asar)), await readFile(join(bundled, asar)))
-  if (!live) {
+  if (withLibrary) {
     assert.deepEqual(await readFile(join(local, 'study.mlsstudy')), before)
     run(executable, [...args, '--verify-study-library'])
     run(executable, [...args, '--verify-study-books'])
@@ -179,7 +181,13 @@ async function verify() {
 try {
   await verify()
   await rm(work, { recursive: true, force: true })
-  console.log('Passed ' + (live ? 'published' : 'local') + ' upgrade to ' + release.version)
+  console.log(
+    'Passed ' +
+      (live ? 'published' : 'local') +
+      (withLibrary ? ' library' : ' public') +
+      ' upgrade to ' +
+      release.version,
+  )
 } catch (error) {
   console.error('Isolated test workspace preserved for inspection', work)
   throw error

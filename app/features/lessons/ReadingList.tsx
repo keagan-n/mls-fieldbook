@@ -9,7 +9,8 @@ import { LessonPicker } from './Topics'
 export function SaveLesson({ id }: { id: string }) {
   const { profile, update } = useApp()
   const saved = !!profile.readingList?.includes(id)
-  const title = lessonMap.get(id)!.title
+  const title = lessonMap.get(id)?.title
+  if (!title) return null
   return (
     <button
       className="text save-lesson"

@@ -38,7 +38,8 @@ export function Library({
         <h1>{area ? officialName(area) : 'Lessons'}</h1>
         <p>
           {term ? visible.length + ' of ' : ''}
-          {group.length} lessons · {group.filter((l) => profile.read.includes(l.id)).length} read
+          {group.length} {group.length === 1 ? 'lesson' : 'lessons'} ·{' '}
+          {group.filter((l) => profile.read.includes(l.id)).length} read
         </p>
         {last && !term && !area && (
           <button className="text last-read" onClick={() => learn(last.id)}>

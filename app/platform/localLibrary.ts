@@ -1,4 +1,9 @@
-import { installLocalLibrary } from '../core/localLibrary'
+import {
+  checkedFigures,
+  installLocalLibrary,
+  lessonRegions,
+  withholdQuestions,
+} from '../core/localLibrary'
 
 interface LocalBridge {
   bank(): Promise<string | null>
@@ -8,17 +13,33 @@ function library() {
   return (window as Window & { fieldbookLibrary?: LocalBridge }).fieldbookLibrary
 }
 export async function loadLocalLibrary() {
+  const bridge = library()
+  if (!bridge) return
   try {
-    const raw = await library()?.bank()
-    if (raw) installLocalLibrary(raw)
+    const raw = await bridge.bank()
+    if (raw !== null) {
+      await installLocalLibrary(raw, (id) => bridge.image(id))
+      return
+    }
+    // The desktop returns null both on a clean install and for a locked library.
+    const transfer = (
+      window as Window & {
+        fieldbookTransfer?: {
+          status(): Promise<{ locked?: boolean; error?: boolean; count?: number; encrypted?: boolean }>
+        }
+      }
+    ).fieldbookTransfer
+    const status = await transfer?.status()
+    if (transfer && (!status || status.locked || status.error || status.count || status.encrypted))
+      withholdQuestions()
   } catch {
-    // Never overwrite progress when a referenced local case is missing. loadProfile protects it.
-    console.warn('Local study material unavailable. Using the included cases.')
+    withholdQuestions()
+    console.warn('Local study material unavailable. Check the selected study library.')
   }
 }
 export async function loadIllustration(id: string) {
   if (!/^[a-f0-9]{32}$/.test(id)) return
-  const data = await library()?.image(id)
+  const data = lessonRegions.has(id) ? await library()?.image(id) : checkedFigures.get(id)
   if (!data || !data.length) return
   const bytes = new Uint8Array(data)
   let result = ''

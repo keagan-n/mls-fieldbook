@@ -9,7 +9,10 @@ function library() {
 }
 
 function bindLibrary(win, home) {
-  bindLibraryIPC(win, home, library())
+  const shelf = library()
+  const { linkedLibrary } = require('./studyBase.cjs')
+  const { renderRegion } = require('./renderRegion.cjs')
+  bindLibraryIPC(win, home, linkedLibrary(shelf, shelf, require('./studyLinks.json'), renderRegion))
 }
 
 const operations = [

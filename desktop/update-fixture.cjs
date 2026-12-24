@@ -6,6 +6,7 @@
   const profile = app.getPath('userData')
   const source = join(profile, 'signed-test-feed.json')
   const snapshot = join(profile, 'expected.json')
+  const withLibrary = fs.existsSync(join(profile, 'library-test'))
   const inspect = fs.existsSync(snapshot)
   if (!profile.includes('fieldbook-upgrade-') || !fs.existsSync(join(profile, 'test-only'))) {
     throw Error('Expected an isolated test profile')
@@ -50,12 +51,33 @@
             b.click()
             await tick()
           }
+          async function openLibraryLesson(){
+            await waitFor(()=>document.body.textContent.includes('No library practice questions available'),'unmatched library')
+            if(document.body.textContent.includes('Start practice'))throw Error('Unexpected public practice')
+            await press('Read lessons')
+            const row=await waitFor(()=>document.querySelector('.lesson-row'),'library lesson')
+            row.click()
+            await waitFor(()=>document.querySelector('.lesson-commands .save-lesson'),'lesson actions')
+            if(document.body.textContent.includes('Practice this lesson'))throw Error('Unexpected lesson practice')
+          }
           const profile=()=>localStorage.getItem('mls-fieldbook.profile.v1')
           await waitFor(()=>document.querySelector("h1"),"study")
         `
         if (inspect) {
           const saved = await run('return profile()')
           assert.equal(saved, fs.readFileSync(snapshot, 'utf8'))
+          if (withLibrary) {
+            await run(`
+              await openLibraryLesson()
+              await waitFor(()=>document.querySelector('.lesson-commands .save-lesson[aria-pressed="true"]'),'saved lesson')
+              await waitFor(()=>document.body.textContent.includes('Marked as read'),'reading progress')
+            `)
+            console.log(
+              'Cold launch preserved the reading list, reading progress and library-only practice.',
+            )
+            app.exit(0)
+            return
+          }
           await run(`
             await press('Resume practice')
             await waitFor(()=>document.querySelector('.feedback'), 'recovered feedback')
@@ -66,19 +88,28 @@
           return
         }
         const raw = await run(`
-          await press('Start practice')
-          const answer=await waitFor(()=>document.querySelector(".choice"),"answer")
-          answer.click()
-          await press("Check answer")
-          await press("Save lesson")
-          await press("Save & exit")
+          if (${withLibrary}) {
+            await openLibraryLesson()
+            await press('Save lesson')
+            await press('Mark as read')
+            await press('Exit lesson')
+            await press('Study')
+          } else {
+            await press('Start practice')
+            const answer=await waitFor(()=>document.querySelector(".choice"),"answer")
+            answer.click()
+            await press("Check answer")
+            await press("Save lesson")
+            await press("Save & exit")
+          }
           await waitFor(()=>document.querySelector('.update-strip'),'automatic check')
           await press('Later')
           if(document.querySelector('.update-strip'))throw Error('Later did not dismiss')
           return profile()
         `)
         const data = JSON.parse(raw)
-        assert.equal(data.log.length, 1)
+        assert.equal(data.log.length, withLibrary ? 0 : 1)
+        if (withLibrary) assert.deepEqual(data.read, data.readingList)
         assert.equal(data.readingList.length, 1)
         fs.writeFileSync(snapshot, raw, { flag: 'wx' })
         Menu.getApplicationMenu().getMenuItemById('updates').click()

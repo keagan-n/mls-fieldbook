@@ -1,3 +1,4 @@
+import { checkCatalog } from './catalog.mjs'
 import { listPackage, extractFile } from '@electron/asar'
 import { strict as assert } from 'node:assert'
 import { execFileSync } from 'node:child_process'
@@ -70,30 +71,81 @@ const names = listPackage(archive, { isPack: false }).map((f) =>
 )
 assert.deepEqual(
   names.sort(),
-  [
-    'package.json',
-    'links.json',
-    'web',
-    'web/assets',
-    ...(updates ? ['updates'] : []),
-    ...expected.keys(),
-  ].sort(),
+  ['package.json', 'web', 'web/assets', ...(updates ? ['updates'] : []), ...expected.keys()].sort(),
 )
 for (const [name, path] of expected) {
   assert.ok(packaged(name).equals(await readFile(path)), 'Stale or altered asset ' + name)
 }
 
+await checkCatalog()
 const bank = JSON.parse(await readFile(join(root, 'app/generated.json'), 'utf8'))
-const urls = [
-  ...bank.guide,
-  ...bank.amtGuide,
-  ...bank.lessons.flatMap((l) => l.sources),
-  ...bank.cases.flatMap((q) => q.sources),
-]
-const allowed = new Set(urls.map(([, url]) => new URL(url).href))
-const links = json('links.json')
-assert.ok(links.every((url) => url.startsWith('https://')))
-assert.deepEqual(links.sort(), [...allowed].sort())
+assert.doesNotMatch(JSON.stringify(bank), /https?:\/\//i)
+assert.equal(bank.history.cases.length, 1814)
+assert.equal(bank.history.topics.length, 140)
+assert.doesNotMatch(
+  JSON.stringify(bank.history),
+  /"(?:stem|options|why|body|sources|prompt|images|solution)"\s*:/i,
+)
+assert.deepEqual(
+  bank.forms.map((f) => f.length),
+  [12],
+)
+assert.equal(bank.amtForm.length, 12)
+const prompts = new Set(bank.cases.map((q) => q.stem.trim().toLowerCase()))
+const publicIds = new Set([...bank.forms[0], ...bank.amtForm])
+assert.equal(publicIds.size, 24)
+assert.equal(bank.mockCases.length, 24)
+for (const q of bank.mockCases) {
+  assert.ok(
+    publicIds.delete(q.id) &&
+      (q.pool === 'exam'
+        ? bank.forms[0].includes(q.id) && /^SPK\d{3}$/.test(q.id)
+        : q.pool === 'amt' && bank.amtForm.includes(q.id) && /^MTK\d{3}$/.test(q.id)),
+  )
+  const stem = q.stem.trim().toLowerCase()
+  assert.ok(!prompts.has(stem) && new Set(q.options).size === 4 && new Set(q.why).size === 4)
+  prompts.add(stem)
+}
+assert.deepEqual(
+  bank.libraryExams.map((f) => [f.target, f.entries.length]),
+  [
+    ['ASCP', 13],
+    ['ASCP', 13],
+    ['ASCP', 13],
+    ['AMT', 15],
+  ],
+)
+assert.doesNotMatch(JSON.stringify(bank.libraryExams), /LX[0-9a-f]{20}/i)
+assert.ok(bank.cases.every((q) => q.pool === 'study' && /^TX\d{3}$/.test(q.id)))
+const eligible = JSON.parse(await readFile(join(root, 'app/core/studyMatches.json'), 'utf8'))
+const claimed = new Set()
+for (const f of bank.libraryExams)
+  for (const r of f.entries) {
+    assert.deepEqual(Object.keys(r).sort(), ['area', 'book', 'digest', 'keyPage', 'page'])
+    assert.ok(/^[a-f0-9]{64}$/.test(r.digest) && !eligible[r.digest] && !claimed.has(r.digest))
+    assert.ok(bank.areas.includes(r.area) && r.keyPage > 0 && r.page > 0)
+    claimed.add(r.digest)
+  }
+const regions = JSON.parse(await readFile(join(root, 'desktop/studyLinks.json'), 'utf8'))
+assert.ok(bank.libraryLessons.length > 0)
+assert.doesNotMatch(JSON.stringify(bank.libraryLessons), /LX[0-9a-f]{20}/i)
+for (const l of bank.libraryLessons) {
+  assert.ok(l.id.startsWith('volume-') && l.sections.length >= 4)
+  if (l.readingOnly) {
+    assert.equal(l.requires.length, 0)
+    assert.ok(regions.some((r) => r.lessonId === l.id))
+  } else assert.ok(l.requires.length >= 3)
+  for (const key of l.requires) {
+    assert.ok(eligible[key] && !claimed.has(key))
+    claimed.add(key)
+  }
+}
+for (const { sources } of [...bank.lessons, ...bank.libraryLessons, ...bank.cases, ...bank.mockCases]) {
+  assert.ok(
+    sources.length &&
+      sources.every((title) => typeof title === 'string' && / · PDF pp?\. [1-9]/.test(title)),
+  )
+}
 
 for (const name of ['LICENSE', 'LICENSES.chromium.html']) {
   const notice = await readFile(mac ? join(app, 'Contents/Resources', name) : join(base, name))
@@ -137,6 +189,5 @@ console.log(
   'with',
   names.length,
   'archive entries and',
-  links.length,
-  'approved references.',
+  'offline study references.',
 )

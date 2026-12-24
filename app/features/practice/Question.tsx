@@ -39,6 +39,7 @@ export function Question({
   const { items, index, phase, deadline } = s
   const item = items[index]
   const total = items.length
+  const linked = lessonMap.has(getCase(item.id).lessonId)
   const feedback = phase === 'feedback'
   const timed = !!deadline
   const step = lessonStep(s)
@@ -81,7 +82,7 @@ export function Question({
           <div className="row lesson-tools">
             <ReadingList
               place="practice"
-              currentLesson={feedback ? getCase(item.id).lessonId : undefined}
+              currentLesson={feedback && linked ? getCase(item.id).lessonId : undefined}
             />
             <Calc key={item.id} />
           </div>
@@ -93,7 +94,7 @@ export function Question({
         <Explanation key={item.id} item={item} link />
       ) : !canAnswer && !feedback ? (
         <div className="prompt">
-          <p>Which finding matters most? Predict your answer before reading the choices.</p>
+          <p>Predict your answer before reading the choices.</p>
           <button className="primary" onClick={() => send({ type: 'reveal' })}>
             Show choices <Arrow size={17} />
           </button>
@@ -125,7 +126,7 @@ export function Question({
         ))
       )}
       {feedback && s.stream && <QuickFeedback key={index} item={item} />}
-      {feedback && !timed && !s.stream && (
+      {feedback && linked && !timed && !s.stream && (
         <div className="row spread save-linked">
           <span>{lessonMap.get(getCase(item.id).lessonId)?.title}</span>
           <SaveLesson id={getCase(item.id).lessonId} />
@@ -162,7 +163,7 @@ export function Question({
               Lesson complete. Continue with your selected{' '}
               {s.stream?.topics?.length ? 'topics' : 'sections'}.
             </small>
-          ) : s.stream ? (
+          ) : s.stream && linked ? (
             <>
               <button className="text read-linked" onClick={() => learn(getCase(item.id).lessonId)}>
                 <Book size={17} />
@@ -172,7 +173,11 @@ export function Question({
             </>
           ) : (
             <small>
-              {timed ? 'Timer keeps running if you exit.' : 'Explain why the other choices don’t fit.'}
+              {timed
+                ? 'Timer keeps running if you exit.'
+                : !linked
+                  ? 'Clinical review pending'
+                  : 'Explain why the other choices don’t fit.'}
             </small>
           )}
           <button

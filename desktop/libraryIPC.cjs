@@ -21,6 +21,9 @@ function bindLibraryIPC(win, home, shelf) {
       try {
         return await shelf[action](value)
       } catch {
+        // Only an absent bank returns null on the portable and legacy bridges.
+        // Reject failures without passing source paths or the native error to the renderer.
+        if (action === 'bank') throw Error('The selected study library could not be opened.')
         console.error('A private library entry could not be authenticated or read.')
         return null
       }

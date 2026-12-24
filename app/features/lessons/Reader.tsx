@@ -1,12 +1,12 @@
 import { curriculumOrder, topicGroup } from '../../core/topicGroups'
 import { StudyImages } from '../books/StudyImages'
-import { useLayoutEffect, useState, useEffectEvent } from 'react'
+import { useLayoutEffect, useEffectEvent } from 'react'
 import { ReadingList, SaveLesson } from './ReadingList'
 import { followingLesson, readingProgress } from '../../core/reading'
 import { lessonsFor, LESSON_RUN } from '../../core/adaptive'
-import { priorities } from '../../core/plan'
-import { LabExample } from './examples/LabExample'
+import { availablePlan, priorities } from '../../core/plan'
 import {
+  openable,
   lessons,
   lessonMap,
   lessonsIn,
@@ -18,83 +18,6 @@ import {
 import { useApp } from '../../shell/context'
 import { DataTable, Sources } from '../../components/Common'
 import { Arrow, Checked, Check, Right, Left, Book, X } from '../../components/Icons'
-
-function ControlPlot() {
-  const [end, value] = useState(2.5)
-  const data = [-0.4, 0.9, 0.3, 1.1, 2.3, end]
-  const y = (n: number) => 124 - n * 31
-  const x = (i: number) => 95 + i * 108
-  return (
-    <figure className="control">
-      <figcaption>One control level across six runs</figcaption>
-      <svg
-        viewBox="0 0 705 268"
-        role="img"
-        aria-label={'Control chart in SD units. Runs 1 through 6 are ' + data.join(', ')}
-      >
-        {[-3, -2, -1, 0, 1, 2, 3].map((n) => (
-          <g key={n}>
-            <path
-              d={'M65 ' + y(n) + 'H679'}
-              stroke={n === 0 ? '#9692ac' : Math.abs(n) === 2 ? '#c75a52' : '#eae7f0'}
-              strokeDasharray={Math.abs(n) === 2 ? '6 4' : ''}
-            />
-            <text x={3} y={y(n) + 5}>
-              {n ? (n > 0 ? '+' : '') + n + ' SD' : 'Mean'}
-            </text>
-          </g>
-        ))}
-        <polyline
-          points={data.map((n, i) => x(i) + ',' + y(n)).join(' ')}
-          stroke="#6746d6"
-          strokeWidth={3}
-          fill="none"
-        />
-        {data.map((n, i) => (
-          <g key={i}>
-            <circle cx={x(i)} cy={y(n)} r="6" fill="#6746d6" />
-            <text x={x(i)} y={y(n) - 13} textAnchor="middle">
-              {n > 0 ? '+' : ''}
-              {n}
-            </text>
-            <text x={x(i)} y={253} textAnchor="middle">
-              Run {i + 1}
-            </text>
-          </g>
-        ))}
-      </svg>
-      <div className="row spread">
-        <label htmlFor="run-value">Run 6</label>
-        <input
-          type="range"
-          min="-3.3"
-          max="3.3"
-          step="0.1"
-          id="run-value"
-          value={end}
-          onChange={(e) => value(Number(e.target.value))}
-        />
-        <output>
-          {end > 0 ? '+' : ''}
-          {end.toFixed(1)} SD
-        </output>
-      </div>
-      <p aria-live="polite">
-        {Math.abs(end) > 3
-          ? 'Reject. The last result exceeds a 3 SD limit.'
-          : end > 2
-            ? 'Reject. Two consecutive runs exceed +2 SD on the same side.'
-            : end < -2
-              ? 'Warning. Opposite sides on different runs do not meet the within-run range rule.'
-              : 'Run 6 does not exceed a 2 SD limit. Run 5 alone triggered a warning.'}
-      </p>
-      <small>
-        Illustration using the classical 1₂s warning, 1₃s and 2₂s rejection rules. Move the slider to
-        change the final result.
-      </small>
-    </figure>
-  )
-}
 
 function Paragraphs({ body }: { body: string }) {
   return body.split(/\n+/).map((p, i) => <p key={i}>{p}</p>)
@@ -111,19 +34,23 @@ export function Reader({
   returnLabel: string
 }) {
   const { focus, learn, profile, update, continuous, resume } = useApp()
-  const subjects = profile.plan?.subjects ?? priorities
+  const selected = profile.plan?.subjects ?? priorities
+  const subjects = selected.includes(l.area) ? selected : [l.area]
   const active = profile.session?.phase !== 'done' ? profile.session : undefined
+  const blocked = active && !openable(active)
   const canPractice =
-    !active ||
-    (active.stream &&
-      active.stream.lessonId !== l.id &&
-      (active.phase === 'feedback' || active.items[active.index].pick === undefined))
+    !l.readingOnly &&
+    !blocked &&
+    (!active ||
+      (active.stream &&
+        active.stream.lessonId !== l.id &&
+        (active.phase === 'feedback' || active.items[active.index].pick === undefined)))
   function practice() {
     continuous(subjects, l.id)
   }
   const count = studyBank.filter((q) => q.lessonId === l.id).length
   const read = profile.read.includes(l.id)
-  const chosen = profile.plan?.topics ?? []
+  const chosen = profile.plan ? availablePlan(profile.plan).topics : []
   const focused = chosen.includes(l.id)
   const listed = profile.readingList?.includes(l.id)
   const group = listed
@@ -265,10 +192,8 @@ export function Reader({
               <Paragraphs body={s.body} />
               {l.images?.[i] && <StudyImages images={l.images[i]} />}
               {s.table && <DataTable rows={s.table} label={s.title} />}
-              {l.id === 'ops-qc' && i === 2 && <ControlPlot />}
             </section>
           ))}
-          <LabExample topic={l.id} />
           <div className="example">
             <h2>Worked example</h2>
             <strong>{l.example.prompt}</strong>
@@ -283,16 +208,18 @@ export function Reader({
               ))}
             </ol>
           </section>
-          <section>
-            <h2>Check your recall</h2>
-            <p>{l.recall.prompt}</p>
-            <details className="reveal">
-              <summary>Reveal explanation</summary>
-              <Paragraphs body={l.recall.solution} />
-            </details>
-          </section>
+          {l.recall && (
+            <section>
+              <h2>Check your recall</h2>
+              <p>{l.recall.prompt}</p>
+              <details className="reveal">
+                <summary>Reveal explanation</summary>
+                <Paragraphs body={l.recall.solution} />
+              </details>
+            </section>
+          )}
           <details className="reveal">
-            <summary>References ({l.sources.length})</summary>
+            <summary>Textbook references ({l.sources.length})</summary>
             <Sources links={l.sources} />
           </details>
           {related.length > 0 && (
@@ -315,7 +242,7 @@ export function Reader({
               <Checked size={17} />
               {read ? 'Marked as read' : 'Mark as read'}
             </button>
-            {canPractice ? (
+            {blocked || l.readingOnly ? null : canPractice ? (
               <button className="primary" onClick={practice}>
                 Practice this lesson <Arrow size={18} />
               </button>
@@ -344,9 +271,11 @@ export function Reader({
                 <Right size={17} />
               </button>
             )}
-            <button className="text" onClick={() => focus(l.area, l.id)}>
-              Build a set · {caseCount(count)}
-            </button>
+            {count > 0 && (
+              <button className="text" onClick={() => focus(l.area, l.id)}>
+                Build a set · {caseCount(count)}
+              </button>
+            )}
           </div>
           <div className="reader-list-row row spread">
             <strong>Reading list</strong>

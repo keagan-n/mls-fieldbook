@@ -1,6 +1,4 @@
-import { lessons, lessonMap } from './library'
-import { skills } from './calculations'
-import { intervals, formatInterval } from './intervals'
+import { lessons, lessonMap, previous, topicIndex, type Topic } from './library'
 import { inPlan } from './plan'
 import { type Plan } from './profile'
 import { schedule, shuffle } from './schedule'
@@ -17,41 +15,29 @@ export type Exercise = Drill & {
   places?: number
   sign?: string
 }
-export const drills: Drill[] = [
-  ...lessons.map(({ id, title, area }) => ({
-    id: 'concept-' + id,
-    area,
-    title,
-    lessonId: id,
-    deck: decks[0],
-  })),
-  ...skills.map(({ id, title, area, lessonId }) => ({ id, title, area, lessonId, deck: decks[1] })),
-  ...intervals.map(({ id, title, area, lessonId }) => ({ id, title, area, lessonId, deck: decks[2] })),
-]
-export const drillById = new Map(drills.map((d) => [d.id, d]))
-export function exercise(d: Drill, seed: number): Exercise {
-  if (d.deck === decks[0]) {
-    const lesson = lessonMap.get(d.lessonId)!
-    return { ...d, ...lesson.recall }
-  }
-  if (d.deck === decks[1]) {
-    const { prompt, solution, unit, places, answer } = skills
-      .find((s) => s.id === d.id)!
-      .build(seed % 20)
-    return { ...d, prompt, solution, unit, places, values: [answer] }
-  }
-  const { units } = intervals.find((s) => s.id === d.id)!
-  const [unit, low, end] = units[seed % units.length]
-  const sign = typeof end === 'string' ? end : undefined
-  const values = typeof end === 'number' ? [low, end] : [low]
-  const prompt =
-    'Recall the ASCP MLS exam ' +
-    (sign === '=' ? 'value' : sign ? 'cutoff' : 'interval') +
-    ' for this measurement.'
-  const solution =
-    units.map(formatInterval).join('   ·   ') +
-    '. Use this exam target only for study. Clinical limits may differ.'
-  return { ...d, unit, sign, values, prompt, solution }
+export const drills: Drill[] = []
+export const drillById = new Map<string, Drill>()
+export const knownDrills = new Set([
+  ...previous.drills.map((d) => d.id),
+  ...Array.from(topicIndex.keys(), (id) => 'concept-' + id),
+])
+function registerRecall({ id: lessonId, area, title }: Topic) {
+  const id = 'concept-' + lessonId
+  if (drillById.has(id)) return
+  const drill: Drill = { id, area, title, lessonId, deck: decks[0] }
+  drills.push(drill)
+  drillById.set(id, drill)
+}
+export function refreshRecall() {
+  drills.length = 0
+  drillById.clear()
+  for (const lesson of lessons) if (lesson.recall) registerRecall(lesson)
+}
+refreshRecall()
+export function exercise(d: Drill): Exercise {
+  const recall = lessonMap.get(d.lessonId)?.recall
+  if (d.deck !== decks[0] || !drillById.has(d.id) || !recall) throw Error('Unavailable exercise')
+  return { ...d, ...recall }
 }
 export function matchesAnswer(values: number[], inputs: string[]) {
   return (
@@ -107,5 +93,5 @@ export function startDrills(pool: Drill[], size: number, log: DrillAttempt[] | u
     areaCounts.set(next.area, current(next) + 1)
     sorted.splice(sorted.indexOf(next), 1)
   }
-  return chosen.map((d) => exercise(d, Math.floor(Math.random() * 20)))
+  return chosen.map((d) => exercise(d))
 }

@@ -1,0 +1,2388 @@
+[
+  {
+    "id": "volume-chem-optical-components",
+    "area": "Chemistry",
+    "group": "Light and separation",
+    "title": "Light sources, bandpass and detectors",
+    "objective": "Follow light from a lamp to a detector and use a transmission peak to compare wavelength resolution.",
+    "sections": [
+      {
+        "title": "What the source supplies",
+        "body": "A tungsten filament is a common source of visible light. Much of the lamp’s energy falls in the near infrared. The lamp supplies a range of wavelengths, and the instrument selects a narrower band from that range."
+      },
+      {
+        "title": "Which wavelengths pass?",
+        "body": "A monochromator isolates a narrow band of wavelengths. Its transmission curve has a peak. The width of that peak at half its maximum height is the bandpass, expressed in wavelength units such as nanometers (nm)."
+      },
+      {
+        "title": "Why peak width matters",
+        "body": "Two bands can have the same central wavelength and different widths. The narrower band helps distinguish nearby wavelengths. The width is measured at half of each peak’s own maximum, even if the peaks have different heights."
+      },
+      {
+        "title": "What the detector contributes",
+        "body": "A photomultiplier tube converts incoming light into an electrical signal and amplifies it through a cascade of electrons. A photodiode array uses a row of light-sensitive elements to record different parts of a spectrum."
+      }
+    ],
+    "example": {
+      "prompt": "A transmission peak reaches 80%. At 40% transmission its two edges fall at 474 and 482 nm. What is its bandpass?",
+      "solution": "Half of 80% is 40%, so the given edges identify the width. The bandpass is 482 − 474 = 8 nm."
+    },
+    "walkthrough": {
+      "prompt": "Two peaks share a center at 510 nm. Their half-height edges are 507 and 513 nm for A and 505 and 515 nm for B. Which gives finer wavelength resolution?",
+      "steps": [
+        "For A, the distance across the peak at half height is 513 − 507 = 6 nm.",
+        "For B, the same calculation gives 515 − 505 = 10 nm.",
+        "A passes the narrower band. The identical centers tell us where the bands lie, while their widths distinguish the resolution."
+      ]
+    },
+    "recall": {
+      "prompt": "What feature helps a photomultiplier register a weak flash?",
+      "solution": "A small initial release of electrons triggers further electron emission inside the tube, amplifying the signal."
+    },
+    "sources": [
+      "Bishop et al., Clinical Chemistry: Principles, Techniques, and Correlations, 8th ed. · PDF p. 316",
+      "Bishop et al., Clinical Chemistry: Principles, Techniques, and Correlations, 8th ed. · PDF p. 319",
+      "Harr, Medical Laboratory Science Review, 4th ed. · PDF p. 193",
+      "Success! in Clinical Laboratory Science, 4th ed., chapter 1 · PDF pp. 95, 145, 146"
+    ],
+    "requires": [
+      "e21fb768b0e82add77719e626c8d795693d3311f443f2d26a0f20ce47ba50ddc",
+      "4c3aaffed99a66785a0fb1f808c200079749d7a80e68926616f279dc01cc8c8a",
+      "e522308cb86e8be8604173e0715f5fc373aa8654f64d84a02da5a3e7ed53566c"
+    ]
+  },
+  {
+    "id": "volume-chem-fluorescence",
+    "area": "Chemistry",
+    "group": "Light and separation",
+    "title": "Excitation, emission and fluorescence polarization",
+    "objective": "Explain why a fluorometer selects light twice and how molecular rotation changes the polarization of emitted light.",
+    "sections": [
+      {
+        "title": "Two wavelengths to consider",
+        "body": "A fluorescent molecule absorbs light that excites it, then emits light. In ordinary fluorescence the emitted light has a longer wavelength than the light that supplied the excitation. A molecule’s emission spectrum helps distinguish its signal."
+      },
+      {
+        "title": "How the instrument selects light",
+        "body": "In a fluorometer with two monochromators, the first selects the light that reaches the molecule. The second selects a band of the light leaving it. These two selections help separate the fluorescence signal from other light."
+      },
+      {
+        "title": "Why the detector looks sideways",
+        "body": "The excitation beam travels ahead, while the molecule can emit light in many directions. A detector viewing the beam at a right angle can receive fluorescence while avoiding the direct beam. The selected emission band further limits which wavelengths reach it."
+      },
+      {
+        "title": "What rotation changes",
+        "body": "Plane-polarized light excites a fluorescent label. A small, free label can rotate substantially before emission, reducing polarization. When attached to a larger, slower-moving complex, the label retains more of the original polarization."
+      }
+    ],
+    "example": {
+      "prompt": "A molecule absorbs light near 410 nm and emits near 465 nm. Which band belongs to the second monochromator?",
+      "solution": "The second monochromator selects emission, so its band is near 465 nm. The shorter wavelength identifies the incoming light in this example."
+    },
+    "walkthrough": {
+      "prompt": "The same fluorescent label is studied free and attached to a large molecule. Why would the attached label show greater polarization?",
+      "steps": [
+        "Both forms receive light polarized in the same plane.",
+        "The small free label can change orientation rapidly in the interval between absorption and emission.",
+        "The larger complex rotates more slowly. More of the original orientation remains evident in its emitted light."
+      ]
+    },
+    "recall": {
+      "prompt": "Why can a detector outside the direct beam still register light?",
+      "solution": "The excited molecules emit in many directions, including toward the side of the beam."
+    },
+    "sources": [
+      "Bishop et al., Clinical Chemistry: Principles, Techniques, and Correlations, 8th ed. · PDF p. 327",
+      "Bishop et al., Clinical Chemistry: Principles, Techniques, and Correlations, 8th ed. · PDF p. 330",
+      "Bishop et al., Clinical Chemistry: Principles, Techniques, and Correlations, 8th ed. · PDF p. 328",
+      "Harr, Medical Laboratory Science Review, 4th ed. · PDF p. 194",
+      "Success! in Clinical Laboratory Science, 4th ed., chapter 1 · PDF pp. 96, 97, 147"
+    ],
+    "requires": [
+      "e19fe4780be66ab970d7f37e3465f7135caf9f44fa9be2fe9ccb2ecbb7f6778d",
+      "c6c4acfd9ab9e5b377b3ebb616c4640d0a460773808f0598fd226df3beb6dc9d",
+      "2120159a7304ad79c5b51955e14ca7b087623a0b50962b732cb9a126888269a0"
+    ]
+  },
+  {
+    "id": "volume-chem-chromatography",
+    "area": "Chemistry",
+    "group": "Light and separation",
+    "title": "Partitioning and retention in chromatography",
+    "objective": "Predict which solute stays longer in a reversed-phase system and distinguish retention time from a distance ratio.",
+    "sections": [
+      {
+        "title": "Two phases share a solute",
+        "body": "The mobile phase carries a mixture past a stationary phase. In partition chromatography a solute distributes between these phases. A solute that spends more time in the stationary phase travels more slowly through the system."
+      },
+      {
+        "title": "Polarity and retention",
+        "body": "In reversed-phase high-performance liquid chromatography (HPLC), the stationary phase is less polar than the mobile phase. With the same conditions, a less polar solute generally spends more time in that stationary phase than a more polar one."
+      },
+      {
+        "title": "What the word isocratic describes",
+        "body": "An isocratic separation keeps the composition of the mobile phase constant. A gradient changes that composition as the separation progresses. Either term describes how the solvent composition behaves over time."
+      },
+      {
+        "title": "Distance compared with time",
+        "body": "In thin-layer chromatography, a thin coating such as silica is the stationary phase. The distance ratio Rf compares how far a solute travels with how far the solvent front travels from the same origin. Retention time in a column is an elapsed time."
+      }
+    ],
+    "example": {
+      "prompt": "On a thin-layer diagram the solvent front lies 72 mm from the origin and a spot lies 45 mm from it. What is Rf?",
+      "solution": "The ratio is 45 ÷ 72 = 0.625. Both distances use millimeters, so their units cancel."
+    },
+    "walkthrough": {
+      "prompt": "An HPLC diagram shows a nonpolar stationary phase and a more polar liquid of constant composition. Of two otherwise similar solutes, P is more polar than Q. Which is likely to emerge later?",
+      "steps": [
+        "The relative polarity of the phases identifies a reversed-phase separation.",
+        "The constant liquid composition also makes the separation isocratic. This describes a different property of the same system.",
+        "Q is less polar and is likely to spend more time in the stationary phase. Its retention time should therefore be longer."
+      ]
+    },
+    "recall": {
+      "prompt": "A spot travels half the distance of the solvent front. What does the value 0.5 describe?",
+      "solution": "It is the dimensionless distance ratio Rf. Calculating it requires two distances measured from the same starting point."
+    },
+    "sources": [
+      "Bishop et al., Clinical Chemistry: Principles, Techniques, and Correlations, 8th ed. · PDF p. 362",
+      "Success! in Clinical Laboratory Science, 4th ed., chapter 1 · PDF pp. 101, 155",
+      "Harr, Medical Laboratory Science Review, 4th ed. · PDF pp. 200, 201"
+    ],
+    "requires": [
+      "dfc37a621a70a53abb0f032a973a42708bb72b5cd29e887d6a18cd41e8744c8e",
+      "168d3384a75d997aa243200057662696db108e02edabad6b08fde0af07bb0d2d",
+      "b7e0f5b6540d2e12ec4ab03cd46c6ae7d26bbd2f727dd0293f0073e2e5136649",
+      "8e7a7453a8fd0f656fe60a006aa9fb6f29a49f65c6b0ea078345268a4654f1a1",
+      "ad78854452c63bf117e7fa559d8919b8766b979ecee1e2de42a2556989982696"
+    ]
+  },
+  {
+    "id": "volume-chem-isoelectric-focusing",
+    "area": "Chemistry",
+    "group": "Light and separation",
+    "title": "Protein charge and isoelectric focusing",
+    "objective": "Use a protein’s isoelectric point to predict its charge, direction of migration and final position in a pH gradient.",
+    "sections": [
+      {
+        "title": "A protein’s net charge",
+        "body": "A protein has groups that can carry positive and negative charges. Their sum changes with pH. At the isoelectric point, abbreviated pI, those charges balance. Charged groups can still be present when their net charge is zero."
+      },
+      {
+        "title": "Which way does it move?",
+        "body": "In an electric field, a protein below its pI has a net positive charge and migrates toward the cathode. Above its pI the charge is negative and migration is toward the anode. These directions describe movement relative to the surrounding liquid."
+      },
+      {
+        "title": "A range of pH values",
+        "body": "In ordinary electrophoresis, charged particles can separate because they move at different speeds. In isoelectric focusing, the pH also varies from one end of the gel to the other. Mixtures of ampholytes can establish this gradient."
+      },
+      {
+        "title": "Where a band forms",
+        "body": "As a protein moves through the gradient, its charge changes. At the position where the local pH equals its pI, its electrically driven migration stops. Even proteins with similar pI values can focus at distinct positions."
+      }
+    ],
+    "example": {
+      "prompt": "One protein has a pI of 6.4. What charge does it carry at pH 5.8 and at pH 7.2?",
+      "solution": "At 5.8 the pH is below its pI, so the protein is net positive. At 7.2 the pH is above its pI, so the same protein is net negative."
+    },
+    "walkthrough": {
+      "prompt": "Two proteins with pI values of 5.9 and 7.1 start in the pH 6.5 region of a focusing gel. Where will each finish?",
+      "steps": [
+        "At pH 6.5 the first protein is above its pI and carries a net negative charge. It moves toward the anode until it reaches pH 5.9.",
+        "At the same starting pH the second protein is below its pI and carries a net positive charge. It moves toward the cathode until it reaches pH 7.1.",
+        "The two positions give separate bands. In each band the local pH balances the charges on that protein."
+      ]
+    },
+    "recall": {
+      "prompt": "Why can a protein at its pI contain charged groups?",
+      "solution": "The positive and negative contributions balance. The overall charge is zero even though individual groups carry charge."
+    },
+    "sources": [
+      "Bishop et al., Clinical Chemistry: Principles, Techniques, and Correlations, 8th ed. · PDF p. 344",
+      "Bishop et al., Clinical Chemistry: Principles, Techniques, and Correlations, 8th ed. · PDF p. 347",
+      "Success! in Clinical Laboratory Science, 4th ed., chapter 1 · PDF pp. 99, 100, 152, 153, 154"
+    ],
+    "requires": [
+      "8a30b86d53cbef60937a531d32be832c206823928ad22a048ed879aedf705439",
+      "80b52299453d8f7761b1e91f3220523d814fd89e38ea6959afe4302d75b10532",
+      "3ff68ea6cccd75254d2ca40881b783d5f24d6c5449878dbe9cf2d0b3cca6d540",
+      "f312afd5055b187d75772b750ea8bbbcb70f1cd755de396ac0004085c4be86ab",
+      "f99bdc00513ded80745f16e112f35464631dca8ff9b0871f84c06fcabad7aa6d"
+    ]
+  },
+  {
+    "id": "volume-chem-enzyme-activity",
+    "area": "Chemistry",
+    "group": "Enzymes and metabolism",
+    "title": "Enzyme activity and competitive inhibition",
+    "objective": "Distinguish reaction rate from equilibrium and interpret half-maximal activity when a substrate competes for an enzyme.",
+    "sections": [
+      {
+        "title": "A faster route to equilibrium",
+        "body": "A substrate can bind at an enzyme’s active site. The enzyme lowers the activation energy for the reaction, so the system can reach equilibrium sooner. With other conditions unchanged, the final balance between reactants and products stays the same."
+      },
+      {
+        "title": "Activity as a rate",
+        "body": "Enzyme activity describes how much substrate an enzyme converts per unit of time under stated conditions. One international unit (IU) corresponds to one micromole per minute. A value in IU per liter expresses that activity per volume."
+      },
+      {
+        "title": "Half the maximum rate",
+        "body": "As substrate concentration increases, a Michaelis–Menten curve approaches a maximum rate called Vmax. The substrate concentration needed for half that rate is called Km. This distinction explains why Vmax has units of rate and Km has units of concentration."
+      },
+      {
+        "title": "Competition at the active site",
+        "body": "A reversible competitive inhibitor and the substrate compete for the same site. In this model, more substrate is needed to reach half of the maximum rate. The apparent Km rises while the limiting Vmax stays the same."
+      }
+    ],
+    "example": {
+      "prompt": "An enzyme converts 18 micromoles of substrate in three minutes at a constant rate. How much activity does this represent?",
+      "solution": "The rate is 18 ÷ 3 = 6 micromoles per minute. This is 6 IU of activity under the stated conditions."
+    },
+    "walkthrough": {
+      "prompt": "Two curves approach the same limiting rate of 90 micromoles per minute. Curve A reaches half that rate at 2 mmol/L of substrate and curve B at 5 mmol/L. Which curve fits added competitive inhibition?",
+      "steps": [
+        "Half the limiting rate is 45 micromoles per minute for both curves.",
+        "The apparent Km values are the concentrations at that rate, 2 mmol/L for A and 5 mmol/L for B.",
+        "Curve B needs more substrate for the same half-maximal rate while retaining the same limit. That pattern fits competitive inhibition."
+      ]
+    },
+    "recall": {
+      "prompt": "If an enzyme makes a reaction faster, what happens to the equilibrium proportions?",
+      "solution": "They stay the same. Lowering the activation barrier changes the time taken to reach equilibrium."
+    },
+    "sources": [
+      "Bishop et al., Clinical Chemistry: Principles, Techniques, and Correlations, 8th ed. · PDF p. 682",
+      "Bishop et al., Clinical Chemistry: Principles, Techniques, and Correlations, 8th ed. · PDF p. 684",
+      "Bishop et al., Clinical Chemistry: Principles, Techniques, and Correlations, 8th ed. · PDF pp. 687–688",
+      "Harr, Medical Laboratory Science Review, 4th ed. · PDF p. 280"
+    ],
+    "requires": [
+      "ce15b6f5e2e40516e4224c0d0a06d8efc52bfdb076a429a97436388c5bf577d4",
+      "a1ad5e3267ca2414f8f943d9129365af962e8bdc021ee6582758c8a3d729b6da",
+      "cf88fbf44efaf5c4e5fc5b60115f92eaea780e93f19e0a11181aa860164be1bd"
+    ]
+  },
+  {
+    "id": "volume-chem-amino-transfer",
+    "area": "Chemistry",
+    "group": "Enzymes and metabolism",
+    "title": "Where the amino group goes in AST and ALT",
+    "objective": "Trace the amino group and the carbon skeleton separately to identify the products of two aminotransferase reactions.",
+    "sections": [
+      {
+        "title": "One transfer, two products",
+        "body": "An aminotransferase transfers an amino group from an amino acid to a keto acid. In the two forward reactions here, α-ketoglutarate accepts the group and becomes glutamate. Pyridoxal phosphate helps carry the group during the transfer."
+      },
+      {
+        "title": "The four-carbon donor",
+        "body": "Aspartate aminotransferase (AST) uses aspartate as the amino donor in this direction. After the transfer, the four-carbon framework of aspartate remains in oxaloacetate. The second product is glutamate."
+      },
+      {
+        "title": "The three-carbon donor",
+        "body": "Alanine aminotransferase (ALT) starts with the three-carbon amino acid alanine. Its carbon framework becomes pyruvate. Both reactions produce glutamate, so the other product distinguishes the two pathways."
+      },
+      {
+        "title": "Current and older names",
+        "body": "AST and ALT identify the amino acid donors. The older names emphasize reaction products. The O in SGOT refers to oxaloacetic acid, linking SGOT to AST. The P in SGPT refers to pyruvic acid, linking SGPT to ALT."
+      }
+    ],
+    "example": {
+      "prompt": "A reaction diagram shows glutamate and an unnamed three-carbon keto acid as products. Which of the two enzymes fits?",
+      "solution": "ALT fits. The three-carbon product is pyruvate, derived from alanine. Glutamate alone would fit either enzyme."
+    },
+    "walkthrough": {
+      "prompt": "An older diagram labels a reaction SGOT. How can the label help you reconstruct the two forward products?",
+      "steps": [
+        "The O in SGOT points to oxaloacetate. The current name is AST.",
+        "Aspartate supplies the four-carbon skeleton that becomes oxaloacetate.",
+        "The amino group passes to α-ketoglutarate, forming glutamate. This accounts for both products."
+      ]
+    },
+    "recall": {
+      "prompt": "Which reactant becomes glutamate in both forward reactions?",
+      "solution": "The acceptor is α-ketoglutarate. Aspartate or alanine provides the amino group."
+    },
+    "sources": [
+      "Bishop et al., Clinical Chemistry: Principles, Techniques, and Correlations, 8th ed. · PDF p. 709",
+      "Bishop et al., Clinical Chemistry: Principles, Techniques, and Correlations, 8th ed. · PDF p. 711",
+      "BOC Study Guide, 7th ed. · PDF pp. 159, 213",
+      "Harr, Medical Laboratory Science Review, 4th ed. · PDF pp. 289, 290"
+    ],
+    "requires": [
+      "70c152aecbb866fddb87eeea6dc978b5bb425a72dc0f7b861c5cb3a53c2ada3a",
+      "a5aed3f2d749918cbe74a96f88518d6c4d18a799ea36cb8052d841308c987f61",
+      "55c307ccdce63b030631b066e2f6fa6de20c1813a6eeea4529f5fe8debbe805a",
+      "b05bce63449489879e8b640e3ac694d8812aacf2ac5cef8bc2acb4992afae1e0",
+      "4fa38631808e4af38f2157e30f80ed64e0d1b9e0b229793e477035ff06729198"
+    ]
+  },
+  {
+    "id": "volume-chem-glycogen",
+    "area": "Chemistry",
+    "group": "Enzymes and metabolism",
+    "title": "Glucose storage and release",
+    "objective": "Explain how muscle and liver use glycogen and distinguish insulin’s effects from glucagon’s during fasting.",
+    "sections": [
+      {
+        "title": "A branched glucose reserve",
+        "body": "Glycogen is a compact, branched carbohydrate made from many glucose units. Liver and skeletal muscle both store it. Building glycogen is called glycogenesis, while breaking it down is called glycogenolysis."
+      },
+      {
+        "title": "Why the tissue matters",
+        "body": "The liver can convert glucose-6-phosphate into free glucose and release it into the blood. Muscle lacks the enzyme glucose-6-phosphatase needed for that step. Muscle glycogen supplies fuel for the muscle itself."
+      },
+      {
+        "title": "When glucose enters storage",
+        "body": "As blood glucose rises, pancreatic beta cells release insulin. In response, muscle and fat cells take up more glucose. Insulin also favors glycogen formation, allowing the liver and muscle to store glucose."
+      },
+      {
+        "title": "When the liver supplies glucose",
+        "body": "Falling glucose during fasting promotes glucagon release from pancreatic alpha cells. Glucagon encourages the liver to break down glycogen. It also promotes gluconeogenesis, the formation of glucose from other starting materials such as lactate."
+      }
+    ],
+    "example": {
+      "prompt": "Two tissues contain glycogen. One can contribute free glucose directly to the circulation from this reserve. Which tissue has that role?",
+      "solution": "The liver has glucose-6-phosphatase and can release free glucose. Skeletal muscle uses the glucose units from its glycogen locally."
+    },
+    "walkthrough": {
+      "prompt": "During a brief fast, the liver releases glucose as its glycogen reserve shrinks. How would glucagon promote that change?",
+      "steps": [
+        "Falling glucose favors glucagon release from pancreatic alpha cells.",
+        "The shrinking reserve points to glycogenolysis because preexisting glycogen is being broken down.",
+        "The liver can release the resulting glucose. Forming new glucose from lactate would be a separate pathway called gluconeogenesis."
+      ]
+    },
+    "recall": {
+      "prompt": "Which two processes can occur together as insulin rises?",
+      "solution": "Muscle can take up more glucose and the liver can store more of it as glycogen. Both favor a fall in circulating glucose."
+    },
+    "sources": [
+      "Bishop et al., Clinical Chemistry: Principles, Techniques, and Correlations, 8th ed. · PDF p. 750",
+      "Bishop et al., Clinical Chemistry: Principles, Techniques, and Correlations, 8th ed. · PDF p. 752",
+      "Success! in Clinical Laboratory Science, 4th ed., chapter 1 · PDF pp. 110, 112, 172, 174",
+      "Harr, Medical Laboratory Science Review, 4th ed. · PDF p. 222"
+    ],
+    "requires": [
+      "1e1b0f7d2636d7d42b9b7335d2141a6ec430294b9ff698a96a6dff16b8ded31e",
+      "bfbee8e2a07e3dde3bd32b6008d230b333bb29989e3cfddb5c12b7c89abfc417",
+      "53b23d0df6e0455f5baf6ff82d5f6f67f2aef9c5a9b98300078e3acc5606ddc9"
+    ]
+  },
+  {
+    "id": "volume-chem-lipoprotein-transport",
+    "area": "Chemistry",
+    "group": "Enzymes and metabolism",
+    "title": "How lipoproteins carry fat and cholesterol",
+    "objective": "Distinguish lipoproteins by where they originate, what they carry and the direction of transport.",
+    "sections": [
+      {
+        "title": "Triglycerides from the intestine",
+        "body": "After a meal, intestinal cells package dietary fat into chylomicrons. These particles are rich in triglycerides and pass through lymph before entering blood. Large numbers of chylomicrons can give plasma a cloudy appearance."
+      },
+      {
+        "title": "Triglycerides from the liver",
+        "body": "The liver packages triglycerides into very-low-density lipoprotein (VLDL). Chylomicrons and VLDL both carry substantial triglyceride. Their sites of origin help distinguish them. VLDL also corresponds to the pre-beta fraction in lipoprotein electrophoresis."
+      },
+      {
+        "title": "How LDL forms",
+        "body": "As VLDL loses triglyceride, it becomes a denser remnant called intermediate-density lipoprotein (IDL). The liver takes up some remnants. Others undergo further changes and become low-density lipoprotein (LDL), a major carrier of plasma cholesterol."
+      },
+      {
+        "title": "The direction of cholesterol transport",
+        "body": "LDL delivers cholesterol to peripheral cells. High-density lipoprotein (HDL) participates in reverse cholesterol transport by taking up cholesterol from peripheral tissues. Direction helps distinguish the particles when both descriptions mention cholesterol."
+      }
+    ],
+    "example": {
+      "prompt": "A diagram shows a triglyceride-rich particle moving from intestinal cells through lymph. Why does the route identify it more clearly than its contents?",
+      "solution": "The intestinal origin and lymphatic route identify a chylomicron. VLDL is also rich in triglycerides but comes from the liver."
+    },
+    "walkthrough": {
+      "prompt": "A liver-derived particle loses triglyceride in the circulation and ultimately delivers cholesterol to peripheral cells. Which three labels belong along this route?",
+      "steps": [
+        "The triglyceride-rich particle released by the liver is VLDL.",
+        "Loss of triglyceride leaves a denser IDL remnant. Some remnants return to the liver at this point.",
+        "On the route described, further change produces LDL, which delivers cholesterol to cells."
+      ]
+    },
+    "recall": {
+      "prompt": "Which particle takes up cholesterol from peripheral tissues during reverse transport?",
+      "solution": "HDL participates in this step. The direction is away from the peripheral tissue."
+    },
+    "sources": [
+      "Bishop et al., Clinical Chemistry: Principles, Techniques, and Correlations, 8th ed. · PDF pp. 806–808",
+      "Success! in Clinical Laboratory Science, 4th ed., chapter 1 · PDF pp. 114, 115, 178, 179",
+      "Harr, Medical Laboratory Science Review, 4th ed. · PDF p. 272",
+      "BOC Study Guide, 7th ed. · PDF pp. 147, 208"
+    ],
+    "requires": [
+      "304f5a630c228c39ae7ac7d5174b97c219aee46339364e2fec9e724e0dcbe482",
+      "c2e5e869f290415a6fde36b565f86189c087bc1890ce32e3b6ab58977fd2268d",
+      "fe4b61311168ba95b934216fd45ca240bcbf52ef0d26ae66b28d0455da12c216",
+      "59b9bc87dc0f1afaef4578a210980fbea5da0e8861ecc41486db31d6de24b4c5"
+    ]
+  },
+  {
+    "id": "volume-chem-bilirubin",
+    "area": "Chemistry",
+    "group": "Enzymes and metabolism",
+    "title": "From heme to bilirubin",
+    "objective": "Trace the pigment formed during red cell turnover and explain how albumin binding differs from conjugation.",
+    "sections": [
+      {
+        "title": "Where the pigment comes from",
+        "body": "Cells in the spleen help remove aging red cells. As hemoglobin breaks down, the body can reuse amino acids from globin and recover the iron. The remaining heme structure gives rise to a pigment."
+      },
+      {
+        "title": "The step before bilirubin",
+        "body": "Opening the heme ring leads to biliverdin. Reduction of biliverdin produces bilirubin. Heme therefore identifies the origin of the pigment, while biliverdin identifies the step immediately before bilirubin forms."
+      },
+      {
+        "title": "How bilirubin travels",
+        "body": "Newly formed, unconjugated bilirubin dissolves poorly in water. Albumin carries it in plasma to the liver. It leaves albumin before the liver cell modifies it, so it remains unconjugated during this transport step."
+      },
+      {
+        "title": "How the liver changes solubility",
+        "body": "In liver cells, UDP-glucuronosyltransferase attaches glucuronic acid groups to bilirubin. Adding two gives bilirubin diglucuronide. This water-soluble product can enter bile."
+      }
+    ],
+    "example": {
+      "prompt": "A drawing labels bilirubin as conjugated as soon as it binds albumin. What change would make the label accurate?",
+      "solution": "The albumin-bound pigment traveling to the liver is still unconjugated. The label belongs after glucuronic acid has been attached in the liver."
+    },
+    "walkthrough": {
+      "prompt": "A pathway shows three events out of order. How should the formation of biliverdin, transport on albumin and formation of bilirubin diglucuronide be arranged?",
+      "steps": [
+        "Heme breakdown produces biliverdin, which is reduced to bilirubin.",
+        "Albumin carries this poorly water-soluble bilirubin to the liver.",
+        "Liver cells attach glucuronic acid groups. Two such groups give the water-soluble diglucuronide."
+      ]
+    },
+    "recall": {
+      "prompt": "Which pigment is reduced in the step immediately before bilirubin appears?",
+      "solution": "Biliverdin is the immediate precursor. Heme is the earlier source of the pigment."
+    },
+    "sources": [
+      "Bishop et al., Clinical Chemistry: Principles, Techniques, and Correlations, 8th ed. · PDF p. 1273",
+      "BOC Study Guide, 7th ed. · PDF pp. 150, 154, 210",
+      "Success! in Clinical Laboratory Science, 4th ed., chapter 1 · PDF pp. 125, 126, 193, 194, 195"
+    ],
+    "requires": [
+      "228df4153bf5f1c782fd2e22e5eb4821df410dd07cc635dad8b6447df6a46a98",
+      "1da57c1c81f7032f165d0071b49fd9799ae0271064f97b2dbc6c7762f96a76f4",
+      "dcd687432b268ae7b03caa71f254498d49e212c64b27b7878aa9a138f3dd70fc",
+      "de2a6408d8b013f7b98bfb7ee6142479890506edb8bdc4d7be1b1c04496f12bc",
+      "4ae531254a0815d4ad63764825e4ab8aae3d9a82e73b8df3ab7bc67b26d68729"
+    ]
+  },
+  {
+    "id": "volume-chem-iron-transport",
+    "area": "Chemistry",
+    "group": "Enzymes and metabolism",
+    "title": "Iron in transport, storage and use",
+    "objective": "Distinguish the roles of transferrin, ferritin and hemoglobin and calculate the fraction of iron-binding capacity in use.",
+    "sections": [
+      {
+        "title": "The circulating carrier",
+        "body": "Transferrin is a plasma protein that carries iron. It delivers iron to storage sites in the liver and to sites of hemoglobin production in bone marrow. Only a small share of the body’s iron is traveling on transferrin at any one time."
+      },
+      {
+        "title": "Where iron is stored",
+        "body": "Ferritin is the main storage protein for iron. Cells in the liver, spleen and marrow are important storage sites. A smaller amount is stored as hemosiderin. Stored iron can later supply hemoglobin production."
+      },
+      {
+        "title": "Iron in different roles",
+        "body": "Most body iron is in use, especially in hemoglobin. Transferrin carries ferric iron (Fe³⁺), and ferritin stores iron mainly in the ferric form. The iron that binds oxygen in functional hemoglobin is ferrous (Fe²⁺)."
+      },
+      {
+        "title": "Capacity and saturation",
+        "body": "Total iron-binding capacity (TIBC) reflects the capacity of transferrin to carry iron. Transferrin saturation describes the fraction occupied. With serum iron and TIBC in the same units, dividing serum iron by TIBC and multiplying by 100 gives the percentage."
+      }
+    ],
+    "example": {
+      "prompt": "A simplified model has 48 units of circulating iron and capacity for 192 in the same units. What is the saturation?",
+      "solution": "The occupied fraction is 48 ÷ 192 = 0.25. Expressed as a percentage, saturation is 25%."
+    },
+    "walkthrough": {
+      "prompt": "Two models both contain 60 units of circulating iron. Model A has a capacity of 200 and B has a capacity of 300. Why do their saturations differ?",
+      "steps": [
+        "For A, the occupied share is 60 ÷ 200 = 0.30, or 30%.",
+        "For B, it is 60 ÷ 300 = 0.20, or 20%.",
+        "The same quantity of iron occupies a smaller fraction of the larger capacity. The denominator explains the difference."
+      ]
+    },
+    "recall": {
+      "prompt": "Which protein stores iron for future use, and which carries it in plasma?",
+      "solution": "Ferritin stores the iron. Transferrin carries it between tissues through plasma."
+    },
+    "sources": [
+      "Bishop et al., Clinical Chemistry: Principles, Techniques, and Correlations, 8th ed. · PDF p. 570",
+      "Bishop et al., Clinical Chemistry: Principles, Techniques, and Correlations, 8th ed. · PDF pp. 586–587",
+      "BOC Study Guide, 7th ed. · PDF pp. 192, 228",
+      "Harr, Medical Laboratory Science Review, 4th ed. · PDF p. 231",
+      "Success! in Clinical Laboratory Science, 4th ed., chapter 1 · PDF pp. 131, 203"
+    ],
+    "requires": [
+      "e9a04ded57172e1fe1e91ab5f0f4956d0c42400bd93fb7f69fdff966e76e8f41",
+      "6054c9777270fa471adc52ad2bb7522c5fd15390a916537e36ca2250940ad815",
+      "6f213f337f5e594889108bc97aa698fcc95ac926b28681e92598a23876220199"
+    ]
+  },
+  {
+    "id": "volume-chem-steroid-families",
+    "area": "Chemistry",
+    "group": "Hormones and regulation",
+    "title": "Steroid hormones and their precursors",
+    "objective": "Connect cholesterol to steroid families and distinguish a shared starting material from a direct precursor.",
+    "sections": [
+      {
+        "title": "A common starting material",
+        "body": "Cholesterol has 27 carbon atoms and a ring structure shared by steroid hormones. Early in adrenal steroid synthesis, removal of six carbons yields the 21-carbon compound pregnenolone. Further changes lead to different hormone families."
+      },
+      {
+        "title": "Two products of the adrenal cortex",
+        "body": "The outer zone of the cortex produces aldosterone, a mineralocorticoid involved in sodium retention and potassium excretion. The middle zone produces cortisol, a glucocorticoid that helps regulate glucose metabolism. Both are 21-carbon steroids."
+      },
+      {
+        "title": "What carbon count can tell you",
+        "body": "The familiar androgens testosterone and androstenedione have 19 carbons. Estrogens such as estradiol and estrone have 18. A carbon count can narrow the possibilities, but cortisol and aldosterone show why it cannot identify every hormone on its own."
+      },
+      {
+        "title": "Which precursor is closest?",
+        "body": "Testosterone can be converted to estradiol, and androstenedione can be converted to estrone. Cholesterol is an earlier starting material for both pathways. Aldosterone also derives from cholesterol along a separate branch."
+      }
+    ],
+    "example": {
+      "prompt": "A chart identifies a steroid from the outer adrenal cortex that favors sodium retention. Would knowing that it contains 21 carbons be enough to name it?",
+      "solution": "The carbon count also fits cortisol. The outer cortical location and the role in sodium balance together identify aldosterone."
+    },
+    "walkthrough": {
+      "prompt": "An arrow links a 19-carbon androgen to estradiol. How does its label differ from the one at the beginning of steroid synthesis?",
+      "steps": [
+        "The shared starting compound is cholesterol, with 27 carbons.",
+        "The androgen immediately before estradiol in this pathway is testosterone, with 19 carbons.",
+        "Estradiol has 18 carbons. The arrow describes the later conversion from testosterone, whereas cholesterol identifies the earlier common origin."
+      ]
+    },
+    "recall": {
+      "prompt": "How many carbons remain after the first six are removed from cholesterol in the adrenal pathway?",
+      "solution": "The count is 27 − 6 = 21. The resulting compound is pregnenolone."
+    },
+    "sources": [
+      "Bishop et al., Clinical Chemistry: Principles, Techniques, and Correlations, 8th ed. · PDF pp. 1122–1123",
+      "Success! in Clinical Laboratory Science, 4th ed., chapter 1 · PDF pp. 115, 135, 138, 180, 212, 216"
+    ],
+    "requires": [
+      "1a739b6d2f8ac31edcae004bec569c81282833ac137acd0ef36e2bc8501740b4",
+      "7753bed802dc3860caf9279e98b3619da36332604b64a5e6f9f4bf633c8aa3bc",
+      "c8ea457487dccaeb89f58ca50e30505b4a4f4afe9836ec327ebe5af08094fee3"
+    ]
+  },
+  {
+    "id": "volume-chem-thyroid-hormones",
+    "area": "Chemistry",
+    "group": "Hormones and regulation",
+    "title": "Thyroid signals, hormone forms and binding",
+    "objective": "Trace the signals to the thyroid and distinguish the amount of a hormone in circulation from its activity.",
+    "sections": [
+      {
+        "title": "The signals that reach the thyroid",
+        "body": "The hypothalamus releases thyrotropin-releasing hormone (TRH). TRH stimulates the anterior pituitary to release thyroid-stimulating hormone (TSH). TSH then stimulates the thyroid gland to produce and release thyroid hormones."
+      },
+      {
+        "title": "What the thyroid releases",
+        "body": "The thyroid releases more thyroxine (T4) than triiodothyronine (T3). Their names reflect four and three iodine atoms, respectively. T3 has greater biological activity per molecule, so the most abundant form and the more potent form differ."
+      },
+      {
+        "title": "One iodine removed in two ways",
+        "body": "Tissues outside the thyroid can remove one iodine atom from T4. Removing it from the outer ring produces T3. Removing it from the inner ring produces reverse T3, a metabolically inactive form with the same iodine count as T3."
+      },
+      {
+        "title": "Bound and free hormone",
+        "body": "Most circulating thyroid hormone travels on proteins. One major carrier is thyroxine-binding globulin (TBG). Total hormone includes both the bound and free portions. An increase in TBG can raise the bound amount and the total while the free portion stays similar."
+      }
+    ],
+    "example": {
+      "prompt": "Two molecules derived from T4 each contain three iodine atoms. Why could their activities differ?",
+      "solution": "The iodine positions matter. Removal from different rings gives either active T3 or inactive reverse T3. Counting the remaining iodine atoms alone cannot distinguish them."
+    },
+    "walkthrough": {
+      "prompt": "In a simplified model, a rise in TBG is accompanied by a larger bound T4 pool and the same free T4 pool. What happens to total T4?",
+      "steps": [
+        "Total T4 is the sum of the bound and free portions.",
+        "In this model the bound part increases and the free part stays fixed.",
+        "Their sum increases. A higher total can therefore reflect increased binding even with no change in the free portion."
+      ]
+    },
+    "recall": {
+      "prompt": "Which gland sends TSH to the thyroid, and which signal stimulates that gland?",
+      "solution": "The anterior pituitary releases TSH in response to TRH from the hypothalamus."
+    },
+    "sources": [
+      "Bishop et al., Clinical Chemistry: Principles, Techniques, and Correlations, 8th ed. · PDF pp. 1204–1207",
+      "Success! in Clinical Laboratory Science, 4th ed., chapter 1 · PDF pp. 135, 139, 212, 218, 219",
+      "BOC Study Guide, 7th ed. · PDF pp. 195, 230",
+      "Harr, Medical Laboratory Science Review, 4th ed. · PDF p. 308"
+    ],
+    "requires": [
+      "23f716f1da94db75c3bb353100991a8f0c90b6c644f96137b84bc25a8e637b89",
+      "029a30ecb80f8d8a6a20c86077dc40a082dcf89176cc8922616902f30b17473b",
+      "3af445e2a1ecdd1bf175af42019f027c1b11b7e84a6013aa9dd54acbfce389f7",
+      "93fb15894e8e4df1d9d388c9f2f1ee996b0b861ff856fee4a8b18d3c22555a91",
+      "3b66417ef00700f6d7686b49661c6d0f9b5fc8a7079148dec7d1c5d12ef04286"
+    ]
+  },
+  {
+    "id": "volume-heme-marrow-and-lineages",
+    "area": "Hematology",
+    "group": "Blood cell development",
+    "title": "Where blood cells develop",
+    "objective": "Distinguish a blood cell’s family from the place where it develops, and explain how the main site of blood formation changes with age.",
+    "sections": [
+      {
+        "title": "Two ways to describe a developing cell",
+        "body": "Hematopoiesis means the production of blood cells. A hematopoietic stem cell can give rise to both myeloid and lymphoid descendants. Those terms describe a cell’s lineage. A location such as the liver or bone marrow answers a separate question about where the cell developed."
+      },
+      {
+        "title": "A change of site before birth",
+        "body": "The liver becomes a major site of blood formation early in fetal life. The spleen also contributes. Bone marrow takes the lead later in gestation, so a description of normal blood formation needs a point in development as well as an organ."
+      },
+      {
+        "title": "The marrow environment",
+        "body": "Developing cells occupy cords of tissue alongside the marrow’s blood channels, called sinusoids. Surrounding stromal cells help support the developing cells and provide signals for growth. A mature cell can cross the sinus wall to enter circulating blood."
+      },
+      {
+        "title": "Formation outside marrow",
+        "body": "Medullary refers to the marrow cavity. If the adult liver or spleen resumes making red cell precursors, that production is extramedullary. The older term myeloid metaplasia can refer to this change of site. Ordinary lymphocyte development outside the marrow is a distinct case."
+      }
+    ],
+    "example": {
+      "prompt": "A diagram shows developing red cells in the liver twice, once during fetal life and again in an adult. Why label the scenes differently?",
+      "solution": "The fetal liver normally contributes to blood formation. Production of the same cell line in an adult liver represents extramedullary hematopoiesis. The lineage stays the same while the developmental context changes."
+    },
+    "walkthrough": {
+      "prompt": "A cell belongs to the myeloid lineage and develops in a cord beside a marrow sinusoid. What do those two details tell you?",
+      "steps": [
+        "Use myeloid to identify one family of descendants available to the stem cell.",
+        "Locate the cord in marrow tissue outside the channel that carries blood.",
+        "Describe the site as medullary. Entry into the sinusoid is a later change in location."
+      ]
+    },
+    "recall": {
+      "prompt": "Why can a description of lineage alone leave the site of production uncertain?",
+      "solution": "Lineage records ancestry. The organs that support blood formation change during development, and some can resume production later."
+    },
+    "sources": [
+      "Success! in Clinical Laboratory Science, 4th ed., chapter 2 · PDF pp. 61, 83, 96, 97, 132",
+      "BOC Study Guide, 7th ed. · PDF pp. 331, 389"
+    ],
+    "requires": [
+      "7e55326abf12eb0d7e1cd602f24ce074998e07d5356b13686f2c7dc192d9f71b",
+      "257c358b5ca2af7f6f00a7e4c47cf0d449603fb067f30a5b41223b95114f9094",
+      "87865648520b89f0b2c498a84332b7f14d7d7552cbaab3d76e196c235c57b8be",
+      "2528e2821ef72991a89f5fce7c3362d1bb08995dddef4516435eff7de6253de1"
+    ]
+  },
+  {
+    "id": "volume-heme-granulocyte-maturation",
+    "area": "Hematology",
+    "group": "Blood cell development",
+    "title": "Granules and nuclear maturation",
+    "objective": "Relate the granules in a developing granulocyte to the appearance of its nucleus and its ability to divide.",
+    "sections": [
+      {
+        "title": "Two changes to follow",
+        "body": "As granulocytes mature, their nuclear chromatin becomes more condensed and their nucleoli become less conspicuous. The nucleus generally occupies less of the cell relative to the cytoplasm. Granules in that cytoplasm provide a second way to follow development."
+      },
+      {
+        "title": "The first granules",
+        "body": "Promyelocytes develop primary granules, also called azurophilic granules. These granules occur across the granulocyte lines. In the neutrophil lineage, the enzymes they contain include myeloperoxidase, lysozyme and acid phosphatase."
+      },
+      {
+        "title": "A second population",
+        "body": "At the myelocyte stage, specific granules begin to appear. Their features distinguish the neutrophil, eosinophil and basophil lines. A neutrophilic myelocyte can contain both primary granules and newer specific granules, which include lactoferrin."
+      },
+      {
+        "title": "The limit of cell division",
+        "body": "The myelocyte can still divide. The next stage, the metamyelocyte, continues to mature after leaving the dividing pool. Development of specific granules and loss of the ability to divide are therefore separate milestones."
+      }
+    ],
+    "example": {
+      "prompt": "A developing neutrophil has just begun making specific granules. Would the presence of older granules contradict that description?",
+      "solution": "Both populations can coexist. The cell acquired primary granules earlier and retains them as its specific granules appear."
+    },
+    "walkthrough": {
+      "prompt": "Place the first primary granules, the appearance of specific granules and entry into the nondividing pool on a single timeline.",
+      "steps": [
+        "Begin with the promyelocyte, when primary granules become apparent.",
+        "Move to the myelocyte, where specific granules appear while division remains possible.",
+        "Place the metamyelocyte next, in the nondividing part of the sequence."
+      ]
+    },
+    "recall": {
+      "prompt": "How do myeloperoxidase and lactoferrin illustrate two stages of neutrophil development?",
+      "solution": "Myeloperoxidase belongs to the earlier primary granules. Lactoferrin is associated with the specific granules that appear later."
+    },
+    "sources": [
+      "Success! in Clinical Laboratory Science, 4th ed., chapter 2 · PDF pp. 62, 76, 77, 98, 120",
+      "Harr, Medical Laboratory Science Review, 4th ed. · PDF p. 35"
+    ],
+    "requires": [
+      "31bbaa607cf50b27a6546c9c4bf43c179ee950b927c9a4dd030c98e998242abf",
+      "86abbd4fcc4842128eaa7988464dc3503d781b12933a4ff6d0120c8484c20228",
+      "3c2ffc913fc95a80ca2c71956dcac3d07c7baab5087cdb39342eb78a8b2f256f",
+      "1874375914f57e3b63df98d6ab32ba51b3e62bdf286673e07fbe74845903f16b"
+    ]
+  },
+  {
+    "id": "volume-heme-red-cell-appearance",
+    "area": "Hematology",
+    "group": "Red cells",
+    "title": "Size, shape and central pallor",
+    "objective": "Choose precise words for differences among red cells and relate a spherical cell’s appearance to its membrane area.",
+    "sections": [
+      {
+        "title": "Separate the observations",
+        "body": "Imagine tracing the outlines of several red cells. You can compare how large they look, whether their outlines differ and how much lighter their centers appear. Each observation answers a different question. Different diameters alone tell you little about shape or color."
+      },
+      {
+        "title": "Size and shape across a group",
+        "body": "Anisocytosis describes a spread of cell sizes. Poikilocytosis describes variation in cell shape. A collection of round cells can vary widely in diameter. A second collection can have similar diameters and a mixture of smooth and irregular outlines."
+      },
+      {
+        "title": "The pale center",
+        "body": "Central pallor is the lighter area in the middle of a red cell. An unusually broad pale center is described as hypochromia. A bluish cast is another property altogether. Polychromasia describes that color difference in young red cells."
+      },
+      {
+        "title": "A sphere changes the view",
+        "body": "A red cell that loses membrane has less surface area for the volume it encloses. A spherocyte looks compact and dense, with little or no central pallor. This combination illustrates why a smaller apparent diameter alone gives an incomplete description."
+      }
+    ],
+    "example": {
+      "prompt": "Two drawings show smooth round red cells. The second drawing includes a much wider range of diameters. Which feature has changed?",
+      "solution": "The change concerns size, so anisocytosis fits the second group. The description supplies no change in cell outlines."
+    },
+    "walkthrough": {
+      "prompt": "One cell has a broad pale center. A second cell looks small, dense and spherical. How would you describe the difference?",
+      "steps": [
+        "Focus first on the area of pallor. The first cell has more of it than expected.",
+        "Use hypochromia for the first appearance. The second cell lacks the usual pale center.",
+        "Relate the second appearance to a spherocyte, whose membrane area is reduced relative to its volume."
+      ]
+    },
+    "recall": {
+      "prompt": "Can a group show poikilocytosis even when its members have similar diameters?",
+      "solution": "Yes. A mixture of outlines is enough to describe variation in shape."
+    },
+    "sources": [
+      "Harr, Medical Laboratory Science Review, 4th ed. · PDF p. 20",
+      "Success! in Clinical Laboratory Science, 4th ed., chapter 2 · PDF pp. 63, 100"
+    ],
+    "requires": [
+      "ee3e5aa74673075be7cb13f6cfaba2374ab205346d3948e4ed29aff024ad521c",
+      "bf21a8bfa3552f32b1b984c6c84d7a7e4312721c031d2d0df92182195eb336fd",
+      "9dc493aab0a8ac0f4e7a400cc00799e2ae04fde5bb05a116d02db8947f15bc46"
+    ]
+  },
+  {
+    "id": "volume-heme-erythropoietin-and-output",
+    "area": "Hematology",
+    "group": "Red cells",
+    "title": "How the marrow increases red cell output",
+    "objective": "Connect a change in tissue oxygen supply to a kidney signal, a change in marrow precursors and the appearance of young red cells.",
+    "sections": [
+      {
+        "title": "The oxygen signal",
+        "body": "A decrease in oxygen available to tissues can prompt the kidneys to release more erythropoietin, usually abbreviated EPO. The kidneys provide the hormonal signal. The bone marrow supplies the developing cells that respond to it."
+      },
+      {
+        "title": "An early point of action",
+        "body": "An erythroid progenitor has already committed to the red cell lineage. One such progenitor, called CFU-E, carries receptors for EPO. Its response to EPO supports development toward a recognizable early red cell precursor."
+      },
+      {
+        "title": "What expands in marrow",
+        "body": "With stronger stimulation, the marrow can contain more erythroid precursors. This expansion is called erythroid hyperplasia. If the number of myeloid precursors stays the same, an increase in erythroid precursors lowers the myeloid-to-erythroid ratio."
+      },
+      {
+        "title": "What appears in circulation",
+        "body": "A reticulocyte is a young red cell that has already lost its nucleus. Young cells can have a bluish cast, giving the red cell population a range of colors called polychromasia. More of these cells in circulation can reflect increased marrow output."
+      }
+    ],
+    "example": {
+      "prompt": "In an illustration of marrow, the myeloid count stays at 60 while the erythroid count rises from 20 to 30. How does the ratio change?",
+      "solution": "The myeloid-to-erythroid ratio falls from 60 ÷ 20, or 3 to 1, to 60 ÷ 30, or 2 to 1. All of the change comes from the larger erythroid population."
+    },
+    "walkthrough": {
+      "prompt": "How can a decrease in tissue oxygen be linked to a larger population of young red cells?",
+      "steps": [
+        "First locate the signal. The kidneys can increase their release of EPO.",
+        "Follow that signal to cells with EPO receptors in the marrow’s erythroid lineage.",
+        "Distinguish the response inside marrow from the later release of young red cells into circulation."
+      ]
+    },
+    "recall": {
+      "prompt": "Does a young red cell have to contain a nucleus?",
+      "solution": "No. The reticulocyte stage comes after the nucleus is lost and before the red cell is fully mature."
+    },
+    "sources": [
+      "Success! in Clinical Laboratory Science, 4th ed., chapter 2 · PDF pp. 63, 64, 101, 102",
+      "BOC Study Guide, 7th ed. · PDF pp. 373, 411"
+    ],
+    "requires": [
+      "55294328f6091263603f86fa64de685c0e8ca88a283057ab67631c85ddab1569",
+      "3253620cd567f09d159d2716e61207a7aa3901ead13b80a3b20849ca8b1d189e",
+      "5f358c8c26bcaa7af75a256ece21b0ea594fb04db8759d520bfcec7d8f92c789"
+    ]
+  },
+  {
+    "id": "volume-heme-red-cell-inclusions",
+    "area": "Hematology",
+    "group": "Red cells",
+    "title": "Iron inclusions and splenic pitting",
+    "objective": "Distinguish a cell name from the inclusion it contains and explain how the spleen can remove material while preserving a cell.",
+    "sections": [
+      {
+        "title": "A cell and its contents",
+        "body": "A mature red cell containing detectable iron granules is a siderocyte. The name describes the entire red cell. The iron is a feature of the material inside it, and a separate term can describe the appearance of that material."
+      },
+      {
+        "title": "Small clusters of iron",
+        "body": "Pappenheimer bodies are small iron-containing granules that can form irregular groups near the edge of a red cell. Describing the granules and naming the cell are compatible. One description focuses on the cluster and the other on its host."
+      },
+      {
+        "title": "Why the nucleus matters",
+        "body": "A sideroblast is a nucleated red cell precursor in the marrow that contains iron. In a ring sideroblast, iron accumulates in mitochondria arranged around the nucleus. The ring describes a location within a developing cell, quite different from a cluster near the edge of a mature cell."
+      },
+      {
+        "title": "A role for the spleen",
+        "body": "The spleen can remove an inclusion while leaving the red cell membrane intact. This selective removal is called pitting. It helps explain why material present in a young red cell can disappear while the red cell itself continues to circulate."
+      }
+    ],
+    "example": {
+      "prompt": "A diagram labels a small group of iron granules near the edge of a mature red cell. Where should the labels siderocyte and Pappenheimer bodies point?",
+      "solution": "Point siderocyte toward the whole cell and Pappenheimer bodies toward the cluster. Both terms can describe the same drawing at different scales."
+    },
+    "walkthrough": {
+      "prompt": "What would have to change to turn that drawing into a diagram of a ring sideroblast?",
+      "steps": [
+        "Change the stage from a mature circulating cell to an erythroid precursor in marrow.",
+        "Include the nucleus that the precursor still possesses.",
+        "Place the iron in mitochondria surrounding that nucleus, giving the deposits their ringlike distribution."
+      ]
+    },
+    "recall": {
+      "prompt": "What is preserved when the spleen removes an inclusion by pitting?",
+      "solution": "The red cell remains intact even though it has lost the inclusion."
+    },
+    "sources": [
+      "Success! in Clinical Laboratory Science, 4th ed., chapter 2 · PDF pp. 63, 101",
+      "BOC Study Guide, 7th ed. · PDF pp. 372, 410",
+      "Harr, Medical Laboratory Science Review, 4th ed. · PDF p. 26"
+    ],
+    "requires": [
+      "7d341cee6511bf1c195db8d871a6bb180d9e26c1914d3e95bede38c1c66a3648",
+      "1f71ae1f41af051df1e6b1a9955931aed41949be78721cee3f49e584432d0f33",
+      "dfd5105d2667a850c92617882b56e9b04d20d92cf291adbd7f5cb03752c714ee"
+    ]
+  },
+  {
+    "id": "volume-heme-oxidative-protection",
+    "area": "Hematology",
+    "group": "Red cells",
+    "title": "How red cells protect hemoglobin",
+    "objective": "Explain the connection between glucose metabolism, reduced glutathione and the material in a Heinz body.",
+    "sections": [
+      {
+        "title": "An oxidant and its target",
+        "body": "Hydrogen peroxide can oxidize hemoglobin inside a red cell. A red cell has a defense against that chemical change. Reduced glutathione, abbreviated GSH, helps the cell dispose of peroxide and protects the hemoglobin it contains."
+      },
+      {
+        "title": "Where glucose metabolism fits",
+        "body": "The hexose monophosphate shunt is a branch of glucose metabolism that helps maintain glutathione in its reduced form. Glucose-6-phosphate dehydrogenase, or G6PD, has a role in this pathway. The enzyme and the protective molecule have different jobs."
+      },
+      {
+        "title": "When protection falls short",
+        "body": "A cell with too little G6PD activity can struggle to maintain enough GSH during an oxidative challenge. Hemoglobin left vulnerable to oxidation can lose its normal protein structure. This loss of structure is called denaturation."
+      },
+      {
+        "title": "From protein to inclusion",
+        "body": "Denatured hemoglobin can come out of solution and collect in a Heinz body. The inclusion consists of altered hemoglobin. The reduction in enzyme activity helps explain how that material came to be there."
+      }
+    ],
+    "example": {
+      "prompt": "A drawing places G6PD, GSH and hemoglobin in one red cell. Which label belongs on the protective molecule that helps dispose of peroxide?",
+      "solution": "GSH labels the protective molecule. G6PD helps the cell maintain that protection through glucose metabolism, while hemoglobin is the protein being protected."
+    },
+    "walkthrough": {
+      "prompt": "Why would a reduction in enzyme activity lead to a visible deposit of a different protein?",
+      "steps": [
+        "Connect the enzyme to the supply of reduced glutathione.",
+        "With less protection, oxidants can change hemoglobin and disrupt its structure.",
+        "Altered hemoglobin can precipitate. The resulting deposit reflects the protein that changed."
+      ]
+    },
+    "recall": {
+      "prompt": "How do denaturation and precipitation differ in this example?",
+      "solution": "Denaturation describes a change in hemoglobin’s structure. Precipitation describes the altered protein coming out of solution."
+    },
+    "sources": [
+      "BOC Study Guide, 7th ed. · PDF pp. 332, 385, 390, 420",
+      "Success! in Clinical Laboratory Science, 4th ed., chapter 2 · PDF pp. 70, 112"
+    ],
+    "requires": [
+      "146d8dd650ea2b8f55f0a9abc9bf2586cf555a682d3e88121fb4a74eee5e9589",
+      "9483014b21cc98d93067d4c8e7426b91c0ec79ad2088eb7a309c172989e203dc",
+      "41a2cf5b8e43ea2cb96508bb4c378f7327fd20c5aa3264e05d42d2a092bf6566"
+    ]
+  },
+  {
+    "id": "volume-heme-platelet-structure",
+    "area": "Hematology",
+    "group": "Platelets and coagulation",
+    "title": "A platelet’s surface and interior",
+    "objective": "Connect the megakaryocyte to the contents of a platelet and distinguish storage, support and adhesion.",
+    "sections": [
+      {
+        "title": "A large cell in the marrow",
+        "body": "The megakaryocyte stands out among marrow cells for its size. As it develops, it makes proteins that become part of platelets. One example is von Willebrand factor, abbreviated VWF, which platelets carry inside storage granules."
+      },
+      {
+        "title": "Inside the platelet",
+        "body": "The organelle zone contains several kinds of granules. Alpha granules store VWF. Dense granules and lysosomal granules also belong to this zone. The word granule describes a structure inside the platelet, while VWF identifies one of its contents."
+      },
+      {
+        "title": "Support and contact",
+        "body": "The internal framework of a platelet lies in the region often called the sol-gel zone. The peripheral zone is at the surface, where contact with other structures occurs. The location of a platelet component helps distinguish a structural role from a role in attachment."
+      },
+      {
+        "title": "A protein and its receptor",
+        "body": "A platelet can carry VWF inside and also bind VWF at its surface. Glycoprotein Ib is the VWF-binding part of a surface receptor complex. This interaction supports platelet adhesion, the attachment of a platelet to a surface."
+      }
+    ],
+    "example": {
+      "prompt": "One label in a platelet diagram marks an alpha granule. Another marks glycoprotein Ib. How could both labels be relevant to VWF?",
+      "solution": "The first label points to a storage site for VWF. The second identifies a receptor component that binds VWF at the platelet surface."
+    },
+    "walkthrough": {
+      "prompt": "Place the production, storage and binding of VWF on a diagram containing a megakaryocyte and a platelet.",
+      "steps": [
+        "Mark the developing megakaryocyte as a source of the protein.",
+        "Locate the platelet’s alpha granules in its organelle zone and label them as storage sites.",
+        "Place the VWF receptor on the platelet surface, where it contributes to adhesion."
+      ]
+    },
+    "recall": {
+      "prompt": "Which two platelet regions would you distinguish to explain internal support and surface contact?",
+      "solution": "The sol-gel zone supplies the internal framework. The peripheral zone supports contact and adhesion."
+    },
+    "sources": [
+      "BOC Study Guide, 7th ed. · PDF pp. 331, 359, 390, 403, 424, 452",
+      "Harr, Medical Laboratory Science Review, 4th ed. · PDF p. 65"
+    ],
+    "requires": [
+      "8f2624b87bb735e0d1aad8a406e4b9169603947963118cf1532830e699572a7f",
+      "7373d4ddfdc1dd01ba936104b9b12bc0b871a5a76f6bf2e8592e0929796a6a8e",
+      "81745c1b08da55d75bf8511d3ea2dc9ea7cdb13ae433bf10a9352d911a41b524",
+      "3d16dcac8a61f78b87cd694d735bcb8f4fde755ad76023cfd833d1a355d2ab5c"
+    ]
+  },
+  {
+    "id": "volume-heme-coagulation-surfaces",
+    "area": "Hematology",
+    "group": "Platelets and coagulation",
+    "title": "Where thrombin is generated",
+    "objective": "Use the cell-based model to distinguish the site of initiation from the surface that supports larger amounts of thrombin.",
+    "sections": [
+      {
+        "title": "Two surfaces to keep in view",
+        "body": "The cell-based model of coagulation describes reactions on particular cell surfaces. One surface bears tissue factor. A second belongs to an activated platelet. Each surface brings together a different part of the process that generates thrombin."
+      },
+      {
+        "title": "Initiation at tissue factor",
+        "body": "When blood comes into contact with tissue factor, factor VIIa can bind to it. The resulting complex activates factor X. The active form, Xa, helps generate the first small amount of thrombin. The letter a identifies an activated factor in these names."
+      },
+      {
+        "title": "Amplification by thrombin",
+        "body": "The initial thrombin can activate platelets and the cofactors V and VIII. The activated cofactors are called Va and VIIIa. This is amplification because a small early supply of thrombin helps prepare the conditions for more to be produced."
+      },
+      {
+        "title": "Propagation on platelets",
+        "body": "On the activated platelet surface, Xa works with Va to convert prothrombin into thrombin. This phase supports much greater thrombin production. The thrombin can then act on fibrinogen to generate fibrin."
+      }
+    ],
+    "example": {
+      "prompt": "One sketch shows tissue factor bound to VIIa. A second shows Xa and Va together on a platelet. What distinguishes the two sketches?",
+      "solution": "The first depicts initiation on a tissue factor-bearing cell. The second shows the combination that converts prothrombin to thrombin on the platelet surface."
+    },
+    "walkthrough": {
+      "prompt": "How can thrombin participate in the events that lead to further thrombin formation?",
+      "steps": [
+        "Begin with the small amount produced during initiation.",
+        "Follow its effects on platelets and on cofactors, including the change from V to Va.",
+        "On the platelet surface, Va assists Xa in generating more thrombin from prothrombin."
+      ]
+    },
+    "recall": {
+      "prompt": "Why are Xa and thrombin distinct even though both appear in the same reaction?",
+      "solution": "Xa helps convert the precursor. Thrombin is the active protein formed from prothrombin."
+    },
+    "sources": [
+      "Harr, Medical Laboratory Science Review, 4th ed. · PDF pp. 60, 64",
+      "BOC Study Guide, 7th ed. · PDF pp. 423, 450, 452, 469"
+    ],
+    "requires": [
+      "3226a7ea1754565eb4948c6a4efc5bdd7c8b7834c879d1a459ca295fcc367689",
+      "b809eb732754ef5aa33b4d0360680fa805142f715cce3cd3baa59e48da01a641",
+      "2b3673930bcf531bc7488de48d4676bfa3604602eab563a83887a86daf890919",
+      "2d8055faf910a4b8893115305c7e5227beef4e12b2b4f83ee8d01490a6af06c6"
+    ]
+  },
+  {
+    "id": "volume-heme-fibrin-and-plasmin",
+    "area": "Hematology",
+    "group": "Platelets and coagulation",
+    "title": "Formation and breakdown of fibrin",
+    "objective": "Trace the different roles of fibrinogen, thrombin and plasmin, and explain how free plasmin is limited.",
+    "sections": [
+      {
+        "title": "One protein with two roles",
+        "body": "Fibrinogen is a soluble plasma protein also called factor I. During platelet aggregation, it helps connect platelets through a surface complex called glycoprotein IIb/IIIa. During coagulation, fibrinogen supplies the material from which fibrin is made."
+      },
+      {
+        "title": "Building a stable clot",
+        "body": "Prothrombin is the precursor of thrombin. Once formed, thrombin cleaves fibrinogen to produce fibrin. Factor XIII, in its active form, helps stabilize that fibrin. The protein being changed and the enzyme that changes it therefore have different names."
+      },
+      {
+        "title": "Breaking fibrin into fragments",
+        "body": "Fibrinolysis is the breakdown of fibrin. It involves a second precursor and enzyme pair. Plasminogen gives rise to plasmin, which breaks down fibrin into smaller fragments. Breakdown of stabilized fibrin can produce fragments containing D-dimer."
+      },
+      {
+        "title": "Limiting free plasmin",
+        "body": "Alpha-2 antiplasmin is a protein made by the liver. It inhibits free plasmin in plasma. This control concerns the enzyme responsible for breakdown, whereas factor XIII acts on the material in the clot."
+      }
+    ],
+    "example": {
+      "prompt": "Fibrinogen appears in two drawings, one showing platelets grouped together and one showing fibrin. Why does it belong in both?",
+      "solution": "In the first drawing, fibrinogen helps link platelets. In the second, thrombin changes fibrinogen into the fibrin that forms part of a clot."
+    },
+    "walkthrough": {
+      "prompt": "How could you distinguish the two enzyme precursors in a diagram with arrows leading toward and away from fibrin?",
+      "steps": [
+        "Follow the arrow toward fibrin. The enzyme on this side is thrombin, formed from prothrombin.",
+        "Follow the arrow from fibrin to fragments. This enzyme is plasmin, formed from plasminogen.",
+        "Place alpha-2 antiplasmin beside free plasmin to show where its inhibitory effect belongs."
+      ]
+    },
+    "recall": {
+      "prompt": "Which feature distinguishes stabilization of fibrin from inhibition of free plasmin?",
+      "solution": "Stabilization changes the clot material itself. Inhibition limits the activity of an enzyme that breaks that material down."
+    },
+    "sources": [
+      "Success! in Clinical Laboratory Science, 4th ed., chapter 3 · PDF pp. 27, 41",
+      "BOC Study Guide, 7th ed. · PDF pp. 423, 451",
+      "Harr, Medical Laboratory Science Review, 4th ed. · PDF p. 63"
+    ],
+    "requires": [
+      "f29cac1e3ed1f0e9d78be2fdb985318592006e6a53c112c16c23ad6a445d971b",
+      "9110443c36bd5bcd0572d3585a901228e9790d42b0bc27dc50dcd27b3e135223",
+      "99706163200ccb2bb947c716d241f7df98373b1149d7bc0833d3679d6734c520"
+    ]
+  },
+  {
+    "id": "volume-heme-coagulation-control",
+    "area": "Hematology",
+    "group": "Platelets and coagulation",
+    "title": "How coagulation is limited",
+    "objective": "Distinguish three natural regulators of coagulation by the activated proteins they target.",
+    "sections": [
+      {
+        "title": "Control at more than one point",
+        "body": "Thrombin generation depends on active enzymes and on proteins that help those enzymes work. A cofactor is one of these helpers. The body can limit coagulation by inhibiting an active enzyme or by inactivating a cofactor that supports it."
+      },
+      {
+        "title": "At the tissue factor complex",
+        "body": "Tissue factor pathway inhibitor, or TFPI, acts on factor Xa and the complex formed by tissue factor and VIIa. The name of the inhibitor points to the stage it regulates. Its action limits contributions from the tissue factor pathway."
+      },
+      {
+        "title": "The protein C system",
+        "body": "Activated protein C inactivates Va and VIIIa, two cofactors that support coagulation. Protein S acts as a cofactor for activated protein C. This is an important distinction because a helper can support a process that limits clotting."
+      },
+      {
+        "title": "Antithrombin has several targets",
+        "body": "Antithrombin is a natural inhibitor made in the liver. Its targets include thrombin, also called factor IIa, as well as Xa and IXa. Reduced inhibition can allow clot formation to proceed more readily."
+      }
+    ],
+    "example": {
+      "prompt": "Two diagrams show less activity from the same coagulation complex. One shows inhibited Xa, while the other shows inactivated Va. Why keep the labels separate?",
+      "solution": "Xa is an active enzyme and Va is a cofactor. Controlling either member can reduce the activity of the complex, even though the molecular targets differ."
+    },
+    "walkthrough": {
+      "prompt": "Can the name of a single target always identify the regulator involved?",
+      "steps": [
+        "Start with Xa. Both TFPI and antithrombin can limit its activity.",
+        "Look for a second target. The tissue factor–VIIa complex points toward TFPI, while thrombin points toward antithrombin.",
+        "Compare those examples with Va and VIIIa, the cofactors inactivated by activated protein C."
+      ]
+    },
+    "recall": {
+      "prompt": "Why does the label cofactor tell you little about whether a protein promotes or limits coagulation?",
+      "solution": "A cofactor helps another protein act. Va assists coagulation, while protein S helps activated protein C limit it."
+    },
+    "sources": [
+      "Harr, Medical Laboratory Science Review, 4th ed. · PDF pp. 74, 75, 77, 78"
+    ],
+    "requires": [
+      "30e38713ae1f86e4083b750184015e61e3fbc89e1611f556477cd6b804a767cd",
+      "abc6d18802466bf4bd194902a5ab657da02102cc5352802c9688384dc592fcbc",
+      "b918f12dc500fde4c6d7fda253b9728bc3699711a4145437ac4796959263602a",
+      "50f0c33c27979618057792b4953095ed637247b56583873795d41f71cdb89a48"
+    ]
+  },
+  {
+    "id": "volume-immune-antibody-forms-and-functions",
+    "area": "Immunology",
+    "group": "Antibodies and complement",
+    "title": "Antibody assemblies and their roles",
+    "objective": "Compare the organization of secretory IgA and pentameric IgM with the roles of IgG in the placenta and in complement activation.",
+    "sections": [
+      {
+        "title": "Count whole antibody units",
+        "body": "An antibody unit can be part of a larger assembly. A dimer has two units and a pentamer has five. These numbers count complete immunoglobulin units. To describe how the units are linked, look for a small component called the joining chain, or J chain."
+      },
+      {
+        "title": "Two examples of a joining chain",
+        "body": "In secretory IgA, two antibody units commonly form a dimer containing a J chain. The pentameric form of IgM also contains a J chain. Finding this chain tells you something about the assembly, but you still need the number of units to distinguish these two forms."
+      },
+      {
+        "title": "Recognition by the placenta",
+        "body": "IgG can pass from maternal blood into fetal circulation. Placental cells recognize the Fc portion of IgG during that transfer. This example illustrates how a region of an antibody can determine how another cell handles the molecule."
+      },
+      {
+        "title": "A shared function",
+        "body": "Both IgM and IgG can help initiate the classical complement pathway. IgM is particularly effective in this role. The ability to start this pathway alone therefore leaves two possible classes among the examples here. The form of the molecule or its route of transfer supplies a separate clue."
+      }
+    ],
+    "example": {
+      "prompt": "A drawing shows a J chain joining two antibody units. Would you label the drawing as pentameric IgM?",
+      "solution": "No. A pentamer contains five units. The pair in this drawing fits the dimeric form of secretory IgA."
+    },
+    "walkthrough": {
+      "prompt": "Compare two antibodies that can help activate classical complement. One forms a five-unit assembly and the other crosses the placenta.",
+      "steps": [
+        "Keep both IgG and IgM in view because each can participate in this complement pathway.",
+        "Use the five-unit structure to identify the pentameric form of IgM.",
+        "Use recognition of the Fc region during placental transfer to identify IgG."
+      ]
+    },
+    "recall": {
+      "prompt": "What structural feature is shared by secretory IgA dimers and IgM pentamers?",
+      "solution": "Both can contain a J chain, even though their assemblies differ in size."
+    },
+    "sources": [
+      "Stevens and Miller, Clinical Immunology and Serology, 4th ed. · PDF pp. 88–89",
+      "Harr, Medical Laboratory Science Review, 4th ed. · PDF pp. 96, 97"
+    ],
+    "requires": [
+      "af93f7dcd99cc169b3b44f0fdfbd372538347b224560d64e5bb21f43ef7b5fb6",
+      "518542b341083c397aade7ce07ca7da2eccac3fbdc2aca8006943b15f6b319b5",
+      "bf438cb585d48c91bcbae2fbb835bcc667f7ad1ae79ce8421621f486f0c89341"
+    ]
+  },
+  {
+    "id": "volume-immune-recognition-and-recruitment",
+    "area": "Immunology",
+    "group": "Antibodies and complement",
+    "title": "Recognition and recruitment by complement",
+    "objective": "Distinguish proteins that help a cell recognize a coated surface from signals that direct cell movement.",
+    "sections": [
+      {
+        "title": "Two separate events",
+        "body": "A cell moving toward a signal and a cell binding to a surface are doing different things. Directed movement along a chemical signal is called chemotaxis. A receptor on the cell surface can then help it recognize a molecule attached to another surface."
+      },
+      {
+        "title": "A complement signal for movement",
+        "body": "Activation of complement can release a fragment called C5a. It attracts cells such as neutrophils. The description chemotactic refers to this effect on movement. It identifies one of the ways complement can influence cells at a distance."
+      },
+      {
+        "title": "A complement tag for recognition",
+        "body": "Another complement fragment, C3b, can coat a surface. A macrophage has receptors that recognize C3b. Coating a target in a way that helps a phagocytic cell recognize and take it up is called opsonization."
+      },
+      {
+        "title": "A second way to recognize a surface",
+        "body": "IgG can also help a macrophage recognize a coated target. A receptor on the macrophage binds the antibody’s Fc region. Recognition of IgG and recognition of C3b involve different molecules, even when both interactions help the same cell attach."
+      }
+    ],
+    "example": {
+      "prompt": "A diagram shows a macrophage receptor contacting the Fc portion of a molecule on a surface. Which label belongs on that molecule, C3b or IgG?",
+      "solution": "IgG has an Fc portion. C3b can also mark a surface for recognition, but a complement receptor recognizes that tag."
+    },
+    "walkthrough": {
+      "prompt": "A neutrophil moves toward a signal and a macrophage binds a complement-coated surface. How would you label the two events?",
+      "steps": [
+        "Classify the movement as chemotaxis and use C5a as the signaling example.",
+        "Identify C3b as the example of a complement fragment attached to a surface.",
+        "Locate the receptor for C3b on the macrophage. It explains recognition of the coated surface."
+      ]
+    },
+    "recall": {
+      "prompt": "Why does a drawing of a coated surface tell you little about the signal that attracted a cell?",
+      "solution": "Coating supports recognition after contact. A separate chemical signal can direct movement toward the site."
+    },
+    "sources": [
+      "Stevens and Miller, Clinical Immunology and Serology, 4th ed. · PDF p. 123",
+      "BOC Study Guide, 7th ed. · PDF pp. 659, 673, 697, 704",
+      "Success! in Clinical Laboratory Science, 4th ed., chapter 4 · PDF pp. 50, 61"
+    ],
+    "requires": [
+      "79aaa10b41e4d30f65259ff1adc2f0f73a234ecadcb804e7486ba1d3cd6e1a8d",
+      "cb5303651bb5a1adb8f6126b5925ab771e1d66f19f1eca087d508e4393951919",
+      "fb1f5c37599d988231cffc5bb855d2bb5b8064efa2015f089aa74d79c32e65c0"
+    ]
+  },
+  {
+    "id": "volume-immune-b-cell-fates",
+    "area": "Immunology",
+    "group": "Lymphocytes",
+    "title": "From B cell recognition to antibody secretion",
+    "objective": "Follow the relationship between surface recognition, plasma cells and immune memory.",
+    "sections": [
+      {
+        "title": "Specificity and memory",
+        "body": "An acquired immune response can distinguish particular antigens and retain a memory of earlier encounters. Specificity describes what a response recognizes. Memory describes what persists after the initial encounter. A B cell illustrates both properties."
+      },
+      {
+        "title": "Antibody at the cell surface",
+        "body": "A mature B cell carries immunoglobulin on its surface. This surface form acts as a receptor that can bind a particular antigen. That interaction gives the cell a way to recognize a target before it develops into an antibody-secreting cell."
+      },
+      {
+        "title": "Communication with helper cells",
+        "body": "A B cell can take in material it has bound and present a processed part of it to a helper T cell. Antigen recognition at the surface and presentation to a second cell describe two different interactions within this response."
+      },
+      {
+        "title": "Two possible outcomes",
+        "body": "Some activated B cells become plasma cells that release antibodies. Others become memory B cells, which persist in lymphoid tissue. These outcomes connect a single cell lineage to both current antibody production and lasting immune memory."
+      }
+    ],
+    "example": {
+      "prompt": "One drawing shows immunoglobulin attached to a B cell. A second shows antibodies being released by a plasma cell. How are the drawings related?",
+      "solution": "They show two roles of immunoglobulin in the same lineage. The surface form supports recognition. A plasma cell that develops from a B cell secretes antibodies."
+    },
+    "walkthrough": {
+      "prompt": "How would you explain specificity and memory using a B cell and its descendants?",
+      "steps": [
+        "Begin with the particular antigen recognized by the B cell’s surface receptor.",
+        "Follow one possible outcome to a plasma cell that secretes antibody.",
+        "Follow the other to a memory B cell that persists beyond the first encounter."
+      ]
+    },
+    "recall": {
+      "prompt": "How can a B cell communicate what it has recognized to a helper T cell?",
+      "solution": "It can present a processed portion of the material it bound."
+    },
+    "sources": [
+      "BOC Study Guide, 7th ed. · PDF pp. 658, 659, 697",
+      "Harr, Medical Laboratory Science Review, 4th ed. · PDF p. 94",
+      "Success! in Clinical Laboratory Science, 4th ed., chapter 4 · PDF pp. 49, 61"
+    ],
+    "requires": [
+      "de86d5b78d65c1c48ae3b9bc18dffd7862cc40fce66a06a4b3e2fd0382c8b77c",
+      "31fa3d4f32539f2bc542ae5777ebfaea232f33f4ec4c311573af3ae0e6f02441",
+      "b75b0cd4eb5fb02a20329825f0a091f2e768e40ecc1ba8c8cea0bfbf105b4b1b",
+      "6bba278332e0ae9147807ec15bdae2d9c8bd03f8a3ac1c8839dec8b7f2248377"
+    ]
+  },
+  {
+    "id": "volume-immune-helper-cell-signals",
+    "area": "Immunology",
+    "group": "Lymphocytes",
+    "title": "Helper T cells and soluble signals",
+    "objective": "Identify the cells sending and receiving immune signals, and distinguish a surface marker from a secreted messenger.",
+    "sections": [
+      {
+        "title": "Surface markers identify a cell",
+        "body": "Surface markers help distinguish populations of lymphocytes. Mature helper T cells in peripheral blood typically carry CD3 and CD4, along with CD2. These markers identify features of the cell itself. A list of the signals it releases tells you how it communicates."
+      },
+      {
+        "title": "Soluble signals connect cells",
+        "body": "Cytokines are signaling proteins that help cells communicate. The older term lymphokine describes a soluble mediator released by a lymphocyte. Helper T cells are one source of these signals, which can influence the activity of other immune cells."
+      },
+      {
+        "title": "Signals arriving at a helper T cell",
+        "body": "A macrophage participating in antigen presentation can release interleukin-1 and interleukin-6. These cytokines can contribute to the activation of helper T cells. In this interaction, the macrophage is a source of the signal and the helper T cell is a recipient."
+      },
+      {
+        "title": "Signals leaving a helper T cell",
+        "body": "An activated helper T cell can release signals that stimulate other lymphocytes and monocytes. Influencing cytotoxic T cells is one way it contributes to cell-mediated immunity. A helper cell can coordinate a response even when a different cell carries out the final action."
+      }
+    ],
+    "example": {
+      "prompt": "One label reads CD4 and another reads interleukin-6. Which belongs on the cell surface in a drawing of a helper T cell receiving a macrophage signal?",
+      "solution": "CD4 belongs on the helper T cell. Interleukin-6 represents a soluble signal that can reach it from the macrophage."
+    },
+    "walkthrough": {
+      "prompt": "How can a helper T cell appear at both ends of the arrows in a communication diagram?",
+      "steps": [
+        "Place the macrophage at the start of one arrow and label the signal with an interleukin it can release.",
+        "Place the helper T cell at the receiving end of that arrow.",
+        "Start another arrow at the helper T cell to represent a signal that can stimulate a cytotoxic T cell."
+      ]
+    },
+    "recall": {
+      "prompt": "What information does the term lymphokine provide about a signal?",
+      "solution": "It identifies a soluble mediator by its source, a lymphocyte. The name alone leaves the recipient unspecified."
+    },
+    "sources": [
+      "Harr, Medical Laboratory Science Review, 4th ed. · PDF pp. 95, 99",
+      "Success! in Clinical Laboratory Science, 4th ed., chapter 4 · PDF pp. 49, 50, 61"
+    ],
+    "requires": [
+      "70685af78cf6957586b9f99c847f448b1f916dfcb20365aadc8fa026a423318d",
+      "06933c4e019295f88f95c72c91ee08d98bd9bf11a659e9cb748a18ef79de59c7",
+      "c83017a1b5942424d96171b39deff4e3a00dfe1fc11cbdd74de205e42b564c01",
+      "ca5843ec56c27a2ed5c0e392d8c1ab7387271da507de57da0b8451be3710fdb5"
+    ]
+  },
+  {
+    "id": "volume-blood-antigen-inheritance",
+    "area": "Blood banking",
+    "group": "Inherited antigens",
+    "title": "From an allele to an antigen",
+    "objective": "Distinguish a pair of inherited alleles from the antigen features expressed on a red cell.",
+    "sections": [
+      {
+        "title": "Two copies at one locus",
+        "body": "A locus is a position on a chromosome. At a typical autosomal blood group locus, a person inherits one copy of the gene from each parent. Different versions of that gene are called alleles."
+      },
+      {
+        "title": "A difference in the gene",
+        "body": "Some blood group alleles differ at a single position in DNA. The abbreviation SNP means single nucleotide polymorphism. It describes a difference at that position. The name of the antigen describes a feature that can be expressed on the cell."
+      },
+      {
+        "title": "From genotype to phenotype",
+        "body": "The allele pair is the genotype at that locus. The detectable traits make up the phenotype. When two alleles are codominant, both products can be recognized in a person who carries one copy of each."
+      },
+      {
+        "title": "An antigen can have several features",
+        "body": "An epitope is the part of an antigen that an antibody recognizes. A partial D antigen illustrates why detail matters. Some D epitopes may be present while others are altered or absent."
+      }
+    ],
+    "example": {
+      "prompt": "In a drawing, one allele encodes a circle and the other a square. What would codominant expression look like?",
+      "solution": "The same cell would display both shapes. Each inherited allele contributes a recognizable feature."
+    },
+    "walkthrough": {
+      "prompt": "A diagram labels the two gene copies P and Q. In the image beside it, separate symbols mark their surface products. What does each part tell you?",
+      "steps": [
+        "The letters describe the genotype at a single locus.",
+        "The symbols represent the expressed phenotype. Seeing both products fits codominant expression.",
+        "The diagram does not show the individual epitopes on each product. That would require a more detailed view."
+      ]
+    },
+    "recall": {
+      "prompt": "How can an antigen name and an epitope name describe different levels of detail?",
+      "solution": "The antigen can carry multiple recognizable regions. An epitope identifies a particular region recognized by an antibody."
+    },
+    "sources": [
+      "Harmening, Modern Blood Banking & Transfusion Practices, 7th ed. · PDF pp. 44–45",
+      "Harmening, Modern Blood Banking & Transfusion Practices, 7th ed. · PDF pp. 178–179",
+      "BOC Study Guide, 7th ed. · PDF pp. 28, 59, 99, 122",
+      "Harr, Medical Laboratory Science Review, 4th ed. · PDF p. 148"
+    ],
+    "requires": [
+      "58a867a2a7c273022506e6a0fa5fe3f2591c0aef440c80f9c042b50c886ddb94",
+      "be64f6599007e4e6752c4679ffa04ee25c6938373b5479838a1479eb3194797a",
+      "487ce2f957490d965bc086972b2f56bf9073ba3c75883247fe9a4641a6bf85b1"
+    ]
+  },
+  {
+    "id": "volume-blood-hla",
+    "area": "Blood banking",
+    "group": "Inherited antigens",
+    "title": "HLA haplotypes and antigen classes",
+    "objective": "Explain how HLA alleles are inherited and compare the cellular distribution of the two major antigen classes.",
+    "sections": [
+      {
+        "title": "A set inherited together",
+        "body": "Human leukocyte antigen (HLA) genes lie close together on chromosome 6. The combination of HLA alleles on one copy of that chromosome is a haplotype. A child typically inherits one such combination from each parent."
+      },
+      {
+        "title": "Class I has a broad distribution",
+        "body": "Class I includes the products of HLA-A as well as HLA-B and HLA-C. Most nucleated cells display these molecules. Platelets also carry them, so the absence of a nucleus alone cannot settle a question about class I expression."
+      },
+      {
+        "title": "Class II has a different distribution",
+        "body": "HLA-DP, HLA-DQ and HLA-DR belong to class II. These molecules occur especially on cells that present antigens, including B lymphocytes, monocytes, macrophages and dendritic cells."
+      },
+      {
+        "title": "Why exposure matters",
+        "body": "An HLA molecule can itself be recognized as foreign. Exposure during pregnancy, transfusion or transplantation can stimulate HLA antibodies. This acquired immune response is separate from the HLA alleles a person inherits."
+      }
+    ],
+    "example": {
+      "prompt": "A family diagram groups an HLA-A allele and an HLA-DR allele on the same chromosome. Can they belong to one haplotype?",
+      "solution": "Yes. Their location on one chromosome connects them in the inheritance diagram. The products still belong to different HLA classes."
+    },
+    "walkthrough": {
+      "prompt": "A drawing shows class I markers on a platelet and both classes on a B lymphocyte. Does that distribution make sense?",
+      "steps": [
+        "Class I markers occur on platelets as well as on most nucleated cells.",
+        "A B lymphocyte belongs to the group of cells that also displays class II molecules.",
+        "The symbols describe expression on each cell. They give no information about which chromosome came from which parent."
+      ]
+    },
+    "recall": {
+      "prompt": "What is the difference between an HLA haplotype and an HLA class?",
+      "solution": "A haplotype groups alleles by inheritance on one chromosome. A class groups the molecules by their shared features and distribution."
+    },
+    "sources": [
+      "Harmening, Modern Blood Banking & Transfusion Practices, 7th ed. · PDF p. 517",
+      "Harmening, Modern Blood Banking & Transfusion Practices, 7th ed. · PDF p. 530",
+      "BOC Study Guide, 7th ed. · PDF pp. 28, 34, 39, 53, 99, 105, 107, 119"
+    ],
+    "requires": [
+      "9be702ac460d9e754eac370b70249e2fb486263fb0bb96545d324a52e72c3369",
+      "81816b14a7b9d45f4b693f5b4e8b364a185d2651abeb7c957c6119895d89531a",
+      "e9664e72aec73ad00ee1cf232aa99f05c55daee25bf0a31113a3baf2455efc9c",
+      "43c8f71fe5b6b0659f3adad103137bee86cd8dd3e22c1d994b81a8f5aed815ad"
+    ]
+  },
+  {
+    "id": "volume-blood-lewis",
+    "area": "Blood banking",
+    "group": "Inherited antigens",
+    "title": "Lewis antigens in secretions and on red cells",
+    "objective": "Use Lewis and secretor gene activity to explain why saliva, plasma and red cells can show different patterns.",
+    "sections": [
+      {
+        "title": "Start with the location",
+        "body": "Lewis substances occur in body fluids. Red cells acquire Lewis antigens when lipid molecules carrying these structures attach to the membrane from plasma. The term for this attachment at a surface is adsorption."
+      },
+      {
+        "title": "Two genes contribute",
+        "body": "FUT3 supplies Lewis enzyme activity. FUT2 supplies secretor activity. The enzymes act on related carbohydrate structures. A person can have functional FUT3 and lack functional FUT2, so the two traits must be considered separately."
+      },
+      {
+        "title": "Compare two secretions",
+        "body": "With Lewis activity, Leᵃ can form without secretor activity. Formation of Leᵇ depends on both activities. In the usual simplified model, a Lewis-positive secretor can have both Leᵃ and Leᵇ in saliva."
+      },
+      {
+        "title": "The membrane reflects its surroundings",
+        "body": "The amount of Lewis material attached to a red cell can change as the distribution of those substances in plasma changes. A temporary change in the apparent red cell phenotype can therefore occur while the inherited alleles remain the same."
+      }
+    ],
+    "example": {
+      "prompt": "Two people both have Lewis enzyme activity. Only one has secretor activity. Which difference helps explain the appearance of Leᵇ in saliva?",
+      "solution": "Both have the Lewis contribution. The added secretor activity in one person permits the formation of Leᵇ."
+    },
+    "walkthrough": {
+      "prompt": "A diagram shows Leᵃ and Leᵇ in a secretion, with a much weaker Lewis signal on the red cell beside it. How can both observations fit?",
+      "steps": [
+        "The secretion shows the structures produced through enzyme activity.",
+        "The red cell acquires Lewis material from plasma by adsorption.",
+        "The surface signal depends on what attaches to the membrane. It need not reproduce the pattern in the secretion."
+      ]
+    },
+    "recall": {
+      "prompt": "Why can the apparent Lewis phenotype vary without a change in genotype?",
+      "solution": "Lewis antigens reach red cells from plasma. Changes in the amount adsorbed can alter the surface pattern even when the genes are unchanged."
+    },
+    "sources": [
+      "Harmening, Modern Blood Banking & Transfusion Practices, 7th ed. · PDF pp. 198–200",
+      "BOC Study Guide, 7th ed. · PDF pp. 35, 69, 105, 126",
+      "Success! in Clinical Laboratory Science, 4th ed., chapter 5 · PDF pp. 60, 76, 92, 111"
+    ],
+    "requires": [
+      "339d4fabfcbfb4896e0bfbb59276dff8737555ac178f5a0e7e456a9fbc84f746",
+      "8150ca139b54395ccbeda868681efe8cc7f6cd4463773e370d6064e5fc1cbc84",
+      "622a5c40fb82bb1e49ab36a141d63c3b81616d50211d2bce73475f059c6b787a",
+      "9c300878494972084dd3b36c396b12dc40470016b659c2368c5f494210a1a675"
+    ]
+  },
+  {
+    "id": "volume-blood-immune-memory",
+    "area": "Blood banking",
+    "group": "Antibody responses",
+    "title": "How an antibody response develops",
+    "objective": "Explain how one exposure can produce several antibody specificities and leave a lasting immune memory.",
+    "sections": [
+      {
+        "title": "Antigen recognition",
+        "body": "A B lymphocyte carries surface receptors that recognize particular features of an antigen. When the cell responds to a matching feature, it can divide and produce a group of related cells, called a clone."
+      },
+      {
+        "title": "Two outcomes for activated B cells",
+        "body": "Some descendants become plasma cells that release antibody. Others persist as memory B cells. These two populations explain how an exposure can produce circulating antibody now and a faster response later."
+      },
+      {
+        "title": "A response can involve several clones",
+        "body": "One red cell antigen can carry several epitopes. Different B cells may recognize different epitopes on that same antigen. When several clones contribute antibody, the resulting mixture is polyclonal."
+      },
+      {
+        "title": "Primary and secondary responses",
+        "body": "During a typical first response, IgM appears early and IgG follows. A later encounter with the same antigen can stimulate a faster, often IgG-rich response through memory cells. This is an anamnestic response."
+      }
+    ],
+    "example": {
+      "prompt": "A model antigen carries a ridge and a loop. One B cell clone recognizes the ridge and another recognizes the loop. How many antigens and clones are involved?",
+      "solution": "There is one antigen with two recognizable features. Two B cell clones contribute to a polyclonal response."
+    },
+    "walkthrough": {
+      "prompt": "A graph shows a slow initial rise in antibody and a faster rise after a later exposure. How would you explain the curves?",
+      "steps": [
+        "The first encounter activates B cells that recognize the antigen.",
+        "Some descendants secrete antibody while others remain as memory cells.",
+        "The next encounter recruits those memory cells. The shorter delay is consistent with a secondary response."
+      ]
+    },
+    "recall": {
+      "prompt": "Which distinction separates a plasma cell from a memory B cell?",
+      "solution": "A plasma cell releases antibody. A memory B cell persists and can respond rapidly when the same antigen returns."
+    },
+    "sources": [
+      "Harmening, Modern Blood Banking & Transfusion Practices, 7th ed. · PDF pp. 70–71",
+      "Harmening, Modern Blood Banking & Transfusion Practices, 7th ed. · PDF p. 81",
+      "BOC Study Guide, 7th ed. · PDF pp. 40, 42, 108, 110",
+      "Harr, Medical Laboratory Science Review, 4th ed. · PDF p. 142"
+    ],
+    "requires": [
+      "7b462d5202c671f5a52900a3b822ea48540463c83c32c91ab3673fb37ac400f0",
+      "90da99f85326f3ccac571610fa0c3dfd49e658af7995bc58829b3f4b2e212c37",
+      "615750269d97a1e6972f1c9ead713a484aa02c6903d7648ab1cc938f2b2b2713",
+      "aa48fb86986f66c15381fb6429a215233f22009c57819132d19d4964cf7eac2e"
+    ]
+  },
+  {
+    "id": "volume-blood-agglutination",
+    "area": "Blood banking",
+    "group": "Antibody responses",
+    "title": "Antibody binding and visible clumping",
+    "objective": "Explain why antibodies can bind red cells without producing a visible clump.",
+    "sections": [
+      {
+        "title": "Binding to a single cell",
+        "body": "An antibody can attach to an antigen on the surface of a red cell. This first stage is called sensitization. A drawing of one cell with antibodies on its surface shows binding, but it tells us little about links between cells."
+      },
+      {
+        "title": "Building a network",
+        "body": "Visible agglutination requires enough connections between separate cells to form a network, or lattice. A binding site on an antibody can recognize one cell while another site on that antibody reaches a neighboring cell."
+      },
+      {
+        "title": "Why antibody class matters",
+        "body": "The usual circulating form of IgM has more potential binding sites than one IgG molecule. Its structure helps it connect red cells. IgG can coat a cell even when there are too few bridges to produce visible agglutination."
+      },
+      {
+        "title": "Two ways to limit bridging",
+        "body": "The balance between available antigen and antibody affects the network. Antibody excess can leave sites occupied without effective bridging, a pattern called the prozone. With antigen excess, too little antibody is available to connect many cells. This is the postzone."
+      }
+    ],
+    "example": {
+      "prompt": "A diagram shows six cells, each with a bound antibody. Every antibody is attached to just one cell. Which stage does the drawing show?",
+      "solution": "The cells are sensitized. There are no bridges between different cells, so the drawing does not show a lattice."
+    },
+    "walkthrough": {
+      "prompt": "Two models have few bridges. One shows many surface sites occupied, while the other has numerous unoccupied sites and very few antibodies. What differs?",
+      "steps": [
+        "Both models show a sparse network, so the number of bridges alone cannot distinguish them.",
+        "In the first model, antibody is plentiful relative to available antigen. This is the prozone pattern.",
+        "In the second, antigen is plentiful relative to antibody. This is the postzone pattern."
+      ]
+    },
+    "recall": {
+      "prompt": "What extra information do you need to infer agglutination from a picture of antibody-coated cells?",
+      "solution": "Look for links between separate cells. Coating establishes sensitization, while a network of bridges accounts for visible agglutination."
+    },
+    "sources": [
+      "Harmening, Modern Blood Banking & Transfusion Practices, 7th ed. · PDF pp. 84–85",
+      "Harmening, Modern Blood Banking & Transfusion Practices, 7th ed. · PDF p. 87",
+      "BOC Study Guide, 7th ed. · PDF pp. 42, 59, 110, 122",
+      "Harr, Medical Laboratory Science Review, 4th ed. · PDF p. 142"
+    ],
+    "requires": [
+      "2b5e880e55d2d4cba6a1064bc9830486fb85625814edb5d2a058b6abc8514b35",
+      "a0ea89a216880f30cf8874b090f76dba39b6579b03e0ff99d3300709d144c584",
+      "0df7c1474ffc9009391b4c4f6ab01ea96d605ef6bcbb25076c393e885467dd7f"
+    ]
+  },
+  {
+    "id": "volume-blood-complement",
+    "area": "Blood banking",
+    "group": "Antibody responses",
+    "title": "Complement, red cell coating and lysis",
+    "objective": "Distinguish a red cell marked for removal from one whose membrane is disrupted in the circulation.",
+    "sections": [
+      {
+        "title": "Activation can stop at different points",
+        "body": "The complement system is a sequence of interacting proteins. Antibodies bound to red cell antigens can initiate the classical pathway. Starting the sequence does not guarantee that it will reach the membrane attack stage."
+      },
+      {
+        "title": "A surface marker for removal",
+        "body": "One product of complement activation, C3b, can remain on the red cell surface. Cells with receptors for C3b can recognize the coated red cell. Bound IgG can also contribute to recognition and removal."
+      },
+      {
+        "title": "Removal outside the bloodstream",
+        "body": "In extravascular hemolysis, cells in tissues remove sensitized red cells from circulation. The spleen is an important site. The defining event is removal of the red cell by tissue cells while its surface carries a recognizable marker."
+      },
+      {
+        "title": "Disruption within the bloodstream",
+        "body": "If complement activation reaches its terminal stage, the membrane attack complex can disrupt the red cell membrane. Lysis within the circulation is intravascular hemolysis. Some ABO antibodies can drive this sequence to completion."
+      }
+    ],
+    "example": {
+      "prompt": "A diagram ends with C3b on an intact red cell. Does the diagram establish that the cell has lysed?",
+      "solution": "No. It establishes that complement has deposited a surface marker. The diagram shows neither a terminal membrane attack complex nor disruption of the membrane."
+    },
+    "walkthrough": {
+      "prompt": "Compare two endings to the same drawing of an antibody-coated red cell. In one, a cell in the spleen removes it. In the other, its membrane breaks in the circulation.",
+      "steps": [
+        "Both drawings begin with recognition of the red cell surface.",
+        "Splenic removal represents an extravascular event. A surface marker can help account for that removal.",
+        "Rupture in the circulation represents an intravascular event. Terminal complement activation is one mechanism that can account for it."
+      ]
+    },
+    "recall": {
+      "prompt": "What is the difference between C3b on a red cell and a membrane attack complex?",
+      "solution": "C3b can mark a cell for recognition and removal. A membrane attack complex is a later assembly that can damage the membrane itself."
+    },
+    "sources": [
+      "Harmening, Modern Blood Banking & Transfusion Practices, 7th ed. · PDF pp. 78–80",
+      "BOC Study Guide, 7th ed. · PDF pp. 41, 45, 46, 110, 112, 113",
+      "Success! in Clinical Laboratory Science, 4th ed., chapter 5 · PDF pp. 60, 92"
+    ],
+    "requires": [
+      "445d6d792349679645d801a13fec9333d78ff097eedb2c18c704f2d75c167ca6",
+      "ad6aed5f4cbd401af45e8561328bca9011bdfdec349f07bae0f31f18ab635e55",
+      "204cd82a9437887ba1badf5358a49b7f07b1cf45098e0d2aae70c6613b3400c0",
+      "4feb2ca754ea5e1bd85f93816a524026a5e91d0081dba03b75806488f245d686",
+      "3391848713cef8bc86a339adac421a18730a4438a22ce6fef3c57f0a9ec41843"
+    ]
+  },
+  {
+    "id": "volume-blood-placental-transfer",
+    "area": "Blood banking",
+    "group": "Antibody responses",
+    "title": "Maternal IgG and fetal antigens",
+    "objective": "Distinguish the origin of an antibody, its passage across the placenta and the cell feature it recognizes.",
+    "sections": [
+      {
+        "title": "Origin and location",
+        "body": "An antibody found on the fetal side of the placenta may have been made by the mother. IgG can move from maternal blood across the placenta. Its location alone cannot identify the person whose plasma cells produced it."
+      },
+      {
+        "title": "Why class matters",
+        "body": "Placental transfer of IgG involves recognition of the Fc region of the antibody. IgM does not ordinarily cross the placenta. Two antibodies with the same target can therefore differ in their access to fetal cells."
+      },
+      {
+        "title": "Why specificity still matters",
+        "body": "Transfer establishes access to the fetal circulation. Recognition of a cell depends on the matching antigen being present and sufficiently expressed. A fetal red cell can carry an inherited antigen that the mother lacks."
+      },
+      {
+        "title": "Red cells and platelets have different targets",
+        "body": "Maternal IgG can recognize an antigen on fetal red cells or a human platelet antigen on fetal platelets. The shared antibody class explains placental transfer. The antigen recognized by the antibody identifies which type of cell it can bind."
+      }
+    ],
+    "example": {
+      "prompt": "Two antibodies recognize the same antigen, but one belongs to the IgG class and the other to IgM. Which property distinguishes their access to fetal blood?",
+      "solution": "The classes differ in placental transfer. IgG has a route across the placenta. IgM ordinarily remains on the maternal side."
+    },
+    "walkthrough": {
+      "prompt": "Consider two maternal IgG molecules. One recognizes a red cell antigen and the other a platelet antigen. Why might they bind different cells after crossing the placenta?",
+      "steps": [
+        "Both antibodies belong to a class capable of placental transfer.",
+        "Each antibody recognizes a particular antigen, so the two molecules have different specificities.",
+        "Binding depends on which fetal cells express the matching antigen. Shared class does not imply a shared target."
+      ]
+    },
+    "recall": {
+      "prompt": "What separate questions do antibody class and antibody specificity answer here?",
+      "solution": "Class helps explain access across the placenta. Specificity identifies the antigen that an antibody can recognize once it has access."
+    },
+    "sources": [
+      "Harmening, Modern Blood Banking & Transfusion Practices, 7th ed. · PDF p. 74",
+      "Harmening, Modern Blood Banking & Transfusion Practices, 7th ed. · PDF p. 77",
+      "BOC Study Guide, 7th ed. · PDF pp. 47, 48, 113, 115",
+      "Success! in Clinical Laboratory Science, 4th ed., chapter 5 · PDF pp. 76, 112"
+    ],
+    "requires": [
+      "f7844b1f71e2e8bc634ff406d9dae4a5d9533a32c37e7464ca21aac0c1921d57",
+      "f08235f03bc943d34d96c6685e72f102b1fe4d48ef11241f9f787176be92758b",
+      "492195c4f0180898955d660b0e92800fa0998c33b885677d68e188d03fb7ea9a"
+    ]
+  },
+  {
+    "id": "volume-blood-marrow-renewal",
+    "area": "Blood banking",
+    "group": "Blood cell production",
+    "title": "Marrow renewal and blood cell development",
+    "objective": "Distinguish the function of a blood-forming stem cell from the information supplied by a surface marker.",
+    "sections": [
+      {
+        "title": "A continuing source of cells",
+        "body": "Hematopoiesis is the production of blood cells. In adults, bone marrow is the principal site of this activity. Blood-forming cells there give rise to several lineages, including those that produce red cells, white cells and platelets."
+      },
+      {
+        "title": "Two outcomes of stem cell division",
+        "body": "Self-renewal preserves a population of stem cells. Differentiation produces descendants that become increasingly specialized. Both outcomes matter because the marrow needs a continuing source of cells as well as a supply of mature descendants."
+      },
+      {
+        "title": "Why progenitors matter",
+        "body": "Early blood-forming cells can give rise to the descendants that restore marrow function. In the term autologous progenitor cells, autologous identifies the person’s own cells. Restoration of blood production describes what the cells contribute."
+      },
+      {
+        "title": "What CD34 tells us",
+        "body": "CD34 is a surface marker associated with early blood-forming cells. A count of cells bearing CD34 gives an indirect estimate of that population. The number of cells carrying a marker and their ability to sustain blood production describe different things."
+      }
+    ],
+    "example": {
+      "prompt": "A diagram has one arrow returning to the stem cell population and another leading toward a more specialized cell. What do the arrows represent?",
+      "solution": "The returning arrow represents self-renewal. The outward arrow represents differentiation toward a blood cell lineage."
+    },
+    "walkthrough": {
+      "prompt": "A chart lists the number of CD34-bearing cells in one column and the return of blood cell production in another. Why keep the columns separate?",
+      "steps": [
+        "The first column counts cells with a particular surface feature.",
+        "The second describes the function of a developing cell population over time.",
+        "The marker count is indirect evidence about the population. Demonstrated blood cell production is evidence of function."
+      ]
+    },
+    "recall": {
+      "prompt": "Why does a model of continuing blood production need both renewal and differentiation?",
+      "solution": "Renewal maintains the source population. Differentiation produces descendants with increasingly specialized roles."
+    },
+    "sources": [
+      "Rodak’s Hematology: Clinical Principles and Applications, 5th ed. · PDF p. 93",
+      "Rodak’s Hematology: Clinical Principles and Applications, 5th ed. · PDF pp. 103–104",
+      "Harmening, Modern Blood Banking & Transfusion Practices, 7th ed. · PDF p. 437",
+      "Harmening, Modern Blood Banking & Transfusion Practices, 7th ed. · PDF p. 443",
+      "BOC Study Guide, 7th ed. · PDF pp. 45, 53, 112, 119"
+    ],
+    "requires": [
+      "c822f07ee85ed4cf3d3a45d2f8843a945da377200f291bb94988d4007bd61534",
+      "b8cfde64ae3b837ff8624d7aa0c6b3859beeb8430be9cd2158d6344c3b29f6b1",
+      "10f347111a8e32e26cc7cac08dbe7b0b8b6387068232611bebb6bdff19cafc4c"
+    ]
+  },
+  {
+    "id": "volume-ops-accuracy-precision",
+    "area": "Lab operations",
+    "group": "Measurement quality",
+    "title": "Accuracy, precision and repeated measurements",
+    "objective": "Decide what a series of measurements tells you about agreement and what requires a reference value.",
+    "sections": [
+      {
+        "title": "Agreement among repeats",
+        "body": "Precision describes how closely repeated measurements agree with one another. If the readings cluster tightly, the series is precise under the conditions represented. You can describe that cluster even when the true value is unknown."
+      },
+      {
+        "title": "Agreement with a target",
+        "body": "Accuracy asks how close a measurement is to the true value. In a worked example with an assigned target, that target provides a comparison. Repetition alone cannot tell you whether a tight cluster is in the right place."
+      },
+      {
+        "title": "A centered average can hide spread",
+        "body": "Individual readings on opposite sides of the target can balance one another. The average can equal the target even though the individual results differ substantially. Examine both the center of the series and the distances between readings."
+      },
+      {
+        "title": "What a precision claim covers",
+        "body": "A set of repeats from one run describes agreement within that run. A comparison across runs adds information about how well the measurements agree over time. An evaluation of accuracy requires separate evidence about the target."
+      }
+    ],
+    "example": {
+      "prompt": "Three readings are 14, 14 and 14. The assigned value is 16. What do the repeats establish?",
+      "solution": "The three readings agree exactly, but every reading is two units below the target. A very consistent series can still miss the assigned value."
+    },
+    "walkthrough": {
+      "prompt": "Two series have a target of 40. Series A reads 39, 40 and 41. Series B reads 34, 40 and 46. Which series gives more consistent individual readings?",
+      "steps": [
+        "Both series have a mean of 40. Comparing their averages alone would make them look equivalent.",
+        "The readings in A lie within one unit of the target. Those in B extend six units in either direction.",
+        "Series A is more precise in this example. Its individual readings also stay closer to the target."
+      ]
+    },
+    "recall": {
+      "prompt": "Which feature of a set of repeats can you judge without knowing the target?",
+      "solution": "You can assess the agreement among readings. Judging their accuracy also requires a value to compare them with."
+    },
+    "sources": [
+      "Success! in Clinical Laboratory Science, 4th ed., chapter 13 · PDF pp. 11–12",
+      "Bishop et al., Clinical Chemistry: Principles, Techniques, and Correlations, 8th ed. · PDF p. 213",
+      "BOC Study Guide, 7th ed. · PDF pp. 592, 608, 634, 645",
+      "Success! in Clinical Laboratory Science, 4th ed., chapter 13 · PDF pp. 26, 39"
+    ],
+    "requires": [
+      "775be9e9da9fa0163b23176c02c6e4bbfa2dadb1a4906663a58b3d08fde37599",
+      "8be91a5f82629af85ae0d04f724f2e59d72e4fb8f5d70b5de8dfabdea4efe04e",
+      "bee4ad3896bba0df742afcc619e483eedd0488c830dadaeda105d4b137e35d30",
+      "f144d203e2e13cf4539463bd64c56e8b976734a33d4c78f31b680f5b4961b053"
+    ]
+  },
+  {
+    "id": "volume-ops-specificity",
+    "area": "Lab operations",
+    "group": "Measurement quality",
+    "title": "What does specificity describe?",
+    "objective": "Distinguish analytical selectivity from classification performance and separate detection from quantitation.",
+    "sections": [
+      {
+        "title": "The target is a substance",
+        "body": "An analyte is the substance a method is intended to measure. Analytical specificity describes how well the method distinguishes that substance from others present. A different substance producing a similar response raises a question about interference."
+      },
+      {
+        "title": "The target is a classification",
+        "body": "For diagnostic specificity, begin with the people known to be free of the condition in a reference classification. The fraction of that group correctly classified as negative is the specificity. A false positive belongs in the denominator but does not count as a correct classification."
+      },
+      {
+        "title": "Which group belongs in the denominator?",
+        "body": "Sensitivity describes the fraction correctly identified among those who have the condition. Specificity starts with the group without it. If a question starts with everyone whose result was negative, it has changed the denominator and is asking about a different measure."
+      },
+      {
+        "title": "A small signal raises another question",
+        "body": "Detection concerns whether a small amount can be distinguished at all. A limit of quantitation adds a performance requirement. It identifies the lowest level at which a numerical result meets the stated precision target. Neither limit gives the fraction of people correctly classified."
+      }
+    ],
+    "example": {
+      "prompt": "A paper exercise lists 50 people in the reference-negative group. Of these, 47 were classified as negative. What is the specificity?",
+      "solution": "The denominator is 50 and the numerator is 47. Dividing 47 by 50 gives 0.94, or 94% specificity."
+    },
+    "walkthrough": {
+      "prompt": "A review sheet places three claims under the heading “specificity.” One concerns interference, one concerns false positives and one concerns precision at a low concentration. Do all three belong there?",
+      "steps": [
+        "A response to a different substance raises a question about analytical specificity.",
+        "False positives among reference-negative people affect diagnostic specificity.",
+        "The lowest concentration meeting a precision target concerns quantitation. It belongs under limits of measurement."
+      ]
+    },
+    "recall": {
+      "prompt": "Why does counting all negative results give the wrong denominator for specificity?",
+      "solution": "Specificity uses the whole reference-negative group. This includes people in that group whose results were positive and excludes people outside it whose results were negative."
+    },
+    "sources": [
+      "Bishop et al., Clinical Chemistry: Principles, Techniques, and Correlations, 8th ed. · PDF p. 210",
+      "Success! in Clinical Laboratory Science, 4th ed., chapter 13 · PDF p. 12",
+      "BOC Study Guide, 7th ed. · PDF pp. 608, 610, 611, 645, 646, 647",
+      "Success! in Clinical Laboratory Science, 4th ed., chapter 13 · PDF pp. 26, 39"
+    ],
+    "requires": [
+      "8a3adc76c2d959d496a5502d4de437b4b7398e2858bf547a46e76395133cafa5",
+      "bb6f90e623807701149899c1421ec9dd47537ae9e3fff652cdd722c04428a18e",
+      "79836bc4b202b4cbbd253372c86e5b6b5fb66bb4dc3b56d802bc36f293117752",
+      "c39173eb39afcbfa247caacdcf255608a016440a22ab039376e0ebd6dd2f606d"
+    ]
+  },
+  {
+    "id": "volume-ops-wavelength",
+    "area": "Lab operations",
+    "group": "Instruments and signals",
+    "title": "Selecting a wavelength",
+    "objective": "Distinguish the position of a selected wavelength band, the width of that band and the intensity of the light.",
+    "sections": [
+      {
+        "title": "From a source to a band",
+        "body": "A light source can emit many wavelengths at once. A monochromator isolates a narrower band for measurement. Choosing a wavelength is a question about the spectral region reaching the next part of the instrument."
+      },
+      {
+        "title": "How the wavelengths separate",
+        "body": "A prism bends different wavelengths by different amounts. A diffraction grating uses closely spaced grooves to separate the light. In a monochromator, an exit slit allows a selected part of the separated spectrum to pass."
+      },
+      {
+        "title": "Position and width",
+        "body": "The selected wavelength locates the band. Bandpass describes its width, conventionally measured between the two points where transmission is half the peak value. Two bands can share a center yet admit different ranges of wavelengths."
+      },
+      {
+        "title": "Where the reference beam helps",
+        "body": "The intensity of the light source can vary. A double-beam arrangement allows comparison with a reference beam so variations in source intensity can be taken into account. The monochromator and the reference beam therefore answer different measurement questions."
+      }
+    ],
+    "example": {
+      "prompt": "The half-height points of a transmission peak are 496 and 504 nm. What is its bandpass?",
+      "solution": "The width is the difference between those wavelengths. The bandpass is 504 − 496 = 8 nm."
+    },
+    "walkthrough": {
+      "prompt": "Two transmission curves peak at 520 nm. Their half-height points are 518 and 522 nm for one curve and 514 and 526 nm for the other. How do they differ?",
+      "steps": [
+        "Both peaks occur at the same wavelength, so their peak positions agree.",
+        "Subtracting the half-height endpoints gives widths of 4 nm and 12 nm.",
+        "The first curve describes a narrower band. These widths alone do not establish which light source is brighter."
+      ]
+    },
+    "recall": {
+      "prompt": "What separates wavelengths, and what helps account for changes in source intensity?",
+      "solution": "A prism or diffraction grating can separate wavelengths within a monochromator. A reference beam provides a comparison for variations in intensity."
+    },
+    "sources": [
+      "Bishop et al., Clinical Chemistry: Principles, Techniques, and Correlations, 8th ed. · PDF pp. 316–317",
+      "Bishop et al., Clinical Chemistry: Principles, Techniques, and Correlations, 8th ed. · PDF p. 321",
+      "BOC Study Guide, 7th ed. · PDF pp. 614, 615, 648, 649"
+    ],
+    "requires": [
+      "ce89633164f2a16f3fa28db56ada91927f49d331989475053a17c7d24efad6c2",
+      "6b3e8394bf87aaaa3bd8c5d4423c441a0d69046b4ee226bc2b37f4deecaa08a1",
+      "73f4b8cb5b35686d224944c1baac66fe16d0695892b839f4f502fbbeb3f306e3",
+      "1ac0e419c95d352a03cb07978b3916a69b6a9011b687fa829547941d592c419e"
+    ]
+  },
+  {
+    "id": "volume-ops-separation",
+    "area": "Lab operations",
+    "group": "Instruments and signals",
+    "title": "Why mixtures separate in chromatography",
+    "objective": "Relate movement through a chromatographic system to phase preference, molecular size and volatility.",
+    "sections": [
+      {
+        "title": "Two phases play different roles",
+        "body": "The mobile phase carries the components of a mixture. The stationary phase stays in place as those components move past it. Compounds can travel at different rates because they interact differently with the two phases."
+      },
+      {
+        "title": "When a compound favors one phase",
+        "body": "In partition chromatography, the important distinction is how a compound distributes between phases. A compound that spends more time in the mobile phase travels farther in a given time than one that spends more time associated with the stationary phase."
+      },
+      {
+        "title": "When size determines access",
+        "body": "Size-exclusion chromatography relies on pores. A small molecule can enter spaces that a larger molecule cannot reach. The larger, excluded molecule has less accessible space to travel through and can emerge earlier than the smaller one."
+      },
+      {
+        "title": "When the carrier is a gas",
+        "body": "Gas chromatography uses a moving gas. A compound must be able to travel in the vapor phase. Volatility describes that ability. It is a different property from the size that determines whether a molecule can enter a pore."
+      }
+    ],
+    "example": {
+      "prompt": "Two colored bands begin together. The blue material spends more of the time moving with the mobile phase. Which band is farther along after the same interval?",
+      "solution": "The blue band is farther along. A larger fraction of its time has been spent moving with the carrier."
+    },
+    "walkthrough": {
+      "prompt": "A diagram shows a large circle passing around porous beads and a small circle moving into the pores. Why might the large circle appear first?",
+      "steps": [
+        "The two circles represent molecules with different access to the pores.",
+        "The smaller molecule can enter additional spaces within the beads. The larger molecule is excluded from those spaces.",
+        "In this size-exclusion model, the larger molecule travels through less accessible volume and emerges first."
+      ]
+    },
+    "recall": {
+      "prompt": "What property connects a compound to gas chromatography, and what property limits its access to pores?",
+      "solution": "Volatility determines whether it can travel in the vapor phase. Molecular size relative to the pores governs access in a size-exclusion model."
+    },
+    "sources": [
+      "Bishop et al., Clinical Chemistry: Principles, Techniques, and Correlations, 8th ed. · PDF pp. 361–363",
+      "Bishop et al., Clinical Chemistry: Principles, Techniques, and Correlations, 8th ed. · PDF p. 370",
+      "BOC Study Guide, 7th ed. · PDF pp. 616, 649, 650"
+    ],
+    "requires": [
+      "c936276bfcdae7a73eda68537e2529b322946ef3100053b79a0d695c091aaf93",
+      "738b0e4ad281f99123fb319efd8f5dd714044ead0e454c14fd1d6b4d67d21bc8",
+      "8d63074d513879e04dd94bc976942dead95b33ba03723c651d10002ba3addf43"
+    ]
+  },
+  {
+    "id": "volume-ops-information-exchange",
+    "area": "Lab operations",
+    "group": "Laboratory management",
+    "title": "How laboratory information travels",
+    "objective": "Distinguish the record system, the direction of a message and the standard used to format it.",
+    "sections": [
+      {
+        "title": "What the LIS keeps track of",
+        "body": "A laboratory information system (LIS) connects information such as orders, specimen identifiers and results. Tracking records and retrieving data are information tasks. The physical location of a specimen and the electronic record of that location are distinct."
+      },
+      {
+        "title": "One direction or two",
+        "body": "A one-way connection carries information in one direction. A bidirectional connection supports communication in both directions. An example is an instrument that receives order information from a computer and sends results back to it."
+      },
+      {
+        "title": "Who starts the exchange?",
+        "body": "In a host query, an instrument uses an identifier to ask the host computer for the corresponding order information. The request originates at the instrument. The reply travels from the host back to the instrument."
+      },
+      {
+        "title": "How a message is organized",
+        "body": "Health Level Seven (HL7) standards describe ways to format and exchange healthcare information. The name of a messaging standard tells you about the structure of the data. A diagram of the sender and receiver tells you about direction."
+      }
+    ],
+    "example": {
+      "prompt": "One arrow leads from an instrument to an LIS. What would a second arrow pointing back to the instrument add?",
+      "solution": "It would show that information can also travel from the LIS to the instrument. Together the arrows describe a bidirectional connection."
+    },
+    "walkthrough": {
+      "prompt": "A diagram includes an identifier, a request for an order and a returned message with that order. Which details establish a host query?",
+      "steps": [
+        "Identify the sender of the request. The instrument initiates this exchange.",
+        "The identifier connects the request to a particular record in the host system.",
+        "The host returns the matching order information. The request and the reply travel in opposite directions."
+      ]
+    },
+    "recall": {
+      "prompt": "What is the difference between an LIS and HL7?",
+      "solution": "An LIS manages laboratory information. HL7 provides standards for organizing and exchanging information between systems."
+    },
+    "sources": [
+      "Bishop et al., Clinical Chemistry: Principles, Techniques, and Correlations, 8th ed. · PDF p. 140",
+      "Bishop et al., Clinical Chemistry: Principles, Techniques, and Correlations, 8th ed. · PDF pp. 430–431",
+      "BOC Study Guide, 7th ed. · PDF pp. 626, 656",
+      "Success! in Clinical Laboratory Science, 4th ed., chapter 16 · PDF pp. 11, 14"
+    ],
+    "requires": [
+      "afb7ea8b35c7acf1e25ccf6802205015f3023bfbdc1bee3bb325d03197364d03",
+      "a228c6031b7db5793cf81041e7f72302623a4b2e31a29cc8ddbbbe93ae0768ff",
+      "ebcfbb2a641bf8d28a94109e119e88ae681dcab36faea670439452ad7a18519e",
+      "415b26afcf478def35f2694831c3721c19dc504856cfed2372e41caf01e03b17"
+    ]
+  },
+  {
+    "id": "volume-ops-costs",
+    "area": "Lab operations",
+    "group": "Laboratory management",
+    "title": "Direct, indirect and variable costs",
+    "objective": "Classify an expense by what it supports and by how its total changes with workload.",
+    "sections": [
+      {
+        "title": "Name the activity first",
+        "body": "A cost is direct when it can be tied to the activity under discussion. Supplies attributable to one service and staff time devoted specifically to that service are examples. The choice of activity matters because it defines what the expense is being traced to."
+      },
+      {
+        "title": "Shared support still has a cost",
+        "body": "An indirect cost supports the work without belonging exclusively to a single service. Shared administrative support and utilities can fall into this category. An estimate that includes only direct expenses leaves out this part of operating costs."
+      },
+      {
+        "title": "Ask a second question about volume",
+        "body": "A fixed cost stays the same over the period and workload range under discussion. A variable cost changes with the amount of work. These terms describe cost behavior, while direct and indirect describe the connection to an activity."
+      },
+      {
+        "title": "A single expense can have two labels",
+        "body": "Suppose a service uses one supply item for each unit of work. The item can be traced to the service, so it is a direct cost. At a constant price per item, the total also rises with workload, so it is variable."
+      }
+    ],
+    "example": {
+      "prompt": "A shared administrative fee stays at $90 each month. How would you classify it for one service?",
+      "solution": "The fee supports several services, making it indirect for that one service. It is fixed over the months described because its amount does not change."
+    },
+    "walkthrough": {
+      "prompt": "A service has a fixed monthly expense of $60 and a cost of $3 per unit. What changes when volume rises from 20 to 30 units?",
+      "steps": [
+        "At 20 units the variable expense is 20 × $3 = $60. Adding the fixed expense gives $120.",
+        "At 30 units the variable expense is 30 × $3 = $90. The fixed expense is still $60, so the total is $150.",
+        "The $30 increase comes entirely from the additional ten units. The fixed expense did not change."
+      ]
+    },
+    "recall": {
+      "prompt": "Why is identifying an expense as direct insufficient to predict what happens when volume changes?",
+      "solution": "Direct tells you that the expense can be traced to the activity. Predicting the effect of a change in volume requires knowing whether the expense is fixed or variable."
+    },
+    "sources": [
+      "Success! in Clinical Laboratory Science, 4th ed., chapter 14 · PDF p. 12",
+      "BOC Study Guide, 7th ed. · PDF pp. 621, 623, 653, 654",
+      "Harr, Medical Laboratory Science Review, 4th ed. · PDF p. 543"
+    ],
+    "requires": [
+      "be26e954d863ca0a40fbeef1bf1315154aa164aa5fc96a4edc6199dd423e8009",
+      "a151c3fdabf780a915866101a56f36cbab0df81b5346ee9f863e815fe0967fa8",
+      "626786c353887562f5b3cba017f581f570f4f2e5c250f6df0976101db952d162"
+    ]
+  },
+  {
+    "id": "volume-ops-communication",
+    "area": "Lab operations",
+    "group": "Laboratory management",
+    "title": "Communication and performance feedback",
+    "objective": "Trace the direction of a message and explain how feedback reveals what a listener understood.",
+    "sections": [
+      {
+        "title": "Trace the relationship",
+        "body": "Horizontal communication occurs between peers. Vertical communication crosses levels of an organization. A manager can communicate horizontally with another manager and vertically with members of the team. The relationship between the people determines the direction."
+      },
+      {
+        "title": "Sending a message and checking meaning",
+        "body": "A speaker can express an idea clearly and still leave a listener with a different interpretation. A reply gives the speaker evidence of what the listener understood. Face-to-face discussion also provides clues from tone and body language."
+      },
+      {
+        "title": "What performance feedback adds",
+        "body": "A statement of expectations describes the work someone is trying to accomplish. Feedback connects an observation of the work to that expectation. Ongoing feedback helps people understand their performance and can help sustain motivation."
+      },
+      {
+        "title": "Participation changes the conversation",
+        "body": "A team leader can encourage members to contribute different perspectives. Listening to the responses gives the group an opportunity to uncover assumptions that would remain hidden if the leader were the only person speaking."
+      }
+    ],
+    "example": {
+      "prompt": "Two supervisors compare their teams’ plans. One then explains the agreed plan to a staff member. How does the direction change?",
+      "solution": "The first conversation is horizontal because the supervisors are peers. The second is vertical because it crosses organizational levels."
+    },
+    "walkthrough": {
+      "prompt": "A trainer says a summary should be brief. A learner expects one page, and the trainer expects three lines. What explains the disagreement?",
+      "steps": [
+        "Both people heard the same word but attached different expectations to it.",
+        "The learner’s description of a one-page summary gives the trainer feedback about the interpretation.",
+        "The trainer can now state the intended length and relate later comments to that shared expectation."
+      ]
+    },
+    "recall": {
+      "prompt": "How is stating an expectation different from giving performance feedback?",
+      "solution": "An expectation describes the intended outcome. Feedback relates observed work to that outcome and tells the person how the work compares."
+    },
+    "sources": [
+      "Success! in Clinical Laboratory Science, 4th ed., chapter 14 · PDF p. 5",
+      "Success! in Clinical Laboratory Science, 4th ed., chapter 14 · PDF p. 28",
+      "BOC Study Guide, 7th ed. · PDF pp. 621, 623, 625, 653, 655",
+      "Success! in Clinical Laboratory Science, 4th ed., chapter 14 · PDF pp. 19, 28"
+    ],
+    "requires": [
+      "bed4e190858369c85a3d3967e8422b35526e0ff3ec6bfef8f951f2b5a0307396",
+      "b9b8cab03c9f2144109187b032758a5e3ee8219bfcd6f7398ba15d0e7c448a17",
+      "d67e6d2438342a5201c9b4bda8f5d9f66ed932f08e5385bbd79ec189c84cc7ae",
+      "c261ae02fcbaf3040e0cc2b9116a1ebddd75597df54d739996b25d456ccf399f",
+      "6e99ab6cadf0dc8e6fd28e1d74c392d0542729816e01aa1a697d3ba4d9d0b707",
+      "82a877606862cdb0112bf16d77cb0eb4071e5145a07a50b3d15b69987a0b9c06"
+    ]
+  },
+  {
+    "id": "volume-ops-learning-objectives",
+    "area": "Lab operations",
+    "group": "Teaching and assessment",
+    "title": "Matching a learning objective to an activity",
+    "objective": "Distinguish knowledge, performance and attitude objectives by the evidence each asks a learner to produce.",
+    "sections": [
+      {
+        "title": "Turn a goal into an objective",
+        "body": "Begin with the gap between what a learner can do and what the learner needs to do. A goal describes a broad outcome. A learning objective identifies the observable behavior that would demonstrate progress toward it. Its verb gives a useful clue to the evidence needed."
+      },
+      {
+        "title": "Reasoning and knowledge",
+        "body": "The cognitive domain includes recalling information, explaining relationships and judging ideas. A lecture can introduce information to a group. A learner’s own explanation or comparison provides evidence of what the learner understood."
+      },
+      {
+        "title": "Physical performance",
+        "body": "A psychomotor objective asks the learner to carry out a physical skill. Describing the movement shows knowledge of it. Observing a demonstration provides evidence about whether the learner can actually perform it."
+      },
+      {
+        "title": "Attitudes and interaction",
+        "body": "The affective domain concerns attitudes, values and how a person responds to others. Role-playing can make communication and cooperation observable. The specific behavior being assessed determines the domain even when the same activity involves several skills."
+      }
+    ],
+    "example": {
+      "prompt": "An objective asks a learner to explain the difference between horizontal and vertical communication. What kind of evidence would meet it?",
+      "solution": "A comparison in the learner’s own words gives evidence of understanding. The objective focuses on the cognitive domain."
+    },
+    "walkthrough": {
+      "prompt": "An instructor uses a group exercise to assess how learners respond to constructive comments. Why might role-playing fit better than a lecture alone?",
+      "steps": [
+        "The objective concerns the response to another person. That places the emphasis on the affective domain.",
+        "A lecture can explain what constructive feedback means, but listening to the lecture does not show how the learner reacts.",
+        "Role-playing gives the learner an opportunity to receive feedback and respond while the instructor observes the interaction."
+      ]
+    },
+    "recall": {
+      "prompt": "How could the same skill support a cognitive objective and a psychomotor objective?",
+      "solution": "Explaining the skill demonstrates knowledge. Performing it demonstrates a physical ability. The observable behavior changes even though the subject is the same."
+    },
+    "sources": [
+      "Success! in Clinical Laboratory Science, 4th ed., chapter 15 · PDF pp. 2–4",
+      "Success! in Clinical Laboratory Science, 4th ed., chapter 15 · PDF p. 19",
+      "BOC Study Guide, 7th ed. · PDF pp. 627, 657",
+      "Success! in Clinical Laboratory Science, 4th ed., chapter 15 · PDF pp. 15, 19"
+    ],
+    "requires": [
+      "3c4b3b545a78c544de27f3ec4c5f22febafa3af2fc4fbf882dc1dc1bb50a7acf",
+      "985d9f4d319a70f62f51318ae434ec0cd2b4661992d26a38adc22d33c9c8e53f",
+      "e2dbb3d7166d7d3c632a59ab3793c66fc982d20437213311744cd2cc22a8e905",
+      "8a4a0a1168ae61fdb7e77b6d972a6e6c39b5ac7726de06b0d3a5f39c265c4fa1"
+    ]
+  },
+  {
+    "id": "volume-urine-epithelium",
+    "area": "Urinalysis",
+    "group": "Urinary sediment",
+    "title": "Epithelial cells and lipid droplets",
+    "objective": "Compare three epithelial cell types and describe how droplets change the appearance of a cell.",
+    "readingOnly": true,
+    "sources": [
+      "Brunzel, Fundamentals of Urine & Body Fluid Analysis, 3rd ed. · PDF p. 190",
+      "Brunzel, Fundamentals of Urine & Body Fluid Analysis, 3rd ed. · PDF p. 191",
+      "Brunzel, Fundamentals of Urine & Body Fluid Analysis, 3rd ed. · PDF p. 195"
+    ],
+    "sections": [
+      {
+        "title": "How much of the cell is cytoplasm?",
+        "body": "A squamous epithelial cell has a broad, thin sheet of cytoplasm around a relatively small nucleus. The outline often has several flat sides. In the textbook drawing, the central nucleus occupies only a small part of that wide outline."
+      },
+      {
+        "title": "Why urothelial cells vary in shape",
+        "body": "The lining of the bladder, ureters and renal pelvis includes several layers. Urothelial cells, also called transitional cells, can be round, pear-shaped or elongated. Their appearance varies with the layer from which they came. Even cells from the same lining can have quite different silhouettes."
+      },
+      {
+        "title": "Variation along the tubule",
+        "body": "Renal tubular cells also vary by location. A cell from a small collecting duct can have a flat edge and a nucleus that fills much of the cell. A proximal tubular cell can be larger and more elongated, with a nucleus set off to one side. The same description of shape can fit more than one group."
+      },
+      {
+        "title": "What an oval fat body describes",
+        "body": "An oval fat body is a cell containing lipid droplets. The globules can differ in size even within a single cell. Renal tubular cells and macrophages can both accumulate fat. The pattern describes the contents of the cell more reliably than its origin."
+      }
+    ],
+    "example": {
+      "prompt": "Two drawings show similar nuclei. Why does the cell with the broader outline have a smaller nuclear fraction?",
+      "solution": "The nucleus occupies a smaller share of the total area because more cytoplasm surrounds it. A thin, broad expanse of cytoplasm is characteristic of the squamous cell illustration."
+    },
+    "walkthrough": {
+      "prompt": "A drawing shows many small globules and two larger ones inside one continuous cell border. How much does that tell you?",
+      "steps": [
+        "The outer border groups the globules within a single cell.",
+        "If the globules are lipid, the cell fits the description of an oval fat body.",
+        "The inclusions alone cannot distinguish a fat-laden macrophage from a renal tubular cell."
+      ]
+    },
+    "recall": {
+      "prompt": "Why can two urothelial cells have different shapes?",
+      "solution": "Urothelium has several layers. Cells from different levels can range from round or pear-shaped to elongated."
+    },
+    "requires": []
+  },
+  {
+    "id": "volume-urine-casts",
+    "area": "Urinalysis",
+    "group": "Urinary sediment",
+    "title": "The matrix and outline of a urinary cast",
+    "objective": "Relate the shape of a cast to its origin and distinguish the material forming the cast from its inclusions.",
+    "sources": [
+      "Brunzel, Fundamentals of Urine & Body Fluid Analysis, 3rd ed. · PDF p. 195",
+      "Brunzel, Fundamentals of Urine & Body Fluid Analysis, 3rd ed. · PDF p. 196",
+      "Brunzel, Fundamentals of Urine & Body Fluid Analysis, 3rd ed. · PDF p. 198",
+      "Brunzel, Fundamentals of Urine & Body Fluid Analysis, 3rd ed. · PDF p. 199",
+      "Brunzel, Fundamentals of Urine & Body Fluid Analysis, 3rd ed. · PDF p. 200",
+      "BOC Study Guide, 7th ed. · PDF pp. 254, 255, 300, 301",
+      "Harr, Medical Laboratory Science Review, 4th ed. · PDF p. 362"
+    ],
+    "sections": [
+      {
+        "title": "A protein framework",
+        "body": "A cast takes shape inside a renal tubule. Uromodulin, also called Tamm–Horsfall protein, forms the main framework. Its fibers can trap cells, granules and other material, so a cast can contain several components while retaining a single outline."
+      },
+      {
+        "title": "Where the outline comes from",
+        "body": "A narrow tubular space gives a cast its cylindrical form. The long sides often run nearly parallel. The ends can be rounded or abrupt. Some casts narrow toward one end, and others curve. Width and length can vary even when two casts have similar contents."
+      },
+      {
+        "title": "A pale matrix can be hard to see",
+        "body": "A hyaline cast is mostly a uniform protein matrix. Its refractive index is close to that of the surrounding fluid, so its edges can be faint. Fine granules may be visible within the matrix. Reduced filtrate formation, slower flow and a more concentrated fluid can favor cast formation."
+      },
+      {
+        "title": "Where the edges stand out",
+        "body": "A waxy cast often has a dense, ground-glass appearance. Its borders are more distinct, and the side or end can show a crack or notch. Numerous recognizable cells can give a cellular cast its name. A single trapped cell can also occur in an otherwise hyaline cast."
+      }
+    ],
+    "example": {
+      "prompt": "A drawing shows several cells inside one long outline. Which part determines the overall shape?",
+      "solution": "The tubule molds the protein framework. The cells are inclusions within that framework, so their individual shapes do not determine the cast’s outline."
+    },
+    "walkthrough": {
+      "prompt": "Two casts have similar lengths. One has a faint edge and the other has a dense matrix with a fissure. What distinguishes them?",
+      "steps": [
+        "Similar length gives little information about the matrix.",
+        "A pale, nearly transparent matrix fits the hyaline description.",
+        "The sharply outlined matrix and fissure support the waxy description."
+      ]
+    },
+    "recall": {
+      "prompt": "How are uromodulin and Tamm–Horsfall protein related?",
+      "solution": "They are two names for the protein that forms the main framework of a urinary cast."
+    },
+    "requires": [
+      "9fca7bf88d2b8716fd0b18c042c6110bf6a22eabf1097a315d578c62e438eeaa",
+      "ddeca33077cd9a86a45eb7944ac22447f4e45ac32bf76a8561d97d2b61ea6470",
+      "3daf3a701310a549086a801257a002fe623f39048dee0884f20e9e92fb73c8ff"
+    ]
+  },
+  {
+    "id": "volume-urine-crystals",
+    "area": "Urinalysis",
+    "group": "Urinary sediment",
+    "title": "Plates, needles and spheres in urinary sediment",
+    "objective": "Compare crystal outlines, surface patterns and the limits of a single shape clue.",
+    "sources": [
+      "Brunzel, Fundamentals of Urine & Body Fluid Analysis, 3rd ed. · PDF p. 209",
+      "Brunzel, Fundamentals of Urine & Body Fluid Analysis, 3rd ed. · PDF p. 210",
+      "Brunzel, Fundamentals of Urine & Body Fluid Analysis, 3rd ed. · PDF p. 214",
+      "Brunzel, Fundamentals of Urine & Body Fluid Analysis, 3rd ed. · PDF p. 215",
+      "BOC Study Guide, 7th ed. · PDF pp. 256, 257, 262, 302, 303, 307"
+    ],
+    "sections": [
+      {
+        "title": "Shape and acidity describe different features",
+        "body": "Several kinds of crystals can occur in acidic urine. Calcium oxalate is one example. Uric acid is another, and its crystals may look like diamonds, barrels or clusters. Acidity alone cannot distinguish all of these forms."
+      },
+      {
+        "title": "Six-sided plates",
+        "body": "Cystine commonly forms flat, colorless plates with six sides. The sides can be unequal, and overlapping plates can look layered. Thin uric acid crystals sometimes have a similar outline. Counting six sides gives a useful description, but the shape can have more than one explanation."
+      },
+      {
+        "title": "Needles and bundles",
+        "body": "Tyrosine forms slender needles. Several together may look like a sheaf or a radiating cluster. A group can have a broad outline even when each element is long and thin. The individual elements help explain the shape of the whole cluster."
+      },
+      {
+        "title": "Patterns inside a sphere",
+        "body": "Leucine crystals are yellow to brown and rounded. Concentric rings can run around the center, or fine lines can radiate toward the rim. In a leucine sphere those markings lie within one rounded boundary. A bundle of tyrosine has separate needle-like elements."
+      }
+    ],
+    "example": {
+      "prompt": "Why might a cluster have a rounded footprint even though its parts are needles?",
+      "solution": "Needles extending in several directions can outline a roughly round area. The fine, projecting elements distinguish the cluster from one sphere marked with rings."
+    },
+    "walkthrough": {
+      "prompt": "Compare an overlapping group of six-sided, colorless plates with one yellow-brown sphere marked by concentric rings.",
+      "steps": [
+        "The plates have straight edges. The sphere has one continuous curved boundary.",
+        "The plates overlap, while the rings are markings inside the sphere.",
+        "The layered plates resemble the cystine illustration. The marked sphere fits the description of leucine."
+      ]
+    },
+    "recall": {
+      "prompt": "Why is a six-sided outline insufficient to establish crystal identity?",
+      "solution": "Both cystine plates and some thin uric acid crystals can have six sides."
+    },
+    "requires": [
+      "07cf4cef6559f582ae6c992808e47e7fd50e2c5cb83568a30bb5fc9f5e8d85a4",
+      "3b4db5da831702920c12d9006eca5e26a1cd181b2716b3880badfd3ff3dbbb2f",
+      "51b335f626654bcd5d5b617eb9227a822267377e0327d263f177ed3063a901fa"
+    ]
+  },
+  {
+    "id": "volume-micro-names",
+    "area": "Microbiology",
+    "group": "Taxonomy and naming",
+    "title": "How a scientific name locates a species",
+    "objective": "Read the two parts of a species name and place a genus within the taxonomic hierarchy.",
+    "readingOnly": true,
+    "sources": [
+      "Bailey & Scott’s Diagnostic Microbiology, 14th ed. · PDF p. 20",
+      "Bailey & Scott’s Diagnostic Microbiology, 14th ed. · PDF p. 21",
+      "Bailey & Scott’s Diagnostic Microbiology, 14th ed. · PDF p. 22"
+    ],
+    "sections": [
+      {
+        "title": "Three roles of taxonomy",
+        "body": "Classification organizes organisms into groups. Nomenclature supplies rules for naming those groups. Identification assigns an organism to a recognized group. A name lets different readers refer to the same group even when their descriptions emphasize different features."
+      },
+      {
+        "title": "Nested groups",
+        "body": "A taxon is a group at a particular level of classification. A family can contain several genera. Each genus can contain several species. Two species in the same genus therefore share a family. Two species in the same family can belong to different genera."
+      },
+      {
+        "title": "The two parts of the name",
+        "body": "The first word of a scientific species name gives the genus and begins with a capital letter. The second word is the specific epithet and begins with a lowercase letter. Both words together name the species. In printed scientific text, the two words are generally set in italics."
+      },
+      {
+        "title": "What an abbreviation leaves out",
+        "body": "When the context makes the genus unambiguous, a writer can shorten it to its initial followed by a period. The second word stays in full. The abbreviation “sp.” refers to one species, while “spp.” refers to more than one."
+      }
+    ],
+    "example": {
+      "prompt": "Two full names have the same first word and different second words. What do they share?",
+      "solution": "The first word places both species in the same genus. The different epithets distinguish the two species within that genus."
+    },
+    "walkthrough": {
+      "prompt": "A reference table places two genera in the same family. What follows from the family label?",
+      "steps": [
+        "A family includes genera, and each genus groups species.",
+        "The two genera share the broader family designation.",
+        "Species from those different genera have different first words in their full scientific names."
+      ]
+    },
+    "recall": {
+      "prompt": "What information is lost when the genus is shortened to one letter?",
+      "solution": "The initial alone can stand for several genera. The full name earlier in the text resolves which genus the writer means."
+    },
+    "requires": []
+  }
+]

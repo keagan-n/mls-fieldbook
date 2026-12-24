@@ -1,4 +1,4 @@
-import { getCase, secondsPerCase, type Case, type Credential } from './library'
+import { byId, openable, getCase, secondsPerCase, type Case, type Credential } from './library'
 import type { Attempt, Item, Mode, Profile, Session } from './profile'
 import { shuffle } from './schedule'
 
@@ -37,6 +37,8 @@ export function createSession(
     throw Error('Choose distinct cases')
   const items = set.map((q) => ({ id: q.id, order: shuffle([0, 1, 2, 3]) }))
   const target = mode === 'Exam' ? (set[0].pool === 'amt' ? 'AMT' : 'ASCP') : credential
+  if (set.some((q) => byId.get(q.id) !== q) || !openable({ mode, items, target }))
+    throw Error('Unavailable case or incomplete form')
   const adjust = mode === 'Exam' && target === 'ASCP' && adjustOrder
   return {
     items: adjust ? reorder(items, 0, 1) : items,
@@ -117,7 +119,7 @@ function complete(p: Profile, s: Session, at: number, expired = false) {
 }
 export function transition(p: Profile, a: Action, at = Date.now()): Profile {
   const s = p.session
-  if (!s || s.phase === 'done') return p
+  if (!s || s.phase === 'done' || !openable(s)) return p
   if (ended(s, at)) return complete(p, s, s.deadline!, true)
   if (a.type === 'expire') return p
   if (a.type === 'finish' && s.stream) {

@@ -1,3 +1,4 @@
+import { checkCatalog } from './catalog.mjs'
 import { packager } from '@electron/packager'
 import { execFileSync } from 'node:child_process'
 import { tmpdir } from 'node:os'
@@ -41,7 +42,6 @@ const scratch = await mkdtemp(join(tmpdir(), 'fieldbook-stage-'))
 const source = join(scratch, 'app')
 const out = testing ? await mkdtemp(join(tmpdir(), 'fieldbook-check-')) : join(root, 'release')
 const dist = join(root, 'dist')
-const links = new Set()
 async function stage(path) {
   const input = join(dist, path)
   if (!(await lstat(input)).isFile()) throw Error('Expected regular build file: ' + path)
@@ -77,17 +77,11 @@ try {
     }
   }
   if (!fixture) {
-    const data = JSON.parse(await readFile(join(root, 'app', 'generated.json'), 'utf8'))
-    for (const entry of [...data.cases, ...data.lessons, { sources: [...data.guide, ...data.amtGuide] }])
-      for (const [, url] of entry.sources) {
-        const link = new URL(url)
-        if (link.protocol !== 'https:' || link.username || link.password || link.port)
-          throw Error('Invalid reference')
-        links.add(link.href)
-      }
+    await checkCatalog()
+    const data = await readFile(join(root, 'app', 'generated.json'), 'utf8')
+    if (/https?:\/\//i.test(data)) throw Error('Online study reference in offline catalog')
     await copyFile(join(root, 'THIRD_PARTY_NOTICES.txt'), join(source, 'THIRD_PARTY_NOTICES.txt'))
   }
-  await writeFile(join(source, 'links.json'), JSON.stringify([...links]))
   await copyFile(join(import.meta.dirname, 'main.cjs'), join(source, 'main.cjs'))
   const library = [
     'portableAccess.cjs',

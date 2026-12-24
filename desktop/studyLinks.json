@@ -1,123 +1,316 @@
 [
   {
-    "book": "a14ceb122a71c6dbc4af7538360dc426b7031b047f21aca3f39a01fbb0eb5b37",
-    "page": 174,
-    "x": 365,
-    "y": 60,
-    "width": 143,
-    "height": 144,
-    "label": "Mature eosinophil · cell film",
-    "lessonId": "heme-differential",
-    "section": 1
+    "book": "879b7c922628fb4ee0ac4118be38a6cd594e5b925e7e8a87b7871f73c913a595",
+    "lessonId": "book-photometry",
+    "section": 0,
+    "page": 313,
+    "x": 175,
+    "y": 358,
+    "width": 149,
+    "height": 82,
+    "label": "Incident light I and transmitted light T · Bishop, Fig. 5.3, PDF p. 313"
+  },
+  {
+    "book": "879b7c922628fb4ee0ac4118be38a6cd594e5b925e7e8a87b7871f73c913a595",
+    "lessonId": "book-photometry",
+    "section": 1,
+    "page": 314,
+    "x": 85,
+    "y": 224,
+    "width": 337,
+    "height": 122,
+    "label": "Five equal layers, each transmitting 70% of incoming light · Bishop, Fig. 5.4A, PDF p. 314"
+  },
+  {
+    "book": "879b7c922628fb4ee0ac4118be38a6cd594e5b925e7e8a87b7871f73c913a595",
+    "lessonId": "book-photometry",
+    "section": 3,
+    "page": 314,
+    "x": 380,
+    "y": 350,
+    "width": 146,
+    "height": 196,
+    "label": "Absorbance rises in proportion to concentration · Bishop, Fig. 5.4D, PDF p. 314",
+    "pointers": [
+      [
+        0.515,
+        0.582
+      ]
+    ]
   },
   {
     "book": "a14ceb122a71c6dbc4af7538360dc426b7031b047f21aca3f39a01fbb0eb5b37",
-    "page": 175,
-    "x": 335,
-    "y": 60,
-    "width": 203,
-    "height": 144,
-    "label": "Mature basophil · cell film",
-    "lessonId": "heme-differential",
-    "section": 1
+    "lessonId": "book-heme",
+    "section": 0,
+    "page": 142,
+    "x": 146,
+    "y": 556,
+    "width": 176,
+    "height": 173,
+    "label": "Four heme groups in a hemoglobin molecule · Rodak, Fig. 10-1, PDF p. 142",
+    "pointers": [
+      [
+        0.571,
+        0.297
+      ],
+      [
+        0.341,
+        0.514
+      ],
+      [
+        0.764,
+        0.514
+      ],
+      [
+        0.575,
+        0.724
+      ]
+    ]
   },
   {
     "book": "a14ceb122a71c6dbc4af7538360dc426b7031b047f21aca3f39a01fbb0eb5b37",
-    "page": 179,
-    "x": 343,
-    "y": 435,
-    "width": 164,
+    "lessonId": "book-heme",
+    "section": 1,
+    "page": 142,
+    "x": 344,
+    "y": 52,
+    "width": 184,
+    "height": 187,
+    "label": "Ferrous iron at the center of heme · Rodak, Fig. 10-2, PDF p. 142",
+    "pointers": [
+      [
+        0.512,
+        0.494
+      ]
+    ]
+  },
+  {
+    "book": "a14ceb122a71c6dbc4af7538360dc426b7031b047f21aca3f39a01fbb0eb5b37",
+    "lessonId": "book-globin",
+    "section": 3,
+    "page": 146,
+    "x": 130,
+    "y": 570,
+    "width": 351,
     "height": 150,
-    "label": "Small resting lymphocyte · cell film",
-    "lessonId": "heme-leukocytes",
-    "section": 3
+    "label": "Beta chain production overtakes gamma chain production after birth · Rodak, Fig. 10-6B, PDF p. 146",
+    "pointers": [
+      [
+        0.69,
+        0.436
+      ]
+    ]
   },
   {
-    "book": "a14ceb122a71c6dbc4af7538360dc426b7031b047f21aca3f39a01fbb0eb5b37",
-    "page": 509,
-    "x": 57,
-    "y": 556,
-    "width": 237,
-    "height": 168,
-    "label": "Reactive lymphocyte · cell film",
-    "lessonId": "heme-leukocytes",
-    "section": 3
+    "book": "5c15b6ae4978f177e45929d1cbf2a54f4971073ccd99136549af3be368c2da94",
+    "lessonId": "book-antibody",
+    "section": 1,
+    "page": 74,
+    "x": 50,
+    "y": 503,
+    "width": 518,
+    "height": 61,
+    "label": "Heavy chains of the five antibody classes · Harmening, Table 3-5, PDF p. 74"
   },
   {
-    "book": "a14ceb122a71c6dbc4af7538360dc426b7031b047f21aca3f39a01fbb0eb5b37",
-    "page": 509,
-    "x": 318,
-    "y": 561,
-    "width": 237,
-    "height": 163,
-    "label": "Plasmacytoid reactive lymphocyte · cell film",
-    "lessonId": "heme-leukocytes",
-    "section": 3
+    "book": "5c15b6ae4978f177e45929d1cbf2a54f4971073ccd99136549af3be368c2da94",
+    "lessonId": "book-abo",
+    "section": 0,
+    "page": 143,
+    "x": 47,
+    "y": 175,
+    "width": 244,
+    "height": 309,
+    "label": "Terminal galactose on a type 2 precursor chain · Harmening, Fig. 6-3, PDF p. 143",
+    "pointers": [
+      [
+        0.367,
+        0.132
+      ]
+    ]
   },
   {
-    "book": "a14ceb122a71c6dbc4af7538360dc426b7031b047f21aca3f39a01fbb0eb5b37",
-    "page": 279,
-    "x": 316,
-    "y": 229,
+    "book": "5c15b6ae4978f177e45929d1cbf2a54f4971073ccd99136549af3be368c2da94",
+    "lessonId": "book-abo",
+    "section": 1,
+    "page": 143,
+    "x": 309,
+    "y": 175,
+    "width": 242,
+    "height": 250,
+    "label": "Fucose on the H antigen · Harmening, Fig. 6-4, PDF p. 143"
+  },
+  {
+    "book": "5c15b6ae4978f177e45929d1cbf2a54f4971073ccd99136549af3be368c2da94",
+    "lessonId": "book-abo",
+    "section": 2,
+    "page": 144,
+    "x": 49,
+    "y": 53,
+    "width": 250,
+    "height": 265,
+    "label": "A antigen with terminal N-acetylgalactosamine · Harmening, Fig. 6-5, PDF p. 144"
+  },
+  {
+    "book": "5c15b6ae4978f177e45929d1cbf2a54f4971073ccd99136549af3be368c2da94",
+    "lessonId": "book-abo",
+    "section": 2,
+    "page": 144,
+    "x": 321,
+    "y": 53,
     "width": 241,
-    "height": 161,
-    "label": "Absent marrow iron · marrow aspirate",
-    "lessonId": "heme-anemia",
-    "section": 1
+    "height": 277,
+    "label": "B antigen with terminal D-galactose · Harmening, Fig. 6-6, PDF p. 144"
   },
   {
-    "book": "a14ceb122a71c6dbc4af7538360dc426b7031b047f21aca3f39a01fbb0eb5b37",
-    "page": 279,
-    "x": 316,
-    "y": 397,
-    "width": 241,
-    "height": 161,
-    "label": "Increased marrow iron · marrow aspirate",
-    "lessonId": "heme-anemia",
-    "section": 1
+    "book": "5c028e191f74c683474d7b2396b54df70957df6e4a02cf8c047b3220d8012396",
+    "lessonId": "volume-micro-names",
+    "section": 1,
+    "page": 21,
+    "x": 51,
+    "y": 172,
+    "width": 245,
+    "height": 133,
+    "label": "Taxonomic ranks from domain to species · Bailey & Scott, Ch. 1, PDF p. 21"
   },
   {
-    "book": "a14ceb122a71c6dbc4af7538360dc426b7031b047f21aca3f39a01fbb0eb5b37",
-    "page": 614,
-    "x": 55,
-    "y": 556,
-    "width": 240,
-    "height": 158,
-    "label": "Ring sideroblast · bone marrow",
-    "lessonId": "heme-marrow",
-    "section": 2
+    "book": "ab0f6beccb90c75648403c8c8ab09c893399174f0281c2e3c6d62a221dd80b2d",
+    "lessonId": "volume-urine-epithelium",
+    "section": 0,
+    "page": 191,
+    "x": 180,
+    "y": 108,
+    "width": 108,
+    "height": 103,
+    "label": "Squamous epithelial cell · Brunzel, Table 8-8, PDF p. 191"
   },
   {
-    "book": "a14ceb122a71c6dbc4af7538360dc426b7031b047f21aca3f39a01fbb0eb5b37",
-    "page": 749,
-    "x": 55,
-    "y": 61,
-    "width": 240,
-    "height": 191,
-    "label": "Increased platelet number · peripheral blood",
-    "lessonId": "heme-mpn",
-    "section": 0
+    "book": "ab0f6beccb90c75648403c8c8ab09c893399174f0281c2e3c6d62a221dd80b2d",
+    "lessonId": "volume-urine-epithelium",
+    "section": 1,
+    "page": 191,
+    "x": 180,
+    "y": 236,
+    "width": 95,
+    "height": 101,
+    "label": "Several forms of urothelial cells · Brunzel, Table 8-8, PDF p. 191"
   },
   {
-    "book": "a14ceb122a71c6dbc4af7538360dc426b7031b047f21aca3f39a01fbb0eb5b37",
-    "page": 760,
-    "x": 77,
-    "y": 61,
-    "width": 196,
-    "height": 195,
-    "label": "Giant platelets · peripheral blood",
-    "lessonId": "heme-itp",
-    "section": 0
+    "book": "ab0f6beccb90c75648403c8c8ab09c893399174f0281c2e3c6d62a221dd80b2d",
+    "lessonId": "volume-urine-epithelium",
+    "section": 3,
+    "page": 195,
+    "x": 326,
+    "y": 299,
+    "width": 221,
+    "height": 157,
+    "label": "Lipid droplets within an oval fat body · Brightfield, 400× · Brunzel, Fig. 8-31, PDF p. 195",
+    "pointers": [
+      [
+        0.526,
+        0.438
+      ]
+    ]
   },
   {
-    "book": "a14ceb122a71c6dbc4af7538360dc426b7031b047f21aca3f39a01fbb0eb5b37",
-    "page": 848,
-    "x": 316,
-    "y": 535,
-    "width": 240,
+    "book": "ab0f6beccb90c75648403c8c8ab09c893399174f0281c2e3c6d62a221dd80b2d",
+    "lessonId": "volume-urine-casts",
+    "section": 1,
+    "page": 196,
+    "x": 65,
+    "y": 392,
+    "width": 221,
+    "height": 144,
+    "label": "Hyaline casts and a tapered cylindroid · Phase contrast, 100× · Brunzel, Fig. 8-33, PDF p. 196"
+  },
+  {
+    "book": "ab0f6beccb90c75648403c8c8ab09c893399174f0281c2e3c6d62a221dd80b2d",
+    "lessonId": "volume-urine-casts",
+    "section": 2,
+    "page": 198,
+    "x": 332,
+    "y": 300,
+    "width": 221,
+    "height": 147,
+    "label": "Hyaline cast with fine granulation · Phase contrast, 400× · Brunzel, Fig. 8-40, PDF p. 198",
+    "pointers": [
+      [
+        0.66,
+        0.5
+      ]
+    ]
+  },
+  {
+    "book": "ab0f6beccb90c75648403c8c8ab09c893399174f0281c2e3c6d62a221dd80b2d",
+    "lessonId": "volume-urine-casts",
+    "section": 3,
+    "page": 200,
+    "x": 65,
+    "y": 359,
+    "width": 221,
+    "height": 150,
+    "label": "Waxy cast · Interference contrast, 100× · Brunzel, Fig. 8-41B, PDF p. 200",
+    "pointers": [
+      [
+        0.55,
+        0.5
+      ]
+    ]
+  },
+  {
+    "book": "ab0f6beccb90c75648403c8c8ab09c893399174f0281c2e3c6d62a221dd80b2d",
+    "lessonId": "volume-urine-crystals",
+    "section": 1,
+    "page": 215,
+    "x": 59,
+    "y": 378,
+    "width": 221,
+    "height": 143,
+    "label": "Overlapping and isolated cystine plates · Brightfield, 400× · Brunzel, Fig. 8-79, PDF p. 215",
+    "pointers": [
+      [
+        0.794,
+        0.545
+      ]
+    ]
+  },
+  {
+    "book": "ab0f6beccb90c75648403c8c8ab09c893399174f0281c2e3c6d62a221dd80b2d",
+    "lessonId": "volume-urine-crystals",
+    "section": 2,
+    "page": 215,
+    "x": 326,
+    "y": 378,
+    "width": 221,
+    "height": 147,
+    "label": "Cluster of tyrosine needles · Brightfield, 400× · Brunzel, Fig. 8-80, PDF p. 215",
+    "pointers": [
+      [
+        0.706,
+        0.5
+      ]
+    ]
+  },
+  {
+    "book": "879b7c922628fb4ee0ac4118be38a6cd594e5b925e7e8a87b7871f73c913a595",
+    "lessonId": "volume-chem-optical-components",
+    "section": 0,
+    "page": 316,
+    "x": 120,
+    "y": 135,
+    "width": 375,
+    "height": 105,
+    "label": "Single-beam spectrophotometer · Bishop, Fig. 5.5, PDF p. 316"
+  },
+  {
+    "book": "879b7c922628fb4ee0ac4118be38a6cd594e5b925e7e8a87b7871f73c913a595",
+    "lessonId": "volume-chem-fluorescence",
+    "section": 0,
+    "page": 327,
+    "x": 187,
+    "y": 493,
+    "width": 237,
     "height": 167,
-    "label": "Nucleated red cells and polychromasia · premature newborn peripheral blood",
-    "lessonId": "heme-indices",
-    "section": 4
+    "label": "Absorption and fluorescence peaks of quinine · Bishop, Fig. 5.12, PDF p. 327"
   }
 ]

@@ -40,7 +40,7 @@ export function LessonPicker({
   useEffect(() => {
     list.current?.scrollTo(0, 0)
   }, [term, area, view])
-  const group = lessonsFor(subjects)
+  const group = lessonsFor(subjects).filter((l) => forList || !l.readingOnly)
   const existing = forList ? (profile.readingList ?? []) : []
   const noun = forList ? 'lessons' : 'topics'
   const countLabel = forList
@@ -285,7 +285,8 @@ export function ChosenTopics({
       <p>Open a lesson, or practice just these topics.</p>
       <div className="topic-cards">
         {ids.map((id) => {
-          const l = lessonMap.get(id)!
+          const l = lessonMap.get(id)
+          if (!l) return null
           return (
             <button key={l.id} onClick={() => learn(id)}>
               <SubjectIcon area={l.area} />

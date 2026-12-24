@@ -2,11 +2,11 @@
 
 **Public study preview.** This independent tool is available through GitHub Releases. Source, previously published tags, historical release assets and educational content are visible. The project has no open-source license. Third-party components retain their own notices. Neither exam organization endorses the app.
 
-The checks below describe continuing release work. Publication does not establish clinical validation, a right to redistribute third-party material or equivalence to a live exam. When reporting a content issue, give the app version, lesson title or case identifier, and a public reference. Omit personal information, learner backups and private course materials.
+The checks below describe continuing release work. Publication does not establish clinical validation, a right to redistribute third-party material or equivalence to a live exam. When reporting a content issue, give the app version, lesson title or case identifier, and the book edition and page. Omit personal information, learner backups and private course materials.
 
 ## Scope of the review
 
-The source contains the full authored case bank, keys, explanations, reference targets and lessons. The packaged app also contains this material. The source PDFs and private research notes are excluded from the release. Excluding the files alone does not settle permissions for the study text, tables or illustrations.
+The public source and desktop app include the limited textbook-based learning set, its keys and explanations, the history index and content match digests. Earlier published tags and downloads retain their former material. The source PDFs and private research notes are excluded from the release. Excluding the files alone does not settle permissions for the study text, tables or illustrations.
 
 - [ ] **Content and rights.** Check the origin of every lesson, stem, explanation, practice dataset, table, reference target, image and icon. Document terms or permission where appropriate. Replace material whose reuse is unresolved. Check the exam names, any marks and the description of independence. Keep the source inventory and any correspondence private.
 - [ ] **Clinical and editorial review.** Have qualified MLS reviewers solve cases independently, starting with Chemistry, Hematology and Blood banking. Record the case ID, reviewer, source revision, decision, correction and recheck. Use the [authoring checklist](content.md). Verify the anticoagulant, transfusion, eligibility, assay and reporting examples against current sources and the intended jurisdiction.

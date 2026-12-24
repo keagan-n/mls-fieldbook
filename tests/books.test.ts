@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { byId, lessonMap } from '../app/core/library'
+import { caseIndex, topicIndex } from '../app/core/library'
 import { bocSets, harrSets, type Region } from '../app/features/books/pages'
 import atlas from '../app/features/books/atlas.json'
 import { identify } from '../app/features/books/originals'
@@ -73,7 +73,7 @@ describe('Local PDF references', () => {
   it('has valid page and item references, with no direct jump to a held item', () => {
     const sets = bocSets('')
     for (const [k, v] of Object.entries(links)) {
-      expect(byId.has(k) || lessonMap.has(k)).toBe(true)
+      expect(caseIndex.has(k) || topicIndex.has(k)).toBe(true)
       if ('boc' in v) {
         const s = sets[v.boc.chapter - 1]
         expect(v.boc.item).toBeGreaterThan(0)

@@ -1,0 +1,914 @@
+{
+  "ascp": [
+    {
+      "id": "SPK001",
+      "lessonId": "book-photometry",
+      "topic": "Calibration",
+      "stem": "A calibrator containing 60 mg/L gives an absorbance of 0.30. At the same wavelength and path length, a sample gives 0.45. The calibration line passes through zero. What is the sample concentration?",
+      "options": [
+        "90 mg/L",
+        "40 mg/L",
+        "75 mg/L",
+        "120 mg/L"
+      ],
+      "why": [
+        "The absorbance ratio is 0.45 ÷ 0.30 = 1.5. Multiplying 60 mg/L by 1.5 gives 90 mg/L.",
+        "This uses the inverse ratio, 0.30 ÷ 0.45. The higher absorbance calls for a higher concentration.",
+        "An increase from 60 to 75 mg/L is 25%. The absorbance rose by 50%.",
+        "Twice the calibrator concentration would give an absorbance of 0.60."
+      ],
+      "sources": [
+        "Bishop et al., Clinical Chemistry: Principles, Techniques, and Correlations, 8th ed. · PDF p. 315"
+      ]
+    },
+    {
+      "id": "SPK002",
+      "lessonId": "book-globin",
+      "topic": "Globin production",
+      "stem": "Which change in globin chain production accompanies the normal transition from fetal to adult hemoglobin after birth?",
+      "options": [
+        "Beta chain production rises and gamma falls.",
+        "Gamma chain production rises and beta falls.",
+        "Delta chain production rises and alpha falls.",
+        "Epsilon chain production rises and gamma falls."
+      ],
+      "why": [
+        "The major shift is from Hb F (α₂γ₂) toward Hb A (α₂β₂). Both contain alpha chains.",
+        "This reverses the direction of the postnatal switch.",
+        "Alpha production remains substantial as the major hemoglobin changes. Delta chains account for a small fraction.",
+        "Epsilon chains occur in embryonic hemoglobins. Beta chains become the major partner of alpha chains after birth."
+      ],
+      "sources": [
+        "Rodak’s Hematology: Clinical Principles and Applications, 5th ed. · PDF pp. 146–147"
+      ]
+    },
+    {
+      "id": "SPK003",
+      "lessonId": "book-antibody",
+      "topic": "Antibody fragments",
+      "stem": "Which part of an IgG molecule mediates its transfer across the placenta?",
+      "options": [
+        "Fc region",
+        "Light-chain variable region",
+        "Heavy-chain variable region",
+        "Light-chain constant region"
+      ],
+      "why": [
+        "Placental transfer depends on the Fc portion of IgG, formed by the heavy chains.",
+        "The light-chain variable region contributes to the antigen-binding site.",
+        "The heavy-chain variable region helps form an antigen-binding site at the tip of an arm.",
+        "The light-chain constant region lies in an arm of the molecule, outside Fc."
+      ],
+      "sources": [
+        "Harmening, Modern Blood Banking & Transfusion Practices, 7th ed. · PDF pp. 74–75"
+      ]
+    },
+    {
+      "id": "SPK004",
+      "lessonId": "book-center",
+      "topic": "Effect of an extreme result",
+      "stem": "The highest of five distinct results is corrected from 28 to 82 mg/L. The other four results are unchanged. What happens to the mean and median?",
+      "options": [
+        "The mean increases and the median stays the same.",
+        "The mean and median both increase.",
+        "The mean stays the same and the median increases.",
+        "The mean and median both stay the same."
+      ],
+      "why": [
+        "The sum increases by 54 mg/L, raising the mean by 10.8 mg/L. The third value in order stays in place.",
+        "The highest value remains last, so the middle value is unchanged.",
+        "Every result contributes to the mean. The changed result remains above the median.",
+        "The median is unchanged, but the new sum raises the mean."
+      ],
+      "sources": [
+        "Doucette, Mathematics for the Clinical Laboratory, 3rd ed. · PDF pp. 447, 449–450"
+      ]
+    },
+    {
+      "id": "SPK005",
+      "lessonId": "volume-chem-optical-components",
+      "topic": "Spectral bandpass",
+      "stem": "A monochromator has a single transmission peak at 550 nm. Transmission is half its maximum at 546 and 554 nm. What is the bandpass?",
+      "options": [
+        "8 nm",
+        "4 nm",
+        "16 nm",
+        "550 nm"
+      ],
+      "why": [
+        "Bandpass is the full width at half maximum. The two wavelengths differ by 554 − 546 = 8 nm.",
+        "Four nanometers is the distance from the center to one edge.",
+        "The two limits already span the full width. Doubling their difference counts it twice.",
+        "The peak wavelength gives the center of the band."
+      ],
+      "sources": [
+        "Bishop et al., Clinical Chemistry: Principles, Techniques, and Correlations, 8th ed. · PDF p. 316"
+      ]
+    },
+    {
+      "id": "SPK006",
+      "lessonId": "book-heme",
+      "topic": "Oxygen capacity",
+      "stem": "One hemoglobin molecule has three hemes with Fe²⁺ and one heme with Fe³⁺. How many O₂ molecules can bind at most?",
+      "options": [
+        "3",
+        "1",
+        "2",
+        "4"
+      ],
+      "why": [
+        "Each of the three ferrous hemes can bind one O₂ molecule. The ferric heme cannot bind oxygen.",
+        "One is the number of unavailable hemes.",
+        "Each available heme binds one whole oxygen molecule, so three ferrous sites can all contribute.",
+        "Four would require all four hemes to contain ferrous iron."
+      ],
+      "sources": [
+        "Rodak’s Hematology: Clinical Principles and Applications, 5th ed. · PDF p. 142"
+      ]
+    },
+    {
+      "id": "SPK007",
+      "lessonId": "book-abo",
+      "topic": "ABO precursors",
+      "stem": "Which sugar does H transferase add to the terminal galactose of a type 2 precursor chain?",
+      "options": [
+        "L-fucose",
+        "D-galactose",
+        "N-acetylgalactosamine",
+        "N-acetylglucosamine"
+      ],
+      "why": [
+        "The H transferase adds L-fucose to a terminal galactose on the precursor.",
+        "The precursor already contains terminal galactose. The B transferase adds another galactose later.",
+        "The A transferase adds this sugar to H after H has formed.",
+        "This sugar occurs within the type 2 precursor chain."
+      ],
+      "sources": [
+        "Harmening, Modern Blood Banking & Transfusion Practices, 7th ed. · PDF pp. 143–144"
+      ]
+    },
+    {
+      "id": "SPK008",
+      "lessonId": "book-variation",
+      "topic": "Relative precision",
+      "stem": "A series of measurements has a mean of 80 mg/L and a coefficient of variation of 2.5%. What is the standard deviation?",
+      "options": [
+        "2.0 mg/L",
+        "0.2 mg/L",
+        "3.2 mg/L",
+        "32.0 mg/L"
+      ],
+      "why": [
+        "The SD is 80 × 0.025 = 2.0 mg/L.",
+        "This corresponds to a CV of 0.25%, one tenth of the stated percentage.",
+        "An SD of 3.2 mg/L would give a CV of 4%.",
+        "Dividing 80 by 2.5 treats the percentage as a divisor. An SD of 32 mg/L would give a CV of 40%."
+      ],
+      "sources": [
+        "Doucette, Mathematics for the Clinical Laboratory, 3rd ed. · PDF p. 467"
+      ]
+    },
+    {
+      "id": "SPK009",
+      "lessonId": "volume-chem-fluorescence",
+      "topic": "Fluorescence peaks",
+      "stem": "A compound has an excitation maximum at 365 nm and an emission maximum at 445 nm. What is the Stokes shift expressed as a wavelength difference?",
+      "options": [
+        "80 nm",
+        "40 nm",
+        "405 nm",
+        "810 nm"
+      ],
+      "why": [
+        "The wavelength difference is 445 − 365 = 80 nm.",
+        "This is half the separation between the peaks.",
+        "This is the midpoint of the two wavelengths.",
+        "This is the sum of the two wavelengths."
+      ],
+      "sources": [
+        "Bishop et al., Clinical Chemistry: Principles, Techniques, and Correlations, 8th ed. · PDF p. 327"
+      ]
+    },
+    {
+      "id": "SPK010",
+      "lessonId": "book-heme",
+      "topic": "Globin chain length",
+      "stem": "Which of these mature globin chains contains 141 amino acids?",
+      "options": [
+        "Alpha",
+        "Beta",
+        "Delta",
+        "Gamma"
+      ],
+      "why": [
+        "The mature alpha chain contains 141 amino acids.",
+        "A beta chain has 146 residues.",
+        "The delta chain in Hb A₂ has 146 residues.",
+        "Both forms of the gamma chain listed in Rodak have 146 residues."
+      ],
+      "sources": [
+        "Rodak’s Hematology: Clinical Principles and Applications, 5th ed. · PDF p. 142"
+      ]
+    },
+    {
+      "id": "SPK011",
+      "lessonId": "book-antibody",
+      "topic": "Immunoglobulin structure",
+      "stem": "Which light-chain type can occur in both IgG and IgA?",
+      "options": [
+        "Kappa",
+        "Mu",
+        "Delta",
+        "Gamma"
+      ],
+      "why": [
+        "Kappa and lambda are light-chain types shared by all classes.",
+        "Mu is the heavy chain of IgM.",
+        "Delta is the heavy chain of IgD.",
+        "Gamma denotes a heavy chain of IgG."
+      ],
+      "sources": [
+        "Harmening, Modern Blood Banking & Transfusion Practices, 7th ed. · PDF pp. 74–75"
+      ]
+    },
+    {
+      "id": "SPK012",
+      "lessonId": "book-spread",
+      "topic": "Variance and units",
+      "stem": "A laboratory expresses all measurements in mg/L. The sample standard deviation is 1.50 mg/L. How should the sample variance be reported?",
+      "options": [
+        "2.25 (mg/L)²",
+        "2.25 mg/L",
+        "1.50 (mg/L)²",
+        "1.50 mg/L"
+      ],
+      "why": [
+        "Squaring the standard deviation squares both its value and its units. The variance is 1.50² = 2.25 (mg/L)².",
+        "The number is squared, but the unit also needs to be squared.",
+        "The unit is correct. Squaring the numerical value gives 2.25.",
+        "This is the original standard deviation."
+      ],
+      "sources": [
+        "Doucette, Mathematics for the Clinical Laboratory, 3rd ed. · PDF pp. 457, 460"
+      ]
+    }
+  ],
+  "amt": [
+    {
+      "id": "MTK001",
+      "lessonId": "book-concentration-units",
+      "topic": "Concentration units",
+      "stem": "A report lists a concentration of 0.72 g/L. Which value in mg/dL represents the same concentration?",
+      "options": [
+        "72 mg/dL",
+        "7.2 mg/dL",
+        "720 mg/dL",
+        "7,200 mg/dL"
+      ],
+      "why": [
+        "There are 720 mg in 0.72 g. Dividing by 10 dL per liter gives 72 mg/dL.",
+        "This moves the decimal one place too far when converting the volume.",
+        "This is the number of milligrams per liter, before converting to deciliters.",
+        "Multiplying by 10 would increase the number even though the volume decreases from a liter to a deciliter."
+      ],
+      "sources": [
+        "Doucette, Mathematics for the Clinical Laboratory, 3rd ed. · PDF pp. 100–101"
+      ]
+    },
+    {
+      "id": "MTK002",
+      "lessonId": "book-heme",
+      "topic": "Heme structure",
+      "stem": "Which structure directly surrounds the iron ion within heme?",
+      "options": [
+        "A protoporphyrin IX ring",
+        "A pair of alpha chains",
+        "A pair of beta chains",
+        "A complete globin tetramer"
+      ],
+      "why": [
+        "The iron ion lies at the center of the protoporphyrin IX ring.",
+        "The two alpha chains have separate heme groups. They do not form a shared ring around one iron ion.",
+        "Each beta chain has a pocket for its own heme group.",
+        "A tetramer contains four separate hemes, each with its own central iron."
+      ],
+      "sources": [
+        "Rodak’s Hematology: Clinical Principles and Applications, 5th ed. · PDF p. 142"
+      ]
+    },
+    {
+      "id": "MTK003",
+      "lessonId": "volume-chem-optical-components",
+      "topic": "Light sources",
+      "stem": "A spectrophotometer requires a continuous ultraviolet spectrum extending down to 165 nm. Which lamp provides this spectrum?",
+      "options": [
+        "Deuterium discharge lamp",
+        "Tungsten filament lamp",
+        "Tungsten–iodide lamp",
+        "Low-pressure mercury lamp"
+      ],
+      "why": [
+        "A deuterium discharge lamp provides continuous ultraviolet emission down to 165 nm.",
+        "Tungsten is used primarily in the visible and near-infrared regions.",
+        "The tungsten–iodide source is also suited to visible and near-infrared measurement.",
+        "Low-pressure mercury gives discrete spectral lines. The pressure qualifier matters."
+      ],
+      "sources": [
+        "Bishop et al., Clinical Chemistry: Principles, Techniques, and Correlations, 8th ed. · PDF p. 316"
+      ]
+    },
+    {
+      "id": "MTK004",
+      "lessonId": "book-antibody",
+      "topic": "Chain linkages",
+      "stem": "Which interaction provides the covalent link between the light chain and heavy chain of an immunoglobulin?",
+      "options": [
+        "A disulfide bond",
+        "A hydrogen bond",
+        "An ionic interaction",
+        "A van der Waals interaction"
+      ],
+      "why": [
+        "The two sulfur atoms form a covalent disulfide bond between the chains.",
+        "Hydrogen bonds help stabilize the structure. The S–S label identifies the covalent link.",
+        "The two sulfur atoms shown between the chains form a covalent bridge. Charge attraction does not describe that bridge.",
+        "Van der Waals forces are weaker interactions. The diagram marks a disulfide bridge."
+      ],
+      "sources": [
+        "Harmening, Modern Blood Banking & Transfusion Practices, 7th ed. · PDF p. 75"
+      ]
+    },
+    {
+      "id": "MTK005",
+      "lessonId": "book-center",
+      "topic": "Arithmetic mean",
+      "stem": "Four readings have a mean of 15 mg/L. Three of them are 12, 14 and 17 mg/L. What is the fourth reading?",
+      "options": [
+        "17 mg/L",
+        "15 mg/L",
+        "16 mg/L",
+        "18 mg/L"
+      ],
+      "why": [
+        "The four readings total 4 × 15 = 60 mg/L. The known readings total 43 mg/L, leaving 17 mg/L.",
+        "Adding 15 gives a total of 58 mg/L and a mean of 14.5 mg/L.",
+        "Adding 16 gives 59 mg/L, one unit short of the required total.",
+        "Adding 18 gives 61 mg/L, one unit above the required total."
+      ],
+      "sources": [
+        "Doucette, Mathematics for the Clinical Laboratory, 3rd ed. · PDF p. 447"
+      ]
+    },
+    {
+      "id": "MTK006",
+      "lessonId": "book-globin",
+      "topic": "Globin chain composition",
+      "stem": "Which embryonic hemoglobin contains alpha chains paired with epsilon chains?",
+      "options": [
+        "Hb Gower-2",
+        "Hb Gower-1",
+        "Hb Portland",
+        "Hb F"
+      ],
+      "why": [
+        "Hb Gower-2 contains two alpha and two epsilon chains.",
+        "Hb Gower-1 pairs epsilon with zeta chains.",
+        "Hb Portland pairs zeta with gamma chains.",
+        "Hb F pairs alpha with gamma chains."
+      ],
+      "sources": [
+        "Rodak’s Hematology: Clinical Principles and Applications, 5th ed. · PDF pp. 146–147"
+      ]
+    },
+    {
+      "id": "MTK007",
+      "lessonId": "book-photometry",
+      "topic": "Transmitted light",
+      "stem": "A detector receives 45 units of light from an incident beam of 180 units. What is the percent transmittance?",
+      "options": [
+        "25%",
+        "40%",
+        "75%",
+        "4%"
+      ],
+      "why": [
+        "The transmitted fraction is 45 ÷ 180 = 0.25, or 25%.",
+        "A transmittance of 40% would give 72 units at the detector.",
+        "This is the percentage of incident light that did not reach the detector.",
+        "A transmittance of 4% would give 0.04 × 180 = 7.2 units at the detector."
+      ],
+      "sources": [
+        "Bishop et al., Clinical Chemistry: Principles, Techniques, and Correlations, 8th ed. · PDF pp. 313, 315"
+      ]
+    },
+    {
+      "id": "MTK008",
+      "lessonId": "book-abo",
+      "topic": "Formation of A and B structures",
+      "stem": "Which carbohydrate structure serves as the direct substrate for both the A and the B transferases on red cells?",
+      "options": [
+        "H antigen",
+        "Unmodified type 2 precursor",
+        "A antigen",
+        "B antigen"
+      ],
+      "why": [
+        "The two transferases each add a characteristic sugar to the H structure.",
+        "The precursor must first acquire fucose to form H.",
+        "A antigen is the product of A transferase activity on H.",
+        "B antigen is the product of B transferase activity on H."
+      ],
+      "sources": [
+        "Harmening, Modern Blood Banking & Transfusion Practices, 7th ed. · PDF pp. 143–144"
+      ]
+    },
+    {
+      "id": "MTK009",
+      "lessonId": "book-spread",
+      "topic": "Spread of repeated results",
+      "stem": "A positive constant is added to every result in a series with a nonzero sample standard deviation. What happens to the sample standard deviation?",
+      "options": [
+        "It remains unchanged.",
+        "It increases by the constant.",
+        "It decreases by the constant.",
+        "It becomes zero."
+      ],
+      "why": [
+        "The mean shifts by the same amount as each result. All deviations from the mean stay the same.",
+        "The mean increases by the constant. The spread around the mean is preserved.",
+        "Subtracting the new mean cancels the shift in each result. The spread cannot decrease from that shift alone.",
+        "A shift cannot remove existing differences among results."
+      ],
+      "sources": [
+        "Doucette, Mathematics for the Clinical Laboratory, 3rd ed. · PDF pp. 457, 460"
+      ]
+    },
+    {
+      "id": "MTK010",
+      "lessonId": "book-globin",
+      "topic": "Sites of blood cell production",
+      "stem": "Which site accounts for the largest share of blood cell production in the fourth month of fetal development?",
+      "options": [
+        "Liver",
+        "Yolk sac",
+        "Spleen",
+        "Bone marrow"
+      ],
+      "why": [
+        "At four months, the liver accounts for the largest share of blood cell production in the developmental graph.",
+        "The yolk sac is prominent much earlier in development.",
+        "The spleen makes a smaller contribution during this period.",
+        "The marrow becomes predominant later in fetal development."
+      ],
+      "sources": [
+        "Rodak’s Hematology: Clinical Principles and Applications, 5th ed. · PDF p. 146"
+      ]
+    },
+    {
+      "id": "MTK011",
+      "lessonId": "book-photometry",
+      "topic": "Optical path length",
+      "stem": "A solution has an absorbance of 0.80 with a 1.0 cm light path. What absorbance is expected with a 0.50 cm path if concentration and molar absorptivity stay constant and Beer’s law holds?",
+      "options": [
+        "0.40",
+        "0.20",
+        "0.80",
+        "1.60"
+      ],
+      "why": [
+        "Absorbance is proportional to path length. Halving the path reduces 0.80 to 0.40.",
+        "This would correspond to a path one quarter of the original length.",
+        "This value assumes that changing the path has no effect.",
+        "This would require doubling the path length."
+      ],
+      "sources": [
+        "Bishop et al., Clinical Chemistry: Principles, Techniques, and Correlations, 8th ed. · PDF p. 315"
+      ]
+    },
+    {
+      "id": "MTK012",
+      "lessonId": "book-antibody",
+      "topic": "Heavy-chain classes",
+      "stem": "An immunoglobulin has epsilon heavy chains. Which class does it belong to?",
+      "options": [
+        "IgE",
+        "IgD",
+        "IgA",
+        "IgM"
+      ],
+      "why": [
+        "The epsilon heavy chain defines IgE.",
+        "IgD contains delta heavy chains.",
+        "IgA contains alpha heavy chains.",
+        "IgM contains mu heavy chains."
+      ],
+      "sources": [
+        "Harmening, Modern Blood Banking & Transfusion Practices, 7th ed. · PDF p. 74"
+      ]
+    }
+  ],
+  "library": [
+    {
+      "target": "ASCP",
+      "title": "ASCP · Book set 1",
+      "entries": [
+        {
+          "digest": "908d36f6e5494b1520d6748542e6d513c43baa1c7d3a4245af92af3c1bd99701",
+          "area": "Chemistry",
+          "book": 1,
+          "page": 195,
+          "keyPage": 230
+        },
+        {
+          "digest": "bb33b6c09655a8279c8bce81e4df5243a3d6b6cf39386c081bb452b4b28beabf",
+          "area": "Hematology",
+          "book": 1,
+          "page": 328,
+          "keyPage": 388
+        },
+        {
+          "digest": "72ff734860b5e8f5d3aef9a5f32dcda667ca2616848e44eca98b31b27b0be78f",
+          "area": "Blood banking",
+          "book": 1,
+          "page": 35,
+          "keyPage": 106
+        },
+        {
+          "digest": "7069b83b977f5d8aefce5c558e011bfaf6ffd84b402eabfc4048d1fb09cd6562",
+          "area": "Lab operations",
+          "book": 1,
+          "page": 588,
+          "keyPage": 631
+        },
+        {
+          "digest": "ebb9a7b8f96d7216a47890009404030948a8f07836e08eec8291312a1a944949",
+          "area": "Chemistry",
+          "book": 16,
+          "page": 191,
+          "keyPage": 191
+        },
+        {
+          "digest": "49d67fcee8f5ccb190f387fdac7d008111bbb387919afd8e7fd6bee4f6b347c0",
+          "area": "Hematology",
+          "book": 1,
+          "page": 374,
+          "keyPage": 411
+        },
+        {
+          "digest": "93b6dfea22238e227d47e040fbe67fbb67b2620225216f2ff64bc36f1b00937b",
+          "area": "Blood banking",
+          "book": 1,
+          "page": 44,
+          "keyPage": 111
+        },
+        {
+          "digest": "14c413b2b3bfedec20e76a3bbb8e74aa28bc604b4a892836abf262eff8b6508e",
+          "area": "Lab operations",
+          "book": 1,
+          "page": 617,
+          "keyPage": 650
+        },
+        {
+          "digest": "9639fb75471b0cc142fa9ca43cc0d48d5e24e01f94deabbaf4cadeaea4e7fa4d",
+          "area": "Chemistry",
+          "book": 16,
+          "page": 260,
+          "keyPage": 260
+        },
+        {
+          "digest": "307058393899bd8f4939639c273417e2f2ed161f9a3fc3306cf4428898f164ee",
+          "area": "Hematology",
+          "book": 16,
+          "page": 28,
+          "keyPage": 28
+        },
+        {
+          "digest": "4ad4ccb39505d86b06a84c14b976d62b3797177eaee655f8df2b13a023a81e71",
+          "area": "Blood banking",
+          "book": 1,
+          "page": 75,
+          "keyPage": 129
+        },
+        {
+          "digest": "95c7d3510d171512b5938498a59aed8fdbbb1c0417284d54df15a6eaaa45fceb",
+          "area": "Hematology",
+          "book": 1,
+          "page": 347,
+          "keyPage": 396
+        },
+        {
+          "digest": "8749a4a55ef02e635657a7fa662329d5fd332ad8ef14693942c8cd36b284676a",
+          "area": "Blood banking",
+          "book": 16,
+          "page": 144,
+          "keyPage": 144
+        }
+      ]
+    },
+    {
+      "target": "ASCP",
+      "title": "ASCP · Book set 2",
+      "entries": [
+        {
+          "digest": "54e433d6b3586b78586c5d74b2662a31b1fb9c486da1fec33dc08e822b9a7f17",
+          "area": "Hematology",
+          "book": 1,
+          "page": 374,
+          "keyPage": 412
+        },
+        {
+          "digest": "6f3693eff18a255a4eaf57133ebd80acc04468233b238ee562f0658b82e79fc0",
+          "area": "Blood banking",
+          "book": 1,
+          "page": 43,
+          "keyPage": 111
+        },
+        {
+          "digest": "eb6337ca6424853c3f93d3de5106c6987b9dac26af5f5d79d14ca8cdf6fafe28",
+          "area": "Chemistry",
+          "book": 1,
+          "page": 198,
+          "keyPage": 232
+        },
+        {
+          "digest": "eeb1556a3602f876fe7d67121fa56c82253c24abd7b13abe637d55c300db4cb4",
+          "area": "Lab operations",
+          "book": 1,
+          "page": 606,
+          "keyPage": 644
+        },
+        {
+          "digest": "1a93e2bc9fe3872c1add814719273b95ba03f48b99c8fc22043e51624959ad4f",
+          "area": "Blood banking",
+          "book": 1,
+          "page": 43,
+          "keyPage": 111
+        },
+        {
+          "digest": "c09f616739498f22be8546859109c97cb47c40e8485c24bba431c9f2fab5f0c5",
+          "area": "Hematology",
+          "book": 22,
+          "page": 86,
+          "keyPage": 135
+        },
+        {
+          "digest": "007c1727566a979bdaeac6136f8be26dd25a811e4591fca234a0adb57cd5b551",
+          "area": "Chemistry",
+          "book": 16,
+          "page": 193,
+          "keyPage": 193
+        },
+        {
+          "digest": "9b7a685576b62b39269d2dfbb0c0ea096ffb49eb21280f226d7d12c3fcbd587f",
+          "area": "Blood banking",
+          "book": 1,
+          "page": 85,
+          "keyPage": 135
+        },
+        {
+          "digest": "dafa12dcb324dd15ba86a4107b68360e0c462c2b1d153f32e7ce70fb435ce750",
+          "area": "Lab operations",
+          "book": 1,
+          "page": 624,
+          "keyPage": 655
+        },
+        {
+          "digest": "8149c4692601860b95eb71be5e85e860b37dbc112c56434a8dda2fb56982a53d",
+          "area": "Hematology",
+          "book": 22,
+          "page": 64,
+          "keyPage": 103
+        },
+        {
+          "digest": "720113a8ac82f0d539f1ca502fdb0be3bc671de32bd760a231c696f47c22776b",
+          "area": "Chemistry",
+          "book": 16,
+          "page": 308,
+          "keyPage": 308
+        },
+        {
+          "digest": "bbe3a0bdfd32ee0becade65d3abc9b5c0a879dee33fcd9a9e8f6aa3af20890a2",
+          "area": "Blood banking",
+          "book": 16,
+          "page": 152,
+          "keyPage": 152
+        },
+        {
+          "digest": "0ff46ca590d463fa048db4b9913e6e95bd4aecef4d47ca61bbfa9d749a4228f1",
+          "area": "Hematology",
+          "book": 16,
+          "page": 29,
+          "keyPage": 29
+        }
+      ]
+    },
+    {
+      "target": "ASCP",
+      "title": "ASCP · Book set 3",
+      "entries": [
+        {
+          "digest": "817f4bb89a9ab4323ca0dff3a40ad0f7decfa792a9d36ef118eaf0d67c5e5a67",
+          "area": "Blood banking",
+          "book": 16,
+          "page": 153,
+          "keyPage": 153
+        },
+        {
+          "digest": "be9bae528e7856ce947996ce42c998b0eaec47fd6345ff33b7cb9acbcf512595",
+          "area": "Chemistry",
+          "book": 16,
+          "page": 190,
+          "keyPage": 190
+        },
+        {
+          "digest": "2d693c08c07a53bd2aa6b42d8842795d68bbc9c337f1b00f3b324a33172325d6",
+          "area": "Hematology",
+          "book": 16,
+          "page": 65,
+          "keyPage": 65
+        },
+        {
+          "digest": "0f8f32e08c5ceffa7705c2cafe93b14b8bc7179ce1f1d9cc97986a6f63551987",
+          "area": "Lab operations",
+          "book": 1,
+          "page": 612,
+          "keyPage": 647
+        },
+        {
+          "digest": "dc51e7c8973cb6690c7410c14134c7090385236c63339e008f86528cee280372",
+          "area": "Blood banking",
+          "book": 1,
+          "page": 61,
+          "keyPage": 123
+        },
+        {
+          "digest": "6f33b17d12a4ddbc943dbd990be8d4731754b6390603a253007f21d8bc11a49c",
+          "area": "Chemistry",
+          "book": 16,
+          "page": 198,
+          "keyPage": 198
+        },
+        {
+          "digest": "a4769dadc7539df916ee971ff44f767ae1bf9018dba4f183ebb1a5f03672d7c8",
+          "area": "Hematology",
+          "book": 16,
+          "page": 73,
+          "keyPage": 73
+        },
+        {
+          "digest": "d4641ae1badea2e0688fc6b4bd0abb6412f68a0a4e88d1f65e5f2c704a05ef51",
+          "area": "Lab operations",
+          "book": 16,
+          "page": 540,
+          "keyPage": 540
+        },
+        {
+          "digest": "d6f20d12ce25d22cb780a8dc8cc5da46d95e61e54f9214ee2ca27fafd2d6f6cb",
+          "area": "Blood banking",
+          "book": 1,
+          "page": 44,
+          "keyPage": 112
+        },
+        {
+          "digest": "36749b0a4dd0563dbf6f937fec715696b6efbf12dd836160a2c6bb643d578f35",
+          "area": "Chemistry",
+          "book": 19,
+          "page": 116,
+          "keyPage": 181
+        },
+        {
+          "digest": "95a312bfe8431beb8df2d763807745d284eafe80681b5741794c343a9dbbf4f1",
+          "area": "Hematology",
+          "book": 1,
+          "page": 335,
+          "keyPage": 391
+        },
+        {
+          "digest": "cbfa616ed3e6a6cdfe0c3d790caf2d82f63180f082563eb16be7286d3b5eac6e",
+          "area": "Lab operations",
+          "book": 27,
+          "page": 16,
+          "keyPage": 20
+        },
+        {
+          "digest": "c968452579555119e0a81f4eaff18d2f7b9d2fdb31f3427d709d3f9bc80adcd5",
+          "area": "Blood banking",
+          "book": 1,
+          "page": 90,
+          "keyPage": 139
+        }
+      ]
+    },
+    {
+      "target": "AMT",
+      "title": "AMT · Book set 1",
+      "entries": [
+        {
+          "digest": "9718f06cfccd904eb475e933d1fbfebce0cdf4074af5fe5bd2f36d5d63d333e8",
+          "area": "Lab operations",
+          "book": 1,
+          "page": 597,
+          "keyPage": 639
+        },
+        {
+          "digest": "051d2d257ef4f2d3cbfbff838ef42c67297345d938cdfeea1831432fda10b465",
+          "area": "Blood banking",
+          "book": 1,
+          "page": 34,
+          "keyPage": 105
+        },
+        {
+          "digest": "dd558ab4b5ea5ad6199214426c2857ca7eff7053b2a9364b4b3fbd7403186a0b",
+          "area": "Chemistry",
+          "book": 1,
+          "page": 183,
+          "keyPage": 224
+        },
+        {
+          "digest": "769bc87ed2534f6c8970c3b9bf2f4babe24daf6a8282fe5cd377de9a6a51d8d3",
+          "area": "Hematology",
+          "book": 1,
+          "page": 352,
+          "keyPage": 399
+        },
+        {
+          "digest": "a73bd6afca42b996a5d0f8c3f70e95f34af13209af718a85b26a7c8e2624a016",
+          "area": "Lab operations",
+          "book": 1,
+          "page": 603,
+          "keyPage": 643
+        },
+        {
+          "digest": "39969c4a36fd73855fea39560b974c68a8b87ca3dd006137c2dd4433886a2b3b",
+          "area": "Blood banking",
+          "book": 1,
+          "page": 36,
+          "keyPage": 106
+        },
+        {
+          "digest": "dbe3b63e36965351326b56123fbbb2e0db4bdfc8e25ef771d91135754a1522d7",
+          "area": "Chemistry",
+          "book": 1,
+          "page": 201,
+          "keyPage": 234
+        },
+        {
+          "digest": "efdf2838eac1c41e0e1bc21224f7b0c1e2c1d2c376eb4addf2b0bd636172dd2b",
+          "area": "Lab operations",
+          "book": 27,
+          "page": 16,
+          "keyPage": 20
+        },
+        {
+          "digest": "a8f55356389053a47fbd8919e9b0090ea85e2591a7eff70f90d855a67cd2b56b",
+          "area": "Hematology",
+          "book": 1,
+          "page": 424,
+          "keyPage": 452
+        },
+        {
+          "digest": "7caf107543209fb14acee016c81d4302f998e2ae17153c6bc555801a2d7e959e",
+          "area": "Blood banking",
+          "book": 1,
+          "page": 57,
+          "keyPage": 121
+        },
+        {
+          "digest": "1c612277a139f6ce8ca18dfb4640216532412e0ab1784842642363b3be9cc168",
+          "area": "Lab operations",
+          "book": 1,
+          "page": 605,
+          "keyPage": 644
+        },
+        {
+          "digest": "0cba064448cb3059d5570a9947b6f17ca9ce798c2720d1d5d81dd54e4a423fdd",
+          "area": "Chemistry",
+          "book": 16,
+          "page": 194,
+          "keyPage": 194
+        },
+        {
+          "digest": "74b2d11b9829157f308f80131d11f25867dd51363c2f9127e94c9b947574dbc3",
+          "area": "Hematology",
+          "book": 1,
+          "page": 373,
+          "keyPage": 411
+        },
+        {
+          "digest": "f41e9a6679f36b6e111c15dc1df1872cabbd3a9090d29add0c8b93c5f95f3820",
+          "area": "Lab operations",
+          "book": 34,
+          "page": 20,
+          "keyPage": 30
+        },
+        {
+          "digest": "23037524e46cda1ca2b85350fc3c24e2b6c4b565c5466b80ccdb5da651615bdd",
+          "area": "Blood banking",
+          "book": 1,
+          "page": 92,
+          "keyPage": 140
+        }
+      ]
+    }
+  ]
+}

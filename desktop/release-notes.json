@@ -1,9 +1,10 @@
 {
-  "version": "0.5.1",
+  "version": "0.6.0",
   "notes": [
-    "Reconnect a missing study library without losing your saved answers or session.",
-    "Start fresh from Progress with one confirmation. No export is required.",
-    "See accurate case totals when your library replaces practice exam questions.",
-    "Check saved progress before an update downloads and keep checking for updates after a restart."
+    "Start the new textbook-based curriculum with nine included lessons, 27 practice questions and two short mock exams. Your earlier scores and notes stay in history.",
+    "With a matching study library, practice uses only your library’s questions. The complete bank has 820 practice questions and four short mock exams.",
+    "Reopen the app to use your existing library. With matching books, you can read 55 lessons and study 22 illustrations, some with optional arrows.",
+    "Finish any session you want to review before updating. Sessions with retired questions cannot resume in this version.",
+    "The new content has been checked against textbook sources. Professional MLS review is still pending."
   ]
 }

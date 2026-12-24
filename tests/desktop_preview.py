@@ -10,13 +10,15 @@ from functools import partial
 from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 
 from browser.lessons import (
+    all_cases,
     curriculum,
-    extensions,
+    retired,
     lesson_exit,
     lessons,
     library_transfer,
+    bank_switch,
 )
-from browser.practice import drills, recovery, study, timed
+from browser.practice import drills, mocks, recovery, study, timed
 from browser.selection import reading, topics
 from browser.session import ROOT
 from browser.updates import updates
@@ -37,9 +39,12 @@ def scenarios():
         lessons,
         lesson_exit,
         library_transfer,
-        extensions,
+        bank_switch,
+        retired,
         drills,
         timed,
+        mocks,
+        all_cases,
         curriculum,
         updates,
     )

@@ -2,7 +2,12 @@ import { describe, it, expect } from 'vitest'
 import {
   byId,
   studyBank,
-  checkpoints,
+  caseIndex,
+  previous,
+  openable,
+  lessons,
+  cases,
+  lessonMap,
   amtForm,
   forms,
   getCase,
@@ -16,16 +21,20 @@ import { createSession, transition } from '../app/core/study'
 
 const make = (n: number, slot?: string) => ({
   id: 'LX' + String(n).padStart(20, '0'),
-  lessonId: slot ? getCase(slot).lessonId : 'chem-glucose',
+  lessonId: slot ? caseIndex.get(slot)!.lessonId : 'chem-glucose',
   slot,
   stem: 'Local question ' + n,
   options: ['first', 'second', 'third', 'fourth'],
   explanation: 'Local explanation',
   images: [{ id: 'f'.repeat(32), label: 'Case figure' }],
 })
-const fixture = { version: 1, items: [make(1), make(2, forms[0][0]), make(3, amtForm[0])], figures: {} }
+const fixture = {
+  version: 1,
+  items: [make(1), make(2, previous.forms[0][0]), make(3, previous.amtForm[0])],
+  figures: {},
+}
 
-describe('Private additions to the standard bank', () => {
+describe('Private question bank selection', () => {
   it('rejects inconsistent sets without installing any part', () => {
     for (const row of [
       make(1),
@@ -41,59 +50,82 @@ describe('Private additions to the standard bank', () => {
     }
     expect(byId.has(make(1).id)).toBe(false)
   })
-  it('counts only active exam slots and keeps earlier attempts separate after restore', () => {
-    const old = forms[0][1]
-    const area = getCase(old).area
-    const items = [make(10, old), make(11, amtForm[1])]
-    const total = studyBank.length + checkpoints.length + forms.flat().length + amtForm.length
-    const subjectTotal = [
-      ...studyBank,
-      ...checkpoints,
-      ...forms.flat().map(getCase),
-      ...amtForm.map(getCase),
-    ].filter((q) => q.area === area).length
-    const profile = emptyProfile()
-    const attempt = { id: old, pick: 0, at: 10, mode: 'Exam' as const, unsure: false }
-    profile.log.push(attempt, { ...attempt, at: 20 })
-    const saved = JSON.stringify(profile)
-    installLocalLibrary(JSON.stringify({ ...fixture, items }))
-    const restored = parseProfile(saved)
-    const before = progressCoverage(summarize(restored.log))
-    expect(before.overall).toEqual({ total, attempted: 0, earlier: 1 })
-    expect(before.subjects.get(area)).toEqual({ total: subjectTotal, attempted: 0, earlier: 1 })
-    restored.log.push({ ...attempt, id: items[0].id, at: 30 })
-    const after = progressCoverage(summarize(restored.log))
-    expect(after.overall).toEqual({ total, attempted: 1, earlier: 1 })
-    expect(after.subjects.get(area)).toEqual({ total: subjectTotal, attempted: 1, earlier: 1 })
+  it('accepts bounded lesson pointers and rejects them in scored prompts', () => {
+    const image = { id: 'f'.repeat(32), label: 'Case figure', pointers: [[0.3, 0.6]] }
+    const bank = (pointers: number[][]) =>
+      JSON.stringify({ ...fixture, figures: { 'chem-glucose': [[{ ...image, pointers }]] } })
+    expect(prepareLocalLibrary(bank(image.pointers)).figures['chem-glucose'][0][0]).toEqual(image)
+    for (const points of [[[1.1, 0.5]], [[0]], Array(9).fill([0.4, 0.5])])
+      expect(() => prepareLocalLibrary(bank(points))).toThrow()
+    expect(() =>
+      prepareLocalLibrary(JSON.stringify({ ...fixture, items: [{ ...make(7), images: [image] }] })),
+    ).toThrow()
   })
-  it('keeps legacy IDs, form sizes, area counts, saved answers and the regular review timing', () => {
-    const old = fixture.items[1].slot!
-    const amt = getCase(amtForm[0]).amtArea
-    installLocalLibrary(JSON.stringify(fixture))
-    expect(getCase(old).pool).toBe('exam')
-    expect(forms.flat()).toHaveLength(300)
-    expect(amtForm).toHaveLength(210)
-    expect(getCase(amtForm[0]).amtArea).toBe(amt)
-    expect(forms[0][0]).toBe(make(2).id)
-    // A replacement can only target a slot that also exists at cold startup.
-    const nested = { ...fixture, items: [...fixture.items, make(99, forms[0][0])] }
-    expect(() => prepareLocalLibrary(JSON.stringify(nested), true)).toThrow()
-    expect(() => prepareLocalLibrary(JSON.stringify(fixture), true)).not.toThrow()
-    expect(studyBank.some((q) => q.id === make(1).id)).toBe(true)
-    expect(studyBank.some((q) => q.id === make(2).id)).toBe(false)
-    const start = {
-      ...emptyProfile(),
-      session: createSession(forms[0].map(getCase), 'ASCP practice exam 1', 'Exam', 30),
+  it('keeps unsupported imports out of practice, review and reserved slots', async () => {
+    expect(cases).toHaveLength(27)
+    const old = previous.forms[0][0]
+    const item = fixture.items[0]
+    const bank = {
+      ...fixture,
+      items: [{ ...item, verified: true, approved: true }, ...fixture.items.slice(1)],
     }
-    const answered = transition(start, { type: 'pick', choice: 0 }, 40)
-    const saved = JSON.stringify(transition(answered, { type: 'advance' }, 50))
-    expect(saved).not.toContain('Local explanation')
-    expect(saved).not.toContain('Local question')
-    expect(saved).not.toContain('f'.repeat(32))
-    const restored = parseProfile(saved)
-    expect(restored.log).toHaveLength(0)
-    expect(restored.session?.items[0].pick).toBe(0)
-    expect(restored.session?.deadline).toBe(30 + 9000000)
-    expect(restored.session?.phase).toBe('answer')
+    expect(await installLocalLibrary(JSON.stringify(bank))).toBe(0)
+    expect(forms).toHaveLength(0)
+    expect(amtForm).toHaveLength(0)
+    expect([...forms.flat(), ...amtForm].some((id) => id.startsWith('LX'))).toBe(false)
+    expect(byId.has(item.id)).toBe(false)
+    expect(caseIndex.get(item.id)?.local).toBe(true)
+    expect(() => getCase(old)).toThrow()
+    expect(() => getCase(item.id)).toThrow()
+    expect(() => createSession(studyBank.slice(0, 2), 'Incomplete', 'Exam', 2)).toThrow()
+    const prior = {
+      ...emptyProfile(),
+      log: [old, item.id].map((id) => ({ id, at: 10, pick: 0, unsure: false, mode: 'Study' })),
+      saved: [old, item.id],
+      notes: { [item.id]: { rule: 'mine', reason: '' } },
+    }
+    const restored = parseProfile(JSON.stringify(prior))
+    expect(restored).toEqual(prior)
+    expect(progressCoverage(summarize(restored.log)).overall).toEqual({
+      total: studyBank.length,
+      attempted: 0,
+      earlier: 1,
+    })
+    expect(studyBank).toHaveLength(0)
+    expect(byId.size).toBe(0)
+    expect(() => prepareLocalLibrary(JSON.stringify(bank), true)).not.toThrow()
+    expect(() =>
+      prepareLocalLibrary(JSON.stringify({ ...bank, items: [make(8, item.id)] }), true),
+    ).toThrow()
+  })
+  it('preserves a retired deadline and original choices without exposing or regrading them', () => {
+    const ids = previous.forms[0]
+    const saved = {
+      ...emptyProfile(),
+      session: {
+        mode: 'Exam',
+        target: 'ASCP',
+        title: 'Earlier exam',
+        started: 30,
+        index: 0,
+        phase: 'answer',
+        deadline: 30 + 9000000,
+        items: ids.map((id) => ({ id, pick: 2, order: [3, 2, 0, 1] })),
+      },
+      read: ['chem-acid'],
+      lastLesson: 'chem-acid',
+      readingList: ['chem-acid'],
+      reading: { 'chem-acid': 0.3 },
+      drills: [
+        { id: 'math-iron', at: 5, success: true, unsure: false },
+        { id: 'range-sodium', at: 6, success: true, unsure: true },
+      ],
+    }
+    const restored = parseProfile(JSON.stringify(saved))
+    expect(restored).toEqual(saved)
+    expect(openable(restored.session!)).toBe(false)
+    expect(transition(restored, { type: 'expire' }, 99999999)).toBe(restored)
+    expect(lessonMap.has('chem-acid')).toBe(false)
+    expect(lessons.length).toBe(9)
   })
 })

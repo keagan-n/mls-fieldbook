@@ -1,6 +1,6 @@
 # Learning design for MLS practice
 
-Evidence review, December 20, 2026. This is a design rationale and evaluation plan. It makes no claim of product efficacy. The studies below measured learning under particular conditions. None validates this app, its question bank, or an individual prediction of passing the MLS exam.
+Fieldbook uses local history to select practice. This describes the app’s behavior. No improvement in test scores has been established.
 
 ## The outcome to optimize
 
@@ -18,21 +18,9 @@ Can a learner identify the deciding evidence and apply the same principle to an 
 
 The learner chooses sections once. An optional list of topics narrows the pool and orders the lesson shortcuts. Returning to whole sections keeps the original section choices. The scheduler begins with an application question where available. It favors a less difficult case after a miss or uncertain answer and a more demanding one after a correct unmarked answer. Leaving the unsure box blank is an imperfect confidence signal. The three difficulty labels come from authors.
 
-The scheduler looks at up to five recent distinct cases per lesson. It gives more weight to recent errors, some weight to uncertain correct answers and a smaller contribution to difficulty with exercises. Opening, saving or marking a lesson read has no effect on correctness. The reading list stores an order independently of practice filters. A learner can save the lesson for a checked answer, add chapters from any subject and resume the same question. An explicit three-case detour into that lesson returns to the saved practice mix. Selected sections share practice time, with additional turns for sections that need attention. Topic review can bring back a different case after three intervening questions. The exact gap and weights are engineering choices to evaluate with learners.
+The scheduler considers recent answers and confidence. Active public lessons support three practice questions each. When the selected library includes all the practice questions checked for a new lesson, the app links those questions to that lesson. Other eligible questions remain grouped by book and subject. The source appears after submission. An earlier lesson tag alone cannot establish that a question teaches the same idea.
 
-The learner can intentionally practice three cases in one lesson, then move on or return to the section mix. In longer gaps, repeated questions use a 1, 3, 7 and 14 day schedule. Reserved checks use previously unanswered material after at least a day, with a further gap between checks on that topic. A session can span those gaps. When just one topic is selected, a full day away lets the next question use a fresh check even if the previous question covered that topic. There is no required daily visit. A reserved item tests related content and still needs independent review before being called a measure of transfer.
-
-## Why these choices
-
-| Decision | Evidence | Boundary |
-| --- | --- | --- |
-| Put retrieval and spacing ahead of repeated reading | A [health professions systematic review](https://pmc.ncbi.nlm.nih.gov/articles/PMC11078833/) found benefits for retrieval, distributed practice or both in 43 of 63 experiments across 56 eligible studies. | Designs varied enough to preclude a pooled estimate. The count of positive experiments gives neither a learner's odds of improvement nor an effect size. Study time needs to be measured. |
-| Ask for a short explanation alongside the choice | In a [randomized study of 47 medical students](https://doi.org/10.1111/medu.12141), repeated testing outperformed repeated study on clinical application after six months. Generating explanations also helped, with a smaller effect and variation by topic. | Give retrieval priority if time is scarce. The study does not establish that requiring a typed essay improves MLS performance. |
-| Explain plausible distractors | In [multiple-choice experiments](https://pubmed.ncbi.nlm.nih.gov/18491500/), both immediate and delayed corrective feedback reduced later recall of misleading alternatives and improved correct recall compared with no feedback. | Immediate feedback is convenient during tutoring. End-of-set feedback preserves pacing practice. These findings do not establish one best delay or prove an advantage for displaying all rationales at once. |
-| Separate confidence from correctness | [Butler, Karpicke and Roediger](https://pubmed.ncbi.nlm.nih.gov/18605878/) found feedback aided retention even for correct answers given with low confidence. | A tentative correct answer earns full credit. A confident error merits a closer look at the underlying rule. Missing confidence is unknown. |
-| Space reviews over days | A [large timing experiment](https://pubmed.ncbi.nlm.nih.gov/19076480/) found that the most effective gap depended on how long learners needed to retain the material. | A schedule such as 1, 3, 7 and 14 days between successful reviews is a product heuristic. The experiment used factual material and does not validate these intervals for laboratory cases. |
-| Mix cases selectively | A [meta-analysis of 59 studies](https://pubmed.ncbi.nlm.nih.gov/31556629/) found substantial variation by material and stronger interleaving effects for similar categories and visual materials. | Begin with focused examples where necessary. Contrast easily confused patterns once the learner has a foothold. Shuffling unrelated topics alone does not test discrimination. |
-| Test application on new cases | A [meta-analysis of retrieval and transfer](https://pubmed.ncbi.nlm.nih.gov/29733621/) identified initial success, elaboration and alignment between practice and later tasks as important moderators. | Reordering choices prevents position cues but leaves the case familiar. A new topic, an unseen item and a matched transfer task are three different measures. |
+Correct, confident answers are scheduled for later review. Incorrect or uncertain answers return sooner. Review timing is an app setting. It does not establish mastery or clinical competence.
 
 ## Designing an honest transfer check
 

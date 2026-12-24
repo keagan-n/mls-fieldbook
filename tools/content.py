@@ -4,11 +4,11 @@ Only explicit content directories feed the UI. No network or third-party
 dependencies are used here. Structural checks cannot establish clinical truth.
 """
 
+import hashlib
 import json
 import re
 from collections import Counter
 from pathlib import Path
-from urllib.parse import urlsplit
 
 ROOT = Path(__file__).resolve().parents[1]
 AREAS = (
@@ -22,23 +22,7 @@ AREAS = (
 )
 EXPECTED = dict(zip(AREAS, [60, 60, 60, 60, 20, 20, 20]))
 LEVELS = ("Foundation", "Application", "Challenge")
-GUIDE = [
-    [
-        "ASCP exam rules",
-        "https://www.ascp.org/boc/earn-a-credential/examination-process/about-the-examination",
-    ],
-    [
-        "MLS content guideline",
-        "https://www.ascp.org/boc/docs/default-source/explore-credentials/content-guidelines/ascp_ascpi_mls_content_guideline.pdf",
-    ],
-]
-AMT_GUIDE = [
-    ["AMT exam rules", "https://americanmedtech.org/taking-your-exam/"],
-    [
-        "AMT MLS competencies",
-        "https://www.americanmedtech.org/wp-content/uploads/2026/08/MLS-Content.pdf",
-    ],
-]
+GUIDE, AMT_GUIDE = [], []
 # First and last ID, app subject and the distinct AMT work area.
 AMT_AREAS = (
     ("AL", 1, 44, "Lab operations", "General laboratory"),
@@ -59,17 +43,6 @@ PRIVATE = re.compile(
 def require(ok, label):
     if not ok:
         raise ValueError(label)
-
-
-def load(directory: str) -> list[dict]:
-    result = []
-    for path in sorted((ROOT / "content" / directory).glob("*.json")):
-        raw = path.read_text(encoding="utf8")
-        require(not PRIVATE.search(raw), f"Private reference in {path.name}")
-        items = json.loads(raw)
-        require(isinstance(items, list) and items, f"Empty module: {path}")
-        result.extend(items)
-    return result
 
 
 def string(s: object) -> bool:
@@ -102,18 +75,13 @@ def validate_common(obj: dict) -> None:
     require(obj["area"] in AREAS, f"{label} unknown area")
     refs = obj.get("sources")
     require(isinstance(refs, list) and refs, f"{label} missing references")
-    for title, url in refs:
-        link = urlsplit(url)
+    for ref in refs:
         require(
-            string(title)
-            and link.scheme == "https"
-            and link.hostname
-            and not link.username
-            and not link.password
-            and not link.port
-            and not re.search(r'[\s<>\\"]', url)
-            and not PRIVATE.search(url),
-            f"{label} invalid source {url}",
+            string(ref)
+            and not PRIVATE.search(ref)
+            and not re.search(r"(?i)https?:|www\.|[<>]", ref)
+            and re.search(r" · PDF pp?\. [1-9][0-9]*(?:[–, -]+[1-9][0-9]*)*$", ref),
+            f"{label} needs a book, edition and PDF page",
         )
 
 
@@ -306,22 +274,240 @@ def assemble(exam, practice, chapters, checkpoints=(), amt=()):
     )
 
 
-def compile_content() -> dict:
-    return assemble(
-        load("questions"),
-        load("practice"),
-        sorted(load("lessons"), key=lambda l: not l.get("cases")),
-        load("checkpoints"),
-        load("amt"),
+# The locks cover independent review decisions. A reference field or an import's
+# self-declared review status never grants permission to publish a lesson.
+HISTORY_LOCK = "37d880165744aea58b426a1d82ae04351caa21640be7ab5391abda4ffd858baf"
+REGION_LOCK = "80980c0a570032acedd56ece42e0701176e9ac8e47e8ef193b0170437c40d6e3"
+LESSON_LOCK = "c21da60884e3c9297f8c666999652a9505fc420cb9263e8d9ef8c4d977613a5d"
+MATCH_LOCK = "b450d5010eb340a0b72fa9800b080ad0217bd2cb0702c9bc2fa85855f7403b9f"
+BOOK_LOCK = "a682746d20973826ea83ae4df27257bf4f73ca29e8e41177f8d2bbdc93e8482c"
+
+
+def digest(value):
+    raw = json.dumps(value, sort_keys=True, separators=(",", ":"))
+    return hashlib.sha256(raw.encode()).hexdigest()
+
+
+def validate_extensions(chapters, matches, regions, reserved):
+    """Only reviewed references can connect the shipped notes to a local bank."""
+    require(isinstance(chapters, list) and chapters, "Missing library lessons")
+    _, index = index_lessons([dict(l, cases=[]) for l in chapters])
+    require(not set(index).intersection(reserved), "Reused lesson ID")
+    used = set()
+    for chapter in chapters:
+        key = chapter["id"]
+        require(key.startswith("volume-"), f"Unrecognized library lesson {key}")
+        require(
+            set(chapter)
+            <= {
+                "id",
+                "area",
+                "title",
+                "objective",
+                "sections",
+                "example",
+                "walkthrough",
+                "recall",
+                "sources",
+                "group",
+                "requires",
+                "readingOnly",
+            },
+            f"Unexpected library data in {key}",
+        )
+        text_fields(chapter, ["group"])
+        needs = chapter["requires"]
+        require(isinstance(needs, list), f"Missing evidence for {key}")
+        if chapter.get("readingOnly") is True:
+            require(
+                not needs and any(r.get("lessonId") == key for r in regions),
+                f"Missing book illustration for {key}",
+            )
+        else:
+            require(len(needs) >= 3, f"Insufficient practice for {key}")
+        for item in needs:
+            require(
+                isinstance(item, str) and item in matches and item not in used,
+                f"Unapproved or repeated practice in {key}",
+            )
+            used.add(item)
+    require(
+        not re.search(r"LX[0-9a-f]{20}", json.dumps(chapters)),
+        "Private ID in library lessons",
     )
 
 
+MOCK_LOCK = "f1054a7ef16a0743f0f38705664d55c81e576faf4c3b4549d9ee0222630fae20"
+
+
+def compile_mocks(bundle, lessons, ids, stems, practice):
+    """Build dedicated short forms and private requirements. Never refill from practice."""
+    require(set(bundle) == {"ascp", "amt", "library"}, "Unexpected mock collection")
+    require(
+        not re.search(r"LX[0-9a-f]{20}", json.dumps(bundle), re.I), "Private mock ID"
+    )
+    records = []
+    groups = []
+    for target, pool, prefix in [("ascp", "exam", "SPK"), ("amt", "amt", "MTK")]:
+        group = []
+        require(len(bundle[target]) == 12, "Incomplete public mock")
+        for entry in bundle[target]:
+            require(
+                set(entry)
+                == {"id", "topic", "lessonId", "stem", "options", "why", "sources"},
+                "Unexpected mock field",
+            )
+            l = lessons.get(entry["lessonId"])
+            require(l is not None, "Mock has no reviewed source lesson")
+            q = dict(entry, area=l["area"], pool=pool, level="Application")
+            validate_common(q)
+            text_fields(q, ["stem", "topic"])
+            require(
+                q["id"] not in ids and re.fullmatch(prefix + r"[0-9]{3}", q["id"]),
+                "Duplicate or invalid mock ID",
+            )
+            stem = " ".join(q["stem"].casefold().split())
+            require(stem not in stems, "Repeated practice or mock prompt")
+            for name in ("options", "why"):
+                values = q[name]
+                require(
+                    isinstance(values, list)
+                    and len(values) == 4
+                    and all(map(string, values))
+                    and len({" ".join(v.casefold().split()) for v in values}) == 4,
+                    "Incomplete mock answers",
+                )
+            ids.add(q["id"])
+            stems.add(stem)
+            records.append(q)
+            group.append(q["id"])
+        groups.append(group)
+    seen = set(practice)
+    titles = set()
+    library = bundle["library"]
+    require(
+        [f["target"] for f in library] == ["ASCP"] * 3 + ["AMT"],
+        "Missing reserved mocks",
+    )
+    for f in library:
+        require(
+            set(f) == {"target", "title", "entries"}
+            and string(f["title"])
+            and f["title"].startswith(f["target"] + " · ")
+            and f["title"] not in titles,
+            "Invalid reserved form",
+        )
+        titles.add(f["title"])
+        require(
+            len(f["entries"]) == (13 if f["target"] == "ASCP" else 15),
+            "Incomplete library mock",
+        )
+        for row in f["entries"]:
+            require(
+                set(row) == {"digest", "area", "book", "page", "keyPage"}
+                and row["area"] in AREAS
+                and row["book"] in {1, 16, 19, 22, 27, 34}
+                and all(
+                    type(row[k]) is int and row[k] > 0
+                    for k in ("book", "page", "keyPage")
+                ),
+                "Invalid mock evidence",
+            )
+            key = row["digest"]
+            require(
+                isinstance(key, str)
+                and re.fullmatch("[0-9a-f]{64}", key)
+                and key not in seen,
+                "Repeated or malformed mock match",
+            )
+            seen.add(key)
+    return records, groups, library
+
+
+def compile_content() -> dict:
+    base = ROOT / "content"
+    history = json.loads((base / "history.json").read_text(encoding="utf8"))
+    source = json.loads((base / "textbooks.json").read_text(encoding="utf8"))
+    require(digest(source) == BOOK_LOCK, "Textbook evidence needs review")
+    require(digest(history) == HISTORY_LOCK, "Unexpected history index")
+    regions = json.loads((ROOT / "desktop/studyLinks.json").read_text(encoding="utf8"))
+    require(digest(regions) == REGION_LOCK, "Changed lesson figures need review")
+    matches = json.loads(
+        (ROOT / "app/core/studyMatches.json").read_text(encoding="utf8")
+    )
+    require(
+        digest(matches) == MATCH_LOCK, "Changed private study eligibility needs review"
+    )
+    chapters = [dict(l, cases=[]) for l in source["lessons"]]
+    _, index = index_lessons(chapters)
+    ids = {r["id"] for k in ("topics", "cases") for r in history[k]}
+    require(not ids.intersection(index), "Do not reuse a retired lesson ID")
+    output, stems = [], set()
+    for item in source["cases"]:
+        qid = item["id"]
+        parent = index[item["lessonId"]]
+        q = dict(item, pool="study", area=parent["area"], level="Application")
+        validate_common(q)
+        text_fields(q, ["topic", "stem"])
+        require(re.fullmatch(r"TX[0-9]{3}", qid) and qid not in ids, "Case ID conflict")
+        stem = " ".join(q["stem"].casefold().split())
+        require(stem not in stems, "Duplicate question")
+        stems.add(stem)
+        ids.add(qid)
+        for key in ("options", "why"):
+            values = q[key]
+            require(
+                isinstance(values, list)
+                and len(values) == 4
+                and all(map(string, values))
+                and len({v.strip() for v in values}) == 4,
+                f"{qid} invalid {key}",
+            )
+        parent["cases"].append(qid)
+        output.append(q)
+    require(set(index) == {q["lessonId"] for q in output}, "Missing practice")
+    extensions = json.loads((base / "library-lessons.json").read_text(encoding="utf8"))
+    require(digest(extensions) == LESSON_LOCK, "Library lesson evidence needs review")
+    validate_extensions(extensions, matches, regions, ids.union(index))
+    mocks = json.loads((base / "mock-exams.json").read_text(encoding="utf8"))
+    require(digest(mocks) == MOCK_LOCK, "Mock questions or assignments need review")
+    parents = {l["id"]: l for l in [*chapters, *extensions]}
+    mock_cases, groups, library_exams = compile_mocks(
+        mocks, parents, ids.union(parents), stems, matches
+    )
+    return dict(
+        areas=AREAS,
+        cases=output,
+        lessons=chapters,
+        libraryLessons=extensions,
+        mockCases=mock_cases,
+        libraryExams=library_exams,
+        forms=[groups[0]],
+        amtForm=groups[1],
+        guide=[],
+        amtGuide=[],
+        amtAreas=[],
+        history=history,
+    )
+
+
+def study_bundle(catalog: dict) -> dict:
+    require(catalog == compile_content(), "Only the reviewed catalog may ship")
+    raw = json.dumps(catalog)
+    require(
+        not re.search(r"https?://|www\.", raw, re.I) and not PRIVATE.search(raw),
+        "Online or private study reference",
+    )
+    return catalog
+
+
 if __name__ == "__main__":
-    bundle = compile_content()
+    bundle = study_bundle(compile_content())
     (ROOT / "app/generated.json").write_text(
         json.dumps(bundle, ensure_ascii=False, separators=(",", ":")), encoding="utf8"
     )
     print(
-        f"{len(bundle['cases'])} cases · {len(bundle['lessons'])} lessons · "
-        f"{len(bundle['forms'])} ASCP forms · 1 AMT form"
+        f"{len(bundle['cases'])} public cases · {len(bundle['lessons'])} public lessons · "
+        f"{len(bundle['libraryLessons'])} conditional library lessons · "
+        f"{len(bundle['forms'])} ASCP and {int(bool(bundle['amtForm']))} AMT public mocks · {len(bundle['libraryExams'])} library mocks"
     )

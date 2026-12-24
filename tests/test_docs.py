@@ -19,7 +19,7 @@ class ReaderGuide(unittest.TestCase):
     def test_readme_coverage(self):
         bundle = compile_content()
         text = (ROOT / "README.md").read_text(encoding="utf-8")
-        lessons, cases = bundle["lessons"], bundle["cases"]
+        lessons, cases = bundle["lessons"], bundle["cases"] + bundle["mockCases"]
         rows = []
         for area in bundle["areas"]:
             count = sum(l["area"] == area for l in lessons)

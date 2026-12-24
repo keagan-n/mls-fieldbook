@@ -19,7 +19,13 @@ export function removeLesson(p: Profile, id: string): Profile {
 export function moveLesson(p: Profile, id: string, by: -1 | 1): Profile {
   const readingList = p.readingList?.slice() ?? []
   const index = readingList.indexOf(id)
-  const destination = index + by
+  let destination = index + by
+  while (
+    destination >= 0 &&
+    destination < readingList.length &&
+    !lessonMap.has(readingList[destination])
+  )
+    destination += by
   if (index < 0 || destination < 0 || destination >= readingList.length) return p
   readingList.splice(index, 1)
   readingList.splice(destination, 0, id)
@@ -27,7 +33,7 @@ export function moveLesson(p: Profile, id: string, by: -1 | 1): Profile {
 }
 
 export function readingProgress(p: Profile) {
-  const list = (p.readingList ?? []).map((id) => lessonMap.get(id)!)
+  const list = (p.readingList ?? []).flatMap((id) => lessonMap.get(id) ?? [])
   const pending = list.filter((l) => !p.read.includes(l.id))
   const current = pending.find((l) => p.lastLesson === l.id)
   return { list, completed: list.length - pending.length, next: current ?? pending[0] }
@@ -39,7 +45,7 @@ export function followingLesson(
   subjects: string[],
   topics: string[] = [],
 ): Lesson | undefined {
-  const list = p.readingList ?? []
+  const list = (p.readingList ?? []).filter((i) => lessonMap.has(i))
   const index = list.indexOf(id)
   if (index === -1) return nextLesson(id, subjects, topics)
   return lessonMap.get(list[index + 1])

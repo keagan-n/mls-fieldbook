@@ -1,5 +1,17 @@
 import { curriculumOrder } from './topicGroups'
-import { areas, getCase, lessonMap, lessons, studyBank, type Case, type Lesson } from './library'
+import {
+  areas,
+  byId,
+  openable,
+  topicIndex,
+  getCase,
+  lessonMap,
+  practiceLesson,
+  lessons,
+  studyBank,
+  type Case,
+  type Lesson,
+} from './library'
 import { defaultPlan, freshCases, inPlan, validTopics } from './plan'
 import { drillById } from './drills'
 import { DAY, shuffle, summarize } from './schedule'
@@ -30,9 +42,10 @@ export function weakTopics(p: Profile) {
     counts = new Map<string, number>()
   for (let i = p.log.length - 1; i >= 0; i--) {
     const a = p.log[i]
-    if (seen.has(a.id)) continue
+    if (a.mode === 'Exam' || seen.has(a.id) || !byId.has(a.id)) continue
     seen.add(a.id)
     const { lessonId } = getCase(a.id)
+    if (!lessonMap.has(lessonId)) continue
     const n = counts.get(lessonId) ?? 0
     if (n >= 5) continue
     counts.set(lessonId, n + 1)
@@ -49,7 +62,7 @@ export function weakTopics(p: Profile) {
     const a = exercises[i]
     if (seen.has(a.id)) continue
     seen.add(a.id)
-    if (a.success && !a.unsure) continue
+    if (!drillById.has(a.id) || (a.success && !a.unsure)) continue
     const s = entry(drillById.get(a.id)!.lessonId)
     s.last = Math.max(s.last, a.at)
     s.exercises++
@@ -60,7 +73,7 @@ export function weakTopics(p: Profile) {
 
 export function lessonsFor(subjects: string[], topics: string[] = []) {
   if (topics.length)
-    return topics.map((id) => lessonMap.get(id)!).filter((l) => subjects.includes(l.area))
+    return topics.flatMap((id) => lessonMap.get(id) ?? []).filter((l) => subjects.includes(l.area))
   return subjects.flatMap((a) => curriculumOrder(lessons.filter((l) => l.area === a)))
 }
 export function nextLesson(id: string, subjects: string[], topics: string[] = []) {
@@ -121,7 +134,7 @@ function prefer<T>(pool: T[], condition: (q: T) => boolean) {
 }
 
 export function choosePractice(p: Profile, stream: Stream, items: Item[], now: number): Item {
-  const { log } = p
+  const log = p.log.filter((a) => a.mode !== 'Exam' && byId.has(a.id))
   const history = summarize(log)
   const used = new Map<string, number>()
   for (let i = 0; i < items.length; i++) used.set(items[i].id, i)
@@ -211,13 +224,15 @@ export function choosePractice(p: Profile, stream: Stream, items: Item[], now: n
 export function startPractice(p: Profile, subjects: string[], now: number, lessonId?: string): Profile {
   if (p.session && p.session.phase !== 'done') return p
   const chosen = areas.filter((a) => subjects.includes(a))
-  if (!chosen.length || (lessonId !== undefined && !lessonMap.has(lessonId))) return p
-  const topics = p.plan?.topics.filter((id) => chosen.includes(lessonMap.get(id)!.area)) ?? []
+  if (!chosen.length || (lessonId !== undefined && !practiceLesson(lessonId))) return p
+  const topics =
+    p.plan?.topics.filter((id) => practiceLesson(id) && chosen.includes(topicIndex.get(id)!.area)) ?? []
   const stream: Stream = {
     subjects: chosen,
     ...(topics.length ? { topics } : {}),
     ...(lessonId ? { lessonId, lessonStart: 0 } : {}),
   }
+  if (!studyBank.some((q) => (lessonId ? q.lessonId === lessonId : inPlan(q, stream)))) return p
   const first = choosePractice(p, stream, [], now)
   return {
     ...p,
@@ -237,9 +252,9 @@ export function startPractice(p: Profile, subjects: string[], now: number, lesso
 // lesson can replace an unattempted question, never a selected answer.
 export function continuePractice(p: Profile, now: number, lessonId?: string): Profile {
   const s = p.session
-  if (!s?.stream || s.phase === 'done' || s.phase === 'check') return p
+  if (!s?.stream || !openable(s) || s.phase === 'done' || s.phase === 'check') return p
   if (s.phase === 'answer' && (!lessonId || s.items[s.index].pick !== undefined)) return p
-  if (lessonId !== undefined && !lessonMap.has(lessonId)) return p
+  if (lessonId !== undefined && !practiceLesson(lessonId)) return p
   const items = s.items.slice(0, checked(s))
   const scope = { subjects: s.stream.subjects, topics: s.stream.topics }
   const stream: Stream = lessonId
@@ -251,6 +266,8 @@ export function continuePractice(p: Profile, now: number, lessonId?: string): Pr
 }
 
 function appendQuestion(p: Profile, s: Session, stream: Stream, items: Item[], now: number): Profile {
+  if (!studyBank.some((q) => (stream.lessonId ? q.lessonId === stream.lessonId : inPlan(q, stream))))
+    return p
   const next = choosePractice(p, stream, items, now)
   return {
     ...p,
@@ -285,11 +302,17 @@ export function changeSections(
   topics: string[] = [],
 ): Profile {
   const selected = areas.filter((a) => subjects.includes(a))
-  if (!selected.length || !validTopics(selected, topics)) return p
+  if (
+    !selected.length ||
+    !validTopics(selected, topics) ||
+    topics.some((id) => lessonMap.get(id)?.readingOnly)
+  )
+    return p
   const plan = { ...(p.plan ?? defaultPlan()), subjects: selected, topics }
   const s = p.session
   if (!s?.stream || s.phase === 'done') return { ...p, plan }
   const stream: Stream = { subjects: selected, ...(topics.length ? { topics } : {}) }
+  if (!openable(s) || !studyBank.some((q) => inPlan(q, stream))) return p
   const title = topics.length ? 'Focused practice' : 'Continuous practice'
   const current = s.items[s.index]
   if (s.phase === 'answer' && current.pick === undefined && !inPlan(getCase(current.id), stream)) {

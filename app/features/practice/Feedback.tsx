@@ -3,7 +3,7 @@ import { useEffect, useRef } from 'react'
 import { Checked, Notebook, Book } from '../../components/Icons'
 import { Sources } from '../../components/Common'
 import { useApp } from '../../shell/context'
-import { getCase, lessonMap } from '../../core/library'
+import { getCase, lessonMap, reserved } from '../../core/library'
 import { type Item } from '../../core/profile'
 
 function Notes({ id }: { id: string }) {
@@ -85,8 +85,9 @@ export function Explanation({ item, link = false }: { item: Item; link?: boolean
         {q.sources.length ? <Sources links={q.sources} /> : <p>{q.topic}</p>}
       </details>
       {q.reviewImages && <StudyImages images={q.reviewImages} />}
-      <Notes id={q.id} />
-      {link && (
+      {q.local && <small>Textbook answer · Clinical review pending</small>}
+      {!reserved(q.id) && <Notes id={q.id} />}
+      {link && lessonMap.has(q.lessonId) && (
         <button className="text" onClick={() => learn(q.lessonId)}>
           <Book size={16} />
           Read lesson · {lessonMap.get(q.lessonId)?.title}
@@ -151,6 +152,7 @@ export function QuickFeedback({ item }: { item: Item }) {
             ))}
         </details>
       )}
+      {q.local && <small>Textbook answer · Clinical review pending</small>}
       <Notes id={item.id} />
 
       <details className="reveal">

@@ -12,6 +12,19 @@ app.once('browser-window-created', (_event, win) => {
   wc.on('did-finish-load', async () => {
     try {
       const download = join(app.getPath('userData'), 'saved-backup.json')
+      if (pass === 2) {
+        const fresh = await wc.executeJavaScript(`(async () => {
+          for(let i=0;i<80;i++){
+            if(document.querySelector("h1")?.textContent==="Choose sections")return JSON.parse(localStorage.getItem("mls-fieldbook.profile.v1"))
+            await new Promise(resolve=>setTimeout(resolve,50))
+          }
+          throw Error("Reset did not survive a renderer reload")
+        })()`)
+        assert.deepEqual(fresh, { version: 1, log: [], recent: [], saved: [], read: [], notes: {} })
+        console.log('Desktop checks passed, including reset and same-page reload.')
+        app.exit(0)
+        return
+      }
       if (pass === 1) {
         wc.session.once('will-download', (_event, item) => {
           item.setSavePath(download)
@@ -22,13 +35,35 @@ app.once('browser-window-created', (_event, win) => {
               assert.equal(backup.log.length, 1)
               assert.equal(backup.session.phase, 'feedback')
               assert.equal(backup.session.stream.subjects.length, 3)
-              assert.deepEqual(backup.plan.topics, ['chem-acid'])
-              assert.deepEqual(backup.readingList, ['chem-acid'])
+              assert.deepEqual(backup.plan.topics, ['book-photometry'])
+              assert.deepEqual(backup.readingList, ['book-photometry'])
               assert.deepEqual(backup.session.stream.topics, backup.plan.topics)
               console.log(
                 'Desktop checks passed. Bundled content, isolated renderer, topic selection, worked cases, recovery, feedback and backup export.',
               )
-              app.exit(0)
+              await wc.executeJavaScript(`(async()=>{
+                const wait=()=>new Promise(resolve=>setTimeout(resolve,60))
+                async function press(label){
+                  const b=[...document.querySelectorAll('button')].find(x=>x.textContent.trim()===label&&x.offsetWidth&&!x.disabled)
+                  if(!b)throw Error("Missing "+label)
+                  b.click()
+                  await wait()
+                }
+                const raw=()=>localStorage.getItem("mls-fieldbook.profile.v1")
+                const before=raw()
+                await press("Start fresh")
+                await press("Cancel")
+                if(raw()!==before)throw Error("Cancelled reset changed saved progress")
+                await press("Start fresh")
+                await press("Reset progress")
+                for(let i=0;i<40;i++){
+                  if(document.querySelector('h1')?.textContent==="Choose sections"&&!document.querySelector("dialog[open]")&&JSON.parse(raw()).log.length===0)return
+                  await wait()
+                }
+                throw Error("Progress screen did not reset. Saved answers: "+JSON.parse(raw()).log.length)
+              })()`)
+              pass = 2
+              void wc.executeJavaScript('window.location.reload()').catch(() => {})
             } catch (err) {
               fail(err)
             }
@@ -50,7 +85,7 @@ app.once('browser-window-created', (_event, win) => {
     const result=[first.textContent,typeof require,(await fetch("/main.cjs")).status,typeof window.fieldbookDesktop?.onCommand,typeof window.ipcRenderer]
     if(${pass}===0){
       await press("Choose topics")
-      const topic=await waitFor(()=>document.querySelector('dialog input[aria-label="Acid–base disorders"]'),"chemistry topic")
+      const topic=await waitFor(()=>document.querySelector('dialog input[aria-label="Transmittance and absorbance"]'),"chemistry topic")
       topic.click()
       await press("Use 1 topic")
       await press("Start practice")
@@ -61,8 +96,8 @@ app.once('browser-window-created', (_event, win) => {
       await press("Save lesson")
       await waitFor(()=>document.querySelector('.lesson-tools .manage-list'),"saved reading list")
       await press("Read lesson")
-      await waitFor(()=>document.querySelector("article h1")?.textContent==="Acid–base disorders","linked lesson")
-      await waitFor(()=>document.querySelectorAll("article .walkthrough li").length===3,"three steps")
+      await waitFor(()=>document.querySelector("article h1")?.textContent==="Transmittance and absorbance","linked lesson")
+      await waitFor(()=>document.querySelectorAll("article .walkthrough li").length>=3,"three steps")
       await press("Back to question")
       await waitFor(()=>document.querySelector(".feedback"),"return to answer")
       await document.fonts.ready
@@ -72,7 +107,7 @@ app.once('browser-window-created', (_event, win) => {
       await waitFor(()=>document.querySelector(".feedback"),"recovered feedback")
       await waitFor(()=>document.querySelector('.actions .save-lesson[aria-pressed="true"]'),"recovered reading list")
       await press("Save & exit")
-      await waitFor(()=>document.querySelector('.topic-cards button')?.textContent.includes('Acid–base disorders'),"saved topic")
+      await waitFor(()=>document.querySelector('.topic-cards button')?.textContent.includes('Transmittance and absorbance'),"saved topic")
     }
     return result
    })()`)

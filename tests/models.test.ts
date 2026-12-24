@@ -20,7 +20,7 @@ describe('Lesson figures', () => {
     expect(remaining(2) / remaining(1)).toBeCloseTo(remaining(1) / 100)
     expect(remaining(1) - remaining(2)).toBeLessThan(remaining(0) - remaining(1))
   })
-  it('links all interactive examples to existing lessons', () => {
+  it('keeps all retired interactive examples out of lessons', () => {
     const examples = [
       'chem-acid',
       'chem-affinity',
@@ -30,6 +30,6 @@ describe('Lesson figures', () => {
       'blood-plasma-exchange',
       'ops-qc',
     ]
-    for (const id of examples) expect(lessonMap.get(id)?.sources.length).toBeGreaterThan(0)
+    for (const id of examples) expect(lessonMap.has(id)).toBe(false)
   })
 })

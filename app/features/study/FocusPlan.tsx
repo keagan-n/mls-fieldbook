@@ -1,7 +1,7 @@
 import { Guide } from '../exams/Guide'
 import { useState } from 'react'
 import { ExamSwitch } from '../../components/ExamSwitch'
-import { areas } from '../../core/library'
+import { practiceAreas } from '../../core/library'
 import { defaultPlan, validPlan } from '../../core/plan'
 import { useApp } from '../../shell/context'
 import { Modal, SubjectIcon } from '../../components/Common'
@@ -17,7 +17,8 @@ export function SectionList({
   change: (sections: string[]) => void
 }) {
   const { temporary } = useApp()
-  const all = value.length === areas.length
+  const areas = practiceAreas()
+  const all = areas.every((a) => value.includes(a))
   return (
     <section className="picker">
       <div className="row spread">
@@ -65,12 +66,7 @@ export function Goal({ close }: { close: () => void }) {
   return (
     <Modal title="Your exam" onClose={close}>
       <ExamSwitch value={plan.target ?? 'ASCP'} set={(target) => set({ ...plan, target })} />
-      <p>
-        {plan.target === 'AMT'
-          ? '210 questions in 3 hours 30 minutes.'
-          : '100 questions in 2 hours 30 minutes.'}{' '}
-        This sets your practice exam and timed pace.
-      </p>
+      <p>Fieldbook uses {plan.target === 'AMT' ? 60 : 90} seconds per question for timed practice.</p>
       <label className="goal-date">
         Exam date <small>Optional</small>
         <input
@@ -99,7 +95,7 @@ export function Goal({ close }: { close: () => void }) {
       </button>
       <button className="text guide-link" onClick={() => setGuide(true)}>
         <Cap size={17} />
-        View exam guide <Right size={15} />
+        About timed practice <Right size={15} />
       </button>
     </Modal>
   )

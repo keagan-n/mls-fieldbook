@@ -28,7 +28,6 @@ out = work / "private-pack"
 if work == ROOT or ROOT in work.parents or out.is_symlink():
     raise SystemExit("Choose a private location outside the checkout.")
 os.umask(0o077)
-out.mkdir(exist_ok=True)
 
 
 def read(path):
@@ -68,6 +67,12 @@ def book(i):
 
 
 bank = read(ROOT / "app/generated.json")
+if "history" in bank:
+    raise SystemExit(
+        "Automatic keyword mapping to retired lessons is disabled. "
+        "Use an independently reviewed source ledger."
+    )
+out.mkdir(exist_ok=True)
 lessons = {l["id"]: l for l in bank["lessons"]}
 sources = {q["id"]: q for q in bank["cases"]}
 links = read(REF / "readingPages.json")

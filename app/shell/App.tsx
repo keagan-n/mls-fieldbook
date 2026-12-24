@@ -5,7 +5,7 @@ import { summarize } from '../core/schedule'
 import { type Session } from '../core/profile'
 import { startPractice, continuePractice } from '../core/adaptive'
 import { download } from '../platform/storage'
-import { lessonMap, type Credential } from '../core/library'
+import { lessonMap, openable } from '../core/library'
 import { Brand } from '../components/Common'
 import { Cap, Play, Down } from '../components/Icons'
 import { useEffect, useMemo, useRef, useState } from 'react'
@@ -13,9 +13,9 @@ import { useProfile } from './useProfile'
 import { useSessionClock } from './useSessionClock'
 import { libraryPages, navTitle } from './navigation'
 import { useDesktopMenu } from '../platform/desktop'
-import type { Deck } from '../core/drills'
+import { drills, type Deck } from '../core/drills'
 import { useDesktopUpdates } from '../features/updates/Updates'
-import { Exam, Exams, Guide } from '../features/exams/Guide'
+import { Exams, Guide } from '../features/exams/Guide'
 import { Dashboard } from '../features/study/Dashboard'
 import { Goal } from '../features/study/FocusPlan'
 import { Builder } from '../features/practice/Builder'
@@ -31,11 +31,20 @@ import { Drills } from '../features/drills/Drills'
 import { Tools } from '../features/drills/Tools'
 
 export function App() {
-  const { profile, update, warning, restore, startFresh, recovery } = useProfile(() => go('Progress'))
+  const [revision, setRevision] = useState(0)
+  return <Workspace key={revision} onReset={() => setRevision((v) => v + 1)} />
+}
+
+// Recreate all session, dialog and recovery state from the saved empty profile.
+// The installed library and desktop connection stay in the current document.
+function Workspace({ onReset }: { onReset: () => void }) {
+  const { profile, update, warning, restore, startFresh, recovery } = useProfile(
+    () => go('Progress'),
+    onReset,
+  )
   const [page, setPage] = useState<Page>('Study'),
     [running, run] = useState(false)
   const [modal, show] = useState<Dialog>()
-  const [examTarget, chooseExam] = useState<Credential>('ASCP')
   const [lessonId, openLesson] = useState<string>(),
     [lessonArea, pickArea] = useState(''),
     [term, search] = useState('')
@@ -47,7 +56,9 @@ export function App() {
 
   const history = useMemo(() => summarize(profile.log), [profile.log])
   const { session } = profile
-  const active = session && session.phase !== 'done' ? session : undefined
+  const pending = session && session.phase !== 'done' ? session : undefined
+  const retired = !!pending && !openable(pending)
+  const active = retired ? undefined : pending
   const lesson = lessonMap.get(lessonId || '')
   const deadline = active?.deadline
   const { now, setNow } = useSessionClock(deadline, running, (at) => {
@@ -59,13 +70,15 @@ export function App() {
     profile,
     recovery?.deadline !== undefined
       ? 'Reconnect your study library to finish the timed session before updating.'
-      : warning && !recovery
-        ? 'Resolve the progress warning or start fresh before updating.'
-        : deadline
-          ? 'Finish your timed session before updating. The timer is still running.'
-          : running || activity
-            ? 'Return to Study before updating so you can keep your place.'
-            : '',
+      : retired && pending?.deadline
+        ? 'Discard the retired timed session before updating.'
+        : warning && !recovery
+          ? 'Resolve the progress warning or start fresh before updating.'
+          : deadline
+            ? 'Finish your timed session before updating. The timer is still running.'
+            : running || activity
+              ? 'Return to Study before updating so you can keep your place.'
+              : '',
     recovery,
   )
   const displayed = report ?? (running && session?.phase === 'done' ? session : undefined)
@@ -145,7 +158,13 @@ export function App() {
     history,
     now,
     go,
-    showResults,
+    showResults: (s) => {
+      if (active?.mode === 'Exam' && s.mode === 'Exam') {
+        show('resume')
+        return
+      }
+      if (s.phase === 'done' && openable(s)) showResults(s)
+    },
     restore,
     startFresh,
     resume,
@@ -161,11 +180,12 @@ export function App() {
       show(undefined)
       setActivity({ deck, area })
     },
-    showExam: (target) => {
-      chooseExam(target ?? profile.plan?.target ?? 'ASCP')
-      show(active ? 'resume' : 'exam')
-    },
+    showExam: () => go('Exams'),
     start: (set, title, mode, adjustOrder) => {
+      if (retired) {
+        go('Study')
+        return
+      }
       if (active) {
         show('resume')
         return
@@ -177,6 +197,10 @@ export function App() {
       run(true)
     },
     continuous: (subjects, id) => {
+      if (retired) {
+        go('Study')
+        return
+      }
       const at = Date.now()
       const next = active ? continuePractice(profile, at, id) : startPractice(profile, subjects, at, id)
       if (next === profile) {
@@ -192,6 +216,7 @@ export function App() {
       go('Practice')
     },
     learn: (id) => {
+      if (!lessonMap.has(id)) return
       if (!lessonId) {
         fromQuestion.current = running && !!active
         savedOffset.current = window.scrollY
@@ -290,6 +315,18 @@ export function App() {
           </header>
           <main className="wrap">
             {page === 'Study' && !lesson && !modal && updates.banner}
+            {retired && !lesson && (
+              <section className="sub" role="status">
+                <h2>Session unavailable</h2>
+                <p>
+                  This session uses questions outside the active bank. Your scores and notes are saved.
+                  Discard the session to start a new one.
+                </p>
+                <button className="secondary" onClick={app.discard}>
+                  Discard session
+                </button>
+              </section>
+            )}
             {active && !lesson && page !== 'Study' && !activity && !report && (
               <div className="resume row">
                 <div className="grow">
@@ -343,7 +380,9 @@ export function App() {
                 returnLabel={returnLabel}
               />
             ) : page === 'Study' ? (
-              <Dashboard />
+              retired ? null : (
+                <Dashboard />
+              )
             ) : page === 'Practice' ? (
               <Builder value={builder} change={changeBuilder} />
             ) : page === 'Library' ? (
@@ -353,7 +392,11 @@ export function App() {
             ) : page === 'Tools' ? (
               <section className="sub">
                 <h1>Study tools</h1>
-                <p>Practice a skill with your Study selections, or choose another subject.</p>
+                <p>
+                  {drills.length
+                    ? 'Practice a skill with your Study selections, or choose another subject.'
+                    : 'No recall exercises are available in this library.'}
+                </p>
                 <Tools />
               </section>
             ) : null}
@@ -368,7 +411,6 @@ export function App() {
       {updates.dialog}
       {modal === 'guide' && <Guide close={close} />}
       {modal === 'goal' && <Goal close={close} />}
-      {modal === 'exam' && <Exam close={close} initial={examTarget} />}
       <SessionDialogs modal={modal} close={close} />
     </Context.Provider>
   )

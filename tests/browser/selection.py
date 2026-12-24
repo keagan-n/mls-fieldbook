@@ -11,12 +11,12 @@ def reading(browser, url):
     click = ui.click
     dialog = p.get_by_role("dialog")
     names = [
-        "Acid–base disorders",
-        "CBC accuracy and red cell indices",
-        "Antibody identification panels",
-        "Quality control",
+        "Transmittance and absorbance",
+        "Heme and oxygen binding",
+        "Antibody chains and binding sites",
+        "Mean, median and mode",
     ]
-    ids = ["chem-acid", "heme-indices", "blood-panels", "ops-qc"]
+    ids = ["book-photometry", "book-heme", "book-antibody", "book-center"]
     search = dialog.get_by_role("searchbox", name="Search lessons")
 
     def queue(title):
@@ -141,11 +141,11 @@ def topics(browser, url):
     click("Show all topics")
     ui.screen("topics")
     names = [
-        "Acid–base disorders",
-        "CBC accuracy and red cell indices",
-        "Antibody identification panels",
+        "Transmittance and absorbance",
+        "Heme and oxygen binding",
+        "Antibody chains and binding sites",
     ]
-    ids = ["chem-acid", "heme-indices", "blood-panels"]
+    ids = ["book-photometry", "book-heme", "book-antibody"]
     for title in names:
         search.fill(title)
         dialog.get_by_role("checkbox", name=title, exact=True).check()
@@ -162,7 +162,7 @@ def topics(browser, url):
     assert ui.profile()["plan"]["topics"] == ids
     ui.screen("focused")
     click("Exams")
-    expect(p.locator(".exams")).to_contain_text("Acid–base disorders")
+    expect(p.locator(".exams")).to_contain_text("Transmittance and absorbance")
     click("Library")
     click("Study tools")
     ui.screen("tools")
@@ -175,7 +175,7 @@ def topics(browser, url):
     expect(p.locator("article h1")).to_have_text(names[0])
     expect(p.locator(".chapters h3")).to_have_text("Your topics")
     ui.screen("topic-lesson")
-    p.locator(".lab-example").scroll_into_view_if_needed()
+    p.locator(".example").scroll_into_view_if_needed()
     ui.screen("topic-example")
     walkthrough = p.locator("article .walkthrough")
     assert walkthrough.locator("li").count() >= 3

@@ -1,5 +1,5 @@
 import { useRef, useState } from 'react'
-import { guide, lessonMap } from '../../core/library'
+import { lessonMap } from '../../core/library'
 import { decks, matchesAnswer, type Exercise } from '../../core/drills'
 import { useApp } from '../../shell/context'
 import { SubjectIcon, Sources } from '../../components/Common'
@@ -137,7 +137,7 @@ export function Question({
           </details>
           <details className="reveal">
             <summary>Study source</summary>
-            <Sources links={range ? [guide[1]] : lessonMap.get(card.lessonId)!.sources} />
+            <Sources links={lesson.sources} />
           </details>
           {numeric ? (
             <div className="row spread actions">

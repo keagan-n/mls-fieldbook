@@ -1,5 +1,4 @@
 import json
-import re
 
 from playwright.sync_api import expect
 
@@ -72,8 +71,8 @@ def updates(browser, url):
     click("Open update backups")
     expect(p.locator(".backup")).to_contain_text("first automatic backup")
     click("Exams")
-    click("Choose practice exam")
-    click("Start 150-minute exam")
+    click("5 cases")
+    click("Start 5 cases", False)
     p.keyboard.press("a")
     click("Next case")
     deadline = ui.profile()["session"]["deadline"]
@@ -89,7 +88,7 @@ def updates(browser, url):
     assert p.evaluate("upgradeAttempts") == 1
     p.keyboard.press("Escape")
     click("Resume practice")
-    expect(p.get_by_text("Case 2 of 100")).to_be_visible()
+    expect(p.get_by_text("Case 2 of 5")).to_be_visible()
     ui.close()
     print(
         "Desktop update prompt, cancellation, retry, backup folder and timed protection passed.",
@@ -111,7 +110,7 @@ def reconnect_library(browser, url, desktop):
         })
         const match=bank("LX0123456789abcdefabcd")
         window.fieldbookTransfer={
-          status:async()=>({locked:true}),
+          status:async()=>sessionStorage.getItem("bank")?{count:1}:{locked:true},
           inspect:async()=>({raw:window.matchBank?match:bank("LX"+"1".repeat(20)),count:1,books:0,images:0}),
           cancel:async()=>({ok:true}),
           activate:async()=>{sessionStorage.setItem("bank",match);return {ok:true}}
@@ -171,8 +170,9 @@ def reconnect_library(browser, url, desktop):
     ui.click("Choose library file")
     ui.click("Use library and reload")
     expect(heading).to_have_count(0)
+    # The new bank recognizes the saved ID but has no reviewed practice questions.
     ui.click("Progress")
-    expect(p.locator(".numbers h2").first).to_have_text(re.compile(r"^1 / \d+$"))
+    expect(p.locator(".numbers h2").first).to_have_text("—")
     expect(p.get_by_text("Progress saved locally")).to_be_visible()
     assert ui.profile() == profile
     downloads = []
@@ -185,18 +185,20 @@ def reconnect_library(browser, url, desktop):
     assert ui.profile() == profile
     ui.click("Start fresh")
     ui.click("Reset progress")
-    expect(ui.button("Start practice").first).to_be_visible()
+    expect(p.get_by_text("No library practice questions available")).to_be_visible()
+    expect(ui.button("Start practice")).to_have_count(0)
     assert ui.profile()["log"] == []
     assert p.evaluate("localStorage.getItem('unrelated')") == "untouched"
     assert not downloads
     ui.click("Progress")
-    expect(p.locator(".numbers h2").first).to_have_text("0 / 1815")
+    expect(p.locator(".numbers h2").first).to_have_text("—")
     p.evaluate("sessionStorage.removeItem('bank')")
     store(raw)
     p.reload(wait_until="networkidle")
     ui.click("Start fresh")
     ui.click("Reset progress")
-    expect(ui.button("Start practice").first).to_be_visible()
+    expect(p.get_by_text("No library practice questions available")).to_be_visible()
+    expect(ui.button("Start practice")).to_have_count(0)
     assert ui.profile()["log"] == []
     assert not downloads
     ui.close()

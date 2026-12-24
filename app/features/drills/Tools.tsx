@@ -1,16 +1,16 @@
 import { decks, drillSet } from '../../core/drills'
-import { defaultPlan } from '../../core/plan'
+import { defaultPlan, availablePlan } from '../../core/plan'
 import { useApp } from '../../shell/context'
 import { Flashcards, Calculator, Chart, Right } from '../../components/Icons'
 
 const icons = [Flashcards, Calculator, Chart]
 export function Tools({ due = false }: { due?: boolean }) {
   const { drill, profile, now } = useApp()
-  const plan = profile.plan ?? defaultPlan()
+  const plan = availablePlan(profile.plan ?? defaultPlan())
   const area = due ? 'Due' : 'Focus'
   const tools = decks.map((k, i) => {
-    const { due: ready, selected } = drillSet(k, area, plan, profile.drills, now)
-    if (due && !ready.length) return null
+    const { due: ready, selected, group } = drillSet(k, area, plan, profile.drills, now)
+    if (!group.length || (due && !ready.length)) return null
     const Icon = icons[i]
     const summary = !selected.length
       ? 'Choose another subject'

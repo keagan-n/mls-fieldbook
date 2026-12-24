@@ -4,8 +4,8 @@ import { ChosenTopics, LessonPicker, topicCount } from '../lessons/Topics'
 import { ReadingList } from '../lessons/ReadingList'
 import { SectionList } from './FocusPlan'
 import bench from '../../bench.svg'
-import { areas, lessonsIn, lessonMap, studyBank, caseCount } from '../../core/library'
-import { calendarText, defaultPlan } from '../../core/plan'
+import { practiceAreas, practiceLesson, lessonMap, studyBank, caseCount } from '../../core/library'
+import { availablePlan, calendarText, defaultPlan } from '../../core/plan'
 import { checked } from '../../core/study'
 import { type Session } from '../../core/profile'
 import { lessonPracticeExit, changeSections, suggestedLesson, weakTopics } from '../../core/adaptive'
@@ -38,7 +38,7 @@ function InProgress({
   const [ending, setEnding] = useState(false)
   const lessonExit = lessonPracticeExit(s)
   const areasInSession = s.stream?.subjects ?? []
-  const all = areasInSession.length === areas.length
+  const all = areasInSession.length === practiceAreas().length
   const active = !!s.stream
   const last = lessonMap.get(profile.lastLesson ?? '')
   return (
@@ -113,7 +113,7 @@ function InProgress({
                   {!all && a}
                 </div>
               ))}
-              {all && <strong>All seven sections</strong>}
+              {all && <strong>All available sections</strong>}
             </div>
             {last && (
               <button className="text last-read" onClick={() => learn(last.id)}>
@@ -128,15 +128,20 @@ function InProgress({
   )
 }
 export function Dashboard() {
-  const { profile, now, continuous, learn, update, goal } = useApp()
-  const plan = profile.plan ?? defaultPlan()
+  const { profile, now, continuous, learn, update, goal, go } = useApp()
+  const plan = availablePlan(profile.plan ?? defaultPlan())
   const active = profile.session?.phase !== 'done' ? profile.session : undefined
   const [editing, setEditing] = useState(false)
   const [draft, setDraft] = useState<string[] | undefined>()
-  const subjects = draft ?? active?.stream?.subjects ?? plan.subjects
-  const count = subjects.length
+  const subjects =
+    draft ?? active?.stream?.subjects ?? plan.subjects.filter((a) => practiceAreas().includes(a))
+  const hasTopics = studyBank.some((q) => subjects.includes(q.area) && practiceLesson(q.lessonId))
+  const count = subjects.filter((a) => practiceAreas().includes(a)).length
   const [picking, pick] = useState(false)
-  const topics = editing ? [] : (active?.stream?.topics ?? plan.topics)
+  const topics = editing ? [] : (active?.stream?.topics ?? plan.topics).filter((id) => lessonMap.has(id))
+  const available = studyBank.filter(
+    (q) => subjects.includes(q.area) && (!topics.length || topics.includes(q.lessonId)),
+  )
   function setTopics(ids: string[]) {
     const at = Date.now()
     update((p) => changeSections(p, subjects, at, ids))
@@ -167,6 +172,27 @@ export function Dashboard() {
     setEditing(false)
     setDraft(undefined)
   }
+  if (!studyBank.length && !active)
+    return (
+      <section className="sub">
+        <h1>Study</h1>
+        <div className="panel">
+          <h2>No library practice questions available</h2>
+          <p>
+            Check your library in Progress. You can still read lessons while practice is unavailable.
+          </p>
+          <div className="row">
+            <button className="primary" onClick={() => go('Progress')}>
+              Check library
+            </button>
+            <button className="text" onClick={() => go('Library')}>
+              Read lessons
+            </button>
+          </div>
+        </div>
+        <ReadingList place="home" />
+      </section>
+    )
   if (active && !editing)
     return (
       <>
@@ -181,6 +207,11 @@ export function Dashboard() {
     )
   return (
     <div className="home">
+      {!!profile.plan?.topics.some((id) => !practiceLesson(id)) && (
+        <p role="status">
+          Your previous topics have changed. Review the sections below or choose new topics.
+        </p>
+      )}
       <div className="start-layout">
         {topics.length ? (
           <ChosenTopics ids={topics} edit={() => pick(true)} clear={() => setTopics([])} />
@@ -188,7 +219,7 @@ export function Dashboard() {
           <SectionList
             value={subjects}
             change={change}
-            choose={editing ? undefined : () => pick(true)}
+            choose={editing || !hasTopics ? undefined : () => pick(true)}
           />
         )}
         {picker}
@@ -211,11 +242,10 @@ export function Dashboard() {
                   ' ' +
                   (count === 1 ? 'section' : 'sections') +
                   ' · ' +
-                  subjects.reduce((n, a) => n + lessonsIn(a).length, 0) +
-                  ' lessons'
+                  caseCount(available.length)
                 : 'Select at least one section'}
           </p>
-          <button className="primary" disabled={!count} onClick={apply}>
+          <button className="primary" disabled={!count || !available.length} onClick={apply}>
             {editing ? (
               <>
                 Save sections <Check size={18} />
@@ -237,10 +267,16 @@ export function Dashboard() {
               Cancel
             </button>
           ) : (
-            <button className="text" disabled={!lesson} onClick={() => learn(lesson.id)}>
-              <Book size={17} />
-              {continuing ? 'Continue reading' : trouble ? 'Review a weak topic' : 'Start with a lesson'}
-            </button>
+            lesson && (
+              <button className="text" onClick={() => learn(lesson.id)}>
+                <Book size={17} />
+                {continuing
+                  ? 'Continue reading'
+                  : trouble
+                    ? 'Review a weak topic'
+                    : 'Start with a lesson'}
+              </button>
+            )
           )}
           <small>
             {editing
@@ -258,7 +294,9 @@ export function Dashboard() {
         <div className="row start-hint">
           <Path size={17} />
           <span className="grow">
-            Missed or unsure? You’ll see the lesson and get another chance to practice.
+            {studyBank.some((q) => q.local)
+              ? 'All practice questions come from your library. Clinical review is pending.'
+              : 'Review your answers and textbook references after each question.'}
           </span>
           {plan.examDate && (
             <button className="text" onClick={goal}>

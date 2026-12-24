@@ -1,6 +1,6 @@
 import { useEffect, useLayoutEffect, useId, useRef, type ReactNode } from 'react'
 import { areas, type Reference } from '../core/library'
-import { icons, X, External, Bookmark, Search } from './Icons'
+import { icons, X, Bookmark, Search } from './Icons'
 
 export function Brand({ home }: { home?: () => void }) {
   const content = (
@@ -66,10 +66,8 @@ export function DataTable({ rows, label }: { rows: string[][]; label: string }) 
 export function Sources({ links }: { links: Reference[] }) {
   return (
     <div className="links">
-      {links.map(([title, url], i) => (
-        <a key={i} href={url} target="_blank" rel="noreferrer">
-          {title} <External size={14} />
-        </a>
+      {links.map((title, i) => (
+        <span key={i}>{title}</span>
       ))}
     </div>
   )

@@ -1,0 +1,977 @@
+{
+  "lessons": [
+    {
+      "id": "book-photometry",
+      "area": "Chemistry",
+      "title": "Transmittance and absorbance",
+      "objective": "Calculate how much light passes through a material and predict how absorbance changes with concentration.",
+      "sections": [
+        {
+          "title": "What reaches the detector?",
+          "body": "Transmittance is the fraction of incident light that passes through a material. If 30 of every 100 units of light pass through, the transmittance is 0.30. Expressed as a percentage, that is 30% T."
+        },
+        {
+          "title": "Equal layers",
+          "body": "At a fixed wavelength, each equal layer of the same absorbing material transmits the same fraction of the light that reaches it. If one layer transmits half the light, the next transmits half of that half. One quarter of the original light emerges from the two layers."
+        },
+        {
+          "title": "The absorbance scale",
+          "body": "Absorbance (A) equals the negative base-10 logarithm of fractional transmittance. For 10% T, the fraction is 0.10 and A = −log₁₀(0.10) = 1. For 1% T, A = 2. A tenfold drop in transmittance raises absorbance by one unit."
+        },
+        {
+          "title": "When concentration doubles",
+          "body": "Beer’s law relates absorbance to concentration through A = εbc. Here ε is molar absorptivity, b is the light path length and c is concentration. Within the linear range, doubling c doubles A if ε and b stay fixed."
+        }
+      ],
+      "example": {
+        "prompt": "A material transmits 12 of 48 incident light units. What is its percent transmittance?",
+        "solution": "The fraction transmitted is 12 ÷ 48 = 0.25. Multiplication by 100 gives 25% T."
+      },
+      "walkthrough": {
+        "prompt": "Each of two identical layers transmits 10% of the light that reaches it. What is their combined absorbance?",
+        "steps": [
+          "Write each layer’s transmittance as 0.10.",
+          "Multiply the fractions to obtain 0.10 × 0.10 = 0.01.",
+          "The combined absorbance is −log₁₀(0.01) = 2."
+        ]
+      },
+      "recall": {
+        "prompt": "What absorbance corresponds to 100% transmittance?",
+        "solution": "The transmitted fraction is 1. Its base-10 logarithm is zero, so absorbance is zero."
+      },
+      "sources": [
+        "Bishop et al., Clinical Chemistry: Principles, Techniques, and Correlations, 8th ed. · PDF p. 313",
+        "Bishop et al., Clinical Chemistry: Principles, Techniques, and Correlations, 8th ed. · PDF p. 314",
+        "Bishop et al., Clinical Chemistry: Principles, Techniques, and Correlations, 8th ed. · PDF p. 315"
+      ]
+    },
+    {
+      "id": "book-heme",
+      "area": "Hematology",
+      "title": "Heme and oxygen binding",
+      "objective": "Relate the structure of hemoglobin to the number of oxygen molecules it can carry.",
+      "sections": [
+        {
+          "title": "The four globin chains",
+          "body": "A hemoglobin molecule contains four protein chains called globins. Each chain folds around one heme group, giving the complete molecule four heme groups."
+        },
+        {
+          "title": "The center of heme",
+          "body": "Each heme consists of a protoporphyrin IX ring with one iron ion at its center. In the ferrous state, Fe²⁺, that iron can bind one oxygen molecule reversibly."
+        },
+        {
+          "title": "Counting binding sites",
+          "body": "A hemoglobin molecule with four ferrous hemes can carry up to four O₂ molecules. Count one binding site per heme. Each site holds a whole O₂ molecule."
+        },
+        {
+          "title": "Iron and oxygen binding",
+          "body": "Oxidation changes ferrous iron (Fe²⁺) to ferric iron (Fe³⁺). A heme with ferric iron cannot bind oxygen. To count available binding sites, count the hemes whose iron remains ferrous."
+        }
+      ],
+      "example": {
+        "prompt": "How many heme groups are present in three complete hemoglobin molecules?",
+        "solution": "Each molecule contains four heme groups. Three molecules contain 3 × 4 = 12 heme groups."
+      },
+      "walkthrough": {
+        "prompt": "A hemoglobin molecule has one ferric heme and three ferrous hemes. How many of its sites can bind oxygen?",
+        "steps": [
+          "The four globin chains each hold one heme.",
+          "The heme containing Fe³⁺ cannot bind O₂.",
+          "Each of the remaining three hemes contains Fe²⁺, leaving three oxygen-binding sites."
+        ]
+      },
+      "recall": {
+        "prompt": "Which component of heme binds an oxygen molecule reversibly?",
+        "solution": "The ferrous iron ion at the center of the ring binds O₂."
+      },
+      "sources": [
+        "Rodak’s Hematology: Clinical Principles and Applications, 5th ed. · PDF p. 142",
+        "Rodak’s Hematology: Clinical Principles and Applications, 5th ed. · PDF p. 148"
+      ]
+    },
+    {
+      "id": "book-globin",
+      "area": "Hematology",
+      "title": "Globin chains in Hb A, Hb A₂ and Hb F",
+      "objective": "Identify a hemoglobin by its chain composition and distinguish the predominant forms at birth and in adulthood.",
+      "sections": [
+        {
+          "title": "Reading a chain formula",
+          "body": "The Greek letters in a hemoglobin formula name its globin chains. A subscript counts copies of the chain immediately before it. For example, α₂β₂ contains two alpha chains and two beta chains. Two earlier chains, epsilon (ε) and zeta (ζ), occur in embryonic forms of hemoglobin."
+        },
+        {
+          "title": "Two adult forms",
+          "body": "Hb A (α₂β₂) accounts for most hemoglobin in adults. Hb A₂ (α₂δ₂) is a smaller component. Both contain a pair of alpha chains. The second pair consists of beta chains in Hb A and delta chains in Hb A₂."
+        },
+        {
+          "title": "Fetal hemoglobin",
+          "body": "Hb F (α₂γ₂) has two gamma chains alongside its two alpha chains. Small amounts of Hb F normally persist in adults."
+        },
+        {
+          "title": "The change after birth",
+          "body": "At birth, Hb F predominates. As infants produce more beta chains and fewer gamma chains, Hb A becomes the predominant form. Both forms contain alpha chains, so the identity of the second pair distinguishes them."
+        }
+      ],
+      "example": {
+        "prompt": "Which hemoglobin contains two alpha chains and two delta chains?",
+        "solution": "The formula is α₂δ₂. The delta pair identifies Hb A₂."
+      },
+      "walkthrough": {
+        "prompt": "How do the predominant hemoglobins at birth and in adulthood differ in chain composition?",
+        "steps": [
+          "At birth, Hb F predominates. Its formula is α₂γ₂.",
+          "In adults, Hb A predominates. Its formula is α₂β₂.",
+          "Both have two alpha chains. The predominant partner changes from gamma to beta."
+        ]
+      },
+      "recall": {
+        "prompt": "Which pair of chains is common to Hb A, Hb A₂ and Hb F?",
+        "solution": "Each contains two alpha chains."
+      },
+      "sources": [
+        "Rodak’s Hematology: Clinical Principles and Applications, 5th ed. · PDF p. 142",
+        "Rodak’s Hematology: Clinical Principles and Applications, 5th ed. · PDF p. 146",
+        "Rodak’s Hematology: Clinical Principles and Applications, 5th ed. · PDF p. 147"
+      ]
+    },
+    {
+      "id": "book-antibody",
+      "area": "Blood banking",
+      "title": "Antibody chains and binding sites",
+      "objective": "Distinguish the chains that identify an antibody class from the regions that bind an antigen.",
+      "sections": [
+        {
+          "title": "The basic antibody unit",
+          "body": "An antibody is an immunoglobulin (Ig). Its basic unit has two identical heavy chains and two identical light chains. Disulfide bonds connect the heavy chains to each other and each light chain to a heavy chain."
+        },
+        {
+          "title": "Heavy chains identify the class",
+          "body": "Each antibody class has a characteristic heavy chain. IgG has gamma chains and IgM has mu chains. Alpha, delta and epsilon heavy chains identify IgA, IgD and IgE, respectively."
+        },
+        {
+          "title": "Light chains occur across classes",
+          "body": "An antibody’s two light chains are either both kappa (κ) or both lambda (λ). Either light-chain type can occur in any antibody class. Knowing the light-chain type alone leaves the class undetermined."
+        },
+        {
+          "title": "How a binding site forms",
+          "body": "At the tip of each arm of an IgG molecule, the variable regions of a heavy chain and a light chain meet. Together they form an antigen-binding site. Each of the two Fab arms carries one site. The Fc portion forms the stem."
+        }
+      ],
+      "example": {
+        "prompt": "An antibody has gamma heavy chains and lambda light chains. Which class does it belong to?",
+        "solution": "Gamma heavy chains identify IgG. The lambda light chains describe the light-chain type within that class."
+      },
+      "walkthrough": {
+        "prompt": "Two antibodies have kappa light chains. One has alpha heavy chains and the other has mu heavy chains. Do they belong to the same class?",
+        "steps": [
+          "Kappa identifies the light chains in both antibodies.",
+          "Alpha heavy chains identify the first antibody as IgA.",
+          "Mu heavy chains identify the second as IgM. They belong to different classes."
+        ]
+      },
+      "recall": {
+        "prompt": "Which regions meet at the tip of an IgG arm to bind antigen?",
+        "solution": "One heavy-chain variable region and one light-chain variable region form the binding site."
+      },
+      "sources": [
+        "Harmening, Modern Blood Banking & Transfusion Practices, 7th ed. · PDF p. 74",
+        "Harmening, Modern Blood Banking & Transfusion Practices, 7th ed. · PDF p. 75"
+      ]
+    },
+    {
+      "id": "book-abo",
+      "area": "Blood banking",
+      "title": "The sugars that distinguish H, A and B",
+      "objective": "Identify H, A and B structures on red cells from the sugars that give them their specificity.",
+      "sections": [
+        {
+          "title": "The red cell precursor",
+          "body": "The red cell surface carries carbohydrate chains. A type 2 precursor chain contains several sugars, including D-galactose and N-acetylglucosamine. The position of a sugar in the chain matters when identifying an antigen."
+        },
+        {
+          "title": "H specificity",
+          "body": "Adding L-fucose to the terminal galactose of the precursor creates H antigen. H provides the starting structure for A and B antigens."
+        },
+        {
+          "title": "A and B specificity",
+          "body": "The A and B transferases are enzymes that attach different sugars to H. The A transferase adds N-acetylgalactosamine. The B transferase adds D-galactose. Both structures retain fucose, so the sugar added to H distinguishes A from B."
+        },
+        {
+          "title": "What remains in group O",
+          "body": "In ordinary group O red cells, H forms but stays unmodified by A or B transferase. These cells carry H even though they lack A and B antigens."
+        }
+      ],
+      "example": {
+        "prompt": "A red cell carbohydrate contains fucose. Is that enough information to distinguish A from B?",
+        "solution": "Both A and B structures contain the fucose of H. To distinguish the two, identify the additional sugar attached to H."
+      },
+      "walkthrough": {
+        "prompt": "A carbohydrate diagram labels D-galactose in the precursor and N-acetylgalactosamine as the addition to H. Which antigen does it show?",
+        "steps": [
+          "Locate the sugar that was added to H.",
+          "The D-galactose in the precursor is already present before H forms.",
+          "The added N-acetylgalactosamine gives the structure A specificity."
+        ]
+      },
+      "recall": {
+        "prompt": "Which sugar gives H its specificity on red cells?",
+        "solution": "L-fucose gives the H structure its specificity."
+      },
+      "sources": [
+        "Harmening, Modern Blood Banking & Transfusion Practices, 7th ed. · PDF p. 143",
+        "Harmening, Modern Blood Banking & Transfusion Practices, 7th ed. · PDF p. 144"
+      ]
+    },
+    {
+      "id": "book-concentration-units",
+      "area": "Lab operations",
+      "title": "Concentration units",
+      "objective": "Convert between mg/dL, mg/L and g/L by tracking the mass and volume units separately.",
+      "sections": [
+        {
+          "title": "Read the fraction",
+          "body": "A result of 36 mg/dL means 36 milligrams per deciliter. In this fraction the mass is the numerator and the volume is the denominator."
+        },
+        {
+          "title": "Change the volume unit",
+          "body": "One liter contains 10 deciliters. At the same concentration, a liter contains ten times as much mass as a deciliter. Multiply 36 mg/dL by 10 dL/L to get 360 mg/L. The dL units cancel."
+        },
+        {
+          "title": "Change the mass unit",
+          "body": "One gram equals 1,000 milligrams. To express 360 mg/L in grams per liter, divide 360 by 1,000. The concentration is 0.36 g/L."
+        },
+        {
+          "title": "Check the direction",
+          "body": "When you change the denominator from dL to L, the number of milligrams increases tenfold. When you change the numerator from mg to g, the number decreases by a factor of 1,000. Together, these changes take 36 mg/dL to 0.36 g/L."
+        }
+      ],
+      "example": {
+        "prompt": "A result is reported as 4.8 g/dL. What is the equivalent concentration in mg/dL?",
+        "solution": "The volume unit stays the same. Multiply 4.8 g/dL by 1,000 mg/g to obtain 4,800 mg/dL."
+      },
+      "walkthrough": {
+        "prompt": "A comparison report lists 1.26 g/L. What value would appear in mg/dL?",
+        "steps": [
+          "Convert the mass first. Multiplying 1.26 g/L by 1,000 mg/g gives 1,260 mg/L.",
+          "Each liter contains 10 dL. Divide 1,260 by 10 to get 126 mg/dL.",
+          "Check the result in reverse. Multiplying 126 by 10 and dividing by 1,000 returns 1.26 g/L."
+        ]
+      },
+      "recall": {
+        "prompt": "Which factor converts mg/dL to mg/L while leaving the mass unit unchanged?",
+        "solution": "Multiply by 10 dL/L. The dL in the numerator of the conversion factor cancels the dL in the original denominator."
+      },
+      "sources": [
+        "Doucette, Mathematics for the Clinical Laboratory, 3rd ed. · PDF pp. 100–101"
+      ]
+    },
+    {
+      "id": "book-center",
+      "area": "Lab operations",
+      "title": "Mean, median and mode",
+      "objective": "Find the center of a set of measurements by averaging the values, locating the middle or counting repetitions.",
+      "sections": [
+        {
+          "title": "Mean",
+          "body": "Five readings are 18, 8, 12, 8 and 19. Add all five, including both readings of 8. The sum is 65. Dividing by 5 gives an arithmetic mean of 13, even though no reading was 13."
+        },
+        {
+          "title": "Median with an odd count",
+          "body": "Arrange the same readings from lowest to highest. In the ordered list 8, 8, 12, 18, 19, the third value has two readings on each side. The median is 12."
+        },
+        {
+          "title": "Median with an even count",
+          "body": "An even number of readings gives two middle positions. Average the values in those positions. For six readings, use the third and fourth values in the ordered list."
+        },
+        {
+          "title": "Mode",
+          "body": "Count how many times each value occurs. In the five original readings, 8 occurs twice and each other value occurs once. The mode is 8. Here the mean, median and mode all differ."
+        }
+      ],
+      "example": {
+        "prompt": "The recorded values are 41, 45, 40, 41 and 43. What are the mean and the median?",
+        "solution": "The sum is 210, so the mean is 210 ÷ 5 = 42. The ordered values are 40, 41, 41, 43, 45. The third reading gives a median of 41."
+      },
+      "walkthrough": {
+        "prompt": "What is the median of 13, 7, 19, 11, 7 and 21?",
+        "steps": [
+          "Sort all six values to obtain 7, 7, 11, 13, 19, 21.",
+          "The middle pair occupies positions three and four. The values are 11 and 13.",
+          "Average the pair. The median is (11 + 13) ÷ 2 = 12."
+        ]
+      },
+      "recall": {
+        "prompt": "Which positions determine the median of eight readings arranged in ascending order?",
+        "solution": "Average the fourth and fifth readings. Three readings lie on each side of this pair."
+      },
+      "sources": [
+        "Doucette, Mathematics for the Clinical Laboratory, 3rd ed. · PDF pp. 447, 449–451, 453"
+      ]
+    },
+    {
+      "id": "book-spread",
+      "area": "Lab operations",
+      "title": "Sample variance and standard deviation",
+      "objective": "Calculate the spread of repeated measurements and distinguish the units of variance from those of standard deviation.",
+      "sections": [
+        {
+          "title": "Start with the mean",
+          "body": "Three readings are 9, 12 and 15 mg/L. Their mean is 12 mg/L. Subtract the mean from each reading to find how far it lies above or below the mean. The deviations are −3, 0 and +3 mg/L."
+        },
+        {
+          "title": "Square each deviation",
+          "body": "The two signed deviations would cancel if you added them directly. Squaring each first gives 9, 0 and 9 in squared units. Their sum is 18 (mg/L)²."
+        },
+        {
+          "title": "Calculate the sample variance",
+          "body": "For a sample of n readings, divide the sum of squared deviations by n − 1. With three readings the divisor is 2. The sample variance is 18 ÷ 2 = 9 (mg/L)²."
+        },
+        {
+          "title": "Return to the measurement unit",
+          "body": "The sample standard deviation (SD) is the square root of the sample variance. Here the SD is 3 mg/L. For measurements of the same quantity at the same level, a smaller SD indicates closer agreement among repeated measurements."
+        }
+      ],
+      "example": {
+        "prompt": "The sample variance of a set of readings is 0.36 (mg/L)². What is the sample SD?",
+        "solution": "Take the square root of 0.36 to obtain 0.6. Taking the square root of the squared unit gives mg/L. The SD is 0.6 mg/L."
+      },
+      "walkthrough": {
+        "prompt": "Five readings are 48, 48, 50, 52 and 52 mg/L. What is their sample SD?",
+        "steps": [
+          "The readings sum to 250 mg/L. Dividing by 5 gives a mean of 50 mg/L.",
+          "The deviations are −2, −2, 0, +2 and +2 mg/L. The squared deviations sum to 16 (mg/L)².",
+          "Divide by 5 − 1 = 4. The sample variance is 4 (mg/L)².",
+          "Take the square root. The sample SD is 2 mg/L."
+        ]
+      },
+      "recall": {
+        "prompt": "A set of measurements is expressed in mg/dL. What units do its variance and SD carry?",
+        "solution": "Variance has units of (mg/dL)². The SD has the original unit of mg/dL."
+      },
+      "sources": [
+        "Doucette, Mathematics for the Clinical Laboratory, 3rd ed. · PDF pp. 447, 456–457, 460"
+      ]
+    },
+    {
+      "id": "book-variation",
+      "area": "Lab operations",
+      "title": "Coefficient of variation",
+      "objective": "Express the standard deviation as a percentage of the mean and compare the relative precision of two sets of results.",
+      "sections": [
+        {
+          "title": "Compare spread with the mean",
+          "body": "A standard deviation (SD) of 3 mg/L describes the spread in concentration units. To judge how large that spread is relative to the mean, calculate the coefficient of variation (CV)."
+        },
+        {
+          "title": "Calculate the percentage",
+          "body": "Use the same units for the SD and the mean. Divide the SD by the mean, then multiply by 100 to express the ratio as a percentage. With a mean of 75 mg/L and an SD of 3 mg/L, the CV is (3 ÷ 75) × 100 = 4%."
+        },
+        {
+          "title": "Compare two levels",
+          "body": "If the mean rises to 150 mg/L while the SD stays at 3 mg/L, the CV falls to 2%. The absolute spread is unchanged, but it is now half as large relative to the mean."
+        },
+        {
+          "title": "Separate precision from accuracy",
+          "body": "For comparable measurements, the lower CV indicates better relative precision. Accuracy asks how closely the results agree with a target value. Comparing CVs alone cannot establish which set is closer to that target."
+        }
+      ],
+      "example": {
+        "prompt": "A set of readings has a mean of 64 mg/L and an SD of 1.6 mg/L. What is the CV?",
+        "solution": "Divide 1.6 by 64 to get 0.025. The units cancel. Multiply the ratio by 100 to obtain a CV of 2.5%."
+      },
+      "walkthrough": {
+        "prompt": "Series A has a mean of 60 mg/L and an SD of 1.8 mg/L. Series B has a mean of 80 mg/L and an SD of 1.6 mg/L. Which series has greater relative precision?",
+        "steps": [
+          "For series A, (1.8 ÷ 60) × 100 gives a CV of 3%.",
+          "For series B, (1.6 ÷ 80) × 100 gives a CV of 2%.",
+          "Series B has the lower CV and therefore greater relative precision."
+        ]
+      },
+      "recall": {
+        "prompt": "If the mean doubles while the SD stays the same, what happens to the CV?",
+        "solution": "The CV falls by half. Doubling the denominator halves the ratio of SD to mean."
+      },
+      "sources": [
+        "Doucette, Mathematics for the Clinical Laboratory, 3rd ed. · PDF pp. 456, 467–468"
+      ]
+    }
+  ],
+  "cases": [
+    {
+      "id": "TX101",
+      "lessonId": "book-photometry",
+      "topic": "Successive layers",
+      "stem": "Each of two identical layers transmits 80% of the light entering it. What percentage of the original light emerges from the second layer?",
+      "options": [
+        "64%",
+        "36%",
+        "60%",
+        "80%"
+      ],
+      "why": [
+        "The transmitted fraction is 0.80 × 0.80 = 0.64.",
+        "This is the percentage lost across both layers.",
+        "Subtracting 20 percentage points twice ignores the smaller amount of light entering the second layer.",
+        "This is the percentage transmitted by a single layer."
+      ],
+      "sources": [
+        "Bishop et al., Clinical Chemistry: Principles, Techniques, and Correlations, 8th ed. · PDF p. 313",
+        "Bishop et al., Clinical Chemistry: Principles, Techniques, and Correlations, 8th ed. · PDF p. 314"
+      ]
+    },
+    {
+      "id": "TX102",
+      "lessonId": "book-photometry",
+      "topic": "Absorbance scale",
+      "stem": "Transmittance falls from 40% to 4%. How does the absorbance change?",
+      "options": [
+        "Increases by 1",
+        "Decreases by 1",
+        "Increases by 2",
+        "Decreases by 2"
+      ],
+      "why": [
+        "Transmittance falls by a factor of 10. The negative logarithm therefore rises by 1.",
+        "A decrease of 1 would require a tenfold increase in transmittance.",
+        "A rise of 2 would require a hundredfold drop in transmittance.",
+        "A decrease of 2 would require a hundredfold increase in transmittance."
+      ],
+      "sources": [
+        "Bishop et al., Clinical Chemistry: Principles, Techniques, and Correlations, 8th ed. · PDF p. 315"
+      ]
+    },
+    {
+      "id": "TX103",
+      "lessonId": "book-photometry",
+      "topic": "Beer’s law",
+      "stem": "A solution obeys Beer’s law and has an absorbance of 0.24. What is the absorbance if concentration triples within the linear range and both path length and molar absorptivity stay constant?",
+      "options": [
+        "0.72",
+        "0.08",
+        "0.24",
+        "0.48"
+      ],
+      "why": [
+        "Absorbance scales with concentration, so 3 × 0.24 = 0.72.",
+        "This would follow a reduction to one third of the initial concentration.",
+        "At fixed path length and absorptivity, this value corresponds to the original concentration.",
+        "This value corresponds to twice the original concentration."
+      ],
+      "sources": [
+        "Bishop et al., Clinical Chemistry: Principles, Techniques, and Correlations, 8th ed. · PDF p. 315"
+      ]
+    },
+    {
+      "id": "TX104",
+      "lessonId": "book-heme",
+      "topic": "Heme structure",
+      "stem": "How are heme groups distributed among the globin chains of a complete hemoglobin molecule?",
+      "options": [
+        "Each globin chain holds one heme.",
+        "Each globin chain holds two hemes.",
+        "Each pair of globin chains shares one heme.",
+        "All four globin chains share one heme."
+      ],
+      "why": [
+        "Four chains with one heme each give four separate sites.",
+        "Two on each of four chains would give eight hemes.",
+        "One per pair would give only two hemes in the complete molecule.",
+        "One shared heme would provide only one central iron ion for the entire molecule."
+      ],
+      "sources": [
+        "Rodak’s Hematology: Clinical Principles and Applications, 5th ed. · PDF p. 142"
+      ]
+    },
+    {
+      "id": "TX105",
+      "lessonId": "book-heme",
+      "topic": "Oxygen capacity",
+      "stem": "Two hemoglobin molecules each contain four ferrous hemes. At full saturation, how many O₂ molecules do they carry in total?",
+      "options": [
+        "8",
+        "2",
+        "4",
+        "16"
+      ],
+      "why": [
+        "Each of the eight hemes binds one O₂ molecule.",
+        "Each hemoglobin molecule has four binding sites. Counting molecules alone misses those sites.",
+        "Four O₂ molecules fill the sites on only one of the two hemoglobin molecules.",
+        "Each binding site holds one O₂ molecule. Sixteen would count the individual oxygen atoms."
+      ],
+      "sources": [
+        "Rodak’s Hematology: Clinical Principles and Applications, 5th ed. · PDF p. 142",
+        "Rodak’s Hematology: Clinical Principles and Applications, 5th ed. · PDF p. 148"
+      ]
+    },
+    {
+      "id": "TX106",
+      "lessonId": "book-heme",
+      "topic": "Heme iron",
+      "stem": "What happens to a heme’s ability to bind oxygen when its iron changes from Fe²⁺ to Fe³⁺?",
+      "options": [
+        "It can no longer bind O₂.",
+        "It can now bind two O₂ molecules.",
+        "It still binds one O₂ molecule reversibly.",
+        "It binds one O₂ molecule irreversibly."
+      ],
+      "why": [
+        "Ferric iron cannot bind O₂, so this heme no longer provides a functional site.",
+        "Even a ferrous heme accommodates only one O₂ molecule.",
+        "Reversible binding of one O₂ molecule requires ferrous iron.",
+        "Oxidation prevents oxygen binding by that iron. It does not lock oxygen in place."
+      ],
+      "sources": [
+        "Rodak’s Hematology: Clinical Principles and Applications, 5th ed. · PDF p. 142"
+      ]
+    },
+    {
+      "id": "TX107",
+      "lessonId": "book-globin",
+      "topic": "Hemoglobin formulas",
+      "stem": "Which globin formula represents the predominant hemoglobin at birth?",
+      "options": [
+        "α₂γ₂",
+        "α₂β₂",
+        "α₂δ₂",
+        "α₂ε₂"
+      ],
+      "why": [
+        "The gamma pair identifies Hb F, the predominant form at birth.",
+        "Hb A is present at birth but becomes predominant later.",
+        "The delta pair identifies Hb A₂, a minor adult component.",
+        "The epsilon pair with alpha chains forms the embryonic hemoglobin Gower-2."
+      ],
+      "sources": [
+        "Rodak’s Hematology: Clinical Principles and Applications, 5th ed. · PDF p. 147"
+      ]
+    },
+    {
+      "id": "TX108",
+      "lessonId": "book-globin",
+      "topic": "Adult hemoglobins",
+      "stem": "Which pair of globin chains is present in Hb A₂ but absent from Hb A?",
+      "options": [
+        "Two delta chains",
+        "Two alpha chains",
+        "Two beta chains",
+        "Two gamma chains"
+      ],
+      "why": [
+        "Hb A₂ contains two delta chains where Hb A has two beta chains.",
+        "Both forms contain the same pair of alpha chains.",
+        "The beta pair belongs to Hb A.",
+        "The gamma pair belongs to Hb F."
+      ],
+      "sources": [
+        "Rodak’s Hematology: Clinical Principles and Applications, 5th ed. · PDF p. 146",
+        "Rodak’s Hematology: Clinical Principles and Applications, 5th ed. · PDF p. 147"
+      ]
+    },
+    {
+      "id": "TX109",
+      "lessonId": "book-globin",
+      "topic": "Globin production",
+      "stem": "Which globin chain pairs with alpha chains in the predominant adult hemoglobin?",
+      "options": [
+        "Beta",
+        "Delta",
+        "Epsilon",
+        "Zeta"
+      ],
+      "why": [
+        "Beta chains pair with alpha chains to form Hb A as gamma chain production declines.",
+        "Delta chains pair with alpha chains to form the minor adult fraction Hb A₂.",
+        "Epsilon chains occur in the embryonic hemoglobins Gower-1 and Gower-2.",
+        "Zeta chains occur in the embryonic hemoglobins Gower-1 and Portland."
+      ],
+      "sources": [
+        "Rodak’s Hematology: Clinical Principles and Applications, 5th ed. · PDF p. 146",
+        "Rodak’s Hematology: Clinical Principles and Applications, 5th ed. · PDF p. 147"
+      ]
+    },
+    {
+      "id": "TX110",
+      "lessonId": "book-antibody",
+      "topic": "Antibody class",
+      "stem": "An immunoglobulin contains mu heavy chains and lambda light chains. Which class is it?",
+      "options": [
+        "IgM",
+        "IgG",
+        "IgD",
+        "IgA"
+      ],
+      "why": [
+        "Mu heavy chains define IgM. Lambda light chains are compatible with this class.",
+        "IgG has gamma heavy chains.",
+        "IgD has delta heavy chains.",
+        "IgA has alpha heavy chains."
+      ],
+      "sources": [
+        "Harmening, Modern Blood Banking & Transfusion Practices, 7th ed. · PDF p. 74",
+        "Harmening, Modern Blood Banking & Transfusion Practices, 7th ed. · PDF p. 75"
+      ]
+    },
+    {
+      "id": "TX111",
+      "lessonId": "book-antibody",
+      "topic": "Antigen recognition",
+      "stem": "Which regions of the heavy and light chains come together to form one antigen-binding site on IgG?",
+      "options": [
+        "A variable region from each chain",
+        "A heavy-chain constant region and a light-chain variable region",
+        "A heavy-chain variable region and a light-chain constant region",
+        "A constant region from each chain"
+      ],
+      "why": [
+        "The two variable regions meet at the tip of one Fab arm.",
+        "The heavy chain contributes the variable region at its tip. Its constant region lies farther down the arm.",
+        "The light chain contributes its variable region at the tip. Its constant region lies closer to the hinge.",
+        "Both constant regions lie outside the antigen-binding site at the tip of the arm."
+      ],
+      "sources": [
+        "Harmening, Modern Blood Banking & Transfusion Practices, 7th ed. · PDF p. 75"
+      ]
+    },
+    {
+      "id": "TX112",
+      "lessonId": "book-antibody",
+      "topic": "Light-chain types",
+      "stem": "Which pair of light chains fits the basic structure of an IgG molecule?",
+      "options": [
+        "Kappa and kappa",
+        "Kappa and lambda",
+        "Gamma and gamma",
+        "Gamma and lambda"
+      ],
+      "why": [
+        "The two light chains can be identical kappa chains. A pair of identical lambda chains is also possible.",
+        "The two light chains in one IgG molecule are identical.",
+        "Gamma names the heavy chains of IgG.",
+        "Lambda is a light-chain type, but gamma is a heavy-chain type."
+      ],
+      "sources": [
+        "Harmening, Modern Blood Banking & Transfusion Practices, 7th ed. · PDF p. 74",
+        "Harmening, Modern Blood Banking & Transfusion Practices, 7th ed. · PDF p. 75"
+      ]
+    },
+    {
+      "id": "TX113",
+      "lessonId": "book-abo",
+      "topic": "A specificity",
+      "stem": "Which sugar does the A transferase add to H on a red cell?",
+      "options": [
+        "N-acetylgalactosamine",
+        "N-acetylglucosamine",
+        "D-galactose",
+        "L-fucose"
+      ],
+      "why": [
+        "The addition of N-acetylgalactosamine gives the structure A specificity.",
+        "N-acetylglucosamine is already part of the type 2 precursor chain.",
+        "The B transferase adds D-galactose to H.",
+        "L-fucose forms part of H before the A transferase acts."
+      ],
+      "sources": [
+        "Harmening, Modern Blood Banking & Transfusion Practices, 7th ed. · PDF p. 143",
+        "Harmening, Modern Blood Banking & Transfusion Practices, 7th ed. · PDF p. 144"
+      ]
+    },
+    {
+      "id": "TX114",
+      "lessonId": "book-abo",
+      "topic": "B specificity",
+      "stem": "D-galactose is added to H on a red cell. Which structure results?",
+      "options": [
+        "B antigen",
+        "A antigen",
+        "Unmodified H antigen",
+        "Type 2 precursor"
+      ],
+      "why": [
+        "The B transferase adds D-galactose to the H structure.",
+        "A specificity comes from N-acetylgalactosamine added to H.",
+        "The additional D-galactose means H has already been modified.",
+        "The precursor exists before the addition of L-fucose that forms H."
+      ],
+      "sources": [
+        "Harmening, Modern Blood Banking & Transfusion Practices, 7th ed. · PDF p. 143",
+        "Harmening, Modern Blood Banking & Transfusion Practices, 7th ed. · PDF p. 144"
+      ]
+    },
+    {
+      "id": "TX115",
+      "lessonId": "book-abo",
+      "topic": "Unmodified H",
+      "stem": "Which description explains why ordinary group O red cells carry H antigen?",
+      "options": [
+        "H forms and remains unmodified.",
+        "H forms and receives D-galactose.",
+        "H forms and receives N-acetylgalactosamine.",
+        "The precursor remains without L-fucose."
+      ],
+      "why": [
+        "Ordinary group O red cells form H and lack active A and B transferases to modify it.",
+        "Adding D-galactose to H creates B antigen.",
+        "Adding N-acetylgalactosamine to H creates A antigen.",
+        "Without the addition of L-fucose, the red cell precursor cannot become H."
+      ],
+      "sources": [
+        "Harmening, Modern Blood Banking & Transfusion Practices, 7th ed. · PDF p. 143",
+        "Harmening, Modern Blood Banking & Transfusion Practices, 7th ed. · PDF p. 144"
+      ]
+    },
+    {
+      "id": "TX001",
+      "lessonId": "book-concentration-units",
+      "topic": "Volume conversion",
+      "stem": "An instrument displays 42 mg/dL. What is the equivalent result in mg/L?",
+      "options": [
+        "420 mg/L",
+        "4.2 mg/L",
+        "42 mg/L",
+        "4,200 mg/L"
+      ],
+      "why": [
+        "Each liter contains 10 dL, so 42 × 10 = 420 mg/L.",
+        "Dividing by 10 converts a value in mg/L to mg/dL. Here the conversion goes in the opposite direction.",
+        "Keeping the same number overlooks the change in volume from one deciliter to one liter.",
+        "This uses 100 dL per liter. A liter contains 10 dL."
+      ],
+      "sources": [
+        "Doucette, Mathematics for the Clinical Laboratory, 3rd ed. · PDF pp. 100–101"
+      ]
+    },
+    {
+      "id": "TX002",
+      "lessonId": "book-concentration-units",
+      "topic": "Mass conversion",
+      "stem": "A concentration of 0.084 g/dL is entered in a system that uses mg/dL. Which entry preserves the concentration?",
+      "options": [
+        "84 mg/dL",
+        "0.84 mg/dL",
+        "8.4 mg/dL",
+        "840 mg/dL"
+      ],
+      "why": [
+        "There are 1,000 mg in a gram. Multiplying 0.084 by 1,000 gives 84 mg/dL.",
+        "A factor of 10 accounts for only one of the three decimal places between grams and milligrams.",
+        "A factor of 100 gives one tenth of the required mass in milligrams.",
+        "This includes an extra factor of 10. Both concentrations use the same volume unit."
+      ],
+      "sources": [
+        "Doucette, Mathematics for the Clinical Laboratory, 3rd ed. · PDF p. 101"
+      ]
+    },
+    {
+      "id": "TX003",
+      "lessonId": "book-concentration-units",
+      "topic": "Converting both units",
+      "stem": "A report gives a concentration of 268 mg/dL. Which value in g/L represents the same concentration?",
+      "options": [
+        "2.68 g/L",
+        "0.268 g/L",
+        "26.8 g/L",
+        "0.0268 g/L"
+      ],
+      "why": [
+        "Multiply by 10 to get 2,680 mg/L. Then divide by 1,000 to get 2.68 g/L.",
+        "Converting the mass alone gives 0.268 g/dL. Each liter contains 10 dL, so the value in g/L is ten times larger.",
+        "This applies a net divisor of 10. The two conversions together give a divisor of 100.",
+        "This divides by 10 for the volume conversion. Moving from mg/dL to mg/L requires multiplying by 10."
+      ],
+      "sources": [
+        "Doucette, Mathematics for the Clinical Laboratory, 3rd ed. · PDF pp. 100–101"
+      ]
+    },
+    {
+      "id": "TX004",
+      "lessonId": "book-center",
+      "topic": "Arithmetic mean",
+      "stem": "Five replicate results are 14, 18, 13, 14 and 16 mg/L. What is the arithmetic mean?",
+      "options": [
+        "15 mg/L",
+        "14 mg/L",
+        "15.5 mg/L",
+        "18.75 mg/L"
+      ],
+      "why": [
+        "The five results total 75 mg/L. Dividing by 5 gives 15 mg/L.",
+        "The result 14 mg/L occurs twice. It is also the middle value after sorting. The mean includes every measurement.",
+        "Averaging only the lowest and highest results gives 15.5 mg/L. Include the other three results as well.",
+        "Dividing 75 by 4 gives 18.75. Both readings of 14 mg/L count, so the divisor is 5."
+      ],
+      "sources": [
+        "Doucette, Mathematics for the Clinical Laboratory, 3rd ed. · PDF pp. 447, 449, 453"
+      ]
+    },
+    {
+      "id": "TX005",
+      "lessonId": "book-center",
+      "topic": "Median",
+      "stem": "Six results were recorded as 11, 20, 7, 11, 15 and 26 mg/L. What is the median?",
+      "options": [
+        "13 mg/L",
+        "9 mg/L",
+        "11 mg/L",
+        "15 mg/L"
+      ],
+      "why": [
+        "In ascending order the values are 7, 11, 11, 15, 20, 26. The two middle values average to 13 mg/L.",
+        "The third and fourth entries in the original list average to 9 mg/L. Sort the list before locating the middle pair.",
+        "This is the lower member of the middle pair. The upper member is 15 mg/L.",
+        "This is the upper member of the middle pair. Average it with the lower member, 11 mg/L."
+      ],
+      "sources": [
+        "Doucette, Mathematics for the Clinical Laboratory, 3rd ed. · PDF pp. 449–451"
+      ]
+    },
+    {
+      "id": "TX006",
+      "lessonId": "book-center",
+      "topic": "Mode",
+      "stem": "Nine measurements are 22, 25, 21, 22, 26, 21, 21, 24 and 25 mg/L. What is the mode?",
+      "options": [
+        "21 mg/L",
+        "22 mg/L",
+        "23 mg/L",
+        "25 mg/L"
+      ],
+      "why": [
+        "Three measurements are 21 mg/L. No other value occurs as often.",
+        "Two measurements are 22 mg/L. Another value occurs three times.",
+        "Dividing the sum of 207 by 9 gives the mean of 23 mg/L. The mode must occur in the data.",
+        "The value 25 mg/L occurs twice. The value 21 mg/L occurs three times."
+      ],
+      "sources": [
+        "Doucette, Mathematics for the Clinical Laboratory, 3rd ed. · PDF pp. 447, 453"
+      ]
+    },
+    {
+      "id": "TX007",
+      "lessonId": "book-spread",
+      "topic": "Sample variance",
+      "stem": "For six measurements, the sum of squared deviations from the mean is 90 (mg/L)². What is the sample variance?",
+      "options": [
+        "18 (mg/L)²",
+        "15 (mg/L)²",
+        "22.5 (mg/L)²",
+        "90 (mg/L)²"
+      ],
+      "why": [
+        "The sample divisor is 6 − 1 = 5. Dividing 90 by 5 gives 18 (mg/L)².",
+        "Dividing by all six observations gives 15. Sample variance uses one fewer than the number of observations.",
+        "Dividing by 4 gives 22.5. With six measurements, subtract one from six to obtain the sample divisor.",
+        "The sum of squared deviations is the numerator. Divide it by 5 to obtain the sample variance."
+      ],
+      "sources": [
+        "Doucette, Mathematics for the Clinical Laboratory, 3rd ed. · PDF p. 457"
+      ]
+    },
+    {
+      "id": "TX008",
+      "lessonId": "book-spread",
+      "topic": "Sample standard deviation",
+      "stem": "The sample variance of a series of results is 6.25 (mg/dL)². What is the sample standard deviation?",
+      "options": [
+        "2.5 mg/dL",
+        "3.125 mg/dL",
+        "6.25 mg/dL",
+        "12.5 mg/dL"
+      ],
+      "why": [
+        "The square root of 6.25 is 2.5. The standard deviation has the same units as the original results.",
+        "Halving the variance gives 3.125. Take its square root instead.",
+        "This retains the numerical value of the variance while changing only the unit.",
+        "Doubling the variance gives 12.5. The standard deviation squared must equal 6.25 (mg/dL)²."
+      ],
+      "sources": [
+        "Doucette, Mathematics for the Clinical Laboratory, 3rd ed. · PDF p. 460"
+      ]
+    },
+    {
+      "id": "TX009",
+      "lessonId": "book-spread",
+      "topic": "From readings to SD",
+      "stem": "Three readings are 24, 28 and 32 mg/L. What is their sample standard deviation?",
+      "options": [
+        "4 mg/L",
+        "8 mg/L",
+        "16 mg/L",
+        "0 mg/L"
+      ],
+      "why": [
+        "The mean is 28 mg/L. The squared deviations total 32 (mg/L)². Divide by 2 and take the square root of 16 to get 4 mg/L.",
+        "Subtracting the lowest result from the highest gives 8 mg/L. The SD uses all three deviations from the mean.",
+        "The sample variance is 16 (mg/L)². Take its square root to obtain the SD.",
+        "The signed deviations sum to zero. Square each deviation before adding them."
+      ],
+      "sources": [
+        "Doucette, Mathematics for the Clinical Laboratory, 3rd ed. · PDF pp. 447, 457, 460"
+      ]
+    },
+    {
+      "id": "TX010",
+      "lessonId": "book-variation",
+      "topic": "Calculating the CV",
+      "stem": "The mean of a series of results is 160 mg/L and the standard deviation is 2.4 mg/L. What is the coefficient of variation?",
+      "options": [
+        "1.5%",
+        "0.015%",
+        "2.4%",
+        "15%"
+      ],
+      "why": [
+        "Dividing 2.4 by 160 gives 0.015. Multiplying by 100 converts the ratio to 1.5%.",
+        "The ratio is 0.015 before conversion to a percentage.",
+        "The SD is 2.4 mg/L. To find the percentage, compare it with the mean.",
+        "This is ten times too large. The ratio 0.015 becomes 1.5% when multiplied by 100."
+      ],
+      "sources": [
+        "Doucette, Mathematics for the Clinical Laboratory, 3rd ed. · PDF p. 467"
+      ]
+    },
+    {
+      "id": "TX011",
+      "lessonId": "book-variation",
+      "topic": "Relative precision",
+      "stem": "Two series have the same standard deviation of 1.2 mg/L. The means are 40 mg/L for series A and 120 mg/L for series B. Which pair of coefficients of variation is correct?",
+      "options": [
+        "A = 3%, B = 1%",
+        "A = 1%, B = 3%",
+        "A = 1.2%, B = 1.2%",
+        "A = 0.03%, B = 0.01%"
+      ],
+      "why": [
+        "Dividing 1.2 by each mean gives 0.03 for A and 0.01 for B. These ratios equal 3% and 1%.",
+        "The percentages are reversed. With the same SD, the smaller mean gives the larger CV.",
+        "Both SDs are 1.2 mg/L, but each one must be divided by its own mean.",
+        "These numbers are the two ratios before multiplication by 100."
+      ],
+      "sources": [
+        "Doucette, Mathematics for the Clinical Laboratory, 3rd ed. · PDF p. 467"
+      ]
+    },
+    {
+      "id": "TX012",
+      "lessonId": "book-variation",
+      "topic": "Precision and accuracy",
+      "stem": "For the same material, method A has a CV of 1.8% and method B has a CV of 3.6%. Which conclusion follows from the CVs alone?",
+      "options": [
+        "Method A has greater relative precision.",
+        "Method B has greater relative precision.",
+        "Method A is closer to the target value.",
+        "Method B is closer to the target value."
+      ],
+      "why": [
+        "Method A has the lower CV. Its SD is smaller relative to its mean.",
+        "A higher CV indicates more variation relative to the mean.",
+        "A lower CV means less variation relative to the mean. It tells us nothing about the distance between the mean and the target.",
+        "A larger CV provides no evidence that method B’s results are closer to the target."
+      ],
+      "sources": [
+        "Doucette, Mathematics for the Clinical Laboratory, 3rd ed. · PDF pp. 456, 467–468"
+      ]
+    }
+  ]
+}

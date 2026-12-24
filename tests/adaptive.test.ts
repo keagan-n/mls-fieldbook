@@ -1,5 +1,6 @@
+import './syntheticCatalog'
 import { describe, it, expect } from 'vitest'
-import { areas, getCase, studyBank, lessons } from '../app/core/library'
+import { forms, areas, getCase, studyBank, lessons } from '../app/core/library'
 import { defaultPlan } from '../app/core/plan'
 import { DAY } from '../app/core/schedule'
 import { checked, createSession, transition } from '../app/core/study'
@@ -290,7 +291,15 @@ describe('Optional topic selection', () => {
     const p = startPractice(focused(), chosen, now)
     expect(endLessonPractice(p, now)).toBe(p)
     for (const mode of ['Study', 'Timed', 'Exam'] as const) {
-      const set = { ...emptyProfile(), session: createSession(studyBank.slice(0, 2), 'Set', mode, now) }
+      const set = {
+        ...emptyProfile(),
+        session: createSession(
+          mode === 'Exam' ? forms[0].map(getCase) : studyBank.slice(0, 2),
+          'Set',
+          mode,
+          now,
+        ),
+      }
       expect(endLessonPractice(set, now + DAY)).toBe(set)
     }
   })

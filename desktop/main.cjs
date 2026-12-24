@@ -12,7 +12,6 @@ const encrypted =
 const { bindLibrary, hasLibraryCommand, runLibraryCommand } = encrypted
   ? require('./bookAccess.cjs')
   : require('./portableAccess.cjs')
-const links = new Set(require('./links.json'))
 const home = 'fieldbook://study/index.html'
 const updatesEnabled = !portable && require('./package.json').fieldbookUpdates === true
 const mime = {
@@ -60,11 +59,6 @@ async function serve({ url, method }) {
     })
   } catch {
     return new Response(null, { status: 404 })
-  }
-}
-function external(url) {
-  if (typeof url === 'string' && url.startsWith('https://') && links.has(url)) {
-    shell.openExternal(url).catch((error) => console.error(error.message))
   }
 }
 function installMenu() {
@@ -174,13 +168,11 @@ function createWindow() {
   const contents = win.webContents
   bindLibrary(win, home)
   if (updatesEnabled) require('./updates/bind.cjs').bindUpdates(win, home)
-  contents.setWindowOpenHandler(({ url }) => {
-    external(url)
-    return { action: 'deny' }
-  })
+  contents.setWindowOpenHandler(() => ({ action: 'deny' }))
   contents.on('will-navigate', (event, url) => {
+    // Library activation may only reload the same local main document.
+    if (url === home && contents.getURL() === home) return
     event.preventDefault()
-    external(url)
   })
   contents.on('will-redirect', (event) => event.preventDefault())
   contents.on('will-attach-webview', (event) => event.preventDefault())

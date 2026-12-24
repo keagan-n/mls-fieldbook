@@ -14,7 +14,6 @@ from tools.content import (
     ROOT,
     assemble,
     assemble_forms,
-    load,
     compile_content,
     index_lessons,
     validate_common,
@@ -22,11 +21,19 @@ from tools.content import (
 )
 
 
-class Curriculum(unittest.TestCase):
+from legacy_fixture import legacy_fixture, load
+
+
+class LegacyStructure(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
-        cls.bundle = compile_content()
+        cls.bundle = legacy_fixture()
         cls.bank = {q["id"]: q for q in cls.bundle["cases"]}
+
+    def test_history_uses_original_slots(self):
+        history = compile_content()["history"]
+        for key in ("forms", "amtForm"):
+            self.assertEqual(self.bundle[key], history[key])
 
     def test_forms_are_reserved(self):
         self.assertEqual(len(self.bank), len(self.bundle["cases"]))
@@ -165,8 +172,9 @@ class Curriculum(unittest.TestCase):
             with self.subTest(keys=override.keys()), self.assertRaises(ValueError):
                 index_lessons([dict(chapter, **override)])
 
-    def test_clinical_editorial_checks(self):
-        for q in self.bank.values():
+    def test_active_textbook_choices(self):
+        active = compile_content()["cases"]
+        for q in active:
             with self.subTest(case=q["id"]):
                 # Rh and Kell antigens are case sensitive (e/E and k/K).
                 normalize = (
@@ -181,7 +189,9 @@ class Curriculum(unittest.TestCase):
         # The position of the correct answer is randomized at presentation.
         # Excess length can also become a cue. Catch large bank-wide shifts.
         for area in AREAS:
-            rows = [q for q in self.bank.values() if q["area"] == area]
+            rows = [q for q in active if q["area"] == area]
+            if not rows:
+                continue
             longer = sum(
                 len(q["options"][0]) > max(map(len, q["options"][1:])) for q in rows
             )
@@ -221,7 +231,7 @@ class Curriculum(unittest.TestCase):
                     )
 
     def test_output_is_portable(self):
-        bundle = json.dumps(self.bundle, ensure_ascii=False)
+        bundle = json.dumps(compile_content(), ensure_ascii=False)
         for private in [
             "drive.google.com",
             "file://",

@@ -2,7 +2,7 @@ import { useEffect, useRef, useState } from 'react'
 import { loadProfile, persist } from '../platform/storage'
 import { emptyProfile, type Profile } from '../core/profile'
 
-export function useProfile(onRestore: () => void) {
+export function useProfile(onRestore: () => void, onReset: () => void) {
   const [initial] = useState(loadProfile)
   const last = useRef(initial.raw)
   const [profile, update] = useState(initial.profile),
@@ -33,7 +33,7 @@ export function useProfile(onRestore: () => void) {
     } catch {
       return false
     }
-    window.location.reload()
+    onReset()
     return true
   }
   return { profile, update, warning, restore, startFresh, recovery: initial.recovery }

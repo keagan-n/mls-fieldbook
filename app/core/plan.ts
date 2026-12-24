@@ -1,5 +1,5 @@
 import type { Plan } from './profile'
-import { areas, lessonMap, studyBank, checkpoints, type Case } from './library'
+import { areas, practiceLesson, topicIndex, studyBank, checkpoints, type Case } from './library'
 import { DAY, sample, shuffle, type HistoryMap } from './schedule'
 
 export const priorities = ['Chemistry', 'Hematology', 'Blood banking']
@@ -26,7 +26,7 @@ export function validTopics(subjects: string[], topics: string[]) {
   return (
     Array.isArray(topics) &&
     new Set(topics).size === topics.length &&
-    topics.every((t) => subjects.includes(lessonMap.get(t)?.area ?? ''))
+    topics.every((t) => subjects.includes(topicIndex.get(t)?.area ?? ''))
   )
 }
 export function validPlan(p: Plan) {
@@ -56,10 +56,17 @@ export function inPlan(
 ) {
   return plan.subjects.includes(q.area) && (!plan.topics?.length || plan.topics.includes(q.lessonId))
 }
+// Preserve the saved selection. Only effective study filters can narrow new work.
+export function availablePlan(plan: Plan): Plan {
+  return {
+    ...plan,
+    topics: plan.topics.filter(practiceLesson),
+  }
+}
 export function focusLabel(plan: Plan) {
   if (!plan.topics.length)
     return plan.subjects.length === areas.length ? 'All seven sections' : plan.subjects.join(' · ')
-  const names = plan.topics.map((id) => lessonMap.get(id)!.title)
+  const names = plan.topics.map((id) => topicIndex.get(id)!.title)
   return names.length > 2
     ? names.slice(0, 2).join(' · ') + ' and ' + (names.length - 2) + ' more'
     : names.join(' · ')

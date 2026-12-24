@@ -1,6 +1,6 @@
 import { Tools } from '../drills/Tools'
 import { useState } from 'react'
-import { areas, caseCount, cases } from '../../core/library'
+import { areas, caseCount, cases, lessonMap, byId, caseIndex, reserved } from '../../core/library'
 import { eligible, type Filter } from '../../core/schedule'
 import { useApp } from '../../shell/context'
 import { SaveCase } from '../../components/Common'
@@ -31,6 +31,12 @@ export function ReviewQueue() {
       .sort((a, b) => (history.get(a.id)?.due ?? 0) - (history.get(b.id)?.due ?? 0)),
   )
   const set = sets[tabs.indexOf(tab)]
+  const archived = [...new Set([...profile.saved, ...Object.keys(profile.notes)])].filter(
+    (id) =>
+      (!byId.has(id) ||
+        (reserved(id) && !(profile.session?.mode === 'Exam' && profile.session.phase !== 'done'))) &&
+      (!area || caseIndex.get(id)?.area === area),
+  )
   const next = sets[5][0]
   function date(id: string) {
     const due = history.get(id)?.due
@@ -96,10 +102,12 @@ export function ReviewQueue() {
                   </small>
                 </div>
                 <SaveCase saved={profile.saved.includes(c.id)} toggle={() => toggleSave(c.id)} />
-                <button className="text" onClick={() => learn(c.lessonId)}>
-                  <Book size={16} />
-                  Read lesson
-                </button>
+                {lessonMap.has(c.lessonId) && (
+                  <button className="text" onClick={() => learn(c.lessonId)}>
+                    <Book size={16} />
+                    Read lesson
+                  </button>
+                )}
                 <button className="secondary" onClick={() => start([c], c.area, 'Study')}>
                   <Again size={15} />
                   Practice
@@ -114,6 +122,23 @@ export function ReviewQueue() {
             </div>
           ))}
         </>
+      )}
+      {archived.length > 0 && (
+        <details className="reveal">
+          <summary>Saved items and notes from earlier cases ({archived.length})</summary>
+          {archived.map((id) => (
+            <div className="record" key={id}>
+              <strong>
+                {caseIndex.get(id)?.area} · {id}
+              </strong>
+              <p>{profile.notes[id]?.reason}</p>
+              <p>{profile.notes[id]?.rule}</p>
+              {profile.saved.includes(id) && (
+                <button onClick={() => toggleSave(id)}>Remove bookmark</button>
+              )}
+            </div>
+          ))}
+        </details>
       )}
       <details className="reveal">
         <summary>How reviews work</summary>

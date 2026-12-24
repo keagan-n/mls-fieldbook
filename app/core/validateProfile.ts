@@ -1,6 +1,6 @@
 import { validPlan, validTopics } from './plan'
-import { drillById } from './drills'
-import { areas, byId, lessonMap, secondsPerCase, type Case } from './library'
+import { knownDrills } from './drills'
+import { areas, caseIndex, topicIndex, secondsPerCase, type Case, type CaseRecord } from './library'
 import { reasons, type Profile, type Session, type Item } from './profile'
 
 const modes = ['Study', 'Timed', 'Exam']
@@ -64,7 +64,7 @@ function validSession(s: Session, pool: Lookup) {
       return false
     if (
       v.lessonId !== undefined &&
-      (!lessonMap.has(v.lessonId) ||
+      (!topicIndex.has(v.lessonId) ||
         !Number.isSafeInteger(v.lessonStart) ||
         v.lessonStart! < 0 ||
         v.lessonStart! > s.items.length)
@@ -88,10 +88,10 @@ function validSession(s: Session, pool: Lookup) {
   return s.phase !== 'done' || Number.isFinite(s.finished)
 }
 // Replacement previews resolve local IDs only against the proposed library.
-export function parseProfile(raw: string, local: ReadonlyMap<string, Case> = byId): Profile {
+export function parseProfile(raw: string, local: ReadonlyMap<string, CaseRecord> = caseIndex): Profile {
   const value: unknown = JSON.parse(raw)
   const pool: Lookup = (id) =>
-    (typeof id === 'string' && id.startsWith('LX') ? local : byId).get(id)?.pool
+    (typeof id === 'string' && id.startsWith('LX') ? local : caseIndex).get(id)?.pool
   if (isProfile(value, pool)) return value
   throw Error("This backup doesn't match the installed question bank.")
 }
@@ -100,7 +100,7 @@ export function parseProfile(raw: string, local: ReadonlyMap<string, Case> = byI
 export function missingLibrary(raw: string) {
   const missing = new Set<string>()
   const pool: Lookup = (id) => {
-    const known = byId.get(id)
+    const known = caseIndex.get(id)
     if (known) return known.pool
     if (typeof id !== 'string' || !/^LX[0-9a-f]{20}$/.test(id)) return
     missing.add(id)
@@ -140,27 +140,27 @@ function isProfile(value: unknown, pool: Lookup): value is Profile {
         p.drills.every(
           (a) =>
             a &&
-            drillById.has(a.id) &&
+            knownDrills.has(a.id) &&
             Number.isSafeInteger(a.at) &&
             a.at >= 0 &&
             typeof a.success === 'boolean' &&
             typeof a.unsure === 'boolean',
         ))) &&
     Array.isArray(p.read) &&
-    p.read.every((id) => lessonMap.has(id)) &&
+    p.read.every((id) => topicIndex.has(id)) &&
     (p.readingList === undefined ||
       (Array.isArray(p.readingList) &&
         new Set(p.readingList).size === p.readingList.length &&
-        p.readingList.every((id) => lessonMap.has(id)))) &&
+        p.readingList.every((id) => topicIndex.has(id)))) &&
     (p.recallFirst === undefined || typeof p.recallFirst === 'boolean') &&
     (p.reading === undefined ||
       (p.reading &&
         typeof p.reading === 'object' &&
         !Array.isArray(p.reading) &&
         Object.entries(p.reading).every(
-          ([id, n]) => lessonMap.has(id) && Number.isFinite(n) && n >= 0 && n <= 1,
+          ([id, n]) => topicIndex.has(id) && Number.isFinite(n) && n >= 0 && n <= 1,
         ))) &&
-    (p.lastLesson === undefined || lessonMap.has(p.lastLesson)) &&
+    (p.lastLesson === undefined || topicIndex.has(p.lastLesson)) &&
     p.notes &&
     typeof p.notes === 'object' &&
     !Array.isArray(p.notes) &&

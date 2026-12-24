@@ -3,6 +3,7 @@
 const { randomUUID } = require('node:crypto')
 const { join, extname } = require('node:path')
 const { lstat, mkdir, readFile, writeFile, rename, rm, mkdtemp } = require('node:fs/promises')
+const fs = require('node:fs/promises')
 const { privateBooks } = require('./privateBooks.cjs')
 const { references } = require('./portableBooks.cjs')
 const { linkedLibrary } = require('./studyBase.cjs')
@@ -22,6 +23,7 @@ function libraryTransfer(root, storage, plain, base, render, dialogs) {
   const previous = join(root, 'Private Library')
   let active,
     staged,
+    activation,
     busy = false,
     locked = false
   async function secure() {
@@ -56,6 +58,7 @@ function libraryTransfer(root, storage, plain, base, render, dialogs) {
     }
   }
   async function discard() {
+    if (activation) await activation
     const pending = staged
     staged = undefined
     if (pending) await rm(pending.folder, { recursive: true, force: true })
@@ -77,7 +80,15 @@ function libraryTransfer(root, storage, plain, base, render, dialogs) {
     await discard()
     const path = await dialogs.open()
     if (!path) return { cancelled: true }
-    check(extname(path).toLowerCase() === '.mlsbooks' && (await lstat(path)).isFile())
+    if (/\.(crdownload|part|download)$/i.test(path)) return { error: true, incomplete: true }
+    const source = await lstat(path)
+    check(extname(path).toLowerCase() === '.mlsbooks' && source.isFile())
+    // Import writes a new snapshot beside the old one. Allow for the catalog
+    // and filesystem allocation. Also catch ENOSPC if space changes later.
+    const disk = await fs.statfs(root).catch(() => undefined)
+    const requiredBytes = source.size + 8 * 1024 * 1024
+    if (disk && disk.bavail >= 0 && disk.bsize > 0 && disk.bavail * disk.bsize < requiredBytes)
+      return { error: true, space: true, requiredBytes }
     await secure()
     const name = 'Library-' + randomUUID()
     const folder = join(root, name)
@@ -148,16 +159,30 @@ function libraryTransfer(root, storage, plain, base, render, dialogs) {
       if (scratch) await rm(scratch, { recursive: true, force: true })
     }
   }
+  function failure(error) {
+    return { error: true, space: error?.code === 'ENOSPC' }
+  }
   async function transfer(request) {
+    // A slow reload must never turn a second confirmation into a false
+    // import failure. Keep the result until the next file selection.
+    if (request?.op === 'activate' && activation) return activation
+    if (request?.op === 'status') {
+      if (activation) await activation
+      return status().catch(failure)
+    }
     if (busy) return { error: true }
     busy = true
     try {
-      if (request?.op === 'status') return await status()
       if (request?.op === 'cancel') {
         await discard()
         return { ok: true }
       }
-      if (request?.op === 'activate') return await commit()
+      if (request?.op === 'activate') {
+        activation = commit().catch(failure)
+        const result = await activation
+        if (!result.ok) activation = undefined
+        return result
+      }
       const password = request?.password
       check(
         typeof password === 'string' &&
@@ -165,11 +190,14 @@ function libraryTransfer(root, storage, plain, base, render, dialogs) {
           password.length >= 12 &&
           password.length <= 512,
       )
-      if (request.op === 'import') return await preview(password)
+      if (request.op === 'import') {
+        activation = undefined
+        return await preview(password)
+      }
       if (request.op === 'export') return await save(password, request.includeBooks)
       return { error: true }
     } catch (error) {
-      return { error: true, space: error.code === 'ENOSPC' }
+      return failure(error)
     } finally {
       busy = false
     }

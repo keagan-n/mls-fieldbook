@@ -1,6 +1,6 @@
 # Local study library
 
-Before an encrypted import, the standard app uses the public curriculum and any separately configured, **unencrypted** `Study Library`. The app does not unlock, migrate or delete the older encrypted
+Before an encrypted import, the standard app uses a configured, **unencrypted** `Study Library` if available. Without a selected study bank, it uses the public question set. The app does not unlock, migrate or delete the older encrypted
 `Private Library`. Public-only startup requires no library password or Keychain operation. OS download, permissions and signing warnings are separate. Anyone
 who can read these local files can recover the books, cases and images.
 Use a private OS account and protected storage. File checksums detect damage
@@ -17,6 +17,34 @@ Keep private sources, derived packs, indexes, profiles and backups outside
 this checkout, release directories, synced folders and update feeds. Provision
 each device from material authorized for that user. Neither a local import nor
 compression grants permission to redistribute any of it.
+
+## What the learner can open
+
+Import and export operate on the complete authorized archive. The study count
+is smaller. A matching question must have the reviewed stem, key, choices,
+explanation, subject assignment, role and ordered prompt figures. The renderer
+checks required image bytes before use. Import accepts additional historical
+records for recovery without making them available for study. The previous
+section links, automatic feedback images and full exam forms stay disabled.
+Each new [short mock](exam-guides.md) requires a complete set of reserved items
+with exact matches to the reviewed text, key, options, explanation and slot.
+A complete matching bank supplies four forms with 54 questions and 820 separate
+practice questions. These replace all 51 public questions. The included readings
+and worked examples remain, with the public recall exercises hidden. A missing
+or altered item withholds its form. If a selected library cannot be read, check
+its status in Progress. Resetting progress never changes the selected bank.
+
+When installing the revised app on the same account, keep the selected library.
+The update supplies the revised lesson text and its mappings. It leaves the
+installed bank and PDFs unchanged. A complete matching bank adds 44 lessons
+to the nine included lessons. The full set of matching volumes adds two
+illustrated readings and permits 22 illustrations across 11 lessons. No PDF
+opening or manual page lookup is needed. With the bank alone the 53 lessons
+retain their text and references. In Progress, the library lesson count excludes
+the nine included lessons. A different library or another computer requires its
+own compatible import. A portable build has a separate profile.
+See [review rules](content.md). A content hold does not erase or redact the
+private archive, even on export.
 
 ## Import and export in the standard app
 

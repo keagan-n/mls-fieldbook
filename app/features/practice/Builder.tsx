@@ -2,7 +2,8 @@ import { LessonGroups } from '../../components/LessonGroups'
 import { topicGroup } from '../../core/topicGroups'
 import { useState } from 'react'
 import {
-  lessons,
+  practiceTopics,
+  practiceGroup,
   studyBank,
   caseCount,
   matches,
@@ -13,24 +14,35 @@ import {
 import { eligible, filters, sample } from '../../core/schedule'
 import { selection, type Selection, useApp } from '../../shell/context'
 import { SearchBox } from '../../components/Common'
-import { Arrow, Check, Clock, Plus, Minus, Book, Right } from '../../components/Icons'
+import { Arrow, Check, Clock, Plus, Minus, Book } from '../../components/Icons'
 import { SubjectList } from '../../components/SubjectList'
 
 export function Builder({ value: v, change }: { value: Selection; change: (value: Selection) => void }) {
-  const { history, now, profile, start, learn, showExam } = useApp()
+  const { history, now, profile, start, learn, go } = useApp()
   const [editing, setEditing] = useState<string>()
+  if (!studyBank.length)
+    return (
+      <section className="sub">
+        <h1>Custom practice</h1>
+        <p>No library practice questions available.</p>
+        <button className="text" onClick={() => go('Progress')}>
+          Check library
+        </button>
+      </section>
+    )
   const patch = (p: Partial<Selection>) => {
     change({ ...v, ...p })
     setEditing(undefined)
   }
-  const canLevel = v.area ? studyBank.some((c) => c.area === v.area && c.level === 'Foundation') : true
+  const canLevel = studyBank.some((c) => (!v.area || v.area === c.area) && c.level === 'Foundation')
+  const catalog = practiceTopics()
   const all = studyBank.filter(
     (q) =>
       (!v.area || q.area === v.area) &&
       (!v.level || v.level === q.level) &&
       eligible(q.id, v.filter, history, profile.saved, now),
   )
-  const visible = lessons.filter(
+  const visible = [...catalog.values()].filter(
     (l) =>
       (!v.area || l.area === v.area) &&
       matches(
@@ -38,16 +50,18 @@ export function Builder({ value: v, change }: { value: Selection; change: (value
           l.title,
           topicGroup(l.id),
           l.area,
-          l.objective,
-          ...studyBank.filter((q) => q.lessonId === l.id).map((q) => q.topic),
+          lessonMap.get(l.id)?.objective,
+          ...studyBank.filter((q) => practiceGroup(q) === l.id).map((q) => q.topic),
         ].join(' '),
         v.search,
       ),
   )
   const pool = all.filter((q) =>
-    v.topics.length ? v.topics.includes(q.lessonId) : visible.some((l) => l.id === q.lessonId),
+    v.topics.length
+      ? v.topics.includes(practiceGroup(q))
+      : visible.some((l) => l.id === practiceGroup(q)),
   )
-  const selectable = visible.filter((l) => all.some((q) => q.lessonId === l.id)).map((l) => l.id)
+  const selectable = visible.filter((l) => all.some((q) => practiceGroup(q) === l.id)).map((l) => l.id)
   const allSelected = selectable.length > 0 && selectable.every((id) => v.topics.includes(id))
   const size = Math.min(
     editing === undefined ? v.size : Math.max(1, Math.floor(Number(editing)) || 1),
@@ -63,6 +77,7 @@ export function Builder({ value: v, change }: { value: Selection; change: (value
   return (
     <div className="builder">
       <SubjectList
+        practice
         current={v.area}
         set={(area) => change({ ...selection(area), mode: v.mode, size: v.size, filter: v.filter })}
       />
@@ -82,7 +97,9 @@ export function Builder({ value: v, change }: { value: Selection; change: (value
           placeholder="Find a topic or keyword"
         />
         <div className="row spread count">
-          <small>{visible.length} topics</small>
+          <small>
+            {visible.length} {visible.length === 1 ? 'topic' : 'topics'}
+          </small>
           {!allSelected && (
             <button
               className="text"
@@ -113,7 +130,7 @@ export function Builder({ value: v, change }: { value: Selection; change: (value
         {!visible.length && <p className="empty">No matching topics. Try a broader term.</p>}
         <LessonGroups key={v.area + v.search} items={visible}>
           {(l) => {
-            const n = all.filter((q) => q.lessonId === l.id).length,
+            const n = all.filter((q) => practiceGroup(q) === l.id).length,
               checked = v.topics.includes(l.id)
             return (
               <button
@@ -146,13 +163,13 @@ export function Builder({ value: v, change }: { value: Selection; change: (value
                 <button
                   key={id}
                   onClick={() => toggle(id)}
-                  aria-label={'Remove ' + lessonMap.get(id)?.title}
+                  aria-label={'Remove ' + catalog.get(id)?.title}
                 >
-                  {lessonMap.get(id)?.title} <span>×</span>
+                  {catalog.get(id)?.title} <span>×</span>
                 </button>
               ))
             ) : (
-              <p>{v.search ? 'All matching topics' : v.area || 'All seven subjects'}</p>
+              <p>{v.search ? 'All matching topics' : v.area || 'All subjects'}</p>
             )}
           </div>
           {single && (
@@ -239,9 +256,6 @@ export function Builder({ value: v, change }: { value: Selection; change: (value
                 ' minutes. Review after all answers. The clock keeps running if you leave.'
               : 'Untimed. Try to recall the answer before seeing choices.'}
         </small>
-        <button className="text exam-link" onClick={() => showExam()}>
-          Full practice exam <Right size={17} />
-        </button>
       </aside>
     </div>
   )

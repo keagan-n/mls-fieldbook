@@ -2,7 +2,7 @@ import { useState } from 'react'
 import { Arrow, Flag, Left } from '../../components/Icons'
 import { SaveCase } from '../../components/Common'
 import { useApp } from '../../shell/context'
-import { getCase, lessonMap, areas, secondsPerCase } from '../../core/library'
+import { getCase, lessonMap, areas, secondsPerCase, reserved } from '../../core/library'
 import { breakdown, correct, formatClock, pacing } from '../../core/study'
 import { type Item, type Session } from '../../core/profile'
 import { priorities } from '../../core/plan'
@@ -47,6 +47,7 @@ function RevisitTopics({ s }: { s: Session }) {
   for (const i of s.items) {
     if (i.pick === 0 && !i.unsure) continue
     const { lessonId } = getCase(i.id)
+    if (!lessonMap.has(lessonId)) continue
     needs.set(lessonId, (needs.get(lessonId) ?? 0) + 1)
   }
   const rank = (id: string) =>
@@ -102,7 +103,9 @@ function AnswerRow({ t, i }: { t: Item; i: number }) {
       {open && (
         <>
           <Stem id={t.id} />
-          <SaveCase saved={profile.saved.includes(t.id)} toggle={() => toggleSave(t.id)} />
+          {!reserved(t.id) && (
+            <SaveCase saved={profile.saved.includes(t.id)} toggle={() => toggleSave(t.id)} />
+          )}
           <Explanation item={t} link />
         </>
       )}
@@ -151,6 +154,7 @@ export function Results({ s, exit }: { s: Session; exit: () => void }) {
         {unanswered > 0
           ? 'Unanswered cases count toward this total but stay out of your answer history. '
           : ''}
+        {s.mode === 'Exam' && 'This short mock covers selected subjects. '}
         Practice scores don’t predict a certification result.
       </p>
       {s.deadline && <Timing s={s} />}

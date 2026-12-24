@@ -1,7 +1,7 @@
 import raw from '../generated.json?raw'
 
-export type Reference = [title: string, url: string]
-export type StudyImage = { id: string; label: string }
+export type Reference = string
+export type StudyImage = { id: string; label: string; pointers?: [number, number][] }
 export type Case = {
   local?: boolean
   images?: StudyImage[]
@@ -21,6 +21,7 @@ export type Case = {
 }
 type Exercise = { prompt: string; solution: string }
 export type Lesson = {
+  readingOnly?: boolean
   images?: StudyImage[][]
   id: string
   area: string
@@ -32,10 +33,38 @@ export type Lesson = {
   sources: Reference[]
   example: Exercise
   walkthrough: { prompt: string; steps: string[] }
-  recall: Exercise
+  recall?: Exercise
 }
 export type Credential = 'ASCP' | 'AMT'
+export type Topic = Pick<Lesson, 'id' | 'area' | 'title'>
+export type CaseRecord = Pick<Case, 'id' | 'pool' | 'level' | 'lessonId' | 'amtArea' | 'local' | 'area'>
+// These are reviewed teaching notes and references, without the original items.
+// Only a matching local bank can populate a practice chapter's case IDs.
+export type LibraryLesson = Omit<Lesson, 'images' | 'cases'> & { group: string; requires: string[] }
+export type MockExam = {
+  target: Credential
+  title: string
+  ids: string[]
+  local: boolean
+}
+export type ExamReference = {
+  digest: string
+  area: string
+  book: number
+  page: number
+  keyPage: number
+}
 type Library = {
+  mockCases: Case[]
+  libraryExams: { target: Credential; title: string; entries: ExamReference[] }[]
+  libraryLessons: LibraryLesson[]
+  history: {
+    topics: (Topic & { sectionCount: number })[]
+    cases: Omit<CaseRecord, 'area'>[]
+    drills: { id: string; lessonId: string }[]
+    forms: string[][]
+    amtForm: string[]
+  }
   areas: string[]
   cases: Case[]
   lessons: Lesson[]
@@ -45,27 +74,122 @@ type Library = {
   amtForm: string[]
   amtAreas: { area: string; count: number; name: string }[]
 }
-export const { areas, cases, lessons, forms, guide, amtGuide, amtForm, amtAreas } = JSON.parse(
-  raw,
-) as Library
-export function areaWeight(subject: string, exam: Credential = 'ASCP') {
-  return exam === 'AMT'
-    ? amtAreas.filter((a) => a.area === subject).reduce((sum, a) => sum + a.count, 0) + ' of 210'
-    : weighting(subject) + ' of exam'
-}
+export const {
+  history: previous,
+  libraryLessons = [],
+  mockCases = [],
+  libraryExams = [],
+  areas,
+  cases,
+  lessons,
+  forms,
+  guide,
+  amtGuide,
+  amtForm,
+  amtAreas,
+} = JSON.parse(raw) as Library
 export const secondsPerCase = (exam: Credential = 'ASCP') => (exam === 'AMT' ? 60 : 90)
-export const byId = new Map(cases.map((q) => [q.id, q]))
+// Mocks have a dedicated index. Never append a reserved item to cases, the
+// ordinary study, custom practice and review queue collection.
+export const mockExams: MockExam[] = [
+  ...forms.map((ids) => ({ target: 'ASCP' as const, title: 'ASCP · Foundations', ids, local: false })),
+  ...(amtForm.length
+    ? [{ target: 'AMT' as const, title: 'AMT · Foundations', ids: amtForm, local: false }]
+    : []),
+]
+export const byId = new Map([...cases, ...mockCases].map((q) => [q.id, q]))
+export const reserved = (id: string) => {
+  const pool = caseIndex.get(id)?.pool
+  return pool === 'exam' || pool === 'amt'
+}
 export const lessonMap = new Map(lessons.map((l) => [l.id, l]))
 export const studyBank = cases.filter((c) => c.pool === 'study')
+// Titles and slot metadata are sufficient to read a v1 backup. The history index
+// is never a source of stems, answers, lesson text, figures or study actions.
+export const topicIndex = new Map<string, Topic>(previous.topics.map((t) => [t.id, t]))
+for (const { id, title, area } of libraryLessons) topicIndex.set(id, { id, title, area })
+for (const { id, title, area } of lessons) topicIndex.set(id, { id, title, area })
+export const caseIndex = new Map<string, CaseRecord>(
+  previous.cases.map((q) => [q.id, { ...q, area: topicIndex.get(q.lessonId)!.area }]),
+)
+for (const { id, area, lessonId, pool, level, amtArea } of byId.values())
+  caseIndex.set(id, { id, area, lessonId, pool, level, amtArea })
+export const practiceGroup = (q: Case) => q.lessonId
+export const practiceLesson = (id: string) => {
+  const lesson = lessonMap.get(id)
+  return !!lesson && !lesson.readingOnly
+}
+// Practice and progress must use the same groups. An assigned library case
+// has exactly one home. Unassigned cases keep their book and subject label.
+export function practiceTopics() {
+  const topics = new Map<string, Topic>(lessons.filter((l) => !l.readingOnly).map((l) => [l.id, l]))
+  for (const q of studyBank) {
+    const key = practiceGroup(q)
+    if (q.local && !topics.has(key)) topics.set(key, { id: key, title: q.topic, area: q.area })
+  }
+  return topics
+}
+export const practiceAreas = () => areas.filter((a) => studyBank.some((q) => q.area === a))
+export function openable(session: {
+  items: { id: string }[]
+  mode: string
+  target?: Credential
+  stream?: { lessonId?: string; subjects: string[]; topics?: string[] }
+}) {
+  if (!session.items.length || !session.items.every((i) => byId.has(i.id))) return false
+  if (session.mode === 'Exam') {
+    const ids = new Set(session.items.map((i) => i.id))
+    return (
+      !session.stream &&
+      ids.size === session.items.length &&
+      mockExams.some(
+        (f) =>
+          f.target === (session.target ?? 'ASCP') &&
+          f.ids.length === ids.size &&
+          f.ids.every(
+            (id) => ids.has(id) && byId.get(id)?.pool === (f.target === 'ASCP' ? 'exam' : 'amt'),
+          ),
+      )
+    )
+  }
+  if (session.items.some((i) => reserved(i.id))) return false
+  const stream = session.stream
+  if (!stream) return true
+  if (stream.lessonId && !practiceLesson(stream.lessonId)) return false
+  if (stream.topics?.some((id) => !practiceLesson(id))) return false
+  return studyBank.some(
+    (q) =>
+      stream.subjects.includes(q.area) && (!stream.topics?.length || stream.topics.includes(q.lessonId)),
+  )
+}
 export const checkpoints = cases.filter((c) => c.pool === 'checkpoint')
-// Replaced exam cases remain in the catalog so saved attempts and sessions still resolve.
+// Startup switches the active bank before the shell reads progress. Keep the
+// metadata indexes intact so an earlier backup can still be validated exactly.
+export function clearIncludedQuestions() {
+  byId.clear()
+  cases.length = 0
+  studyBank.length = 0
+  checkpoints.length = 0
+  mockExams.length = 0
+  mockCases.length = 0
+  forms.length = 0
+  amtForm.length = 0
+  // Fresh lesson objects also invalidate search entries containing old prompts.
+  for (const [index, lesson] of lessons.entries()) {
+    const reading = { ...lesson, cases: [], readingOnly: true, recall: undefined }
+    lessons[index] = reading
+    lessonMap.set(reading.id, reading)
+  }
+}
+
 export function progressCoverage(history: ReadonlyMap<string, unknown>) {
-  const examIds = new Set([...forms.flat(), ...amtForm])
+  // Exam marks have their own results and never increase the practice denominator.
   const counts = () => ({ total: 0, attempted: 0, earlier: 0 })
   const overall = counts()
   const subjects = new Map(areas.map((area) => [area, counts()]))
-  for (const { id, area, pool } of cases) {
-    const current = pool === 'study' || pool === 'checkpoint' || examIds.has(id)
+  for (const { id, area, pool } of caseIndex.values()) {
+    if (reserved(id)) continue
+    const current = byId.has(id) && (pool === 'study' || pool === 'checkpoint')
     const tried = history.has(id)
     for (const tally of [overall, subjects.get(area)!]) {
       if (current) {
@@ -90,7 +214,6 @@ export const officialName = (area: string) =>
       : area === 'Lab operations'
         ? 'Laboratory operations'
         : area
-export const weighting = (area: string) => (areas.indexOf(area) < 4 ? '17–22%' : '5–10%')
 const greek: Record<string, string> = {
   α: 'alpha',
   β: 'beta',
