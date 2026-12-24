@@ -60,7 +60,10 @@ app.once('browser-window-created', (_event, win) => {
                 await press("Start fresh")
                 await press("Reset progress")
                 for(let i=0;i<40;i++){
-                  if(document.querySelector('h1')?.textContent==="Choose sections"&&!document.querySelector("dialog[open]")&&JSON.parse(raw()).log.length===0)return
+                  if(document.querySelector('h1')?.textContent==="Choose sections"&&
+                    !document.querySelector("dialog[open]")&&
+                    document.querySelector('.profile-notice [role="status"]')?.textContent.includes('Progress reset')&&
+                    JSON.parse(raw()).log.length===0)return
                   await wait()
                 }
                 throw Error("Progress screen did not reset. Saved answers: "+JSON.parse(raw()).log.length)

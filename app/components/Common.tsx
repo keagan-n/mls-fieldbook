@@ -151,7 +151,21 @@ export function SearchBox({
         placeholder={placeholder}
         onChange={(e) => set(e.target.value)}
       />
-      {!query && <kbd>{navigator.platform.includes('Mac') ? '⌘ K' : 'Ctrl K'}</kbd>}
+      {query ? (
+        <button
+          type="button"
+          className="clear-search"
+          aria-label="Clear search"
+          onClick={() => {
+            set('')
+            input.current?.focus()
+          }}
+        >
+          <X size={16} />
+        </button>
+      ) : (
+        <kbd>{navigator.platform.includes('Mac') ? '⌘ K' : 'Ctrl K'}</kbd>
+      )}
     </div>
   )
 }

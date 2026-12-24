@@ -22,6 +22,7 @@ from browser.practice import drills, mocks, recovery, study, timed
 from browser.selection import reading, topics
 from browser.session import ROOT
 from browser.updates import updates
+from browser.status import reset_progress, waiting
 from playwright.sync_api import sync_playwright
 
 
@@ -34,6 +35,8 @@ def scenarios():
     checks = (
         study,
         recovery,
+        reset_progress,
+        waiting,
         reading,
         topics,
         lessons,

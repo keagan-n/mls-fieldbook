@@ -9,7 +9,8 @@ import { lessonMap, openable } from '../core/library'
 import { Brand } from '../components/Common'
 import { Cap, Play, Down } from '../components/Icons'
 import { useEffect, useMemo, useRef, useState } from 'react'
-import { useProfile } from './useProfile'
+import { useProfile, type ProfileChange } from './useProfile'
+import { Notice } from '../components/Status'
 import { useSessionClock } from './useSessionClock'
 import { libraryPages, navTitle } from './navigation'
 import { useDesktopMenu } from '../platform/desktop'
@@ -31,18 +32,29 @@ import { Drills } from '../features/drills/Drills'
 import { Tools } from '../features/drills/Tools'
 
 export function App() {
-  const [revision, setRevision] = useState(0)
-  return <Workspace key={revision} onReset={() => setRevision((v) => v + 1)} />
+  const [workspace, setWorkspace] = useState<{ id: number; reason?: ProfileChange }>({ id: 0 })
+  return (
+    <Workspace
+      key={workspace.id}
+      initial={workspace.reason}
+      onReplace={(reason) => setWorkspace((prev) => ({ id: prev.id + 1, reason }))}
+    />
+  )
 }
 
-// Recreate all session, dialog and recovery state from the saved empty profile.
-// The installed library and desktop connection stay in the current document.
-function Workspace({ onReset }: { onReset: () => void }) {
-  const { profile, update, warning, restore, startFresh, recovery } = useProfile(
-    () => go('Progress'),
-    onReset,
-  )
-  const [page, setPage] = useState<Page>('Study'),
+// A profile change rebuilds session, dialog and recovery state in place, without
+// navigating the Electron window or reopening the study library.
+function Workspace({
+  initial,
+  onReplace,
+}: {
+  initial?: ProfileChange
+  onReplace: (reason: ProfileChange) => void
+}) {
+  const { profile, update, warning, restore, startFresh, recovery, reopenProfile } =
+    useProfile(onReplace)
+  const [notice, setNotice] = useState(initial)
+  const [page, setPage] = useState<Page>(initial === 'restored' ? 'Progress' : 'Study'),
     [running, run] = useState(false)
   const [modal, show] = useState<Dialog>()
   const [lessonId, openLesson] = useState<string>(),
@@ -52,6 +64,7 @@ function Workspace({ onReset }: { onReset: () => void }) {
   const [report, showResults] = useState<Session>()
   const [activity, setActivity] = useState<{ deck: Deck; area: string }>()
   const fromQuestion = useRef(false)
+  const revealLibrary = useRef(false)
   const savedOffset = useRef<number | undefined>(undefined)
 
   const history = useMemo(() => summarize(profile.log), [profile.log])
@@ -88,12 +101,23 @@ function Workspace({ onReset }: { onReset: () => void }) {
     mainPage === 'Library' ? libraryPages : mainPage === 'Progress' ? ['Progress', 'Review'] : []
   useEffect(() => {
     if (lessonId) return
+    if (page === 'Progress' && revealLibrary.current) {
+      revealLibrary.current = false
+      const target = document.getElementById('study-library')
+      if (target) {
+        target.focus({ preventScroll: true })
+        target.scrollIntoView({ block: 'center' })
+        return
+      }
+    }
     if (savedOffset.current !== undefined) {
       window.scrollTo(0, savedOffset.current)
       savedOffset.current = undefined
     } else window.scrollTo(0, 0)
   }, [page, running, report, lessonId, builder.area, displayed?.started, activity])
-  function go(next: Page) {
+  function go(next: Page, focus?: 'library') {
+    revealLibrary.current = focus === 'library'
+    setNotice(undefined)
     setPage(next)
     openLesson(undefined)
     showResults(undefined)
@@ -126,7 +150,7 @@ function Workspace({ onReset }: { onReset: () => void }) {
             : 'Exit lesson'
   useDesktopMenu((command) => {
     if (document.querySelector('dialog[open]')) return
-    if (command === 'updates') updates.check()
+    if (command === 'updates') void updates.check()
     else if (command === 'export') download(recovery?.raw ?? profile)
     else if (recovery) return
     else if (command === 'preferences') show('goal')
@@ -167,6 +191,7 @@ function Workspace({ onReset }: { onReset: () => void }) {
     },
     restore,
     startFresh,
+    reopenProfile,
     resume,
     finish,
     discard: () => show('discard'),
@@ -216,6 +241,7 @@ function Workspace({ onReset }: { onReset: () => void }) {
       go('Practice')
     },
     learn: (id) => {
+      setNotice(undefined)
       if (!lessonMap.has(id)) return
       if (!lessonId) {
         fromQuestion.current = running && !!active
@@ -314,6 +340,22 @@ function Workspace({ onReset }: { onReset: () => void }) {
             </div>
           </header>
           <main className="wrap">
+            {notice && !warning && !lesson && (
+              <Notice
+                onClose={() => setNotice(undefined)}
+                title={
+                  notice === 'reset'
+                    ? 'Progress reset'
+                    : notice === 'restored'
+                      ? 'Progress restored'
+                      : 'Saved progress reopened'
+                }
+              >
+                {notice === 'reset'
+                  ? 'Your study library and backup files are unchanged.'
+                  : 'Your saved answers and reading list are ready.'}
+              </Notice>
+            )}
             {page === 'Study' && !lesson && !modal && updates.banner}
             {retired && !lesson && (
               <section className="sub" role="status">
@@ -397,7 +439,13 @@ function Workspace({ onReset }: { onReset: () => void }) {
                     ? 'Practice a skill with your Study selections, or choose another subject.'
                     : 'No recall exercises are available in this library.'}
                 </p>
-                <Tools />
+                {drills.length ? (
+                  <Tools />
+                ) : (
+                  <button className="text" onClick={() => go('Library')}>
+                    Browse lessons
+                  </button>
+                )}
               </section>
             ) : null}
             <footer>

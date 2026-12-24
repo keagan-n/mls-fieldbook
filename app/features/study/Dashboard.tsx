@@ -182,7 +182,7 @@ export function Dashboard() {
             Check your library in Progress. You can still read lessons while practice is unavailable.
           </p>
           <div className="row">
-            <button className="primary" onClick={() => go('Progress')}>
+            <button className="primary" onClick={() => go('Progress', 'library')}>
               Check library
             </button>
             <button className="text" onClick={() => go('Library')}>

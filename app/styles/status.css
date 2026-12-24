@@ -1,0 +1,222 @@
+/* Shared feedback for work that can outlast the click. */
+.startup {
+  min-height: 100dvh;
+  margin: auto;
+  width: min(90%, 420px);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 18px;
+  text-align: center;
+}
+.startup p {
+  font-size: 15px;
+}
+.busy-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  font-size: 15px;
+  line-height: 1.5;
+  color: var(--muted);
+}
+button .busy-label {
+  color: inherit;
+}
+.busy-label svg {
+  color: var(--purple);
+}
+@media (prefers-reduced-motion: no-preference) {
+  .busy-label svg {
+    animation: turn 900ms linear infinite;
+  }
+  @keyframes turn {
+    to {
+      transform: rotate(1turn);
+    }
+  }
+}
+button:disabled,
+button:disabled:hover {
+  color: #645f77;
+  background-color: #eeedf4;
+  border-color: transparent;
+  cursor: default;
+}
+button:disabled:has(.busy-label) {
+  cursor: progress;
+}
+button:enabled:active:not(.text, .brand, .study-figure) {
+  filter: brightness(0.96);
+}
+.profile-notice {
+  background: #e3f4ef;
+  color: #135747;
+  margin: 22px auto 0;
+  max-width: 1040px;
+  border-radius: 12px;
+  padding: 12px 14px 12px 18px;
+  gap: 12px;
+  font-size: 15px;
+}
+.profile-notice .grow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 3px 10px;
+}
+.profile-notice button {
+  padding: 8px;
+}
+.profile-notice button:hover {
+  background: #d1ebe3;
+  color: #0c5040;
+}
+.profile-notice + .home {
+  margin-top: 24px;
+}
+.profile-data {
+  scroll-margin-block-start: 20px;
+}
+.profile-data .data-actions {
+  gap: 8px 14px;
+}
+.reset-row {
+  margin-top: 22px;
+  padding: 18px 0;
+  border-block: 1px solid var(--line);
+  gap: 6px 20px;
+}
+.reset-row small {
+  display: block;
+  font-size: 14px;
+  line-height: 1.5;
+  margin-top: 4px;
+  color: var(--muted);
+}
+button.start-fresh.text.no {
+  min-height: 42px;
+  padding: 9px 14px;
+  border-radius: 10px;
+  border: 1px solid #e3c0c8;
+  color: #952740;
+  background: white;
+  font-size: 15px;
+  gap: 8px;
+}
+button.start-fresh.text.no:enabled:hover {
+  background: #fff2f4;
+  border-color: var(--danger);
+  text-decoration: none;
+}
+button.start-fresh.text.no:disabled {
+  color: var(--muted);
+  border-color: var(--line);
+}
+.reset-confirm {
+  color: white;
+  background: var(--danger);
+  padding: 13px 18px;
+}
+.reset-confirm:hover {
+  background: #89233a;
+  color: white;
+}
+dialog .dialog-actions {
+  justify-content: flex-end;
+  flex-wrap: wrap;
+  margin-top: 24px;
+}
+.save-problem,
+.data-error {
+  padding: 12px 16px;
+  background: #fff0f2;
+  border-radius: 10px;
+  color: #8e2138;
+  font-size: 15px;
+  line-height: 1.5;
+}
+.save-problem,
+.data-error {
+  text-align: left;
+}
+dialog:has(.dialog-actions) > h2 {
+  padding-right: 36px;
+}
+.save-problem p {
+  color: inherit;
+  margin: 6px 0 0;
+}
+.save-problem button {
+  margin-top: 12px;
+}
+.profile-data p.data-error {
+  color: #8e2138;
+}
+.transfer-form,
+.transfer-form label,
+.transfer-form input {
+  min-width: 0;
+}
+.transfer-form input:disabled {
+  opacity: 1;
+  background: #f8f7fc;
+}
+.figure-loading,
+.figure-unavailable {
+  flex: 1 1 240px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 144px;
+  padding: 18px;
+  gap: 12px;
+  text-align: center;
+  color: var(--muted);
+  line-height: 1.5;
+  background: #f5f4fa;
+  border-radius: 12px;
+}
+.search input {
+  min-width: 0;
+}
+.search input::-webkit-search-cancel-button {
+  display: none;
+}
+.search .clear-search {
+  width: 34px;
+  height: 34px;
+  padding: 0;
+  margin-right: -7px;
+}
+.empty > button {
+  margin: 14px auto 0;
+}
+@media (max-width: 560px) {
+  .profile-notice {
+    align-items: flex-start;
+    gap: 8px;
+    padding: 14px 10px 14px 14px;
+  }
+  .profile-notice button {
+    margin-top: -7px;
+  }
+  .data-actions > button.secondary {
+    width: 100%;
+  }
+  .reset-row > .grow {
+    flex-basis: 100%;
+    margin-bottom: 6px;
+  }
+  dialog .dialog-actions {
+    gap: 8px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0s !important;
+  }
+}

@@ -36,7 +36,7 @@ export function Library({
       />
       <section>
         <h1>{area ? officialName(area) : 'Lessons'}</h1>
-        <p>
+        <p role="status" aria-atomic="true">
           {term ? visible.length + ' of ' : ''}
           {group.length} {group.length === 1 ? 'lesson' : 'lessons'} ·{' '}
           {group.filter((l) => profile.read.includes(l.id)).length} read
@@ -50,7 +50,18 @@ export function Library({
         )}
         <SearchBox query={term} set={setTerm} placeholder="Search the lessons" />
         {!visible.length && (
-          <p className="empty">No matching lessons. Try another subject or search term.</p>
+          <div className="empty">
+            <p>No matching lessons. Try another subject or search term.</p>
+            <button
+              className="secondary"
+              onClick={() => {
+                setArea('')
+                setTerm('')
+              }}
+            >
+              Show all lessons
+            </button>
+          </div>
         )}
         <LessonGroups
           key={area + term}

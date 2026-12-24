@@ -42,7 +42,7 @@ export function Guide({ close, initial }: { close: () => void; initial?: Credent
   )
 }
 function MockPicker({ preferred }: { preferred: Credential }) {
-  const { profile, start, showResults, resume } = useApp()
+  const { profile, start, showResults, resume, go } = useApp()
   const [selected, choose] = useState('')
   const options = (['ASCP', 'AMT'] as const).flatMap((target) =>
     mockExams.filter((f) => f.target === target),
@@ -65,6 +65,11 @@ function MockPicker({ preferred }: { preferred: Credential }) {
       <section className="panel">
         <h2>Short mock exams</h2>
         <p>No complete mock exam is available in your library.</p>
+        {studyBank.length > 0 && (
+          <button className="text" onClick={() => go('Progress', 'library')}>
+            Check library <Arrow size={15} />
+          </button>
+        )}
       </section>
     )
   const items = form.ids.map(getCase)
@@ -195,7 +200,7 @@ export function Exams() {
           </button>
         </div>
       ) : (
-        <button className="text" onClick={() => go('Progress')}>
+        <button className="text" onClick={() => go('Progress', 'library')}>
           Check library
         </button>
       )}

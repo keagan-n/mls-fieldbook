@@ -27,7 +27,7 @@ python3 tests/desktop_preview.py
 ```
 
 Set `PW_CHANNEL=chrome` to use installed Chrome. For a subset, set
-`PW_TEST` to space-separated scenario names such as `study recovery timed mocks`.
+`PW_TEST` to space-separated scenario names such as `study recovery reset_progress waiting timed mocks`.
 Other names are reading, topics, lessons, lesson_exit, retired, all_cases, library_transfer, bank_switch, drills, curriculum and
 updates. The preview serves dist on loopback and reports unexpected requests
 and page errors. Screenshots go to ignored tests/output. Browser update

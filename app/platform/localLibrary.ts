@@ -12,12 +12,13 @@ interface LocalBridge {
 function library() {
   return (window as Window & { fieldbookLibrary?: LocalBridge }).fieldbookLibrary
 }
-export async function loadLocalLibrary() {
+export async function loadLocalLibrary(onBank?: () => void) {
   const bridge = library()
   if (!bridge) return
   try {
     const raw = await bridge.bank()
     if (raw !== null) {
+      onBank?.()
       await installLocalLibrary(raw, (id) => bridge.image(id))
       return
     }

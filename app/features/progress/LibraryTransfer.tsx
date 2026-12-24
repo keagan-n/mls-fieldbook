@@ -1,4 +1,5 @@
 import { useEffect, useState, type FormEvent } from 'react'
+import { Busy } from '../../components/Status'
 import { Modal } from '../../components/Common'
 import { Save, Upload } from '../../components/Icons'
 import { studyBank, libraryLessons, lessonMap, mockExams } from '../../core/library'
@@ -37,18 +38,33 @@ export function LibraryTransfer({ recovery }: { recovery?: Recovery } = {}) {
   const [error, setError] = useState('')
   const [preview, setPreview] = useState<Result & { checked: string; eligible: number; forms: number }>()
   const [activated, setActivated] = useState(false)
-  const [busy, setBusy] = useState(false)
+  const [operation, setOperation] = useState('')
+  const busy = !!operation
   const [notice, setNotice] = useState('')
   const timed = !!profile.session?.deadline && profile.session.phase !== 'done'
   useEffect(() => {
+    let current = true
     if (transfer)
-      void transfer
-        .status()
-        .then(setStatus)
-        .catch(() => setStatus({ error: true }))
+      void transfer.status().then(
+        (value) => {
+          if (current) setStatus(value ?? { error: true })
+        },
+        () => {
+          if (current) setStatus({ error: true })
+        },
+      )
+    return () => {
+      current = false
+    }
   }, [])
-  if (!transfer)
-    return recovery ? <p>Reopen Fieldbook with the library you used to study, then try again.</p> : null
+  if (!transfer) {
+    if (recovery) return <p>Reopen Fieldbook with the library you used to study, then try again.</p>
+    return !studyBank.length ? (
+      <p id="study-library" tabIndex={-1}>
+        Open the desktop app with your study library to check its availability.
+      </p>
+    ) : null
+  }
   if (temporary && !recovery) return null
   const api = transfer
   const chapters = libraryLessons.filter((l) => lessonMap.has(l.id)).length
@@ -62,7 +78,7 @@ export function LibraryTransfer({ recovery }: { recovery?: Recovery } = {}) {
     ].join(' · ')
   }
   function close() {
-    if (preview) void api.cancel()
+    if (preview) void api.cancel().catch(() => {})
     setPreview(undefined)
     setError('')
     setMode(undefined)
@@ -72,7 +88,9 @@ export function LibraryTransfer({ recovery }: { recovery?: Recovery } = {}) {
     if (busy || timed || activated) return
     const form = event.currentTarget
     setError('')
-    setBusy(true)
+    setOperation(
+      preview ? 'Switching libraries…' : saving ? 'Exporting library…' : 'Checking library file…',
+    )
     try {
       if (preview) {
         if (!unchanged(preview.checked)) {
@@ -128,6 +146,7 @@ export function LibraryTransfer({ recovery }: { recovery?: Recovery } = {}) {
         close()
       } else {
         if (!result.raw) throw Error()
+        setOperation('Matching questions and exams…')
         const { records, swaps } = prepareLocalLibrary(result.raw, true)
         const checked = recovery?.raw ?? JSON.stringify(profile)
         try {
@@ -163,32 +182,43 @@ export function LibraryTransfer({ recovery }: { recovery?: Recovery } = {}) {
           : 'Import failed. Use the complete .mlsbooks file and its password. Check file access and library compatibility. Your library is unchanged.',
       )
     } finally {
-      setBusy(false)
+      setOperation('')
     }
   }
   return (
     <section className="backup transfer-section">
-      {!recovery && <h2>Study library</h2>}
+      {!recovery && (
+        <h2 id="study-library" tabIndex={-1}>
+          Study library
+        </h2>
+      )}
       <p>
-        {recovery
-          ? 'Import the matching .mlsbooks file to reconnect your saved answers.'
-          : status?.locked || status?.error
-            ? 'The local library could not be opened. Check your system permissions or import a compatible backup.'
-            : status?.count
-              ? status.count +
-                ' stored · ' +
-                studyBank.filter((q) => q.local).length +
-                ' available for practice · ' +
-                (chapters
-                  ? chapters + (chapters === 1 ? ' library lesson · ' : ' library lessons · ')
-                  : '') +
-                (mocks ? mocks + (mocks === 1 ? ' library mock · ' : ' library mocks · ') : '') +
-                (status.books
-                  ? status.books + (status.books === 1 ? ' original PDF · ' : ' original PDFs · ')
-                  : '') +
-                (status.encrypted ? 'Encrypted on this device' : 'Unencrypted on this device')
-              : 'Use the included questions or import an encrypted .mlsbooks file to switch to library questions only.'}
+        {!status ? (
+          <Busy>Checking study library…</Busy>
+        ) : recovery ? (
+          'Import the matching .mlsbooks file to reconnect your saved answers.'
+        ) : status?.locked || status?.error ? (
+          'The local library could not be opened. Check your system permissions or import a compatible backup.'
+        ) : status?.count ? (
+          status.count +
+          ' stored · ' +
+          studyBank.filter((q) => q.local).length +
+          ' available for practice · ' +
+          (chapters ? chapters + (chapters === 1 ? ' library lesson · ' : ' library lessons · ') : '') +
+          (mocks ? mocks + (mocks === 1 ? ' library mock · ' : ' library mocks · ') : '') +
+          (status.books
+            ? status.books + (status.books === 1 ? ' original PDF · ' : ' original PDFs · ')
+            : '') +
+          (status.encrypted ? 'Encrypted on this device' : 'Unencrypted on this device')
+        ) : (
+          'Use the included questions or import an encrypted .mlsbooks file to switch to library questions only.'
+        )}
       </p>
+      {(status?.locked || status?.error) && !recovery && !timed && (
+        <button className="text" onClick={() => window.location.reload()}>
+          Retry opening library
+        </button>
+      )}
       {timed ? (
         <p>Finish your timed session before changing libraries.</p>
       ) : (
@@ -231,13 +261,14 @@ export function LibraryTransfer({ recovery }: { recovery?: Recovery } = {}) {
         >
           {activated ? (
             <p role="status">
-              Library selected. If this window stays open, quit and reopen Fieldbook to finish.
+              <Busy>Opening your new library…</Busy> If this window stays open, quit and reopen Fieldbook
+              to finish.
             </p>
           ) : (
-            <form className="transfer-form" onSubmit={apply}>
+            <form className="transfer-form" onSubmit={apply} aria-busy={busy}>
               {preview ? (
                 <>
-                  <strong>{summary(preview)}</strong>
+                  <strong role="status">{summary(preview)}</strong>
                   <p>
                     {preview.eligible} practice{' '}
                     {preview.eligible === 1 ? 'question matches' : 'questions match'} the textbook
@@ -303,19 +334,25 @@ export function LibraryTransfer({ recovery }: { recovery?: Recovery } = {}) {
                   )}
                 </>
               )}
-              {error && <p role="alert">{error}</p>}
+              {error && (
+                <p role="alert" className="data-error">
+                  {error}
+                </p>
+              )}
               <div className="row">
                 <button disabled={busy} type="button" onClick={close}>
                   Cancel
                 </button>
                 <button className="primary" type="submit" disabled={busy || timed}>
-                  {busy
-                    ? 'Please wait…'
-                    : preview
-                      ? 'Use library and reload'
-                      : saving
-                        ? 'Choose save location'
-                        : 'Choose library file'}
+                  {busy ? (
+                    <Busy>{operation}</Busy>
+                  ) : preview ? (
+                    'Use library and reload'
+                  ) : saving ? (
+                    'Choose save location'
+                  ) : (
+                    'Choose library file'
+                  )}
                 </button>
               </div>
             </form>

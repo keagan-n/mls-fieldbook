@@ -1,8 +1,11 @@
 import { useEffect, useRef, useState } from 'react'
-import { loadProfile, persist } from '../platform/storage'
+import { loadProfile, persist, ProfileChanged } from '../platform/storage'
 import { emptyProfile, type Profile } from '../core/profile'
+import type { SaveIssue } from './context'
 
-export function useProfile(onRestore: () => void, onReset: () => void) {
+export type ProfileChange = 'reset' | 'restored' | 'reopened'
+
+export function useProfile(onReplace: (reason: ProfileChange) => void) {
   const [initial] = useState(loadProfile)
   const last = useRef(initial.raw)
   const [profile, update] = useState(initial.profile),
@@ -17,24 +20,26 @@ export function useProfile(onRestore: () => void, onReset: () => void) {
       )
     }
   }, [profile, warning])
-  function restore(data: Profile) {
+  function replace(data: Profile, reason: 'reset' | 'restored'): SaveIssue | undefined {
+    if (last.current === undefined) return 'unreadable'
     try {
-      last.current = persist(data, last.current)
-      update(data)
-      warn('')
-      onRestore()
-    } catch {
-      warn('The backup could not be saved. Current progress is unchanged.')
+      persist(data, last.current)
+    } catch (error) {
+      if (error instanceof ProfileChanged) return 'conflict'
+      return 'unverified'
     }
+    // The old workspace must never write an old session over a confirmed replacement.
+    last.current = undefined
+    onReplace(reason)
+    return undefined
   }
-  function startFresh() {
-    try {
-      last.current = persist(emptyProfile(), last.current)
-    } catch {
-      return false
-    }
-    onReset()
-    return true
+  return {
+    profile,
+    update,
+    warning,
+    recovery: initial.recovery,
+    restore: (data: Profile) => replace(data, 'restored'),
+    startFresh: () => replace(emptyProfile(), 'reset'),
+    reopenProfile: () => onReplace('reopened'),
   }
-  return { profile, update, warning, restore, startFresh, recovery: initial.recovery }
 }

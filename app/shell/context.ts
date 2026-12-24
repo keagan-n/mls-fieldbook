@@ -24,21 +24,24 @@ export const selection = (area = '', topic = ''): Selection => ({
   search: '',
 })
 export const pages: Page[] = ['Study', 'Library', 'Exams', 'Progress']
+export type SaveIssue = 'conflict' | 'unverified' | 'unreadable'
+
 export type Fieldbook = {
   temporary: boolean
   profile: Profile
   update: Dispatch<SetStateAction<Profile>>
   history: HistoryMap
   now: number
-  go: (p: Page) => void
+  go: (p: Page, focus?: 'library') => void
   start: (set: Case[], name: string, mode: Mode, adjustOrder?: boolean) => void
   showExam: (target?: Credential) => void
   focus: (area: string, topic?: string) => void
   learn: (id: string) => void
   showResults: (s: Session) => void
   toggleSave: (id: string) => void
-  startFresh: () => boolean
-  restore: (p: Profile) => void
+  startFresh: () => SaveIssue | undefined
+  restore: (p: Profile) => SaveIssue | undefined
+  reopenProfile: () => void
   drill: (deck: Deck, area?: string) => void
   continuous: (subjects: string[], lessonId?: string) => void
   resume: () => void

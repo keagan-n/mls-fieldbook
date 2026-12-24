@@ -1,11 +1,14 @@
 import { useEffect, useState } from 'react'
 import type { StudyImage } from '../../core/library'
+import { Busy } from '../../components/Status'
 import { loadIllustration } from '../../platform/localLibrary'
 
 function Illustration({ image }: { image: StudyImage }) {
   const [marked, mark] = useState(false)
   const [large, enlarge] = useState(false)
   const [src, show] = useState<string | null>()
+  const [attempt, retry] = useState(0)
+  const [ready, setReady] = useState(false)
   useEffect(() => {
     let viewing = true
     void loadIllustration(image.id)
@@ -18,13 +21,33 @@ function Illustration({ image }: { image: StudyImage }) {
     return () => {
       viewing = false
     }
-  }, [image.id])
+  }, [image.id, attempt])
   if (src === null)
-    return <p role="alert">This figure is unavailable. Restore the local study library to view it.</p>
+    return (
+      <div className="figure-unavailable">
+        <span role="alert">Couldn’t open this figure. Check your study library.</span>
+        <button
+          className="secondary"
+          onClick={() => {
+            show(undefined)
+            setReady(false)
+            retry((n) => n + 1)
+          }}
+        >
+          Retry figure
+        </button>
+      </div>
+    )
   return (
     <figure>
-      {src ? (
+      {!ready && (
+        <div className="figure-loading">
+          <Busy>Loading figure…</Busy>
+        </div>
+      )}
+      {src && (
         <button
+          hidden={!ready}
           type="button"
           className="study-figure"
           aria-label={(large ? 'Fit image · ' : 'Enlarge image · ') + image.label}
@@ -32,7 +55,7 @@ function Illustration({ image }: { image: StudyImage }) {
           onClick={() => enlarge(!large)}
         >
           <span className="figure-frame">
-            <img src={src} alt={image.label} onError={() => show(null)} />
+            <img src={src} alt={image.label} onLoad={() => setReady(true)} onError={() => show(null)} />
             {marked &&
               image.pointers?.map(([x, y], i) => (
                 <svg
@@ -47,13 +70,11 @@ function Illustration({ image }: { image: StudyImage }) {
               ))}
           </span>
         </button>
-      ) : (
-        <small role="status">Loading figure…</small>
       )}
       {image.label !== 'Case figure' && (
         <figcaption>
           {image.label}
-          {src && image.pointers && (
+          {ready && image.pointers && (
             <button
               type="button"
               className="text pointer-toggle"

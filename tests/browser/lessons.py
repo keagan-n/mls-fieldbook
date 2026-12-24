@@ -294,6 +294,9 @@ def library_transfer(browser, url):
     ui.click("Use library and reload")
     expect(page.get_by_text("No library practice questions available")).to_be_visible()
     expect(ui.button("Start practice")).to_have_count(0)
+    ui.click("Check library")
+    expect(page.locator("#study-library")).to_be_focused()
+    expect(page.locator("#study-library")).to_be_in_viewport()
     assert page.evaluate("sessionStorage.getItem('ready')") == "yes"
     ui.click("Exams")
     expect(page.locator("#mock-form")).to_have_count(0)

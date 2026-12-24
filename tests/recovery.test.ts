@@ -89,3 +89,17 @@ it('can start fresh from an unreadable profile with no export or storage-wide cl
   expect(loadProfile().warning).toBe('')
   expect(raw).toBe(JSON.stringify(emptyProfile()))
 })
+
+it('does not report a successful replacement if storage silently ignored it', () => {
+  vi.spyOn(localStorage, 'setItem').mockImplementation(() => {})
+  expect(() => persist(emptyProfile(), original)).toThrow()
+  expect(raw).toBe(original)
+})
+
+it('leaves a newer snapshot and unrelated storage alone during a stale reset', () => {
+  const set = vi.spyOn(localStorage, 'setItem')
+  raw = original + ' '
+  expect(() => persist(emptyProfile(), original)).toThrow()
+  expect(() => persist(emptyProfile(), undefined)).toThrow()
+  expect(set).not.toHaveBeenCalled()
+})

@@ -1,8 +1,9 @@
-import { useEffect, useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import type { UpdateIssue, UpdateState } from '../../platform/desktop'
 import type { Recovery } from '../../core/validateProfile'
 import { updateSnapshot } from '../../platform/storage'
 import type { Profile } from '../../core/profile'
+import { Busy } from '../../components/Status'
 import { Modal } from '../../components/Common'
 import { Checked, External, Save, Again, X } from '../../components/Icons'
 import './updates.css'
@@ -37,18 +38,27 @@ export function useDesktopUpdates(profile: Profile, blocked: string, recovery?: 
   const [dismissed, hide] = useState<string>()
   const notice = state?.phase === 'available' ? state.version : state?.phase
   const [starting, start] = useState(false)
+  const [cancelling, cancel] = useState(false)
+  // A push from the desktop supersedes older in-flight status requests.
+  const revision = useRef(0)
   const [message, tell] = useState('')
   useEffect(() => {
     if (!api) return
     let active = true
-    const unsubscribe = api.subscribe(setState)
+    const id = revision.current
+    const unsubscribe = api.subscribe((next) => {
+      if (!active) return
+      revision.current++
+      if (next.phase !== 'downloading') cancel(false)
+      setState(next)
+    })
     api
       .status()
       .then((value) => {
-        if (active) setState(value)
+        if (active && id === revision.current) setState(value)
       })
       .catch(() => {
-        if (active) setState({ phase: 'error', current: '', error: 'check' })
+        if (active && id === revision.current) setState({ phase: 'error', current: '', error: 'check' })
       })
     return () => {
       active = false
@@ -60,13 +70,41 @@ export function useDesktopUpdates(profile: Profile, blocked: string, recovery?: 
     hide(notice)
     tell('')
   }
-  function check() {
+  async function check() {
     if (!api) return
     tell('')
     show(true)
-    void api
-      .check()
-      .catch(() => setState({ phase: 'error', current: state?.current ?? '', error: 'check' }))
+    if (
+      starting ||
+      state?.phase === 'checking' ||
+      state?.phase === 'installing' ||
+      state?.phase === 'downloading'
+    )
+      return
+    const id = ++revision.current
+    const current = state?.current ?? ''
+    setState({ phase: 'checking', current })
+    try {
+      const next = await api.check()
+      if (id === revision.current) setState(next)
+    } catch {
+      if (id === revision.current) setState({ phase: 'error', current, error: 'check' })
+    }
+  }
+  async function cancelDownload() {
+    if (!api || cancelling) return
+    cancel(true)
+    tell('')
+    try {
+      const next = await api.cancel()
+      if (next.phase !== 'downloading') {
+        cancel(false)
+        setState(next)
+      }
+    } catch {
+      cancel(false)
+      tell('Couldn’t cancel. Check the download status.')
+    }
   }
   async function install() {
     if (!api || state?.phase !== 'available' || starting || blocked) return
@@ -152,8 +190,14 @@ export function useDesktopUpdates(profile: Profile, blocked: string, recovery?: 
                 Later
               </button>
               <button className="primary" disabled={!!unavailable || starting} onClick={install}>
-                <Again size={17} />
-                Update and restart
+                {starting ? (
+                  <Busy>Preparing update…</Busy>
+                ) : (
+                  <>
+                    <Again size={17} />
+                    Update and restart
+                  </>
+                )}
               </button>
             </div>
           </>
@@ -165,20 +209,16 @@ export function useDesktopUpdates(profile: Profile, blocked: string, recovery?: 
             </p>
             <progress max={100} value={state.percent} aria-label="Download progress" />
             <div className="row update-actions">
-              <button
-                onClick={() =>
-                  void api.cancel().catch(() => tell('Couldn’t cancel. Check the download status.'))
-                }
-              >
-                Cancel download
+              <button disabled={cancelling} onClick={cancelDownload}>
+                {cancelling ? <Busy>Cancelling…</Busy> : 'Cancel download'}
               </button>
             </div>
             {message && <p role="alert">{message}</p>}
           </>
         ) : state.phase === 'installing' ? (
-          <p role="status">
+          <Busy>
             Saving a backup and preparing version {state.version}. Fieldbook will reopen automatically.
-          </p>
+          </Busy>
         ) : state.phase === 'error' ? (
           <>
             <p role="alert">{message || problems[state.error]}</p>
@@ -209,7 +249,7 @@ export function useDesktopUpdates(profile: Profile, blocked: string, recovery?: 
             </div>
           </>
         ) : (
-          <p role="status">Looking for a new release on GitHub…</p>
+          <Busy>Looking for a new release on GitHub…</Busy>
         )}
       </div>
     </Modal>

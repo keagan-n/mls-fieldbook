@@ -25,7 +25,7 @@ export function Builder({ value: v, change }: { value: Selection; change: (value
       <section className="sub">
         <h1>Custom practice</h1>
         <p>No library practice questions available.</p>
-        <button className="text" onClick={() => go('Progress')}>
+        <button className="text" onClick={() => go('Progress', 'library')}>
           Check library
         </button>
       </section>
@@ -127,7 +127,14 @@ export function Builder({ value: v, change }: { value: Selection; change: (value
             </button>
           )}
         </div>
-        {!visible.length && <p className="empty">No matching topics. Try a broader term.</p>}
+        {!visible.length && (
+          <div className="empty">
+            <p role="status">No matching topics. Try a broader term.</p>
+            <button className="secondary" onClick={() => patch({ search: '', area: '' })}>
+              Show all topics
+            </button>
+          </div>
+        )}
         <LessonGroups key={v.area + v.search} items={visible}>
           {(l) => {
             const n = all.filter((q) => practiceGroup(q) === l.id).length,

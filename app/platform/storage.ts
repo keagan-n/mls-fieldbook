@@ -29,10 +29,21 @@ export function unchanged(expected: string | null | undefined) {
   return expected !== undefined && localStorage.getItem(key) === expected
 }
 
+export class ProfileChanged extends Error {}
+
 export function persist(profile: Profile, expected: string | null | undefined) {
-  if (!unchanged(expected)) throw Error('Saved progress changed')
+  if (expected === undefined) throw Error('Storage was unavailable')
+  if (!unchanged(expected)) throw new ProfileChanged('Saved progress changed')
   const next = JSON.stringify(profile)
-  if (next !== expected) localStorage.setItem(key, next)
+  if (next !== expected) {
+    localStorage.setItem(key, next)
+    // Confirm the write before advancing the snapshot or replacing the workspace.
+    const stored = localStorage.getItem(key)
+    if (stored !== next) {
+      if (stored !== expected) throw new ProfileChanged('Saved progress changed')
+      throw Error('Could not verify the saved profile')
+    }
+  }
   return next
 }
 
@@ -60,6 +71,9 @@ export function download(profile: Profile | string) {
   const link = document.createElement('a')
   link.href = url
   link.download = fileName
-  link.click()
-  setTimeout(() => URL.revokeObjectURL(url), 30_000)
+  try {
+    link.click()
+  } finally {
+    setTimeout(() => URL.revokeObjectURL(url), 30_000)
+  }
 }

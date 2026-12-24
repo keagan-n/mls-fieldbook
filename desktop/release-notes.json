@@ -1,10 +1,9 @@
 {
-  "version": "0.6.0",
+  "version": "0.6.1",
   "notes": [
-    "Start the new textbook-based curriculum with nine included lessons, 27 practice questions and two short mock exams. Your earlier scores and notes stay in history.",
-    "With a matching study library, practice uses only your library’s questions. The complete bank has 820 practice questions and four short mock exams.",
-    "Reopen the app to use your existing library. With matching books, you can read 55 lessons and study 22 illustrations, some with optional arrows.",
-    "Finish any session you want to review before updating. Sessions with retired questions cannot resume in this version.",
-    "The new content has been checked against textbook sources. Professional MLS review is still pending."
+    "Reset progress now checks the saved result and shows confirmation on Study. No export is required. Your library and backup files stay in place.",
+    "See what Fieldbook is doing while it opens your library, checks a backup, loads a figure or checks for updates.",
+    "Retry failed saves and figures, clear a search and return to lessons from empty views.",
+    "If you are updating from 0.5.1 or earlier, finish any session you want to review first. Questions retired in 0.6.0 cannot resume. Previous scores and notes stay in history."
   ]
 }
