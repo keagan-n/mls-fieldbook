@@ -1,8 +1,7 @@
 import { topicGroup } from './topicGroups'
 import { normalize, studyBank, type Lesson } from './library'
 
-// Only the open study pool contributes keywords. Reserved exam material
-// and delayed checks never surface in lesson search.
+// Search only the selected library's current practice and teaching material.
 const index = new WeakMap<Lesson, string>()
 function searchText(l: Lesson) {
   const cached = index.get(l)
@@ -12,6 +11,7 @@ function searchText(l: Lesson) {
       l.title,
       topicGroup(l.id),
       l.objective,
+      ...(l.images?.flat().map((image) => image.label) ?? []),
       l.area,
       ...l.sections.map((section) => section.title + ' ' + section.body),
       l.example.prompt,
@@ -20,6 +20,7 @@ function searchText(l: Lesson) {
       ...l.walkthrough.steps,
       l.recall?.prompt,
       l.recall?.solution,
+      ...(l.checks?.flatMap((c) => [c.prompt, c.solution]) ?? []),
       ...studyBank
         .filter((q) => q.lessonId === l.id)
         .flatMap((q) => [q.topic, q.stem, ...q.options, ...q.why]),

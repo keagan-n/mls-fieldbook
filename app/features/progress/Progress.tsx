@@ -42,7 +42,7 @@ export function Progress() {
       .map((s) => s.first)
       .filter((a) => byId.has(a.id) && !reserved(a.id)),
     repeats = profile.log.filter(
-      (a) => byId.has(a.id) && !reserved(a.id) && history.get(a.id)?.first !== a,
+      (a) => a.mode!=='Exam' && byId.has(a.id) && !reserved(a.id) && history.get(a.id)?.first !== a,
     )
   const fresh = first.filter((a) => caseIndex.get(a.id)?.pool === 'checkpoint')
   const drills = [...drillHistory(profile.drills)].filter(([id]) => drillById.has(id))

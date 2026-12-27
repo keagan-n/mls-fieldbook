@@ -1,10 +1,10 @@
 import { createContext, useContext, type Dispatch, type SetStateAction } from 'react'
-import { type Case, type Credential } from '../core/library'
+import { type Case } from '../core/library'
 import type { Deck } from '../core/drills'
 import { type Profile, type Mode, type Session } from '../core/profile'
 import { type HistoryMap, type Filter } from '../core/schedule'
 
-export type Page = 'Study' | 'Library' | 'Exams' | 'Progress' | 'Practice' | 'Tools' | 'Review'
+export type Page = 'Study' | 'Library' | 'Progress' | 'Practice' | 'Tools' | 'Review'
 export type Selection = {
   area: string
   level: string
@@ -12,6 +12,7 @@ export type Selection = {
   filter: Filter
   size: number
   mode: 'Study' | 'Timed'
+  withImages?: boolean
   search: string
 }
 export const selection = (area = '', topic = ''): Selection => ({
@@ -23,7 +24,7 @@ export const selection = (area = '', topic = ''): Selection => ({
   size: 10,
   search: '',
 })
-export const pages: Page[] = ['Study', 'Library', 'Exams', 'Progress']
+export const pages: Page[] = ['Study', 'Library', 'Progress']
 export type SaveIssue = 'conflict' | 'unverified' | 'unreadable'
 
 export type Fieldbook = {
@@ -34,7 +35,6 @@ export type Fieldbook = {
   now: number
   go: (p: Page, focus?: 'library') => void
   start: (set: Case[], name: string, mode: Mode, adjustOrder?: boolean) => void
-  showExam: (target?: Credential) => void
   focus: (area: string, topic?: string) => void
   learn: (id: string) => void
   showResults: (s: Session) => void

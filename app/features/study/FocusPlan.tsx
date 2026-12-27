@@ -1,8 +1,8 @@
 import { Guide } from '../exams/Guide'
 import { useState } from 'react'
 import { ExamSwitch } from '../../components/ExamSwitch'
-import { practiceAreas } from '../../core/library'
-import { defaultPlan, validPlan } from '../../core/plan'
+import { practiceAreas, studyBank } from '../../core/library'
+import { validPlan, planFor, savePlan, blueprints, priorityWeight } from '../../core/plan'
 import { useApp } from '../../shell/context'
 import { Modal, SubjectIcon } from '../../components/Common'
 import { Check, Cap, Right, Target } from '../../components/Icons'
@@ -16,8 +16,10 @@ export function SectionList({
   value: string[]
   change: (sections: string[]) => void
 }) {
-  const { temporary } = useApp()
-  const areas = practiceAreas()
+  const { temporary, profile } = useApp()
+  const areas = practiceAreas().sort(
+    (a, b) => priorityWeight(profile.plan?.target, b) - priorityWeight(profile.plan?.target, a),
+  )
   const all = areas.every((a) => value.includes(a))
   return (
     <section className="picker">
@@ -60,12 +62,49 @@ export function SectionList({
 export function Goal({ close }: { close: () => void }) {
   const { profile, update } = useApp()
   const [guide, setGuide] = useState(false)
-  const [plan, set] = useState(profile.plan ?? defaultPlan())
+  const [selected, select] = useState(profile.plan?.target ?? 'ASCP')
+  const [drafts, setDrafts] = useState(() => ({
+    ASCP: planFor(profile, 'ASCP'),
+    AMT: planFor(profile, 'AMT'),
+  }))
+  const plan = drafts[selected]
+  const set = (next: typeof plan) => setDrafts({ ...drafts, [selected]: next })
   const [recall, toggle] = useState(!!profile.recallFirst)
   if (guide) return <Guide initial={plan.target} close={() => setGuide(false)} />
   return (
     <Modal title="Your exam" onClose={close}>
-      <ExamSwitch value={plan.target ?? 'ASCP'} set={(target) => set({ ...plan, target })} />
+      <ExamSwitch value={plan.target ?? 'ASCP'} set={select} />
+      <p>
+        Each exam remembers its own sections, topics and date. Your answers and reading progress carry
+        across both.
+      </p>
+      <details className="reveal focus-weights">
+        <summary>{selected} study priorities</summary>
+        {blueprints[selected].map((row) => (
+          <div className="row spread" key={row.title}>
+            <span>{row.title}</span>
+            <strong>{row.share}</strong>
+          </div>
+        ))}
+        <small>
+          These percentages describe the exam. Study balances available questions with your selections
+          and review needs.{' '}
+          {selected === 'AMT' &&
+            'Find coagulation in Hematology, immunohematology in Blood banking and general laboratory in Lab operations.'}
+        </small>
+        {practiceAreas().length < 7 && (
+          <small>Practice is currently available in {practiceAreas().length} of 7 subject groups.</small>
+        )}
+        {studyBank.some((q) => q.local) && (
+          <small>Microbiology coverage is limited. Check the available cases in Custom practice.</small>
+        )}
+      </details>
+      {profile.session && profile.session.phase !== 'done' && (
+        <small>
+          Finish your current set to start the new selection. An active timer keeps its original
+          deadline.
+        </small>
+      )}
       <p>Fieldbook uses {plan.target === 'AMT' ? 60 : 90} seconds per question for timed practice.</p>
       <label className="goal-date">
         Exam date <small>Optional</small>
@@ -87,7 +126,11 @@ export function Goal({ close }: { close: () => void }) {
         className="primary goal-save"
         disabled={!validPlan(plan)}
         onClick={() => {
-          update((p) => ({ ...p, plan, recallFirst: recall }))
+          update((p) => ({
+            ...savePlan(p, plan),
+            alternatePlan: drafts[selected === 'AMT' ? 'ASCP' : 'AMT'],
+            recallFirst: recall,
+          }))
           close()
         }}
       >

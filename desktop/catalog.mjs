@@ -17,6 +17,7 @@ async function fingerprint() {
     'content/library-lessons.json',
     'app/generated.json',
     'app/core/studyMatches.json',
+    'app/core/figureReview.json',
     'desktop/studyLinks.json',
     'dist/index.html',
     ...assets.sort().map((asset) => 'dist/assets/' + asset),

@@ -2,8 +2,8 @@ import { useEffect, useState, type FormEvent } from 'react'
 import { Busy } from '../../components/Status'
 import { Modal } from '../../components/Common'
 import { Save, Upload } from '../../components/Icons'
-import { studyBank, libraryLessons, lessonMap, mockExams } from '../../core/library'
-import { prepareLocalLibrary, matchedPractice, resolveMocks } from '../../core/localLibrary'
+import { studyBank, libraryLessons, lessonMap, lessons } from '../../core/library'
+import { prepareLocalLibrary, matchedPractice } from '../../core/localLibrary'
 import { parseProfile, type Recovery } from '../../core/validateProfile'
 import { unchanged } from '../../platform/storage'
 import { useApp } from '../../shell/context'
@@ -36,7 +36,7 @@ export function LibraryTransfer({ recovery }: { recovery?: Recovery } = {}) {
   const [status, setStatus] = useState<Result>()
   const [mode, setMode] = useState<'import' | 'export'>()
   const [error, setError] = useState('')
-  const [preview, setPreview] = useState<Result & { checked: string; eligible: number; forms: number }>()
+  const [preview, setPreview] = useState<Result & { checked: string; eligible: number }>()
   const [activated, setActivated] = useState(false)
   const [operation, setOperation] = useState('')
   const busy = !!operation
@@ -68,7 +68,8 @@ export function LibraryTransfer({ recovery }: { recovery?: Recovery } = {}) {
   if (temporary && !recovery) return null
   const api = transfer
   const chapters = libraryLessons.filter((l) => lessonMap.has(l.id)).length
-  const mocks = mockExams.filter((f) => f.local).length
+  const illustrated=lessons.reduce((n,l)=>n+(l.images?.flat().length??0),0)
+  const visual=studyBank.filter(q=>q.images?.length).length
   const saving = mode === 'export'
   function summary(data: Result) {
     return [
@@ -146,7 +147,7 @@ export function LibraryTransfer({ recovery }: { recovery?: Recovery } = {}) {
         close()
       } else {
         if (!result.raw) throw Error()
-        setOperation('Matching questions and exams…')
+        setOperation('Matching textbook questions…')
         const { records, swaps } = prepareLocalLibrary(result.raw, true)
         const checked = recovery?.raw ?? JSON.stringify(profile)
         try {
@@ -160,8 +161,7 @@ export function LibraryTransfer({ recovery }: { recovery?: Recovery } = {}) {
         }
         setPreview({
           checked,
-          eligible: (await matchedPractice(records)).length,
-          forms: (await resolveMocks(records, swaps)).length,
+          eligible: (await matchedPractice(records, swaps)).length,
           count: result.count,
           images: result.images,
           books: result.books,
@@ -205,7 +205,8 @@ export function LibraryTransfer({ recovery }: { recovery?: Recovery } = {}) {
           studyBank.filter((q) => q.local).length +
           ' available for practice · ' +
           (chapters ? chapters + (chapters === 1 ? ' library lesson · ' : ' library lessons · ') : '') +
-          (mocks ? mocks + (mocks === 1 ? ' library mock · ' : ' library mocks · ') : '') +
+          (illustrated ? illustrated+' lesson figures · ':'')+
+          (visual ? visual+' image questions · ':'')+
           (status.books
             ? status.books + (status.books === 1 ? ' original PDF · ' : ' original PDFs · ')
             : '') +
@@ -272,12 +273,11 @@ export function LibraryTransfer({ recovery }: { recovery?: Recovery } = {}) {
                   <p>
                     {preview.eligible} practice{' '}
                     {preview.eligible === 1 ? 'question matches' : 'questions match'} the textbook
-                    review. This library has {preview.forms} complete mock{' '}
-                    {preview.forms === 1 ? 'exam' : 'exams'}. Required images are checked on reload.
+                    review. Required images are checked on reload.
                     Clinical review is pending.
                   </p>
-                  {!preview.eligible && !preview.forms && (
-                    <p role="alert">This library has no available practice questions or mock exams.</p>
+                  {!preview.eligible && (
+                    <p role="alert">This library has no available practice questions.</p>
                   )}
                   <p>
                     After reload, only questions from this library will appear. Included lessons stay

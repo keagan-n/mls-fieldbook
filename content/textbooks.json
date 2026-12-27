@@ -21,6 +21,14 @@
         {
           "title": "When concentration doubles",
           "body": "Beer’s law relates absorbance to concentration through A = εbc. Here ε is molar absorptivity, b is the light path length and c is concentration. Within the linear range, doubling c doubles A if ε and b stay fixed."
+        },
+        {
+          "title": "Light sources, bandpass and detectors",
+          "body": "A tungsten filament is a common source of visible light. Much of the lamp’s energy falls in the near infrared. The lamp supplies a range of wavelengths, and the instrument selects a narrower band from that range.\n\nA lamp can look bright and still supply little energy at the wavelength of interest. Tungsten is a good example. Only about 15% of its radiant energy falls in the visible range. For ultraviolet light, a deuterium lamp provides a continuous spectrum, while a low-pressure mercury lamp supplies distinct lines.\\n\\nA monochromator isolates a narrow band of wavelengths. Its transmission curve has a peak. The width of that peak at half its maximum height is the bandpass, expressed in wavelength units such as nanometers (nm).\n\nThink of the transmission curve as a graph of the fraction of light that gets through at each wavelength. The peak need never reach 100%. A filter that transmits 60% at its peak reaches half its maximum at 30% transmission. The two wavelengths at that height define the bandpass.\\n\\nTwo bands can have the same central wavelength and different widths. The narrower band helps distinguish nearby wavelengths. The width is measured at half of each peak’s own maximum, even if the peaks have different heights.\n\nThe shape of this curve depends partly on the entrance and exit slits. Consider a broad peak and a narrow one, each centered on the same absorption feature. The broad peak admits a larger contribution from neighboring wavelengths. Its center alone gives no warning that the two measurements cover different spectral ranges."
+        },
+        {
+          "title": "Excitation and emission",
+          "body": "A fluorescent molecule absorbs light that excites it, then emits light. In ordinary fluorescence the emitted light has a longer wavelength than the light that supplied the excitation. A molecule’s emission spectrum helps distinguish its signal.\n\nThe absorbed energy can leave the molecule by several routes. Some is lost through collisions or as heat before a photon is emitted. That leaves less energy for the emitted photon, which explains its longer wavelength. The separation between the excitation and emission maxima is called the Stokes shift.\\n\\nIn a fluorometer with two monochromators, the first selects the light that reaches the molecule. The second selects a band of the light leaving it. These two selections help separate the fluorescence signal from other light.\n\nA second molecule may absorb light in the same band as the molecule of interest. If their emission spectra differ, the second selector can still distinguish their signals. The two selectors therefore provide two opportunities for discrimination. A single measurement of absorption would have only the first distinction available."
         }
       ],
       "example": {
@@ -42,7 +50,14 @@
       "sources": [
         "Bishop et al., Clinical Chemistry: Principles, Techniques, and Correlations, 8th ed. · PDF p. 313",
         "Bishop et al., Clinical Chemistry: Principles, Techniques, and Correlations, 8th ed. · PDF p. 314",
-        "Bishop et al., Clinical Chemistry: Principles, Techniques, and Correlations, 8th ed. · PDF p. 315"
+        "Bishop et al., Clinical Chemistry: Principles, Techniques, and Correlations, 8th ed. · PDF p. 315",
+        "Bishop et al., Clinical Chemistry: Principles, Techniques, and Correlations, 8th ed. · PDF p. 316",
+        "Bishop et al., Clinical Chemistry: Principles, Techniques, and Correlations, 8th ed. · PDF p. 319",
+        "Bishop et al., Clinical Chemistry: Principles, Techniques, and Correlations, 8th ed. · PDF p. 317",
+        "Bishop et al., Clinical Chemistry: Principles, Techniques, and Correlations, 8th ed. · PDF p. 320",
+        "Bishop et al., Clinical Chemistry: Principles, Techniques, and Correlations, 8th ed. · PDF p. 327",
+        "Bishop et al., Clinical Chemistry: Principles, Techniques, and Correlations, 8th ed. · PDF p. 330",
+        "Bishop et al., Clinical Chemistry: Principles, Techniques, and Correlations, 8th ed. · PDF p. 328"
       ]
     },
     {

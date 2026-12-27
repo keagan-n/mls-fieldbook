@@ -26,23 +26,10 @@ explanation, subject assignment, role and ordered prompt figures. The renderer
 checks required image bytes before use. Import accepts additional historical
 records for recovery without making them available for study. The previous
 section links, automatic feedback images and full exam forms stay disabled.
-Each new [short mock](exam-guides.md) requires a complete set of reserved items
-with exact matches to the reviewed text, key, options, explanation and slot.
-A complete matching bank supplies four forms with 54 questions and 820 separate
-practice questions. These replace all 51 public questions. The included readings
-and worked examples remain, with the public recall exercises hidden. A missing
-or altered item withholds its form. If a selected library cannot be read, check
-its status in Progress. Resetting progress never changes the selected bank.
+Each question is checked independently. The former 54 private form questions now join ordinary study. The earlier bank with the matching crops can open 966 questions and 65 lessons without separate PDF volumes. The expanded bank with the matching volumes opens 970 questions and 68 lessons. These counts replace the 51 public questions. Public readings remain, with their recall exercises hidden. Previous exam sessions keep their original IDs and deadlines.
 
-When installing the revised app on the same account, keep the selected library.
-The update supplies the revised lesson text and its mappings. It leaves the
-installed bank and PDFs unchanged. A complete matching bank adds 44 lessons
-to the nine included lessons. The full set of matching volumes adds two
-illustrated readings and permits 22 illustrations across 11 lessons. No PDF
-opening or manual page lookup is needed. With the bank alone the 53 lessons
-retain their text and references. In Progress, the library lesson count excludes
-the nine included lessons. A different library or another computer requires its
-own compatible import. A portable build has a separate profile.
+The expanded collection has 34 illustrated questions and 138 lesson illustrations. The app verifies 116 existing crops by their exact bytes. A matching PDF can supply the same region or an additional 22 illustrations. The learner never needs to open a source PDF. The Progress count of 59 library lessons excludes the nine included readings. Resetting progress never changes the selected library. A full replacement is verified separately before the app switches its selected snapshot. Leave room for both during import.
+
 See [review rules](content.md). A content hold does not erase or redact the
 private archive, even on export.
 

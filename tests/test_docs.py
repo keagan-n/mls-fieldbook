@@ -20,27 +20,21 @@ class ReaderGuide(unittest.TestCase):
         bundle = compile_content()
         text = (ROOT / "README.md").read_text(encoding="utf-8")
         lessons, cases = bundle["lessons"], bundle["cases"] + bundle["mockCases"]
+        section = text.split("## What is included")[1].split("## Study materials")[0]
+        self.assertEqual(len({q["id"] for q in cases}), len(cases))
+        self.assertEqual(sum("table" in q for q in cases), 0)
+        self.assertIn(
+            f"**{len(lessons)} lessons and {len(cases)} study questions**", section
+        )
         rows = []
         for area in bundle["areas"]:
-            count = sum(l["area"] == area for l in lessons)
-            group = [q for q in cases if q["area"] == area]
-            pools = [
-                sum(q["pool"] == pool for q in group)
-                for pool in ("study", "checkpoint", "exam", "amt")
-            ]
-            counts = [count, *pools, len(group)]
-            rows.append(counts)
-            label = "Urinalysis and body fluids" if area == "Urinalysis" else area
-            self.assertIn(
-                "| " + label + " | " + " | ".join(map(str, counts)) + " |", text
-            )
-        totals = [sum(row[i] for row in rows) for i in range(6)]
-        self.assertIn(
-            "| **Total** | " + " | ".join(f"**{n:,}**" for n in totals) + " |", text
-        )
-        self.assertIn(
-            f"{sum('table' in q for q in cases)} cases with tables",
-            text.split("## What is included")[-1].split("| Section")[0],
+            count = sum(lesson["area"] == area for lesson in lessons)
+            questions = sum(q["area"] == area for q in cases)
+            if count or questions:
+                rows.append(f"| {area} | {count} | {questions} |")
+        rows.append(f"| **Total** | **{len(lessons)}** | **{len(cases)}** |")
+        self.assertEqual(
+            [line for line in section.splitlines() if line.startswith("| ")][2:], rows
         )
 
     def test_documentation_links(self):

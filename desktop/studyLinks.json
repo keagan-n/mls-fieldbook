@@ -312,5 +312,1895 @@
     "width": 237,
     "height": 167,
     "label": "Absorption and fluorescence peaks of quinine · Bishop, Fig. 5.12, PDF p. 327"
+  },
+  {
+    "book": "5c15b6ae4978f177e45929d1cbf2a54f4971073ccd99136549af3be368c2da94",
+    "lessonId": "volume-blood-antigen-inheritance",
+    "section": 0,
+    "page": 174,
+    "x": 323.99,
+    "y": 463.88,
+    "width": 235.76,
+    "height": 113.0,
+    "label": "Rh haplotypes across two generations · Harmening, Fig. 7-4, PDF p. 174",
+    "archive": {
+      "lookup": "6672d7c9a7116a6614fbec07b11817a40ae6cbcf764b3f9d96181fcb0ce0f462",
+      "digest": "baae5a6b905964494cf37408bff1682f8acd443b210462b3fce803cdf7acc068"
+    }
+  },
+  {
+    "book": "5c15b6ae4978f177e45929d1cbf2a54f4971073ccd99136549af3be368c2da94",
+    "lessonId": "volume-blood-complement",
+    "section": 2,
+    "page": 472,
+    "x": 333.35,
+    "y": 369.68,
+    "width": 215.3,
+    "height": 149.12,
+    "label": "Red cell shape in immune hemolysis · Harmening, Fig. 21-4, PDF p. 472",
+    "archive": {
+      "lookup": "29fa98fc4ccba191a6bb68f8ebd54e418f2c2facd6a971e630bc572ccc3be4f2",
+      "digest": "04155f30242321560717462f25af304e061be04b2a9e54d1a360c362d8db0709"
+    }
+  },
+  {
+    "book": "5c15b6ae4978f177e45929d1cbf2a54f4971073ccd99136549af3be368c2da94",
+    "lessonId": "volume-blood-complement",
+    "section": 3,
+    "page": 471,
+    "x": 55.97,
+    "y": 285.62,
+    "width": 230.06,
+    "height": 163.52,
+    "label": "Marker trends after intravascular hemolysis · Harmening, Fig. 21-3, PDF p. 471",
+    "archive": {
+      "lookup": "9cda0a2c77a7e90c74ca312eff452d08d63157d793fa2dfbc7b52b5495bf8f8a",
+      "digest": "c67d85c184b9b31deee1d8fcb39db30c71e7fc05927c3d8ca3e2a4f61a8783d5"
+    }
+  },
+  {
+    "book": "5c15b6ae4978f177e45929d1cbf2a54f4971073ccd99136549af3be368c2da94",
+    "lessonId": "volume-blood-lewis",
+    "section": 1,
+    "page": 145,
+    "x": 314.99,
+    "y": 459.03,
+    "width": 240.68,
+    "height": 280.09,
+    "label": "ABH carbohydrates in a secretor · Harmening, Fig. 6-8, PDF p. 145",
+    "archive": {
+      "lookup": "cd20438c565c8e7dbd62ffc190c0ddf3a73cb260f48393d282e223b35d513e36",
+      "digest": "72b8c82596e1b83a32c720a1506b4f7af24d5c1a30ebf8a75f0f7bfda776891a"
+    }
+  },
+  {
+    "book": "a14ceb122a71c6dbc4af7538360dc426b7031b047f21aca3f39a01fbb0eb5b37",
+    "lessonId": "volume-blood-marrow-renewal",
+    "section": 0,
+    "page": 103,
+    "x": 52,
+    "y": 58,
+    "width": 508,
+    "height": 456,
+    "label": "Hematopoiesis · lineage diagram · Rodak, Fig. 7-13, PDF p. 103",
+    "archive": {
+      "lookup": "980b63e584af700fe994338bd13ad6619abe531c05653d8335275a238f374157",
+      "digest": "b98fa635aeb1c9a22737e9dad143fee15208e64ed6744e99f9e00bf0579b6f48"
+    }
+  },
+  {
+    "book": "5c15b6ae4978f177e45929d1cbf2a54f4971073ccd99136549af3be368c2da94",
+    "lessonId": "volume-blood-placental-transfer",
+    "section": 1,
+    "page": 448,
+    "x": 48,
+    "y": 325,
+    "width": 247,
+    "height": 390,
+    "label": "Maternal antibodies and fetal red cell destruction · Harmening, Fig. 20-1, PDF p. 448",
+    "archive": {
+      "lookup": "10e569b4f704d5446b892ce5bb9b212b94a126ec94952f9f7426c77adfaccb1e",
+      "digest": "ebf87955278ad2758f465b47b0f2b9ee676e8e2dd7f6249cce7f00c9280c5cb5"
+    }
+  },
+  {
+    "book": "879b7c922628fb4ee0ac4118be38a6cd594e5b925e7e8a87b7871f73c913a595",
+    "lessonId": "volume-chem-bilirubin",
+    "section": 0,
+    "page": 1274,
+    "x": 118.8,
+    "y": 72.0,
+    "width": 374.4,
+    "height": 433.44,
+    "label": "Bilirubin from heme breakdown to excretion · Bishop, Fig. 25.5, PDF p. 1274",
+    "archive": {
+      "lookup": "25bcd81a1be639df487bf6f9dfc6a9a543b1bdf8d0e3261836198975f8f25b59",
+      "digest": "513f6133c76803a4a8e71ed426e3b3ff7f5c831c2baf711ed4b0d6ed1cff9657"
+    }
+  },
+  {
+    "book": "879b7c922628fb4ee0ac4118be38a6cd594e5b925e7e8a87b7871f73c913a595",
+    "lessonId": "volume-chem-enzyme-activity",
+    "section": 2,
+    "page": 684,
+    "x": 180.0,
+    "y": 72.0,
+    "width": 252.0,
+    "height": 223.2,
+    "label": "Substrate concentration and reaction velocity · Bishop, Fig. 13.2, PDF p. 684",
+    "archive": {
+      "lookup": "e9ee46a7b1b83f226580c2b5e8f25d91375109addba05ed05a5b0c76bf1920c2",
+      "digest": "a176d6e1f5495fda1de5aa616911edc121ed4dce8b81b48e1c362aa5a3738806"
+    }
+  },
+  {
+    "book": "879b7c922628fb4ee0ac4118be38a6cd594e5b925e7e8a87b7871f73c913a595",
+    "lessonId": "volume-chem-lipoprotein-transport",
+    "section": 0,
+    "page": 799,
+    "x": 164.88,
+    "y": 72.0,
+    "width": 282.24,
+    "height": 266.4,
+    "label": "Surface and core of a lipoprotein particle · Bishop, Fig. 15.2, PDF p. 799",
+    "archive": {
+      "lookup": "a5a7a9ac921003680ba4aa8a43cd4569ac8e13bd34efd02842eb34f3a2380c57",
+      "digest": "f24e8ebf76c3cc70b12904c0e3cc19926005a9e6aff4bb21809cf88fb0ede2fd"
+    }
+  },
+  {
+    "book": "879b7c922628fb4ee0ac4118be38a6cd594e5b925e7e8a87b7871f73c913a595",
+    "lessonId": "volume-chem-thyroid-hormones",
+    "section": 0,
+    "page": 1207,
+    "x": 206.64,
+    "y": 72.0,
+    "width": 199.44,
+    "height": 437.04,
+    "label": "Feedback between the pituitary and thyroid · Bishop, Fig. 23.3, PDF p. 1207",
+    "archive": {
+      "lookup": "e78a6182ee5fc42c13230ae05d279f899200636e65c9cea63b2ddb238afea173",
+      "digest": "2a70a890f5d892f5385e7d1dd099912a7500013dc7eb5a5c16e694adfc9a7d02"
+    }
+  },
+  {
+    "book": "a14ceb122a71c6dbc4af7538360dc426b7031b047f21aca3f39a01fbb0eb5b37",
+    "lessonId": "volume-heme-erythropoietin-and-output",
+    "section": 2,
+    "page": 97,
+    "x": 55,
+    "y": 508,
+    "width": 239,
+    "height": 178,
+    "label": "Erythroid island · marrow aspirate · Rodak, Fig. 7-6, PDF p. 97",
+    "archive": {
+      "lookup": "1c0390c69fcefbdeb4e5f459d23d882e6168ed3d79603f4cde76f30fb076b856",
+      "digest": "3dc230d3b9f5da8ca084a9141cbb9515351d61767fee03b16590fef6811b0eed"
+    },
+    "pointers": [
+      [
+        0.49,
+        0.51
+      ]
+    ]
+  },
+  {
+    "book": "a14ceb122a71c6dbc4af7538360dc426b7031b047f21aca3f39a01fbb0eb5b37",
+    "lessonId": "volume-heme-erythropoietin-and-output",
+    "section": 2,
+    "page": 278,
+    "x": 55,
+    "y": 61,
+    "width": 241,
+    "height": 161,
+    "label": "Erythroid island · marrow aspirate · Rodak, Fig. 17-11, PDF p. 278",
+    "archive": {
+      "lookup": "ca7c68f219382d22f36589a8b7fd820d7271b1f275d5aed257fb9e45764e4015",
+      "digest": "d4a952690ffe96ef96895ee2c698f03748e89389c7757bc883e227a1ac41c5db"
+    }
+  },
+  {
+    "book": "a14ceb122a71c6dbc4af7538360dc426b7031b047f21aca3f39a01fbb0eb5b37",
+    "lessonId": "volume-heme-erythropoietin-and-output",
+    "section": 3,
+    "page": 120,
+    "x": 55,
+    "y": 320,
+    "width": 241,
+    "height": 241,
+    "label": "Reticulocytes · peripheral blood · Rodak, Fig. 8-9, PDF p. 120",
+    "archive": {
+      "lookup": "f58e9e73ab685ad290ec60afb3cc3f8b5a0b3160fb12e1d29e883bdd2a01dc8c",
+      "digest": "aacdbd7fcac7682c96dcf5ef32b4ab55da83050aa9327dec0e7d847c5d460e43"
+    }
+  },
+  {
+    "book": "a14ceb122a71c6dbc4af7538360dc426b7031b047f21aca3f39a01fbb0eb5b37",
+    "lessonId": "volume-heme-granulocyte-maturation",
+    "section": 0,
+    "page": 169,
+    "x": 75,
+    "y": 61,
+    "width": 219,
+    "height": 158,
+    "label": "Myeloblast · Rodak, Fig. 12-3A, PDF p. 169",
+    "archive": {
+      "lookup": "a681d46b942ce7d245c0e921fca2d2f05693d22cbe119e57fd964ddc2016d1fd",
+      "digest": "cc2869bc9f97cc727624b83bb16ebde05e5e6c8b3c03847a624a2ce6bcbc64e6"
+    }
+  },
+  {
+    "book": "a14ceb122a71c6dbc4af7538360dc426b7031b047f21aca3f39a01fbb0eb5b37",
+    "lessonId": "volume-heme-granulocyte-maturation",
+    "section": 1,
+    "page": 170,
+    "x": 73,
+    "y": 61,
+    "width": 220,
+    "height": 189,
+    "label": "Promyelocyte · Rodak, Fig. 12-4A, PDF p. 170",
+    "archive": {
+      "lookup": "ee7889a6a15fd6accdee692e3cc3db15245671373ae427aa3e7f1affa417e23f",
+      "digest": "8aedad046c77e21b33d2d43cc4d8761efb411c999a56466e35f60fe34e7e7565"
+    }
+  },
+  {
+    "book": "a14ceb122a71c6dbc4af7538360dc426b7031b047f21aca3f39a01fbb0eb5b37",
+    "lessonId": "volume-heme-granulocyte-maturation",
+    "section": 2,
+    "page": 170,
+    "x": 336,
+    "y": 61,
+    "width": 219,
+    "height": 158,
+    "label": "Early neutrophil myelocytes · Rodak, Fig. 12-5A, PDF p. 170",
+    "archive": {
+      "lookup": "b5c53bcce4b5f35e64553041f790c50e73d905b5f3906c0b427e0ab60bd28208",
+      "digest": "413adb42a9a1baf288e42c3649fefde1812f70875457b3ff73ce9cd10fc1af23"
+    },
+    "pointers": [
+      [
+        0.39,
+        0.37
+      ],
+      [
+        0.48,
+        0.71
+      ]
+    ]
+  },
+  {
+    "book": "a14ceb122a71c6dbc4af7538360dc426b7031b047f21aca3f39a01fbb0eb5b37",
+    "lessonId": "volume-heme-granulocyte-maturation",
+    "section": 2,
+    "page": 173,
+    "x": 171,
+    "y": 564,
+    "width": 124,
+    "height": 124,
+    "label": "Eosinophil myelocyte · Rodak, Fig. 12-9A, PDF p. 173",
+    "archive": {
+      "lookup": "5c556e7745a527a5aaf9e1b16b8032c2194234d0da9e6dd2f8256b7a5a09a246",
+      "digest": "3cb755c4a4f49d80c02f6a041db078f5925d9400447668505b48d0f77b2dba75"
+    },
+    "pointers": [
+      [
+        0.49,
+        0.54
+      ]
+    ]
+  },
+  {
+    "book": "a14ceb122a71c6dbc4af7538360dc426b7031b047f21aca3f39a01fbb0eb5b37",
+    "lessonId": "volume-heme-granulocyte-maturation",
+    "section": 3,
+    "page": 171,
+    "x": 75,
+    "y": 61,
+    "width": 218,
+    "height": 169,
+    "label": "Neutrophil metamyelocytes · Rodak, Fig. 12-6A, PDF p. 171",
+    "archive": {
+      "lookup": "1b5196ec9ec24ba6581354400ab25e806ef6282e5d89b7b38eca19c4acba2a8d",
+      "digest": "b7d4fb69c1c97dfaf618f607d8a14cac02e109020ad805fe8fabbdb230f0de93"
+    }
+  },
+  {
+    "book": "a14ceb122a71c6dbc4af7538360dc426b7031b047f21aca3f39a01fbb0eb5b37",
+    "lessonId": "volume-heme-granulocyte-maturation",
+    "section": 3,
+    "page": 171,
+    "x": 335,
+    "y": 61,
+    "width": 220,
+    "height": 158,
+    "label": "Band neutrophil · Rodak, Fig. 12-7A, PDF p. 171",
+    "archive": {
+      "lookup": "65d656fa95777203311710a40d72cde93e0ff044a63d6e0591c626bb90f3108f",
+      "digest": "f902650dee0b6e02a14b6b976abbb426dc1dac7609a4a5d52df3a3ca150f9220"
+    }
+  },
+  {
+    "book": "a14ceb122a71c6dbc4af7538360dc426b7031b047f21aca3f39a01fbb0eb5b37",
+    "lessonId": "volume-heme-granulocyte-maturation",
+    "section": 3,
+    "page": 172,
+    "x": 74,
+    "y": 61,
+    "width": 220,
+    "height": 149,
+    "label": "Segmented neutrophil · Rodak, Fig. 12-8A, PDF p. 172",
+    "archive": {
+      "lookup": "21b5e86dbc79d84ce9b144f696b31ebe20c272e84f3c7bb7cf53b56b017da390",
+      "digest": "c174a5f63e405bc85ab24616d85276e26599b080986dc2f6594319573013041e"
+    },
+    "pointers": [
+      [
+        0.68,
+        0.39
+      ]
+    ]
+  },
+  {
+    "book": "a14ceb122a71c6dbc4af7538360dc426b7031b047f21aca3f39a01fbb0eb5b37",
+    "lessonId": "volume-heme-marrow-and-lineages",
+    "section": 2,
+    "page": 96,
+    "x": 61,
+    "y": 61,
+    "width": 228,
+    "height": 350,
+    "label": "Marrow architecture · marrow biopsy · Rodak, Fig. 7-3, PDF p. 96",
+    "archive": {
+      "lookup": "f9e7fcc57ce9ce764d958bf4664e57376423fe99584196b4f7d478abe337de20",
+      "digest": "6c53d8bc4580f26d7227eb72a71ebdeabce1cdc039b307a25877358c9d6722d8"
+    }
+  },
+  {
+    "book": "a14ceb122a71c6dbc4af7538360dc426b7031b047f21aca3f39a01fbb0eb5b37",
+    "lessonId": "volume-heme-marrow-and-lineages",
+    "section": 2,
+    "page": 97,
+    "x": 61,
+    "y": 61,
+    "width": 228,
+    "height": 351,
+    "label": "Marrow cell populations · marrow biopsy · Rodak, Fig. 7-5, PDF p. 97",
+    "archive": {
+      "lookup": "18e98f4c579e495f04d51ddce8c6375f1b1942abe256f608a2660c7828004cfa",
+      "digest": "a9471059dfae8ca2cd645d10aa4b237000caa2bb8968484549c5166e426e51a8"
+    }
+  },
+  {
+    "book": "b18b1c3b23fcabbb400513fa49c23f1bbe1971d6bcf3f7be5a256c60db93d180",
+    "lessonId": "volume-heme-oxidative-protection",
+    "section": 3,
+    "page": 126,
+    "x": 270.11,
+    "y": 116.17,
+    "width": 198.08,
+    "height": 127.0,
+    "label": "Heinz bodies · Clinical Hematology Atlas, Fig. 12-5B, PDF p. 126",
+    "archive": {
+      "lookup": "94661d6bb9949d6f4ed2e37b805456a0d221053ec4c772556e478875d4c21797",
+      "digest": "bcea77f4fbd83deb63ca551dc8020abd1217d0aa14b50b968f15b7b9e91f86c5"
+    }
+  },
+  {
+    "book": "a14ceb122a71c6dbc4af7538360dc426b7031b047f21aca3f39a01fbb0eb5b37",
+    "lessonId": "volume-heme-platelet-structure",
+    "section": 0,
+    "page": 189,
+    "x": 57,
+    "y": 61,
+    "width": 237,
+    "height": 168,
+    "label": "Megakaryocyte shedding platelets · Rodak, Fig. 13-7, PDF p. 189",
+    "archive": {
+      "lookup": "866c0a6e52fa05d38ed4667e2dd21bdcee1fa6706663ba6226ec997dd7755903",
+      "digest": "fe377583c1b8925051e3bb09810f8452398229996cd9ad05a3a935b27e205369"
+    }
+  },
+  {
+    "book": "a14ceb122a71c6dbc4af7538360dc426b7031b047f21aca3f39a01fbb0eb5b37",
+    "lessonId": "volume-heme-platelet-structure",
+    "section": 0,
+    "page": 277,
+    "x": 55,
+    "y": 61,
+    "width": 241,
+    "height": 161,
+    "label": "Megakaryocyte with budding platelets · marrow aspirate · Rodak, Fig. 17-6, PDF p. 277",
+    "archive": {
+      "lookup": "b5c7f381fd62c9ff0f130b8290b0d41fb39cb9e25a964f99f5a1e01382c21dde",
+      "digest": "51ebfd4132299edddcf84830a09cd0fb235a1253cff5282f4432f9ba11f2f71e"
+    }
+  },
+  {
+    "book": "b18b1c3b23fcabbb400513fa49c23f1bbe1971d6bcf3f7be5a256c60db93d180",
+    "lessonId": "volume-heme-platelet-structure",
+    "section": 1,
+    "page": 53,
+    "x": 80.45,
+    "y": 98.04,
+    "width": 179.96,
+    "height": 179.95,
+    "label": "Platelet · Clinical Hematology Atlas, Fig. 4-8A, PDF p. 53",
+    "archive": {
+      "lookup": "f7686d54e61080d66625cd08219d8d2ff97c77c06104f84991362a21468f0164",
+      "digest": "c6ba9b4328465e9dd1a61ef5940aec3fad346dc99f886028ca72edc92a730c02"
+    }
+  },
+  {
+    "book": "a14ceb122a71c6dbc4af7538360dc426b7031b047f21aca3f39a01fbb0eb5b37",
+    "lessonId": "volume-heme-red-cell-appearance",
+    "section": 0,
+    "page": 121,
+    "x": 149,
+    "y": 62,
+    "width": 154,
+    "height": 167,
+    "label": "Mature erythrocytes · peripheral blood · Rodak, Fig. 8-10A, PDF p. 121",
+    "archive": {
+      "lookup": "4c5966a72f654f03b00271369789390fe070d2bc595cfd591d56727918702a9b",
+      "digest": "1785e110be7186c9bc9eb7be1a8935172520edadbd8863ef3a575504edf2e76c"
+    }
+  },
+  {
+    "book": "a14ceb122a71c6dbc4af7538360dc426b7031b047f21aca3f39a01fbb0eb5b37",
+    "lessonId": "volume-heme-red-cell-appearance",
+    "section": 1,
+    "page": 317,
+    "x": 316,
+    "y": 62,
+    "width": 240,
+    "height": 148,
+    "label": "Microcytosis and hypochromia · peripheral blood · Rodak, Fig. 20-2, PDF p. 317",
+    "archive": {
+      "lookup": "193da0b7e4e7289117f9cfa4719ddb458c679b7ebf701c1ecf58c3e8f6ab57f7",
+      "digest": "f7b35ece93137bf4c0e617ec30e37e87298bafffb3edaa8d553976b9deac080b"
+    }
+  },
+  {
+    "book": "a14ceb122a71c6dbc4af7538360dc426b7031b047f21aca3f39a01fbb0eb5b37",
+    "lessonId": "volume-heme-red-cell-appearance",
+    "section": 1,
+    "page": 339,
+    "x": 316,
+    "y": 61,
+    "width": 240,
+    "height": 159,
+    "label": "Macro-ovalocytes · peripheral blood · Rodak, Fig. 21-6, PDF p. 339",
+    "archive": {
+      "lookup": "f63f202360c09d0ba162221177482f0164c171d0246061510e126dfe2fcac63c",
+      "digest": "0c47aad78c1c4b73aa7f9a51199f5fa820f982efd7ecbcb201f2cebe50ce2ce6"
+    }
+  },
+  {
+    "book": "a14ceb122a71c6dbc4af7538360dc426b7031b047f21aca3f39a01fbb0eb5b37",
+    "lessonId": "volume-heme-red-cell-appearance",
+    "section": 2,
+    "page": 394,
+    "x": 55,
+    "y": 555,
+    "width": 240,
+    "height": 159,
+    "label": "Stomatocytes · blood film · Rodak, Fig. 24-8, PDF p. 394",
+    "archive": {
+      "lookup": "dd53d67508a5c558d42e6bdd756b12601780233a47c2c130ce18cebba024c6ae",
+      "digest": "55e9e289411408eebdbadc8934499473eb61db5417f80ee09271835fd5be119d"
+    },
+    "pointers": [
+      [
+        0.5,
+        0.32
+      ]
+    ]
+  },
+  {
+    "book": "a14ceb122a71c6dbc4af7538360dc426b7031b047f21aca3f39a01fbb0eb5b37",
+    "lessonId": "volume-heme-red-cell-appearance",
+    "section": 3,
+    "page": 389,
+    "x": 79,
+    "y": 62,
+    "width": 194,
+    "height": 194,
+    "label": "Spherocytes · peripheral blood · Rodak, Fig. 24-3, PDF p. 389",
+    "archive": {
+      "lookup": "710f3c69cb09b53f16c6974e1bccadd3bb3f62dfe5c4e72dbcdfcb3465f04887",
+      "digest": "fa1336861a8f669a4c0dfffc6c4f2fbc6bc0fa6f2da0eee6a80a277046c0f736"
+    }
+  },
+  {
+    "book": "b18b1c3b23fcabbb400513fa49c23f1bbe1971d6bcf3f7be5a256c60db93d180",
+    "lessonId": "volume-heme-red-cell-inclusions",
+    "section": 0,
+    "page": 125,
+    "x": 286.91,
+    "y": 100.56,
+    "width": 198.08,
+    "height": 198.07,
+    "label": "Cabot ring · Clinical Hematology Atlas, Fig. 12-4B, PDF p. 125",
+    "archive": {
+      "lookup": "448938552cfdd7107b5c2f86944392efdde5d86fc2b33ff16a72f9c3f5fff309",
+      "digest": "d4e80a4e365582803039655c29c47c9abdc05b4e991879562a42f77dcd819677"
+    }
+  },
+  {
+    "book": "b18b1c3b23fcabbb400513fa49c23f1bbe1971d6bcf3f7be5a256c60db93d180",
+    "lessonId": "volume-heme-red-cell-inclusions",
+    "section": 0,
+    "page": 123,
+    "x": 286.91,
+    "y": 96.54,
+    "width": 198.08,
+    "height": 198.07,
+    "label": "Basophilic stippling · Clinical Hematology Atlas, Fig. 12-2B, PDF p. 123",
+    "archive": {
+      "lookup": "4179f702751679997bca8f9d27fa0106f01133b7125ea0b194a1a2697fb52109",
+      "digest": "85b1b5f01aa97dd099e778d16e516bbf61c95380b9330ebc9a04ec141087a478"
+    }
+  },
+  {
+    "book": "a14ceb122a71c6dbc4af7538360dc426b7031b047f21aca3f39a01fbb0eb5b37",
+    "lessonId": "volume-heme-red-cell-inclusions",
+    "section": 0,
+    "page": 483,
+    "x": 57,
+    "y": 540,
+    "width": 237,
+    "height": 151,
+    "label": "Hemoglobin H inclusions · blood film · Rodak, Fig. 28-7, PDF p. 483",
+    "archive": {
+      "lookup": "eeebb2e6c4ffc9c33c5cb1b05e82fa5c0315d7d2f244345eaefc6ed0b90e0264",
+      "digest": "2f50a697226f1b899f901d4afc023e5a4314d0b7f34ee95727f71c6e5da110e5"
+    }
+  },
+  {
+    "book": "b18b1c3b23fcabbb400513fa49c23f1bbe1971d6bcf3f7be5a256c60db93d180",
+    "lessonId": "volume-heme-red-cell-inclusions",
+    "section": 1,
+    "page": 124,
+    "x": 62.75,
+    "y": 116.76,
+    "width": 183.68,
+    "height": 183.67,
+    "label": "Pappenheimer bodies · Clinical Hematology Atlas, Fig. 12-3A, PDF p. 124",
+    "archive": {
+      "lookup": "05fc63150047d7d000002a6e46fc4e61058896e8f3ec9c1acb64fdc30dc01287",
+      "digest": "18b395fade06fa5cfd0dcdb35732a839b7ee22fb4ad9ea287bc77e6fd9b1077a"
+    }
+  },
+  {
+    "book": "b18b1c3b23fcabbb400513fa49c23f1bbe1971d6bcf3f7be5a256c60db93d180",
+    "lessonId": "volume-heme-red-cell-inclusions",
+    "section": 1,
+    "page": 124,
+    "x": 62.21,
+    "y": 345.12,
+    "width": 183.68,
+    "height": 183.67,
+    "label": "Siderotic granules on iron stain · Clinical Hematology Atlas, Fig. 12-3C, PDF p. 124",
+    "archive": {
+      "lookup": "10857a9ceee8c32ed1f13b443bc7494883cf9e12ac6d91746674f1016579ea4d",
+      "digest": "d256c205fc83b6edadb897cc0be84fdffd1beba45f93e34313fcfa94b15e268e"
+    }
+  },
+  {
+    "book": "a14ceb122a71c6dbc4af7538360dc426b7031b047f21aca3f39a01fbb0eb5b37",
+    "lessonId": "volume-heme-red-cell-inclusions",
+    "section": 2,
+    "page": 391,
+    "x": 55,
+    "y": 536,
+    "width": 240,
+    "height": 167,
+    "label": "Howell-Jolly bodies and spherocytes · peripheral blood · Rodak, Fig. 24-5, PDF p. 391",
+    "archive": {
+      "lookup": "dc1475d416e187f44f260abdd981c17229848f155e9d89dc2588cd72d51bc3f7",
+      "digest": "22ebf8f46f53d08aab9ff6ff684f1bc58bd445eccc9ca89c32cc99ffcf592b13"
+    }
+  },
+  {
+    "book": "a14ceb122a71c6dbc4af7538360dc426b7031b047f21aca3f39a01fbb0eb5b37",
+    "lessonId": "volume-heme-red-cell-inclusions",
+    "section": 3,
+    "page": 99,
+    "x": 125,
+    "y": 331,
+    "width": 362,
+    "height": 386,
+    "label": "Splenic architecture · spleen diagram · Rodak, Fig. 7-8, PDF p. 99",
+    "archive": {
+      "lookup": "6b30c053d407e44431913ca2e9ea4343ca0a284e5df57d72ee17ce445e218c3c",
+      "digest": "ba4db353f2ff435ad0e58c3c1b48750605261a0459d2de8cdbe7900837fece38"
+    }
+  },
+  {
+    "book": "a14ceb122a71c6dbc4af7538360dc426b7031b047f21aca3f39a01fbb0eb5b37",
+    "lessonId": "volume-heme-red-cell-inclusions",
+    "section": 3,
+    "page": 100,
+    "x": 55,
+    "y": 61,
+    "width": 241,
+    "height": 190,
+    "label": "Splenic sinus · spleen scanning electron micrograph · Rodak, Fig. 7-9, PDF p. 100",
+    "archive": {
+      "lookup": "c999b91a8f5d1d6500c1e7b25cd021e8961e5345af48f400fbdb9e86fb5cc549",
+      "digest": "0ed98c999484d17ce8cfe6d4d5cf4c6ced4bb4665ca13e9c094bbd4d05661eab"
+    }
+  },
+  {
+    "book": "a14ceb122a71c6dbc4af7538360dc426b7031b047f21aca3f39a01fbb0eb5b37",
+    "lessonId": "volume-visual-cellularity",
+    "section": 0,
+    "page": 281,
+    "x": 55,
+    "y": 61,
+    "width": 241,
+    "height": 161,
+    "label": "Normal cellularity · marrow core · Rodak, Fig. 17-16A, PDF p. 281",
+    "archive": {
+      "lookup": "3bd364e74afe7135f29c1b3c248f4c32c272f0a02afde2042dc04172cec6227b",
+      "digest": "f5475820987a1c99dd7459d7b21d9a90ea84863de1ba24ad55878c2a843fc916"
+    }
+  },
+  {
+    "book": "a14ceb122a71c6dbc4af7538360dc426b7031b047f21aca3f39a01fbb0eb5b37",
+    "lessonId": "volume-visual-cellularity",
+    "section": 1,
+    "page": 281,
+    "x": 55,
+    "y": 229,
+    "width": 241,
+    "height": 161,
+    "label": "Hypocellular marrow · marrow core · Rodak, Fig. 17-16B, PDF p. 281",
+    "archive": {
+      "lookup": "eae7dd3de32c98bf6ba2a890908c12aa8da9e70e1eb5809ed2c63a97b75e3a76",
+      "digest": "d17359e0bf8bb3c240bbb9adf83df00db178df96d39ad93c6228386ccdc1d950"
+    }
+  },
+  {
+    "book": "a14ceb122a71c6dbc4af7538360dc426b7031b047f21aca3f39a01fbb0eb5b37",
+    "lessonId": "volume-visual-cellularity",
+    "section": 1,
+    "page": 281,
+    "x": 55,
+    "y": 397,
+    "width": 241,
+    "height": 161,
+    "label": "Hypercellular marrow · marrow core · Rodak, Fig. 17-16C, PDF p. 281",
+    "archive": {
+      "lookup": "82e40e1226f0a1c61b0dfe496c420e74ce45d63a5653fdcb92a9eaedce1f0870",
+      "digest": "3ddc123fe7034b60b09cc3d1e83f5cfc4ceb456281f7e072f19cb919e8def162"
+    }
+  },
+  {
+    "book": "a14ceb122a71c6dbc4af7538360dc426b7031b047f21aca3f39a01fbb0eb5b37",
+    "lessonId": "volume-visual-cellularity",
+    "section": 2,
+    "page": 353,
+    "x": 55,
+    "y": 61,
+    "width": 241,
+    "height": 159,
+    "label": "Normal marrow · marrow section · Rodak, Fig. 22-2A, PDF p. 353",
+    "archive": {
+      "lookup": "2c72851ae9dbde7fda3c1107dd0677d44369ce409c6c0c87277e81390a41d5da",
+      "digest": "0c081b8b4d2523420b879ac88ad06214ab0a58a0194fb9e4ca2fef0d8fa70dca"
+    }
+  },
+  {
+    "book": "a14ceb122a71c6dbc4af7538360dc426b7031b047f21aca3f39a01fbb0eb5b37",
+    "lessonId": "volume-visual-cellularity",
+    "section": 2,
+    "page": 353,
+    "x": 55,
+    "y": 226,
+    "width": 241,
+    "height": 158,
+    "label": "Hypoplastic marrow · marrow section · Rodak, Fig. 22-2B, PDF p. 353",
+    "archive": {
+      "lookup": "ad2114e873a5e9fec5424ddc370bfce2ef4c2f5fb498b8aa04e036cf61fcadaf",
+      "digest": "eff112d107029740d99a1ba78ea16c6fd6e2f3e07ac2d1310a4511ed7672eafb"
+    }
+  },
+  {
+    "book": "a14ceb122a71c6dbc4af7538360dc426b7031b047f21aca3f39a01fbb0eb5b37",
+    "lessonId": "volume-visual-cellularity",
+    "section": 3,
+    "page": 565,
+    "x": 332,
+    "y": 62,
+    "width": 224,
+    "height": 178,
+    "label": "Normal marrow cell diversity · bone marrow · Rodak, Fig. 32-5A, PDF p. 565",
+    "archive": {
+      "lookup": "8361277e4d986dede0e4a17ed981ee12e5fde2f8463384e258588644250eac53",
+      "digest": "9e6ec5c09ca82d0fc9acc645294bed731260390ab4096234dd13f537d19923d8"
+    }
+  },
+  {
+    "book": "a14ceb122a71c6dbc4af7538360dc426b7031b047f21aca3f39a01fbb0eb5b37",
+    "lessonId": "volume-visual-cellularity",
+    "section": 3,
+    "page": 278,
+    "x": 316,
+    "y": 61,
+    "width": 241,
+    "height": 161,
+    "label": "Osteoblast cluster · marrow aspirate · Rodak, Fig. 17-12, PDF p. 278",
+    "archive": {
+      "lookup": "3efd6d725a6a39ace3b60d2eb4b522538ddf14b0cbac996ce498141948e02a9c",
+      "digest": "76059e83690a201cdba55622ac86379197baa151ed2f55f2562c764a4e8ce7c6"
+    }
+  },
+  {
+    "book": "b18b1c3b23fcabbb400513fa49c23f1bbe1971d6bcf3f7be5a256c60db93d180",
+    "lessonId": "volume-visual-clusters",
+    "section": 0,
+    "page": 119,
+    "x": 294.89,
+    "y": 114.84,
+    "width": 182.24,
+    "height": 182.17,
+    "label": "Rouleaux at 1000× · Clinical Hematology Atlas, Fig. 11-12B, PDF p. 119",
+    "archive": {
+      "lookup": "2893e332be977ce60666309c8e66c979ae2e6a301b94c0451c7b3ba4ff254aec",
+      "digest": "770514b78d4ef272d8554eeef8113ce32f920edf75474182b785699e01fc8785"
+    }
+  },
+  {
+    "book": "5c15b6ae4978f177e45929d1cbf2a54f4971073ccd99136549af3be368c2da94",
+    "lessonId": "volume-visual-clusters",
+    "section": 1,
+    "page": 160,
+    "x": 53.99,
+    "y": 532.28,
+    "width": 246.02,
+    "height": 196.64,
+    "label": "Red cell stacks in rouleaux · Harmening, Fig. 6-15, PDF p. 160",
+    "archive": {
+      "lookup": "0c4a2a00ed816a3eb252741b25dcb07b1e847e1e6f0e8dc04b69264c86be3722",
+      "digest": "37e09d8995f923dbbc348d6941dbc2224024d278cbd5c76f60e80a3577d3f087"
+    }
+  },
+  {
+    "book": "a14ceb122a71c6dbc4af7538360dc426b7031b047f21aca3f39a01fbb0eb5b37",
+    "lessonId": "volume-visual-clusters",
+    "section": 2,
+    "page": 435,
+    "x": 318,
+    "y": 545,
+    "width": 237,
+    "height": 168,
+    "label": "Red cell agglutination · peripheral blood · Rodak, Fig. 26-5, PDF p. 435",
+    "archive": {
+      "lookup": "ea1b2907e5b758152ad1b946808fc81d6e4efb994a7c050b34a26224b1e63085",
+      "digest": "c6590a4179aa209fc42b19bd563154f529f19f0052daf1617d22c1be7b9e2a25"
+    }
+  },
+  {
+    "book": "b18b1c3b23fcabbb400513fa49c23f1bbe1971d6bcf3f7be5a256c60db93d180",
+    "lessonId": "volume-visual-clusters",
+    "section": 3,
+    "page": 120,
+    "x": 278.27,
+    "y": 99.84,
+    "width": 182.18,
+    "height": 182.17,
+    "label": "Red cell autoagglutination at 1000× · Clinical Hematology Atlas, Fig. 11-12D, PDF p. 120",
+    "archive": {
+      "lookup": "0d4fe5a91a82d8a53556bc74a07ed9fc4e81e524ef5199fe52f59faf096e3432",
+      "digest": "4b9462bdf34a0f1b590544b0d683e00d97842dd1422b7b97e87efb7dd0ad7905"
+    }
+  },
+  {
+    "book": "a14ceb122a71c6dbc4af7538360dc426b7031b047f21aca3f39a01fbb0eb5b37",
+    "lessonId": "volume-visual-contours",
+    "section": 0,
+    "page": 392,
+    "x": 339,
+    "y": 509,
+    "width": 195,
+    "height": 194,
+    "label": "Elliptocytes · blood film · Rodak, Fig. 24-6, PDF p. 392",
+    "archive": {
+      "lookup": "b81330ba135fec212aaadf6517e6743feb6d1c2ee519389cab62647819c7782c",
+      "digest": "97a715709578098219867831aa6feeb60d0d2b80d13783663c1c32708d1aaad0"
+    },
+    "pointers": [
+      [
+        0.53,
+        0.38
+      ]
+    ]
+  },
+  {
+    "book": "a14ceb122a71c6dbc4af7538360dc426b7031b047f21aca3f39a01fbb0eb5b37",
+    "lessonId": "volume-visual-contours",
+    "section": 0,
+    "page": 395,
+    "x": 78,
+    "y": 61,
+    "width": 194,
+    "height": 195,
+    "label": "Acanthocytes · peripheral blood · Rodak, Fig. 24-9, PDF p. 395",
+    "archive": {
+      "lookup": "645dbf8fcd0bd993889e189dbcab64e0e78e70f106e96fb4ff860fb987935507",
+      "digest": "c28b9305e2a50dd3fc084f2b95710dc3bc341216684b147ef1141f2aefa1ea62"
+    }
+  },
+  {
+    "book": "a14ceb122a71c6dbc4af7538360dc426b7031b047f21aca3f39a01fbb0eb5b37",
+    "lessonId": "volume-visual-contours",
+    "section": 1,
+    "page": 416,
+    "x": 56,
+    "y": 556,
+    "width": 241,
+    "height": 158,
+    "label": "Fragmented erythrocytes · peripheral blood · Rodak, Fig. 25-4, PDF p. 416",
+    "archive": {
+      "lookup": "a5547d76b119e1a15c5e338cd641d676c7fb0144dc7cebb6c06923a9e523d799",
+      "digest": "c143d1557228e1a2deed761182f4b697d4e930331a1324930cb3ab9a051cd05f"
+    }
+  },
+  {
+    "book": "a14ceb122a71c6dbc4af7538360dc426b7031b047f21aca3f39a01fbb0eb5b37",
+    "lessonId": "volume-visual-contours",
+    "section": 1,
+    "page": 746,
+    "x": 103,
+    "y": 176,
+    "width": 161,
+    "height": 177,
+    "label": "Schistocytes · blood film · Rodak, Fig. 40-8A, PDF p. 746",
+    "archive": {
+      "lookup": "ab934a10c3ff84140ff5f7f8c7fb971683fe3ff2ad43b6c35efd0d0fee5eace7",
+      "digest": "3bfc9d7a8fb1f8178a4a73cdfad9f51e33492381085c96364a4d4ded917ae1b9"
+    }
+  },
+  {
+    "book": "a14ceb122a71c6dbc4af7538360dc426b7031b047f21aca3f39a01fbb0eb5b37",
+    "lessonId": "volume-visual-contours",
+    "section": 2,
+    "page": 453,
+    "x": 86,
+    "y": 547,
+    "width": 216,
+    "height": 156,
+    "label": "Sickle cells · peripheral blood · Rodak, Fig. 27-5A, PDF p. 453",
+    "archive": {
+      "lookup": "d1792a04c438fcfdf79c4477902a7fec755193f956ca5789fda1e9aa98e4d167",
+      "digest": "f96e780a6e58f4b585c3ab7acdc45af5b97161ecde8d86a79a0391a644f61af5"
+    },
+    "pointers": [
+      [
+        0.37,
+        0.54
+      ]
+    ]
+  },
+  {
+    "book": "a14ceb122a71c6dbc4af7538360dc426b7031b047f21aca3f39a01fbb0eb5b37",
+    "lessonId": "volume-visual-contours",
+    "section": 2,
+    "page": 459,
+    "x": 318,
+    "y": 61,
+    "width": 237,
+    "height": 156,
+    "label": "Target cells · blood film · Rodak, Fig. 27-11, PDF p. 459",
+    "archive": {
+      "lookup": "5b4dea9a4a586b8c5c9779825719f3c82c7206d33eb4454a216c81744da6e153",
+      "digest": "474a75fa2ca57de9b70a8b701e21493710be6d49d0f49ea33efa735156d22c5d"
+    }
+  },
+  {
+    "book": "a14ceb122a71c6dbc4af7538360dc426b7031b047f21aca3f39a01fbb0eb5b37",
+    "lessonId": "volume-visual-contours",
+    "section": 3,
+    "page": 458,
+    "x": 318,
+    "y": 61,
+    "width": 237,
+    "height": 156,
+    "label": "Hemoglobin C crystal · peripheral blood · Rodak, Fig. 27-10, PDF p. 458",
+    "archive": {
+      "lookup": "8265960bcd18c89394538f4ed7c58391c58f5b761d6770d6ea63369558f32c67",
+      "digest": "fd793a800bf366edcd660dbe3329ae6b41408fe22357b19e4bb4362109e8dce2"
+    }
+  },
+  {
+    "book": "a14ceb122a71c6dbc4af7538360dc426b7031b047f21aca3f39a01fbb0eb5b37",
+    "lessonId": "volume-visual-contours",
+    "section": 3,
+    "page": 460,
+    "x": 85,
+    "y": 557,
+    "width": 217,
+    "height": 157,
+    "label": "Hemoglobin SC crystals · peripheral blood · Rodak, Fig. 27-12A, PDF p. 460",
+    "archive": {
+      "lookup": "26de8216bae14a137b895218c3995cde4642db2a8cac3b822029fd24f8e1b41f",
+      "digest": "2422bac314c759f1220f2200741364c3357e0663cbb2517950626f19b3b86252"
+    }
+  },
+  {
+    "book": "a14ceb122a71c6dbc4af7538360dc426b7031b047f21aca3f39a01fbb0eb5b37",
+    "lessonId": "volume-visual-erythroid",
+    "section": 0,
+    "page": 117,
+    "x": 151,
+    "y": 64,
+    "width": 151,
+    "height": 166,
+    "label": "Pronormoblast · bone marrow · Rodak, Fig. 8-4A, PDF p. 117",
+    "archive": {
+      "lookup": "2fd635a198509a66f98f47d95aa339f0e9661ca0cae6cb408329676e7d9fb18f",
+      "digest": "4fd52896170148675bfeb028736e7b2d0d2ac5c67d68ba6cbb7834aa0e3575a6"
+    },
+    "pointers": [
+      [
+        0.43,
+        0.54
+      ]
+    ]
+  },
+  {
+    "book": "a14ceb122a71c6dbc4af7538360dc426b7031b047f21aca3f39a01fbb0eb5b37",
+    "lessonId": "volume-visual-erythroid",
+    "section": 0,
+    "page": 117,
+    "x": 155,
+    "y": 291,
+    "width": 150,
+    "height": 166,
+    "label": "Basophilic normoblast · bone marrow · Rodak, Fig. 8-5A, PDF p. 117",
+    "archive": {
+      "lookup": "69c3f805b74be19a419daf6423a9d7d86bbac806579455bfe24d61549c39d9fa",
+      "digest": "9510add30882acee6f3782d0e7329e2277a54c508d1a77ad2d769fb0c523ab1c"
+    },
+    "pointers": [
+      [
+        0.46,
+        0.48
+      ]
+    ]
+  },
+  {
+    "book": "a14ceb122a71c6dbc4af7538360dc426b7031b047f21aca3f39a01fbb0eb5b37",
+    "lessonId": "volume-visual-erythroid",
+    "section": 1,
+    "page": 118,
+    "x": 154,
+    "y": 64,
+    "width": 151,
+    "height": 166,
+    "label": "Polychromatic normoblast · bone marrow · Rodak, Fig. 8-6A, PDF p. 118",
+    "archive": {
+      "lookup": "d43d2c441899c269dfbee9b52accd61d85ea538ea1079c37a2f301bb953ce436",
+      "digest": "c78619aa60d88f9d2d3822ee456b282ae3af03011fb796bd868079d3f6ca0fa1"
+    },
+    "pointers": [
+      [
+        0.64,
+        0.47
+      ]
+    ]
+  },
+  {
+    "book": "a14ceb122a71c6dbc4af7538360dc426b7031b047f21aca3f39a01fbb0eb5b37",
+    "lessonId": "volume-visual-erythroid",
+    "section": 1,
+    "page": 118,
+    "x": 153,
+    "y": 545,
+    "width": 150,
+    "height": 168,
+    "label": "Orthochromic normoblast · bone marrow · Rodak, Fig. 8-7A, PDF p. 118",
+    "archive": {
+      "lookup": "2ea3f0801b9c886a24780d6e6d90d3c68d042ae39e8c65f8a2099420c067ff2b",
+      "digest": "821ad6b99f8121fbc3e37b95a9a3fdcbe0b1ff162d4470e6e6d5bbe21651924f"
+    },
+    "pointers": [
+      [
+        0.41,
+        0.35
+      ]
+    ]
+  },
+  {
+    "book": "a14ceb122a71c6dbc4af7538360dc426b7031b047f21aca3f39a01fbb0eb5b37",
+    "lessonId": "volume-visual-erythroid",
+    "section": 2,
+    "page": 119,
+    "x": 148,
+    "y": 547,
+    "width": 158,
+    "height": 166,
+    "label": "Polychromatic erythrocyte · peripheral blood · Rodak, Fig. 8-8A, PDF p. 119",
+    "archive": {
+      "lookup": "3e5d96d1371d773bad06224726d416eadf37f3fe43742c6626c1082045840563",
+      "digest": "658c1938bf232982c8c142be7e48c2f6de7fcf75b42db6894a9473b2b32b4ab9"
+    }
+  },
+  {
+    "book": "a14ceb122a71c6dbc4af7538360dc426b7031b047f21aca3f39a01fbb0eb5b37",
+    "lessonId": "volume-visual-erythroid",
+    "section": 3,
+    "page": 848,
+    "x": 55,
+    "y": 535,
+    "width": 240,
+    "height": 167,
+    "label": "Nucleated red cell · newborn peripheral blood · Rodak, Fig. 45-1, PDF p. 848",
+    "archive": {
+      "lookup": "06672e5d59b2e48b1b4a2be2d4b6506c1a9b206f5e45f6f997538ce3feb2c810",
+      "digest": "76b3009d32baab0bb02f3eab918ccac8f8561809736487f939b3f8175e4e4581"
+    },
+    "pointers": [
+      [
+        0.57,
+        0.61
+      ]
+    ]
+  },
+  {
+    "book": "a14ceb122a71c6dbc4af7538360dc426b7031b047f21aca3f39a01fbb0eb5b37",
+    "lessonId": "volume-visual-film",
+    "section": 0,
+    "page": 259,
+    "x": 334,
+    "y": 61,
+    "width": 222,
+    "height": 161,
+    "label": "Representative smear field · peripheral blood · Rodak, Fig. 16-9A, PDF p. 259",
+    "archive": {
+      "lookup": "d06a96629237222084839ba40432e4ee949aa3d6c84bc89ac884102bbce4d30b",
+      "digest": "987b851a5cab7a085a7f89c042e13a37bf560da5a61f9ae3f95ad47001a0a2f7"
+    }
+  },
+  {
+    "book": "a14ceb122a71c6dbc4af7538360dc426b7031b047f21aca3f39a01fbb0eb5b37",
+    "lessonId": "volume-visual-film",
+    "section": 1,
+    "page": 259,
+    "x": 334,
+    "y": 227,
+    "width": 222,
+    "height": 161,
+    "label": "Thin smear field · peripheral blood · Rodak, Fig. 16-9B, PDF p. 259",
+    "archive": {
+      "lookup": "e8d35f419a0c58aa5999f29901792fb8335681f56965daa5b80cf04840cbafdb",
+      "digest": "eb41caa38087b7ce9fbd1aade7f3aa7bee947dc87e1bdeaac0df5fd119d9b679"
+    }
+  },
+  {
+    "book": "a14ceb122a71c6dbc4af7538360dc426b7031b047f21aca3f39a01fbb0eb5b37",
+    "lessonId": "volume-visual-film",
+    "section": 1,
+    "page": 259,
+    "x": 334,
+    "y": 395,
+    "width": 222,
+    "height": 161,
+    "label": "Thick smear field · peripheral blood · Rodak, Fig. 16-9C, PDF p. 259",
+    "archive": {
+      "lookup": "52c5145e114e02335e2ef7c6d7e9461c8b675a3749421f9d18e3c606ff9b5c42",
+      "digest": "fe16283120c454f328b1e82e483cefe04c9a961d2bc53d9c7a16b56823a8f504"
+    }
+  },
+  {
+    "book": "b18b1c3b23fcabbb400513fa49c23f1bbe1971d6bcf3f7be5a256c60db93d180",
+    "lessonId": "volume-visual-film",
+    "section": 2,
+    "page": 227,
+    "x": 196.69,
+    "y": 384.36,
+    "width": 162.54,
+    "height": 163.02,
+    "label": "Red cell drying artifact · Clinical Hematology Atlas, Fig. 22-17, PDF p. 227",
+    "archive": {
+      "lookup": "876d5c1c1d962e0c020ea4db9dfbf2c431fbb2b3ebb203744a02586192dab0b5",
+      "digest": "8b15a316f21e0068c9fa19aaf10112e3339487e95cd9d7061e80a9a5df364f25"
+    }
+  },
+  {
+    "book": "b18b1c3b23fcabbb400513fa49c23f1bbe1971d6bcf3f7be5a256c60db93d180",
+    "lessonId": "volume-visual-film",
+    "section": 2,
+    "page": 227,
+    "x": 79.67,
+    "y": 100.5,
+    "width": 181.52,
+    "height": 181.51,
+    "label": "Stain precipitate · Clinical Hematology Atlas, Fig. 22-16A, PDF p. 227",
+    "archive": {
+      "lookup": "0f0360894d925f35ad117a55d86e2c29745a6bc4ee6d415cebccd770b7a5d85a",
+      "digest": "d59112038350f4c858a5d4eeaa479517345db276ce30973837917243ca9c18c7"
+    }
+  },
+  {
+    "book": "a14ceb122a71c6dbc4af7538360dc426b7031b047f21aca3f39a01fbb0eb5b37",
+    "lessonId": "volume-visual-film",
+    "section": 2,
+    "page": 643,
+    "x": 55,
+    "y": 446,
+    "width": 240,
+    "height": 154,
+    "label": "Smudge cells · peripheral blood · Rodak, Fig. 36-10, PDF p. 643",
+    "archive": {
+      "lookup": "e38ea7b2a83615d81072e93856d00f2b2255a536c827d192fdaf27d0d720ca7c",
+      "digest": "abf7aef32d734c4faf72e99b5b849faeedee427999a0c55ba959af016f3f9ab1"
+    }
+  },
+  {
+    "book": "a14ceb122a71c6dbc4af7538360dc426b7031b047f21aca3f39a01fbb0eb5b37",
+    "lessonId": "volume-visual-film",
+    "section": 3,
+    "page": 253,
+    "x": 316,
+    "y": 566,
+    "width": 241,
+    "height": 159,
+    "label": "Platelet satellitism · peripheral blood · Rodak, Fig. 16-1, PDF p. 253",
+    "archive": {
+      "lookup": "57a10ff472805354e99c56adb5e4617a2d5047a43db43746c4b1f9d21f3b5ad3",
+      "digest": "9cc90bcc16558ea1051e730731b3a9403479b628b0f76fa1e8fda6673675daf9"
+    }
+  },
+  {
+    "book": "879b7c922628fb4ee0ac4118be38a6cd594e5b925e7e8a87b7871f73c913a595",
+    "lessonId": "volume-visual-graphs",
+    "section": 0,
+    "page": 932,
+    "x": 130.32,
+    "y": 363.6,
+    "width": 351.36,
+    "height": 214.56,
+    "label": "The anion gap in lactic acidosis · Bishop, Fig. 16.9, PDF p. 932",
+    "archive": {
+      "lookup": "de0d21954ad339ed80d29e3090f6a15c6288d184d041463ba3bb10cf7ee91fb3",
+      "digest": "3eda494aead77921f173726b6138289af36b2dc1c67f5b511f13791211fb31a4"
+    }
+  },
+  {
+    "book": "879b7c922628fb4ee0ac4118be38a6cd594e5b925e7e8a87b7871f73c913a595",
+    "lessonId": "volume-visual-graphs",
+    "section": 1,
+    "page": 582,
+    "x": 79.2,
+    "y": 72.0,
+    "width": 460.8,
+    "height": 563.04,
+    "label": "Serum protein electrophoresis · Bishop, Fig. 11.8, PDF p. 582",
+    "archive": {
+      "lookup": "8db468369c56cbcd0af2d6794478754ebc2a78e57b533298268cac3f5d2fc73c",
+      "digest": "aa88a1e1792b3092ebdb67c69ac442d82b098f6466630586b3a7b75580d9ce94"
+    }
+  },
+  {
+    "book": "879b7c922628fb4ee0ac4118be38a6cd594e5b925e7e8a87b7871f73c913a595",
+    "lessonId": "volume-visual-graphs",
+    "section": 2,
+    "page": 965,
+    "x": 197.28,
+    "y": 72.0,
+    "width": 217.44,
+    "height": 230.4,
+    "label": "Shifts in hemoglobin oxygen affinity · Bishop, Fig. 17.4, PDF p. 965",
+    "archive": {
+      "lookup": "591a587b78056f3f058a085b1a465d9c2ffed280c03b754659e4eb9e0d8e2df7",
+      "digest": "68674619f30a394b5877f6a3d3fa8ff288faeb5cc9c6565662ff0dd7191909b6"
+    }
+  },
+  {
+    "book": "879b7c922628fb4ee0ac4118be38a6cd594e5b925e7e8a87b7871f73c913a595",
+    "lessonId": "volume-visual-graphs",
+    "section": 3,
+    "page": 914,
+    "x": 88.56,
+    "y": 72.0,
+    "width": 435.6,
+    "height": 268.56,
+    "label": "Calcium balance and parathyroid feedback · Bishop, Fig. 16.5, PDF p. 914",
+    "archive": {
+      "lookup": "33d6aca2387c14ccedeec7bc636a2034a62fec9f871b349182cfaba439516a04",
+      "digest": "1df5f3398d2cdafb9a767c274ba46a2eae577618e953a3b02c9478bd67ff4f62"
+    }
+  },
+  {
+    "book": "879b7c922628fb4ee0ac4118be38a6cd594e5b925e7e8a87b7871f73c913a595",
+    "lessonId": "volume-visual-graphs",
+    "section": 3,
+    "page": 870,
+    "x": 79.2,
+    "y": 420.48,
+    "width": 460.8,
+    "height": 223.92,
+    "label": "Responses to changes in osmolality and blood volume · Bishop, Fig. 16.1, PDF p. 870",
+    "archive": {
+      "lookup": "41a975c371197ed2c87aefdae5020604a619821a473bc46f80258c457c4c263c",
+      "digest": "69769af1e483f52a58717e0d5ea20a5e0de0662ebcf48d80c74387a900156af3"
+    }
+  },
+  {
+    "book": "a14ceb122a71c6dbc4af7538360dc426b7031b047f21aca3f39a01fbb0eb5b37",
+    "lessonId": "volume-visual-lymphoid",
+    "section": 0,
+    "page": 101,
+    "x": 59,
+    "y": 374,
+    "width": 231,
+    "height": 249,
+    "label": "Thymic lobule · thymus diagram · Rodak, Fig. 7-11, PDF p. 101",
+    "archive": {
+      "lookup": "8b34cfe53b8e9f5713725d4e810774ea450d3cc3d42c86f9c0ab658c4b2d9bda",
+      "digest": "c7970ef5f58c15869234ad931f8cc9e9d265bf343e3abc56fe154f2e97cc5176"
+    }
+  },
+  {
+    "book": "a14ceb122a71c6dbc4af7538360dc426b7031b047f21aca3f39a01fbb0eb5b37",
+    "lessonId": "volume-visual-lymphoid",
+    "section": 1,
+    "page": 101,
+    "x": 127,
+    "y": 58,
+    "width": 363,
+    "height": 257,
+    "label": "Normal lymph node · lymph node diagram · Rodak, Fig. 7-10, PDF p. 101",
+    "archive": {
+      "lookup": "e3b6aa43a607d58b264c416d26c86ef4f1edab0025911fed3656565d90bdc56c",
+      "digest": "8d4252b3fb3027665e7d01cf6c85c1a66f2fb51c84bf7375ec8c769240ace9f4"
+    }
+  },
+  {
+    "book": "a14ceb122a71c6dbc4af7538360dc426b7031b047f21aca3f39a01fbb0eb5b37",
+    "lessonId": "volume-visual-lymphoid",
+    "section": 2,
+    "page": 638,
+    "x": 316,
+    "y": 61,
+    "width": 240,
+    "height": 320,
+    "label": "Polarized secondary follicle · lymphoid tissue · Rodak, Fig. 36-4, PDF p. 638",
+    "archive": {
+      "lookup": "7dd183e74a31fcbaaeab4b8bd42b6cf60c552f949601bd2c48d6acca9ba77b76",
+      "digest": "055007bdeba1174949ed004d273c23e17bf0afaeb15713d1d4bc20bae6e57e32"
+    }
+  },
+  {
+    "book": "a14ceb122a71c6dbc4af7538360dc426b7031b047f21aca3f39a01fbb0eb5b37",
+    "lessonId": "volume-visual-lymphoid",
+    "section": 3,
+    "page": 639,
+    "x": 316,
+    "y": 523,
+    "width": 240,
+    "height": 191,
+    "label": "Reactive follicular hyperplasia · lymph node · Rodak, Fig. 36-5, PDF p. 639",
+    "archive": {
+      "lookup": "358cd4465f7adcf2deaca8ccccc1e76ff81eb195316f3f2dbe921394a340aca1",
+      "digest": "f36f459424fb1586d1d26844c1f8ae3959e90aa314bf3b1a45161541c73fdc8f"
+    }
+  },
+  {
+    "book": "a14ceb122a71c6dbc4af7538360dc426b7031b047f21aca3f39a01fbb0eb5b37",
+    "lessonId": "volume-visual-neutrophils",
+    "section": 0,
+    "page": 493,
+    "x": 339,
+    "y": 206,
+    "width": 195,
+    "height": 195,
+    "label": "Pelger-Huët morphology · Rodak, Fig. 29-1, PDF p. 493",
+    "archive": {
+      "lookup": "7dc641a67c920cf06bccda40a34daf2503f2737eeac9e5110d10c434869aea4d",
+      "digest": "3a90d387f5e4caaa56bbab9d7faf6df52da6d1fc6a803f77493967794d5a253c"
+    },
+    "pointers": [
+      [
+        0.5,
+        0.42
+      ]
+    ]
+  },
+  {
+    "book": "a14ceb122a71c6dbc4af7538360dc426b7031b047f21aca3f39a01fbb0eb5b37",
+    "lessonId": "volume-visual-neutrophils",
+    "section": 0,
+    "page": 494,
+    "x": 78,
+    "y": 519,
+    "width": 195,
+    "height": 195,
+    "label": "Hypersegmented neutrophil · Rodak, Fig. 29-2, PDF p. 494",
+    "archive": {
+      "lookup": "066e57fb3d475b6a6266a3b2c451d62624b9ab237573b49de09f2eb1d2a20aa4",
+      "digest": "5fbac36960cd5699f670a416e3090d3f770d7db8870c54ab50a28e7ec7ecc48e"
+    },
+    "pointers": [
+      [
+        0.5,
+        0.48
+      ]
+    ]
+  },
+  {
+    "book": "a14ceb122a71c6dbc4af7538360dc426b7031b047f21aca3f39a01fbb0eb5b37",
+    "lessonId": "volume-visual-neutrophils",
+    "section": 1,
+    "page": 506,
+    "x": 65,
+    "y": 515,
+    "width": 218,
+    "height": 163,
+    "label": "Toxic granulation · Rodak, Fig. 29-11, PDF p. 506",
+    "archive": {
+      "lookup": "ce69198bc38603c8056cb7b1b0e8635cc9e32697307c2759da4f556a913ee473",
+      "digest": "ebdb5d791590a4ffd663994ec4763d96f7824ed72bf641c94d06e334159b6316"
+    },
+    "pointers": [
+      [
+        0.41,
+        0.32
+      ],
+      [
+        0.67,
+        0.48
+      ]
+    ]
+  },
+  {
+    "book": "a14ceb122a71c6dbc4af7538360dc426b7031b047f21aca3f39a01fbb0eb5b37",
+    "lessonId": "volume-visual-neutrophils",
+    "section": 1,
+    "page": 494,
+    "x": 316,
+    "y": 533,
+    "width": 240,
+    "height": 159,
+    "label": "Alder-Reilly granulation · Rodak, Fig. 29-3, PDF p. 494",
+    "archive": {
+      "lookup": "801bd4680805f239aea233bf54f93bd8c1b0ccc429c751bde98d2925dc2f9516",
+      "digest": "16fe6083af85255e7b8011bbbc23e8cb475f503f7490963b627979759f8d3e46"
+    }
+  },
+  {
+    "book": "a14ceb122a71c6dbc4af7538360dc426b7031b047f21aca3f39a01fbb0eb5b37",
+    "lessonId": "volume-visual-neutrophils",
+    "section": 2,
+    "page": 495,
+    "x": 73,
+    "y": 183,
+    "width": 221,
+    "height": 168,
+    "label": "Giant granules in neutrophil · Rodak, Fig. 29-4A, PDF p. 495",
+    "archive": {
+      "lookup": "9c2448091e0d40a766b0b7049d5cb2dd3d15726a41cca4db08379ea83ce3555a",
+      "digest": "f4274ce89e6e4adffa48f361a95ab74e0738dc50737b5a9dda355057ad4895ba"
+    }
+  },
+  {
+    "book": "a14ceb122a71c6dbc4af7538360dc426b7031b047f21aca3f39a01fbb0eb5b37",
+    "lessonId": "volume-visual-neutrophils",
+    "section": 2,
+    "page": 507,
+    "x": 85,
+    "y": 546,
+    "width": 217,
+    "height": 168,
+    "label": "Cytoplasmic vacuoles · Rodak, Fig. 29-13A, PDF p. 507",
+    "archive": {
+      "lookup": "cb83f94df5f68a21e028b6e386a5a321d5b609bcdb343c40facebcd2b5318739",
+      "digest": "a63eb6708cc26a6f6bae5834e280a85aa6ba36fc612b8517ef3c08b331a5dbe0"
+    },
+    "pointers": [
+      [
+        0.43,
+        0.32
+      ]
+    ]
+  },
+  {
+    "book": "a14ceb122a71c6dbc4af7538360dc426b7031b047f21aca3f39a01fbb0eb5b37",
+    "lessonId": "volume-visual-neutrophils",
+    "section": 3,
+    "page": 507,
+    "x": 125,
+    "y": 352,
+    "width": 145,
+    "height": 142,
+    "label": "Döhle body · Rodak, Fig. 29-12, PDF p. 507",
+    "archive": {
+      "lookup": "6e0c541470cfd8f334bb2da1cc66da73115bcb84d907ae2ebcd5a3d17524f225",
+      "digest": "72be70c49d538f5af003c1bb48ae2e69790143d082e2a73f3118fecc34f23d62"
+    }
+  },
+  {
+    "book": "a14ceb122a71c6dbc4af7538360dc426b7031b047f21aca3f39a01fbb0eb5b37",
+    "lessonId": "volume-visual-neutrophils",
+    "section": 3,
+    "page": 495,
+    "x": 318,
+    "y": 535,
+    "width": 237,
+    "height": 168,
+    "label": "Neutrophil inclusion and giant platelet · Rodak, Fig. 29-5, PDF p. 495",
+    "archive": {
+      "lookup": "7f7710f591985d3cde1fbbea4d4155da56c464a0aa589e144b3b0945792a6632",
+      "digest": "2742ecab0f85fae8f0292ea560f7f5a19b965a8f8050c2ef96a631cb0e827ff4"
+    }
+  },
+  {
+    "book": "a14ceb122a71c6dbc4af7538360dc426b7031b047f21aca3f39a01fbb0eb5b37",
+    "lessonId": "volume-visual-patterns",
+    "section": 0,
+    "page": 647,
+    "x": 55,
+    "y": 512,
+    "width": 240,
+    "height": 190,
+    "label": "Follicular lymphoma architecture · lymphoid tissue · Rodak, Fig. 36-16, PDF p. 647",
+    "archive": {
+      "lookup": "38861b59f600c390d802aad8d61f52418a071c6b35560ec6148ae9b18cc13e23",
+      "digest": "99b7f44530e2187eeda1ca935301cf00bf992f130568a26830cfcaa7b8a9169f"
+    }
+  },
+  {
+    "book": "a14ceb122a71c6dbc4af7538360dc426b7031b047f21aca3f39a01fbb0eb5b37",
+    "lessonId": "volume-visual-patterns",
+    "section": 0,
+    "page": 644,
+    "x": 74,
+    "y": 314,
+    "width": 221,
+    "height": 178,
+    "label": "Diffuse small lymphocyte proliferation · lymph node · Rodak, Fig. 36-12A, PDF p. 644",
+    "archive": {
+      "lookup": "3e268a317c4a6063db296f2915c1574eb0242d85bac58339c0983a7b52db54df",
+      "digest": "8932866086a09faa5c1bfaded2ab97d6a12a2c8b686ddbd9f265d82d29dfc367"
+    }
+  },
+  {
+    "book": "a14ceb122a71c6dbc4af7538360dc426b7031b047f21aca3f39a01fbb0eb5b37",
+    "lessonId": "volume-visual-patterns",
+    "section": 1,
+    "page": 644,
+    "x": 74,
+    "y": 502,
+    "width": 221,
+    "height": 179,
+    "label": "Proliferation center · lymph node · Rodak, Fig. 36-12B, PDF p. 644",
+    "archive": {
+      "lookup": "714d18f97b204bfee7a2f63b9b221f622a706616f7ee2c64ab402336dfe15c24",
+      "digest": "cf9e9c9f453659495ed51905d271e2820598f44f31eeca55853b64e957cd4bfb"
+    }
+  },
+  {
+    "book": "a14ceb122a71c6dbc4af7538360dc426b7031b047f21aca3f39a01fbb0eb5b37",
+    "lessonId": "volume-visual-patterns",
+    "section": 1,
+    "page": 650,
+    "x": 333,
+    "y": 325,
+    "width": 223,
+    "height": 179,
+    "label": "Starry sky pattern · lymphoid tissue · Rodak, Fig. 36-20A, PDF p. 650",
+    "archive": {
+      "lookup": "f3ec5100d0aab6798650b4fdff2c23d9fcd86690c49602b4d95a451f9ef1b55e",
+      "digest": "429be7b4632910c76c13d7f25c451b9a1d79ea159ea589372d0f5e1518d7c713"
+    }
+  },
+  {
+    "book": "a14ceb122a71c6dbc4af7538360dc426b7031b047f21aca3f39a01fbb0eb5b37",
+    "lessonId": "volume-visual-patterns",
+    "section": 2,
+    "page": 648,
+    "x": 72,
+    "y": 61,
+    "width": 223,
+    "height": 181,
+    "label": "Lymphoid infiltrate · MALT lymphoma tissue · Rodak, Fig. 36-17A, PDF p. 648",
+    "archive": {
+      "lookup": "559ca3a176b916a294ca0f2ecaa9a12e8570335b169ce664dd94a228e5f444ff",
+      "digest": "60be007e93ada635a57457ec47d2505288c536dfb0bdcea221ce4ba7be5eef12"
+    }
+  },
+  {
+    "book": "a14ceb122a71c6dbc4af7538360dc426b7031b047f21aca3f39a01fbb0eb5b37",
+    "lessonId": "volume-visual-patterns",
+    "section": 2,
+    "page": 648,
+    "x": 72,
+    "y": 249,
+    "width": 223,
+    "height": 179,
+    "label": "Lymphoepithelial lesion · MALT lymphoma tissue · Rodak, Fig. 36-17B, PDF p. 648",
+    "archive": {
+      "lookup": "214213b3a7395c6da4b4aeca19ffa61cad177dd6bdc85d6bcd21c7bb8c94d63a",
+      "digest": "d68d3c569cbeadfafe0d9bac1ae9ec7f4d42e1b5fd8561ed7b4b45dfcce31854"
+    }
+  },
+  {
+    "book": "a14ceb122a71c6dbc4af7538360dc426b7031b047f21aca3f39a01fbb0eb5b37",
+    "lessonId": "volume-visual-patterns",
+    "section": 3,
+    "page": 655,
+    "x": 81,
+    "y": 61,
+    "width": 220,
+    "height": 174,
+    "label": "Reed-Sternberg cells · lymphoid tissue · Rodak, Fig. 36-25A, PDF p. 655",
+    "archive": {
+      "lookup": "ad1f48e229282d16214ceb5554bb788a603fcefb8fff4be778c3f13a9114ac66",
+      "digest": "659bfe98e7268fbf6af6f620ca80da8476fc4d75d70cbb1e436f87974d4b2576"
+    }
+  },
+  {
+    "book": "a14ceb122a71c6dbc4af7538360dc426b7031b047f21aca3f39a01fbb0eb5b37",
+    "lessonId": "volume-visual-patterns",
+    "section": 3,
+    "page": 649,
+    "x": 74,
+    "y": 62,
+    "width": 221,
+    "height": 179,
+    "label": "Plasma cell aggregates · marrow biopsy · Rodak, Fig. 36-18A, PDF p. 649",
+    "archive": {
+      "lookup": "d05516d040724ad7cecef485e06bb1fd7431fd6336238e6a8076a1fe38b03032",
+      "digest": "219ed4d99454f14dceba3d3157c09eb0b4f89b53ec6ab548dfdc8c7213e443be"
+    }
+  },
+  {
+    "book": "a14ceb122a71c6dbc4af7538360dc426b7031b047f21aca3f39a01fbb0eb5b37",
+    "lessonId": "volume-visual-platelets",
+    "section": 0,
+    "page": 187,
+    "x": 57,
+    "y": 358,
+    "width": 236,
+    "height": 168,
+    "label": "Megakaryoblast · Rodak, Fig. 13-4, PDF p. 187",
+    "archive": {
+      "lookup": "2398166a5ea3c535a6184f46732cfc50a8299c5be97c59c8ffdcb8f1d7d97649",
+      "digest": "7379cfdc4573ad53bc974fcb806d1cbd3b45774ed9b213a7738a6101103d018b"
+    },
+    "pointers": [
+      [
+        0.46,
+        0.49
+      ]
+    ]
+  },
+  {
+    "book": "a14ceb122a71c6dbc4af7538360dc426b7031b047f21aca3f39a01fbb0eb5b37",
+    "lessonId": "volume-visual-platelets",
+    "section": 1,
+    "page": 187,
+    "x": 316,
+    "y": 283,
+    "width": 241,
+    "height": 161,
+    "label": "Promegakaryocyte · Rodak, Fig. 13-5, PDF p. 187",
+    "archive": {
+      "lookup": "befb8eaa04cd6e85ecc767248516ba9d57ad467e94ef40ff90d64c85eda19b23",
+      "digest": "032fd64151d463974a3120fc29966b7f697b724ce30a25ecdf24b3ba02e9c5d9"
+    },
+    "pointers": [
+      [
+        0.27,
+        0.44
+      ]
+    ]
+  },
+  {
+    "book": "a14ceb122a71c6dbc4af7538360dc426b7031b047f21aca3f39a01fbb0eb5b37",
+    "lessonId": "volume-visual-platelets",
+    "section": 1,
+    "page": 187,
+    "x": 317,
+    "y": 510,
+    "width": 237,
+    "height": 177,
+    "label": "Megakaryocyte · Rodak, Fig. 13-6, PDF p. 187",
+    "archive": {
+      "lookup": "7705c1594f6b347a693fa0c1fb12d83ebd7a226e830a51a511d4447b04a32fd3",
+      "digest": "8b2d66df56feea54f104502fb1a5066d1f003ecae48a2ca9a8ab0fc5df99a62b"
+    },
+    "pointers": [
+      [
+        0.47,
+        0.45
+      ]
+    ]
+  },
+  {
+    "book": "a14ceb122a71c6dbc4af7538360dc426b7031b047f21aca3f39a01fbb0eb5b37",
+    "lessonId": "volume-visual-platelets",
+    "section": 2,
+    "page": 190,
+    "x": 100,
+    "y": 530,
+    "width": 125,
+    "height": 119,
+    "label": "Large stress platelet · Rodak, Fig. 13-9, PDF p. 190",
+    "archive": {
+      "lookup": "96e5c91f956b977edaa47a3eb2b364b3f58af6d9b64a2e3eb6a55257b8ef8be3",
+      "digest": "b10b8bba16d4c4083289560475be30b7ab94b575918d2dfaa13a79c3240a581a"
+    },
+    "pointers": [
+      [
+        0.37,
+        0.65
+      ],
+      [
+        0.73,
+        0.4
+      ]
+    ]
+  },
+  {
+    "book": "a14ceb122a71c6dbc4af7538360dc426b7031b047f21aca3f39a01fbb0eb5b37",
+    "lessonId": "volume-visual-platelets",
+    "section": 3,
+    "page": 734,
+    "x": 77,
+    "y": 61,
+    "width": 196,
+    "height": 195,
+    "label": "Giant platelets with neutrophil inclusion · peripheral blood · Rodak, Fig. 40-2, PDF p. 734",
+    "archive": {
+      "lookup": "dcaf7148b06d5243ff5dbe77e7c9d9b9e61e56aec0852201a6b058ca1964e0cd",
+      "digest": "dc2dd0d90d8cd11a8eeff2bd7f5ae6b64bc0871dd0c6c717e3f8b2bb643091b0"
+    }
+  },
+  {
+    "book": "b18b1c3b23fcabbb400513fa49c23f1bbe1971d6bcf3f7be5a256c60db93d180",
+    "lessonId": "volume-visual-precursors",
+    "section": 0,
+    "page": 71,
+    "x": 80.39,
+    "y": 97.56,
+    "width": 180.08,
+    "height": 179.89,
+    "label": "Monoblast · Clinical Hematology Atlas, Fig. 6-2A, PDF p. 71",
+    "archive": {
+      "lookup": "af24a347b3166a9be429a1e92b2aa1a7453dd9a4912b2b02a36ed3f035f94f55",
+      "digest": "953cba3d9913cafcb6b682c9ca9dd62caecec275df3c9b7cfc11c75768b09565"
+    },
+    "pointers": [
+      [
+        0.56,
+        0.54
+      ]
+    ]
+  },
+  {
+    "book": "b18b1c3b23fcabbb400513fa49c23f1bbe1971d6bcf3f7be5a256c60db93d180",
+    "lessonId": "volume-visual-precursors",
+    "section": 0,
+    "page": 95,
+    "x": 80.33,
+    "y": 100.56,
+    "width": 180.08,
+    "height": 180.07,
+    "label": "Lymphoblast · Clinical Hematology Atlas, Fig. 9-2A, PDF p. 95",
+    "archive": {
+      "lookup": "e1b05f0de349a6954f52ab7b158bdb4110017a8b80cb62a2bcf14f1ac4d4bfe1",
+      "digest": "04422c3fbaf4b2781df8e2884722d8d430caae9ed3e6c4130d05062538171e77"
+    },
+    "pointers": [
+      [
+        0.4,
+        0.34
+      ]
+    ]
+  },
+  {
+    "book": "a14ceb122a71c6dbc4af7538360dc426b7031b047f21aca3f39a01fbb0eb5b37",
+    "lessonId": "volume-visual-precursors",
+    "section": 1,
+    "page": 631,
+    "x": 158,
+    "y": 90,
+    "width": 136,
+    "height": 143,
+    "label": "Auer rod · bone marrow · Rodak, Fig. 35-15, PDF p. 631",
+    "archive": {
+      "lookup": "acfa0d5a1b02b22d54b6fc33b7170fc1a5c23c0a0a4be5cf791558aa7a34ba7a",
+      "digest": "f75177923366a9563fb9ed6b35ba65e2063ca8e5a8b98e095fc16fd31ab5030a"
+    }
+  },
+  {
+    "book": "a14ceb122a71c6dbc4af7538360dc426b7031b047f21aca3f39a01fbb0eb5b37",
+    "lessonId": "volume-visual-precursors",
+    "section": 1,
+    "page": 568,
+    "x": 324,
+    "y": 62,
+    "width": 210,
+    "height": 166,
+    "label": "Abnormal promyelocytes · Rodak, Fig. 32-9B, PDF p. 568",
+    "archive": {
+      "lookup": "2699ff4f6ab824e0167df8d0b98e6c966a4f44d770e48f543a565c05713ad4ef",
+      "digest": "db4b95050f4152a0063ec12d70e5b7e0f6b07e0d52d021228e073bf58479511b"
+    }
+  },
+  {
+    "book": "a14ceb122a71c6dbc4af7538360dc426b7031b047f21aca3f39a01fbb0eb5b37",
+    "lessonId": "volume-visual-precursors",
+    "section": 2,
+    "page": 583,
+    "x": 333,
+    "y": 61,
+    "width": 223,
+    "height": 159,
+    "label": "Leukocytosis · peripheral blood · Rodak, Fig. 33-3A, PDF p. 583",
+    "archive": {
+      "lookup": "39624581ce1785364a3ecfcc397a30e07737e97da7ef021ea034eff90eb8f7c1",
+      "digest": "25a832347db7bba269db3bc84255a55bc549da629d1863e00e56dccbcd6dab3b"
+    }
+  },
+  {
+    "book": "a14ceb122a71c6dbc4af7538360dc426b7031b047f21aca3f39a01fbb0eb5b37",
+    "lessonId": "volume-visual-precursors",
+    "section": 2,
+    "page": 583,
+    "x": 333,
+    "y": 227,
+    "width": 223,
+    "height": 158,
+    "label": "Segmented neutrophils and myelocytes · peripheral blood · Rodak, Fig. 33-3B, PDF p. 583",
+    "archive": {
+      "lookup": "924bc3efb3bfb1ffdbef3117d8ba81f35249f786445295d77dc7edf7cede3d25",
+      "digest": "9e9ca420b4afacd335916d52e6d8e3b365656277c2a63d1cbc6fa394aa60197c"
+    }
+  },
+  {
+    "book": "a14ceb122a71c6dbc4af7538360dc426b7031b047f21aca3f39a01fbb0eb5b37",
+    "lessonId": "volume-visual-precursors",
+    "section": 2,
+    "page": 583,
+    "x": 333,
+    "y": 392,
+    "width": 223,
+    "height": 158,
+    "label": "Basophils and immature granulocytes · peripheral blood · Rodak, Fig. 33-3C, PDF p. 583",
+    "archive": {
+      "lookup": "7ab70459f1daeea384e72ba68d48b167a21cf128412a3342ac7af6ed01fdff21",
+      "digest": "827efc981b77beb2cdbcc2e3071a81893435de36f9cbbe57e79bc72ce6ad0982"
+    }
+  },
+  {
+    "book": "a14ceb122a71c6dbc4af7538360dc426b7031b047f21aca3f39a01fbb0eb5b37",
+    "lessonId": "volume-visual-precursors",
+    "section": 3,
+    "page": 359,
+    "x": 318,
+    "y": 527,
+    "width": 237,
+    "height": 164,
+    "label": "Leukoerythroblastic picture · blood film · Rodak, Fig. 22-4, PDF p. 359",
+    "archive": {
+      "lookup": "df4a6fef005787f9e7237c640ebd4ac8bbfcf05846a33ee9adb3b568e2beb5a0",
+      "digest": "7bf233b9a58bf62222ff8baa0d4177974c952760dee5e38251856f35c502eef0"
+    }
+  },
+  {
+    "book": "a14ceb122a71c6dbc4af7538360dc426b7031b047f21aca3f39a01fbb0eb5b37",
+    "lessonId": "volume-visual-precursors",
+    "section": 3,
+    "page": 596,
+    "x": 317,
+    "y": 544,
+    "width": 239,
+    "height": 158,
+    "label": "Mixed precursors and giant platelets · peripheral blood · Rodak, Fig. 33-15, PDF p. 596",
+    "archive": {
+      "lookup": "3fced737d624d25df71e429e046f8d14badc816e239c4906a17da518a2256536",
+      "digest": "09726bc4974afaaafe244c5196a9fb532e193715caeba0c9694ca7f613058bf5"
+    }
+  },
+  {
+    "book": "a14ceb122a71c6dbc4af7538360dc426b7031b047f21aca3f39a01fbb0eb5b37",
+    "lessonId": "volume-visual-production",
+    "section": 0,
+    "page": 279,
+    "x": 316,
+    "y": 61,
+    "width": 241,
+    "height": 161,
+    "label": "Normal marrow iron · marrow aspirate · Rodak, Fig. 17-14A, PDF p. 279",
+    "archive": {
+      "lookup": "09971a6eca75eb1d54083f6d4c99d353bc857f0098a730b672a14d1770f92a7d",
+      "digest": "c66a7dd51394faba831a4a95513c8cb8c2976200f6555b9c3090894a0b942612"
+    }
+  },
+  {
+    "book": "a14ceb122a71c6dbc4af7538360dc426b7031b047f21aca3f39a01fbb0eb5b37",
+    "lessonId": "volume-visual-production",
+    "section": 0,
+    "page": 322,
+    "x": 316,
+    "y": 397,
+    "width": 241,
+    "height": 160,
+    "label": "Ring sideroblasts · bone marrow · Rodak, Fig. 20-6, PDF p. 322",
+    "archive": {
+      "lookup": "7a61a0ab639a3240f7af941fbd2c6d6da33e3529fad87e6082d17246414d8314",
+      "digest": "2385d7cc3aaead844326fe11fe8ad137209475ecc538c20725f6bd94b474782f"
+    }
+  },
+  {
+    "book": "a14ceb122a71c6dbc4af7538360dc426b7031b047f21aca3f39a01fbb0eb5b37",
+    "lessonId": "volume-visual-production",
+    "section": 1,
+    "page": 340,
+    "x": 317,
+    "y": 61,
+    "width": 239,
+    "height": 239,
+    "label": "Megaloblastic erythroid precursors · bone marrow · Rodak, Fig. 21-8, PDF p. 340",
+    "archive": {
+      "lookup": "d016dcd16020d12a9ade819cd1b38162b35503b617df56d1bb1d98c33dc6cb63",
+      "digest": "130f74a98ca642731a09600a5420949e7e0f841f3c2d0dd5442061e496481520"
+    }
+  },
+  {
+    "book": "a14ceb122a71c6dbc4af7538360dc426b7031b047f21aca3f39a01fbb0eb5b37",
+    "lessonId": "volume-visual-production",
+    "section": 2,
+    "page": 359,
+    "x": 57,
+    "y": 535,
+    "width": 237,
+    "height": 167,
+    "label": "Nuclear bridging · bone marrow · Rodak, Fig. 22-3, PDF p. 359",
+    "archive": {
+      "lookup": "0e0b89943969e980926b12d1166fe5bf561a13099c7deab46b445b677cd43440",
+      "digest": "e6030d1286deff0f20cfce2bfcb817a6ab9aa40cf4f9a9a010174989fd113550"
+    }
+  },
+  {
+    "book": "a14ceb122a71c6dbc4af7538360dc426b7031b047f21aca3f39a01fbb0eb5b37",
+    "lessonId": "volume-visual-production",
+    "section": 3,
+    "page": 340,
+    "x": 318,
+    "y": 367,
+    "width": 237,
+    "height": 220,
+    "label": "Giant band · bone marrow · Rodak, Fig. 21-9, PDF p. 340",
+    "archive": {
+      "lookup": "e5b961e0d7549f29efd0908c5b923b5f2cc9436b17b47e060063aa1ca7be03ef",
+      "digest": "77b163f6e3086b3b42d97f5bb03ffd3004e22ad2984df0ffe45f67a0aa4ea8b0"
+    }
+  },
+  {
+    "book": "a14ceb122a71c6dbc4af7538360dc426b7031b047f21aca3f39a01fbb0eb5b37",
+    "lessonId": "volume-visual-production",
+    "section": 3,
+    "page": 339,
+    "x": 360,
+    "y": 308,
+    "width": 132,
+    "height": 132,
+    "label": "Hypersegmented neutrophil · peripheral blood · Rodak, Fig. 21-7, PDF p. 339",
+    "archive": {
+      "lookup": "aeb694fe28e9d12f98c537ec947ac31c103361d944c1d73818a6e480c5b66adc",
+      "digest": "2e407d950cd7b51e62c7957600255aed461dad98ccc415099150e11697e45650"
+    },
+    "pointers": [
+      [
+        0.49,
+        0.46
+      ]
+    ]
   }
 ]

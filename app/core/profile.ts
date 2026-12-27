@@ -53,6 +53,7 @@ export type Note = { reason: string; rule: string }
 export type Profile = {
   version: 1
   plan?: Plan
+  alternatePlan?: Plan
   log: Attempt[]
   session?: Session
   recent: Session[]

@@ -298,6 +298,11 @@ export function Dashboard() {
               ? 'All practice questions come from your library. Clinical review is pending.'
               : 'Review your answers and textbook references after each question.'}
           </span>
+          {studyBank.some((q) => q.images?.length) && (
+            <button className="text" onClick={() => go('Practice')}>
+              Custom practice <Arrow size={15} />
+            </button>
+          )}
           {plan.examDate && (
             <button className="text" onClick={goal}>
               <Calendar size={16} />

@@ -62,7 +62,7 @@ describe('Private question bank selection', () => {
     ).toThrow()
   })
   it('keeps unsupported imports out of practice, review and reserved slots', async () => {
-    expect(cases).toHaveLength(27)
+    expect(cases).toHaveLength(51)
     const old = previous.forms[0][0]
     const item = fixture.items[0]
     const bank = {

@@ -16,7 +16,7 @@ import { libraryPages, navTitle } from './navigation'
 import { useDesktopMenu } from '../platform/desktop'
 import { drills, type Deck } from '../core/drills'
 import { useDesktopUpdates } from '../features/updates/Updates'
-import { Exams, Guide } from '../features/exams/Guide'
+import { Guide } from '../features/exams/Guide'
 import { Dashboard } from '../features/study/Dashboard'
 import { Goal } from '../features/study/FocusPlan'
 import { Builder } from '../features/practice/Builder'
@@ -205,7 +205,6 @@ function Workspace({
       show(undefined)
       setActivity({ deck, area })
     },
-    showExam: () => go('Exams'),
     start: (set, title, mode, adjustOrder) => {
       if (retired) {
         go('Study')
@@ -333,7 +332,7 @@ function Workspace({
                   </button>
                 ))}
               </nav>
-              <button className="secondary guide" onClick={app.goal}>
+              <button aria-haspopup="dialog" className="secondary guide" onClick={app.goal}>
                 <Cap size={18} />
                 {profile.plan?.target ?? 'ASCP'} MLS <Down size={15} />
               </button>
@@ -423,14 +422,12 @@ function Workspace({
               />
             ) : page === 'Study' ? (
               retired ? null : (
-                <Dashboard />
+                <Dashboard key={profile.plan?.target ?? 'ASCP'} />
               )
             ) : page === 'Practice' ? (
               <Builder value={builder} change={changeBuilder} />
             ) : page === 'Library' ? (
               <Library area={lessonArea} setArea={pickArea} term={term} setTerm={search} />
-            ) : page === 'Exams' ? (
-              <Exams />
             ) : page === 'Tools' ? (
               <section className="sub">
                 <h1>Study tools</h1>

@@ -1,7 +1,7 @@
 import { useEffect, useEffectEvent } from 'react'
 
 type MenuCommand =
-  'Study' | 'Library' | 'Exams' | 'Progress' | 'export' | 'preferences' | 'resume' | 'guide' | 'updates'
+  'Study' | 'Library' | 'Progress' | 'export' | 'preferences' | 'resume' | 'guide' | 'updates'
 
 export type UpdateIssue = 'check' | 'location' | 'download' | 'backup' | 'install' | 'interrupted'
 type ReleaseInfo = { version: string; notes: string[]; size: number }

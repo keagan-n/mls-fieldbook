@@ -161,8 +161,7 @@ def topics(browser, url):
     p.reload(wait_until="networkidle")
     assert ui.profile()["plan"]["topics"] == ids
     ui.screen("focused")
-    click("Exams")
-    expect(p.locator(".exams")).to_contain_text("Transmittance and absorbance")
+    expect(p.locator(".topic-cards")).to_contain_text("Transmittance and absorbance")
     click("Library")
     click("Study tools")
     ui.screen("tools")

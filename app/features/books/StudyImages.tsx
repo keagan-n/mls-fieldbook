@@ -6,6 +6,8 @@ import { loadIllustration } from '../../platform/localLibrary'
 function Illustration({ image }: { image: StudyImage }) {
   const [marked, mark] = useState(false)
   const [large, enlarge] = useState(false)
+  const [concealed, conceal] = useState(false)
+  const exam = image.label === 'Case figure'
   const [src, show] = useState<string | null>()
   const [attempt, retry] = useState(0)
   const [ready, setReady] = useState(false)
@@ -50,13 +52,21 @@ function Illustration({ image }: { image: StudyImage }) {
           hidden={!ready}
           type="button"
           className="study-figure"
-          aria-label={(large ? 'Fit image · ' : 'Enlarge image · ') + image.label}
+          aria-label={
+            (large ? 'Fit image · ' : 'Enlarge image · ') + (concealed ? 'Study image' : image.label)
+          }
           aria-pressed={large}
           onClick={() => enlarge(!large)}
         >
           <span className="figure-frame">
-            <img src={src} alt={image.label} onLoad={() => setReady(true)} onError={() => show(null)} />
-            {marked &&
+            <img
+              src={src}
+              alt={concealed ? 'Study image' : image.label}
+              onLoad={() => setReady(true)}
+              onError={() => show(null)}
+            />
+            {!concealed &&
+              marked &&
               image.pointers?.map(([x, y], i) => (
                 <svg
                   key={i}
@@ -71,18 +81,30 @@ function Illustration({ image }: { image: StudyImage }) {
           </span>
         </button>
       )}
-      {image.label !== 'Case figure' && (
+      {!exam && (
         <figcaption>
-          {image.label}
-          {ready && image.pointers && (
-            <button
-              type="button"
-              className="text pointer-toggle"
-              aria-pressed={marked}
-              onClick={() => mark(!marked)}
-            >
-              {marked ? 'Hide arrows' : 'Show arrows'}
-            </button>
+          {concealed ? 'Identify the finding before revealing the caption.' : image.label}
+          {ready && (
+            <div className="figure-tools">
+              <button
+                type="button"
+                className="text"
+                aria-pressed={concealed}
+                onClick={() => conceal(!concealed)}
+              >
+                {concealed ? 'Reveal caption' : 'Hide caption'}
+              </button>
+              {!concealed && image.pointers && (
+                <button
+                  type="button"
+                  className="text pointer-toggle"
+                  aria-pressed={marked}
+                  onClick={() => mark(!marked)}
+                >
+                  {marked ? 'Hide arrows' : 'Show arrows'}
+                </button>
+              )}
+            </div>
           )}
         </figcaption>
       )}

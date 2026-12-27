@@ -20,20 +20,22 @@ import { summarize } from '../app/core/schedule'
 import { weakTopics } from '../app/core/adaptive'
 
 describe('Textbook mock exams', () => {
-  it('reserves two public forms without changing regular study, restored coverage or retired slots', () => {
+  it('migrates former public forms to study without reactivating retired slots', () => {
     expect(mockExams.map((f) => f.target)).toEqual(['ASCP', 'AMT'])
     const ids = mockExams.flatMap((f) => f.ids)
     expect(new Set(ids).size).toBe(24)
-    expect(studyBank.length).toBe(27)
+    expect(studyBank.length).toBe(51)
     expect(practiceTopics().size).toBe(9)
     const focus = focusSet(defaultPlan(), new Map(), 0)
     for (const id of ids) {
       expect(byId.has(id)).toBe(true)
       expect(caseIndex.has(id)).toBe(true)
-      expect(cases.some((c) => c.id === id)).toBe(false)
-      expect(focus.selected.some((c) => c.id === id)).toBe(false)
-      expect(() => createSession([getCase(id)], 'No', 'Study', 1)).toThrow()
-      expect(() => createSession([getCase(id)], 'No', 'Timed', 1)).toThrow()
+      expect(cases.some((c) => c.id === id)).toBe(true)
+      expect(focus.selected.some((c) => c.id === id)).toBe(
+        defaultPlan().subjects.includes(getCase(id).area),
+      )
+      expect(() => createSession([getCase(id)], 'Migrated', 'Study', 1)).not.toThrow()
+      expect(() => createSession([getCase(id)], 'Migrated', 'Timed', 1)).not.toThrow()
     }
     expect(openable({ mode: 'Exam', items: previous.forms[0].map((id) => ({ id })) })).toBe(false)
   })
@@ -65,7 +67,7 @@ describe('Textbook mock exams', () => {
       expect(correct(p.session!)).toBe(7)
       expect(p.log.length).toBe(group.length)
       expect(weakTopics(p)).toHaveLength(0)
-      expect(progressCoverage(summarize(p.log)).overall).toEqual({ total: 27, attempted: 0, earlier: 0 })
+      expect(progressCoverage(summarize(p.log)).overall).toEqual({ total: 51, attempted: 0, earlier: 0 })
       expect(transition(p, { type: 'submit' }, 404)).toBe(p)
       expect(openable(p.recent[0])).toBe(true)
       expect(parseProfile(JSON.stringify(p))).toEqual(p)

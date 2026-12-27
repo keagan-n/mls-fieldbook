@@ -16,6 +16,7 @@ def render(bundle):
     areas = bundle["areas"]
     titles = {l["id"]: markdown(l["title"]) for l in lessons}
     counts = Counter(q["lessonId"] for q in bundle["cases"] if q["pool"] == "study")
+    counts.update(q["lessonId"] for q in bundle["mockCases"])
     areas = [a for a in areas if any(l["area"] == a for l in lessons)]
     links = " · ".join(f"[{area}](#{area.lower().replace(' ', '-')})" for area in areas)
     rows = [
@@ -63,7 +64,7 @@ def render(bundle):
             "are hidden when a study library is selected. "
             f"The app adds up to {len(optional)} lessons to the same screens after an update or import. "
             f"{len(practice)} lessons use {linked} distinct local practice questions. The other {reading} "
-            "need their illustrated books and have a self-check only. Each library lesson has textbook "
+            "use verified illustrations for self-study. Each library lesson has textbook "
             "page references, a worked example, a walkthrough and a recall prompt. "
             "The case counts cover linked practice only. Other eligible questions remain grouped by book and subject.",
             "",

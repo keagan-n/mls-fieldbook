@@ -18,7 +18,7 @@ from browser.lessons import (
     library_transfer,
     bank_switch,
 )
-from browser.practice import drills, mocks, recovery, study, timed
+from browser.practice import drills, credentials, recovery, study, timed
 from browser.selection import reading, topics
 from browser.session import ROOT
 from browser.updates import updates
@@ -46,7 +46,7 @@ def scenarios():
         retired,
         drills,
         timed,
-        mocks,
+        credentials,
         all_cases,
         curriculum,
         updates,

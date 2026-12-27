@@ -86,7 +86,7 @@
     },
     {
       "id": "SPK005",
-      "lessonId": "volume-chem-optical-components",
+      "lessonId": "book-photometry",
       "topic": "Spectral bandpass",
       "stem": "A monochromator has a single transmission peak at 550 nm. Transmission is half its maximum at 546 and 554 nm. What is the bandpass?",
       "options": [
@@ -170,7 +170,7 @@
     },
     {
       "id": "SPK009",
-      "lessonId": "volume-chem-fluorescence",
+      "lessonId": "book-photometry",
       "topic": "Fluorescence peaks",
       "stem": "A compound has an excitation maximum at 365 nm and an emission maximum at 445 nm. What is the Stokes shift expressed as a wavelength difference?",
       "options": [
@@ -298,7 +298,7 @@
     },
     {
       "id": "MTK003",
-      "lessonId": "volume-chem-optical-components",
+      "lessonId": "book-photometry",
       "topic": "Light sources",
       "stem": "A spectrophotometer requires a continuous ultraviolet spectrum extending down to 165 nm. Which lamp provides this spectrum?",
       "options": [

@@ -102,7 +102,7 @@ function AnswerRow({ t, i }: { t: Item; i: number }) {
       </summary>
       {open && (
         <>
-          <Stem id={t.id} />
+          <Stem id={t.id} reviewed />
           {!reserved(t.id) && (
             <SaveCase saved={profile.saved.includes(t.id)} toggle={() => toggleSave(t.id)} />
           )}

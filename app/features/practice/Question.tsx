@@ -12,12 +12,13 @@ import { lessonStep, LESSON_RUN } from '../../core/adaptive'
 import { Calc } from '../../components/Calculator'
 import { Explanation, QuickFeedback } from './Feedback'
 
-export function Stem({ id }: { id: string }) {
+export function Stem({ id, reviewed = false }: { id: string; reviewed?: boolean }) {
   const q = getCase(id)
+  const images = reviewed && q.reviewImages ? q.reviewImages : q.images
   return (
     <>
       <h2 className="stem">{q.stem}</h2>
-      {q.images && <StudyImages images={q.images} />}
+      {images && <StudyImages key={id} images={images} />}
       {q.table && <DataTable label="Case findings" rows={q.table} />}
     </>
   )
@@ -89,7 +90,7 @@ export function Question({
         )}
         {timed && s.target !== 'AMT' && <Calc key={item.id} />}
       </div>
-      <Stem id={item.id} />
+      <Stem id={item.id} reviewed={feedback && !timed} />
       {feedback && !s.stream ? (
         <Explanation key={item.id} item={item} link />
       ) : !canAnswer && !feedback ? (

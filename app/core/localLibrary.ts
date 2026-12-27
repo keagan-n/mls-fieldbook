@@ -16,6 +16,7 @@ import {
   type Case,
 } from './library'
 import matches from './studyMatches.json'
+import notes from './figureReview.json'
 import { refreshRecall } from './drills'
 
 const catalog = new Map(libraryLessons.map((l) => [l.id, l]))
@@ -103,7 +104,7 @@ export function prepareLocalLibrary(raw: string, replacing = false) {
       area: lesson.area,
       lessonId: lesson.id,
       topic: lesson.title,
-      pool: original?.pool ?? 'study',
+      pool: 'study',
       level: original?.level ?? 'Application',
       amtArea: original?.amtArea,
       stem: q.stem,
@@ -144,6 +145,7 @@ const chapters: Record<number, number> = {
   35: 13,
   34: 14,
   27: 15,
+  33: 17,
   28: 16,
 }
 export async function fingerprint(bytes: Uint8Array<ArrayBuffer>) {
@@ -154,10 +156,12 @@ function citation(book: number) {
   return book === 1
     ? 'BOC Study Guide, 7th ed.'
     : book === 16
-      ? 'Harr, Medical Laboratory Science Review, 4th ed.'
-      : chapters[book]
-        ? 'Success! in Clinical Laboratory Science, 4th ed., ch. ' + chapters[book]
-        : ''
+      ? 'Harr, Medical Laboratory Science Review, 4th ed. (601-page PDF)'
+      : book === 41
+        ? 'Harr, Medical Laboratory Science Review, 4th ed. (301-page PDF)'
+        : chapters[book]
+          ? 'Success! in Clinical Laboratory Science, 4th ed., ch. ' + chapters[book]
+          : ''
 }
 async function itemFingerprint(q: Case, slot: string | null) {
   const fields = [
@@ -171,12 +175,31 @@ async function itemFingerprint(q: Case, slot: string | null) {
   ]
   return fingerprint(new TextEncoder().encode(JSON.stringify(fields)))
 }
-export async function matchedPractice(records: ReadonlyMap<string, Case>) {
+export async function matchedPractice(
+  records: ReadonlyMap<string, Case>,
+  swaps: ReadonlyMap<string, string> = new Map(),
+) {
+  const slots = new Map(Array.from(swaps, ([slot, id]) => [id, slot]))
+  const legacy = new Map(
+    libraryExams.flatMap((f) => f.entries.map((e) => [e.digest, { ...e, target: f.target }] as const)),
+  )
   const accepted: { item: Case; expected: string[]; digest: string }[] = []
   for (const q of records.values()) {
     if (q.pool !== 'study') continue
-    const digest = await itemFingerprint(q, null)
-    const ref = matched.get(digest)
+    const slot = slots.get(q.id)
+    const actual = await itemFingerprint(q, slot ?? null)
+    const digest = plateVersions.get(actual) ?? actual
+    const old = legacy.get(digest)
+    if (
+      old &&
+      (!slot ||
+        old.area !== q.area ||
+        caseIndex.get(slot)?.pool !== (old.target === 'ASCP' ? 'exam' : 'amt'))
+    )
+      continue
+    const ref: Decision | undefined = old
+      ? [old.book, old.page, old.keyPage, ...(old.imageDigests ?? [])]
+      : matched.get(digest)
     if (!ref) continue
     const [book, page, key, ...expected] = ref
     if (expected.length !== (q.images?.length ?? 0)) continue
@@ -205,23 +228,52 @@ type Region = {
   lessonId: string
   label: string
   pointers?: number[][]
+  archive?: { lookup: string; digest: string }
 }
 export const lessonRegions = new Set<string>()
 
 // The desktop bridge reserves these IDs for verified volumes. A pack cannot
 // choose an active lesson's caption, arrow positions, section or image.
-async function reviewRegions(figures: Pack['figures']) {
+type ReadImage = (id: string) => Promise<Uint8Array | null>
+type ImageCache = Map<string, Uint8Array>
+
+// Never use an archive's old topic, nearby caption or pointer as evidence.
+// The lookup binds an existing crop ID. Check the actual bytes independently.
+async function checkImage(id: string, expected: string, cache: ImageCache, read?: ReadImage) {
+  try {
+    const cached = cache.get(id)
+    const bytes = cached ?? (await read?.(id))
+    if (!bytes?.length) return false
+    const copy = new Uint8Array(bytes)
+    if ((await fingerprint(copy)) !== expected) return false
+    if (!cached) cache.set(id, copy)
+    return true
+  } catch {
+    return false
+  }
+}
+async function reviewRegions(figures: Pack['figures'], cache: ImageCache, read?: ReadImage) {
+  const stored = new Map<string, string>()
+  const ids = new Set(
+    Object.values(figures)
+      .flat(2)
+      .map((i) => i.id),
+  )
+  for (const id of ids) stored.set(await fingerprint(new TextEncoder().encode(id)), id)
   const found = new Map<string, StudyImage[][]>()
   for (const region of regions as Region[]) {
     const { book, page, x, y, width, height, lessonId, section, label, pointers } = region
     const lesson = lessonMap.get(lessonId) ?? catalog.get(lessonId)
     const supplied = figures[lessonId]?.[section]
-    if (!lesson?.sections[section] || !supplied?.length) continue
+    if (!lesson?.sections[section]) continue
     const bytes = new TextEncoder().encode(
       JSON.stringify(['region-v1', book, { page, x, y, width, height }]),
     )
-    const id = (await fingerprint(bytes)).slice(0, 32)
-    if (!supplied.some((i) => i.id === id) || lessonRegions.has(id)) continue
+    let id = (await fingerprint(bytes)).slice(0, 32)
+    const local = region.archive && stored.get(region.archive.lookup)
+    if (local && region.archive && (await checkImage(local, region.archive.digest, cache, read)))
+      id = local
+    else if (!supplied?.some((i) => i.id === id)) continue
     const image: StudyImage = { id, label }
     if (pointers) {
       const points = pointers as StudyImage['pointers']
@@ -244,7 +296,14 @@ function resolveLessons(live: ReadonlyMap<string, Case>, pictures: ReadonlyMap<s
     const { requires, ...content } = template
     if (template.readingOnly) {
       // The desktop only supplies this reference for the exact local edition.
-      if (!pictures.has(template.id)) continue
+      const blocks = pictures.get(template.id)
+      if (
+        !blocks ||
+        !regions
+          .filter((r) => r.lessonId === template.id)
+          .every((r) => blocks[r.section]?.some((img) => img.label === r.label))
+      )
+        continue
     } else if (requires.length < 3 || !requires.every((key) => live.get(key)?.area === template.area))
       continue
     const practice = requires.map((key) => live.get(key)!)
@@ -257,35 +316,58 @@ function resolveLessons(live: ReadonlyMap<string, Case>, pictures: ReadonlyMap<s
   }
   return chapters
 }
-// The private archive supplies only the original text. This app version owns
-// the reviewed form, its subject order and its page references. A missing
-// item disables only its form and never causes a practice substitution.
-export async function resolveMocks(
-  records: ReadonlyMap<string, Case>,
-  swaps: ReadonlyMap<string, string>,
-) {
-  const matched = new Map<string, Case>()
-  for (const [slot, id] of swaps) {
-    const q = records.get(id)
-    if (!q || q.images?.length) continue
-    matched.set(await itemFingerprint(q, slot), q)
+type FigureNote = {
+  label: string
+  pointers?: [number, number][]
+  explanation?: string
+  erratum?: string
+  revision?: string
+}
+const reviewNotes = notes as unknown as Record<string, FigureNote>
+// The expanded archive restores the original plate wording. Both texts were
+// checked against the same printed item and use the same ID, key and bytes.
+const plateVersions = new Map(
+  Object.entries(reviewNotes).flatMap(([key, note]) =>
+    note.revision ? [[note.revision, key] as const] : [],
+  ),
+)
+function withImageFeedback(q: Case, digest: string): Case {
+  const note = reviewNotes[digest]
+  if (!note || q.images?.length !== 1) return q
+  const why: Case['why'] = [...q.why]
+  if (note.explanation) why[0] = note.explanation
+  const image: StudyImage = { id: q.images[0].id, label: note.label }
+  if (note.pointers) image.pointers = note.pointers
+  return {
+    ...q,
+    why,
+    teachingNote:
+      note.erratum ??
+      (note.explanation ? 'Fieldbook explanation based on the cited textbook.' : undefined),
+    reviewImages: [image],
   }
-  const resolved = []
-  for (const { target, title, entries } of libraryExams) {
-    const members: Case[] = []
-    for (const { digest, area, book, page, keyPage } of entries) {
-      const q = matched.get(digest)
-      const name = citation(book)
-      if (!q || !name || q.area !== area || q.pool !== (target === 'ASCP' ? 'exam' : 'amt')) break
-      members.push({
-        ...q,
-        topic: area + ' · ' + name,
-        sources: [name + ' · Question on PDF p. ' + page + ' · Key on PDF p. ' + keyPage],
-      })
-    }
-    if (members.length && members.length === entries.length) resolved.push({ target, title, members })
+}
+
+async function verifiedPrompt(item: Case, hashes: string[], cache: ImageCache, read?: ReadImage) {
+  const images = item.images ?? []
+  if (images.length !== hashes.length) return false
+  for (const [n, image] of images.entries())
+    if (!(await checkImage(image.id, hashes[n], cache, read))) return false
+  return true
+}
+// Historical sets are available only for restoring a complete older session.
+// A partial set still contributes every verified question to Study.
+function restoreForms(live: ReadonlyMap<string, Case>, swaps: ReadonlyMap<string, string>) {
+  const pools = new Map(Array.from(swaps, ([slot, id]) => [id, caseIndex.get(slot)?.pool]))
+  for (const { title, target, entries } of libraryExams) {
+    const ids = entries.map((e) => live.get(e.digest)?.id).filter((id): id is string => !!id)
+    if (
+      ids.length &&
+      ids.length === entries.length &&
+      ids.every((id) => pools.get(id) === (target === 'ASCP' ? 'exam' : 'amt'))
+    )
+      mockExams.push({ title, target, local: true, ids })
   }
-  return resolved
 }
 // An unavailable selected library cannot silently become the public bank.
 export function withholdQuestions() {
@@ -298,27 +380,13 @@ export async function installLocalLibrary(
   read?: (id: string) => Promise<Uint8Array | null>,
 ) {
   const { records, figures: mapped, swaps } = prepareLocalLibrary(raw)
-  const mocks = await resolveMocks(records, swaps)
   const live = new Map<string, Case>()
   const figures = new Map<string, Uint8Array>()
-  for (const { item, expected, digest } of await matchedPractice(records)) {
-    try {
-      const checked = await Promise.all(
-        (item.images ?? []).map(async (i, n) => {
-          const result = await read?.(i.id)
-          if (!result?.length) return false
-          const bytes = new Uint8Array(result)
-          if ((await fingerprint(bytes)) !== expected[n]) return false
-          figures.set(i.id, bytes)
-          return true
-        }),
-      )
-      if (checked.every(Boolean)) live.set(digest, item)
-    } catch {
-      /* A missing prompt must never leave an answerable question. */
-    }
+  for (const { item, expected, digest } of await matchedPractice(records, swaps)) {
+    if (await verifiedPrompt(item, expected, figures, read))
+      live.set(digest, withImageFeedback(item, digest))
   }
-  const pictures = await reviewRegions(mapped)
+  const pictures = await reviewRegions(mapped, figures, read)
   const chapters = resolveLessons(live, pictures)
   // Commit only after checking the bank. An incomplete pool stays incomplete.
   clearIncludedQuestions()
@@ -331,7 +399,11 @@ export async function installLocalLibrary(
     const lesson = lessonMap.get(id)
     if (!lesson) continue
     lesson.images = blocks
-    for (const image of blocks.flat()) lessonRegions.add(image.id)
+    for (const image of blocks.flat()) {
+      const local = figures.get(image.id)
+      if (local) checkedFigures.set(image.id, local)
+      else lessonRegions.add(image.id)
+    }
   }
   for (const { id, area, level, lessonId, pool, amtArea } of records.values())
     caseIndex.set(id, { id, area, level, lessonId, pool, amtArea, local: true })
@@ -341,9 +413,6 @@ export async function installLocalLibrary(
     studyBank.push(q)
     for (const img of q.images ?? []) checkedFigures.set(img.id, figures.get(img.id)!)
   }
-  for (const { target, title, members } of mocks) {
-    for (const q of members) byId.set(q.id, q)
-    mockExams.push({ target, title, local: true, ids: members.map((q) => q.id) })
-  }
+  restoreForms(live, swaps)
   return live.size
 }

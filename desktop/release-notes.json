@@ -1,9 +1,9 @@
 {
-  "version": "0.6.1",
+  "version": "0.6.2",
   "notes": [
-    "Reset progress now checks the saved result and shows confirmation on Study. No export is required. Your library and backup files stay in place.",
-    "See what Fieldbook is doing while it opens your library, checks a backup, loads a figure or checks for updates.",
-    "Retry failed saves and figures, clear a search and return to lessons from empty views.",
-    "If you are updating from 0.5.1 or earlier, finish any session you want to review first. Questions retired in 0.6.0 cannot resume. Previous scores and notes stay in history."
+    "Study for ASCP or AMT with separate sections, topics and exam dates. Switch from the exam menu without losing your answers.",
+    "The former mock questions now appear in Study. Custom practice still offers an optional timer. Older scores and saved work are preserved.",
+    "Matching libraries add longer explanations, illustrated lessons and image questions. In Custom practice, choose With images. Check captions and arrows after answering.",
+    "The download includes 51 public study questions. Private books and images stay on your computer. Coverage varies by subject and clinical review is pending."
   ]
 }

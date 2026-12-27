@@ -57,7 +57,7 @@ def lessons(browser, url):
     assert p.locator(".lesson-row").count() == 9
     p.locator(".lesson-row").first.click()
     p.get_by_text("Textbook references", exact=False).click()
-    expect(p.locator("article .links")).to_contain_text("PDF p.")
+    expect(p.locator("article .links")).to_contain_text(re.compile(r"PDF pp?\. [1-9]"))
     assert p.locator("article a").count() == 0
     ui.screen("book-lesson", True)
     ui.click("Mark as read")
@@ -66,7 +66,9 @@ def lessons(browser, url):
         p.keyboard.press("a")
         ui.click("Check answer")
         p.get_by_text("Sources and case ID", exact=False).click()
-        expect(p.locator(".feedback .links")).to_contain_text("PDF p.")
+        expect(p.locator(".feedback .links")).to_contain_text(
+            re.compile(r"PDF pp?\. [1-9]")
+        )
         if i < 2:
             ui.click("Next question")
     expect(ui.button("Continue practice")).to_be_enabled()
@@ -82,7 +84,8 @@ def all_cases(browser, url):
     p = ui.page
     lookup = {
         q["id"]: q
-        for q in json.loads((ROOT / "app/generated.json").read_text())["cases"]
+        for key in ("cases", "mockCases")
+        for q in json.loads((ROOT / "app/generated.json").read_text())[key]
     }
     ui.click("Library")
     ui.click("Custom practice")
@@ -158,7 +161,7 @@ def retired(browser, url):
     assert ui.profile() == state
     expect(p.locator(".reading-shelf")).to_contain_text("0 of 1 read")
     ui.click("Progress")
-    expect(p.locator(".numbers h2").first).to_have_text("0 / 27")
+    expect(p.locator(".numbers h2").first).to_have_text("0 / 51")
     expect(p.locator(".numbers h2").last).to_have_text("0")
     expect(p.get_by_text("1 earlier lesson", exact=False)).to_be_visible()
     assert ui.profile()["read"] == ["chem-acid"]
@@ -284,7 +287,7 @@ def library_transfer(browser, url):
     expect(popup).to_contain_text("Use this library?")
     expect(popup).to_contain_text("0 practice questions match")
     expect(popup).to_contain_text("only questions from this library")
-    expect(popup).to_contain_text("no available practice questions or mock exams")
+    expect(popup).to_contain_text("no available practice questions")
     ui.screen("transfer-preview")
     ui.click("Cancel")
     assert not page.evaluate("sessionStorage.getItem('ready')")
@@ -298,9 +301,7 @@ def library_transfer(browser, url):
     expect(page.locator("#study-library")).to_be_focused()
     expect(page.locator("#study-library")).to_be_in_viewport()
     assert page.evaluate("sessionStorage.getItem('ready')") == "yes"
-    ui.click("Exams")
-    expect(page.locator("#mock-form")).to_have_count(0)
-    expect(page.get_by_text("No complete mock exam", exact=False)).to_be_visible()
+    expect(ui.button("Exams")).to_have_count(0)
     ui.click("Library")
     expect(page.locator(".lesson-row")).to_have_count(len(LESSONS))
     page.locator(".lesson-row").first.click()
@@ -336,9 +337,12 @@ def bank_switch(browser, url):
       window.fieldbookTransfer={status:async()=>state==='locked'?{locked:true}:{count:0}}
     })()""")
     p.reload(wait_until="networkidle")
-    ui.click("Exams")
-    expect(p.locator("#mock-form option")).to_have_count(2)
-    ui.click("Start mock exam")
+    ui.click("Library")
+    ui.click("Custom practice")
+    ui.click("Timed practice")
+    p.locator("#size").fill("5")
+    p.locator("#size").press("Enter")
+    ui.click("Start session")
     ui.click("Save & exit")
     state = ui.profile()
     for source in ("locked", "invalid", "error"):
@@ -346,15 +350,14 @@ def bank_switch(browser, url):
         p.reload(wait_until="networkidle")
         expect(p.get_by_text("Session unavailable")).to_be_visible()
         expect(ui.button("Resume practice")).to_have_count(0)
-        ui.click("Exams")
-        expect(p.locator("#mock-form")).to_have_count(0)
+        expect(ui.button("Exams")).to_have_count(0)
         assert ui.profile() == state
     p.evaluate("sessionStorage.removeItem('source')")
     p.reload(wait_until="networkidle")
-    ui.click("Exams")
-    expect(p.locator("#mock-form option")).to_have_count(2)
-    ui.click("Resume mock exam")
+    ui.click("Resume practice")
     assert ui.profile()["session"]["deadline"] == state["session"]["deadline"]
     assert ui.profile()["session"]["items"] == state["session"]["items"]
     ui.close()
-    print("Library availability and preserved public exam history passed.", flush=True)
+    print(
+        "Library availability and preserved timed practice history passed.", flush=True
+    )

@@ -3,6 +3,7 @@ import raw from '../generated.json?raw'
 export type Reference = string
 export type StudyImage = { id: string; label: string; pointers?: [number, number][] }
 export type Case = {
+  teachingNote?: string
   local?: boolean
   images?: StudyImage[]
   reviewImages?: StudyImage[]
@@ -34,6 +35,7 @@ export type Lesson = {
   example: Exercise
   walkthrough: { prompt: string; steps: string[] }
   recall?: Exercise
+  checks?: Exercise[]
 }
 export type Credential = 'ASCP' | 'AMT'
 export type Topic = Pick<Lesson, 'id' | 'area' | 'title'>
@@ -53,6 +55,7 @@ export type ExamReference = {
   book: number
   page: number
   keyPage: number
+  imageDigests?: string[]
 }
 type Library = {
   mockCases: Case[]
@@ -89,15 +92,19 @@ export const {
   amtAreas,
 } = JSON.parse(raw) as Library
 export const secondsPerCase = (exam: Credential = 'ASCP') => (exam === 'AMT' ? 60 : 90)
-// Mocks have a dedicated index. Never append a reserved item to cases, the
-// ordinary study, custom practice and review queue collection.
+// Keep the old form IDs only to resume existing sessions and read past results.
+// The user-facing bank contains each question once, including these items.
+for (const q of mockCases) {
+  cases.push({ ...q, pool: 'study' })
+  lessons.find((l) => l.id === q.lessonId)?.cases.push(q.id)
+}
 export const mockExams: MockExam[] = [
   ...forms.map((ids) => ({ target: 'ASCP' as const, title: 'ASCP · Foundations', ids, local: false })),
   ...(amtForm.length
     ? [{ target: 'AMT' as const, title: 'AMT · Foundations', ids: amtForm, local: false }]
     : []),
 ]
-export const byId = new Map([...cases, ...mockCases].map((q) => [q.id, q]))
+export const byId = new Map(cases.map((q) => [q.id, q]))
 export const reserved = (id: string) => {
   const pool = caseIndex.get(id)?.pool
   return pool === 'exam' || pool === 'amt'
@@ -146,9 +153,7 @@ export function openable(session: {
         (f) =>
           f.target === (session.target ?? 'ASCP') &&
           f.ids.length === ids.size &&
-          f.ids.every(
-            (id) => ids.has(id) && byId.get(id)?.pool === (f.target === 'ASCP' ? 'exam' : 'amt'),
-          ),
+          f.ids.every((id) => ids.has(id)),
       )
     )
   }

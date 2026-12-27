@@ -246,12 +246,13 @@ def timed(browser, url):
     ui.screen("timed-results", True)
     assert len(ui.profile()["log"]) == 2
     click("Done reviewing")
-    click("Exams")
-    ui.screen("exams")
-    expect(button("Start mock exam")).to_be_visible()
-    expect(p.locator("#mock-form")).to_have_value("ASCP · Foundations")
-    click("5 cases")
-    click("Start 5 cases", False)
+    click("Library")
+    click("Custom practice")
+    if button("Timed practice").get_attribute("aria-pressed") != "true":
+        click("Timed practice")
+    p.locator("#size").fill("5")
+    p.locator("#size").press("Enter")
+    click("Start session")
     expect(button("Next case")).to_be_disabled()
     expect(p.get_by_role("timer")).to_have_text(re.compile(r"07:(30|[12][0-9])"))
     click("Flag for review")
@@ -270,9 +271,12 @@ def timed(browser, url):
     click("ASCP MLS")
     click("AMT MLS")
     click("Save preferences")
-    click("Exams")
-    click("5 cases")
-    click("Start 5 cases", False)
+    click("Library")
+    click("Custom practice")
+    click("Timed practice")
+    p.locator("#size").fill("5")
+    p.locator("#size").press("Enter")
+    click("Start session")
     expect(p.get_by_text("Case 1 of 5")).to_be_visible()
     assert len(ui.profile()["session"]["items"]) == 5
     expect(p.get_by_role("timer")).to_have_text(re.compile(r"(05:00|04:5[0-9])"))
@@ -282,86 +286,38 @@ def timed(browser, url):
     assert ui.profile()["recent"][0]["expired"]
     ui.close()
     print(
-        "Custom builder, calculator, timed review, mock selection and expiry passed.",
+        "Custom builder, calculator, timed review, credential pacing and expiry passed.",
         flush=True,
     )
 
 
-def mocks(browser, url):
-    for target, duration in [("ASCP", 18), ("AMT", 12)]:
-        ui = Session(browser, url, clock=True)
-        p = ui.page
-        select = target + " · Foundations"
-        ui.click("Exams")
-        p.locator("#mock-form").select_option(label=select)
-        expect(p.locator(".mock-summary")).to_contain_text(
-            f"12 questions · {duration} min"
-        )
-        expect(p.locator(".mock-subjects li")).to_have_count(4)
-        ui.screen("exam-" + target)
-        ui.sizes("mock-" + target)
-        ui.click("Start mock exam")
-        before = ui.profile()["session"]
-        assert before["mode"] == "Exam" and before["target"] == target
-        assert before["deadline"] - before["started"] == duration * 60000
-        assert len(set(q["id"] for q in before["items"])) == 12
-        expect(p.locator(".feedback")).to_have_count(0)
-        expect(ui.button("Calculator")).to_have_count(int(target == "ASCP"))
-        ui.click("Flag for review")
-        for i, row in enumerate(before["items"]):
-            if i == 1:
-                ui.click("Save & exit")
-                p.reload(wait_until="networkidle")
-                ui.click("Exams")
-                expect(p.locator("#mock-form")).to_have_value(select)
-                ui.click("Resume mock exam")
-                assert ui.profile()["session"]["deadline"] == before["deadline"]
-                assert ui.profile()["session"]["items"][1:] == before["items"][1:]
-            expect(p.locator(".choice")).to_have_count(4)
-            assert not p.locator(".feedback,.why,.result,.study-figures").count()
-            assert not ui.profile()["log"]
-            p.locator(".choice").nth(row["order"].index(0 if i else 1)).click()
-            ui.click("Next case" if i < 11 else "Review answers")
-        ui.click("1 flagged")
-        ui.click("Case 1, flagged")
-        p.locator(".choice").nth(before["items"][0]["order"].index(0)).click()
-        ui.click("Review answers")
-        assert not ui.profile()["log"]
-        ui.click("Submit session")
-        expect(p.locator(".results h1")).to_have_text("12 / 12 correct")
-        expect(p.locator(".result")).to_have_count(12)
-        ui.screen("score-" + target)
-        for row in p.locator(".result").all():
-            row.locator("summary").first.click()
-            expect(row.locator(".why")).to_have_count(4)
-            expect(row.locator(".feedback")).to_contain_text("PDF p")
-            row.locator("summary").first.click()
-        assert len(ui.profile()["log"]) == 12
-        ui.click("Done reviewing")
-        ui.click("Progress")
-        expect(p.locator(".numbers h2").first).to_have_text("0 / 27")
-        ui.click("Review & notes")
-        ui.click("Upcoming", False)
-        expect(p.locator(".record")).to_have_count(0)
-        ui.click("Exams")
-        p.locator("#mock-form").select_option(label=select)
-        ui.click("Last result", False)
-        expect(p.locator(".results h1")).to_have_text("12 / 12 correct")
-        ui.click("Done reviewing")
-        ui.click("Exams")
-        p.locator("#mock-form").select_option(label=select)
-        ui.click("Retake mock exam")
-        ui.click("Save & exit")
-        ui.click("Progress")
-        expect(p.locator(".sub")).to_contain_text(
-            "Review available after the current exam"
-        )
-        p.clock.fast_forward(duration * 60000 + 1000)
-        expect(p.get_by_role("heading", name="Progress", exact=True)).to_be_visible()
-        assert ui.profile()["recent"][0]["expired"]
-        assert len(ui.profile()["log"]) == 12
-        ui.close()
+def credentials(browser, url):
+    ui = Session(browser, url)
+    p = ui.page
+    expect(ui.button("Exams")).to_have_count(0)
+    expect(p.locator("#mock-form")).to_have_count(0)
+    ui.click("ASCP MLS")
+    p.locator("input[type=date]").fill("2027-06-14")
+    ui.click("Save preferences")
+    ui.click("ASCP MLS")
+    ui.click("AMT MLS")
+    expect(p.locator("input[type=date]")).to_have_value("")
+    p.locator(".focus-weights summary").click()
+    expect(p.locator(".focus-weights .row")).to_have_count(9)
+    ui.sizes("amt-focus")
+    p.locator("input[type=date]").fill("2027-08-19")
+    ui.click("Save preferences")
+    expect(ui.button("AMT MLS")).to_be_visible()
+    assert "Lab operations" in ui.profile()["plan"]["subjects"]
+    p.reload(wait_until="networkidle")
+    ui.click("AMT MLS")
+    ui.click("ASCP MLS")
+    expect(p.locator("input[type=date]")).to_have_value("2027-06-14")
+    expect(p.locator(".focus-weights .row")).to_have_count(7)
+    ui.click("Save preferences")
+    assert ui.profile()["alternatePlan"]["examDate"] == "2027-08-19"
+    assert "Lab operations" not in ui.profile()["plan"]["subjects"]
+    ui.close()
     print(
-        "Both public mock forms passed launch, flags, resume, shuffle, results, retake and expiry.",
-        flush=True,
+        "ASCP and AMT selections, dates and study-only navigation passed.", flush=True
     )

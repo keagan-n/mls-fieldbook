@@ -1,4 +1,3 @@
-import { StudyImages } from '../books/StudyImages'
 import { useEffect, useRef } from 'react'
 import { Checked, Notebook, Book } from '../../components/Icons'
 import { Sources } from '../../components/Common'
@@ -84,8 +83,12 @@ export function Explanation({ item, link = false }: { item: Item; link?: boolean
         </summary>
         {q.sources.length ? <Sources links={q.sources} /> : <p>{q.topic}</p>}
       </details>
-      {q.reviewImages && <StudyImages images={q.reviewImages} />}
-      {q.local && <small>Textbook answer · Clinical review pending</small>}
+      {q.teachingNote && <p className="study-note">{q.teachingNote}</p>}
+      {q.local ? (
+        <small>Textbook answer · Clinical review pending</small>
+      ) : (
+        <small>Fieldbook question based on textbook passages</small>
+      )}
       {!reserved(q.id) && <Notes id={q.id} />}
       {link && lessonMap.has(q.lessonId) && (
         <button className="text" onClick={() => learn(q.lessonId)}>
@@ -136,7 +139,6 @@ export function QuickFeedback({ item }: { item: Item }) {
         )}
         {(item.unsure || choice !== 0) && <small>Marked for review</small>}
       </div>
-      {q.reviewImages && <StudyImages images={q.reviewImages} />}
       {q.why.slice(1).some(Boolean) && (
         <details className="reveal">
           <summary>Why the other choices don’t fit</summary>
@@ -152,7 +154,12 @@ export function QuickFeedback({ item }: { item: Item }) {
             ))}
         </details>
       )}
-      {q.local && <small>Textbook answer · Clinical review pending</small>}
+      {q.teachingNote && <p className="study-note">{q.teachingNote}</p>}
+      {q.local ? (
+        <small>Textbook answer · Clinical review pending</small>
+      ) : (
+        <small>Fieldbook question based on textbook passages</small>
+      )}
       <Notes id={item.id} />
 
       <details className="reveal">

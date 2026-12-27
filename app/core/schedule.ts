@@ -29,6 +29,7 @@ export type Summary = { first: Attempt; last: Attempt; due: number; streak: numb
 export function summarize(log: Attempt[]) {
   const map = new Map<string, Summary>()
   for (const a of log) {
+    if (a.mode === 'Exam') continue
     const prev = map.get(a.id)
     const entry = prev ?? { first: a, last: a, streak: 0, due: 0, count: 0 }
     entry.count++

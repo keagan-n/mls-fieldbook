@@ -1,4 +1,12 @@
-import { byId, openable, getCase, secondsPerCase, type Case, type Credential } from './library'
+import {
+  mockExams,
+  byId,
+  openable,
+  getCase,
+  secondsPerCase,
+  type Case,
+  type Credential,
+} from './library'
 import type { Attempt, Item, Mode, Profile, Session } from './profile'
 import { shuffle } from './schedule'
 
@@ -36,7 +44,12 @@ export function createSession(
   if (!set.length || new Set(set.map((q) => q.id)).size !== set.length)
     throw Error('Choose distinct cases')
   const items = set.map((q) => ({ id: q.id, order: shuffle([0, 1, 2, 3]) }))
-  const target = mode === 'Exam' ? (set[0].pool === 'amt' ? 'AMT' : 'ASCP') : credential
+  const target =
+    mode === 'Exam'
+      ? mockExams.some((f) => f.target === 'AMT' && f.ids.includes(set[0].id))
+        ? 'AMT'
+        : 'ASCP'
+      : credential
   if (set.some((q) => byId.get(q.id) !== q) || !openable({ mode, items, target }))
     throw Error('Unavailable case or incomplete form')
   const adjust = mode === 'Exam' && target === 'ASCP' && adjustOrder

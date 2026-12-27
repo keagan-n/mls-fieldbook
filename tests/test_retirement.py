@@ -59,7 +59,7 @@ class Retirement(unittest.TestCase):
     def test_study_index_contains_only_digests_and_page_positions(self):
         raw = Path(__file__).resolve().parents[1] / "app/core/studyMatches.json"
         data = json.loads(raw.read_text(encoding="utf8"))
-        self.assertEqual(len(data), 820)
+        self.assertEqual(len(data), 916)
         # One item on this pair of pages has a conflicting printed rationale.
         # The earlier list missed it despite a hold in the narrative report.
         self.assertNotIn(
@@ -67,7 +67,9 @@ class Retirement(unittest.TestCase):
         )
         for digest, (source, question, key, *images) in data.items():
             self.assertRegex(digest, r"^[0-9a-f]{64}$")
-            self.assertIn(source, (1, 16, 19, 21, 22, 27, 28, 31, 34, 35, 36, 37))
+            self.assertIn(
+                source, (1, 16, 19, 21, 22, 27, 28, 31, 33, 34, 35, 36, 37, 41)
+            )
             self.assertTrue(all(type(x) is int and x > 0 for x in (question, key)))
             self.assertLessEqual(len(images), 8)
             for value in images:
@@ -78,9 +80,9 @@ class Retirement(unittest.TestCase):
         chapters = data["libraryLessons"]
         self.assertEqual({l["area"] for l in chapters}, set(data["areas"]))
         practice = [l for l in chapters if not l.get("readingOnly")]
-        self.assertEqual(len(chapters), 46)
-        self.assertEqual(len(practice), 44)
-        self.assertEqual(sum(len(l["requires"]) for l in practice), 163)
+        self.assertEqual(len(chapters), 59)
+        self.assertEqual(len(practice), 45)
+        self.assertEqual(sum(len(l["requires"]) for l in practice), 167)
         a, b = practice[:2]
         for keys in (
             [],

@@ -12,7 +12,7 @@ import {
   type Case,
   type Lesson,
 } from './library'
-import { defaultPlan, freshCases, inPlan, validTopics } from './plan'
+import { defaultPlan, freshCases, inPlan, validTopics, priorityWeight } from './plan'
 import { drillById } from './drills'
 import { DAY, shuffle, summarize } from './schedule'
 import { checked, transition } from './study'
@@ -112,7 +112,7 @@ function difficulty(log: Attempt[], q: Case) {
 }
 // Section coverage comes first, then a bounded preference for areas with
 // recent errors. A difficult topic cannot take over the whole session.
-function section(pool: Case[], log: Attempt[], pressure: Map<string, number>) {
+function section(pool: Case[], log: Attempt[], pressure: Map<string, number>, target: Profile['plan']) {
   const available = new Set(pool.map((q) => q.area))
   const weights = new Map<string, number>()
   const visits = new Map<string, number>()
@@ -124,7 +124,10 @@ function section(pool: Case[], log: Attempt[], pressure: Map<string, number>) {
     const { area } = getCase(a.id)
     visits.set(area, (visits.get(area) ?? 0) + 1)
   }
-  const score = (a: string) => (visits.get(a) ?? 0) / (1 + Math.min(1, (weights.get(a) ?? 0) * 0.45))
+  const score = (a: string) =>
+    (visits.get(a) ?? 0) /
+    priorityWeight(target?.target, a) /
+    (1 + Math.min(1, (weights.get(a) ?? 0) * 0.45))
   const area = shuffle([...available]).sort((a, b) => score(a) - score(b))[0]
   return pool.filter((q) => q.area === area)
 }
@@ -202,7 +205,7 @@ export function choosePractice(p: Profile, stream: Stream, items: Item[], now: n
     pool = prefer(pool, (q) => !recentTopics.has(q.lessonId))
     pool = pool.sort((a, b) => history.get(a.id)!.last.at - history.get(b.id)!.last.at).slice(0, 12)
   }
-  pool = section(pool, log, pressure)
+  pool = section(pool, log, pressure, p.plan)
   // Rotate topics within a subject. Give weak topics extra opportunities while
   // keeping regular opportunities to explore untouched lessons.
   const seenTopics = new Map<string, number>()

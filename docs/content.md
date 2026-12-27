@@ -1,10 +1,10 @@
 # Textbook review and publication
 
-Only the supplied textbooks may support study content. The public set paraphrases concepts and uses fresh arithmetic applications. Private practice preserves the local question, all four choices and the numbered explanation. No original book files, licensed question text, learner records, private case IDs or editorial workbooks belong in the public project. Do not add a website or web citation as fallback evidence.
+Only the supplied textbooks may support study content. The public set paraphrases concepts and uses fresh arithmetic applications. Private practice uses the matched local question, all four choices and its answer record. Two illustrated cases have separately marked supplemental explanations. No original book files, licensed question text, learner records, private case IDs or editorial workbooks belong in the public project. Do not add a website or web citation as fallback evidence.
 
 ## Question availability
 
-Each launch uses one question bank. Without a configured bank, the public curriculum provides 27 practice questions, 24 mock questions and nine recall prompts. With a matching bank, only eligible library records enter practice and exams. The included nine lessons keep their worked examples as reading material. Their public recall prompts are hidden, including in Study tools and search. Previous scores and notes remain in history.
+Each launch uses one question bank. The public curriculum provides 51 study questions and nine recall prompts. With a matching bank, only eligible library records enter practice. The included nine lessons keep their worked examples as reading material. Their public recall prompts are hidden, including in Study tools and search. Previous scores and notes remain in history.
 
 ## Public source record
 
@@ -22,11 +22,11 @@ Page numbers are one-based positions in the supplied PDFs. The source lines in `
 | Variance and standard deviation | TX007–009 | Doucette, 3rd ed., 447, 456–457 and 460 |
 | Coefficient of variation | TX010–012 | Doucette, 3rd ed., 456 and 467–468 |
 
-Each of the nine lessons has four sections, a worked example, a second walkthrough and a recall check. Each of the 27 questions has four distinct answers and four explanations. The first stored choice is the key. The interface shuffles display position only. Independent editorial passes checked the cited pages, distractors, formulas and arithmetic. TX109 was narrowed to avoid two defensible answers. TX108 no longer gives away TX109. TX003 and TX012 now spell out the reasoning for the closest distractor. TX005 specifies the full list of results, TX112 names the basic IgG structure and the equal-layer example states the fixed-wavelength assumption. Related practice questions can teach the next concept. Timed sets defer feedback to submission. **Clinical review pending.**
+Each of the nine lessons has four sections, a worked example, a second walkthrough and a recall check. Each of the 51 questions has four distinct answers and four explanations. The first stored choice is the key. The interface shuffles display position only. Independent editorial passes checked the cited pages, distractors, formulas and arithmetic. TX109 was narrowed to avoid two defensible answers. TX108 no longer gives away TX109. TX003 and TX012 now spell out the reasoning for the closest distractor. TX005 specifies the full list of results, TX112 names the basic IgG structure and the equal-layer example states the fixed-wavelength assumption. Related practice questions can teach the next concept. Timed sets defer feedback to submission. **Clinical review pending.**
 
-## Short mock questions
+## Questions returned to study
 
-The public questions in `content/mock-exams.json` use the same source rule and four-choice contract as regular practice. The ASCP and AMT guides only inform pacing. The table lists the source pages across both forms. Each question has its own precise reference after submission.
+The public questions in `content/mock-exams.json` use the same source rule and four-choice contract as regular practice. The ASCP and AMT guides inform priorities. The table lists the original IDs of the 24 additional questions. These IDs persist for study and score history. Each question has its own precise reference after submission.
 
 | Textbook | ASCP IDs | AMT IDs | PDF pages |
 | --- | --- | --- | --- |
@@ -35,17 +35,19 @@ The public questions in `content/mock-exams.json` use the same source rule and f
 | Harmening, 7th ed. | SPK003, SPK007, SPK011 | MTK004, MTK008, MTK012 | 74–75, 143–144 |
 | Doucette, 3rd ed. | SPK004, SPK008, SPK012 | MTK001, MTK005, MTK009 | 100–101, 447, 449–450, 457, 460, 467 |
 
-The local forms use 54 separate text-only questions from BOC Study Guide (7th ed.), Harr (4th ed.) and Success! (4th ed.). The editorial check compared each prompt, all four options, its numbered key and rationale against the printed question and answer pages. The private match includes its original exam slot. Only fingerprints, subject and source positions are included in the form references. The [form list](exam-guides.md) shows the coverage and limits. No professional MLS review has taken place.
+Another 54 questions previously reserved in the local book sets now appear in ordinary practice. The historical assignment remains part of each match. See [study coverage](exam-guides.md) for current counts and limits.
 
 ## Updated lessons for existing libraries
 
-The [additional lessons](lessons.md#lessons-with-a-matching-library) use new explanations of specific passages from the supplied editions. Each has four sections, a worked example, a separate three-step exercise and a recall prompt. The references identify the teaching pages and the relevant book question and key pages. They use one-based PDF pages. Success! chapter files have separate pagination.
+The [additional lessons](lessons.md#lessons-with-a-matching-library) use new explanations of specific passages from the supplied editions. The expanded lessons include worked examples, independent practice and unscored checks. The references identify the teaching pages and the relevant book question and key pages. They use one-based PDF pages. Success! chapter files have separate pagination.
 
-The review connects 44 lessons to 163 local practice questions. Each lesson requires every assigned case. No case serves two chapters. The two additional readings require the matching edition for their illustrations. Of 820 eligible private cases, the remaining 657 are available under the corresponding book and subject. A correct source match by itself does not settle a clinical dispute. Thirteen additional cases were withheld for terminology, symbol, rationale or source conflicts. Clinical sign-off remains outstanding.
+The full match connects 45 lessons to 167 distinct practice questions. Each lesson requires every assigned case. The other 14 library readings require specific illustrations. The remaining eligible questions can be studied by book and subject. Earlier collections can unlock fewer readings.
+
+The 970 eligible study questions comprise 571 BOC Study Guide (7th ed.), 173 Harr (4th ed.) and 226 Success! (4th ed.) records. Of 2,338 stored records, 1,368 remain outside the available set. The new library restores the printed wording on 26 illustrated questions. Exact matches for the earlier wording keep those same IDs valid on older devices. Two image questions include supplementary explanations identified as Fieldbook text. A source match is an editorial check. Clinical review remains outstanding.
 
 ## Optional textbook illustrations
 
-The public download contains only placement information. Twenty-two local illustrations are available in eleven lessons with a matching bank and editions. The captions identify the figure, table or list and PDF page. Thirteen arrows across ten illustrations can be toggled for study. No scored prompt uses these annotations.
+The download supplies mapping data, captions and optional pointers. The images come from local material. A fully matched collection shows 138 figures across 39 lessons. Of those, 116 use separately checked image bytes from the selected library and 22 use the exact volume and region listed below. A matching subject label alone cannot supply a figure. Lessons include 39 optional arrows. The 34 illustrated questions use neutral image labels before grading. Their feedback includes 11 arrows across the set.
 
 | Lesson | Reference | What was checked |
 | --- | --- | --- |
@@ -68,9 +70,9 @@ Do not promote archival coordinates or earlier lesson placements into this list.
 - `content/history.json` preserves metadata for 140 former lessons, 1,814 former questions, 140 recall IDs and 80 additional drills. The old text, keys, explanations, exercise data, images and web references are absent. Prior exam slots preserve historical assignments and identify the original role of a local item. No old form is active.
 - `tools/content.py` validates the public source, history, eligible private fingerprints and local illustration mappings against separate digests before generating `app/generated.json`. A new JSON file, a self-declared status or a new URL cannot activate material. Keep the lock unchanged until a reviewer has compared every edited field to a specific page. A digest detects edits. It cannot establish truth.
 - `app/core/studyMatches.json` contains only fingerprints and source positions. Each digest binds a local ID, original assignment, study role, stem, ordered options, explanation and ordered neutral prompt images. Each record contains the book number, question page, key page and any required WebP digests. Never commit the underlying items or the private decision ledger.
-- Local matches are for personal practice. Keep mock assignments separate. Ignore automatically chosen feedback and lesson figures. If an image required by an item is missing or changed, hold the entire item. Display the book and page after submission. Show no additional prompt arrows.
+- Local matches are for personal practice. Retain the original slot for history. Allow only reviewed feedback and lesson figures. If an image required by an item is missing or changed, hold the entire item. Display the book and page after submission. Show no additional prompt arrows.
 - History validation resolves the old and current IDs. Study, timed practice and review use the active set only. A retired session keeps its saved answers and absolute deadline. The learner can discard that session without erasing past logs or notes. Never silently regrade, auto-reset or relabel an old answer.
-- The desktop packaging check compares the prepared build with its content and assets. The archive verifier independently checks the actual file list, source labels, reserved pools and history shape. An earlier installed app and older release archives retain their original content.
+- The desktop packaging check compares the prepared build with its content and assets. The archive verifier independently checks the actual file list, source labels, study eligibility and history shape. An earlier installed app and older release archives retain their original content.
 
 ## Required review before expanding the set
 

@@ -111,7 +111,7 @@ function installMenu() {
       { role: 'editMenu' },
       {
         label: 'Go',
-        submenu: ['Study', 'Library', 'Exams', 'Progress'].map((page, index) =>
+        submenu: ['Study', 'Library', 'Progress'].map((page, index) =>
           item(page, page, 'CmdOrCtrl+' + (index + 1)),
         ),
       },
@@ -129,7 +129,7 @@ function installMenu() {
       {
         role: 'help',
         submenu: [
-          item('guide', 'Exam guide'),
+          item('guide', 'Timed practice guide'),
           ...(updatesEnabled ? [item('updates', 'Check for updates…')] : []),
           {
             label: 'Get the latest desktop release…',

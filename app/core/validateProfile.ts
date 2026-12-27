@@ -124,6 +124,11 @@ function isProfile(value: unknown, pool: Lookup): value is Profile {
   if (
     p?.version === 1 &&
     (p.plan === undefined || validPlan(p.plan)) &&
+    (p.alternatePlan === undefined ||
+      (!!p.plan &&
+        validPlan(p.alternatePlan) &&
+        !!p.alternatePlan.target &&
+        p.alternatePlan.target !== (p.plan.target ?? 'ASCP'))) &&
     Array.isArray(p.log) &&
     p.log.every(
       (a) =>

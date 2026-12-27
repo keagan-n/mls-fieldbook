@@ -3,7 +3,6 @@ const { contextBridge, ipcRenderer } = require('electron')
 const commands = new Set([
   'Study',
   'Library',
-  'Exams',
   'Progress',
   'export',
   'preferences',

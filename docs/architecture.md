@@ -4,7 +4,7 @@
 
 The compiler reads `content/textbooks.json` for the public set,
 `content/library-lessons.json` for conditional lessons, `content/mock-exams.json`
-for public mock questions and private form references, and `content/history.json`
+for migrated questions and historical form references, and `content/history.json`
 for version-1 compatibility. Separate content digests reject drift. No former
 lesson body, question, key, drill text or source link is in the historical index.
 `app/generated.json` is embedded in the renderer after validation.
@@ -15,8 +15,7 @@ the shell mounts. Validated local items must match their transcription and
 approved prompt image bytes before admission.
 Before the first screen, `installLocalLibrary` checks each eligible item and
 resolves this version's lessons against the selected bank. A practice lesson
-needs its full set of assigned questions in the right subject. The two extra
-illustrated readings each need the matching volume reference. Only then are
+needs its full set of assigned questions in the right subject. An illustrated reading needs all its verified figure references. A local crop must match both the reviewed lookup and its byte digest. Only then are
 reading, search, topic practice and recall connected. The original assignment remains in
 `caseIndex` for saved records. The UI uses the current assignment in memory.
 The desktop store keeps all original local records. Reload after a library
@@ -27,16 +26,11 @@ The nine included lessons stay readable with examples. With a selected bank,
 their cases and recall prompts leave the active indexes. The search cache uses
 the new reading objects. Known IDs still validate old sessions, notes and
 reading lists. Coverage and accuracy use active practice only. A locked or
-unreadable bank has no active questions. Public cases and forms are available
-only with no bank selected.
+unreadable bank has no active questions. Public cases appear only without a selected bank.
 
-`mockExams` identifies available forms. A complete library form requires every
-item to match its reviewed digest, original slot, subject and pool. Only active
-form members enter `byId` alongside regular cases. Reserved questions stay out
-of `cases`, `studyBank`, topic selection and practice coverage. Exam sessions
-must match one whole form for their credential. Retired sessions cannot be
-silently scored. An explicit discard releases a session while keeping the log. See [content](content.md)
-and [learning design](learning.md).
+The original form index exists only to recover a saved session or result from an earlier version. Study accepts each reviewed question independently. Slot, area and original option indices remain part of the match. The app checks restored plate prompts against a second text fingerprint and the same image bytes. An unavailable item cannot be replaced by a similar item.
+
+The existing version-1 plan is the active selection. The optional alternatePlan stores the other credential’s subjects, topics, date and size. Both targets share one answer log. Attempts recorded as Exam remain historical and never count as study answers. See [study coverage](exam-guides.md) and [learning design](learning.md).
 
 ## Renderer
 

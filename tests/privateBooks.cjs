@@ -382,9 +382,15 @@ test('shipped lesson links point to valid sections and contain no file paths or 
   assert.equal(initial.length, 11)
   assert.equal(new Set(initial.map((r) => r.lessonId)).size, 5)
   assert.equal(initial.flatMap((r) => r.pointers ?? []).length, 8)
-  assert.equal(mappings.length, 22)
-  assert.equal(new Set(mappings.map((r) => r.lessonId)).size, 11)
-  assert.equal(mappings.flatMap((r) => r.pointers ?? []).length, 13)
+  assert.equal(mappings.length, 138)
+  const archived = mappings.filter((m) => m.archive)
+  assert.equal(archived.length, 116)
+  for (const key of ['lookup', 'digest']) {
+    assert.equal(new Set(archived.map((m) => m.archive[key])).size, 116)
+    for (const m of archived) assert.match(m.archive[key], /^[0-9a-f]{64}$/)
+  }
+  assert.equal(new Set(mappings.map((r) => r.lessonId)).size, 39)
+  assert.equal(mappings.flatMap((r) => r.pointers ?? []).length, 39)
   assert.ok(
     libraryLessons.filter((l) => l.readingOnly).every((l) => mappings.some((r) => r.lessonId === l.id)),
   )
@@ -398,7 +404,7 @@ test('shipped lesson links point to valid sections and contain no file paths or 
     assert.match(region.book, /^[a-f0-9]{64}$/)
     assert.equal(
       Object.keys(region)
-        .filter((key) => key !== 'pointers')
+        .filter((key) => key !== 'pointers' && key !== 'archive')
         .sort()
         .join(','),
       'book,height,label,lessonId,page,section,width,x,y',

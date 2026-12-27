@@ -1,10 +1,78 @@
-import type { Plan } from './profile'
-import { areas, practiceLesson, topicIndex, studyBank, checkpoints, type Case } from './library'
+import type { Plan, Profile } from './profile'
+import {
+  areas,
+  practiceLesson,
+  topicIndex,
+  studyBank,
+  checkpoints,
+  type Case,
+  type Credential,
+} from './library'
 import { DAY, sample, shuffle, type HistoryMap } from './schedule'
 
 export const priorities = ['Chemistry', 'Hematology', 'Blood banking']
 export function defaultPlan(): Plan {
-  return { examDate: '', size: 12, subjects: priorities.slice(), topics: [], target: 'ASCP' }
+  const subjects = priorities.slice()
+  if (studyBank.some((q) => q.local && q.area === 'Microbiology')) subjects.push('Microbiology')
+  return { examDate: '', size: 12, subjects, topics: [], target: 'ASCP' }
+}
+// Relative practice priorities from page 1 of each supplied outline. ASCP
+// uses range midpoints. AMT groups related work areas under the existing
+// subject IDs. Weights never add a subject the learner has deselected.
+export const blueprints: Record<
+  Credential,
+  { area: string; title: string; share: string; weight: number }[]
+> = {
+  ASCP: [
+    'Blood banking',
+    'Chemistry',
+    'Hematology',
+    'Microbiology',
+    'Urinalysis',
+    'Immunology',
+    'Lab operations',
+  ].map((area, index) => ({
+    area,
+    title: area,
+    share: index < 4 ? '17–22%' : '5–10%',
+    weight: index < 4 ? 19.5 : 7.5,
+  })),
+  AMT: [
+    { area: 'Lab operations', title: 'General laboratory', share: '14.3%', weight: 30 },
+    { area: 'Chemistry', title: 'Chemistry', share: '21.4%', weight: 45 },
+    { area: 'Hematology', title: 'Hematology', share: '15.2%', weight: 32 },
+    { area: 'Hematology', title: 'Coagulation and hemostasis', share: '7.1%', weight: 15 },
+    { area: 'Immunology', title: 'Immunology and serology', share: '3.8%', weight: 8 },
+    { area: 'Blood banking', title: 'Immunohematology', share: '10.5%', weight: 22 },
+    {
+      area: 'Blood banking',
+      title: 'Blood banking and transfusion services',
+      share: '8.1%',
+      weight: 17,
+    },
+    { area: 'Microbiology', title: 'Microbiology', share: '14.8%', weight: 31 },
+    { area: 'Urinalysis', title: 'Urinalysis and body fluids', share: '4.8%', weight: 10 },
+  ],
+}
+export function priorityWeight(target: Credential = 'ASCP', area: string) {
+  return blueprints[target].reduce((sum, row) => sum + (row.area === area ? row.weight : 0), 0) || 1
+}
+export function planFor(p: Profile, target: Credential): Plan {
+  const current = p.plan ?? defaultPlan()
+  if ((current.target ?? 'ASCP') === target) return { ...current, target }
+  if (p.alternatePlan?.target === target) return p.alternatePlan
+  const offered = areas.filter((area) => studyBank.some((q) => q.area === area))
+  const defaults =
+    target === 'AMT'
+      ? ['Chemistry', 'Hematology', 'Blood banking', 'Lab operations', 'Microbiology']
+      : [...priorities, 'Microbiology']
+  const selected = defaults.filter((a) => offered.includes(a))
+  return { ...defaultPlan(), target, subjects: selected.length ? selected : priorities.slice() }
+}
+export function savePlan(p: Profile, plan: Plan): Profile {
+  const prior = p.plan ?? defaultPlan()
+  if ((prior.target ?? 'ASCP') === (plan.target ?? 'ASCP')) return { ...p, plan }
+  return { ...p, plan, alternatePlan: { ...prior, target: prior.target ?? 'ASCP' } }
 }
 function utc(date: string) {
   const [y, m, d] = date.split('-').map(Number)

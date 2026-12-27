@@ -276,11 +276,12 @@ def assemble(exam, practice, chapters, checkpoints=(), amt=()):
 
 # The locks cover independent review decisions. A reference field or an import's
 # self-declared review status never grants permission to publish a lesson.
+FIGURE_LOCK = "33cfabbbfe8fa5a3ce8846596cf817c2ec3a09cc49136f2b0251543b9e0eaab0"
 HISTORY_LOCK = "37d880165744aea58b426a1d82ae04351caa21640be7ab5391abda4ffd858baf"
-REGION_LOCK = "80980c0a570032acedd56ece42e0701176e9ac8e47e8ef193b0170437c40d6e3"
-LESSON_LOCK = "c21da60884e3c9297f8c666999652a9505fc420cb9263e8d9ef8c4d977613a5d"
-MATCH_LOCK = "b450d5010eb340a0b72fa9800b080ad0217bd2cb0702c9bc2fa85855f7403b9f"
-BOOK_LOCK = "a682746d20973826ea83ae4df27257bf4f73ca29e8e41177f8d2bbdc93e8482c"
+REGION_LOCK = "c75fe1e665774e6766bc7b2901aaf7d413fcb0d407eef9cf0172ed28eae06888"
+LESSON_LOCK = "3a9118781f025c9060bbd5f079bb03068099e9f4cc729a6626f5cb0a7cdf29c4"
+MATCH_LOCK = "f4c8461cbe43b3ed07decd706c3a8625cd67dbea6ce23d79c7ea52a94d0d66e8"
+BOOK_LOCK = "cc8b0fd71e88e6e1d8ac764a5e3d5d6241e704d42ca13cad066587a4a3f41834"
 
 
 def digest(value):
@@ -312,10 +313,32 @@ def validate_extensions(chapters, matches, regions, reserved):
                 "group",
                 "requires",
                 "readingOnly",
+                "checks",
             },
             f"Unexpected library data in {key}",
         )
         text_fields(chapter, ["group"])
+        checks = chapter.get("checks", [])
+        if checks:
+            require(
+                len(checks) == 2
+                and len(
+                    {
+                        x["prompt"]
+                        for x in checks
+                        + [
+                            chapter["recall"],
+                            chapter["example"],
+                            chapter["walkthrough"],
+                        ]
+                    }
+                )
+                == 5,
+                "Duplicate practice prompt",
+            )
+            for x in checks:
+                require(set(x) == {"prompt", "solution"}, "Invalid teaching exercise")
+                text_fields(x, ["prompt", "solution"])
         needs = chapter["requires"]
         require(isinstance(needs, list), f"Missing evidence for {key}")
         if chapter.get("readingOnly") is True:
@@ -337,7 +360,7 @@ def validate_extensions(chapters, matches, regions, reserved):
     )
 
 
-MOCK_LOCK = "f1054a7ef16a0743f0f38705664d55c81e576faf4c3b4549d9ee0222630fae20"
+MOCK_LOCK = "c3fb46d999dd393b57c15baafd72a794692cefc14a47ff13156e24ab2de41822"
 
 
 def compile_mocks(bundle, lessons, ids, stems, practice):
@@ -438,6 +461,37 @@ def compile_content() -> dict:
     require(
         digest(matches) == MATCH_LOCK, "Changed private study eligibility needs review"
     )
+    notes = json.loads((ROOT / "app/core/figureReview.json").read_text(encoding="utf8"))
+    require(digest(notes) == FIGURE_LOCK, "Changed picture review needs approval")
+    require(
+        set(notes) == {d for d, r in matches.items() if len(r) > 3},
+        "Missing or unmatched picture review",
+    )
+    variants = [n["revision"] for n in notes.values() if "revision" in n]
+    require(
+        len(variants) == len(set(variants))
+        and all(
+            re.fullmatch(r"[a-f0-9]{64}", v) and v not in matches for v in variants
+        ),
+        "Invalid restored prompt",
+    )
+    for d, note in notes.items():
+        require(
+            len(matches[d]) == 4
+            and set(note) <= {"label", "pointers", "erratum", "explanation", "revision"}
+            and string(note.get("label")),
+            "Invalid image reference",
+        )
+        require(
+            not re.search(r"LX[0-9a-f]{20}|https?://|www\\.", json.dumps(note), re.I),
+            "Private picture data",
+        )
+        for pt in note.get("pointers", []):
+            require(
+                len(pt) == 2
+                and all(isinstance(v, (float, int)) and 0 <= v <= 1 for v in pt),
+                "Bad arrow position",
+            )
     chapters = [dict(l, cases=[]) for l in source["lessons"]]
     _, index = index_lessons(chapters)
     ids = {r["id"] for k in ("topics", "cases") for r in history[k]}
@@ -509,5 +563,5 @@ if __name__ == "__main__":
     print(
         f"{len(bundle['cases'])} public cases · {len(bundle['lessons'])} public lessons · "
         f"{len(bundle['libraryLessons'])} conditional library lessons · "
-        f"{len(bundle['forms'])} ASCP and {int(bool(bundle['amtForm']))} AMT public mocks · {len(bundle['libraryExams'])} library mocks"
+        f"{len(bundle['mockCases'])} migrated study cases"
     )

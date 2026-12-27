@@ -36,15 +36,19 @@ export function Builder({ value: v, change }: { value: Selection; change: (value
   }
   const canLevel = studyBank.some((c) => (!v.area || v.area === c.area) && c.level === 'Foundation')
   const catalog = practiceTopics()
+  const visual = studyBank.filter((q) => q.images?.length)
+  const imageTopics = new Set(visual.map(practiceGroup))
   const all = studyBank.filter(
     (q) =>
       (!v.area || q.area === v.area) &&
       (!v.level || v.level === q.level) &&
+      (!v.withImages || q.images?.length) &&
       eligible(q.id, v.filter, history, profile.saved, now),
   )
   const visible = [...catalog.values()].filter(
     (l) =>
       (!v.area || l.area === v.area) &&
+      (!v.withImages || imageTopics.has(l.id)) &&
       matches(
         [
           l.title,
@@ -79,7 +83,15 @@ export function Builder({ value: v, change }: { value: Selection; change: (value
       <SubjectList
         practice
         current={v.area}
-        set={(area) => change({ ...selection(area), mode: v.mode, size: v.size, filter: v.filter })}
+        set={(area) =>
+          change({
+            ...selection(area),
+            mode: v.mode,
+            size: v.size,
+            filter: v.filter,
+            withImages: v.withImages && visual.some((q) => !area || q.area === area),
+          })
+        }
       />
       <section className="topic-list">
         <h1>{v.area ? officialName(v.area) : 'All subjects'}</h1>
@@ -90,6 +102,19 @@ export function Builder({ value: v, change }: { value: Selection; change: (value
               {f}
             </button>
           ))}
+          {visual.some((q) => !v.area || v.area === q.area) && (
+            <button
+              aria-pressed={!!v.withImages}
+              onClick={() =>
+                patch({
+                  withImages: !v.withImages,
+                  topics: v.withImages ? v.topics : v.topics.filter((t) => imageTopics.has(t)),
+                })
+              }
+            >
+              With images
+            </button>
+          )}
         </div>
         <SearchBox
           query={v.search}

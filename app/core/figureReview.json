@@ -1,0 +1,199 @@
+{
+  "a4160637c2a04a1cbe85ed51d00535cad618795d0ef4baaaf9f5f4a17271835e": {
+    "label": "Red cell membrane and shape · BOC, question 7, PDF p. 330"
+  },
+  "dd4dee19688633c537726bdff1b1fa33dbf14b21c98e7f7e4a741a5de664cc58": {
+    "label": "Erythroid maturation · BOC, question 242, PDF p. 373"
+  },
+  "7e4d1e782b9dd1213495c9638734faf00a5e706993e223fc6297bf275bfd93d7": {
+    "label": "Red cell inclusion · BOC, question 8, PDF p. 330"
+  },
+  "e0f277e3195edba0ec1b5364aaf5193281fe486c7d8c0e4d6189ce414243dbbd": {
+    "label": "Reticulocytes · BOC, question 199, PDF p. 363"
+  },
+  "001f31cc1d4c0d8d476471e7cf3a8c445ee18d07de0973a06d665c8333c77589": {
+    "label": "Reactive lymphocytes · BOC, question 256, PDF p. 376",
+    "erratum": "The printed explanation uses “Reative” for “Reactive.”"
+  },
+  "d9e32eebf62ef8027ca08ed8eb24d8ce85941b3dfeba637b75e5e505043f65fd": {
+    "label": "Precision and target position · BOC, question 199, PDF p. 611"
+  },
+  "ceae2c2ccd86dff71694dea086b94b6765ced39ce1b81ee85620ecf527673d13": {
+    "label": "Serum protein fractions · BOC, question 164, PDF p. 171"
+  },
+  "228ef56a808e4f448013ed0b7ff0b8a36865017d917c944fc031d8fbd82aff58": {
+    "label": "Urinary crystals · BOC, question 105, PDF p. 256"
+  },
+  "b027b3cbaec543f9befd6fc122f3291dc0db7f288ad0857b7126e9c76781daaf": {
+    "label": "Red cell size and staining · Harr, plate 31, PDF p. 286",
+    "pointers": [
+      [
+        0.839,
+        0.409
+      ]
+    ],
+    "revision": "f2d74cb5654c3dcf9df6fe13e1439adf25a05a6d73db2d37d906e208c5439c7c"
+  },
+  "9acd47fabcebd4e2e6d5eb7876744fc63b3692c820af664eea1ee613ccb9ac4b": {
+    "label": "Red cell shapes and immature forms · Harr, plate 36, PDF p. 286",
+    "pointers": [
+      [
+        0.785,
+        0.303
+      ]
+    ],
+    "revision": "264b3476699b0b0990d770a581ffbbad5d5e237fa3353b1b360670f1fa986f85"
+  },
+  "f5dd403f6b7bad111dfe1fcee10e3b1ac4e93c88cd513dd760451462d607f625": {
+    "label": "Basophilic stippling · Harr, plate 37, PDF p. 286",
+    "pointers": [
+      [
+        0.613,
+        0.397
+      ]
+    ],
+    "revision": "002d9c5fa1591f1c860294f4170fb76ccf562ac71dabce65b4c1baac7a1ef735"
+  },
+  "22f814fc4053b825b7ce5c616d52855bb695245bb33489a215a3c2352de86151": {
+    "label": "Variation in red cell size and shape · Harr, plate 38, PDF p. 287",
+    "pointers": [
+      [
+        0.476,
+        0.398
+      ]
+    ],
+    "revision": "7bd78c20c09702ba3e5ed6c9a250ed8dafdd4b9023590a95e4ec6623605a039c"
+  },
+  "37bc32659f20f4a27646e88f45457331a888b263dabb0f60f65d6e7455905350": {
+    "label": "Marrow iron distribution · Harr, plate 40, PDF p. 287",
+    "revision": "7e40d7f8211b0b76d591c73408b2e1c6870c1bd3af7a1997c9139566640e3afe"
+  },
+  "0cbca6e7dfc290b9ddfeeeb6f03046620ff480c9cffed73bcf9e8bd860bf3241": {
+    "label": "Plasma cells · Harr, plate 42, PDF p. 287",
+    "pointers": [
+      [
+        0.541,
+        0.579
+      ]
+    ],
+    "revision": "e232a14ab65c3225959e6719fd95f46ebb5e059fe04de90594d160bce2ac3dab"
+  },
+  "14f1b78a48b132971ccaeb7ebabb893aa1359f112669c7f54ded391868aec7af": {
+    "label": "Blast morphology · Harr, plate 46, PDF p. 287",
+    "pointers": [
+      [
+        0.726,
+        0.369
+      ]
+    ],
+    "revision": "a3100ef1def569ec6cf7f87d05d6fc56bc91a9ce42d4fff95d459bd8fee04363"
+  },
+  "d90178dd51251e89c1503acbd7be662906820ccdbb6a12db97482003458faa11": {
+    "label": "Promyelocyte · Harr, plate 48, PDF p. 287",
+    "revision": "88a1516a032515a4d8271b249142e92a9bbbadc392c713582ff1e17016047384"
+  },
+  "670c7cc70ad5616a50555d090357f741e46ea54fded4a9731b43ae17b297f2c5": {
+    "label": "Electrophoresis lanes · Harr, plate 2, PDF p. 284",
+    "pointers": [
+      [
+        0.732,
+        0.621
+      ]
+    ],
+    "revision": "9e8e35d6addb55c55d53289983c75e72ccd63781a4433319f86432b248d6763c"
+  },
+  "fd433b6062f30540f52f7d48cd9aea49bc720bf5921b5823fa9333fdf012f469": {
+    "label": "Renal epithelial cell · Harr, plate 52, PDF p. 287",
+    "pointers": [
+      [
+        0.613,
+        0.394
+      ]
+    ],
+    "revision": "f9168be86bb67a494c7f4a408f5ec3dfa73f036fc49f69bb475db218f812265b"
+  },
+  "f75a11c7a66411773c168074d90791b3efcb5fbb7db5b65931756c6927047b41": {
+    "label": "Uric acid crystals · Harr, plate 24, PDF p. 286",
+    "pointers": [
+      [
+        0.54,
+        0.12
+      ]
+    ],
+    "revision": "8f9c36ff025694186d41412d26de61cafc06520005efaa377afa31566ec1db55"
+  },
+  "4668b20c2339ab389de224d9ec1f94eb5f6363b9780a7fccd1232e0ae3553841": {
+    "label": "Oval fat body · Harr, plate 23, PDF p. 286",
+    "pointers": [
+      [
+        0.524,
+        0.434
+      ]
+    ],
+    "revision": "dba062c7cad8cffc5bd404229be8133c31be0f61ac510d028ff6ebbc82f7867a"
+  },
+  "6aedbf9672bfbe8999c9eb9f1977622c7aed48f060e6f6e82c4221f21be8f4af": {
+    "label": "Cystine crystals · Harr, plate 27, PDF p. 286",
+    "pointers": [
+      [
+        0.803,
+        0.42
+      ]
+    ],
+    "revision": "d65cffee141627f0d39fec55b5d92497479e9820366851564ccbb6b06821d784"
+  },
+  "1866cc3c3b09f05bfe6cad4ecf5cbbf0c574f9037ec3ea748eb614abeaf9111d": {
+    "label": "Protein fraction boundaries · Harr, plate 3, PDF p. 284",
+    "revision": "f957ff8a8bb00f3b3c09909ef5cb2b096169c63513121fa8d77a234de7269f42"
+  },
+  "f77e5f0369d3e41ef3e54ea73864c71b8fcbfa39c354e4f6237a5867b177d7ec": {
+    "label": "Howell–Jolly bodies · Success! Color Plates, plate 1, PDF p. 1",
+    "revision": "ed33024b324b4018cfa0cff7581e1704fab5b28aea3bd161a8709d6f333d3a81"
+  },
+  "d308e4dac97323cfe7e5c5bbe7d763a2c53f22f630875a222c2195d5b4bcfdad": {
+    "label": "Orthochromic normoblasts · Success! Color Plates, plate 2, PDF p. 1",
+    "revision": "e4a3954510ecb5da9d091b77f33fa43e8c1e84e8ef8005cc6d945a5c062d6cc5"
+  },
+  "27b9eb323240611ad2009699c071a5a7314ea4c795f2a4d257686ee052b206d6": {
+    "label": "Red cell inclusions · Success! Color Plates, plate 9, PDF p. 2",
+    "revision": "64f154efec38f4fedb146766208598c8fef75c0e95b974b95e3945a706aa14c9"
+  },
+  "5145d65627f57cac150bd56ed31afd37b10960213ae4891295a4e876a00e2a2e": {
+    "label": "Sickle cells · Success! Color Plates, plate 10, PDF p. 2",
+    "revision": "664c1dced4c15a74bea7d727836c7342f2fb0c5a20b6b0c0944d8bb4041bb84e"
+  },
+  "e622b56ec61a95dd0193bbbb3a81e13702a9f1bacef1b23e8b67e1c511d4f24d": {
+    "label": "Fiber artifact · Success! Color Plates, plate 48, PDF p. 8",
+    "revision": "df308181a94350d2ad05bd0525abb132833bb150c9c45946aef29f773601cd38"
+  },
+  "4c5ead3d9daaaf86c5f46eb6021281c94023edf58aca51960842f0907706b64e": {
+    "label": "Urinary cast matrix · Success! Color Plates, plate 53, PDF p. 9",
+    "revision": "94cd0ae8b080fca68da8114e30d40f49c70726286ccf0e04679967ef69d9f6fc"
+  },
+  "2258e59788b3df05f33d020938c0196b34d12d53dadf86fa678c362a25f7d9c3": {
+    "label": "Prozone pattern · Success! Color Plates, plate 23, PDF p. 4",
+    "revision": "3697b41b8e95842afb0c83e76069755c269babb2ac8a7a1ca80a6697c20286df"
+  },
+  "c6ba11f0da682faf3a216adf815f49f9491e74d39cfa6007431329ef3d337ed4": {
+    "label": "Immunoglobulin structure · Success! Color Plates, plate 22, PDF p. 4",
+    "revision": "d3fde17cc78802dfd919910b124a30a84833dbe78d79c0fe8c74f64068923ec4"
+  },
+  "e8d4312ccc5c833bac10ca82fb571f1fc8a5de7ad40b337453fda24ac30ec0b2": {
+    "label": "Precipitin lines of nonidentity · Success! Color Plates, plate 24, PDF p. 5",
+    "revision": "c6e7edd968e402712ca280a56c0fde06b2d9d1f3181c7475fad99ca8aa1f9f47"
+  },
+  "d1f850eebd0fe2b0fe6a121f269e030aca0cb3c8c45f2ba8093b49fb204e8e06": {
+    "label": "Precipitin lines of identity · Success! Color Plates, plate 24, PDF p. 5",
+    "revision": "86053f1dce25a9cc65b4792ee7bc61b5a3dcec0b46f3f22607f7a33898803ad6"
+  },
+  "882e0ea9473c6d4ac6b5c458602fd24226462d8523f6df7d9bab9ede961d83c0": {
+    "label": "Reactive lymphocyte population · Success! Color Plates, plate 12, PDF p. 2",
+    "explanation": "A range of reactive lymphocyte appearances fits the clinical clues in the question. Infectious mononucleosis is the best fit among these choices. The image alone cannot distinguish all causes of reactive lymphocytosis. See Success! chapter 2, PDF p. 124.",
+    "revision": "cca0eed95e53cb47c5e841956444b402971b432844bccb06ee368fa9929976dc"
+  },
+  "c5b582fd96ebf30254e01f4c780afc8051167e0766cfcbc6c4c291c244d685ff": {
+    "label": "Spherocytes · Success! Color Plates, plate 8, PDF p. 2",
+    "explanation": "Spherocytes have a dense center and little visible central pallor. Both hereditary and immune causes can give this appearance. The image supports the pair of conditions without distinguishing between them. See Success! chapter 2, PDF p. 109.",
+    "revision": "158bb56525d966468e8f7858b3b56eabc8d02bbb1c3cf8569598e6fae7e6ba58"
+  }
+}

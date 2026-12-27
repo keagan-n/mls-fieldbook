@@ -307,11 +307,22 @@ textarea {
   stroke-linejoin: round;
   filter: drop-shadow(0 1px 1px #0005);
 }
-.study-figures .pointer-toggle {
-  display: block;
-  margin: 2px auto;
-  font-size: 0.875rem;
+.figure-tools {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 0 14px;
+  margin-top: 4px;
 }
+.figure-tools .text {
+  font-size: 0.875rem;
+  min-height: 32px;
+}
+.study-figures figure {
+  min-width: 0;
+}
+
 .study-figures figure:has(.study-figure[aria-pressed='true']) {
   flex-basis: 100%;
   overflow: auto;

@@ -27,16 +27,13 @@ python3 tests/desktop_preview.py
 ```
 
 Set `PW_CHANNEL=chrome` to use installed Chrome. For a subset, set
-`PW_TEST` to space-separated scenario names such as `study recovery reset_progress waiting timed mocks`.
+`PW_TEST` to space-separated scenario names such as `study recovery reset_progress waiting timed credentials`.
 Other names are reading, topics, lessons, lesson_exit, retired, all_cases, library_transfer, bank_switch, drills, curriculum and
 updates. The preview serves dist on loopback and reports unexpected requests
 and page errors. Screenshots go to ignored tests/output. Browser update
 scenarios simulate the bridge. Native tests exercise the packaged application.
 
-The `bank_switch` scenario checks that locked or unreadable banks cannot expose public questions or regrade saved sessions. The `mocks` scenario covers both public forms, saved order and deadline,
-flags and revisions, feedback timing, citations, score history and expiry.
-`tests/libraryMocks.test.ts` uses synthetic data to check private form
-selection, including missing items, changed choices and unexpected figures.
+The `bank_switch` scenario checks that locked or unreadable banks cannot expose public questions or regrade saved sessions. The `credentials` scenario checks selection, exam weights and saved dates. The `timed` scenario checks flags, review and expiry. The `all_cases` scenario exercises all 51 included questions. Synthetic fixtures verify historical form recovery, independent item eligibility, missing images, changed bytes and unexpected answer choices.
 Verify against a matching bank only in an authorized isolated profile.
 
 ## Desktop

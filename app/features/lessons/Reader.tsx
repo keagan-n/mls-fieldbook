@@ -211,11 +211,15 @@ export function Reader({
           {l.recall && (
             <section>
               <h2>Check your recall</h2>
-              <p>{l.recall.prompt}</p>
-              <details className="reveal">
-                <summary>Reveal explanation</summary>
-                <Paragraphs body={l.recall.solution} />
-              </details>
+              {[l.recall, ...(l.checks ?? [])].map((check) => (
+                <div key={check.prompt}>
+                  <p>{check.prompt}</p>
+                  <details className="reveal">
+                    <summary>Reveal explanation</summary>
+                    <Paragraphs body={check.solution} />
+                  </details>
+                </div>
+              ))}
             </section>
           )}
           <details className="reveal">

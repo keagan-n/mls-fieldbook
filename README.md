@@ -6,7 +6,7 @@ A React desktop app for ASCP and AMT medical laboratory scientist exam prep. Cho
 
 ## Download and install
 
-Choose your computer below. The downloads are public and work without a GitHub account. This checkout contains the textbook rebuild. Previously published downloads keep their earlier curriculum until a new release is installed. Personal libraries and progress stay on the learner’s device. No terminal, development tools or separate account are needed to study.
+Choose your computer below. The downloads are public and work without a GitHub account. Install 0.6.2 for the new study plans and textbook lessons. Personal libraries and progress stay on the learner’s device. No terminal, development tools or separate account are needed to study.
 
 | Download | Install |
 | --- | --- |
@@ -49,24 +49,21 @@ For a manual check, use **Check for updates** at the bottom of Study or in the *
 | --- | --- |
 | ![Library with the new book-based lessons](docs/images/library.png) | ![A checked answer with its explanation and source control](docs/images/feedback.png) |
 
-**Exams** offers short ASCP and AMT mock exams with their own questions. Choose a form, flag questions and revise answers before submitting. The timer keeps its deadline if you leave. For a timed set based on your selected topics, use **Timed set**. **Progress** shows current coverage, earlier attempts and your notes. If a saved session contains retired questions, discard that session to start a new one. Your recorded answers stay in history.
+**ASCP MLS or AMT MLS** in the top bar opens your study preferences. Choose an exam to see its priorities, set a date and keep a separate topic selection. Study shares your reading progress, answers and review history across both. To practice with a timer, open **Library → Custom practice → Timed practice**. Your deadline stays fixed when you leave.
 
-[See the mock exam picker](docs/images/exams.png) · [See progress and recent results](docs/images/progress.png)
+[See study preferences](docs/images/credentials.png) · [See progress and recent results](docs/images/progress.png)
 
 ## What is included
 
-The public curriculum contains **9 lessons, 18 worked examples, 9 recall prompts, 27 regular practice cases and 24 questions in two short mock exams**. There are 0 cases with tables. Each public question has four explanations. Check the edition and PDF page in the lesson references or in the feedback after answering. The public wording and numerical examples are new applications of the cited book passages. The [source and review record](docs/content.md) describes the checks and limitations.
+The public curriculum contains **9 lessons and 51 study questions**. It includes a worked example, a second walkthrough and a self-check per lesson. Questions are original applications of the cited textbook material, with an explanation for each answer choice. The [review record](docs/content.md) identifies the editions and pages.
 
-| Section | Lessons | Regular practice | Delayed checks | ASCP mock questions | AMT mock questions | All questions |
-| --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| Chemistry | 1 | 3 | 0 | 3 | 3 | 9 |
-| Hematology | 2 | 6 | 0 | 3 | 3 | 12 |
-| Blood banking | 2 | 6 | 0 | 3 | 3 | 12 |
-| Microbiology | 0 | 0 | 0 | 0 | 0 | 0 |
-| Urinalysis and body fluids | 0 | 0 | 0 | 0 | 0 | 0 |
-| Immunology | 0 | 0 | 0 | 0 | 0 | 0 |
-| Lab operations | 4 | 12 | 0 | 3 | 3 | 18 |
-| **Total** | **9** | **27** | **0** | **12** | **12** | **51** |
+| Section | Lessons | Study questions |
+| --- | ---: | ---: |
+| Chemistry | 1 | 9 |
+| Hematology | 2 | 12 |
+| Blood banking | 2 | 12 |
+| Lab operations | 4 | 18 |
+| **Total** | **9** | **51** |
 
 **Clinical review pending.** This is an independent educational preview. The available set covers a small part of the curriculum. Scores do not predict certification results. See [exam scope](docs/exam-guides.md) and [how practice works](docs/learning.md).
 
@@ -74,17 +71,17 @@ The public curriculum contains **9 lessons, 18 worked examples, 9 recall prompts
 
 The public app works immediately. If you already have an authorized encrypted library, choose **Progress → Import library**, enter its password and choose the `.mlsbooks` file. Review the counts before choosing **Use library and reload**. The standard app remembers the key for your OS account. System authorization can still appear after an update. **Export library** creates a separate encrypted file and leaves out original PDFs unless you select them.
 
-**Already imported a compatible library?** Install a build containing the textbook revision and reopen it under the same account. The app selects library questions automatically for practice and exams. Only one question bank is active at a time. Keep your existing library and progress. **Progress → Study library** shows the number of additional lessons and eligible questions.
+**Already imported a compatible library?** Install a build containing the textbook revision and reopen it under the same account. The app selects library questions automatically for study. Only one question bank is active at a time. Keep your existing library and progress. **Progress → Study library** shows the number of additional lessons and eligible questions.
 
-| Material available on this device | Lessons | Practice cases | Short mocks | Mock questions | Lesson illustrations |
-| --- | ---: | ---: | ---: | ---: | ---: |
-| Public curriculum | 9 | 27 | 2 | 24 | 0 |
-| Complete matching practice bank | 53 | 820 | 4 | 54 | 0 |
-| Same bank and matching original books | 55 | 820 | 4 | 54 | 22 |
+| Available material | Lessons | Study questions | Lesson illustrations | Image questions |
+| --- | ---: | ---: | ---: | ---: |
+| Public curriculum | 9 | 51 | 0 | 0 |
+| Matching earlier library without volumes | 65 | 966 | 116 | 34 |
+| Expanded library with matching editions | 68 | 970 | 138 | 34 |
 
-The public bank has 51 questions. Selecting a compatible library replaces the public bank with up to 874 private questions. The nine included lessons remain available for reading and worked examples. Their public practice cases, recall prompts and the two public mock exams leave active study. Earlier scores and notes stay in history.
+With a library selected, all questions come from the local collection. The nine included lessons remain available as readings. Previous exam results stay in history. There is no separate mock exam mode.
 
-These counts describe the reviewed editions. A different bank or missing book can reduce them. Eleven lessons have illustrations. Use **Show arrows** where available. Two illustrated lessons cover epithelial cells and scientific names with a recall check. Another 44 library lessons include practice. The complete set has reading in seven subjects and questions in six. Microbiology currently has reading only. See the [lesson index](docs/lessons.md#lessons-with-a-matching-library).
+In **Library → Custom practice**, choose **With images** to study the illustrated cases. Captions and optional pointers appear after you check your answer or submit a timed set. In lessons, enlarge a figure and hide its caption to test yourself. Availability depends on exact text, images and book editions. See the [lesson index](docs/lessons.md#lessons-with-a-matching-library).
 
 The desktop app checks the selected bank before opening Study, Custom practice and timed sets. If a selected bank is locked or incomplete, the app withholds unavailable questions and never substitutes public ones. The stored count can exceed the available count. A changed key, missing figure or held question stays out of practice. The original library stays intact. Progress exports omit source files, questions and images. Restore a matching library before moving progress with local references to another device.
 
