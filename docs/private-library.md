@@ -26,12 +26,16 @@ explanation, subject assignment, role and ordered prompt figures. The renderer
 checks required image bytes before use. Import accepts additional historical
 records for recovery without making them available for study. The previous
 section links, automatic feedback images and full exam forms stay disabled.
-Each question is checked independently. The former 54 private form questions now join ordinary study. The earlier bank with the matching crops can open 966 questions and 65 lessons without separate PDF volumes. The expanded bank with the matching volumes opens 970 questions and 68 lessons. These counts replace the 51 public questions. Public readings remain, with their recall exercises hidden. Previous exam sessions keep their original IDs and deadlines.
+Each question is checked independently. The former 54 private form questions now join ordinary study. In app 0.6.3 the full 0.6.2 library can open 973 questions. Three previously held items passed an additional source comparison without any edits. A full 0.6.3 archive adds 37 more records, for 1,010 practice questions and 68 lessons. These counts replace the 51 public questions. Public readings remain, with their recall exercises hidden. Previous exam sessions keep their original IDs and deadlines.
 
-The expanded collection has 34 illustrated questions and 138 lesson illustrations. The app verifies 116 existing crops by their exact bytes. A matching PDF can supply the same region or an additional 22 illustrations. The learner never needs to open a source PDF. The Progress count of 59 library lessons excludes the nine included readings. Resetting progress never changes the selected library. A full replacement is verified separately before the app switches its selected snapshot. Leave room for both during import.
+The expanded collection has 45 illustrated questions and 138 lesson illustrations. The app verifies 116 existing crops by their exact bytes. A matching PDF can supply the same region or an additional 22 illustrations. The learner never needs to open a source PDF. The Progress count of 59 library lessons excludes the nine included readings. Resetting progress never changes the selected library. A full replacement is verified separately before the app switches its selected snapshot. Leave room for both during import.
 
 See [review rules](content.md). A content hold does not erase or redact the
 private archive, even on export.
+
+### Moving from 0.6.2 to 0.6.3
+
+Install the standard app first under the same OS account. Existing full libraries gain the new ASCP topic links immediately. Import the expanded archive separately for the extra questions and figures. The transfer checks all currently eligible questions, including unanswered ones, against the proposed matches and image fingerprints. The app checks the staged files again before switching. On cancellation the previous library stays selected. After restarting, check **Progress → Study library**. A matching full archive shows 2,375 stored records, 1,010 available for practice and 45 image questions. A progress reset or export is unnecessary.
 
 ## Import and export in the standard app
 

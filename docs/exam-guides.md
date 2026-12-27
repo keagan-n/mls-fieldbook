@@ -22,20 +22,22 @@ The supplied AMT MLS content outline (`AMT-MLS-Content.pdf`, page 1) has 210 que
 | Microbiology | 31 | 14.8% | Microbiology |
 | Urinalysis and body fluids | 10 | 4.8% | Urinalysis |
 
-## Available study material in 0.6.2
+## Available study material in 0.6.3
 
 With an active library the public questions and recall prompts are hidden. The last three columns describe a fully matched local collection. A smaller collection or different edition can unlock fewer lessons and questions. Image questions are included in the study counts.
 
 | Subject | Public questions | Library questions | With an image | Lessons with full library |
 | --- | ---: | ---: | ---: | ---: |
-| Chemistry | 9 | 297 | 3 | 14 |
-| Hematology | 12 | 239 | 19 | 20 |
-| Blood banking | 12 | 164 | 0 | 11 |
+| Chemistry | 9 | 304 | 5 | 14 |
+| Hematology | 12 | 249 | 20 | 20 |
+| Blood banking | 12 | 187 | 8 | 11 |
 | Lab operations | 18 | 145 | 1 | 12 |
 | Immunology | 0 | 69 | 4 | 6 |
 | Urinalysis | 0 | 52 | 7 | 3 |
 | Microbiology | 0 | 4 | 0 | 2 |
-| **Total** | **51** | **970** | **34** | **68** |
+| **Total** | **51** | **1,010** | **45** | **68** |
+
+**ASCP topic practice.** The full library links all 740 questions in the three focus subjects to 70 practice topics. Choose **Study → Choose topics**. Search for a term such as “Rh system” or “red cell indices”. The 30 earlier reading-linked choices remain available. The combined count includes each question once. A topic can have only one or two cases. Use Progress to check how many examples remain unseen, how first tries on new cases compare after at least 24 hours and how often repeats are correct.
 
 Coverage is uneven. Four questions in Microbiology leave substantial gaps in both outlines. A subject appearing here does not imply coverage of every objective or specimen type. No qualified MLS professional has signed off on these materials. Practice scores cannot establish exam readiness.
 

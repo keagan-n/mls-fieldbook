@@ -1,8 +1,11 @@
 import raw from '../generated.json?raw'
+import topicLinks from './studyTopics.json'
 
 export type Reference = string
 export type StudyImage = { id: string; label: string; pointers?: [number, number][] }
 export type Case = {
+  // Derived on admission. Never read from a bank, profile or question text.
+  practiceTopicId?: string
   teachingNote?: string
   local?: boolean
   images?: StudyImage[]
@@ -116,6 +119,16 @@ export const studyBank = cases.filter((c) => c.pool === 'study')
 export const topicIndex = new Map<string, Topic>(previous.topics.map((t) => [t.id, t]))
 for (const { id, title, area } of libraryLessons) topicIndex.set(id, { id, title, area })
 for (const { id, title, area } of lessons) topicIndex.set(id, { id, title, area })
+// Known topics keep v1 selections readable even when a volume is missing.
+// Membership is installed only after the item and its image bytes passed review.
+const readingIds = new Set(topicIndex.keys())
+export const topicByFingerprint = new Map<string, Topic>()
+for (const { id, area, title, requires } of topicLinks) {
+  const t = { id, area, title }
+  topicIndex.set(id, t)
+  for (const key of requires) topicByFingerprint.set(key, t)
+}
+export const knownReading = (id: string) => readingIds.has(id)
 export const caseIndex = new Map<string, CaseRecord>(
   previous.cases.map((q) => [q.id, { ...q, area: topicIndex.get(q.lessonId)!.area }]),
 )
@@ -126,10 +139,30 @@ export const practiceLesson = (id: string) => {
   const lesson = lessonMap.get(id)
   return !!lesson && !lesson.readingOnly
 }
-// Practice and progress must use the same groups. An assigned library case
-// has exactly one home. Unassigned cases keep their book and subject label.
-export function practiceTopics() {
-  const topics = new Map<string, Topic>(lessons.filter((l) => !l.readingOnly).map((l) => [l.id, l]))
+export const isStudyTopic = (id: string) =>
+  practiceLesson(id) || studyBank.some((q) => !!q.practiceTopicId && q.practiceTopicId === id)
+type Membership = Pick<Case, 'lessonId' | 'practiceTopicId'>
+export function topicMatches(q: Membership, ids: readonly string[]) {
+  return (
+    !ids.length || ids.includes(q.lessonId) || (!!q.practiceTopicId && ids.includes(q.practiceTopicId))
+  )
+}
+export function primaryTopic(q: Membership, target: Credential = 'ASCP') {
+  return (target === 'ASCP' && q.practiceTopicId) || q.lessonId
+}
+export function studyTopics(subjects: string[], target: Credential = 'ASCP'): Topic[] {
+  const selected = new Set(subjects)
+  const choices: Topic[] = lessons.filter((l) => !l.readingOnly && selected.has(l.area))
+  if (target === 'ASCP') {
+    const live = new Set(studyBank.map((q) => q.practiceTopicId))
+    for (const { id, area } of topicLinks)
+      if (selected.has(area) && live.has(id)) choices.push(topicIndex.get(id)!)
+  }
+  return choices
+}
+// Retain book-and-subject access in Custom practice and Progress.
+export function practiceTopics(target: Credential = 'ASCP') {
+  const topics = new Map(studyTopics(areas, target).map((l) => [l.id, l]))
   for (const q of studyBank) {
     const key = practiceGroup(q)
     if (q.local && !topics.has(key)) topics.set(key, { id: key, title: q.topic, area: q.area })
@@ -161,11 +194,8 @@ export function openable(session: {
   const stream = session.stream
   if (!stream) return true
   if (stream.lessonId && !practiceLesson(stream.lessonId)) return false
-  if (stream.topics?.some((id) => !practiceLesson(id))) return false
-  return studyBank.some(
-    (q) =>
-      stream.subjects.includes(q.area) && (!stream.topics?.length || stream.topics.includes(q.lessonId)),
-  )
+  if (stream.topics?.some((id) => !isStudyTopic(id))) return false
+  return studyBank.some((q) => stream.subjects.includes(q.area) && topicMatches(q, stream.topics ?? []))
 }
 export const checkpoints = cases.filter((c) => c.pool === 'checkpoint')
 // Startup switches the active bank before the shell reads progress. Keep the

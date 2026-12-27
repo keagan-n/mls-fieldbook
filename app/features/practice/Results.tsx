@@ -2,7 +2,15 @@ import { useState } from 'react'
 import { Arrow, Flag, Left } from '../../components/Icons'
 import { SaveCase } from '../../components/Common'
 import { useApp } from '../../shell/context'
-import { getCase, lessonMap, areas, secondsPerCase, reserved } from '../../core/library'
+import {
+  getCase,
+  lessonMap,
+  topicIndex,
+  primaryTopic,
+  areas,
+  secondsPerCase,
+  reserved,
+} from '../../core/library'
 import { breakdown, correct, formatClock, pacing } from '../../core/study'
 import { type Item, type Session } from '../../core/profile'
 import { priorities } from '../../core/plan'
@@ -46,12 +54,12 @@ function RevisitTopics({ s }: { s: Session }) {
   const needs = new Map<string, number>()
   for (const i of s.items) {
     if (i.pick === 0 && !i.unsure) continue
-    const { lessonId } = getCase(i.id)
-    if (!lessonMap.has(lessonId)) continue
+    const lessonId = primaryTopic(getCase(i.id), profile.plan?.target)
+    if (!topicIndex.has(lessonId)) continue
     needs.set(lessonId, (needs.get(lessonId) ?? 0) + 1)
   }
   const rank = (id: string) =>
-    topics.includes(id) ? 2 : Number(important.includes(lessonMap.get(id)!.area))
+    topics.includes(id) ? 2 : Number(important.includes(topicIndex.get(id)!.area))
   const top = [...needs].sort(([a, x], [b, y]) => rank(b) - rank(a) || y - x).slice(0, 3)
   if (!top.length) return null
   return (
@@ -59,7 +67,7 @@ function RevisitTopics({ s }: { s: Session }) {
       <h2>What to revisit</h2>
       <p>Missed, unsure or unanswered cases, with your study selections first.</p>
       {top.map(([id, n]) => {
-        const l = lessonMap.get(id)!
+        const l = topicIndex.get(id)!
         return (
           <div className="row" key={id}>
             <div className="grow">
@@ -68,9 +76,11 @@ function RevisitTopics({ s }: { s: Session }) {
                 {l.area} · {n} to revisit
               </small>
             </div>
-            <button className="text" onClick={() => learn(id)}>
-              Read lesson
-            </button>
+            {lessonMap.has(id) && (
+              <button className="text" onClick={() => learn(id)}>
+                Read lesson
+              </button>
+            )}
             <button className="secondary" onClick={() => focus(l.area, id)}>
               Practice <Arrow size={15} />
             </button>

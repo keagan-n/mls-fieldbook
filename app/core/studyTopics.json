@@ -1,0 +1,1302 @@
+[
+  {
+    "id": "ascp-che-carbohydrates-and-glucose",
+    "area": "Chemistry",
+    "group": "General chemistry",
+    "title": "Carbohydrates and glucose",
+    "requires": [
+      "1e1b0f7d2636d7d42b9b7335d2141a6ec430294b9ff698a96a6dff16b8ded31e",
+      "2fd91b67cee2fa654c234cf162f7064417cda41bb8f30eb247ebc871a1c3ebee",
+      "34c51e65c781fc61be6d45dccc6b52507f3d3af24c024abbe5c392821bacda2f",
+      "4e58de080fb2a338f5d9a04523ca1eddae66eb5df978046ac2647d78a5f4fa7c",
+      "65f31197d2e5ae6a1eff0e2609f048b354df56912f815eae956623f674111e8b",
+      "8e4908c61e6b163bb59a4ae78ec561f354a194ff069d35236a4d1829634427ac",
+      "9318ca4f484fdaf883a73644bb5d14b662ec1e050ebe8bf6d5a9373995b0635e",
+      "9e3cc8ff66217af9abc0fbd7def06f0440aa3c66f903ac1fab5905818c3ce692",
+      "b8accb955cc9f03f93144167306ad649906e838249b8063efb7f0638ee2c0337",
+      "bdc1e2645c2538f721937e3311636493b621b828d9cbb132546735733ab4ce97",
+      "e26b0748e69f802839ca6ad10e5354730ec9e7f8c05fe57336327ca51ee0595d",
+      "e955c144601ed1605c45256be9fbcc4e6e0ca2482469a43a9add1807b24ab4bc",
+      "f144a3c89f09d5bb3216d2dd3c641351e634b0acd396e101da19200ac2de7eb1"
+    ]
+  },
+  {
+    "id": "ascp-che-lipids-and-lipoproteins",
+    "area": "Chemistry",
+    "group": "General chemistry",
+    "title": "Lipids and lipoproteins",
+    "requires": [
+      "05769dc1b572d0fb3f0feb5d8f4dd4da4a686fb638208cd04b59103bdab45df4",
+      "140b46b0a2d55865e9a36da6da3c8a18a6e320080a170793a0fe1e3d61b084bb",
+      "14f4fe75689f566968c0fc4ce87d66ee477335e2e00363cfd871391220027252",
+      "27c1e5c2e779f4bbedb2433766ed5fc0e7b8f06e5c5f76d0b69dee34df3d314a",
+      "304f5a630c228c39ae7ac7d5174b97c219aee46339364e2fec9e724e0dcbe482",
+      "3408827c6acd511dfe0ab392adb7457c9cb1bb5fb6332561828f19a714653ed4",
+      "36749b0a4dd0563dbf6f937fec715696b6efbf12dd836160a2c6bb643d578f35",
+      "59b9bc87dc0f1afaef4578a210980fbea5da0e8861ecc41486db31d6de24b4c5",
+      "5aa3f96901f50d80f0f6a65a43c6c2f95ce03e8396493c448529776c6b911e41",
+      "76d95f0f9473d533190b19ef00eb8399bffbf9c6065783d740df34ba15798dfb",
+      "9019ac21397903c29824c05cc1c843cc17487ac6affc244008ddffb7b88ff3e3",
+      "a0a244bb7e69c7273550e156919df600177e048943066e6b217764fd6b3c7512",
+      "b31cf5a9a56e68d3288905c33f70d15e55c9fbb00397027f28b91cdad83c48ee",
+      "b48edb9c110714e2a9784d7eaa90881312d4a91eb54875dcea837ac791ba1f89",
+      "c051b71f427962b4a4094028937fd27b0aac9437adf1c9a9d08e7abc903af448",
+      "c2e5e869f290415a6fde36b565f86189c087bc1890ce32e3b6ab58977fd2268d",
+      "efc03543aaf86a313cd555aded7e302582c2da35981ea1292fcefcca4cf5bd8f",
+      "f5a3dd1f370d062592203ed5f4197f9e4bcc300bb6e10605414848bf13e74d8d",
+      "fe4b61311168ba95b934216fd45ca240bcbf52ef0d26ae66b28d0455da12c216"
+    ]
+  },
+  {
+    "id": "ascp-che-bilirubin",
+    "area": "Chemistry",
+    "group": "General chemistry",
+    "title": "Bilirubin",
+    "requires": [
+      "0cdbe10eb2eeeaeff7a4bc62447df383c8b4b153578abf9de45ec7029f653983",
+      "1118171ce95a17e3f302a783aa2d28b74a44e538d0ca4fa2c252037cbb6993f3",
+      "1da57c1c81f7032f165d0071b49fd9799ae0271064f97b2dbc6c7762f96a76f4",
+      "228df4153bf5f1c782fd2e22e5eb4821df410dd07cc635dad8b6447df6a46a98",
+      "25158787fc8a3eefb6e9174f2026a5fa4de508e3830874b54eae259422f5dab6",
+      "2ed2ceb9aba6ff53b7e92333848bb0173022bc922ed2d1ac3775e8fe091990db",
+      "3e2cc326a8791ccaa952508ab3108435343494a7881d65842448dae8b14421bc",
+      "43901781052b2c44c25ed85d5b2e3de97791291364b427b33be80bbdab7ff91a",
+      "456ce437457004a8babcb51174751b19ff00157e5ea48292cc95a091c1e8fcbf",
+      "4ae531254a0815d4ad63764825e4ab8aae3d9a82e73b8df3ab7bc67b26d68729",
+      "66d308ac3c30f227d6319a0901493ae1f6b0ebdc6d5185c219bdd5d6d46e1fe7",
+      "8e02717b0213917be2b5cf7d309c5cc34772960443b06e2f3ac0ac40946f1f34",
+      "9bdda8093e2965c286e5931ee9d4a00907f73c5ca947f27f09e81f9269505276",
+      "c788b7b947300532d6c17966c75ea41ad2fa6978db86ab9ee3a51c12c5126e01",
+      "ca0e4ee86f61e27b1b7178d9788f57eac8888e4c06426aa2ae7ecfe7e66acfc2",
+      "dcd687432b268ae7b03caa71f254498d49e212c64b27b7878aa9a138f3dd70fc",
+      "de2a6408d8b013f7b98bfb7ee6142479890506edb8bdc4d7be1b1c04496f12bc",
+      "e4cd36a9b39bf94a17eb5daba75d0451bba6f5ebb35c34aa45d36821e1d4c352",
+      "fb95de526e80d55270ea324fff3ce521dd47ea69f02fd210c65fcdaa83f5f419"
+    ]
+  },
+  {
+    "id": "ascp-che-other-heme-derivatives",
+    "area": "Chemistry",
+    "group": "General chemistry",
+    "title": "Hemoglobin variants and other heme derivatives",
+    "requires": [
+      "06846cd325f467625247c729767ae7b4bebefac0dbf806ca2835b4701e289f7b",
+      "5af0a27532763126a9b2b48c1a8ba3f75818798dc8eade676208e6d4f62e05e3",
+      "7f9aad6beeaf43219729e348ef4cf676a774828c7686e357ad0a163edd5d689d",
+      "bc4e026fdd58481a024ebd88a565957f8817029ec7127fc924fdc098b43ef51c"
+    ]
+  },
+  {
+    "id": "ascp-che-enzymes-and-activity",
+    "area": "Chemistry",
+    "group": "Proteins and enzymes",
+    "title": "Enzymes and activity",
+    "requires": [
+      "01d0c017584fabc989d4612b690ec22abb40c9919b49d9948bfbe522dbbb093a",
+      "13b48a4464383cdabdf6eb90eeb5361062b82f70dcb9febf4cc462f7695b8598",
+      "3048d8f7df1a0971f07964e67ee8f406fa42ad7925367269447ca17977a28f8f",
+      "35d95dd8407bd501612110530b12e87a9e2e4b819f2b31849065c200b7d7426f",
+      "4017efaf5b67f4a9ddfa4c8b7a5f6dab8001480dd2056a14ef2969b0a84439ce",
+      "4461adb9c42074197812f79fd4e5819f57189961e31e2828e49df647421355b5",
+      "4fa38631808e4af38f2157e30f80ed64e0d1b9e0b229793e477035ff06729198",
+      "55c307ccdce63b030631b066e2f6fa6de20c1813a6eeea4529f5fe8debbe805a",
+      "70c152aecbb866fddb87eeea6dc978b5bb425a72dc0f7b861c5cb3a53c2ada3a",
+      "76e6bdb41d5076c934dbd42a7916e61fc8f87523daec9d21d4421af4d4a874e8",
+      "87802c4532a9d533d0eb69e4e8e8abfff5f4a684fa759ae28eafe0f85f7e29c4",
+      "94970010e5db18d5eaa6c5a9d60de4962d28454ef766fb65564513747c9be190",
+      "9b21de2dc74ba325f5516fb2b8a1343f17d80f89d951401d990100188a4a61cd",
+      "a1ad5e3267ca2414f8f943d9129365af962e8bdc021ee6582758c8a3d729b6da",
+      "a5aed3f2d749918cbe74a96f88518d6c4d18a799ea36cb8052d841308c987f61",
+      "a9fd17587431645fc32916299d9afc3503501d07fc43159f8eb32f39b7b7515e",
+      "b05bce63449489879e8b640e3ac694d8812aacf2ac5cef8bc2acb4992afae1e0",
+      "ce15b6f5e2e40516e4224c0d0a06d8efc52bfdb076a429a97436388c5bf577d4",
+      "ce431ce32f6b8ecf2c919f54dc6a73ae2dfc911fa42d83fbde96ca31bf8b9f6b",
+      "cf88fbf44efaf5c4e5fc5b60115f92eaea780e93f19e0a11181aa860164be1bd",
+      "d312ee94cc8cbf59457aa61fe612445a750ddd3146b2c87a95d49b6d2baa44da",
+      "d374b8ce869b4e3103c2b6aa6f981c3338b4353c827865f87d01b71aca411f10",
+      "dde43265704b2160555d8253e259a142608367e2c03a8e09f8bc571d2aa063b3",
+      "e7515e9e064ba22549ee39f6071aee1b644c5d65a6ab9319e80668855ce4b758"
+    ]
+  },
+  {
+    "id": "ascp-che-proteins-and-electrophoretic-patterns",
+    "area": "Chemistry",
+    "group": "Proteins and enzymes",
+    "title": "Proteins and electrophoretic patterns",
+    "requires": [
+      "1866cc3c3b09f05bfe6cad4ecf5cbbf0c574f9037ec3ea748eb614abeaf9111d",
+      "253b7ab189c53b2edfce1a393e5c6bfceaeb9105a8dd0f644787db7521c3ea2e",
+      "37af390f5eccb12dcef84abd651ec993b71e08d01e62b4076650979586c137b3",
+      "3917562dd5b5948cbcdded2fa27935c88a7d4c8756e81821e96de9c12365b867",
+      "405372c7fa2b9bcf90b6cee57544544705edfd96deb6d762608072b511360bb9",
+      "4b72e9eac7697f01bfe0d29aad1bb509cfa9b586938ed468776b1359fb2e3f1a",
+      "50ca6d5b782c8f76f46b4a98bcc55feff084637e52d5d90f7d513394a50bd2d1",
+      "670c7cc70ad5616a50555d090357f741e46ea54fded4a9731b43ae17b297f2c5",
+      "6a320115fd7ff6ae5826b8cb47344ebb8c965156c7077b2dfe1563d14fe7c9cd",
+      "6d0d61cc7f1ba4aa7cdeb03cfccc3fae8f0840bdb88b204bca97e1c86cc71eb6",
+      "79747131eada15273a589eeb9c598506f9c9ffcc44ad9bcf6125f14994edfa47",
+      "80b52299453d8f7761b1e91f3220523d814fd89e38ea6959afe4302d75b10532",
+      "8bca48ffe2c27fc5db9dc84fb8ea7dafb5ec8945032ac7270ad1aa97f2f1a0b3",
+      "8edcb16f121fd19b37f95ebe7feede8e7e1f6a43637c87492b230a9f0ed9c900",
+      "9a2cde85d62daf7d9bed93277bf6d501109ed12cd93769cadffaba160edaa19b",
+      "9bc4c1ec8ca40d20d791758a5936eca1421854e00c1f0a8cffcb882a64f095d9",
+      "a7fddf26458242ee75e52e4b3712dec2e7eb73c3494e62e395486a1df29d56dc",
+      "a9f2af64c7decfbe950d41af4937a3f4e6e5da9412923cdd441ea2f78856e8be",
+      "b79c37e334260083ceb385915b7f8a98d3104d8c00010a60909be36e3b1006f1",
+      "b9aff7de9633d9136d1892a9228af0167f217055bad4183c0d758beed02877e9",
+      "ceae2c2ccd86dff71694dea086b94b6765ced39ce1b81ee85620ecf527673d13",
+      "cfb9da9730efe87e344cedd892957f2ea77a0b5d5b20419a7f9c0bb501956f2a",
+      "d3cf867ead31f3b6188a291ff9b2e3ec797d1df40548325ba191b6b1657d55b8",
+      "d488eba670eb2a85c2f3c2ac0263f6f679b4933bbdedb2898cda5f0d1b1c5efa",
+      "d6d989b1ef6173470acf8257187ffd33f454b0a733b8d5a1d29d10bfd8c67835",
+      "ea142c97bdc1c0fdea8e3acab900f9aee9a8945160dec287bd5e7ca8cedb0878"
+    ]
+  },
+  {
+    "id": "ascp-che-amino-acids",
+    "area": "Chemistry",
+    "group": "Proteins and enzymes",
+    "title": "Amino acids",
+    "requires": [
+      "514ccefcd0219dbf1db6bd4a19c7453e6d9a2b9ca18b31615ca4d15b73270270",
+      "9639fb75471b0cc142fa9ca43cc0d48d5e24e01f94deabbaf4cadeaea4e7fa4d",
+      "e2cd4333ae4da31b341b60628436a3955312c6f9d0da8d3c3b445aba473851f6"
+    ]
+  },
+  {
+    "id": "ascp-che-renal-markers-and-nitrogen-compounds",
+    "area": "Chemistry",
+    "group": "Proteins and enzymes",
+    "title": "Renal markers and nitrogen compounds",
+    "requires": [
+      "0d3973a1b691bfea38e941cc0c47ae8eb9bb85e5ee94d38a97a589d601d941e1",
+      "1381eccd9517546a090e1df58d15a1f31e2f358833a12fd1ff036210d61a1754",
+      "1410cb3be02915349fc5f2af24fa9d04c7b5c7a883fab359d11c62b40de786e2",
+      "368e4d4bb664453fa26970aa6a4c311746b5d8c43656a409a213874cf6f045e1",
+      "3c7a1c83a507ae8d5bb2714dc097d6959dbc44832e8386e5338f6592f410b1de",
+      "4395fa17800dfc0dd1df515d3d8b8911650a0b30e6fc8280b69a2402ef25d4a6",
+      "4c74243023a675566240e0a224098877df779c9fbfc726d7615e29bf6a112b52",
+      "544269915d8963ca8c3108c1bfd1d5668dd97cf52f7fc121bfdce2f526af6b3c",
+      "64145fdc1fc77d7b1d70cc9c21e3c965162294dacfc9108e636ad08fef5e43ae",
+      "6dcc543ff21ca4bbf5f1ce2c79c3f1568472651f8593849743c69848a7a0b686",
+      "727f5a64bcdb9c593de53ac52376644c65b91322e10ff2a2039ba0e609538067",
+      "78c92cd56537193579b9cf1d272b1a68d4a3bb0e25d1b935c53b01fdcd067bdd",
+      "89d88593b77f891eda5e83933fc7560d58b52ab75d34813bb0f3b8e36eba7dfb",
+      "89d956be7f3504763d1f4b6a835ba5e4faf67617ff172eb3895836cca710e9d1",
+      "b1b058fcaea765b9dd22cbd892bd8fd6959640fc717516a33b365ee07c7d0678",
+      "c7d47f594f0076c4ca8f364dd7bf66d40a7d2280a462d3df9929d509857a8f3c",
+      "d01df7b2218e815e6fed3b426bfbb3651148846b0a30cb3686c7978b24b4399a",
+      "d3062f7d74f2bcc9c9bbc437bb3c989b643df1cb54b0771363d631471656bbfd",
+      "d9ecf90650e11f6c2aee0edafbff105d3637577139f394516657e0b8444ce88c",
+      "de0fd5b1e88ba3d5163ca7bb6dd35c64135360ae73c90acfa3b4ecfded12bf3f",
+      "de132c3b3a11db2a02aff169ad681759ff7867445a212edf8d519a729fdecd94",
+      "eebc42ae88291d6a32c1e2c7538cc14c341e66bca06d9acc56797eec4a81bac1",
+      "f0ea29d2e34a05b4ea3f08b4c0d2350d2ec29663c57c69a3625468ecdae8ba98",
+      "f0eac88e1c1cf7c97a09316960321106438487a40712d64af34ce260149e5f0e"
+    ]
+  },
+  {
+    "id": "ascp-che-tumor-cardiac-and-other-tissue-markers",
+    "area": "Chemistry",
+    "group": "Proteins and enzymes",
+    "title": "Tumor, cardiac and other tissue markers",
+    "requires": [
+      "0468ff19195cc11229d9366c4eea6003dbb02e061a27a041f82bca62e1ff8e0c",
+      "0b906969893df46947c262385300a5f64c7a11594b5dce5047efbb188756ea3d",
+      "0e1c4963ef2ff1712c12465813e093bae7207cfbcf19268a1e3f917f78fca862",
+      "240a4dbe5b8adad08b8e2fa7eac6e61f5bc2fe6bbf4bd46409490fb070d68b5d",
+      "2c199b2b3b90a68fab7299c1fe01835771cf21b650f07314eee039b2da9617cc",
+      "3767a3a34fe8c3058180bf7c04c620be4df1679cdfc490958712dddcbf8883e9",
+      "46dac60d185c4d771a281d514f193a674620e9a52d9f8a6136b8fb7f55e27962",
+      "9cda6697a469af3569ad6a7bc7fe205b875bbdd96b133ccb59f70dc091f5cf6a",
+      "a8b1a96198aaee807b4bc5098cdba2bb7f1c7e014a39494a58ccf572528f1791",
+      "c1897b3bff92bcbe03a74301bb15bbf097ff691db32772e34d0984e0b95d9c70",
+      "dfe6a1326c6db97dcdbec69a8be8c767ed85fedb6e8751d56801a9ee0b3b9f59",
+      "e4ad2cb86968af2abcbea911639cd9fc5a1215ebd98058a7cb3a394fce245192",
+      "ec59a330ec847bd362b09b60f91808942c5ad7b76fffd95d628c960e0b0e3820",
+      "f42b556d50f9f0cdb2e426e1e4cd95267b99bee26bbfc91b339e88fd088623db"
+    ]
+  },
+  {
+    "id": "ascp-che-acid-base-balance-and-blood-gases",
+    "area": "Chemistry",
+    "group": "Acid–base and electrolytes",
+    "title": "Acid-base balance and blood gases (ABG)",
+    "requires": [
+      "076d7f20dac68a66a706434fbbf34563fa6913496df081d4a1f6d4590c173ec1",
+      "08652eb44b28a20d9b29d6be0861d543471ceaa5021de559dee1e2471f1f647a",
+      "12e80a13601d46f4c0a685baa80454652739908e035979f7830d65024d011df5",
+      "39e3ce3ba20f4d107c7add269114f2d75bae33d11ca53fdd766d5c6c277ec387",
+      "46405e5844b6be960440c97b15a59b2405abd254e59630538c178611e7028a26",
+      "9073ca6e68f275d7a5a173d7c932e32988603d880e4c6d8a56bce63ceeea1e51",
+      "ae28aa67bb5a9b7c52fe5fdfd64531b37c52be0cce8ce93511669cf641ab544b",
+      "b20eba8269c702fdf4176051164ec73211fa2bf80d338c0ac4151f00b60d3cd8",
+      "bd6d8dc4103b5b3ef647720261ec4395f56cfa3b100ea857f2bcdfd847f16982",
+      "bdd249a909f2a7423dfbff3d95f285b0cd06507635182362c5a10e492d56ee46",
+      "c8482c02cff9881d788fa8399d79b2d630ff2779cd72b528587b1f7efebaae68",
+      "dd558ab4b5ea5ad6199214426c2857ca7eff7053b2a9364b4b3fbd7403186a0b",
+      "dd7e03a387c1ec74bca0d7351293d88422be6793a488a7ff3e576859581374a6",
+      "e3456296380cbaeddb7b9b5f9e7b8be639a40e714b903c663d37cbb39be6c8af"
+    ]
+  },
+  {
+    "id": "ascp-che-electrolytes-and-osmolality",
+    "area": "Chemistry",
+    "group": "Acid–base and electrolytes",
+    "title": "Electrolytes and osmolality",
+    "requires": [
+      "1c6136b43e00c6518da70fa6c8e5356bc1a62a42da5324160c089c009bdd8854",
+      "21ec898221f1358399c8071778667aac553303552480e37a522295f54973274d",
+      "41cc94e411e1160811f098af1825ea8b285d1f5870867070d807881852b62c57",
+      "4d3465c4ba97887b958123db170bf76c4787bc15a3126535910561b6e0ae564e",
+      "6f33b17d12a4ddbc943dbd990be8d4731754b6390603a253007f21d8bc11a49c",
+      "799cbf578dca26a464d4d0e5fa78b07ffc5489773b4de85879c939f2f81b3197",
+      "7cbadfbc0ecc02418b9d7fe4dcc90ccc677357002d408c741eec2dc75e1f3ccb",
+      "7d78fab75c563c7ee27c1b127982d5dc08aae7dee456358aef5034050c031e6a",
+      "828b0ca285be7c0e7c06bd4002f18fd6f6a61cd68217a27664a0a73d467cc96a",
+      "ac6a894003ed6876cc06f0638d6681c1b4c1a708914e6335f2734879423b3b32",
+      "b4be496f48ae06efcb44414884b07b3d57647baf84340546f482320c3d593802",
+      "b9540d9e2b5446b01884afc96001d287f16eee8f39890c0f85d7cd2d2424365e",
+      "bd7d1524716d28af933330b2ac40706e09f92c747acdd9ca499f426436180bbd",
+      "c1ec2b85fbaa8880365de1e8784ef410560f6d5f1e8e5f54cc621a596ecb3d74",
+      "c42cb98ebecda7f31fe757f3d16860755e244dd26836260d81ad88f0c3aa9a3b",
+      "de71d8bf2d6235475ff3f13b25a1cb7c4f9798e2a4234e8aab779922a29a32d4",
+      "ee82857341156923901b78ee03266719b6c7400c09476f3f758b6b43c1793bc3",
+      "f08464c70db5bf8139526d4d8730cc2f0702a581ad6cda4ea84271b9b931e728",
+      "f1f5a5fab495125ec2d1c459119b9226ba876c8c9a9590b9c1b0d8d0c112c95d"
+    ]
+  },
+  {
+    "id": "ascp-che-minerals-iron-and-trace-elements",
+    "area": "Chemistry",
+    "group": "Acid–base and electrolytes",
+    "title": "Minerals, iron and trace elements",
+    "requires": [
+      "0f5a59573a0e65b407483742c0fe5e350d33472c29b0e0b047f4111352a822ec",
+      "2b73aa3f18560a03c8d50ba8d046c134a767e5af67f57886b24e9f2808d0c161",
+      "4883c0c4a0e5d1f79036946aa450a6ae8cbe714441e6b254f0760c33e0b3647e",
+      "6054c9777270fa471adc52ad2bb7522c5fd15390a916537e36ca2250940ad815",
+      "68e7d9df88b5044fabb1d916ae60e020339e161b5f7fe6968f492303053f1ade",
+      "6b4afe56937fdadef1206c139ddc041f25dcdc9e3fd3ff07c66729d2dca97a80",
+      "6f213f337f5e594889108bc97aa698fcc95ac926b28681e92598a23876220199",
+      "7eb11cee7a9cf7cb8a5cb251a8c9695fbf45767d58a9304cc45dfbf1dcfea2e3",
+      "b25cd331ed6aa6e8eac45c1d053d86d647bf35c42a68c7cd879bcac9e1a139fb",
+      "e8343177b2033e60808ebb5c5f47ca3bdae7c59e4e9efafe357fa3e8a0ff4b91",
+      "e9a04ded57172e1fe1e91ab5f0f4956d0c42400bd93fb7f69fdff966e76e8f41",
+      "ec94a6204d80e63d38875366728bfddea7e0f4458888b19c6f8d11652a8ab9a6",
+      "f424655a9d905dcd254eb5fdc9af393fb17d8168159111263d71cc9838dd46ea",
+      "f8c1793b58b1a542c07a8f3b9c8dd77b2ffa86dd639b4ed8ff2c00f94b1fb3e9",
+      "fed3d5b654027e689fe78caa1eb5d3994c47c0540dbcde7af9a0ab78ef2ca051"
+    ]
+  },
+  {
+    "id": "ascp-che-adrenal-hormones-and-catecholamines",
+    "area": "Chemistry",
+    "group": "Special chemistry",
+    "title": "Adrenal hormones and catecholamines",
+    "requires": [
+      "058465dc278a38af8c2b294031d8c4392a19fa963bd05bde3c865b7dc7b1980a",
+      "0c62f235415f1efccbfb925bbdcff24e3ca16c84884733e6a4e61662c13c0cba",
+      "332a17af8043f09bfb3d5abd0ed7de71ffdecd9db1a25cb5bd69790e6611f9aa",
+      "5a0da20d25cdbc82e40753c5610c72a2586db34334ab1b18cce07954d27eea48",
+      "73e46775fddc7fea4b218b94282b9a7ee7c0db3f8dea16e43296c1daac88b0e8",
+      "7753bed802dc3860caf9279e98b3619da36332604b64a5e6f9f4bf633c8aa3bc",
+      "8083f4c5378dc18a649a3fdb95a7c03daa47a76a7f84cbb3e94c9d4c2a89ee47",
+      "88c124cdceb7e269bb6831621ece7cafd37b2cc493fb2ae1127b81a056b516e0",
+      "bfc07d8df0c7449105f2e8790c6aa4ad8a6fb891c8fba1621d7c583c5f8528fb",
+      "c4f21443af7d5e5a88a9551772694e58dae49de7aaa59d49cdae9a8ccd6a2a42",
+      "eb6337ca6424853c3f93d3de5106c6987b9dac26af5f5d79d14ca8cdf6fafe28"
+    ]
+  },
+  {
+    "id": "ascp-che-thyroid",
+    "area": "Chemistry",
+    "group": "Special chemistry",
+    "title": "Thyroid",
+    "requires": [
+      "029a30ecb80f8d8a6a20c86077dc40a082dcf89176cc8922616902f30b17473b",
+      "2f22b1c249643db0d8e94ca41e53a2761845d2a2f362ec1bb62dfbabcdbb0f0f",
+      "2ffb86d19c6d59b819ac3186da548c9c966e8b598ee82e358d4982ecbc607d31",
+      "3af445e2a1ecdd1bf175af42019f027c1b11b7e84a6013aa9dd54acbfce389f7",
+      "3b66417ef00700f6d7686b49661c6d0f9b5fc8a7079148dec7d1c5d12ef04286",
+      "720113a8ac82f0d539f1ca502fdb0be3bc671de32bd760a231c696f47c22776b",
+      "93fb15894e8e4df1d9d388c9f2f1ee996b0b861ff856fee4a8b18d3c22555a91"
+    ]
+  },
+  {
+    "id": "ascp-che-parathyroid",
+    "area": "Chemistry",
+    "group": "Special chemistry",
+    "title": "Parathyroid",
+    "requires": [
+      "0bc56d2cb851a011ea23f6d780ca1b4705b36b68f1104fc120c331d9e71e9940",
+      "4a374cc908d00686b234b9cfb3adb622b87496fcf7e31bbb3090e0ad3f8fb2e3",
+      "6d274b25ce63c6c3b9ddc1b7794a512b76ff142e1f06f983449386bd994eb774",
+      "71874fd4587b104dd4231e7a3294d43cdc1489acf14afd0fc3deaac0a6d2e5a0",
+      "c690e2e9158a6a5075ef683ab6f70f0c59a43dc8ed8eed2b2fa3c2c509e4c3eb"
+    ]
+  },
+  {
+    "id": "ascp-che-reproductive-hormones-and-pregnancy",
+    "area": "Chemistry",
+    "group": "Special chemistry",
+    "title": "Reproductive hormones and pregnancy",
+    "requires": [
+      "01b4dedc23536babfc1b28e042ac4d394ce96fb00e0e1982482be6b03d6b5613",
+      "0ede2137a539367a93188a8aa1f655ed8243c1b5889d284812347107ddcd4b05",
+      "20f37088dc7fee10564c9ee5832805f4461ffe77ba5f5b69cc910bb46ffbb062",
+      "38674bf69fa88442c98bdca2a0b459eda0f533fbda13404a2114fbd38e83d6fb",
+      "49c375777339f7d6e85c53e44655af9dd6292c9c18f0a6d8b026dd885debf8ba",
+      "4d2a560e8fb802f5f39850383e8fb5bbeffb605017c119e5b7e50aeff0cd4852",
+      "649ccf3161e070620b84b1d4fc0e3233f8a319ede1b7165338ef13ec8a88e416",
+      "aa0cb6275f10df6f6b1ae4f989d2c5345e827b149d859ca7db8910a93cb6d34b",
+      "baa7f1f7d17ba581ce30c90c6910ea2508846d4c494c0a0802374af3f359c012",
+      "c088d3f93f5cbe40f6ee68e1e87001bcbf8bc17b12ece0c5f0f0a6b4ad097484",
+      "c8ea457487dccaeb89f58ca50e30505b4a4f4afe9836ec327ebe5af08094fee3"
+    ]
+  },
+  {
+    "id": "ascp-che-other-endocrine-signals-and-metabolites",
+    "area": "Chemistry",
+    "group": "Special chemistry",
+    "title": "Other endocrine signals and metabolites",
+    "requires": [
+      "00de494a7a9bea5f095e589573f2a154966ccfae4c2d421c51fc653263790126",
+      "149358ab4459a5cf731b28e463d8ac01540d0e53381815572b590ecb3e3fe1b6",
+      "1a739b6d2f8ac31edcae004bec569c81282833ac137acd0ef36e2bc8501740b4",
+      "23f716f1da94db75c3bb353100991a8f0c90b6c644f96137b84bc25a8e637b89",
+      "24da859b269a59706a8da85bd568d3d374d85747e713214157a9536d8dc35681",
+      "3c3d7b81fe714956a14978fe75b1498b38a2a27769938d2a2feb51ecbccbae3f",
+      "53b23d0df6e0455f5baf6ff82d5f6f67f2aef9c5a9b98300078e3acc5606ddc9",
+      "5d8a71ad30159c78036e7229d327437c9377db56457c22388d7cb38bc6c71d08",
+      "70c24b81987f43a4f50f402079d3ac89bbdc004b8d75d34a33ad2917ba3d21db",
+      "a7f19ec3ea7bc10353dc12e84b49fdcf99be43bddd0b7d0796fde622b985b09d",
+      "bb5338e580a1c218b1b1b62d2ec99c7f4c11c42292fa14dea8ace9896b55e21b",
+      "bfbee8e2a07e3dde3bd32b6008d230b333bb29989e3cfddb5c12b7c89abfc417",
+      "d1ec1beb3c7e9ee72dfaa66ea4c7ce49fdecf977c08073afaa7bee4deb0ae877",
+      "d5b9c61abf4c7dcc4475f375b1b608bce004d2f96bca19f557870493e355bb5f"
+    ]
+  },
+  {
+    "id": "ascp-che-vitamins-and-nutrition",
+    "area": "Chemistry",
+    "group": "Special chemistry",
+    "title": "Vitamins and nutrition",
+    "requires": [
+      "3d34b99a43869abb9681208eeb63dfd269958f388bc609a0faab7c403b287022",
+      "5b6338a3a4331a3a26dc505e9326a024b53cba060430c865a2529f5b5a00e7b9",
+      "ac7f608312626f2b9862dbbb1209d871e42052360a1c2c9e17e31250ae2f4227",
+      "c2078005ad35e3b0cf8454d6ac0451d42bfb9804c6705bf300afd193420c5759",
+      "dbe3b63e36965351326b56123fbbb2e0db4bdfc8e25ef771d91135754a1522d7",
+      "ea75db54b19faeb2919e22f4dd7320b5ce791cdf19865ebb821247ed3eced6ce"
+    ]
+  },
+  {
+    "id": "ascp-che-therapeutic-drug-monitoring",
+    "area": "Chemistry",
+    "group": "Special chemistry",
+    "title": "Therapeutic drug monitoring (TDM)",
+    "requires": [
+      "416e33a8d9742551af362728a8dc82a8a6b1931d14f66834c77666afb8ddbeb4",
+      "4311a131ef3f7a5a7de0e5a26851e72e6c8808185b75d6fc2b9fb7c6351fad65",
+      "4a84026e2e87a22b3a73da1c1252be51d298d9d0b49e7ec0bffdefea689f9b90",
+      "80fed89704b40c5e58e5f695009eb0b7f1c063a5bca0000fb93aae93a22e1799",
+      "c458fe8b17eadeda93dac80910edeec4cf3f7af1ed2ad8dcd3a7c3b1b62909a4",
+      "f775cd18c170c30011f1c5a17aeab3d6ea3ef6429b45d66c57667926a02d5c54",
+      "fdafac7916a06a27d586706b01a8603ae2d4c64b017c11b0835d7ba732fe29c4"
+    ]
+  },
+  {
+    "id": "ascp-che-toxicology",
+    "area": "Chemistry",
+    "group": "Special chemistry",
+    "title": "Toxicology",
+    "requires": [
+      "03f9322a19f648446a217ecc905c9362fa6b4a018348ba96fc922a94398cc71f",
+      "1ec33c35372dc007201b9be4ad35ee3c317d105c41f7d6381e09e34019707ab2",
+      "8e1b732a9a6c7ed16f2dd7da3b09cb1a01d92b693bbd2482932587004c1f5422",
+      "a5ee7d1cc2f8c6716e7e8f59fd70321dd24502afdbc12415bac212c489358b1b",
+      "a61d5fbcf186cad7a7b4d723e04d80d9eba3caafb664265f33e950ea608b7c9e",
+      "bd48a37e6e9a7fc0140e65dcb9416e6bd5d9f40dbb61880de390e30774a054f3"
+    ]
+  },
+  {
+    "id": "ascp-che-optical-instruments-and-photometry",
+    "area": "Chemistry",
+    "group": "Related topics",
+    "title": "Optical instruments and photometry",
+    "requires": [
+      "007c1727566a979bdaeac6136f8be26dd25a811e4591fca234a0adb57cd5b551",
+      "0cba064448cb3059d5570a9947b6f17ca9ce798c2720d1d5d81dd54e4a423fdd",
+      "2120159a7304ad79c5b51955e14ca7b087623a0b50962b732cb9a126888269a0",
+      "44a479cc060a791c7b1dece0067072bd8c8ade33782803a2cb682f100894a1e9",
+      "4bc1d08ffdf06bf9b640fe39c1399d3e44061132813c81ba83cd8c5fa8294e40",
+      "4c3aaffed99a66785a0fb1f808c200079749d7a80e68926616f279dc01cc8c8a",
+      "5852d7ece4bee7f416549a026032aa09469b296024ea13a7a07829c79ce15624",
+      "6017917a2397c3bc51402b3f23deea0b83b76cf023ad2672544d0530fe88a65b",
+      "878af75ff2d2aadfadc3a4a9e4ccac69faaef1d9caa65314d0af4cb405c6137f",
+      "be9bae528e7856ce947996ce42c998b0eaec47fd6345ff33b7cb9acbcf512595",
+      "c6c4acfd9ab9e5b377b3ebb616c4640d0a460773808f0598fd226df3beb6dc9d",
+      "cf54953bf388da30d388f5322bf888c91b274703f2c6d41bd317bff3da41a0b3",
+      "e19fe4780be66ab970d7f37e3465f7135caf9f44fa9be2fe9ccb2ecbb7f6778d",
+      "e21fb768b0e82add77719e626c8d795693d3311f443f2d26a0f20ce47ba50ddc",
+      "e522308cb86e8be8604173e0715f5fc373aa8654f64d84a02da5a3e7ed53566c",
+      "ebb9a7b8f96d7216a47890009404030948a8f07836e08eec8291312a1a944949",
+      "f5447ce5a1aac2d99514f6a0198f509afd9217a5a87d1c770dbccd577367778e"
+    ]
+  },
+  {
+    "id": "ascp-che-separation-methods",
+    "area": "Chemistry",
+    "group": "Related topics",
+    "title": "Separation methods",
+    "requires": [
+      "073d8936ae3c8c2b9929a3942cc513228c7e05249cf8c6e6b945b8dc8bcd03de",
+      "1108eb595cabde0bf92ff8e6a717428ca66a2d73139fb08a611a3da30e9984a6",
+      "168d3384a75d997aa243200057662696db108e02edabad6b08fde0af07bb0d2d",
+      "3ff68ea6cccd75254d2ca40881b783d5f24d6c5449878dbe9cf2d0b3cca6d540",
+      "8a30b86d53cbef60937a531d32be832c206823928ad22a048ed879aedf705439",
+      "8e7a7453a8fd0f656fe60a006aa9fb6f29a49f65c6b0ea078345268a4654f1a1",
+      "ad78854452c63bf117e7fa559d8919b8766b979ecee1e2de42a2556989982696",
+      "b7e0f5b6540d2e12ec4ab03cd46c6ae7d26bbd2f727dd0293f0073e2e5136649",
+      "c51061002ac323c6c99b8a03956c5f67bf43e3a882bc8dced8d2a9906795fc71",
+      "dfc37a621a70a53abb0f032a973a42708bb72b5cd29e887d6a18cd41e8744c8e",
+      "dff6cafc896e90f244ff78d577d244286572f9463bba1196bf9ba8d69226bfed",
+      "ef295c2bf12be28cb493c6bc045cebd552e96e827c63038ef70ef183bef49080",
+      "f312afd5055b187d75772b750ea8bbbcb70f1cd755de396ac0004085c4be86ab",
+      "f99bdc00513ded80745f16e112f35464631dca8ff9b0871f84c06fcabad7aa6d"
+    ]
+  },
+  {
+    "id": "ascp-che-other-instruments-and-equipment-checks",
+    "area": "Chemistry",
+    "group": "Related topics",
+    "title": "Other instruments and equipment checks",
+    "requires": [
+      "01b561633e4ba82b3fba644c17c32b88cee00644d204415e4743d56bea9f651e",
+      "03d62dd09ba2023e751483a7a667fd1da32fb5ee66cbcf2bc47b9e23ec8b7d8d",
+      "4ba3b1d2fa3ec275847a61687e2819c41a0822f54fca96aa9b73d3f9c1308302",
+      "58cc972faa167bb0b21c09cb5af11011f2384083d7441ef849cd1661ef8e95c2",
+      "8715e4a1a3dfe226a5b2f24ad099803d1f01090167fad7acf7c4120455510288",
+      "908d36f6e5494b1520d6748542e6d513c43baa1c7d3a4245af92af3c1bd99701",
+      "b0fce36f64697e0c32f18504b5bccd77bf005ca1932af2d90f663877f33693f6",
+      "df6efcb9b3cd809f6507ab6017a0ced99770eae79577d2b75ac6bdd7cc06f92d"
+    ]
+  },
+  {
+    "id": "ascp-che-immunology-and-other-overlaps",
+    "area": "Chemistry",
+    "group": "Related topics",
+    "title": "Immunology and other overlaps",
+    "requires": [
+      "08091a5a5e7cfdad76955e17df91188e1893087cdf9c50d70751331c184b4ccb",
+      "691d564175d2ec8a73ebdcbab09e93ecf45623aeef378b0fd999147c7c9aa759",
+      "d0378ccd00de4384a6e5e0194302be0da973dc36650ff02da9b6e15c381d5ece",
+      "eadec370c902e81874e915f1f55b24913d9e1446f4be722cb62e2abd5ee62808"
+    ]
+  },
+  {
+    "id": "ascp-hem-hematopoiesis-maturation-and-marrow",
+    "area": "Hematology",
+    "group": "Physiology",
+    "title": "Hematopoiesis, maturation and marrow",
+    "requires": [
+      "0f72141b8887b85ff34c945ec9d36906ae2d665151d5900251e5752cabae5c86",
+      "1874375914f57e3b63df98d6ab32ba51b3e62bdf286673e07fbe74845903f16b",
+      "2528e2821ef72991a89f5fce7c3362d1bb08995dddef4516435eff7de6253de1",
+      "257c358b5ca2af7f6f00a7e4c47cf0d449603fb067f30a5b41223b95114f9094",
+      "3253620cd567f09d159d2716e61207a7aa3901ead13b80a3b20849ca8b1d189e",
+      "3c2ffc913fc95a80ca2c71956dcac3d07c7baab5087cdb39342eb78a8b2f256f",
+      "51260c0f2f14d8a6a25116997327ed704253f37b39bec7526fc089b95b832ffc",
+      "55294328f6091263603f86fa64de685c0e8ca88a283057ab67631c85ddab1569",
+      "60d67291bb3998f280c7582fef7351e1aec51c7671bf416c8a2b3ccfe21c854c",
+      "7373d4ddfdc1dd01ba936104b9b12bc0b871a5a76f6bf2e8592e0929796a6a8e",
+      "7e55326abf12eb0d7e1cd602f24ce074998e07d5356b13686f2c7dc192d9f71b",
+      "87865648520b89f0b2c498a84332b7f14d7d7552cbaab3d76e196c235c57b8be",
+      "caf7cda87330c9a2d225e126f1e5375bcd4c6ce9a6f7239c87c12c93e5474d94",
+      "dc4d9726144e78de830ce5f60e32944f29fe1c8eadcdd58a1a43f1f2e26d2410",
+      "e5a8f9a76f0b7027b6cac5864100e9da919ea14a5ea97a9af022f675dfaf01cc",
+      "fe4ac0404e6559278d75a350911886ec328462d8b7740757f6b919e0ac0d0e15"
+    ]
+  },
+  {
+    "id": "ascp-hem-red-cell-and-blood-physiology",
+    "area": "Hematology",
+    "group": "Physiology",
+    "title": "Red cell and blood physiology",
+    "requires": [
+      "0fb966ad2592f4e82b902a178e1fc7bc37f2a745726621544a83eddec1256dec",
+      "146d8dd650ea2b8f55f0a9abc9bf2586cf555a682d3e88121fb4a74eee5e9589",
+      "508d89fae9e6f342fd09e46c09d24de76c42d03ae34856c10b53688f8ef7ed3f",
+      "bb33b6c09655a8279c8bce81e4df5243a3d6b6cf39386c081bb452b4b28beabf",
+      "df04f9c19462324cb1b5806139d46ba1458ffda93d2b6bedd5f811d6dfae9f95",
+      "dfd5105d2667a850c92617882b56e9b04d20d92cf291adbd7f5cb03752c714ee",
+      "f9ae84b890fd6b2802773753af8e57c26c32ef82fab4c2a30fc9ec3a0046828b",
+      "fd3d08074bf1b79924740df1cd9bfbd72b05e82d42fe21bf60573ae9895b0c23"
+    ]
+  },
+  {
+    "id": "ascp-hem-white-cell-function",
+    "area": "Hematology",
+    "group": "Physiology",
+    "title": "White cell function",
+    "requires": [
+      "2f633b170577863eca89e833897ac5739168d4c549eddae1dd4492e945a67705",
+      "31bbaa607cf50b27a6546c9c4bf43c179ee950b927c9a4dd030c98e998242abf",
+      "54d6b77649d7cac0cc23248f86368abfd8425f675904ae458803faaa6069bb08",
+      "71c6d57963ec6dd84ee7510b582292dda148441203700f1e41af3c19d3c9164f",
+      "86abbd4fcc4842128eaa7988464dc3503d781b12933a4ff6d0120c8484c20228",
+      "89be97ff01cfb67b30b58ba1f46267073e38fd324bf9dc7caa280be863b2c8aa",
+      "a9cd30679e3c4d7e8f42744e37b6a5010068a686757c0a1ac66031737ce65e08",
+      "b2cc129b208b45b111c1bb011a402033c61c851375ed7e79388f6f9bd40bf30a",
+      "b5795a39bca58843570f9e36901581bf48fdb05e91973d3176ad926e33699e45",
+      "be25606c3f4d083088ee89d70ff7a3519d65a57fc646369b4587a7128df15b9a"
+    ]
+  },
+  {
+    "id": "ascp-hem-platelet-structure",
+    "area": "Hematology",
+    "group": "Physiology",
+    "title": "Platelet structure",
+    "requires": [
+      "81745c1b08da55d75bf8511d3ea2dc9ea7cdb13ae433bf10a9352d911a41b524",
+      "864beee4a2dfa6108552ce97bae330b842ff2c3af88f5b6acd3c5dab284703fc"
+    ]
+  },
+  {
+    "id": "ascp-hem-iron-heme-synthesis-and-chronic-inflammation",
+    "area": "Hematology",
+    "group": "Disease states",
+    "title": "Iron, heme synthesis and chronic inflammation",
+    "requires": [
+      "02fc09ab9a664b7a2d4b60b98d2e93cf19fe731d5513ded06325afb465ee844f",
+      "1b2939d74277b1fcf74999556d5ba7e0ca17f4c4cc9d49847bbd94cb7bb7885e",
+      "1b683c7b6584cef437b532b3928d638a18fef3ab9bd31775cacb5d47eaf95d93",
+      "2553bf5d5299e230aba8969c11b945f3c50c868f58cd2e18a5c8cd94748c0bb0",
+      "37bc32659f20f4a27646e88f45457331a888b263dabb0f60f65d6e7455905350",
+      "5c15f401590e1fb5d0855cfea7bcabca15f194c880ea132ccfbe27ea5abc7b13",
+      "692ea54c995d8ab592f47329034743b430d1f35566d9fe0af16ab757e7011b67",
+      "7e504a89a819ee8b10e67d3af908b33fe8abe14a3d0c881c6f886da6a9f6b8b8",
+      "85f75f8d1fe5c11f68f1b1342f47cf25bd19f1f359e44d0795c0567d2ca2f790",
+      "95a312bfe8431beb8df2d763807745d284eafe80681b5741794c343a9dbbf4f1",
+      "afb16a784ede580462d529ff6fee82a2bb71a526911a6a6fda2a0092f95e8e71",
+      "f5dd403f6b7bad111dfe1fcee10e3b1ac4e93c88cd513dd760451462d607f625"
+    ]
+  },
+  {
+    "id": "ascp-hem-hemolytic-membrane-and-enzyme-disorders",
+    "area": "Hematology",
+    "group": "Disease states",
+    "title": "Hemolytic, membrane and enzyme disorders",
+    "requires": [
+      "03a0095f8bcd24f805ad9fd5c049fddf6f8ad52ac41d52cba8e0d8cbe1a7de33",
+      "0ff46ca590d463fa048db4b9913e6e95bd4aecef4d47ca61bbfa9d749a4228f1",
+      "1eb62273f089d2c6030d9e4de1e7cd380ee04cad61f0b2998e5147729be8fd76",
+      "23c0797b3acd9c984655c9ab7d29cd4ce19769a8b3c19c543503164ab22a2048",
+      "307058393899bd8f4939639c273417e2f2ed161f9a3fc3306cf4428898f164ee",
+      "337070439c7f5a750952c78f51c3979c06462d2fe39c3020b6979ca2423e5766",
+      "42d414ad9829ded2296a3eac3cdc1c408bdf2dfe3db10d6ec2a619830668d0a5",
+      "49d67fcee8f5ccb190f387fdac7d008111bbb387919afd8e7fd6bee4f6b347c0",
+      "5ae95373b4e652c82989a26dd7938b4920bc68f6981802a90f8edcb829d78e52",
+      "691456599cca92e3985699fb1840de7f1679511779048f38d92ca18cd9e6b549",
+      "9483014b21cc98d93067d4c8e7426b91c0ec79ad2088eb7a309c172989e203dc",
+      "94ef2fb7f52a56d5272a72475f7c7148b11f52b40e71329525102c120366c1fa",
+      "a4160637c2a04a1cbe85ed51d00535cad618795d0ef4baaaf9f5f4a17271835e",
+      "b559605b0f33e33bb1798ccbea9ffbd77cb0ecea9bd71a681aa8294369ef0f72",
+      "c5b582fd96ebf30254e01f4c780afc8051167e0766cfcbc6c4c291c244d685ff",
+      "d9aff30a68d80d1c9c5c6a5a9706bbaa5c395805b21e81a4b207688ef8a1d1eb",
+      "f6ea516213788b5c2818a80233b769b3ef574d20664e166237109fac3d5dfabc"
+    ]
+  },
+  {
+    "id": "ascp-hem-megaloblastic-states",
+    "area": "Hematology",
+    "group": "Disease states",
+    "title": "Megaloblastic states",
+    "requires": [
+      "0f95c8476f980e2b4a112200773774e97d140864b2bf89dc5d80503ca51f3a5e",
+      "1c3d56dfd98f9917e906abe6e4648746a98b4392c6b171d140b1e63dc780fe63",
+      "3175a462f4e06ca04744d778f56b0db38b65c53d64d00a1c94ddac03c4d5ef78",
+      "419416b53040d5ee2387379237070abaa5f3316c5947a6d4f1a157d25cc87771",
+      "c635c59b0919336f40b28858c5f9acc4f8706eca83256fbe7cf53c0ec2007111",
+      "d12a596867a28bfdb5476717b1d807606de9e8c9cf11266258b1e01ac301c2d4",
+      "f281c88312e7388b6fee4686d706c8e2ca5020280be981fe879c77e1b2a49dfb"
+    ]
+  },
+  {
+    "id": "ascp-hem-hemoglobin-variants-and-thalassemia",
+    "area": "Hematology",
+    "group": "Disease states",
+    "title": "Hemoglobin variants and thalassemia",
+    "requires": [
+      "2017bc744bc83e4e930866e5a89a54377a499f360e58c9023a9d2bdd838681ef",
+      "22f814fc4053b825b7ce5c616d52855bb695245bb33489a215a3c2352de86151",
+      "2469c0fae8576dd09c53f29d5cdffe120c8afbb8a3fbd4561f15729c1ebbe6b4",
+      "3268d2aefa7963bc25f1892ed9f60ed4f14c70a91e81bc320ab5095406971439",
+      "4142fdf31e6d89037482deacbde15e44eee96fe81d74d97ca51a29f667fa2ff3",
+      "5145d65627f57cac150bd56ed31afd37b10960213ae4891295a4e876a00e2a2e",
+      "743979add9c2c9ac6bc8f32a843889d24c41d8994f68a1e495eff34eea416d7b",
+      "acd04d7000a180c1596df9f428707418d9e82116fd520c4b37293720f3a21b47",
+      "be52de4f2377b75cc80edf544e0942686fb019e0bb69ff35b2a574b1c13be006",
+      "f93a3e11913f673a95dad689004ac62301f61aee2d40101a8a7e90bf5a345555",
+      "fd67ce653bc0dade3a6f3ea030f0c6a81a621b62d38bd5fe010ffded62078409"
+    ]
+  },
+  {
+    "id": "ascp-hem-other-anemia-aplasia-and-erythrocytosis",
+    "area": "Hematology",
+    "group": "Disease states",
+    "title": "Other anemia, aplasia and erythrocytosis",
+    "requires": [
+      "47b8d8b8a496dad757b4b370560b375988d07ad3128c278956f659f2177a66f0",
+      "6ca41e351a24444d201d3b04850d420dbe47c1a4523a76e00af62f0cbd90793f",
+      "70e29a925de1135f10eb167f9db7a98eea814629dfd381c4837f6a1e4cce6a75",
+      "a336a0863bb4e800ccb11e8ea443e4e93f72081489ee6beb84ae139eb511344c",
+      "f37e5cd09ed8856e6fd226569105b465395b5c51e2acbe4c731642406ffafe69",
+      "f60e6f08a85bf58014762573611c70d6abbfab88b76c5c9ac37f24aa5909a00f",
+      "fbfbc0c767b52f60ad56fa486447e256a9a64b1ee4c512a64f0f9ec89e25f2f0"
+    ]
+  },
+  {
+    "id": "ascp-hem-reactive-and-inherited-white-cell-findings",
+    "area": "Hematology",
+    "group": "Disease states",
+    "title": "Reactive and inherited white cell findings",
+    "requires": [
+      "001f31cc1d4c0d8d476471e7cf3a8c445ee18d07de0973a06d665c8333c77589",
+      "1757261a16bad9805fe0477a090ac2132b5395088581c55840baefc68558beaa",
+      "48cd5fe69b80ec63c9f417dd1b00135adb8f6a789c2b376791fd03217c1d2378",
+      "4e2ada464aa7067fec4684e4fd7d8974c5427bf4d26c37aaab991159f1c23074",
+      "882e0ea9473c6d4ac6b5c458602fd24226462d8523f6df7d9bab9ede961d83c0",
+      "95c7d3510d171512b5938498a59aed8fdbbb1c0417284d54df15a6eaaa45fceb",
+      "a70afde768e1dc2a368ab879e1e9e51f22b671b2ff7ea3edefc28321665cab1a",
+      "c0de253c29a17af49fae9a1574fd8cffa4b8488eed92cec5cc35b2807a04166f",
+      "e6b49ec68d02cc0cc13a96c008150d8bcf457605b93c9775af34ae3468c8a5c6",
+      "f541c0b77334ffadb29a6bda330cc8780cea551c64fa855275aaef6157f5dc98"
+    ]
+  },
+  {
+    "id": "ascp-hem-myeloid-neoplasms-and-related-disorders",
+    "area": "Hematology",
+    "group": "Disease states",
+    "title": "Myeloid neoplasms and related disorders",
+    "requires": [
+      "10be654800d56aa6b9ed2e3a130cde769457156f824c905a1267f74bf2af8dc2",
+      "10ef7a2dbb986aa82817d7f4f8234221c6fdcc1116748d0c47a172d4fc8fe133",
+      "1cf49ec5b0a4d58dc0834a2689187d4aae657b54acbd1d8f38a02b6d540d0d02",
+      "2d23e2aa3e737b96c7e179f9a17f94596a2b2cc4e69a469cb6fb561e1fed2a62",
+      "58ddb28942f7c11798f9f3eb77724e904bf57c587e1a9cfbb583b9f141abf6d3",
+      "7cf99d102a7e33abb64dd273fb0e7dd7d6669c686c6dde5d0c3147389652495c",
+      "9871336a16e4b308d1cdb7abb0ca8cbe9a3eaf528e4151c8b3e41e5ec73fd5f2",
+      "9acd47fabcebd4e2e6d5eb7876744fc63b3692c820af664eea1ee613ccb9ac4b",
+      "b9edce6c6984629336f11a61f0a10615bffd0cf760d5e395acbb67f35317cd4b",
+      "cb0ad650bada3d1f4d29368eb7eb5a950215d3d25ad832c984a0647d5b64c95e",
+      "d9aa6b84b8393544150072c8536e81ad0945c8e87eb375f13b75419600f92334",
+      "ec70c6fd034ba4ff46c4dde94cbb88984f8bb9d1d1a2781d6c1cbaa8932ad596"
+    ]
+  },
+  {
+    "id": "ascp-hem-lymphoid-and-plasma-cell-neoplasms",
+    "area": "Hematology",
+    "group": "Disease states",
+    "title": "Lymphoid and plasma cell neoplasms",
+    "requires": [
+      "0cbca6e7dfc290b9ddfeeeb6f03046620ff480c9cffed73bcf9e8bd860bf3241",
+      "164f8ec619dc2686dc6717c1def2533bfa92892f3dfce5caf871e77aaed75e87",
+      "8a8389da6498f4233bac4c66fbab63237da6cc85f950aeed4e58bc4ff849f7f8",
+      "ac83245462b1a005b321fd7579ad7cd8563e25df4f59af4094854eb0bf440d8b",
+      "d602e8642a34095f230b3bc1f40c46f62a673d655912fe91bfcea74e2dbef8a4",
+      "d6717525efc7d460c365aa3507c3f965db10745d871b9dbbad0e7c762acdf10f",
+      "fb509b20092f8b5552546209f10370986a56dcf8645b841437b263e22c62cf62"
+    ]
+  },
+  {
+    "id": "ascp-hem-platelet-disorders",
+    "area": "Hematology",
+    "group": "Disease states",
+    "title": "Platelet disorders",
+    "requires": [
+      "1296ff025e1ed0d855e87c06b7466a59a8ab68d00e16be104472478c7e0c8555",
+      "54dca5d0476c0c190e754b2cf0ffa2eaee03cea3e0f9f62617e8a926114ced28",
+      "aa9c89be8bf94521f2a239eb6e2dff24b3ae06ae6eec7168a221822d7465a5ac",
+      "f0a63ff9e42b92df8fd4be86bec8929534e59b7b7795fb2013237c9b1ae3c19b",
+      "f83e23d4217c0755ba4c3a3483737442a1458193578c264602e2f76bb1031186"
+    ]
+  },
+  {
+    "id": "ascp-hem-cell-counts-differentials-and-instruments",
+    "area": "Hematology",
+    "group": "Laboratory testing",
+    "title": "Cell counts, differentials and instruments",
+    "requires": [
+      "067f60e3876dc990c29447cf72b52175f2fa2ec26a6c6495d434ebede10dd942",
+      "2da8996171c65b82ecd80e61ca8ab1ea799f0787f0fbdff5e01d4619b117d511",
+      "39911cb063ae1148083174ba7303aa752e9bedd139f561ee0f26f030936f03d2",
+      "6b3754815b806044d8eaa6d4ad65835cbdbecbd3dd5c153dc1ac5c0012eadc15",
+      "7efd32017307fd20c75bca72d591e54061c086a02efdf38af926e0b309606336",
+      "92f2de2de80eb95c413b0da3fc59c84e22d048164e4faf4e3852a19396c4cef1"
+    ]
+  },
+  {
+    "id": "ascp-hem-hematocrit-and-red-cell-indices",
+    "area": "Hematology",
+    "group": "Laboratory testing",
+    "title": "Hematocrit and red cell indices (CBC)",
+    "requires": [
+      "07f5302c48da18d210d0815015a0c3664f72b9f24b6a0ea4b3718c5db7e6b98c",
+      "52bdb3a344f38d9bb275908a5388e96ee3812ebc2ecd48ca895ce027bae20ec8",
+      "63da98a6d3a080d68b8f639b02a104d62ddf34892b32d709ee15b39838ceeca3",
+      "66bc7a2bac73b4b8b04d09f89f20ce3d6561d2c2699078d2594efc262790f75d",
+      "73b9532fb47f26055670b64126da283ca4d903da07401e23b955b6620c4f9b12",
+      "818393072a613ca82c8fed557489d6e226b27a63b4f30ce7f481ba472d9fd25e",
+      "8621e95dfca734e0bfa51f2e5462b284c72d7d3ebc32a6ef85301299840402e7",
+      "91687e0fe02887894724895970eac7df78d41d595fdd0a388d41527a2129754b",
+      "b1b986177e5d0dda5a6c71ef79db938850ec4cb53d0b79d40f80f37ed359e660",
+      "cc116d8fedbf887f6d14710b02d3cb5eb6cc8a7f2b95e0acb46e66df709e7cb1",
+      "f35a9d8ccbc202197fa122c9e5479c0878b5ca9ea95bf10391c220434d762af1"
+    ]
+  },
+  {
+    "id": "ascp-hem-red-cell-morphology-and-inclusions",
+    "area": "Hematology",
+    "group": "Laboratory testing",
+    "title": "Red cell morphology and inclusions (RBC)",
+    "requires": [
+      "1f71ae1f41af051df1e6b1a9955931aed41949be78721cee3f49e584432d0f33",
+      "2134dcdf3750c8e0fd45f751f6ae737af4a0f5f069ac26b2cb1f1fd61433c315",
+      "27b9eb323240611ad2009699c071a5a7314ea4c795f2a4d257686ee052b206d6",
+      "3109a68c87da95447b32050efa3d2d69dd7bfa806953e248a4f0e2ad96161dea",
+      "41a2cf5b8e43ea2cb96508bb4c378f7327fd20c5aa3264e05d42d2a092bf6566",
+      "44be888a973a0edd7d046cdf806adac0476b242e76ad8bd0d13481ccb4078f8d",
+      "50e58a876b253a172e9eb63626c471b5f32b541bf13bc04b56858cc32721c3e3",
+      "5f358c8c26bcaa7af75a256ece21b0ea594fb04db8759d520bfcec7d8f92c789",
+      "74b2d11b9829157f308f80131d11f25867dd51363c2f9127e94c9b947574dbc3",
+      "780df0149b9a76e9a23200a8961dada23a1a3190f25d89643f7f68a3236011f1",
+      "79dbb3356e9f0885716c5fc2eeb8e6df8a9eae642701216040c342f2d8dbb278",
+      "7d341cee6511bf1c195db8d871a6bb180d9e26c1914d3e95bede38c1c66a3648",
+      "7e4d1e782b9dd1213495c9638734faf00a5e706993e223fc6297bf275bfd93d7",
+      "8149c4692601860b95eb71be5e85e860b37dbc112c56434a8dda2fb56982a53d",
+      "886c93164cf9f5d6c18448560afe0c21fb17a9d306dd1a09b290ef0bea0107b2",
+      "8ec26bbd587dc5d4551ca30efa4d35af1d8b42ce1d3c2509ff88aa69804c7fcf",
+      "98866266e213eb43e1cd08cd0e1f2dede82ef3eba3f35ff3f524e810ef6df1a5",
+      "9dc493aab0a8ac0f4e7a400cc00799e2ae04fde5bb05a116d02db8947f15bc46",
+      "b027b3cbaec543f9befd6fc122f3291dc0db7f288ad0857b7126e9c76781daaf",
+      "b8e94bd9f0ca47cc5fa399c1b093de23a7b67193b7b023751b521b740873bc57",
+      "be07d4ff93a173be20e9292e8e9a096b25d8291fcd91a75690bef114230b2e91",
+      "bf21a8bfa3552f32b1b984c6c84d7a7e4312721c031d2d0df92182195eb336fd",
+      "d308e4dac97323cfe7e5c5bbe7d763a2c53f22f630875a222c2195d5b4bcfdad",
+      "dd4dee19688633c537726bdff1b1fa33dbf14b21c98e7f7e4a741a5de664cc58",
+      "e0f277e3195edba0ec1b5364aaf5193281fe486c7d8c0e4d6189ce414243dbbd",
+      "ecb84d95182addbdf6cd639b67a3108d744106cf1f5539ce2eefabcc62a1ca94",
+      "ee3e5aa74673075be7cb13f6cfaba2374ab205346d3948e4ed29aff024ad521c",
+      "f77e5f0369d3e41ef3e54ea73864c71b8fcbfa39c354e4f6237a5867b177d7ec",
+      "fc68b582b46d74e5330554fe0b7f9962fcfb9afe391cd445919cd2de6e2d1e3b"
+    ]
+  },
+  {
+    "id": "ascp-hem-white-cell-morphology-and-inclusions",
+    "area": "Hematology",
+    "group": "Laboratory testing",
+    "title": "White cell morphology and inclusions (WBC)",
+    "requires": [
+      "0156f9be62d81fec7ce00e9da25792764110bf011be70d47b5afb1f27dadfc4c",
+      "07614260716a102063a2b45352d20f12966df636e96e79d60b5d056814172c89",
+      "14f1b78a48b132971ccaeb7ebabb893aa1359f112669c7f54ded391868aec7af",
+      "385a5618eb97432b42a48d37dd7772d6caef47f87ca09e2ea50eca91c1bf1dff",
+      "54e433d6b3586b78586c5d74b2662a31b1fb9c486da1fec33dc08e822b9a7f17",
+      "6b2693c45b6cd2897190f2fffc0eb7ecc2d82dfa543505c904fb74e5226a7b07",
+      "769bc87ed2534f6c8970c3b9bf2f4babe24daf6a8282fe5cd377de9a6a51d8d3",
+      "d90178dd51251e89c1503acbd7be662906820ccdbb6a12db97482003458faa11",
+      "dfa773252784a2c5b366e70539606ad04d017106c04e0af18793dd3ff1888e86",
+      "e8f2efe6cef938e3142c1c41ddd3b9fed49f468439fd841220c6beea18c6ac02"
+    ]
+  },
+  {
+    "id": "ascp-hem-hemolysis-iron-and-reticulocyte-markers",
+    "area": "Hematology",
+    "group": "Laboratory testing",
+    "title": "Hemolysis, iron and reticulocyte markers",
+    "requires": [
+      "20f214f0433aa573543e28f60908bb68ebedea07959f7c82efda1f72f7dea394",
+      "366817ba8a0ec4b38e3764b4cc134e0447dc71557c700f814946429dce05a0b3",
+      "5ecefd7aa72a7d68a2bcdd68e3e01cab57ae47b8ca9ba8c2bd7f2ecf184477aa",
+      "a9fe2854318f462e336c66ef8f2fb2dba66893f71f1d1b5eb64f240751cb1bf6",
+      "d4868728c03148eb0b2d64dd3dd737e99f6e93a9347a34c07250cf66632160de",
+      "ec7b58ffbc25e3fb5b8be23371c82450040077dee139bc3ce8736426ce6dfc32"
+    ]
+  },
+  {
+    "id": "ascp-hem-stains-sedimentation-and-special-studies",
+    "area": "Hematology",
+    "group": "Laboratory testing",
+    "title": "Stains, sedimentation and special studies",
+    "requires": [
+      "144885f0bc59e08e3469053cf2c94dd81b328096ff17957261ffc545d8328002",
+      "149040f816622e8333852c248189a292d073281cff197cbc7d48ee75b53ba530",
+      "22a37eef099fbac4ea589a18c7fd0ec04aef8adf8a8a7c37732814e839954269",
+      "5ec40b790d36181d0e0a77e0bb79331fa943fb76ab02065fd72bd2c0369f5831",
+      "603b54890844768151665a56879f592a417cbec93fb85fb35ecd8b52cddae1d0",
+      "759899ed395867aee7d96bc9e9aa3f6b705f9a7570c4015890f588de1373c433",
+      "8ff1c88efc3f1d2a270bc8d8fdb2f6cbe8f9b8ae9411c9309ad97b4856d8237d",
+      "f26d76aeee1208acbb6e68e273ccafb37d50f0c749c9114530eebaa33f11754d"
+    ]
+  },
+  {
+    "id": "ascp-hem-cell-markers-flow-cytometry-and-cytogenetics",
+    "area": "Hematology",
+    "group": "Laboratory testing",
+    "title": "Cell markers, flow cytometry and cytogenetics",
+    "requires": [
+      "66458b989f3b7158510235628bd9a3f604fdc53ea929f4ac4f180fc68c73a7e9",
+      "826f98e6c4b45b10014dc6f3d3548b5775169e42b72be283a4d711620c4cca5a",
+      "c09f616739498f22be8546859109c97cb47c40e8485c24bba431c9f2fab5f0c5",
+      "f3a7d51b614108c3ce84938cb0043ffc67d128b830115f649367f0c2d118a95b"
+    ]
+  },
+  {
+    "id": "ascp-hem-coagulation-platelets-and-fibrinolysis",
+    "area": "Hematology",
+    "group": "Hemostasis",
+    "title": "Coagulation, platelets and fibrinolysis",
+    "requires": [
+      "2b3673930bcf531bc7488de48d4676bfa3604602eab563a83887a86daf890919",
+      "2d693c08c07a53bd2aa6b42d8842795d68bbc9c337f1b00f3b324a33172325d6",
+      "2d8055faf910a4b8893115305c7e5227beef4e12b2b4f83ee8d01490a6af06c6",
+      "3226a7ea1754565eb4948c6a4efc5bdd7c8b7834c879d1a459ca295fcc367689",
+      "3d16dcac8a61f78b87cd694d735bcb8f4fde755ad76023cfd833d1a355d2ab5c",
+      "8f2624b87bb735e0d1aad8a406e4b9169603947963118cf1532830e699572a7f",
+      "9110443c36bd5bcd0572d3585a901228e9790d42b0bc27dc50dcd27b3e135223",
+      "99706163200ccb2bb947c716d241f7df98373b1149d7bc0833d3679d6734c520",
+      "a8f55356389053a47fbd8919e9b0090ea85e2591a7eff70f90d855a67cd2b56b",
+      "abc6d18802466bf4bd194902a5ab657da02102cc5352802c9688384dc592fcbc",
+      "ac1c1fbe231cf7d00a4e50f07d80b3dc553d987d7bf51d3506061b8396d767f1",
+      "b1d394893122e6bedc0c5230486566076f712e2de67f482ccfa40fae7eab860c",
+      "b584785bdd5d55618a197f85841e90562971a4e5cd86943d5c4480ab6626abfa",
+      "b7aa84f392546b0bda86f54630c70f94d62e2eb9dd284f8f03459e34587dc01e",
+      "b809eb732754ef5aa33b4d0360680fa805142f715cce3cd3baa59e48da01a641",
+      "b918f12dc500fde4c6d7fda253b9728bc3699711a4145437ac4796959263602a",
+      "e2b9501e928e52aa837494f5a5b23c138e26442971607d075aa01fd547adf236",
+      "ec3012fe018364d7be0b4720f1204bdd433be59dfcd217a0f1a9e322d2af17ef",
+      "f29cac1e3ed1f0e9d78be2fdb985318592006e6a53c112c16c23ad6a445d971b"
+    ]
+  },
+  {
+    "id": "ascp-hem-bleeding-and-thrombotic-disorders",
+    "area": "Hematology",
+    "group": "Hemostasis",
+    "title": "Bleeding and thrombotic disorders",
+    "requires": [
+      "045906a6e05214b5d9ed329e02b9088fa254dc6c4da04919dd17a7e90a64de16",
+      "04a1b6a2144323e5a14f09af145213a6f1bebef8efb67fc72af9cabcdbbf29f3",
+      "100f0aa528cb2c40a07cbb89b0e7aa29aabd9aac8b53041a645bab2766ee6ec5",
+      "1036492194b234240fecd6ceb1b6af0645d63b2b492e8615d34cbe9a2617eb45",
+      "11225db85de70d852ef784921225b917b310ccee2c9a495f9f7f7ddb9cb45a0e",
+      "251f28d602d8fb0deed0e094a600943e4e0be6463a5d86c225e10c03fcff5391",
+      "30e38713ae1f86e4083b750184015e61e3fbc89e1611f556477cd6b804a767cd",
+      "50f0c33c27979618057792b4953095ed637247b56583873795d41f71cdb89a48",
+      "81f5b5cd7e3b3895301923cbf683d3ef84cb836e14d2a1994af48e535c392fa0",
+      "8ab1754ca793c3bf23cd35344c9911204aa3b4e5f54d1d0a0a76f103e59dc1e2",
+      "9d49eafc75d47913b683124271dba1de875b07ca8d0a409c0a4df1df4accf6b9",
+      "a28f200d78dfd7f53debe0270fd03ce1fc47243b0e044a2c51520c6168d805a4",
+      "a4769dadc7539df916ee971ff44f767ae1bf9018dba4f183ebb1a5f03672d7c8",
+      "ed2be84878ada12e57204ce4d403e0044973ce3d7be2d91912e2ff8772550c7f"
+    ]
+  },
+  {
+    "id": "ascp-hem-hemostasis-tests-and-interpretation",
+    "area": "Hematology",
+    "group": "Hemostasis",
+    "title": "Hemostasis tests and interpretation",
+    "requires": [
+      "0b1d67a06c586214077de25264cc15cb793e092413d5294967aae9aafdca8340",
+      "197d3cfc3bca99a44f66da061d7c5dd1228eef4c7360d8416ffa9c5ccbabbd87",
+      "2cd33c81fc7f30e53299d4c467936801c19e5012a009bab292988882b10867d1",
+      "2eea3a983f746f5684d8df2519bed6cde0a1ecfe815c7c4c071082a180e056af",
+      "32155868e747680d5e471876db5f798692ea8af9c5c6556fd78186635b152aa0",
+      "36ab3f325ad0b8d7bf3eeb5bdeb8f048c06967d884eee2b47f85ac13ca814d26",
+      "3e6f329c1ddad706c518bcdbd262a1077486bd092979c29f56e75c2cdc2c6401",
+      "795918e9a884a37cf94e2fe3d302487609a898b9025142362c50e3b8dd5bbd1b",
+      "8119dca3bd44401d702eb7b74c293171bd82a1b12daf3f9c0524d89722336d95",
+      "8494022e48fd801f9f4e78430879b66359868739478142190461db648df42b96",
+      "95a4dbc453dd8c6111fd86979a177ea283845e2fea83480e22018d81ee38c624",
+      "a045aa417e6d623a6c589db7661f0b5b5c44b7b4a3a0da3e7962a8c52a370fc5",
+      "e2d23d0430efdeef2188a542c4e186cb08e9e1ac8e8e7c157f10775c99867349",
+      "f04da8d7ad14fc0ad4505e1b8932892aea08421625a507c34a2e62b5a7106b96",
+      "f10e9dda94f5db0d9f3654411cefbc790ad83168b0037de51a54c1e1da3fb285",
+      "fbede4841365bc569f09a2adfa7366a11071485e7eaebb1bfe7a06d76defad63",
+      "ff8dd0326173992e9dfd35349dde20abf7e238406b91092978ce06d0a8adfb68"
+    ]
+  },
+  {
+    "id": "ascp-hem-statistical-reference-intervals",
+    "area": "Hematology",
+    "group": "Related topics",
+    "title": "Statistical reference intervals",
+    "requires": [
+      "06c01b09b7961d18cbc5d6fbc3d5a7243796456a4bcbb2aeff89c6917b17ca6c"
+    ]
+  },
+  {
+    "id": "ascp-blo-donation-and-collection",
+    "area": "Blood banking",
+    "group": "Blood products",
+    "title": "Donation and collection",
+    "requires": [
+      "08f3e061d72454198a43bd03fd078926ebec8f8809748a4ce10e66286344c770",
+      "2551626e4f4907f51a4f39bfbd60226c0169f969b572798f7abfdb364687759b"
+    ]
+  },
+  {
+    "id": "ascp-blo-component-preparation-and-product-quality",
+    "area": "Blood banking",
+    "group": "Blood products",
+    "title": "Component preparation and product quality",
+    "requires": [
+      "23c23659cff165f047b3ef40d250ac7cdf644c4b6aba342c39ee10f64c30256a",
+      "362a6054e289276d3dc2894203228229347e23c2c22a3b87607c5a55a75c9a66",
+      "861be272af01966491e58fea00b8c3c69744ac9dc6cad96d796042f3b37e929e",
+      "8f36274132723b3f8da13133c8b3bc12970375766bc1c98dadcac8869e6b61ea",
+      "93ee890dd52ff5eabccb9d74f9d1f0e8b4ce4522b4821cd2eaec585f08d741fb",
+      "ecf66e5ae6ec3afb8158bc69374374fee4ab83274e85de3b6a6e0982328a12bf"
+    ]
+  },
+  {
+    "id": "ascp-blo-storage-and-expiration",
+    "area": "Blood banking",
+    "group": "Blood products",
+    "title": "Storage and expiration",
+    "requires": [
+      "31c2ed6e39c024a7d4b23ade544bd2462facd8cf8770d647942e18ecf30bcfd6",
+      "411f356266ca8d28b985667d26782ebd7f5a165cb764dc501e70850d7add17ff",
+      "48488ec0823f3aeb44c82db4a264e22a59cfafa2b227347bc505414977cfcb26",
+      "7eb9ff345191a400d92213fbeb6851054ebc6b22f7198370fb3f3c2cd675635c",
+      "90d5c49d112ef1e5138eafae86b7c1eb6813534ff70ec66ff933bcf07138a6c9",
+      "9f31c6e6a2d9a002d025a816216ac9a67b486990ee70841a3bd6fc06ce247abb",
+      "c785efeb7b439556b4d33e57843202682c5a39951a0d5793f65d13dacf49f607",
+      "f830a907b107a6ce3d08d633514038f96ef394c831e707d95d716f737d039d45"
+    ]
+  },
+  {
+    "id": "ascp-blo-inheritance-and-genetics",
+    "area": "Blood banking",
+    "group": "Blood group systems",
+    "title": "Inheritance and genetics",
+    "requires": [
+      "03043a6347c3df54460593f49070ff25f3a53fd1772066fabe8749a590eb1bcb",
+      "05631363f2ac390ae57840dc58929eeb6c926e3d53fc36323ec7cfca628641f8",
+      "168712b71ad7e0dda99936f587557edc82695dad242c683f6112df69b493d585",
+      "22aff1021a837a78c82bc3a6545bd7c9cf6a2fc4678372a3a9711341042fdd0d",
+      "58a867a2a7c273022506e6a0fa5fe3f2591c0aef440c80f9c042b50c886ddb94",
+      "a4ef2fc6fbca9d11593e3bc81e9c29a20f1cc261e362bc1b40d0c3684bf421cd"
+    ]
+  },
+  {
+    "id": "ascp-blo-abo-and-h-antigens",
+    "area": "Blood banking",
+    "group": "Blood group systems",
+    "title": "ABO and H antigens",
+    "requires": [
+      "1b7f4427efd1cb32e69217647b1c1ef246737e87dd94cc046531cf994bfe9dab",
+      "1ca72f4cea6448c7df759f1583454e5dcae58c83f1b31452a22ca3a1447696b9",
+      "424d582e5e1628bc437f1a273f778ed64bfb899daeafee912fc3be31b207a22a",
+      "7752808b1cc2fd2e631cf10305802dab83ee165e6c79d58938e51f66d17aa07c",
+      "8749a4a55ef02e635657a7fa662329d5fd332ad8ef14693942c8cd36b284676a",
+      "c870db846e395d98303c7c2a2aa412a82b69f2c7d40e6123117312688b3faba4",
+      "e4a719f09c298ec31d322b59dd2b405500078bd6c947fc91db7632e9796a7357"
+    ]
+  },
+  {
+    "id": "ascp-blo-rh-system",
+    "area": "Blood banking",
+    "group": "Blood group systems",
+    "title": "Rh system",
+    "requires": [
+      "09eb41cb4334ff58f95216881976f3c06b8b737434713e64bc968aa707083ef2",
+      "1a494c135d612359fa2596b8067bd585d03ab254580f74d9295fc2f717cb6929",
+      "1cfea7841ea440880d132bb5b929fb2f9ddd23712772de955a9800c9088213a4",
+      "2dccdfd8ef18bf13b522be674cd7b102d855330cea962f7afec256cb742fc28b",
+      "394759f8a9a7616f0211cd8c5de7f79d45b63acad89e78da6f91630fbd0acb1d",
+      "4242da3ad12a0148ef7f8dc4ae175d79f5e8be2b8a6f189eb3ccd4c4968b468d",
+      "487ce2f957490d965bc086972b2f56bf9073ba3c75883247fe9a4641a6bf85b1",
+      "6005bf0010453cc1379fb71fb4177a272ec0497b6aef4fcec9fc087245442bcf",
+      "8cbf1a8458ed7690751fbadc0cdc9561727fca44f86921fe174cb2e2f0ff90b8",
+      "9085a3287cb4adb5571f15212594d4a1a95a92a6367ae5ce1e16d1c034b83955",
+      "92f5020208a9243e307422d4816d991a07efc57c04bda0f71f810d13184d3a81",
+      "ca53c0e8d77c5d6b536e5c0c73470899f8b993b9f0ab08b3cf50946f7786f654",
+      "d3e7a4b86a4b1373d826ea108705d258cc6a2682fafb8c52bdc95b15bb72db36",
+      "d8f6cf0f031e48342cf9def3fb130200a8e81f49652b30fbc573a4621a87a938"
+    ]
+  },
+  {
+    "id": "ascp-blo-lewis-and-secretor-status",
+    "area": "Blood banking",
+    "group": "Blood group systems",
+    "title": "Lewis and secretor status",
+    "requires": [
+      "339d4fabfcbfb4896e0bfbb59276dff8737555ac178f5a0e7e456a9fbc84f746",
+      "622a5c40fb82bb1e49ab36a141d63c3b81616d50211d2bce73475f059c6b787a",
+      "8150ca139b54395ccbeda868681efe8cc7f6cd4463773e370d6064e5fc1cbc84",
+      "9c300878494972084dd3b36c396b12dc40470016b659c2368c5f494210a1a675",
+      "a051bef6f8896e284274288edff99a9b8f0a18dfb60f8b9ebfb2e626fa41c05e"
+    ]
+  },
+  {
+    "id": "ascp-blo-other-systems-and-antibody-characteristics",
+    "area": "Blood banking",
+    "group": "Blood group systems",
+    "title": "Other systems and antibody characteristics",
+    "requires": [
+      "156e8e5505cc1b397ec1243bf4e01052eb5a961dd4ee568cd1e4daf08ecb83ee",
+      "30e11065d39122f80a044e6d8f5b4700f594a232e65aa19585b564bacd73cd57",
+      "35a434914df326ab2012494675a419acff50c5d128e8ca5e19c01d199b3e2fbe",
+      "48e72eb85231f218bc283bacc2a6728ce90f59b43f1f9142257e720227b43c28",
+      "63e9aba519df89e0a8b9afe76014e7747da725a4f1094ffd7455880387472129",
+      "72ff734860b5e8f5d3aef9a5f32dcda667ca2616848e44eca98b31b27b0be78f",
+      "813cb3254a32c7da511c71667af72023756560b1bd88e892bcdd21e55d71e70c",
+      "817f4bb89a9ab4323ca0dff3a40ad0f7decfa792a9d36ef118eaf0d67c5e5a67",
+      "bbe3a0bdfd32ee0becade65d3abc9b5c0a879dee33fcd9a9e8f6aa3af20890a2",
+      "bc4942ddec7e1288915f4cdbb14e6b4f242e1dccf0d51b6dd7c9d88740227dcb",
+      "cccd1b3b09339547245d2096dbf18136ac6288a6aefdd62d41430b8695c6c1ad",
+      "d773ada6984a34fa16bea101220fc9a3fdd746aa88ab271194162eb11fd5dc1b",
+      "db0014db53dd236312849959e595c415ef3d5d612357d956bbe3dc9cddc0f19d",
+      "dc51e7c8973cb6690c7410c14134c7090385236c63339e008f86528cee280372"
+    ]
+  },
+  {
+    "id": "ascp-blo-hla-and-leukocyte-antigens",
+    "area": "Blood banking",
+    "group": "Blood group systems",
+    "title": "HLA and leukocyte antigens",
+    "requires": [
+      "051d2d257ef4f2d3cbfbff838ef42c67297345d938cdfeea1831432fda10b465",
+      "43c8f71fe5b6b0659f3adad103137bee86cd8dd3e22c1d994b81a8f5aed815ad",
+      "81816b14a7b9d45f4b693f5b4e8b364a185d2651abeb7c957c6119895d89531a",
+      "9be702ac460d9e754eac370b70249e2fb486263fb0bb96545d324a52e72c3369",
+      "e9664e72aec73ad00ee1cf232aa99f05c55daee25bf0a31113a3baf2455efc9c",
+      "f891fa64286402f3a8113febc37fd8c1f85a6b84459c4418e846e04114674b8e"
+    ]
+  },
+  {
+    "id": "ascp-blo-immunity-antigen-antibody-reactions-and-complement",
+    "area": "Blood banking",
+    "group": "Blood group immunology",
+    "title": "Immunity, antigen–antibody reactions and complement",
+    "requires": [
+      "0df7c1474ffc9009391b4c4f6ab01ea96d605ef6bcbb25076c393e885467dd7f",
+      "1a93e2bc9fe3872c1add814719273b95ba03f48b99c8fc22043e51624959ad4f",
+      "204cd82a9437887ba1badf5358a49b7f07b1cf45098e0d2aae70c6613b3400c0",
+      "21d8eaf73bd931662905d82f7ddb1dd87e6bac1c65a6233543a12692c6363b85",
+      "2b5e880e55d2d4cba6a1064bc9830486fb85625814edb5d2a058b6abc8514b35",
+      "3391848713cef8bc86a339adac421a18730a4438a22ce6fef3c57f0a9ec41843",
+      "615750269d97a1e6972f1c9ead713a484aa02c6903d7648ab1cc938f2b2b2713",
+      "6f3693eff18a255a4eaf57133ebd80acc04468233b238ee562f0658b82e79fc0",
+      "7b462d5202c671f5a52900a3b822ea48540463c83c32c91ab3673fb37ac400f0",
+      "7caf107543209fb14acee016c81d4302f998e2ae17153c6bc555801a2d7e959e",
+      "90da99f85326f3ccac571610fa0c3dfd49e658af7995bc58829b3f4b2e212c37",
+      "aa48fb86986f66c15381fb6429a215233f22009c57819132d19d4964cf7eac2e",
+      "ad6aed5f4cbd401af45e8561328bca9011bdfdec349f07bae0f31f18ab635e55",
+      "c8f104ef48584407ebf509002f57d452904741767e6cc7696ece5942895a360c"
+    ]
+  },
+  {
+    "id": "ascp-blo-blood-physiology-anemia-and-hemolysis",
+    "area": "Blood banking",
+    "group": "Physiology and disease",
+    "title": "Blood physiology, anemia and hemolysis",
+    "requires": [
+      "0eb98cb13f9e07278c12a8089a1d2c74cea6f49b586f5183b5655350e902cf7d",
+      "12861ae2556a345fb2a5a9e52cff1840390efd4ff0280ccb72bc55ff586a84c1",
+      "39969c4a36fd73855fea39560b974c68a8b87ca3dd006137c2dd4433886a2b3b",
+      "445d6d792349679645d801a13fec9333d78ff097eedb2c18c704f2d75c167ca6",
+      "499522519b380b51a3bb7e8bfd193257a32cdd84e9f6e14f1d1c942364658695",
+      "4e8c25d3ddb8462080e60009b9f3b6ffb183e12119e4270b3d99f790d6b51439",
+      "c822f07ee85ed4cf3d3a45d2f8843a945da377200f291bb94988d4007bd61534",
+      "d353982d8712661585b143b795454f2e0190732966fb345470ef9cf418f9de64",
+      "ef05683cbf42519bd7f24ce6aefca0b664adf967763bf7b3df55f3f6bfac2c59",
+      "f1c9b87b242c82fa986e8a33714a94b7cbf6c3a31c080f295580c6f43819dc0a"
+    ]
+  },
+  {
+    "id": "ascp-blo-fetal-and-neonatal-disease",
+    "area": "Blood banking",
+    "group": "Physiology and disease",
+    "title": "Fetal and neonatal disease",
+    "requires": [
+      "492195c4f0180898955d660b0e92800fa0998c33b885677d68e188d03fb7ea9a",
+      "a26834ec0a1f88b76267ce50a2c85dae0e59f11114905356081f86f5a66abe05",
+      "e5f57c7b2a1f850615bd5bab0ed7149cf34c13410c4def2aea0efc9abff60d83",
+      "f08235f03bc943d34d96c6685e72f102b1fe4d48ef11241f9f787176be92758b",
+      "f7844b1f71e2e8bc634ff406d9dae4a5d9533a32c37e7464ca21aac0c1921d57"
+    ]
+  },
+  {
+    "id": "ascp-blo-transplantation",
+    "area": "Blood banking",
+    "group": "Physiology and disease",
+    "title": "Transplantation",
+    "requires": [
+      "10f347111a8e32e26cc7cac08dbe7b0b8b6387068232611bebb6bdff19cafc4c",
+      "92502f4a28397c56177926bccc80e36dbb2d546bcbaedb0a26485e0737b713d2",
+      "b8cfde64ae3b837ff8624d7aa0c6b3859beeb8430be9cd2158d6344c3b29f6b1"
+    ]
+  },
+  {
+    "id": "ascp-blo-typing-compatibility-and-routine-testing",
+    "area": "Blood banking",
+    "group": "Serology and molecular testing",
+    "title": "Typing, compatibility and routine testing",
+    "requires": [
+      "13bedf221b96445abeb57701f0289ed3f73c900ca5f3e7951b7f7715a939dc73",
+      "24dbe47888a539c26a0d6f11eeb7620c9424bb8b010937718e64fb3cbac74d8d",
+      "27daa61674f0bd338e2fcb5d46d3f3acd40aa730d20581ffee81c6817eea7a30",
+      "4fd5af1dad27ff7afdd8967f8bcaccfb9584c0da3adcd18b43127a00bad59b1f",
+      "7b43d7fb94090f2a093c6df183aea3e163ddbeb351005b1596ab889c0d78b37a",
+      "8138c60aa7a0ad691a56bf5264644948980667e4575aa9d0e7c108ac3ea690d5",
+      "9466fe55aa2ec6c5af451f95bc093cef3288578dad1540d3026e9f8665c4f16f",
+      "95f31d8357b7607272b8b18b2e392b16eaff2dd8d1230e26c4b1fff3a20c9704",
+      "a0ea89a216880f30cf8874b090f76dba39b6579b03e0ff99d3300709d144c584",
+      "a599f1e03164c4b536705878ecff14fc3108e210c7f61153d6f7dcdd7a3ef7ce",
+      "c63a76b8e0f62dc010b2344357852810aae602956eb82a68c76620e5d1cc3a4d",
+      "d44b4f46fc92c47433738c6a4d6dc363b70ee77e0e8c8ad6e89bc77c9be72b2b"
+    ]
+  },
+  {
+    "id": "ascp-blo-antiglobulin-testing-and-antibody-investigation",
+    "area": "Blood banking",
+    "group": "Serology and molecular testing",
+    "title": "Antiglobulin testing (DAT, IAT) and antibody investigation",
+    "requires": [
+      "1b57ab3f5ca0f4946593d2e1b8987130c4c87bf1c672b4215100d89d5d36287d",
+      "35c4520a04940717a53c0dace8706e467827be804e664835bfb58a8651bb0a26",
+      "4faa45183fbee31349057a7622a182fd68e386303751a210c0df9e843e582e47",
+      "5f8800d1a1a49884cc20b0551082be65f580668bc618c4bb066965869453bf50",
+      "6048bf2db833d1ff795cf218916180b2905687af9b05da03e4dfdb76cf82661c",
+      "8a0aaeb97fceead7ee234d23a7cb1e5d497a0ebf5358369dcea5449398401212",
+      "912f40312a278e37647db1f378962f971d63022fc05a336aeb5d268d13d9356b",
+      "91866c0868eea823e4b3e784746058b289bff8cdd18c3c1bbba9b4fecdb3cd3e",
+      "93b33fabb7187fe9f878b1a5ba04c51f442a177ae533e639992fcfae94ff9234",
+      "d4bebcb8d2c2ccaadf1f0ed958b76a7b69791febf1bfbba922815c9a45246721",
+      "d915b79fda03b4b51677638c3cff8177c45c30909598c419c62012798ab02763",
+      "ea43bb0a334cfb60522d06800ca961f57be43096f9cf4c99b58f6376038d309e",
+      "f97d914cd67f2d194e449ba8013e24e1475a803df1637952946e24d0d52aa5b2",
+      "fd3d359cf3409d7c77d250aface21efde157d0d0eb42a047e547a4c67b89545a"
+    ]
+  },
+  {
+    "id": "ascp-blo-special-serologic-techniques",
+    "area": "Blood banking",
+    "group": "Serology and molecular testing",
+    "title": "Special serologic techniques",
+    "requires": [
+      "005dad2e343c7665269002ef843779e65260e76be664166f6f4d07221e758ff1",
+      "15ce5362048b5ddb3ae0be1e704662eddbb69d0e16039d96be19e15a24d6b8fe",
+      "4ad4ccb39505d86b06a84c14b976d62b3797177eaee655f8df2b13a023a81e71",
+      "5b10e1a07b8661a763e25417c65e01f5f2c2c2c72606fdb0e239fae52919f5d6",
+      "a1a4fa21fc7bd56984b7aed7bdd39510200ce73f32d696061d95ad5448e9de64",
+      "c0621c24659b58f69b4a6c692181d78ba89b4e942168befe16f821d2b7682d1c",
+      "f226e720e48cede52bac20d7af4d1bb1dbee6116fc77593c5de7c87003e2d12d",
+      "f57bbaeb9d18424b204df206e3d496d410fe390ddaf7d496e5f7a9c61ee1bea6"
+    ]
+  },
+  {
+    "id": "ascp-blo-molecular-testing",
+    "area": "Blood banking",
+    "group": "Serology and molecular testing",
+    "title": "Molecular blood group testing",
+    "requires": [
+      "be64f6599007e4e6752c4679ffa04ee25c6938373b5479838a1479eb3194797a"
+    ]
+  },
+  {
+    "id": "ascp-blo-reagents-and-test-quality",
+    "area": "Blood banking",
+    "group": "Serology and molecular testing",
+    "title": "Reagents and test quality",
+    "requires": [
+      "1885c07bbf222d4238db6929ce6e3655ce10b6607bb86d70dfc377a9cbe13ae5",
+      "295cc78b4320cc4096e522c1aa4d6a3f5aabe5be4255f7208eb13ff731bb4958",
+      "45c7af9d77079ea75a50ab163b28812f77826e343e05ffba0600baf48c13cf8d",
+      "8d93ce251e84d37f09e81cedc579c4991bba9f3a5e20f997603ba7bbd5125f0f",
+      "93b6dfea22238e227d47e040fbe67fbb67b2620225216f2ff64bc36f1b00937b",
+      "9a3936836d9ca0f5d8d691722527cd944b1323d60345bde5746338601cde3710",
+      "d3d2a44394df86b22151c35c559781841a3e6e96fdd31b2dba5c95d0cefba4f6",
+      "d6f20d12ce25d22cb780a8dc8cc5da46d95e61e54f9214ee2ca27fafd2d6f6cb",
+      "eeda49cefc2f15f7eb2cd1856961214f6fd3cda7e9e1f62273480f7ca3e09161"
+    ]
+  },
+  {
+    "id": "ascp-blo-component-choice-response-and-apheresis",
+    "area": "Blood banking",
+    "group": "Transfusion practice",
+    "title": "Component choice, response and apheresis",
+    "requires": [
+      "003a29555e40f65475987a13d277bcff24fd1faaec6bd508892bb812c476cac9",
+      "00716c65db2e1d9d5e2f62344f5164782f2d9b116bb4f5990a5a52e7ff081bbe",
+      "13586394ca40a50bd98cdb0cb486d8c951907886ab4f2d0ee16de5f532fe91e2",
+      "23037524e46cda1ca2b85350fc3c24e2b6c4b565c5466b80ccdb5da651615bdd",
+      "27c88fb5f5420edec3b11c2ce192fbcde791bab017ac36ec56c044dbb743f052",
+      "336a7fc7295b43116e4cb479c3d909792ce8a51c8d325d6883094e6c2a073f53",
+      "896fca99215e6645c7eaf4ef6ed110b8023fca184f41ac74b1f753aa525e6afb",
+      "9e7ebc89926e17818163618b6eac896ee6da0719cba5702403d87a143e768eee",
+      "c128042eb5e06fd30a3e8df1ef8ae4c7c0cbd67ed7b1188b5fb5fe7ff10a4de1",
+      "c8b0a5ee30d9d0dc4411eee0d7c350c32f385a9b24e8e99dbd3674e348a95db6",
+      "d2f5f5d22649088318add378bcb5af7c7f340cb7d0017be86502c2b0733c0fd5",
+      "dff2be5cf1e4a39925d486282040726350c135a7ce358cd58ccfeb47c177cf46",
+      "e9fbfab2983e9bed406610f414a7025548714b56e17e5157b336945b93fbc562",
+      "eac2b81b8327bb2187420c70612976f638d0db3975969077c5ee870e80700181",
+      "f1c2df2d6e8cef4b1cc9b1a6ec636889c466ad4e3987544866efd5aaad419bfe"
+    ]
+  },
+  {
+    "id": "ascp-blo-reactions-and-other-transfusion-risks",
+    "area": "Blood banking",
+    "group": "Transfusion practice",
+    "title": "Reactions and other transfusion risks",
+    "requires": [
+      "1ea20d709fd8b4b9c8906a09766e9f6a800c85dd44bdc4275e00fa3156099ea9",
+      "2b6e14a91c1f179dd07367267be45de88a4066bab231833aa99280e383e0ba26",
+      "3b522429f36de98221c1f259bc49623e9cded110ab562c3aef38fd69fb781b77",
+      "3c64aa93641bcfad5f19d37e0259c94339015397aaff6642843c58eceb6a0750",
+      "3effeb862aa5af0850957ab63d7d958e47f4b97e0c866b2fd19ccdc06876e1a0",
+      "4f5017ede2cc0eb663c4aa6a957050e69be4dacf3acd6c7c1856eac0930fa43f",
+      "4feb2ca754ea5e1bd85f93816a524026a5e91d0081dba03b75806488f245d686",
+      "5d02884589f9c49f7052acbb9728a1f9adee65b34c330597a60d492c1bcc8e35",
+      "68ddd3e6cf83dfdda152fdb7b264393c000522dec4aa3595072ed75d32f60cc3",
+      "84c47be05053953e09b5d14f7ba7ce5fb20d00e5c5c9e53b5feb190c427a9bf3",
+      "8e38b67dcb4bcb1f99e694b86aa4fc9aec3b1781b4e121034d50b2f68b127a24",
+      "8f0a7bf02e8f418bbf0fcc92d4b2cc3e5a41d8603f929a4dbbcee5ef13343112",
+      "9aec5c56d42558875e71332b91b14e7fa59f3c6a926b9a25fe91c26786d935e6",
+      "9b7a685576b62b39269d2dfbb0c0ea096ffb49eb21280f226d7d12c3fcbd587f",
+      "a9c13fe635ac2b746530a7ff2759f587f417d733273d2afe1179c25ce2e80342",
+      "c968452579555119e0a81f4eaff18d2f7b9d2fdb31f3427d709d3f9bc80adcd5",
+      "e8cbc6e9a6a191d8464b9301b7b6bef9b82e76f6063f16f049226683a4e11102",
+      "fe8cde4eff44989623a61dcec344071ee956f947864920a19753f531f47e8479",
+      "feb1ad66b31e5811978f5e055525551661cb00ccdfb8156e99669fb1a8571c54"
+    ]
+  },
+  {
+    "id": "ascp-blo-administration-documentation-and-patient-identification",
+    "area": "Blood banking",
+    "group": "Transfusion practice",
+    "title": "Administration, documentation and patient identification",
+    "requires": [
+      "711d70c768008f07a3c6f31b20e33d84883ca63d1a111e8903cec3492a8d60e0",
+      "72eeb5a66aa22f572d48fdcabb1a97cceaa2eb106e95705694316754c4653fa5",
+      "8f334dc9c1c149d01016427bc24edb06f63d40b7e714620e13e311b8b3e6f206",
+      "b0a21cf4b037fcdaf2239f763824e4d0dd5b5a45a004c4e2e6d2108e6ba357d0",
+      "ba325948ed2cd0fa6c7925106c658f210cb384301b8d284f4e23411707779fd6",
+      "bcb50ce53e63c1d2d91c34e4e99a2a9a4f909a63d86a14e2d5e1db3b6fd4a0f0",
+      "d3e6c717a38fd40dadcfab1773679574e1cfe23e139a17f54bd78939d44f5c7d",
+      "f320eb8970c93a8bb36a713545ffb3e6e2c109008ff936120bf1c88901d3d08e"
+    ]
+  },
+  {
+    "id": "ascp-blo-cell-cycle-terminology",
+    "area": "Blood banking",
+    "group": "Related topics",
+    "title": "Cell cycle terminology",
+    "requires": [
+      "8da8cccf88f3dd26c01ad265b9e239f4fe400d9fa0057d950435d7e24700f446"
+    ]
+  }
+]

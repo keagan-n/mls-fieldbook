@@ -195,5 +195,38 @@
     "label": "Spherocytes · Success! Color Plates, plate 8, PDF p. 2",
     "explanation": "Spherocytes have a dense center and little visible central pallor. Both hereditary and immune causes can give this appearance. The image supports the pair of conditions without distinguishing between them. See Success! chapter 2, PDF p. 109.",
     "revision": "158bb56525d966468e8f7858b3b56eabc8d02bbb1c3cf8569598e6fae7e6ba58"
+  },
+  "63da98a6d3a080d68b8f639b02a104d62ddf34892b32d709ee15b39838ceeca3": {
+    "label": "Red cell indices · Hemoglobin, hematocrit and erythrocyte count"
+  },
+  "dd7e03a387c1ec74bca0d7351293d88422be6793a488a7ff3e576859581374a6": {
+    "label": "Blood gas results and serum bicarbonate"
+  },
+  "076d7f20dac68a66a706434fbbf34563fa6913496df081d4a1f6d4590c173ec1": {
+    "label": "Serum sodium, chloride and bicarbonate"
+  },
+  "d915b79fda03b4b51677638c3cff8177c45c30909598c419c62012798ab02763": {
+    "label": "Panel 1 · Antigen profiles and reactions for ten cells"
+  },
+  "ea43bb0a334cfb60522d06800ca961f57be43096f9cf4c99b58f6376038d309e": {
+    "label": "Panel 2 · Antigen profiles and reactions for ten cells"
+  },
+  "d3e7a4b86a4b1373d826ea108705d258cc6a2682fafb8c52bdc95b15bb72db36": {
+    "label": "Panel 2 · Antigen profiles and reactions for ten cells"
+  },
+  "fd3d359cf3409d7c77d250aface21efde157d0d0eb42a047e547a4c67b89545a": {
+    "label": "Panel 3 · Antigen profiles and reactions for ten cells"
+  },
+  "6005bf0010453cc1379fb71fb4177a272ec0497b6aef4fcec9fc087245442bcf": {
+    "label": "Rh typing · Five antigen results"
+  },
+  "92f5020208a9243e307422d4816d991a07efc57c04bda0f71f810d13184d3a81": {
+    "label": "Rh typing · Three antigen results"
+  },
+  "ca53c0e8d77c5d6b536e5c0c73470899f8b993b9f0ab08b3cf50946f7786f654": {
+    "label": "Rh typing · Five antigen results and control"
+  },
+  "9466fe55aa2ec6c5af451f95bc093cef3288578dad1540d3026e9f8665c4f16f": {
+    "label": "ABO grouping · Paired cell and serum results"
   }
 }

@@ -3,7 +3,7 @@ import { topicGroup } from '../../core/topicGroups'
 import { useState } from 'react'
 import {
   practiceTopics,
-  practiceGroup,
+  topicMatches,
   studyBank,
   caseCount,
   matches,
@@ -35,9 +35,11 @@ export function Builder({ value: v, change }: { value: Selection; change: (value
     setEditing(undefined)
   }
   const canLevel = studyBank.some((c) => (!v.area || v.area === c.area) && c.level === 'Foundation')
-  const catalog = practiceTopics()
+  const catalog = practiceTopics(profile.plan?.target)
   const visual = studyBank.filter((q) => q.images?.length)
-  const imageTopics = new Set(visual.map(practiceGroup))
+  const imageTopics = new Set(
+    visual.flatMap((q) => (q.practiceTopicId ? [q.lessonId, q.practiceTopicId] : [q.lessonId])),
+  )
   const all = studyBank.filter(
     (q) =>
       (!v.area || q.area === v.area) &&
@@ -55,24 +57,23 @@ export function Builder({ value: v, change }: { value: Selection; change: (value
           topicGroup(l.id),
           l.area,
           lessonMap.get(l.id)?.objective,
-          ...studyBank.filter((q) => practiceGroup(q) === l.id).map((q) => q.topic),
+          ...studyBank.filter((q) => topicMatches(q, [l.id])).map((q) => q.topic),
         ].join(' '),
         v.search,
       ),
   )
   const pool = all.filter((q) =>
-    v.topics.length
-      ? v.topics.includes(practiceGroup(q))
-      : visible.some((l) => l.id === practiceGroup(q)),
+    v.topics.length ? topicMatches(q, v.topics) : visible.some((l) => topicMatches(q, [l.id])),
   )
-  const selectable = visible.filter((l) => all.some((q) => practiceGroup(q) === l.id)).map((l) => l.id)
+  const selectable = visible.filter((l) => all.some((q) => topicMatches(q, [l.id]))).map((l) => l.id)
   const allSelected = selectable.length > 0 && selectable.every((id) => v.topics.includes(id))
   const size = Math.min(
     editing === undefined ? v.size : Math.max(1, Math.floor(Number(editing)) || 1),
     pool.length,
   )
   const single = v.topics.length === 1 ? lessonMap.get(v.topics[0]) : undefined
-  const title = single?.title || (v.area ? officialName(v.area) : 'Custom practice')
+  const selectedTopic = v.topics.length === 1 ? catalog.get(v.topics[0]) : undefined
+  const title = selectedTopic?.title || (v.area ? officialName(v.area) : 'Custom practice')
   function toggle(id: string) {
     patch({ topics: v.topics.includes(id) ? v.topics.filter((t) => t !== id) : [...v.topics, id] })
   }
@@ -108,7 +109,7 @@ export function Builder({ value: v, change }: { value: Selection; change: (value
               onClick={() =>
                 patch({
                   withImages: !v.withImages,
-                  topics: v.withImages ? v.topics : v.topics.filter((t) => imageTopics.has(t)),
+                  topics: v.topics,
                 })
               }
             >
@@ -162,7 +163,7 @@ export function Builder({ value: v, change }: { value: Selection; change: (value
         )}
         <LessonGroups key={v.area + v.search} items={visible}>
           {(l) => {
-            const n = all.filter((q) => practiceGroup(q) === l.id).length,
+            const n = all.filter((q) => topicMatches(q, [l.id])).length,
               checked = v.topics.includes(l.id)
             return (
               <button
@@ -272,7 +273,17 @@ export function Builder({ value: v, change }: { value: Selection; change: (value
           disabled={!size}
           onClick={() =>
             start(
-              sample(pool, size, history, now, v.topics.length || v.area ? 'lessonId' : 'area'),
+              sample(
+                pool,
+                size,
+                history,
+                now,
+                v.topics.length || v.area
+                  ? profile.plan?.target === 'AMT'
+                    ? 'lessonId'
+                    : 'topic'
+                  : 'area',
+              ),
               title,
               v.mode,
             )

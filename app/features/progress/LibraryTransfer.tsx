@@ -3,7 +3,7 @@ import { Busy } from '../../components/Status'
 import { Modal } from '../../components/Common'
 import { Save, Upload } from '../../components/Icons'
 import { studyBank, libraryLessons, lessonMap, lessons } from '../../core/library'
-import { prepareLocalLibrary, matchedPractice } from '../../core/localLibrary'
+import { prepareLocalLibrary, reviewReplacement } from '../../core/localLibrary'
 import { parseProfile, type Recovery } from '../../core/validateProfile'
 import { unchanged } from '../../platform/storage'
 import { useApp } from '../../shell/context'
@@ -18,6 +18,7 @@ type Result = {
   raw?: string
   count?: number
   images?: number
+  imageDigests?: Record<string, string>
   books?: number
   encrypted?: boolean
   legacy?: boolean
@@ -68,8 +69,8 @@ export function LibraryTransfer({ recovery }: { recovery?: Recovery } = {}) {
   if (temporary && !recovery) return null
   const api = transfer
   const chapters = libraryLessons.filter((l) => lessonMap.has(l.id)).length
-  const illustrated=lessons.reduce((n,l)=>n+(l.images?.flat().length??0),0)
-  const visual=studyBank.filter(q=>q.images?.length).length
+  const illustrated = lessons.reduce((n, l) => n + (l.images?.flat().length ?? 0), 0)
+  const visual = studyBank.filter((q) => q.images?.length).length
   const saving = mode === 'export'
   function summary(data: Result) {
     return [
@@ -159,9 +160,17 @@ export function LibraryTransfer({ recovery }: { recovery?: Recovery } = {}) {
           )
           return
         }
+        const eligible = await reviewReplacement(records, swaps, result.imageDigests)
+        if (eligible === null) {
+          await api.cancel()
+          setError(
+            'This file would remove a practice question or has an unmatched image. Choose a complete, compatible library. Your current library is unchanged.',
+          )
+          return
+        }
         setPreview({
           checked,
-          eligible: (await matchedPractice(records, swaps)).length,
+          eligible,
           count: result.count,
           images: result.images,
           books: result.books,
@@ -205,8 +214,8 @@ export function LibraryTransfer({ recovery }: { recovery?: Recovery } = {}) {
           studyBank.filter((q) => q.local).length +
           ' available for practice · ' +
           (chapters ? chapters + (chapters === 1 ? ' library lesson · ' : ' library lessons · ') : '') +
-          (illustrated ? illustrated+' lesson figures · ':'')+
-          (visual ? visual+' image questions · ':'')+
+          (illustrated ? illustrated + ' lesson figures · ' : '') +
+          (visual ? visual + ' image questions · ' : '') +
           (status.books
             ? status.books + (status.books === 1 ? ' original PDF · ' : ' original PDFs · ')
             : '') +
@@ -273,8 +282,8 @@ export function LibraryTransfer({ recovery }: { recovery?: Recovery } = {}) {
                   <p>
                     {preview.eligible} practice{' '}
                     {preview.eligible === 1 ? 'question matches' : 'questions match'} the textbook
-                    review. Required images are checked on reload.
-                    Clinical review is pending.
+                    review. Fieldbook checks the images again when it reopens. Clinical review is
+                    pending.
                   </p>
                   {!preview.eligible && (
                     <p role="alert">This library has no available practice questions.</p>

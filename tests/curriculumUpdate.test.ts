@@ -36,6 +36,41 @@ beforeEach(async () => {
   }))
 })
 describe('An update on an existing personal library', () => {
+  it('checks every current item and the staged image bytes before allowing replacement', async () => {
+    const image = { id: 'a'.repeat(32), label: 'Case figure' }
+    const hash = '1'.repeat(64)
+    const q = { ...items[0], id: 'LX' + 'f'.repeat(20), images: [image] }
+    const key = await digest([
+      q.id,
+      q.lessonId,
+      null,
+      q.stem,
+      q.options,
+      q.explanation,
+      [[image.id, image.label]],
+    ])
+    vi.doMock('../app/core/studyMatches.json', () => ({
+      default: {
+        ...Object.fromEntries(keys.map((k) => [k, [1, 1, 2]])),
+        [key]: [1, 1, 2, hash],
+      },
+    }))
+    const { installLocalLibrary, prepareLocalLibrary, reviewReplacement } =
+      await import('../app/core/localLibrary')
+    await installLocalLibrary(bank())
+    const preview = (rows: typeof items, images?: Record<string, string>) => {
+      const { records, swaps } = prepareLocalLibrary(bank(rows), true)
+      return reviewReplacement(records, swaps, images)
+    }
+    expect(await preview(items.slice(1))).toBeNull()
+    expect(
+      await preview([{ ...items[0], options: [...items[0].options].reverse() }, ...items.slice(1)]),
+    ).toBeNull()
+    expect(await preview([...items, q])).toBeNull()
+    expect(await preview([...items, q], { [image.id]: '2'.repeat(64) })).toBeNull()
+    expect(await preview([...items, q], { [image.id]: hash })).toBe(5)
+    expect(await preview(items)).toBe(4)
+  })
   it('loads the reviewed curriculum from the installed bank before opening a saved profile', async () => {
     const lib = await import('../app/core/library')
     const { searchLessons } = await import('../app/core/search')

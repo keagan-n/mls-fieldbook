@@ -1,4 +1,5 @@
 import { areas, libraryLessons, type Topic } from './library'
+import topicLinks from './studyTopics.json'
 
 // Keep stable lesson IDs separate from presentation and from learners' ordered lists.
 export const topicGroups: [string, string[]][] = [
@@ -7,7 +8,7 @@ export const topicGroups: [string, string[]][] = [
   ['Antibodies and blood groups', ['book-antibody', 'book-abo']],
   ['Units and statistics', ['book-concentration-units', 'book-center', 'book-spread', 'book-variation']],
 ]
-for (const lesson of libraryLessons) {
+for (const lesson of [...topicLinks, ...libraryLessons]) {
   const peers = topicGroups.find(([group]) => group === lesson.group)
   if (peers) peers[1].push(lesson.id)
   else topicGroups.push([lesson.group, [lesson.id]])

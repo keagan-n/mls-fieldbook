@@ -3,7 +3,7 @@ const assert = require('node:assert/strict')
 const { mkdtemp, readFile, writeFile, readdir, rm } = require('node:fs/promises')
 const { join } = require('node:path')
 const { tmpdir } = require('node:os')
-const { randomBytes } = require('node:crypto')
+const { randomBytes, createHash } = require('node:crypto')
 const { privateBooks } = require('../desktop/privateBooks.cjs')
 
 async function setup(t) {
@@ -487,6 +487,8 @@ test('standard library transfer uses a password once and reopens on the recipien
   path = complete
   const result = await preview()
   assert.equal(result.raw, bank)
+  assert.equal(result.imageDigests[id], createHash('sha256').update(image).digest('hex'))
+  assert.equal(Object.keys(result.imageDigests).length, 2)
   assert.equal(result.books, 1)
   const activate = () => b.transfer({ op: 'activate' })
   const [selected, duplicate, status] = await Promise.all([

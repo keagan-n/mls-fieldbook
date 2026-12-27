@@ -1,11 +1,13 @@
-import { weakTopics } from '../../core/adaptive'
+import { DAY } from '../../core/schedule'
+import { weakPracticeTopics } from '../../core/adaptive'
 import { defaultPlan, freshCases, checkpointSet } from '../../core/plan'
 import { drillHistory, decks, drillById } from '../../core/drills'
 import { useRef, useState } from 'react'
 import {
   areas,
   byId,
-  practiceGroup,
+  topicMatches,
+  isStudyTopic,
   reserved,
   lessonMap,
   practiceTopics,
@@ -29,20 +31,20 @@ export function Progress() {
   const [expanded, expand] = useState(false)
   const rank = (id: string, area: string) =>
     plan.topics.includes(id) ? 2 : Number(plan.subjects.includes(area))
-  const weak = weakTopics(profile).sort(
+  const weak = weakPracticeTopics(profile).sort(
     (a, b) => rank(b.lesson.id, b.lesson.area) - rank(a.lesson.id, a.lesson.area),
   )
   const available = freshCases(plan, history, now)
   const checks = Math.min(10, new Set(available.map((c) => c.lessonId)).size)
   const { overall, subjects } = progressCoverage(history)
-  const topics = [...practiceTopics().values()]
+  const topics = [...practiceTopics(plan.target).values()]
   const currentRead = profile.read.filter((id) => lessonMap.has(id)).length
   const previousRead = profile.read.length - currentRead
   const first = Array.from(history.values())
       .map((s) => s.first)
       .filter((a) => byId.has(a.id) && !reserved(a.id)),
     repeats = profile.log.filter(
-      (a) => a.mode!=='Exam' && byId.has(a.id) && !reserved(a.id) && history.get(a.id)?.first !== a,
+      (a) => a.mode !== 'Exam' && byId.has(a.id) && !reserved(a.id) && history.get(a.id)?.first !== a,
     )
   const fresh = first.filter((a) => caseIndex.get(a.id)?.pool === 'checkpoint')
   const drills = [...drillHistory(profile.drills)].filter(([id]) => drillById.has(id))
@@ -60,7 +62,9 @@ export function Progress() {
           Manage data
         </button>
       </div>
-      <p>These totals cover practice. Mock exam results appear separately under Recent sessions.</p>
+      <p>
+        Each question counts once across topics. Repeat accuracy includes every attempt after the first.
+      </p>
       <div className="numbers">
         {[
           [overall.total ? overall.attempted + ' / ' + overall.total : '—', 'Cases attempted'],
@@ -106,14 +110,18 @@ export function Progress() {
                     .join(' · ')}
                 </small>
               </div>
-              <button className="text" onClick={() => learn(l.id)}>
-                Read lesson
-              </button>
-              {!l.readingOnly && (
+              {lessonMap.has(l.id) && (
+                <button className="text" onClick={() => learn(l.id)}>
+                  Read lesson
+                </button>
+              )}
+              {isStudyTopic(l.id) && (
                 <button
                   className="secondary"
                   onClick={() =>
-                    continuous(plan.subjects.includes(l.area) ? plan.subjects : [l.area], l.id)
+                    lessonMap.has(l.id)
+                      ? continuous(plan.subjects.includes(l.area) ? plan.subjects : [l.area], l.id)
+                      : focus(l.area, l.id)
                   }
                 >
                   Practice <Arrow size={15} />
@@ -190,12 +198,28 @@ export function Progress() {
             {topics
               .filter((l) => l.area === area)
               .map((l) => {
-                const log = set
-                  .filter((c) => practiceGroup(c) === l.id)
-                  .flatMap((c) => history.get(c.id)?.first || [])
+                const pool = set.filter((c) => topicMatches(c, [l.id]))
+                const log = pool.flatMap((c) => history.get(c.id)?.first || [])
+                const remaining = pool.length - log.length
+                const firstAt = Math.min(...log.map((x) => x.at))
+                const later = log.filter((a) => a.at >= firstAt + DAY)
                 return (
                   <button className="line" key={l.id} onClick={() => focus(l.area, l.id)}>
-                    <span className="grow">{l.title}</span>
+                    <span className="grow">
+                      {l.title}
+                      {pool.some((q) => q.practiceTopicId) && plan.target !== 'AMT' && (
+                        <small>
+                          {remaining} unseen{pool.length < 10 ? ' · Fewer than 10 cases' : ''}
+                          {later.length
+                            ? ' · New cases after 24 hours ' +
+                              accuracy(later) +
+                              ' (' +
+                              later.length +
+                              ')'
+                            : ''}
+                        </small>
+                      )}
+                    </span>
                     <small>{log.length} tried</small>
                     <b>{accuracy(log)}</b>
                     <Right size={17} />

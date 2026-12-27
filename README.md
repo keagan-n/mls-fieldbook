@@ -6,7 +6,7 @@ A React desktop app for ASCP and AMT medical laboratory scientist exam prep. Cho
 
 ## Download and install
 
-Choose your computer below. The downloads are public and work without a GitHub account. Install 0.6.2 for the new study plans and textbook lessons. Personal libraries and progress stay on the learner’s device. No terminal, development tools or separate account are needed to study.
+Choose your computer below. The downloads are public and work without a GitHub account. Install 0.6.3 for improved topic selection and library checks. Personal libraries and progress stay on the learner’s device. No terminal, development tools or separate account are needed to study.
 
 | Download | Install |
 | --- | --- |
@@ -76,8 +76,12 @@ The public app works immediately. If you already have an authorized encrypted li
 | Available material | Lessons | Study questions | Lesson illustrations | Image questions |
 | --- | ---: | ---: | ---: | ---: |
 | Public curriculum | 9 | 51 | 0 | 0 |
-| Matching earlier library without volumes | 65 | 966 | 116 | 34 |
-| Expanded library with matching editions | 68 | 970 | 138 | 34 |
+| Earlier library without volumes, app 0.6.2 | 65 | 966 | 116 | 34 |
+| Full 0.6.2 library, app 0.6.2 | 68 | 970 | 138 | 34 |
+| Full 0.6.2 library, app 0.6.3 | 68 | 973 | 138 | 34 |
+| Full 0.6.3 library, app 0.6.3 | 68 | 1,010 | 138 | 45 |
+
+In app 0.6.3, **Study → Choose topics** adds 70 ASCP practice choices for matching libraries. Chemistry, Hematology and Blood banking have 740 distinct cases in the expanded collection. Choose a subject, search for a skill and start directly. Reading-linked choices remain available. Selecting overlapping topics counts each case once. See [study coverage and limits](docs/exam-guides.md).
 
 With a library selected, all questions come from the local collection. The nine included lessons remain available as readings. Previous exam results stay in history. There is no separate mock exam mode.
 

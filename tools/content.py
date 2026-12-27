@@ -276,17 +276,45 @@ def assemble(exam, practice, chapters, checkpoints=(), amt=()):
 
 # The locks cover independent review decisions. A reference field or an import's
 # self-declared review status never grants permission to publish a lesson.
-FIGURE_LOCK = "33cfabbbfe8fa5a3ce8846596cf817c2ec3a09cc49136f2b0251543b9e0eaab0"
+FIGURE_LOCK = "12dfde80afd060f0111a900a199597591783487544e94f55cda9a4454ef1602f"
 HISTORY_LOCK = "37d880165744aea58b426a1d82ae04351caa21640be7ab5391abda4ffd858baf"
 REGION_LOCK = "c75fe1e665774e6766bc7b2901aaf7d413fcb0d407eef9cf0172ed28eae06888"
 LESSON_LOCK = "3a9118781f025c9060bbd5f079bb03068099e9f4cc729a6626f5cb0a7cdf29c4"
-MATCH_LOCK = "f4c8461cbe43b3ed07decd706c3a8625cd67dbea6ce23d79c7ea52a94d0d66e8"
+STUDY_TOPIC_LOCK = "b9668db7b37b96126130b3c10e97cf7424a6242f307e3a040e1e2809b247fe55"
+MATCH_LOCK = "0bde58cbafd9686f0a1b2a93ae1be8698c92bf0c453c27aed0293f91aa29e02a"
 BOOK_LOCK = "cc8b0fd71e88e6e1d8ac764a5e3d5d6241e704d42ca13cad066587a4a3f41834"
 
 
 def digest(value):
     raw = json.dumps(value, sort_keys=True, separators=(",", ":"))
     return hashlib.sha256(raw.encode()).hexdigest()
+
+
+def validate_study_topics(topics, eligible, reserved):
+    """One primary ASCP practice topic per match, independent of reading links."""
+    assigned = set()
+    identifiers = set(reserved)
+    for topic in topics:
+        require(
+            set(topic) == {"id", "area", "title", "group", "requires"}
+            and topic["area"] in {"Chemistry", "Blood banking", "Hematology"}
+            and re.fullmatch(r"ascp-[a-z0-9-]+", topic["id"])
+            and topic["id"] not in identifiers
+            and all(string(topic[k]) for k in ("group", "title"))
+            and not re.search(
+                r"LX[0-9a-f]{20}|https?://|www\.", json.dumps(topic), re.I
+            )
+            and isinstance(topic["requires"], list)
+            and topic["requires"],
+            "Invalid study topic",
+        )
+        identifiers.add(topic["id"])
+        for key in topic["requires"]:
+            require(
+                key in eligible and key not in assigned,
+                "Missing or conflicting question assignment",
+            )
+            assigned.add(key)
 
 
 def validate_extensions(chapters, matches, regions, reserved):
@@ -529,6 +557,10 @@ def compile_content() -> dict:
     mock_cases, groups, library_exams = compile_mocks(
         mocks, parents, ids.union(parents), stems, matches
     )
+    topics = json.loads((ROOT / "app/core/studyTopics.json").read_text(encoding="utf8"))
+    require(digest(topics) == STUDY_TOPIC_LOCK, "Topic assignments need review")
+    legacy = {q["digest"] for form in library_exams for q in form["entries"]}
+    validate_study_topics(topics, legacy.union(matches), ids.union(parents))
     return dict(
         areas=AREAS,
         cases=output,

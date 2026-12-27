@@ -110,7 +110,14 @@ function libraryTransfer(root, storage, plain, base, render, dialogs) {
           check(replacement && replacement.lessonId === item.lessonId && replacement.slot === item.slot)
         }
       }
-      return { raw, count: JSON.parse(raw).items.length, books: stats.originals, images: stats.images }
+      const imageDigests = await reopened.imageDigests()
+      return {
+        raw,
+        count: JSON.parse(raw).items.length,
+        books: stats.originals,
+        images: stats.images,
+        imageDigests,
+      }
     } catch (error) {
       await discard()
       throw error
@@ -118,6 +125,9 @@ function libraryTransfer(root, storage, plain, base, render, dialogs) {
   }
   async function commit() {
     check(staged)
+    // The file chooser and final confirmation can be minutes apart.
+    // Reopen and authenticate the staged files before changing the marker.
+    await privateBooks(staged.folder, storage).verify()
     const temp = join(root, '.selection-' + randomUUID())
     try {
       await writeFile(temp, staged.name, { mode: 0o600, flag: 'wx', flush: true })

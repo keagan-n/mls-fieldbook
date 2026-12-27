@@ -126,6 +126,20 @@ for (const f of bank.libraryExams)
     assert.ok(bank.areas.includes(r.area) && r.keyPage > 0 && r.page > 0)
     claimed.add(r.digest)
   }
+const topicIndex = JSON.parse(await readFile(join(root, 'app/core/studyTopics.json'), 'utf8'))
+const assigned = new Set()
+const topicIds = new Set()
+for (const topic of topicIndex) {
+  assert.deepEqual(Object.keys(topic).sort(), ['area', 'group', 'id', 'requires', 'title'])
+  assert.ok(topic.id.startsWith('ascp-') && !topicIds.has(topic.id))
+  assert.ok(bank.areas.includes(topic.area) && topic.requires.length)
+  topicIds.add(topic.id)
+  for (const key of topic.requires) {
+    assert.ok((eligible[key] || claimed.has(key)) && !assigned.has(key))
+    assigned.add(key)
+  }
+}
+assert.ok(assigned.size >= 700)
 const regions = JSON.parse(await readFile(join(root, 'desktop/studyLinks.json'), 'utf8'))
 assert.ok(bank.libraryLessons.length > 0)
 assert.doesNotMatch(JSON.stringify(bank.libraryLessons), /LX[0-9a-f]{20}/i)

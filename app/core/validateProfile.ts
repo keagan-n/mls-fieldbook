@@ -1,6 +1,6 @@
 import { validPlan, validTopics } from './plan'
 import { knownDrills } from './drills'
-import { areas, caseIndex, topicIndex, secondsPerCase, type Case, type CaseRecord } from './library'
+import { areas, caseIndex, knownReading, secondsPerCase, type Case, type CaseRecord } from './library'
 import { reasons, type Profile, type Session, type Item } from './profile'
 
 const modes = ['Study', 'Timed', 'Exam']
@@ -64,7 +64,7 @@ function validSession(s: Session, pool: Lookup) {
       return false
     if (
       v.lessonId !== undefined &&
-      (!topicIndex.has(v.lessonId) ||
+      (!knownReading(v.lessonId) ||
         !Number.isSafeInteger(v.lessonStart) ||
         v.lessonStart! < 0 ||
         v.lessonStart! > s.items.length)
@@ -152,20 +152,20 @@ function isProfile(value: unknown, pool: Lookup): value is Profile {
             typeof a.unsure === 'boolean',
         ))) &&
     Array.isArray(p.read) &&
-    p.read.every((id) => topicIndex.has(id)) &&
+    p.read.every((id) => knownReading(id)) &&
     (p.readingList === undefined ||
       (Array.isArray(p.readingList) &&
         new Set(p.readingList).size === p.readingList.length &&
-        p.readingList.every((id) => topicIndex.has(id)))) &&
+        p.readingList.every((id) => knownReading(id)))) &&
     (p.recallFirst === undefined || typeof p.recallFirst === 'boolean') &&
     (p.reading === undefined ||
       (p.reading &&
         typeof p.reading === 'object' &&
         !Array.isArray(p.reading) &&
         Object.entries(p.reading).every(
-          ([id, n]) => topicIndex.has(id) && Number.isFinite(n) && n >= 0 && n <= 1,
+          ([id, n]) => knownReading(id) && Number.isFinite(n) && n >= 0 && n <= 1,
         ))) &&
-    (p.lastLesson === undefined || topicIndex.has(p.lastLesson)) &&
+    (p.lastLesson === undefined || knownReading(p.lastLesson)) &&
     p.notes &&
     typeof p.notes === 'object' &&
     !Array.isArray(p.notes) &&

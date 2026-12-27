@@ -7,10 +7,13 @@ import {
   getCase,
   lessonMap,
   practiceLesson,
+  primaryTopic,
+  isStudyTopic,
+  knownReading,
+  type Topic,
   lessons,
   studyBank,
   type Case,
-  type Lesson,
 } from './library'
 import { defaultPlan, freshCases, inPlan, validTopics, priorityWeight } from './plan'
 import { drillById } from './drills'
@@ -20,8 +23,8 @@ import { type Attempt, type Item, type Profile, type Reason, type Session, type 
 
 // A lesson visit alone is never evidence of competence. Use the latest attempt on
 // each distinct case. A repeated case cannot swamp evidence from new problems.
-type Signal = {
-  lesson: Lesson
+type Signal<T extends Topic> = {
+  lesson: T
   missed: number
   unsure: number
   exercises: number
@@ -29,11 +32,21 @@ type Signal = {
   pressure: number
 }
 export function weakTopics(p: Profile) {
-  const signals = new Map<string, Signal>()
+  return collectSignals(p, lessonMap, (q) => q.lessonId)
+}
+export function weakPracticeTopics(p: Profile) {
+  return collectSignals(p, topicIndex, (q) => primaryTopic(q, p.plan?.target))
+}
+function collectSignals<T extends Topic>(
+  p: Profile,
+  available: ReadonlyMap<string, T>,
+  group: (q: Case) => string,
+) {
+  const signals = new Map<string, Signal<T>>()
   function entry(id: string) {
     let s = signals.get(id)
     if (!s) {
-      s = { lesson: lessonMap.get(id)!, missed: 0, unsure: 0, exercises: 0, last: 0, pressure: 0 }
+      s = { lesson: available.get(id)!, missed: 0, unsure: 0, exercises: 0, last: 0, pressure: 0 }
       signals.set(id, s)
     }
     return s
@@ -44,8 +57,8 @@ export function weakTopics(p: Profile) {
     const a = p.log[i]
     if (a.mode === 'Exam' || seen.has(a.id) || !byId.has(a.id)) continue
     seen.add(a.id)
-    const { lessonId } = getCase(a.id)
-    if (!lessonMap.has(lessonId)) continue
+    const lessonId = group(getCase(a.id))
+    if (!available.has(lessonId)) continue
     const n = counts.get(lessonId) ?? 0
     if (n >= 5) continue
     counts.set(lessonId, n + 1)
@@ -97,15 +110,15 @@ export function lessonStep(s: Session) {
   const used = s.index - s.stream.lessonStart! + 1
   return { used, id: s.stream.lessonId, complete: used >= LESSON_RUN && s.phase === 'feedback' }
 }
-function latestFor(log: Attempt[], field: 'lessonId' | 'area', value: string) {
+function latestFor(log: Attempt[], group: (q: Case) => string, value: string) {
   for (let i = log.length - 1; i >= 0; i--) {
     const a = log[i]
-    if (getCase(a.id)[field] === value) return a
+    if (group(getCase(a.id)) === value) return a
   }
   return undefined
 }
-function difficulty(log: Attempt[], q: Case) {
-  const last = latestFor(log, 'lessonId', q.lessonId) ?? latestFor(log, 'area', q.area)
+function difficulty(log: Attempt[], q: Case, group: (q: Case) => string) {
+  const last = latestFor(log, group, group(q)) ?? latestFor(log, (q) => q.area, q.area)
   if (!last) return 1
   const level = levels.indexOf(getCase(last.id).level)
   return Math.max(0, Math.min(2, level + (last.pick === 0 && !last.unsure ? 1 : -1)))
@@ -117,7 +130,7 @@ function section(pool: Case[], log: Attempt[], pressure: Map<string, number>, ta
   const weights = new Map<string, number>()
   const visits = new Map<string, number>()
   for (const [id, value] of pressure) {
-    const area = lessonMap.get(id)!.area
+    const area = topicIndex.get(id)!.area
     weights.set(area, (weights.get(area) ?? 0) + value)
   }
   for (const a of log.slice(-32)) {
@@ -143,7 +156,8 @@ export function choosePractice(p: Profile, stream: Stream, items: Item[], now: n
   for (let i = 0; i < items.length; i++) used.set(items[i].id, i)
   const subjects = stream.subjects
   const topic = stream.lessonId
-  const pressure = new Map(weakTopics(p).map((s) => [s.lesson.id, s.pressure]))
+  const group = (q: Case) => primaryTopic(q, p.plan?.target)
+  const pressure = new Map(weakPracticeTopics(p).map((s) => [s.lesson.id, s.pressure]))
   const bank = studyBank.filter((q) => (topic ? q.lessonId === topic : inPlan(q, stream)))
   if (!bank.length) throw Error('Choose at least one available section')
   // Prefer a fresh example within a sitting. A resumed stream can span days,
@@ -154,7 +168,7 @@ export function choosePractice(p: Profile, stream: Stream, items: Item[], now: n
     pool = order.slice(0, Math.max(1, Math.floor(bank.length / 4)))
   }
   const recent = log.slice(-3)
-  const recentTopics = new Set(recent.map((a) => getCase(a.id).lessonId))
+  const recentTopics = new Set(recent.map((a) => group(getCase(a.id))))
   const unseen = pool.filter((q) => !history.has(q.id))
   const due = pool.filter((q) => (history.get(q.id)?.due ?? Infinity) <= now)
   const ready = unseen.concat(due)
@@ -170,7 +184,7 @@ export function choosePractice(p: Profile, stream: Stream, items: Item[], now: n
   const checks =
     !topic && (items.length % 6 === 2 || singleTopicReturn)
       ? freshCases({ ...defaultPlan(), subjects, topics: stream.topics ?? [] }, history, now).filter(
-          (q) => (afterBreak || !recentTopics.has(q.lessonId)) && !used.has(q.id),
+          (q) => (afterBreak || !recentTopics.has(group(q))) && !used.has(q.id),
         )
       : []
   // If the learner missed or guessed an answer, try a different case after at
@@ -179,14 +193,14 @@ export function choosePractice(p: Profile, stream: Stream, items: Item[], now: n
   const pending: string[] = []
   for (let i = items.length - 1; i >= Math.max(0, items.length - 20); i--) {
     const a = items[i],
-      id = getCase(a.id).lessonId
+      id = group(getCase(a.id))
     if (last.has(id)) continue
     last.set(id, i)
     if ((a.pick !== 0 || a.unsure) && items.length - i > 3 && subjects.includes(getCase(a.id).area))
       pending.unshift(id)
   }
   const canRetry = !items.slice(-2).some((a) => a.reason === 'Topic review')
-  const retry = canRetry && pending.find((id) => ready.some((q) => q.lessonId === id))
+  const retry = canRetry && pending.find((id) => ready.some((q) => group(q) === id))
   if (topic) {
     pool = due.length ? due : unseen.length ? unseen : pool
     reason = 'Lesson practice'
@@ -194,15 +208,18 @@ export function choosePractice(p: Profile, stream: Stream, items: Item[], now: n
     pool = checks
     reason = 'Delayed check'
   } else if (retry) {
-    pool = ready.filter((q) => q.lessonId === retry)
+    pool = prefer(
+      ready.filter((q) => group(q) === retry),
+      (q) => !history.has(q.id),
+    )
     reason = 'Topic review'
   } else if (due.length && (!unseen.length || items.length % 3 === 0)) {
-    pool = prefer(due, (q) => !recentTopics.has(q.lessonId))
+    pool = prefer(due, (q) => !recentTopics.has(group(q)))
     pool = pool.sort((a, b) => history.get(a.id)!.due - history.get(b.id)!.due).slice(0, 5)
   } else if (unseen.length) {
-    pool = prefer(unseen, (q) => !recentTopics.has(q.lessonId))
+    pool = prefer(unseen, (q) => !recentTopics.has(group(q)))
   } else if (history.size) {
-    pool = prefer(pool, (q) => !recentTopics.has(q.lessonId))
+    pool = prefer(pool, (q) => !recentTopics.has(group(q)))
     pool = pool.sort((a, b) => history.get(a.id)!.last.at - history.get(b.id)!.last.at).slice(0, 12)
   }
   pool = section(pool, log, pressure, p.plan)
@@ -211,14 +228,14 @@ export function choosePractice(p: Profile, stream: Stream, items: Item[], now: n
   const seenTopics = new Map<string, number>()
   for (const [id] of history) {
     const q = getCase(id)
-    if (q.pool === 'study') seenTopics.set(q.lessonId, (seenTopics.get(q.lessonId) ?? 0) + 1)
+    if (q.pool === 'study') seenTopics.set(group(q), (seenTopics.get(group(q)) ?? 0) + 1)
   }
   const rank = (id: string) =>
     (seenTopics.get(id) ?? 0) - (items.length % 2 ? Math.min(3, (pressure.get(id) ?? 0) * 2) : 0)
-  const ordered = shuffle([...new Set(pool.map((q) => q.lessonId))]).sort((a, b) => rank(a) - rank(b))
-  pool = pool.filter((q) => q.lessonId === ordered[0])
+  const ordered = shuffle([...new Set(pool.map((q) => group(q)))]).sort((a, b) => rank(a) - rank(b))
+  pool = pool.filter((q) => group(q) === ordered[0])
   if (reason !== 'Delayed check') pool = prefer(pool, (q) => !!q.local)
-  const target = difficulty(log, pool[0])
+  const target = difficulty(log, pool[0], group)
   const delta = (q: Case) => Math.abs(levels.indexOf(q.level) - target)
   const q = shuffle(pool).sort((a, b) => delta(a) - delta(b))[0]
   return { id: q.id, reason: reason ?? label(q), order: shuffle([0, 1, 2, 3]), revealed: !p.recallFirst }
@@ -228,8 +245,9 @@ export function startPractice(p: Profile, subjects: string[], now: number, lesso
   if (p.session && p.session.phase !== 'done') return p
   const chosen = areas.filter((a) => subjects.includes(a))
   if (!chosen.length || (lessonId !== undefined && !practiceLesson(lessonId))) return p
+  if (!lessonId && p.plan?.topics.some((id) => !knownReading(id) && !isStudyTopic(id))) return p
   const topics =
-    p.plan?.topics.filter((id) => practiceLesson(id) && chosen.includes(topicIndex.get(id)!.area)) ?? []
+    p.plan?.topics.filter((id) => isStudyTopic(id) && chosen.includes(topicIndex.get(id)!.area)) ?? []
   const stream: Stream = {
     subjects: chosen,
     ...(topics.length ? { topics } : {}),
@@ -308,7 +326,7 @@ export function changeSections(
   if (
     !selected.length ||
     !validTopics(selected, topics) ||
-    topics.some((id) => lessonMap.get(id)?.readingOnly)
+    topics.some((id) => !isStudyTopic(id) || (p.plan?.target === 'AMT' && !knownReading(id)))
   )
     return p
   const plan = { ...(p.plan ?? defaultPlan()), subjects: selected, topics }

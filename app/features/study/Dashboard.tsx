@@ -1,11 +1,11 @@
 import { useState } from 'react'
 import { EndLessonDialog } from '../practice/EndLessonDialog'
-import { ChosenTopics, LessonPicker, topicCount } from '../lessons/Topics'
+import { caseSummary, ChosenTopics, LessonPicker, topicCount } from '../lessons/Topics'
 import { ReadingList } from '../lessons/ReadingList'
 import { SectionList } from './FocusPlan'
 import bench from '../../bench.svg'
-import { practiceAreas, practiceLesson, lessonMap, studyBank, caseCount } from '../../core/library'
-import { availablePlan, calendarText, defaultPlan } from '../../core/plan'
+import { practiceAreas, lessonMap, studyBank, studyTopics, topicMatches } from '../../core/library'
+import { calendarText, defaultPlan } from '../../core/plan'
 import { checked } from '../../core/study'
 import { type Session } from '../../core/profile'
 import { lessonPracticeExit, changeSections, suggestedLesson, weakTopics } from '../../core/adaptive'
@@ -129,19 +129,21 @@ function InProgress({
 }
 export function Dashboard() {
   const { profile, now, continuous, learn, update, goal, go } = useApp()
-  const plan = availablePlan(profile.plan ?? defaultPlan())
+  const plan = profile.plan ?? defaultPlan()
   const active = profile.session?.phase !== 'done' ? profile.session : undefined
   const [editing, setEditing] = useState(false)
   const [draft, setDraft] = useState<string[] | undefined>()
   const subjects =
     draft ?? active?.stream?.subjects ?? plan.subjects.filter((a) => practiceAreas().includes(a))
-  const hasTopics = studyBank.some((q) => subjects.includes(q.area) && practiceLesson(q.lessonId))
+  const choices = studyTopics(subjects, plan.target)
   const count = subjects.filter((a) => practiceAreas().includes(a)).length
   const [picking, pick] = useState(false)
-  const topics = editing ? [] : (active?.stream?.topics ?? plan.topics).filter((id) => lessonMap.has(id))
-  const available = studyBank.filter(
-    (q) => subjects.includes(q.area) && (!topics.length || topics.includes(q.lessonId)),
-  )
+  // Never turn a saved topic filter into whole-section practice just because
+  // the current library does not contain the selected material.
+  const saved = active?.stream ? (active.stream.topics ?? []) : plan.topics
+  const topics = editing || !count ? [] : saved
+  const unavailable = !editing && saved.some((id) => !choices.some((t) => t.id === id))
+  const available = studyBank.filter((q) => subjects.includes(q.area) && topicMatches(q, topics))
   function setTopics(ids: string[]) {
     const at = Date.now()
     update((p) => changeSections(p, subjects, at, ids))
@@ -207,9 +209,10 @@ export function Dashboard() {
     )
   return (
     <div className="home">
-      {!!profile.plan?.topics.some((id) => !practiceLesson(id)) && (
+      {unavailable && (
         <p role="status">
-          Your previous topics have changed. Review the sections below or choose new topics.
+          Some saved topics are unavailable in this library. Choose new topics or whole sections to
+          continue.
         </p>
       )}
       <div className="start-layout">
@@ -219,7 +222,7 @@ export function Dashboard() {
           <SectionList
             value={subjects}
             change={change}
-            choose={editing || !hasTopics ? undefined : () => pick(true)}
+            choose={editing || !choices.length ? undefined : () => pick(true)}
           />
         )}
         {picker}
@@ -234,18 +237,16 @@ export function Dashboard() {
           </h2>
           <p aria-live="polite">
             {topics.length
-              ? topicCount(topics.length) +
-                ' · ' +
-                caseCount(studyBank.filter((q) => topics.includes(q.lessonId)).length)
+              ? topicCount(topics.length) + ' · ' + caseSummary(available)
               : count
-                ? count +
-                  ' ' +
-                  (count === 1 ? 'section' : 'sections') +
-                  ' · ' +
-                  caseCount(available.length)
+                ? count + ' ' + (count === 1 ? 'section' : 'sections') + ' · ' + caseSummary(available)
                 : 'Select at least one section'}
           </p>
-          <button className="primary" disabled={!count || !available.length} onClick={apply}>
+          <button
+            className="primary"
+            disabled={unavailable || !count || !available.length}
+            onClick={apply}
+          >
             {editing ? (
               <>
                 Save sections <Check size={18} />

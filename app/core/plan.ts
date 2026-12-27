@@ -1,7 +1,9 @@
 import type { Plan, Profile } from './profile'
 import {
   areas,
-  practiceLesson,
+  isStudyTopic,
+  knownReading,
+  topicMatches,
   topicIndex,
   studyBank,
   checkpoints,
@@ -113,22 +115,23 @@ export function validPlan(p: Plan) {
     p.subjects.length > 0 &&
     new Set(p.subjects).size === p.subjects.length &&
     p.subjects.every((a) => areas.includes(a)) &&
-    validTopics(p.subjects, p.topics)
+    validTopics(p.subjects, p.topics) &&
+    (p.target !== 'AMT' || p.topics.every(knownReading))
   )
 }
 // A topic list is an explicit selection within the remembered sections.
 // Clearing it restores the broader mix without asking for sections again.
 export function inPlan(
-  q: Pick<Case, 'area' | 'lessonId'>,
+  q: Pick<Case, 'area' | 'lessonId' | 'practiceTopicId'>,
   plan: { subjects: string[]; topics?: string[] },
 ) {
-  return plan.subjects.includes(q.area) && (!plan.topics?.length || plan.topics.includes(q.lessonId))
+  return plan.subjects.includes(q.area) && topicMatches(q, plan.topics ?? [])
 }
 // Preserve the saved selection. Only effective study filters can narrow new work.
 export function availablePlan(plan: Plan): Plan {
   return {
     ...plan,
-    topics: plan.topics.filter(practiceLesson),
+    topics: plan.topics.filter((id) => !knownReading(id) || isStudyTopic(id)),
   }
 }
 export function focusLabel(plan: Plan) {
@@ -140,7 +143,9 @@ export function focusLabel(plan: Plan) {
     : names.join(' · ')
 }
 export function focusSet(plan: Plan, history: HistoryMap, now: number) {
-  const selected = studyBank.filter((q) => inPlan(q, plan))
+  const selected = plan.topics.some((id) => !isStudyTopic(id))
+    ? []
+    : studyBank.filter((q) => inPlan(q, plan))
   const ready = selected.filter((q) => !history.has(q.id) || history.get(q.id)!.due <= now)
   const unseen = selected.filter((q) => !history.has(q.id))
   const due = ready.filter((q) => history.has(q.id))
@@ -157,6 +162,7 @@ export function focusSession(plan: Plan, history: HistoryMap, now: number) {
       size,
       history,
       now,
+      plan.target === 'AMT' ? 'lessonId' : 'topic',
     ),
   )
   const result: Case[] = []

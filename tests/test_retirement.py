@@ -6,7 +6,12 @@ from collections import Counter
 from copy import deepcopy
 from pathlib import Path
 
-from tools.content import compile_content, study_bundle, validate_extensions
+from tools.content import (
+    compile_content,
+    study_bundle,
+    validate_extensions,
+    validate_study_topics,
+)
 
 
 class Retirement(unittest.TestCase):
@@ -56,10 +61,29 @@ class Retirement(unittest.TestCase):
             r'"(stem|options|why|sources|body|table|images|prompt|solution)"\s*:',
         )
 
+    def test_study_topics_reject_unverified_or_conflicting_links(self):
+        topic = dict(
+            id="ascp-che-one",
+            title="One",
+            group="Chemistry",
+            area="Chemistry",
+            requires=["key"],
+        )
+        validate_study_topics([topic], {"key"}, set())
+        for rows in (
+            [dict(topic, requires=[])],
+            [dict(topic, requires=["missing"])],
+            [topic, dict(topic, id="ascp-che-two")],
+            [dict(topic, stem="extra")],
+            [dict(topic, id="ascp-che-reserved")],
+        ):
+            with self.assertRaises(ValueError):
+                validate_study_topics(rows, {"key"}, {"ascp-che-reserved"})
+
     def test_study_index_contains_only_digests_and_page_positions(self):
         raw = Path(__file__).resolve().parents[1] / "app/core/studyMatches.json"
         data = json.loads(raw.read_text(encoding="utf8"))
-        self.assertEqual(len(data), 916)
+        self.assertEqual(len(data), 956)
         # One item on this pair of pages has a conflicting printed rationale.
         # The earlier list missed it despite a hold in the narrative report.
         self.assertNotIn(

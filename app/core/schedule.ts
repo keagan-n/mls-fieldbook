@@ -74,7 +74,7 @@ export function sample(
   size: number,
   history: HistoryMap,
   now = Date.now(),
-  group: 'area' | 'lessonId' = 'lessonId',
+  group: 'area' | 'lessonId' | 'topic' = 'lessonId',
 ) {
   const ready: Case[] = [],
     early: Case[] = []
@@ -86,10 +86,17 @@ export function sample(
   const set = draw(ready, size, history, now, group)
   return set.concat(draw(early, size - set.length, history, now, group))
 }
-function draw(bank: Case[], size: number, history: HistoryMap, now: number, group: 'area' | 'lessonId') {
+function draw(
+  bank: Case[],
+  size: number,
+  history: HistoryMap,
+  now: number,
+  group: 'area' | 'lessonId' | 'topic',
+) {
   const buckets = new Map<string, Case[]>()
+  const bucket = (q: Case) => (group === 'topic' ? (q.practiceTopicId ?? q.lessonId) : q[group])
   for (const c of prioritize(bank, history, now)) {
-    const key = c[group]
+    const key = bucket(c)
     if (!buckets.has(key)) buckets.set(key, [])
     buckets.get(key)!.push(c)
   }
@@ -102,7 +109,7 @@ function draw(bank: Case[], size: number, history: HistoryMap, now: number, grou
     )
     for (const q of choices) {
       if (result.length >= size) break
-      buckets.get(q[group])!.shift()
+      buckets.get(bucket(q))!.shift()
       result.push(q)
     }
   }

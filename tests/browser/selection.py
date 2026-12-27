@@ -153,6 +153,12 @@ def topics(browser, url):
     expect(dialog.get_by_role("checkbox")).to_have_count(3)
     ui.screen("topic-picks")
     ui.sizes("topic-picks")
+    for width, height in ((390, 820), (760, 620), (1200, 780)):
+        p.set_viewport_size({"width": width, "height": height})
+        assert dialog.evaluate(
+            """e => e.querySelector('.topic-confirm').getBoundingClientRect().bottom
+              <= e.getBoundingClientRect().bottom + 1"""
+        ), "Topic actions should remain visible while scrolling the options"
     p.set_viewport_size({"width": 760, "height": 560})
     assert dialog.evaluate("e=>e.scrollWidth<=e.clientWidth")
     p.set_viewport_size({"width": 1320, "height": 900})

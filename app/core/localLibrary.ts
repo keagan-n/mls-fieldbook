@@ -12,6 +12,7 @@ import {
   caseIndex,
   previous,
   studyBank,
+  topicByFingerprint,
   type StudyImage,
   type Case,
 } from './library'
@@ -232,6 +233,23 @@ type Region = {
 }
 export const lessonRegions = new Set<string>()
 
+// Preview uses the hashes of the authenticated staged images. Reading the
+// active library here would accept missing replacements or reject new plates.
+export async function reviewReplacement(
+  records: ReadonlyMap<string, Case>,
+  swaps: ReadonlyMap<string, string>,
+  images: Readonly<Record<string, string>> = {},
+) {
+  const proposed = await matchedPractice(records, swaps)
+  const ids = new Set<string>()
+  for (const { item, expected } of proposed) {
+    if (!expected.every((hash, i) => images[item.images![i].id] === hash)) return null
+    ids.add(item.id)
+  }
+  if (studyBank.some((q) => q.local && !ids.has(q.id))) return null
+  return ids.size
+}
+
 // The desktop bridge reserves these IDs for verified volumes. A pack cannot
 // choose an active lesson's caption, arrow positions, section or image.
 type ReadImage = (id: string) => Promise<Uint8Array | null>
@@ -407,7 +425,9 @@ export async function installLocalLibrary(
   }
   for (const { id, area, level, lessonId, pool, amtArea } of records.values())
     caseIndex.set(id, { id, area, level, lessonId, pool, amtArea, local: true })
-  for (const q of live.values()) {
+  for (const [key, q] of live) {
+    const topic = topicByFingerprint.get(key)
+    if (topic && topic.area === q.area) q.practiceTopicId = topic.id
     byId.set(q.id, q)
     cases.push(q)
     studyBank.push(q)

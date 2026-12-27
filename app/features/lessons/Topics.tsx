@@ -3,13 +3,33 @@ import { LessonGroups } from '../../components/LessonGroups'
 import { useEffect, useRef, useState } from 'react'
 import { Modal, SubjectIcon } from '../../components/Common'
 import { Book, Check, Edit, Left, Right, Search } from '../../components/Icons'
-import { lessonsFor, weakTopics } from '../../core/adaptive'
+import { lessonsFor, weakPracticeTopics, weakTopics } from '../../core/adaptive'
 import { useApp } from '../../shell/context'
-import { type Lesson, caseCount, lessonMap, studyBank } from '../../core/library'
+import {
+  type Case,
+  type Topic,
+  caseCount,
+  isStudyTopic,
+  lessonMap,
+  studyBank,
+  studyTopics,
+  topicIndex,
+  topicMatches,
+} from '../../core/library'
 import { searchLessons } from '../../core/search'
 
 export function topicCount(n: number) {
   return n + (n === 1 ? ' topic' : ' topics')
+}
+
+export function caseSummary(questions: Case[]) {
+  const pictures = questions.filter((q) => q.images?.length).length
+  return caseCount(questions.length) + (pictures ? ' · ' + pictures + ' with images' : '')
+}
+
+function topicSummary(id: string) {
+  const scope = [id]
+  return caseSummary(studyBank.filter((q) => topicMatches(q, scope)))
 }
 
 export function LessonPicker({
@@ -30,7 +50,10 @@ export function LessonPicker({
   const { profile } = useApp()
   const [term, search] = useState('')
   const [area, filter] = useState('')
-  const [chosen, select] = useState(initial)
+  const group: Topic[] = forList ? lessonsFor(subjects) : studyTopics(subjects, profile.plan?.target)
+  const byId = new Map(group.map((t) => [t.id, t]))
+  const [chosen, select] = useState(() => initial.filter((id) => byId.has(id)))
+  const unavailable = initial.some((id) => !byId.has(id))
   const [view, show] = useState<'All' | 'To revisit' | 'Selected'>('All')
   const searchBar = useRef<HTMLInputElement>(null)
   const list = useRef<HTMLDivElement>(null)
@@ -40,7 +63,6 @@ export function LessonPicker({
   useEffect(() => {
     list.current?.scrollTo(0, 0)
   }, [term, area, view])
-  const group = lessonsFor(subjects).filter((l) => forList || !l.readingOnly)
   const existing = forList ? (profile.readingList ?? []) : []
   const noun = forList ? 'lessons' : 'topics'
   const countLabel = forList
@@ -52,7 +74,7 @@ export function LessonPicker({
     const priority = (id: string) => Number(id === currentLesson) * 2 - Number(existing.includes(id))
     group.sort((a, b) => priority(b.id) - priority(a.id))
   }
-  const weak = weakTopics(profile).map((s) => s.lesson.id)
+  const weak = (forList ? weakTopics(profile) : weakPracticeTopics(profile)).map((s) => s.lesson.id)
   const retry = group
     .filter((l) => weak.includes(l.id))
     .sort((a, b) => weak.indexOf(a.id) - weak.indexOf(b.id))
@@ -60,14 +82,13 @@ export function LessonPicker({
     view === 'To revisit'
       ? retry
       : view === 'Selected'
-        ? chosen.length
-          ? lessonsFor(subjects, chosen)
-          : []
+        ? chosen.flatMap((id) => byId.get(id) ?? [])
         : group
   const visible = searchLessons(area ? base.filter((l) => l.area === area) : base, term)
   const available = visible.filter((l) => !existing.includes(l.id))
   const allShown = !!available.length && available.every((l) => chosen.includes(l.id))
-  const count = studyBank.filter((q) => chosen.includes(q.lessonId)).length
+  // A case can be linked to several visible topics. Count its ID just once.
+  const selected = !forList && chosen.length ? studyBank.filter((q) => topicMatches(q, chosen)) : []
   function toggle(id: string) {
     select((current) => (current.includes(id) ? current.filter((t) => t !== id) : [...current, id]))
   }
@@ -76,14 +97,14 @@ export function LessonPicker({
       remove ? current.filter((id) => !ids.includes(id)) : [...new Set([...current, ...ids])],
     )
   }
-  const option = (l: Lesson) => (
+  const option = (l: Topic) => (
     <label key={l.id}>
       {view === 'Selected' && <span className="topic-position">{chosen.indexOf(l.id) + 1}</span>}
       <span className="grow">
         <strong>{l.title}</strong>
         <small>
           {view !== 'All' && l.area + ' · ' + topicGroup(l.id) + ' · '}
-          {caseCount(studyBank.filter((q) => q.lessonId === l.id).length)}
+          {forList ? caseCount(studyBank.filter((q) => q.lessonId === l.id).length) : topicSummary(l.id)}
           {existing.includes(l.id)
             ? ' · On your list'
             : forList && currentLesson === l.id
@@ -110,7 +131,9 @@ export function LessonPicker({
         <p>
           {forList
             ? 'Pick lessons in reading order. Your practice selection stays the same.'
-            : 'Choose what to read and practice. You can return to whole sections anytime.'}
+            : unavailable
+              ? 'Some saved topics are unavailable. Choose a new selection or cancel to keep your plan.'
+              : 'Pick topics to practice. A question in several topics counts once.'}
         </p>
         <div className="topic-search">
           <div className="search">
@@ -224,7 +247,7 @@ export function LessonPicker({
               <p>
                 {view === 'To revisit' && !term
                   ? 'Missed and uncertain answers will appear here.'
-                  : 'Choose another filter to see more topics.'}
+                  : 'Choose another filter to see more ' + noun + '.'}
               </p>
               <button
                 className="text"
@@ -242,9 +265,7 @@ export function LessonPicker({
         <div className="row topic-confirm">
           <div className="grow" aria-live="polite">
             <strong>{countLabel}</strong>
-            <small>
-              {forList ? existing.length + ' already on your list' : caseCount(count) + ' for practice'}
-            </small>
+            <small>{forList ? existing.length + ' already on your list' : caseSummary(selected)}</small>
           </div>
           {chosen.length > 0 && (
             <button className="text" onClick={() => select([])}>
@@ -252,7 +273,11 @@ export function LessonPicker({
             </button>
           )}
           <button onClick={close}>Cancel</button>
-          <button className="primary" disabled={!chosen.length} onClick={() => apply(chosen)}>
+          <button
+            className="primary"
+            disabled={forList ? !chosen.length : !selected.length}
+            onClick={() => apply(chosen)}
+          >
             {forList ? 'Add' : 'Use'} {countLabel} <Check size={17} />
           </button>
         </div>
@@ -282,11 +307,23 @@ export function ChosenTopics({
           Edit topics
         </button>
       </div>
-      <p>Open a lesson, or practice just these topics.</p>
+      <p>{paused ? 'Resume practice' : 'Start practice'} to study the selected topics.</p>
       <div className="topic-cards">
         {ids.map((id) => {
-          const l = lessonMap.get(id)
+          const l = topicIndex.get(id)
           if (!l) return null
+          if (!isStudyTopic(id) || !lessonMap.has(id))
+            return (
+              <div className="practice-topic" key={id}>
+                <SubjectIcon area={l.area} />
+                <span className="grow">
+                  <strong>{l.title}</strong>
+                  <small>
+                    {l.area} · {isStudyTopic(id) ? topicSummary(id) : 'Unavailable in this library'}
+                  </small>
+                </span>
+              </div>
+            )
           return (
             <button key={l.id} onClick={() => learn(id)}>
               <SubjectIcon area={l.area} />

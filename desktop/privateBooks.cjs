@@ -456,8 +456,14 @@ function privateBooks(directory, safeStorage) {
       .filter((b) => b.kind === 'pdf')
       .map(({ id, title, size, stored, digest }) => ({ id, title, size, stored, digest }))
   }
+  async function imageDigests() {
+    return Object.fromEntries(
+      (await load()).filter((b) => b.kind === 'image').map((b) => [b.title.slice(0, -5), b.digest]),
+    )
+  }
   return {
     list,
+    imageDigests,
     add,
     read,
     remove,
